@@ -3225,6 +3225,320 @@
         "sourceForm": "31",
         "sourceItem": "NBME31-B04-I47"
       }
+    ],
+    "NBME32-REPLICA-009": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p009-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 9,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-009"
+      }
+    ],
+    "NBME32-REPLICA-015": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p015-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 15,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-015"
+      }
+    ],
+    "NBME32-REPLICA-018": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p018-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 18,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-018"
+      },
+      {
+        "src": "/usmle/figures/nbmsom/f32-p019-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 19,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-018"
+      }
+    ],
+    "NBME32-REPLICA-024": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p026-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 26,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-024"
+      }
+    ],
+    "NBME32-REPLICA-028": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p032-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 32,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-028"
+      }
+    ],
+    "NBME32-REPLICA-035": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p041-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 41,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-035"
+      }
+    ],
+    "NBME32-REPLICA-040": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p046-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 46,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-040"
+      }
+    ],
+    "NBME32-REPLICA-045": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p051-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 51,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-045"
+      }
+    ],
+    "NBME32-REPLICA-050": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p056-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 56,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-050"
+      }
+    ],
+    "NBME32-REPLICA-052": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p058-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 58,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-052"
+      }
+    ],
+    "NBME32-REPLICA-056": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p062-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 62,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-056"
+      }
+    ],
+    "NBME32-REPLICA-070": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p076-3.jpg",
+        "phase": "question",
+        "caption": "Source exhibit (joined overlapping source pages)",
+        "page": 76,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-070"
+      }
+    ],
+    "NBME32-REPLICA-073": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p081-3.jpg",
+        "phase": "question",
+        "caption": "Source exhibit (joined overlapping source pages)",
+        "page": 81,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-073"
+      }
+    ],
+    "NBME32-REPLICA-082": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p091-3.jpg",
+        "phase": "question",
+        "caption": "Source exhibit (joined overlapping source pages)",
+        "page": 91,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-082"
+      }
+    ],
+    "NBME32-REPLICA-091": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p101-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 101,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-091"
+      }
+    ],
+    "NBME32-REPLICA-093": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p104-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 104,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-093"
+      }
+    ],
+    "NBME32-REPLICA-102": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p114-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 114,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-102"
+      }
+    ],
+    "NBME32-REPLICA-120": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p133-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 133,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-120"
+      }
+    ],
+    "NBME32-REPLICA-123": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p137-3.jpg",
+        "phase": "question",
+        "caption": "Source exhibit (joined overlapping source pages)",
+        "page": 137,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-123"
+      }
+    ],
+    "NBME32-REPLICA-126": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p141-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 141,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-126"
+      }
+    ],
+    "NBME32-REPLICA-132": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p147-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 147,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-132"
+      },
+      {
+        "src": "/usmle/figures/nbmsom/f32-p147-3.jpg",
+        "phase": "question",
+        "caption": "Source exhibit (joined overlapping source pages)",
+        "page": 147,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-132"
+      }
+    ],
+    "NBME32-REPLICA-135": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p151-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 151,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-135"
+      }
+    ],
+    "NBME32-REPLICA-143": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p159-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 159,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-143"
+      },
+      {
+        "src": "/usmle/figures/nbmsom/f32-p159-3.jpg",
+        "phase": "question",
+        "caption": "Source exhibit (joined overlapping source pages)",
+        "page": 159,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-143"
+      }
+    ],
+    "NBME32-REPLICA-158": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p175-3.jpg",
+        "phase": "question",
+        "caption": "Source exhibit (joined overlapping source pages)",
+        "page": 175,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-158"
+      }
+    ],
+    "NBME32-REPLICA-163": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p182-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 182,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-163"
+      }
+    ],
+    "NBME32-REPLICA-169": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p189-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 189,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-169"
+      }
+    ],
+    "NBME32-REPLICA-175": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p197-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 197,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-175"
+      }
+    ],
+    "NBME32-REPLICA-182": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p205-3.jpg",
+        "phase": "question",
+        "caption": "Source exhibit (joined overlapping source pages)",
+        "page": 205,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-182"
+      }
+    ],
+    "NBME32-REPLICA-194": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p219-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 219,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-194"
+      }
     ]
   }
 }

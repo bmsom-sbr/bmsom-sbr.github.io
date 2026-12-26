@@ -54,10 +54,10 @@
    "topic": "Cardiovascular",
    "stem": "A man with stable angina takes sildenafil for erectile dysfunction. Which drug must he avoid because the combination can cause severe hypotension?",
    "choices": {
-    "A": "Metoprolol",
-    "B": "Aspirin",
+    "A": "Metoprolol succinate",
+    "B": "Acetylsalicylic acid",
     "C": "Isosorbide mononitrate",
-    "D": "Atorvastatin"
+    "D": "Atorvastatin calcium"
    },
    "key": "C",
    "rationale": "Nitrates increase cGMP production and sildenafil blocks its breakdown by **<u>PDE-5</u>**. Together, smooth muscle cGMP climbs and **<u>vasodilation</u>** becomes excessive.",
@@ -144,7 +144,7 @@
    "choices": {
     "A": "It has no ribosomes",
     "B": "It is killed by oxygen",
-    "C": "It is an obligate intracellular organism",
+    "C": "Obligate intracellular growth",
     "D": "It needs both X and V factors"
    },
    "key": "C",
@@ -209,7 +209,7 @@
    "stem": "A 9-month-old boy has had repeated ear and lung infections with encapsulated bacteria. His tonsils are very small, and B cells are absent on flow cytometry. Which protein is defective?",
    "choices": {
     "A": "CD40 ligand",
-    "B": "Bruton tyrosine kinase",
+    "B": "BTK protein",
     "C": "NADPH oxidase",
     "D": "LFA-1 integrin"
    },
@@ -274,7 +274,7 @@
    "topic": "Endocrine",
    "stem": "A woman has weight loss, tremor and a diffusely enlarged thyroid. Radioiodine uptake is low, and the gland is very tender after a recent viral illness. Which diagnosis fits best?",
    "choices": {
-    "A": "Subacute granulomatous thyroiditis",
+    "A": "De Quervain thyroiditis",
     "B": "Graves disease",
     "C": "Toxic multinodular goiter",
     "D": "Hashimoto thyroiditis"
@@ -297,7 +297,7 @@
    "stem": "After a midshaft fracture of the humerus, a man cannot extend his wrist. Where is sensory loss most likely?",
    "choices": {
     "A": "Tip of the little finger",
-    "B": "Dorsal web space between thumb and index finger",
+    "B": "Dorsal first web space",
     "C": "Palmar tip of the index finger",
     "D": "Lateral upper arm over the deltoid"
    },
@@ -428,10 +428,10 @@
    "topic": "Endocrine",
    "stem": "A 24-year-old has irregular periods, acne and excess facial hair. Ultrasound shows many small peripheral ovarian follicles. Which long-term risk comes from her unopposed estrogen?",
    "choices": {
-    "A": "Osteoporosis",
-    "B": "Cervical carcinoma",
-    "C": "Ovarian torsion",
-    "D": "Endometrial hyperplasia and carcinoma"
+    "A": "Increased bone fragility",
+    "B": "Cervical squamous cell carcinoma",
+    "C": "Torsion of the ovarian pedicle",
+    "D": "Endometrial hyperplasia/cancer"
    },
    "key": "D",
    "rationale": "In polycystic ovary syndrome, **<u>anovulation</u>** means no corpus luteum and little progesterone, so the endometrium keeps proliferating.",
@@ -607,7 +607,7 @@
     "A": "Cholinergic excitatory neurons",
     "B": "Submucosal sensory neurons",
     "C": "Vagal motor neurons to skeletal muscle",
-    "D": "Inhibitory neurons that release nitric oxide and VIP"
+    "D": "NO/VIP inhibitory neurons"
    },
    "key": "D",
    "rationale": "Achalasia results from loss of **<u>inhibitory myenteric neurons</u>**, so the sphincter stays contracted.",
@@ -783,7 +783,7 @@
     "A": "Walking barefoot on soil",
     "B": "Eating undercooked pork",
     "C": "A mosquito bite",
-    "D": "Swallowing eggs from hands or bedding"
+    "D": "Ingestion of parasite eggs"
    },
    "key": "D",
    "rationale": "**<u>Enterobius vermicularis</u>** lays eggs around the anus at night. Scratching and shared bedding spread it.",
@@ -912,10 +912,10 @@
    "topic": "Acute injury",
    "stem": "A man is hypotensive for hours after major bleeding. Creatinine rises, and urine shows muddy brown casts. FENa is 4%. Which part of the nephron is most at risk?",
    "choices": {
-    "A": "Glomerular endothelium",
-    "B": "Straight proximal tubule and thick ascending limb",
-    "C": "Bowman capsule",
-    "D": "Papillary collecting duct"
+    "A": "Glomerular capillary endothelium",
+    "B": "S3 segment and thick ascending limb",
+    "C": "Parietal epithelium of Bowman capsule",
+    "D": "Papillary medullary collecting duct"
    },
    "key": "B",
    "rationale": "This is **<u>ischemic acute tubular necrosis</u>**. These segments work hard in the poorly oxygenated outer medulla.",
@@ -1288,7 +1288,7 @@
    "choices": {
     "A": "C1 esterase inhibitor",
     "B": "C3",
-    "C": "A terminal component (C5 to C9)",
+    "C": "C5–C9 complement",
     "D": "IgA"
    },
    "key": "C",

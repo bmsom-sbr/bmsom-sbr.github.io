@@ -43,7 +43,7 @@
     '#usHub .usPill{background:var(--lbg);border:1px solid var(--lbd);color:var(--lfg);border-radius:4px;padding:7px 13px;font-weight:700;font-size:13.5px}',
     '#usHub .usPill small{font-weight:500;opacity:.8;margin-left:6px;color:var(--mute)}',
     '#usHub .usWorkspaceNav{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 10px}#usHub .usWorkspaceNav a.usBtn{box-sizing:border-box;display:inline-flex;align-items:center;text-decoration:none}',
-    '#usHub #usBankSwitch{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}#usHub #usBankSwitch button[aria-pressed=true]{border-color:var(--acc,#8ab4ff);font-weight:700}#usHub #usUworldPanel[hidden],#usHub #usMockPanel[hidden]{display:none!important}',
+    '#usHub #usBankSwitch{display:none!important}#usHub #usBankSwitch button[aria-pressed=true]{border-color:var(--acc,#8ab4ff);font-weight:700}#usHub #usUworldPanel[hidden],#usHub #usMockPanel[hidden]{display:none!important}',
     '#usHub #usStudy,#usHub #usResourcePanel{scroll-margin-top:14px;margin-top:14px}#usHub #usResourceSummary{cursor:pointer;padding:10px 0;font-weight:700}',
     '#usHub #usResources a{color:var(--ink);text-decoration:underline;text-underline-offset:2px}#usHub #usResourceSummary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}',
     '#usHub .usStudyCard{border:1px solid var(--line);border-radius:6px;padding:12px;margin:8px 0;overflow-wrap:anywhere}',
@@ -1783,6 +1783,7 @@
       var button=$('#usSelect'+name);
       if(button)button.setAttribute('aria-pressed',String(bank===name));
     });
+    var setSel=$('#usSetSel',mounted.sec);if(setSel&&setSel.value!==bank)setSel.value=bank;
     var title=$('.usTitle',mounted.sec), band=$('.usBand',mounted.sec);
     if(title)title.textContent=nb?nb.name+' · Samplex':'USMLE Question Bank';
     if(band)band.textContent=nb?nb.name:'USMLE';
@@ -1802,7 +1803,7 @@
     sec.innerHTML =
       '<nav id="usBankSwitch" aria-label="USMLE banks"><button type="button" class="usBtn" id="usSelectUworld" aria-controls="usUworldPanel" aria-pressed="true">USMLE Question Bank</button><button type="button" class="usBtn" id="usSelectMock" aria-controls="usUworldPanel" aria-pressed="false">NBMSOM</button><button type="button" class="usBtn" id="usSelectRecall" aria-controls="usUworldPanel" aria-pressed="false">Mock Recalls</button></nav>' +
       '<section id="usMockPanel" hidden aria-hidden="true"></section>' +
-      '<div id="usUworldPanel"><div class="usHead"><div class="usHL"><div class="usTitle" role="heading" aria-level="2">USMLE Question Bank</div><p id="usSub">Loading…</p>' + subjectSwitcher() + '</div><div class="usBand">' + esc(SUBJ) + '</div></div>' +
+      '<div id="usUworldPanel"><div class="usHead"><div class="usHL"><div class="usTitle" role="heading" aria-level="2">USMLE Question Bank</div><p id="usSub">Loading…</p>' + subjectSwitcher() + '<label class="usSwap usSetSwap"><span>Set</span><select id="usSetSel" aria-label="Question set"><option value="Uworld">USMLE Question Bank</option><option value="Mock">NBMSOM</option><option value="Recall">Mock Recalls</option></select></label></div><div class="usBand">' + esc(SUBJ) + '</div></div>' +
       "<nav class=\"usBtns usWorkspaceNav\" aria-label=\"USMLE study workspace\"><a class=\"usBtn\" href=\"#usCard\">Question bank</a><button type=\"button\" class=\"usBtn\" id=\"usShowAll\" hidden>Show all questions</button><a class=\"usBtn\" href=\"#usStudy\">Study next</a><button type=\"button\" class=\"usBtn\" id=\"usOpenResources\" aria-controls=\"usResourcePanel\">Resources</button></nav>" +
       '<div class="usBar"><div class="usPill" id="usScore">0 / 0 correct</div><div class="usBtns">' +
       '<button class="usBtn" id="usNewRound" title="Clear the answers in this view and start a fresh shuffled round">🆕 New round</button>' +
@@ -2113,6 +2114,7 @@
     if (!mounted || !e.target) return;
     if (e.target.id === 'usEx') { S.f.as = e.target.value ? [e.target.value] : []; all(); }
     if (e.target.id === 'usSubj') { switchSubject(e.target.value); }
+    if (e.target.id === 'usSetSel') { selectUsBank(e.target.value); }
     if (e.target.id === 'usSf') { S.f.sf = e.target.value ? [e.target.value] : []; all(); }
   });
   document.addEventListener('pointerdown', function (e) {

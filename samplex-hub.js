@@ -3208,7 +3208,10 @@
     return !(window.matchMedia && window.matchMedia('(max-width: 640px)').matches);
   }
   function applyFilterToggle() {
-    var box = $('#sxFilters'), btn = $('#sxFiltToggle'), n = $('#sxFiltN');
+    var box = $('#sxFilters');
+    if (box) box.hidden = !box.innerHTML.trim();
+    return;
+    var btn = $('#sxFiltToggle'), n = $('#sxFiltN');
     if (!box || !btn) return;
     var on = 0;
     Object.keys(S.f).forEach(function (k) { if (S.tab === 'sbr' && (k === 'tp' || k === 'sh')) return; if (S.f[k] && S.f[k].length) on += S.f[k].length; });
@@ -4978,8 +4981,7 @@ function comparisonBoxes(parts, neutralFace) {
       '<div class="sxBar"><div class="sxPill" id="sxScore">0 / 0 correct</div><div class="sxBtns">' +
       '<button class="sxBtn" id="sxToLessons">Lessons ↓</button><button class="sxBtn" id="sxFlagsBtn" hidden>⚑ COTE</button></div></div>' +
       '<div class="sxFlagsPanel" id="sxFlagsPanel" hidden></div>' +
-      '<div class="sxFiltBar"><button class="sxBtn sxFiltT" id="sxFiltToggle" aria-controls="sxFilters" aria-expanded="true">Filters<b id="sxFiltN"></b></button></div>' +
-      '<div class="sxFilters" id="sxFilters"><div class="sxLoad" id="sxLoad" style="margin:0">Loading questions…</div></div>' +
+            '<div class="sxFilters" id="sxFilters"><div class="sxLoad" id="sxLoad" style="margin:0">Loading questions…</div></div>' +
       '<section class="sxCard" id="sxCard" aria-live="polite"></section>' +
       '<section class="sxGridBox"><div class="sxGh"><span>Jump to a question</span><button type="button" class="sxSaveNote" id="sxSaveNote" title="Tap to retry outstanding sync requests" aria-live="polite" hidden></button><span id="sxGstat"></span></div><div class="sxGrid" id="sxGrid"></div><div class="sxGpage" id="sxGpage"></div></section>' +
       '<section class="sxLegend"><div class="sxKeys"><b style="color:var(--ink)">Shortcuts:</b> <kbd>A</kbd>–<kbd>E</kbd> answer · <kbd>←</kbd> <kbd>→</kbd> previous / next · <kbd>H</kbd> hint · <kbd>S</kbd> star · True/False: <kbd>A</kbd> = True, <kbd>B</kbd> = False</div>' +

@@ -1213,7 +1213,8 @@
       if (mounted && mounted.subj === subj && SUBJ === subj && S.tab === 'sbr') all();
       var mySB = SB;
       genLoad(subj, function (g) {
-        if (!g || !g.lessons) return;
+        mySB.genDone = true;
+        if (!g || !g.lessons) { if (mounted && mounted.subj === subj && SUBJ === subj && S.tab === 'sbr') all(); return; }
         var byName = {}; clusters.forEach(function (c) { byName[c.lesson + '\u0001' + c.label] = c; });
         var gen = [], n = 0;
         Object.keys(g.lessons).forEach(function (lesson) {
@@ -4611,7 +4612,8 @@ function comparisonBoxes(parts, neutralFace) {
     }
     /* While the bank is still arriving, wait for the question you were on instead of showing (and saving) another one. */
     var want0 = !(asking && askForced) && ((liveResume && liveResume.id) || S.pos[posKey()]);
-    if (loading && want0 && !view.some(function (x) { return x.id === want0; })) { el.innerHTML = '<div class="sxEmpty">Opening the question you were on…</div>'; return; }
+    var genWait = S.tab === 'sbr' && S.gen !== false && !(SB && SB.subj === SUBJ && SB.genDone);
+    if ((loading || genWait) && want0 && !view.some(function (x) { return x.id === want0; })) { el.innerHTML = '<div class="sxEmpty">Opening the question you were on…</div>'; return; }
     if (asking && !askForced) {
       var at0 = nextOpen(); if (at0 >= 0) { idx = at0; asking = false; shownAt = Date.now(); }
     }

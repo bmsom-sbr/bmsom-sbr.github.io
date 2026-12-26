@@ -375,6 +375,51 @@
         "page": 38,
         "sourceItem": "2014 Q402"
       }
+    ],
+    "MOCK-RECON-A2014-Q427": [
+      {
+        "src": "/usmle/figures/mock-recalls/p039-1.jpg",
+        "phase": "question",
+        "caption": "Histology exhibit",
+        "page": 39,
+        "sourceItem": "2014 Q427"
+      }
+    ],
+    "MOCK-RECON-A2014-Q469": [
+      {
+        "src": "/usmle/figures/mock-recalls/p040-1.jpg",
+        "phase": "question",
+        "caption": "Rhythm strip",
+        "page": 40,
+        "sourceItem": "2014 Q469"
+      }
+    ],
+    "MOCK-RECON-A2014-Q494": [
+      {
+        "src": "/usmle/figures/mock-recalls/p041-1.jpg",
+        "phase": "question",
+        "caption": "Skull radiograph",
+        "page": 41,
+        "sourceItem": "2014 Q494"
+      }
+    ],
+    "MOCK-RECON-A2014-Q497": [
+      {
+        "src": "/usmle/figures/mock-recalls/p042-1.jpg",
+        "phase": "question",
+        "caption": "Peripheral blood smear",
+        "page": 42,
+        "sourceItem": "2014 Q497"
+      }
+    ],
+    "MOCK-RECON-A2014-Q508": [
+      {
+        "src": "/usmle/figures/mock-recalls/p042-2.jpg",
+        "phase": "question",
+        "caption": "Skin histology exhibit",
+        "page": 42,
+        "sourceItem": "2014 Q508"
+      }
     ]
   }
 }

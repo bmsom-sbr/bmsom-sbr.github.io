@@ -2703,6 +2703,7 @@
      another device can continue the same round. Answers are mirrored there too.
      Question ids are stored as short hashes to keep the file small. */
   var asking = true;                  /* the start screen is showing */
+  var askForced = false;              /* the start screen was opened on purpose */
   var RS = {}, hashOf = Object.create(null);
   function qh(id) {
     if (hashOf[id]) return hashOf[id];
@@ -2938,6 +2939,7 @@
     el.innerHTML = h;
   }
   function askPick(go) {
+    askForced = false;
     if (go === 'new' || go === 'order') { asking = false; newRound(go === 'new'); return; }
     if (MODE_NAME[go]) { startMode(go); return; }
     if (go === 'all') { asking = false; exitMode(); return; }
@@ -2947,7 +2949,7 @@
     asking = false; shownAt = Date.now(); soft();
     $('#sxCard').scrollIntoView({ block: 'start' });
   }
-  function askAgain() { asking = true; if (S.tab === 'stats' || S.tab === 'trend') S.tab = 'year'; all(); $('#sxCard').scrollIntoView({ block: 'nearest' }); }
+  function askAgain() { asking = true; askForced = true; if (S.tab === 'stats' || S.tab === 'trend') S.tab = 'year'; all(); $('#sxCard').scrollIntoView({ block: 'nearest' }); }
 
   function pass(q, skip) {
     var f = S.f;
@@ -4596,6 +4598,7 @@ function comparisonBoxes(parts, neutralFace) {
         : 'No question in this view was asked in two different batches. Tap “All” in a row to widen the filters.') + '</div>';
       return;
     }
+    if (asking && !askForced) { var at0 = nextOpen(); if (at0 >= 0) { idx = at0; asking = false; shownAt = Date.now(); } }
     if (asking) { renderAsk(el); return; }
     var q = view[idx], r = q.raw, x = S.ans[q.id], h = S.hint[q.id] || 0;
     S.pos[posKey()] = q.id;

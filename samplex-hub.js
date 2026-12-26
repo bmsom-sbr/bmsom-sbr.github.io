@@ -4978,7 +4978,6 @@ function comparisonBoxes(parts, neutralFace) {
       '<div class="sxBar"><div class="sxPill" id="sxScore">0 / 0 correct</div><div class="sxBtns">' +
       '<button class="sxBtn" id="sxToLessons">Lessons ↓</button><button class="sxBtn" id="sxFlagsBtn" hidden>⚑ COTE</button></div></div>' +
       '<div class="sxFlagsPanel" id="sxFlagsPanel" hidden></div>' +
-      '<div class="sxTabs sxTypeRow"><label class="sxLab" for="sxType">Type</label><select id="sxType" class="sxTypeSel"><option value="sbr">🧠 SBR</option><option value="year">📅 By batch</option><option value="type">🧩 By question type</option><option value="exam">📝 By assessment</option><option value="case">🩺 Case analysis</option><option value="rep">🔁 Repeats</option></select></div>' +
       '<div class="sxFiltBar"><button class="sxBtn sxFiltT" id="sxFiltToggle" aria-controls="sxFilters" aria-expanded="true">Filters<b id="sxFiltN"></b></button></div>' +
       '<div class="sxFilters" id="sxFilters"><div class="sxLoad" id="sxLoad" style="margin:0">Loading questions…</div></div>' +
       '<section class="sxCard" id="sxCard" aria-live="polite"></section>' +
@@ -5241,7 +5240,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (t.dataset.crnew || t.dataset.crmis) { crStart(t.dataset.crnew || t.dataset.crmis, !!t.dataset.crmis); return; }
     if (t.dataset.clgo) { idx = S.tab === 'sbr' ? sbNextIn(+t.dataset.clgo) : +t.dataset.clgo; asking = false; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); return; }
     if (t.classList.contains('sxTab')) { sbrOpen = false; S.tab = t.dataset.tab; touch(); all(); return; }
-    if (t.id === 'sxTrendBtn') { if (S.tab === 'trend') { S.tab = S.prevTab || 'sbr'; } else { S.prevTab = S.tab; S.tab = 'trend'; } sbrOpen = false; touch(); all(); return; }
+    if (t.id === 'sxTrendBtn') { if (S.tab === 'trend') { S.tab = 'sbr'; } else { S.prevTab = S.tab; S.tab = 'trend'; } sbrOpen = false; touch(); all(); return; }
     if (t.dataset.trend) { trendPick = t.dataset.trend; renderCard(); return; }
     if (t.dataset.more) { chipOpen[t.dataset.more] = !chipOpen[t.dataset.more]; renderFilters(); return; }
     if (t.dataset.gp) { gridPage = Math.max(0, (gridPage < 0 ? Math.floor(idx / GRID_PAGE) : gridPage) + (+t.dataset.gp)); renderGrid(); return; }

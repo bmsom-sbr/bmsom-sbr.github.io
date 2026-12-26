@@ -3454,7 +3454,7 @@
     var c = 0, a = 0;
     view.forEach(function (q) { var x = visibleRecorded(q); if (x) { a++; if (x.ok) c++; } });
     var historyStatus=histStatus[syncKey(SUBJ)];
-    $('#sxScore').innerHTML = !a&&owner()&&historyStatus!=='ready' ? '<small>'+(historyStatus==='error'?'Saved responses not fully synced · Retry':'Checking saved responses…')+'</small>' : '<small>' + c.toLocaleString() + '/' + a.toLocaleString() + ' correct · ' + a.toLocaleString() + ' of ' + view.length.toLocaleString() + ' answered</small>';
+    $('#sxScore').innerHTML = !view.length ? '' : !a&&owner()&&historyStatus!=='ready' ? '<small>'+(historyStatus==='error'?'Saved responses not fully synced · Retry':'Checking saved responses…')+'</small>' : '<small>' + c.toLocaleString() + '/' + a.toLocaleString() + ' correct · ' + a.toLocaleString() + ' of ' + view.length.toLocaleString() + ' answered</small>';
     var gs = $('#sxGstat'); if (gs) gs.textContent = a + ' answered · ' + (a ? Math.round(100 * c / a) : 0) + '%';
     var shb = $('#sxShuffle'); if (shb) shb.classList.toggle('s-on', !!S.shuffle);
     var fb = $('#sxFlagsBtn'); if (fb) { var fc = flagCount(); fb.hidden = !fc; fb.textContent = '⚑ COTE (' + fc + ')'; }

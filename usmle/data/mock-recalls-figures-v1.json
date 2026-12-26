@@ -1,0 +1,380 @@
+{
+  "version": 1,
+  "source": "Supplied 2014 archival collection; cropped exhibits retain visible source marks. Supplemental figures are not authenticated official examination exhibits.",
+  "items": {
+    "MOCK-RECON-A2014-Q035": [
+      {
+        "src": "/usmle/figures/mock-recalls/p003-1.jpg",
+        "phase": "rationale",
+        "caption": "Archive chest radiograph: pleural air illustrates the clinical context; the nerve supply is an anatomy concept.",
+        "page": 3,
+        "sourceItem": "2014 Q35"
+      }
+    ],
+    "MOCK-RECON-A2014-Q043": [
+      {
+        "src": "/usmle/figures/mock-recalls/p004-1.jpg",
+        "phase": "question",
+        "caption": "Specimen 1.",
+        "page": 4,
+        "sourceItem": "2014 Q43"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p004-2.jpg",
+        "phase": "question",
+        "caption": "Specimen 2.",
+        "page": 4,
+        "sourceItem": "2014 Q43"
+      }
+    ],
+    "MOCK-RECON-V1-Q422": [
+      {
+        "src": "/usmle/figures/mock-recalls/p005-1.jpg",
+        "phase": "rationale",
+        "caption": "Archive fungal microscopy; broad-based budding supports the morphology discussed.",
+        "page": 5,
+        "sourceItem": "2014 Q45"
+      }
+    ],
+    "MOCK-RECON-A2014-Q061": [
+      {
+        "src": "/usmle/figures/mock-recalls/p006-1.jpg",
+        "phase": "question",
+        "caption": "Arterial wall section.",
+        "page": 6,
+        "sourceItem": "2014 Q61"
+      }
+    ],
+    "MOCK-RECON-V1-Q213": [
+      {
+        "src": "/usmle/figures/mock-recalls/p007-1.jpg",
+        "phase": "rationale",
+        "caption": "Atypical lymphocyte in the archival smear. This finding alone is nonspecific; the independent case distinguishes CMV from EBV.",
+        "page": 7,
+        "sourceItem": "2014 Q70"
+      }
+    ],
+    "MOCK-RECON-A2014-Q079": [
+      {
+        "src": "/usmle/figures/mock-recalls/p007-2.jpg",
+        "phase": "rationale",
+        "caption": "Archive gross cestode specimen. Morphology alone does not establish species or exposure.",
+        "page": 7,
+        "sourceItem": "2014 Q79"
+      }
+    ],
+    "MOCK-RECON-A2014-Q080": [
+      {
+        "src": "/usmle/figures/mock-recalls/p008-1.jpg",
+        "phase": "rationale",
+        "caption": "Archive clinical photograph illustrating severe epidermal injury.",
+        "page": 8,
+        "sourceItem": "2014 Q80"
+      }
+    ],
+    "MOCK-RECON-V1-Q218": [
+      {
+        "src": "/usmle/figures/mock-recalls/p009-1.jpg",
+        "phase": "rationale",
+        "caption": "Dermatome map for comparison. Dermatomes and peripheral cutaneous nerve territories are not identical.",
+        "page": 9,
+        "sourceItem": "2014 Q100"
+      }
+    ],
+    "MOCK-RECON-A2014-Q103": [
+      {
+        "src": "/usmle/figures/mock-recalls/p010-1.jpg",
+        "phase": "question",
+        "caption": "Cardiac function and venous return model.",
+        "page": 10,
+        "sourceItem": "2014 Q103"
+      }
+    ],
+    "MOCK-RECON-V1-Q334": [
+      {
+        "src": "/usmle/figures/mock-recalls/p010-2.jpg",
+        "phase": "rationale",
+        "caption": "Archive distributions illustrate how moving a diagnostic cutoff changes sensitivity and specificity.",
+        "page": 10,
+        "sourceItem": "2014 Q105"
+      }
+    ],
+    "MOCK-RECON-A2014-Q107": [
+      {
+        "src": "/usmle/figures/mock-recalls/p011-1.jpg",
+        "phase": "question",
+        "caption": "Calcium and PTH reference-region plot.",
+        "page": 11,
+        "sourceItem": "2014 Q107"
+      }
+    ],
+    "MOCK-RECON-A2014-Q108": [
+      {
+        "src": "/usmle/figures/mock-recalls/p011-2.jpg",
+        "phase": "rationale",
+        "caption": "Separate archive example: risk difference = 30/1,000 − 3/1,000 = 0.027 (2.7 percentage points). It uses different values from the practice question.",
+        "page": 11,
+        "sourceItem": "2014 Q108"
+      }
+    ],
+    "MOCK-RECON-A2014-Q112": [
+      {
+        "src": "/usmle/figures/mock-recalls/p012-1.jpg",
+        "phase": "rationale",
+        "caption": "Renal histology illustrates interstitial inflammatory changes; the image alone does not establish immune mechanism.",
+        "page": 12,
+        "sourceItem": "2014 Q112"
+      }
+    ],
+    "MOCK-RECON-A2014-Q113": [
+      {
+        "src": "/usmle/figures/mock-recalls/p012-2.jpg",
+        "phase": "rationale",
+        "caption": "Labeled sinus anatomy provides orientation after the anatomy question.",
+        "page": 12,
+        "sourceItem": "2014 Q113"
+      }
+    ],
+    "MOCK-RECON-V1-Q530": [
+      {
+        "src": "/usmle/figures/mock-recalls/p013-2.jpg",
+        "phase": "rationale",
+        "caption": "Bronchiectasis is a potential downstream manifestation of impaired mucociliary clearance; this is not a direct microtubule image.",
+        "page": 13,
+        "sourceItem": "2014 Q127"
+      }
+    ],
+    "MOCK-RECON-V1-Q392": [
+      {
+        "src": "/usmle/figures/mock-recalls/p014-1.jpg",
+        "phase": "rationale",
+        "caption": "Archive hemodynamic traces show the adrenergic response and a subsequent blocking-drug comparison.",
+        "page": 14,
+        "sourceItem": "2014 Q128"
+      }
+    ],
+    "MOCK-RECON-A2014-Q129": [
+      {
+        "src": "/usmle/figures/mock-recalls/p014-2.jpg",
+        "phase": "question",
+        "caption": "Gross renal specimen.",
+        "page": 14,
+        "sourceItem": "2014 Q129"
+      }
+    ],
+    "MOCK-RECON-V1-Q400": [
+      {
+        "src": "/usmle/figures/mock-recalls/p015-1.jpg",
+        "phase": "rationale",
+        "caption": "Separate cohort follow-up schematic: differing follow-up times and exits matter when calculating incidence. The practice case uses complete follow-up.",
+        "page": 15,
+        "sourceItem": "2014 Q134"
+      }
+    ],
+    "MOCK-RECON-A2014-Q184": [
+      {
+        "src": "/usmle/figures/mock-recalls/p018-1.jpg",
+        "phase": "question",
+        "caption": "Fungal tissue microscopy.",
+        "page": 18,
+        "sourceItem": "2014 Q184"
+      }
+    ],
+    "MOCK-RECON-A2014-Q212": [
+      {
+        "src": "/usmle/figures/mock-recalls/p020-1.jpg",
+        "phase": "rationale",
+        "caption": "Labeled ventricular pressure–volume loop; mitral closure initiates isovolumetric contraction.",
+        "page": 20,
+        "sourceItem": "2014 Q212"
+      }
+    ],
+    "MOCK-RECON-V1-Q256": [
+      {
+        "src": "/usmle/figures/mock-recalls/p021-1.jpg",
+        "phase": "rationale",
+        "caption": "Labeled coronal brain anatomy shows the hippocampal region.",
+        "page": 21,
+        "sourceItem": "2014 Q240"
+      }
+    ],
+    "MOCK-RECON-A2014-Q241": [
+      {
+        "src": "/usmle/figures/mock-recalls/p022-1.jpg",
+        "phase": "question",
+        "caption": "Renal immunofluorescence image.",
+        "page": 22,
+        "sourceItem": "2014 Q241"
+      }
+    ],
+    "MOCK-RECON-A2014-Q254": [
+      {
+        "src": "/usmle/figures/mock-recalls/p023-1.jpg",
+        "phase": "rationale",
+        "caption": "Cross-sectional imaging provides cavernous sinus region context. The nerve course is established by anatomy, not the arrows alone.",
+        "page": 23,
+        "sourceItem": "2014 Q254"
+      }
+    ],
+    "MOCK-RECON-A2014-Q237": [
+      {
+        "src": "/usmle/figures/mock-recalls/p023-2.jpg",
+        "phase": "rationale",
+        "caption": "Highlighted dominant frontal language region.",
+        "page": 23,
+        "sourceItem": "2014 Q255"
+      }
+    ],
+    "MOCK-RECON-A2014-Q256": [
+      {
+        "src": "/usmle/figures/mock-recalls/p023-3.jpg",
+        "phase": "rationale",
+        "caption": "Labeled functional cortical map.",
+        "page": 23,
+        "sourceItem": "2014 Q256"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p023-4.jpg",
+        "phase": "rationale",
+        "caption": "Archive cortical localization diagram; answer marking is visible only after submission.",
+        "page": 23,
+        "sourceItem": "2014 Q256"
+      }
+    ],
+    "MOCK-RECON-A2014-Q259": [
+      {
+        "src": "/usmle/figures/mock-recalls/p024-1.jpg",
+        "phase": "question",
+        "caption": "Paired histology and endoscopic image.",
+        "page": 24,
+        "sourceItem": "2014 Q259"
+      }
+    ],
+    "MOCK-RECON-A2014-Q260": [
+      {
+        "src": "/usmle/figures/mock-recalls/p024-2.jpg",
+        "phase": "rationale",
+        "caption": "Clinical photograph illustrates the lesion location; histology establishes the diagnosis.",
+        "page": 24,
+        "sourceItem": "2014 Q260"
+      }
+    ],
+    "MOCK-RECON-A2014-Q283": [
+      {
+        "src": "/usmle/figures/mock-recalls/p026-1.jpg",
+        "phase": "rationale",
+        "caption": "Labeled comparison between Crohn disease and ulcerative colitis, shown after submission.",
+        "page": 26,
+        "sourceItem": "2014 Q283"
+      }
+    ],
+    "MOCK-RECON-A2014-Q293": [
+      {
+        "src": "/usmle/figures/mock-recalls/p027-1.jpg",
+        "phase": "question",
+        "caption": "Gram-stained bacterial culture.",
+        "page": 27,
+        "sourceItem": "2014 Q293"
+      }
+    ],
+    "MOCK-RECON-A2014-Q296": [
+      {
+        "src": "/usmle/figures/mock-recalls/p028-1.jpg",
+        "phase": "question",
+        "caption": "Blood smear from the supplied archive.",
+        "page": 28,
+        "sourceItem": "2014 Q296"
+      }
+    ],
+    "MOCK-RECON-A2014-Q304": [
+      {
+        "src": "/usmle/figures/mock-recalls/p029-1.jpg",
+        "phase": "rationale",
+        "caption": "Archive concentration–response sketch, including answer markings; the independent question tests the standard qualitative competitive antagonism principle.",
+        "page": 29,
+        "sourceItem": "2014 Q304"
+      }
+    ],
+    "MOCK-RECON-V1-Q026": [
+      {
+        "src": "/usmle/figures/mock-recalls/p030-1.jpg",
+        "phase": "rationale",
+        "caption": "Archive intestinal tissue microscopy shows organisms at the epithelial surface; the practice diagnosis also relies on stool testing.",
+        "page": 30,
+        "sourceItem": "2014 Q313"
+      }
+    ],
+    "MOCK-RECON-V1-Q168": [
+      {
+        "src": "/usmle/figures/mock-recalls/p031-1.jpg",
+        "phase": "rationale",
+        "caption": "The archive histology illustrates lamellated psammoma bodies.",
+        "page": 31,
+        "sourceItem": "2014 Q323"
+      }
+    ],
+    "MOCK-RECON-V1-Q555": [
+      {
+        "src": "/usmle/figures/mock-recalls/p032-1.jpg",
+        "phase": "rationale",
+        "caption": "Labeled flow-volume loop shows residual volume after maximal expiration.",
+        "page": 32,
+        "sourceItem": "2014 Q329"
+      }
+    ],
+    "MOCK-RECON-A2014-Q348": [
+      {
+        "src": "/usmle/figures/mock-recalls/p033-1.jpg",
+        "phase": "question",
+        "caption": "Adrenal-region cross-sectional image.",
+        "page": 33,
+        "sourceItem": "2014 Q348"
+      }
+    ],
+    "MOCK-RECON-A2014-Q290": [
+      {
+        "src": "/usmle/figures/mock-recalls/p034-1.jpg",
+        "phase": "rationale",
+        "caption": "Gross renal tumor specimen from the archive; complementary to the independent metastatic clear-cell morphology question.",
+        "page": 34,
+        "sourceItem": "2014 Q349"
+      }
+    ],
+    "MOCK-RECON-A2014-Q357": [
+      {
+        "src": "/usmle/figures/mock-recalls/p035-1.jpg",
+        "phase": "question",
+        "caption": "Peripheral blood smear.",
+        "page": 35,
+        "sourceItem": "2014 Q357"
+      }
+    ],
+    "MOCK-RECON-A2014-Q363": [
+      {
+        "src": "/usmle/figures/mock-recalls/p036-1.jpg",
+        "phase": "question",
+        "caption": "Marrow specimen. Interpret with the separately specified immunophenotype.",
+        "page": 36,
+        "sourceItem": "2014 Q363"
+      }
+    ],
+    "MOCK-RECON-A2014-Q375": [
+      {
+        "src": "/usmle/figures/mock-recalls/p037-1.jpg",
+        "phase": "rationale",
+        "caption": "Labeled spinal anatomy: conus medullaris and descending cauda equina.",
+        "page": 37,
+        "sourceItem": "2014 Q375"
+      }
+    ],
+    "MOCK-RECON-V1-Q321": [
+      {
+        "src": "/usmle/figures/mock-recalls/p038-1.jpg",
+        "phase": "rationale",
+        "caption": "Labeled Weber and Rinne interpretation guide; shown after submission to avoid revealing the key.",
+        "page": 38,
+        "sourceItem": "2014 Q402"
+      }
+    ]
+  }
+}

@@ -93,6 +93,8 @@
     '#sxHub .sxBar .sxBtns{display:flex;flex-wrap:wrap;gap:8px}',
     '#sxHub .sxPill{background:var(--lbg);border:1px solid var(--lbd);color:var(--lfg);border-radius:4px;padding:7px 13px;font-weight:700;font-size:13.5px}',
     '#sxHub .sxPill small{font-weight:500;opacity:.8;margin-left:6px;color:var(--mute)}',
+    '#sxHub #sxScore small{font:inherit;color:inherit;opacity:1;margin:0}#sxHub #sxScore small::before{content:" · "}#sxHub #sxScore:empty{display:none}',
+    '#sxHub .sxBar:not(:has(#sxFlagsBtn:not([hidden]))){display:none}',
     '#sxHub .sxWorkedSteps{padding-inline-start:1.25rem}#sxHub .sxWorkedSteps>li{margin:.6rem 0}#sxHub .sxWorkedMath{max-width:100%;overflow-x:auto;padding:.4rem .3rem;margin:.25rem 0;background:var(--p);border:1px solid var(--line);border-radius:6px}#sxHub .sxWorkedMath math{min-width:max-content;margin:0;font-size:1.04em}#sxHub .sxWorkedMath:focus-visible{outline:2px solid var(--blue);outline-offset:2px}',
     '#sxHub .sxComparisonItems{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:8px}#sxHub .sxComparisonPart{min-width:0;overflow-wrap:anywhere;border:1px solid var(--line);border-radius:6px;padding:8px;margin-bottom:8px}#sxHub .sxComparisonPart h4{margin:0 0 6px}',
     '#sxHub .sxBtn{border:1px solid var(--line);background:var(--p);color:var(--ink);border-radius:4px;padding:8px 13px;font-weight:700;font-size:13px;min-height:38px}',
@@ -3452,7 +3454,7 @@
     var c = 0, a = 0;
     view.forEach(function (q) { var x = visibleRecorded(q); if (x) { a++; if (x.ok) c++; } });
     var historyStatus=histStatus[syncKey(SUBJ)];
-    $('#sxScore').innerHTML = !a&&owner()&&historyStatus!=='ready' ? '<small>'+(historyStatus==='error'?'Saved responses not fully synced · Retry':'Checking saved responses…')+'</small>' : c + ' / ' + a + ' correct<small>' + a + ' of ' + view.length + ' answered</small>';
+    $('#sxScore').innerHTML = !a&&owner()&&historyStatus!=='ready' ? '<small>'+(historyStatus==='error'?'Saved responses not fully synced · Retry':'Checking saved responses…')+'</small>' : '<small>' + c.toLocaleString() + '/' + a.toLocaleString() + ' correct · ' + a.toLocaleString() + ' of ' + view.length.toLocaleString() + ' answered</small>';
     var gs = $('#sxGstat'); if (gs) gs.textContent = a + ' answered · ' + (a ? Math.round(100 * c / a) : 0) + '%';
     var shb = $('#sxShuffle'); if (shb) shb.classList.toggle('s-on', !!S.shuffle);
     var fb = $('#sxFlagsBtn'); if (fb) { var fc = flagCount(); fb.hidden = !fc; fb.textContent = '⚑ COTE (' + fc + ')'; }
@@ -3460,7 +3462,7 @@
       var el = $('#' + b[0]); if (el) el.classList.toggle('s-on', S.mode === b[1]);
     });
     var du = $('#sxDues'); if (du) du.textContent = '📆 Dues (' + dueCount() + ')';
-    if (S.mode) $('#sxScore').innerHTML += '<small>' + MODE_NAME[S.mode] + ' · <button type="button" id="sxExitMode" style="background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit">show all</button></small>';
+    if (S.mode) $('#sxScore').innerHTML += '<small>' + MODE_NAME[S.mode] + ' (<button type="button" id="sxExitMode" style="background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit">show all</button>)</small>';
   }
   var MODE_NAME = { mistakes: 'Mistakes only', unfinished: 'Unfinished only', dues: 'Dues' };
   /* Spaced review: a question answered wrong is due again a day later; one
@@ -5002,9 +5004,8 @@ function comparisonBoxes(parts, neutralFace) {
     var sec = document.createElement('section');
     sec.id = 'sxHub';
     sec.innerHTML =
-      '<div class="sxHead"><div class="sxHL"><div class="sxTitle" role="heading" aria-level="2">' + esc(subjectName()) + '</div><p id="sxSub">Loading…</p><button class="sxBtn" id="sxSync" aria-live="polite">Waiting for response sync…</button>' + subjectSwitcher() + '</div><div class="sxHR"><div class="sxBand">' + esc(SUBJ) + '</div><div class="sxModeLab" id="sxModeLab">SBR</div></div></div>' +
-      '<div class="sxBar"><div class="sxPill" id="sxScore">0 / 0 correct</div><div class="sxBtns">' +
-      '<button class="sxBtn" id="sxToLessons">Lessons ↓</button><button class="sxBtn" id="sxFlagsBtn" hidden>⚑ COTE</button></div></div>' +
+      '<div class="sxHead"><div class="sxHL"><div class="sxTitle" role="heading" aria-level="2">' + esc(subjectName()) + '</div><p class="sxSubLine"><span id="sxSub">Loading…</span><span id="sxScore"></span></p><button class="sxBtn" id="sxSync" aria-live="polite">Waiting for response sync…</button>' + subjectSwitcher() + '</div><div class="sxHR"><div class="sxBand">' + esc(SUBJ) + '</div><div class="sxModeLab" id="sxModeLab">SBR</div></div></div>' +
+      '<div class="sxBar"><div class="sxBtns"><button class="sxBtn" id="sxFlagsBtn" hidden>⚑ COTE</button></div></div>' +
       '<div class="sxFlagsPanel" id="sxFlagsPanel" hidden></div>' +
             '<div class="sxFilters" id="sxFilters"><div class="sxLoad" id="sxLoad" style="margin:0">Loading questions…</div></div>' +
       '<section class="sxCard" id="sxCard" aria-live="polite"></section>' +

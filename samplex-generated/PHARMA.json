@@ -21347,11 +21347,11 @@
 "choices": {
 "A": "Hydrocortisone",
 "B": "Methylprednisolone",
-"C": "Dexamethasone.",
+"C": "Dexamethasone",
 "D": "Prednisone"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Dexamethasone.",
+"correctAnswerText": "Dexamethasone",
 "rationale": "**<u>Dexamethasone</u>** given with antibiotics lowers the risk of hearing loss in Hib meningitis.",
 "choiceRationales": {
 "A": "**<u>Hydrocortisone</u>** is used for adrenal replacement.",
@@ -21376,10 +21376,10 @@
 "A": "Fludrocortisone",
 "B": "Hydrocortisone",
 "C": "Prednisolone",
-"D": "Dexamethasone."
+"D": "Dexamethasone"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Dexamethasone.",
+"correctAnswerText": "Dexamethasone",
 "rationale": "**<u>Dexamethasone</u>** reduces vasogenic brain edema and has no mineralocorticoid effect.",
 "choiceRationales": {
 "A": "**<u>Fludrocortisone</u>** is a mineralocorticoid.",
@@ -21462,11 +21462,11 @@
 "choices": {
 "A": "Dexamethasone",
 "B": "Triamcinolone",
-"C": "Hydrocortisone.",
+"C": "Hydrocortisone",
 "D": "Methylprednisolone"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Hydrocortisone.",
+"correctAnswerText": "Hydrocortisone",
 "rationale": "**<u>Hydrocortisone</u>** replaces cortisol and has mineralocorticoid action, which Addison disease needs.",
 "choiceRationales": {
 "A": "**<u>Dexamethasone</u>** has no mineralocorticoid action.",
@@ -21488,13 +21488,13 @@
 "questionType": "MCQ",
 "stem": "Which corticosteroid is used for **<u>adrenal replacement</u>** in Addison disease?",
 "choices": {
-"A": "Hydrocortisone.",
+"A": "Hydrocortisone",
 "B": "Betamethasone",
 "C": "Dexamethasone",
 "D": "Budesonide"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Hydrocortisone.",
+"correctAnswerText": "Hydrocortisone",
 "rationale": "**<u>Hydrocortisone</u>** is the standard replacement glucocorticoid in Addison disease.",
 "choiceRationales": {
 "A": "**<u>Hydrocortisone</u>** is the standard replacement glucocorticoid in Addison disease.",
@@ -22732,11 +22732,11 @@
 "choices": {
 "A": "Methotrexate",
 "B": "Azathioprine",
-"C": "Hydroxychloroquine.",
+"C": "Hydroxychloroquine",
 "D": "Cyclosporine"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Hydroxychloroquine.",
+"correctAnswerText": "Hydroxychloroquine",
 "rationale": "**<u>Hydroxychloroquine</u>** and chloroquine can cause retinopathy at high cumulative doses, so eye checks are needed.",
 "choiceRationales": {
 "A": "**<u>Methotrexate</u>** is not linked to retinopathy.",
@@ -22760,11 +22760,11 @@
 "choices": {
 "A": "Rituximab",
 "B": "Tocilizumab",
-"C": "Abatacept.",
+"C": "Abatacept",
 "D": "Infliximab"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Abatacept.",
+"correctAnswerText": "Abatacept",
 "rationale": "**<u>Abatacept</u>** (CTLA4-Ig) binds CD80/86 and blocks the second signal needed to activate T cells.",
 "choiceRationales": {
 "A": "**<u>Rituximab</u>** depletes B cells via CD20.",
@@ -22788,11 +22788,11 @@
 "choices": {
 "A": "Methotrexate",
 "B": "Azathioprine",
-"C": "Cyclophosphamide.",
+"C": "Cyclophosphamide",
 "D": "Mycophenolate"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Cyclophosphamide.",
+"correctAnswerText": "Cyclophosphamide",
 "rationale": "**<u>Cyclophosphamide</u>** is an alkylating agent that cross-links DNA strands.",
 "choiceRationales": {
 "A": "**<u>Methotrexate</u>** inhibits dihydrofolate reductase.",
@@ -23874,12 +23874,12 @@
 "stem": "Which antigout drug **<u>inhibits microtubule assembly and neutrophil chemotaxis</u>** during an acute flare?",
 "choices": {
 "A": "Allopurinol",
-"B": "Colchicine.",
+"B": "Colchicine",
 "C": "Febuxostat",
 "D": "Probenecid"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Colchicine.",
+"correctAnswerText": "Colchicine",
 "rationale": "**<u>Colchicine</u>** binds tubulin, blocking microtubules and neutrophil chemotaxis.",
 "choiceRationales": {
 "A": "**<u>Allopurinol</u>** inhibits xanthine oxidase.",
@@ -23902,12 +23902,12 @@
 "stem": "Which **<u>nonpurine selective</u>** xanthine oxidase inhibitor lowers serum urate?",
 "choices": {
 "A": "Allopurinol",
-"B": "Febuxostat.",
+"B": "Febuxostat",
 "C": "Probenecid",
 "D": "Lesinurad"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Febuxostat.",
+"correctAnswerText": "Febuxostat",
 "rationale": "**<u>Febuxostat</u>** is the nonpurine selective xanthine oxidase inhibitor.",
 "choiceRationales": {
 "A": "**<u>Allopurinol</u>** is a purine analog.",
@@ -23932,10 +23932,10 @@
 "A": "Febuxostat",
 "B": "Allopurinol",
 "C": "Sulfinpyrazone",
-"D": "Colchicine."
+"D": "Colchicine"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Colchicine.",
+"correctAnswerText": "Colchicine",
 "rationale": "**<u>Colchicine</u>** binds tubulin and blocks polymerization.",
 "choiceRationales": {
 "A": "**<u>Febuxostat</u>** inhibits xanthine oxidase.",
@@ -23960,10 +23960,10 @@
 "A": "Probenecid",
 "B": "Colchicine",
 "C": "Indomethacin",
-"D": "Allopurinol."
+"D": "Allopurinol"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Allopurinol.",
+"correctAnswerText": "Allopurinol",
 "rationale": "**<u>Allopurinol</u>** inhibits xanthine oxidase and lowers urate production.",
 "choiceRationales": {
 "A": "**<u>Probenecid</u>** is uricosuric.",
@@ -23988,10 +23988,10 @@
 "A": "Indomethacin",
 "B": "Prednisone",
 "C": "Allopurinol",
-"D": "Colchicine."
+"D": "Colchicine"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Colchicine.",
+"correctAnswerText": "Colchicine",
 "rationale": "**<u>Colchicine</u>** binds tubulin, blocking microtubules and neutrophil migration.",
 "choiceRationales": {
 "A": "**<u>Indomethacin</u>** inhibits COX.",
@@ -24227,13 +24227,13 @@
 "questionType": "MCQ",
 "stem": "Which diuretic class acts on the **<u>thick ascending limb</u>** of the loop of Henle?",
 "choices": {
-"A": "Loop diuretics.",
+"A": "Loop diuretics",
 "B": "Thiazide diuretics",
 "C": "Potassium-sparing diuretics",
 "D": "Carbonic anhydrase inhibitors"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Loop diuretics.",
+"correctAnswerText": "Loop diuretics",
 "rationale": "**<u>Loop diuretics</u>** block the Na-K-2Cl cotransporter in the thick ascending limb.",
 "choiceRationales": {
 "A": "**<u>Loop diuretics</u>** block the Na-K-2Cl cotransporter in the thick ascending limb.",
@@ -24402,10 +24402,10 @@
 "A": "Hydrochlorothiazide",
 "B": "Spironolactone",
 "C": "Mannitol",
-"D": "Furosemide."
+"D": "Furosemide"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Furosemide.",
+"correctAnswerText": "Furosemide",
 "rationale": "IV **<u>furosemide</u>** acts fast, causing venodilation and strong diuresis.",
 "choiceRationales": {
 "A": "**<u>Hydrochlorothiazide</u>** is too weak for acute pulmonary edema.",
@@ -24695,10 +24695,10 @@
 "A": "Furosemide",
 "B": "Bumetanide",
 "C": "Torsemide",
-"D": "Ethacrynic acid."
+"D": "Ethacrynic acid"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Ethacrynic acid.",
+"correctAnswerText": "Ethacrynic acid",
 "rationale": "**<u>Ethacrynic acid</u>** carries the highest risk of ototoxicity among loop diuretics.",
 "choiceRationales": {
 "A": "**<u>Furosemide</u>** is ototoxic but less than ethacrynic acid.",
@@ -24722,11 +24722,11 @@
 "choices": {
 "A": "Torsemide",
 "B": "Furosemide",
-"C": "Ethacrynic acid.",
+"C": "Ethacrynic acid",
 "D": "Bumetanide"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Ethacrynic acid.",
+"correctAnswerText": "Ethacrynic acid",
 "rationale": "**<u>Ethacrynic acid</u>** is the most ototoxic loop diuretic.",
 "choiceRationales": {
 "A": "**<u>Torsemide</u>** is less ototoxic.",
@@ -24751,10 +24751,10 @@
 "A": "Furosemide",
 "B": "Bumetanide",
 "C": "Torsemide",
-"D": "Ethacrynic acid."
+"D": "Ethacrynic acid"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Ethacrynic acid.",
+"correctAnswerText": "Ethacrynic acid",
 "rationale": "**<u>Ethacrynic acid</u>** is the most ototoxic loop diuretic and the only one without a sulfonamide group.",
 "choiceRationales": {
 "A": "**<u>Furosemide</u>** is a sulfonamide and less ototoxic.",
@@ -25425,13 +25425,13 @@
 "questionType": "MCQ",
 "stem": "What is the **<u>most important adverse effect</u>** of loop diuretics?",
 "choices": {
-"A": "Hypokalemia.",
+"A": "Hypokalemia",
 "B": "Hyperkalemia",
 "C": "Gynecomastia",
 "D": "Hyperchloremic acidosis"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Hypokalemia.",
+"correctAnswerText": "Hypokalemia",
 "rationale": "**<u>Hypokalemia</u>**: Loop diuretics cause potassium loss, which can trigger arrhythmias.",
 "choiceRationales": {
 "A": "**<u>Hypokalemia</u>**: Loop diuretics cause potassium loss, which can trigger arrhythmias.",
@@ -25608,11 +25608,11 @@
 "choices": {
 "A": "Spironolactone",
 "B": "Amiloride",
-"C": "Eplerenone.",
+"C": "Eplerenone",
 "D": "Triamterene"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Eplerenone.",
+"correctAnswerText": "Eplerenone",
 "rationale": "**<u>Eplerenone</u>** is more selective, so it causes less gynecomastia than spironolactone.",
 "choiceRationales": {
 "A": "**<u>Spironolactone</u>** also blocks androgen receptors.",
@@ -25753,12 +25753,12 @@
 "stem": "What is the mechanism of **<u>spironolactone</u>**?",
 "choices": {
 "A": "Epithelial sodium channel blockade",
-"B": "Mineralocorticoid (aldosterone) receptor antagonism.",
+"B": "Mineralocorticoid (aldosterone) receptor antagonism",
 "C": "Na-Cl cotransporter inhibition",
 "D": "Carbonic anhydrase inhibition"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Mineralocorticoid (aldosterone) receptor antagonism.",
+"correctAnswerText": "Mineralocorticoid (aldosterone) receptor antagonism",
 "rationale": "**<u>Mineralocorticoid (aldosterone) receptor antagonism</u>**: Spironolactone blocks the aldosterone receptor in the collecting duct.",
 "choiceRationales": {
 "A": "ENaC blockade is amiloride.",
@@ -26702,10 +26702,10 @@
 "A": "Dry cough",
 "B": "Hyperkalemia",
 "C": "Taste disturbance",
-"D": "Angioedema."
+"D": "Angioedema"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Angioedema.",
+"correctAnswerText": "Angioedema",
 "rationale": "Bradykinin build-up can cause **<u>angioedema</u>** with airway swelling.",
 "choiceRationales": {
 "A": "**<u>Dry cough</u>** is common but not fatal.",
@@ -26729,11 +26729,11 @@
 "choices": {
 "A": "Lisinopril",
 "B": "Enalapril",
-"C": "Captopril.",
+"C": "Captopril",
 "D": "Ramipril"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Captopril.",
+"correctAnswerText": "Captopril",
 "rationale": "**<u>Captopril</u>** has a short half-life and is dosed two or three times a day.",
 "choiceRationales": {
 "A": "**<u>Lisinopril</u>** is long acting.",
@@ -27633,12 +27633,12 @@
 "stem": "What is the **<u>most important adverse effect</u>** of minoxidil?",
 "choices": {
 "A": "Dry cough",
-"B": "Hypertrichosis (excess hair growth).",
+"B": "Hypertrichosis (excess hair growth)",
 "C": "Lupus-like syndrome",
 "D": "Gingival hyperplasia"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Hypertrichosis (excess hair growth).",
+"correctAnswerText": "Hypertrichosis (excess hair growth)",
 "rationale": "**<u>Hypertrichosis (excess hair growth)</u>**: Minoxidil opens potassium channels and causes marked hair growth.",
 "choiceRationales": {
 "A": "**<u>Dry cough</u>** is from ACE inhibitors.",
@@ -27661,12 +27661,12 @@
 "stem": "Which drug causes **<u>hypertrichosis</u>**?",
 "choices": {
 "A": "Hydralazine",
-"B": "Minoxidil.",
+"B": "Minoxidil",
 "C": "Nitroprusside",
 "D": "Diazoxide"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Minoxidil.",
+"correctAnswerText": "Minoxidil",
 "rationale": "**<u>Minoxidil</u>** causes hair growth and is used topically for baldness.",
 "choiceRationales": {
 "A": "**<u>Hydralazine</u>** causes a lupus-like syndrome.",
@@ -27845,12 +27845,12 @@
 "stem": "Which beta blocker is **<u>very short acting</u>**?",
 "choices": {
 "A": "Propranolol",
-"B": "Esmolol.",
+"B": "Esmolol",
 "C": "Atenolol",
 "D": "Nadolol"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Esmolol.",
+"correctAnswerText": "Esmolol",
 "rationale": "**<u>Esmolol</u>** is broken down by red cell esterases, with a half-life of about 10 minutes.",
 "choiceRationales": {
 "A": "**<u>Propranolol</u>** lasts hours.",
@@ -28056,13 +28056,13 @@
 "questionType": "MCQ",
 "stem": "Stopping which drug suddenly can cause **<u>rebound hypertension</u>**?",
 "choices": {
-"A": "Clonidine.",
+"A": "Clonidine",
 "B": "Amlodipine",
 "C": "Lisinopril",
 "D": "Hydrochlorothiazide"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Clonidine.",
+"correctAnswerText": "Clonidine",
 "rationale": "Sudden **<u>clonidine</u>** withdrawal causes a surge of sympathetic activity.",
 "choiceRationales": {
 "A": "Sudden **<u>clonidine</u>** withdrawal causes a surge of sympathetic activity.",
@@ -28693,12 +28693,12 @@
 "stem": "Which antianginal drug **<u>lowers cardiac preload</u>**?",
 "choices": {
 "A": "Verapamil",
-"B": "Nitroglycerin.",
+"B": "Nitroglycerin",
 "C": "Metoprolol",
 "D": "Ranolazine"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Nitroglycerin.",
+"correctAnswerText": "Nitroglycerin",
 "rationale": "**<u>Nitroglycerin</u>** releases nitric oxide, which dilates veins and lowers preload.",
 "choiceRationales": {
 "A": "**<u>Verapamil</u>** reduces heart rate and contractility.",
@@ -29346,13 +29346,13 @@
 "questionType": "MCQ",
 "stem": "Which antiplatelet drug blocks the **<u>ADP-mediated</u>** platelet activation pathway?",
 "choices": {
-"A": "Clopidogrel.",
+"A": "Clopidogrel",
 "B": "Aspirin",
 "C": "Abciximab",
 "D": "Dipyridamole"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Clopidogrel.",
+"correctAnswerText": "Clopidogrel",
 "rationale": "**<u>Clopidogrel</u>** irreversibly blocks the P2Y12 ADP receptor.",
 "choiceRationales": {
 "A": "**<u>Clopidogrel</u>** irreversibly blocks the P2Y12 ADP receptor.",
@@ -30116,12 +30116,12 @@
 "stem": "Which traditional lipid drug is known for **<u>markedly raising HDL</u>** cholesterol?",
 "choices": {
 "A": "Simvastatin",
-"B": "Niacin (nicotinic acid).",
+"B": "Niacin (nicotinic acid)",
 "C": "Gemfibrozil",
 "D": "Colesevelam"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Niacin (nicotinic acid).",
+"correctAnswerText": "Niacin (nicotinic acid)",
 "rationale": "**<u>Niacin</u>** raises HDL more than any other classic lipid drug, by reducing hepatic HDL uptake.",
 "choiceRationales": {
 "A": "**<u>Simvastatin</u>** raises HDL only slightly.",
@@ -30291,12 +30291,12 @@
 "stem": "Which lipid drug lowers LDL by **<u>blocking intestinal cholesterol absorption</u>**?",
 "choices": {
 "A": "Atorvastatin",
-"B": "Ezetimibe.",
+"B": "Ezetimibe",
 "C": "Fenofibrate",
 "D": "Niacin"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Ezetimibe.",
+"correctAnswerText": "Ezetimibe",
 "rationale": "**<u>Ezetimibe</u>** blocks the NPC1L1 transporter in the small intestine.",
 "choiceRationales": {
 "A": "**<u>Atorvastatin</u>** inhibits HMG-CoA reductase.",
@@ -31189,10 +31189,10 @@
 "A": "ARB (angiotensin receptor blocker)",
 "B": "ACEI (angiotensin-converting enzyme inhibitor)",
 "C": "MRA (mineralocorticoid receptor antagonist)",
-"D": "ARNI (angiotensin receptor-neprilysin inhibitor)."
+"D": "ARNI (angiotensin receptor-neprilysin inhibitor)"
 },
 "correctAnswer": "D",
-"correctAnswerText": "ARNI (angiotensin receptor-neprilysin inhibitor).",
+"correctAnswerText": "ARNI (angiotensin receptor-neprilysin inhibitor)",
 "rationale": "Sacubitril inhibits neprilysin and valsartan blocks AT1, so the combination is called an **<u>ARNI</u>**.",
 "choiceRationales": {
 "A": "An **<u>ARB</u>** alone would be valsartan without sacubitril.",
@@ -31961,12 +31961,12 @@
 "stem": "Which antiarrhythmic acts mainly on **<u>ventricular tissue</u>**?",
 "choices": {
 "A": "Verapamil",
-"B": "Lidocaine.",
+"B": "Lidocaine",
 "C": "Adenosine",
 "D": "Digoxin"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Lidocaine.",
+"correctAnswerText": "Lidocaine",
 "rationale": "**<u>Lidocaine</u>** (class IB) blocks sodium channels in depolarized ventricular tissue.",
 "choiceRationales": {
 "A": "**<u>Verapamil</u>** acts mainly on the AV node.",
@@ -32081,11 +32081,11 @@
 "choices": {
 "A": "Dronedarone",
 "B": "Dofetilide",
-"C": "Amiodarone.",
+"C": "Amiodarone",
 "D": "Procainamide"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Amiodarone.",
+"correctAnswerText": "Amiodarone",
 "rationale": "**<u>Amiodarone</u>** is iodine-rich and blocks sodium, potassium and calcium channels and beta receptors.",
 "choiceRationales": {
 "A": "**<u>Dronedarone</u>** has no iodine and less thyroid effect.",
@@ -32258,13 +32258,13 @@
 "questionType": "MCQ",
 "stem": "Which antiarrhythmic is notorious for **<u>torsades de pointes</u>**?",
 "choices": {
-"A": "Dofetilide.",
+"A": "Dofetilide",
 "B": "Lidocaine",
 "C": "Verapamil",
 "D": "Metoprolol"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Dofetilide.",
+"correctAnswerText": "Dofetilide",
 "rationale": "**<u>Dofetilide</u>** blocks IKr, prolonging the QT interval and causing torsades.",
 "choiceRationales": {
 "A": "**<u>Dofetilide</u>** blocks IKr, prolonging the QT interval and causing torsades.",
@@ -32380,11 +32380,11 @@
 "choices": {
 "A": "Lidocaine",
 "B": "Mexiletine",
-"C": "Adenosine.",
+"C": "Adenosine",
 "D": "Flecainide"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Adenosine.",
+"correctAnswerText": "Adenosine",
 "rationale": "**<u>Adenosine</u>** briefly blocks AV nodal conduction through A1 receptors.",
 "choiceRationales": {
 "A": "**<u>Lidocaine</u>** acts on ventricular tissue.",
@@ -32409,10 +32409,10 @@
 "A": "Lidocaine",
 "B": "Amiodarone",
 "C": "Quinidine",
-"D": "Adenosine."
+"D": "Adenosine"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Adenosine.",
+"correctAnswerText": "Adenosine",
 "rationale": "**<u>Adenosine</u>** interrupts reentry through the AV node and ends paroxysmal SVT within seconds.",
 "choiceRationales": {
 "A": "**<u>Lidocaine</u>** is used for ventricular arrhythmias.",
@@ -32434,13 +32434,13 @@
 "questionType": "MCQ",
 "stem": "Which drug is used for **<u>acute termination of SVT</u>**?",
 "choices": {
-"A": "Adenosine.",
+"A": "Adenosine",
 "B": "Digoxin",
 "C": "Atenolol",
 "D": "Lidocaine"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Adenosine.",
+"correctAnswerText": "Adenosine",
 "rationale": "**<u>Adenosine</u>** is first line for ending paroxysmal SVT because of its fast, brief AV block.",
 "choiceRationales": {
 "A": "**<u>Adenosine</u>** is first line for ending paroxysmal SVT because of its fast, brief AV block.",
@@ -32651,12 +32651,12 @@
 "stem": "Which drug is used for **<u>pharmacologic cardioversion</u> of atrial fibrillation**?",
 "choices": {
 "A": "Adenosine",
-"B": "Ibutilide.",
+"B": "Ibutilide",
 "C": "Digoxin",
 "D": "Lidocaine"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Ibutilide.",
+"correctAnswerText": "Ibutilide",
 "rationale": "**<u>Ibutilide</u>** is a class III drug given IV to convert recent-onset atrial fibrillation or flutter.",
 "choiceRationales": {
 "A": "**<u>Adenosine</u>** does not convert atrial fibrillation.",
@@ -33545,12 +33545,12 @@
 "stem": "Which antibiotic is effective **<u>only against gram-negative aerobes</u>**?",
 "choices": {
 "A": "Vancomycin",
-"B": "Aztreonam.",
+"B": "Aztreonam",
 "C": "Clindamycin",
 "D": "Ceftriaxone"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Aztreonam.",
+"correctAnswerText": "Aztreonam",
 "rationale": "**<u>Aztreonam</u>** is a monobactam that binds PBP3 of gram-negative rods only.",
 "choiceRationales": {
 "A": "**<u>Vancomycin</u>** covers gram-positives only.",
@@ -33660,13 +33660,13 @@
 "questionType": "MCQ",
 "stem": "Which antibiotic prophylaxis is given to **<u>close contacts</u> of a patient with pertussis**?",
 "choices": {
-"A": "Azithromycin.",
+"A": "Azithromycin",
 "B": "Amoxicillin",
 "C": "Ciprofloxacin",
 "D": "Doxycycline"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Azithromycin.",
+"correctAnswerText": "Azithromycin",
 "rationale": "Macrolides like **<u>azithromycin</u>** are used for pertussis treatment and prophylaxis.",
 "choiceRationales": {
 "A": "Macrolides like **<u>azithromycin</u>** are used for pertussis treatment and prophylaxis.",
@@ -33690,11 +33690,11 @@
 "choices": {
 "A": "Ceftriaxone",
 "B": "Meropenem",
-"C": "Cefazolin.",
+"C": "Cefazolin",
 "D": "Clindamycin"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Cefazolin.",
+"correctAnswerText": "Cefazolin",
 "rationale": "**<u>Cefazolin</u>** is the standard surgical prophylaxis for biliary procedures.",
 "choiceRationales": {
 "A": "**<u>Ceftriaxone</u>** is broader than needed.",
@@ -33898,10 +33898,10 @@
 "A": "Vancomycin",
 "B": "Ceftriaxone",
 "C": "Clindamycin",
-"D": "Amoxicillin."
+"D": "Amoxicillin"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Amoxicillin.",
+"correctAnswerText": "Amoxicillin",
 "rationale": "**<u>Amoxicillin</u>** often causes a non-IgE rash in infectious mononucleosis; it is not a true penicillin allergy, so penicillins can be used later.",
 "choiceRationales": {
 "A": "**<u>Vancomycin</u>** causes red man syndrome.",
@@ -34913,12 +34913,12 @@
 "stem": "Which is the drug of choice for **<u>pertussis</u>**?",
 "choices": {
 "A": "Amoxicillin",
-"B": "Azithromycin.",
+"B": "Azithromycin",
 "C": "Cefalexin",
 "D": "Ciprofloxacin"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Azithromycin.",
+"correctAnswerText": "Azithromycin",
 "rationale": "**<u>Azithromycin</u>** is first line for pertussis treatment.",
 "choiceRationales": {
 "A": "**<u>Amoxicillin</u>** is not active against Bordetella.",
@@ -35811,13 +35811,13 @@
 "questionType": "MCQ",
 "stem": "Which is the drug of choice for **<u>syphilis</u>**?",
 "choices": {
-"A": "Benzathine penicillin G.",
+"A": "Benzathine penicillin G",
 "B": "Ceftriaxone",
 "C": "Doxycycline",
 "D": "Azithromycin"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Benzathine penicillin G.",
+"correctAnswerText": "Benzathine penicillin G",
 "rationale": "**<u>Benzathine penicillin G</u>** is the drug of choice for syphilis.",
 "choiceRationales": {
 "A": "**<u>Benzathine penicillin G</u>** is the drug of choice for syphilis.",
@@ -36381,12 +36381,12 @@
 "stem": "Which first-line drug is most active against **<u>rapidly growing extracellular</u>** TB bacilli?",
 "choices": {
 "A": "Rifampicin",
-"B": "Isoniazid.",
+"B": "Isoniazid",
 "C": "Pyrazinamide",
 "D": "Ethambutol"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Isoniazid.",
+"correctAnswerText": "Isoniazid",
 "rationale": "**<u>Isoniazid</u>** has the highest early killing of rapidly dividing extracellular bacilli.",
 "choiceRationales": {
 "A": "**<u>Rifampicin</u>** targets slow-growing bacilli.",
@@ -36409,12 +36409,12 @@
 "stem": "Which first-line drug is most active against **<u>slow-growing extracellular</u>** TB bacilli?",
 "choices": {
 "A": "Isoniazid",
-"B": "Rifampicin.",
+"B": "Rifampicin",
 "C": "Pyrazinamide",
 "D": "Streptomycin"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Rifampicin.",
+"correctAnswerText": "Rifampicin",
 "rationale": "**<u>Rifampicin</u>** kills semi-dormant bacilli with spurts of activity.",
 "choiceRationales": {
 "A": "**<u>Isoniazid</u>** targets rapidly dividing bacilli.",
@@ -36439,10 +36439,10 @@
 "A": "Isoniazid",
 "B": "Rifampicin",
 "C": "Ethambutol",
-"D": "Pyrazinamide."
+"D": "Pyrazinamide"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Pyrazinamide.",
+"correctAnswerText": "Pyrazinamide",
 "rationale": "**<u>Pyrazinamide</u>** works in the acidic setting inside macrophages.",
 "choiceRationales": {
 "A": "**<u>Isoniazid</u>** targets rapidly dividing extracellular bacilli.",
@@ -36467,10 +36467,10 @@
 "A": "Rifampicin",
 "B": "Pyrazinamide",
 "C": "Ethambutol",
-"D": "Isoniazid."
+"D": "Isoniazid"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Isoniazid.",
+"correctAnswerText": "Isoniazid",
 "rationale": "**<u>Isoniazid</u>** kills the most bacilli in the first days of treatment.",
 "choiceRationales": {
 "A": "**<u>Rifampicin</u>** has the highest sterilizing activity.",
@@ -36492,13 +36492,13 @@
 "questionType": "MCQ",
 "stem": "Which anti-TB drug has the **<u>highest sterilizing ability</u>**?",
 "choices": {
-"A": "Rifampicin.",
+"A": "Rifampicin",
 "B": "Isoniazid",
 "C": "Ethambutol",
 "D": "Streptomycin"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Rifampicin.",
+"correctAnswerText": "Rifampicin",
 "rationale": "**<u>Rifampicin</u>** kills persisting bacilli, which prevents relapse.",
 "choiceRationales": {
 "A": "**<u>Rifampicin</u>** kills persisting bacilli, which prevents relapse.",
@@ -36973,10 +36973,10 @@
 "A": "Ethambutol",
 "B": "Pyrazinamide",
 "C": "Streptomycin",
-"D": "Rifampicin (rifampin)."
+"D": "Rifampicin (rifampin)"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Rifampicin (rifampin).",
+"correctAnswerText": "Rifampicin (rifampin)",
 "rationale": "**<u>Rifampicin</u>** strongly induces CYP3A4, lowering calcium channel blocker levels.",
 "choiceRationales": {
 "A": "**<u>Ethambutol</u>** is not an enzyme inducer.",
@@ -37088,13 +37088,13 @@
 "questionType": "MCQ",
 "stem": "Which is a prominent adverse effect of **<u>pyrazinamide</u>**?",
 "choices": {
-"A": "Hyperuricemia.",
+"A": "Hyperuricemia",
 "B": "Optic neuritis",
 "C": "Orange body fluids",
 "D": "Peripheral neuropathy"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Hyperuricemia.",
+"correctAnswerText": "Hyperuricemia",
 "rationale": "**<u>Hyperuricemia</u>**: Pyrazinamide reduces urate excretion, raising uric acid and sometimes causing gout.",
 "choiceRationales": {
 "A": "**<u>Hyperuricemia</u>**: Pyrazinamide reduces urate excretion, raising uric acid and sometimes causing gout.",
@@ -37118,11 +37118,11 @@
 "choices": {
 "A": "Isoniazid",
 "B": "Rifampicin",
-"C": "Ethambutol.",
+"C": "Ethambutol",
 "D": "Pyrazinamide"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Ethambutol.",
+"correctAnswerText": "Ethambutol",
 "rationale": "**<u>Ethambutol</u>** can cause optic neuritis with loss of acuity and red-green color vision.",
 "choiceRationales": {
 "A": "**<u>Isoniazid</u>** needs liver and nerve monitoring.",
@@ -37146,11 +37146,11 @@
 "choices": {
 "A": "Ethambutol",
 "B": "Isoniazid",
-"C": "Pyrazinamide.",
+"C": "Pyrazinamide",
 "D": "Rifampicin"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Pyrazinamide.",
+"correctAnswerText": "Pyrazinamide",
 "rationale": "**<u>Pyrazinamide</u>** raises serum uric acid.",
 "choiceRationales": {
 "A": "**<u>Ethambutol</u>** needs eye checks.",
@@ -37235,11 +37235,11 @@
 "choices": {
 "A": "Ethambutol",
 "B": "Streptomycin",
-"C": "Pyrazinamide.",
+"C": "Pyrazinamide",
 "D": "Isoniazid"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Pyrazinamide.",
+"correctAnswerText": "Pyrazinamide",
 "rationale": "**<u>Pyrazinamide</u>** is the most hepatotoxic and is usually left out when restarting after severe liver injury.",
 "choiceRationales": {
 "A": "**<u>Ethambutol</u>** is not hepatotoxic and is kept.",
@@ -37380,12 +37380,12 @@
 "stem": "What is the **<u>most common toxic reaction</u>** to streptomycin?",
 "choices": {
 "A": "Hepatotoxicity",
-"B": "Ototoxicity (often vestibular toxicity).",
+"B": "Ototoxicity (often vestibular toxicity)",
 "C": "Optic neuritis",
 "D": "Hyperuricemia"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Ototoxicity (often vestibular toxicity).",
+"correctAnswerText": "Ototoxicity (often vestibular toxicity)",
 "rationale": "**<u>Ototoxicity (often vestibular toxicity)</u>**: Streptomycin mainly damages the vestibular part of the inner ear.",
 "choiceRationales": {
 "A": "**<u>Hepatotoxicity</u>** is from isoniazid, rifampicin and pyrazinamide.",
@@ -37619,11 +37619,11 @@
 "choices": {
 "A": "Ototoxicity",
 "B": "Orange discoloration of body fluids",
-"C": "Hemolysis (hemolytic anemia).",
+"C": "Hemolysis (hemolytic anemia)",
 "D": "Peripheral neuropathy"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Hemolysis (hemolytic anemia).",
+"correctAnswerText": "Hemolysis (hemolytic anemia)",
 "rationale": "Dapsone causes oxidative **<u>hemolysis</u>**, worse in G6PD deficiency, and methemoglobinemia.",
 "choiceRationales": {
 "A": "**<u>Ototoxicity</u>** is from aminoglycosides.",
@@ -39158,10 +39158,10 @@
 "A": "Tenofovir",
 "B": "Lamivudine",
 "C": "Abacavir",
-"D": "Stavudine."
+"D": "Stavudine"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Stavudine.",
+"correctAnswerText": "Stavudine",
 "rationale": "**<u>Stavudine</u>** inhibits mitochondrial DNA polymerase gamma, causing lipoatrophy, neuropathy and lactic acidosis.",
 "choiceRationales": {
 "A": "**<u>Tenofovir</u>** mainly affects kidney and bone.",
@@ -39305,12 +39305,12 @@
 "stem": "Which **<u>HIV protease inhibitor</u>** has a **<u>sulfonamide group</u>** linked to skin reactions?",
 "choices": {
 "A": "Saquinavir",
-"B": "Darunavir.",
+"B": "Darunavir",
 "C": "Lopinavir",
 "D": "Atazanavir"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Darunavir.",
+"correctAnswerText": "Darunavir",
 "rationale": "**<u>Darunavir</u>** contains a sulfonamide group, so rash is a known effect.",
 "choiceRationales": {
 "A": "**<u>Saquinavir</u>** has no sulfonamide group.",
@@ -39956,11 +39956,11 @@
 "choices": {
 "A": "Retinopathy",
 "B": "Cinchonism",
-"C": "Hemolytic anemia.",
+"C": "Hemolytic anemia",
 "D": "QT prolongation"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Hemolytic anemia.",
+"correctAnswerText": "Hemolytic anemia",
 "rationale": "**<u>Hemolytic anemia</u>**: Primaquine causes hemolysis in G6PD deficiency, so testing is needed first.",
 "choiceRationales": {
 "A": "**<u>Retinopathy</u>** is from chloroquine.",
@@ -40074,11 +40074,11 @@
 "choices": {
 "A": "Hemolytic anemia",
 "B": "Cinchonism",
-"C": "Retinopathy.",
+"C": "Retinopathy",
 "D": "Neuropsychiatric effects"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Retinopathy.",
+"correctAnswerText": "Retinopathy",
 "rationale": "**<u>Retinopathy</u>**: Chloroquine builds up in the retina with long-term use.",
 "choiceRationales": {
 "A": "Hemolysis is mainly from primaquine.",
@@ -40721,11 +40721,11 @@
 "choices": {
 "A": "Primaquine",
 "B": "Doxycycline",
-"C": "Chloroquine (or hydroxychloroquine).",
+"C": "Chloroquine (or hydroxychloroquine)",
 "D": "Atovaquone-proguanil"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Chloroquine (or hydroxychloroquine).",
+"correctAnswerText": "Chloroquine (or hydroxychloroquine)",
 "rationale": "**<u>Chloroquine</u>** is considered safe in pregnancy.",
 "choiceRationales": {
 "A": "**<u>Primaquine</u>** is avoided in pregnancy.",
@@ -40953,10 +40953,10 @@
 "A": "Metronidazole",
 "B": "Chloroquine",
 "C": "Tinidazole",
-"D": "Paromomycin."
+"D": "Paromomycin"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Paromomycin.",
+"correctAnswerText": "Paromomycin",
 "rationale": "**<u>Paromomycin</u>** is a poorly absorbed aminoglycoside that clears cysts in the gut.",
 "choiceRationales": {
 "A": "**<u>Metronidazole</u>** is a tissue amoebicide.",
@@ -41217,11 +41217,11 @@
 "choices": {
 "A": "Praziquantel",
 "B": "Diethylcarbamazine",
-"C": "Albendazole.",
+"C": "Albendazole",
 "D": "Ivermectin"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Albendazole.",
+"correctAnswerText": "Albendazole",
 "rationale": "**<u>Albendazole</u>** is first line for Capillaria philippinensis.",
 "choiceRationales": {
 "A": "**<u>Praziquantel</u>** is for flukes and tapeworms.",
@@ -41358,13 +41358,13 @@
 "questionType": "MCQ",
 "stem": "Which is the drug of choice for **<u>schistosomiasis</u>**?",
 "choices": {
-"A": "Praziquantel.",
+"A": "Praziquantel",
 "B": "Albendazole",
 "C": "Ivermectin",
 "D": "Diethylcarbamazine"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Praziquantel.",
+"correctAnswerText": "Praziquantel",
 "rationale": "**<u>Praziquantel</u>** increases calcium permeability in flukes, causing paralysis.",
 "choiceRationales": {
 "A": "**<u>Praziquantel</u>** increases calcium permeability in flukes, causing paralysis.",
@@ -41507,10 +41507,10 @@
 "A": "Albendazole alone",
 "B": "Pyrantel pamoate",
 "C": "Praziquantel",
-"D": "Diethylcarbamazine."
+"D": "Diethylcarbamazine"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Diethylcarbamazine.",
+"correctAnswerText": "Diethylcarbamazine",
 "rationale": "**<u>Diethylcarbamazine</u>** is the drug of choice for filariasis.",
 "choiceRationales": {
 "A": "Albendazole is used with DEC in mass treatment but not alone.",
@@ -41835,13 +41835,13 @@
 "questionType": "MCQ",
 "stem": "Which **<u>bladder</u> adverse effect of cyclophosphamide** is caused by its metabolite **<u>acrolein</u>**?",
 "choices": {
-"A": "Hemorrhagic cystitis.",
+"A": "Hemorrhagic cystitis",
 "B": "Interstitial nephritis",
 "C": "Renal tubular acidosis",
 "D": "Nephrolithiasis"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Hemorrhagic cystitis.",
+"correctAnswerText": "Hemorrhagic cystitis",
 "rationale": "**<u>Hemorrhagic cystitis</u>**: Acrolein irritates the bladder lining, causing bleeding.",
 "choiceRationales": {
 "A": "**<u>Hemorrhagic cystitis</u>**: Acrolein irritates the bladder lining, causing bleeding.",
@@ -41921,11 +41921,11 @@
 "choices": {
 "A": "Amifostine",
 "B": "Ondansetron",
-"C": "Mesna.",
+"C": "Mesna",
 "D": "Filgrastim"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Mesna.",
+"correctAnswerText": "Mesna",
 "rationale": "**<u>Mesna</u>** detoxifies acrolein in the bladder.",
 "choiceRationales": {
 "A": "**<u>Amifostine</u>** protects against cisplatin kidney toxicity.",
@@ -42121,13 +42121,13 @@
 "questionType": "MCQ",
 "stem": "Which **<u>rescue agent</u>** is used for methotrexate toxicity?",
 "choices": {
-"A": "Leucovorin (folinic acid).",
+"A": "Leucovorin (folinic acid)",
 "B": "Folic acid",
 "C": "Mesna",
 "D": "Amifostine"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Leucovorin (folinic acid).",
+"correctAnswerText": "Leucovorin (folinic acid)",
 "rationale": "**<u>Leucovorin</u>** is already reduced, so it works even when DHFR is blocked.",
 "choiceRationales": {
 "A": "**<u>Leucovorin</u>** is already reduced, so it works even when DHFR is blocked.",
@@ -42445,11 +42445,11 @@
 "choices": {
 "A": "Mesna",
 "B": "Leucovorin",
-"C": "Dexrazoxane.",
+"C": "Dexrazoxane",
 "D": "Amifostine"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Dexrazoxane.",
+"correctAnswerText": "Dexrazoxane",
 "rationale": "**<u>Dexrazoxane</u>** chelates iron and lowers free radical damage to the heart.",
 "choiceRationales": {
 "A": "**<u>Mesna</u>** protects the bladder.",
@@ -42705,12 +42705,12 @@
 "stem": "What is the **<u>dose-limiting side effect</u>** of vincristine?",
 "choices": {
 "A": "Myelosuppression",
-"B": "Peripheral neuropathy.",
+"B": "Peripheral neuropathy",
 "C": "Cardiotoxicity",
 "D": "Pulmonary fibrosis"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Peripheral neuropathy.",
+"correctAnswerText": "Peripheral neuropathy",
 "rationale": "**<u>Peripheral neuropathy</u>**: Vincristine disrupts axonal microtubules, causing neuropathy.",
 "choiceRationales": {
 "A": "**<u>Myelosuppression</u>** is dose-limiting for vinblastine.",
@@ -43321,10 +43321,10 @@
 "A": "Ibrutinib",
 "B": "Hydroxyurea alone",
 "C": "Tamoxifen",
-"D": "Cytarabine (Ara-C)."
+"D": "Cytarabine (Ara-C)"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Cytarabine (Ara-C).",
+"correctAnswerText": "Cytarabine (Ara-C)",
 "rationale": "**<u>Cytarabine</u>** inhibits DNA polymerase and is central to AML treatment.",
 "choiceRationales": {
 "A": "**<u>Ibrutinib</u>** is used for CLL.",
@@ -44525,10 +44525,10 @@
 "A": "5-HT3 receptor antagonism",
 "B": "D2 receptor antagonism",
 "C": "Motilin receptor agonism",
-"D": "5-HT4 receptor."
+"D": "5-HT4 receptor"
 },
 "correctAnswer": "D",
-"correctAnswerText": "5-HT4 receptor.",
+"correctAnswerText": "5-HT4 receptor",
 "rationale": "Prucalopride is a selective **<u>5-HT4 receptor</u>** agonist that increases colonic motility.",
 "choiceRationales": {
 "A": "5-HT3 antagonism is ondansetron.",
@@ -44838,12 +44838,12 @@
 "stem": "Which **<u>antidiarrheal opioid</u>** does not readily cross the blood-brain barrier?",
 "choices": {
 "A": "Diphenoxylate",
-"B": "Loperamide.",
+"B": "Loperamide",
 "C": "Codeine",
 "D": "Tramadol"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Loperamide.",
+"correctAnswerText": "Loperamide",
 "rationale": "**<u>Loperamide</u>** is pumped out of the brain by P-glycoprotein, so it acts only in the gut.",
 "choiceRationales": {
 "A": "**<u>Diphenoxylate</u>** has some central effects.",
@@ -44867,11 +44867,11 @@
 "choices": {
 "A": "Loperamide",
 "B": "Racecadotril",
-"C": "Diphenoxylate.",
+"C": "Diphenoxylate",
 "D": "Bismuth subsalicylate"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Diphenoxylate.",
+"correctAnswerText": "Diphenoxylate",
 "rationale": "**<u>Diphenoxylate</u>** can enter the brain at high doses, hence its combination with atropine.",
 "choiceRationales": {
 "A": "**<u>Loperamide</u>** stays in the gut.",
@@ -45945,10 +45945,10 @@
 "A": "Teriparatide",
 "B": "Calcitriol",
 "C": "Calcium carbonate",
-"D": "Alendronate."
+"D": "Alendronate"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Alendronate.",
+"correctAnswerText": "Alendronate",
 "rationale": "**<u>Alendronate</u>** is a bisphosphonate that inhibits osteoclast activity.",
 "choiceRationales": {
 "A": "**<u>Teriparatide</u>** builds bone through PTH receptors.",
@@ -46511,13 +46511,13 @@
 "questionType": "MCQ",
 "stem": "Which insulin analog is made by replacing proline at **<u>B28 with aspartic acid</u>**?",
 "choices": {
-"A": "Insulin aspart.",
+"A": "Insulin aspart",
 "B": "Insulin lispro",
 "C": "Insulin glargine",
 "D": "Insulin detemir"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Insulin aspart.",
+"correctAnswerText": "Insulin aspart",
 "rationale": "**<u>Insulin aspart</u>** has aspartic acid at B28, so it forms fewer hexamers and acts fast.",
 "choiceRationales": {
 "A": "**<u>Insulin aspart</u>** has aspartic acid at B28, so it forms fewer hexamers and acts fast.",
@@ -49214,13 +49214,13 @@
 "questionType": "MCQ",
 "stem": "Which **<u>GnRH antagonist</u>** is used for advanced prostate cancer?",
 "choices": {
-"A": "Degarelix.",
+"A": "Degarelix",
 "B": "Leuprolide",
 "C": "Goserelin",
 "D": "Flutamide"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Degarelix.",
+"correctAnswerText": "Degarelix",
 "rationale": "**<u>Degarelix</u>** blocks GnRH receptors directly, avoiding the testosterone flare.",
 "choiceRationales": {
 "A": "**<u>Degarelix</u>** blocks GnRH receptors directly, avoiding the testosterone flare.",
@@ -49303,11 +49303,11 @@
 "choices": {
 "A": "Dopamine D1 receptor",
 "B": "Serotonin 5-HT2 receptor",
-"C": "Dopamine D2 receptor.",
+"C": "Dopamine D2 receptor",
 "D": "Estrogen receptor"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Dopamine D2 receptor.",
+"correctAnswerText": "Dopamine D2 receptor",
 "rationale": "**<u>Dopamine D2 receptor</u>**: Bromocriptine is a D2 receptor agonist that suppresses prolactin.",
 "choiceRationales": {
 "A": "D1 is not its main target.",
@@ -49745,12 +49745,12 @@
 "stem": "Which **<u>selective beta-2 agonist</u>** relaxes uterine muscle?",
 "choices": {
 "A": "Oxytocin",
-"B": "Terbutaline (or ritodrine).",
+"B": "Terbutaline (or ritodrine)",
 "C": "Atosiban",
 "D": "Ergonovine"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Terbutaline (or ritodrine).",
+"correctAnswerText": "Terbutaline (or ritodrine)",
 "rationale": "**<u>Terbutaline (or ritodrine)</u>**: Beta-2 agonists raise cAMP in uterine muscle, causing relaxation.",
 "choiceRationales": {
 "A": "**<u>Oxytocin</u>** contracts the uterus.",
@@ -52384,10 +52384,10 @@
 "A": "Fomepizole",
 "B": "Naloxone",
 "C": "Deferoxamine",
-"D": "N-acetylcysteine (NAC)."
+"D": "N-acetylcysteine (NAC)"
 },
 "correctAnswer": "D",
-"correctAnswerText": "N-acetylcysteine (NAC).",
+"correctAnswerText": "N-acetylcysteine (NAC)",
 "rationale": "**<u>N-acetylcysteine</u>** replenishes glutathione to detoxify NAPQI.",
 "choiceRationales": {
 "A": "**<u>Fomepizole</u>** is for methanol and ethylene glycol.",
@@ -52410,12 +52410,12 @@
 "stem": "Which antidote is used for **<u>paracetamol</u> poisoning**?",
 "choices": {
 "A": "Flumazenil",
-"B": "N-acetylcysteine.",
+"B": "N-acetylcysteine",
 "C": "Atropine",
 "D": "Pyridoxine"
 },
 "correctAnswer": "B",
-"correctAnswerText": "N-acetylcysteine.",
+"correctAnswerText": "N-acetylcysteine",
 "rationale": "**<u>N-acetylcysteine</u>** is the specific antidote.",
 "choiceRationales": {
 "A": "**<u>Flumazenil</u>** is for benzodiazepines.",
@@ -52879,10 +52879,10 @@
 "A": "Naltrexone",
 "B": "Neostigmine",
 "C": "Dantrolene",
-"D": "Flumazenil."
+"D": "Flumazenil"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Flumazenil.",
+"correctAnswerText": "Flumazenil",
 "rationale": "**<u>Flumazenil</u>** reverses benzodiazepine sedation.",
 "choiceRationales": {
 "A": "**<u>Naltrexone</u>** is an oral opioid antagonist.",
@@ -52906,11 +52906,11 @@
 "choices": {
 "A": "Naloxone",
 "B": "Protamine",
-"C": "Flumazenil.",
+"C": "Flumazenil",
 "D": "Vitamin K"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Flumazenil.",
+"correctAnswerText": "Flumazenil",
 "rationale": "Diazepam is a benzodiazepine, so **<u>flumazenil</u>** reverses it.",
 "choiceRationales": {
 "A": "**<u>Naloxone</u>** is for opioids.",
@@ -52932,13 +52932,13 @@
 "questionType": "MCQ",
 "stem": "Which antidote, if appropriate, is given for **<u>diazepam poisoning</u>**?",
 "choices": {
-"A": "Flumazenil.",
+"A": "Flumazenil",
 "B": "Physostigmine",
 "C": "Fomepizole",
 "D": "N-acetylcysteine"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Flumazenil.",
+"correctAnswerText": "Flumazenil",
 "rationale": "**<u>Flumazenil</u>** reverses benzodiazepines but is used with care because it can trigger seizures.",
 "choiceRationales": {
 "A": "**<u>Flumazenil</u>** reverses benzodiazepines but is used with care because it can trigger seizures.",
@@ -53078,12 +53078,12 @@
 "stem": "Which is an antidote for **<u>cyanide poisoning</u>**?",
 "choices": {
 "A": "Methylene blue",
-"B": "Hydroxocobalamin.",
+"B": "Hydroxocobalamin",
 "C": "Atropine",
 "D": "Deferoxamine"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Hydroxocobalamin.",
+"correctAnswerText": "Hydroxocobalamin",
 "rationale": "**<u>Hydroxocobalamin</u>** binds cyanide to form cyanocobalamin, which is excreted in urine.",
 "choiceRationales": {
 "A": "**<u>Methylene blue</u>** treats methemoglobinemia.",

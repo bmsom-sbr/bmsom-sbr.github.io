@@ -1175,6 +1175,44 @@
         .then(function (r) { return r.ok ? r.json() : null; }).then(fin, function () { fin(null); });
     } catch (e) { fin(null); }
   }
+  /* A subject with no written concept file yet (the Year 3 banks) still gets
+     the lessons-and-concepts layout: each exam (Quiz 1, Long exam 2, Finals…)
+     is a lesson, in exam order, and each lesson label from the bank is a
+     concept, placed under the exam most of its questions came from. */
+  function sbExamName(q) {
+    var x = String(q.exRaw || q.ex || '').replace(/\s*[·|-]\s*(?:section|sec|set)\b.*$/i, '').replace(/\b(?:section|sec|set)\s*[a-d]\b/ig, '').replace(/\s{2,}/g, ' ').trim();
+    x = x.replace(/^\d{4}\s+/, '').replace(/^[A-Za-z ]*?(?=\b(?:quiz|long|shift|final|prelim|midterm|remed)\w*)/i, '');
+    return x ? x.charAt(0).toUpperCase() + x.slice(1) : 'Other questions';
+  }
+  function sbExamRank(n) {
+    var m = /(\d+)/.exec(n), k = m ? +m[1] : 0, t = n.toLowerCase();
+    if (/long|\ble\b/.test(t)) return 200 + k;
+    if (/quiz/.test(t)) return 100 + k;
+    if (/prelim/.test(t)) return 300 + k;
+    if (/shift|\bse\b/.test(t)) return 400 + k;
+    if (/midterm/.test(t)) return 500 + k;
+    if (/final/.test(t)) return 600 + k;
+    if (/remed/.test(t)) return 700 + k;
+    return 900 + k;
+  }
+  function sbFallback(list) {
+    var byTp = {}, order = [];
+    list.forEach(function (q) {
+      if (q.gen) return;
+      var t = String(q.tp || '').trim() || 'Other questions';
+      if (!byTp[t]) { byTp[t] = { ids: [], ex: {} }; order.push(t); }
+      byTp[t].ids.push(q.id);
+      var e = sbExamName(q); byTp[t].ex[e] = (byTp[t].ex[e] || 0) + 1;
+    });
+    var lessons = {};
+    order.forEach(function (t) {
+      var ex = byTp[t].ex, e = Object.keys(ex).sort(function (a, b) { return ex[b] - ex[a] || sbExamRank(a) - sbExamRank(b); })[0];
+      (lessons[e] = lessons[e] || []).push({ n: t, ids: byTp[t].ids });
+    });
+    var out = {};
+    Object.keys(lessons).sort(function (a, b) { return sbExamRank(a) - sbExamRank(b) || (a < b ? -1 : 1); }).forEach(function (e) { out[e] = lessons[e]; });
+    return { lessons: out, short: {}, fb: true };
+  }
   function sbStart(subj, list, key) {
     /* Reuse a finished grouping only for the very same question objects. The quick copy shown
        from this device and the fresh download can have the same count but are different objects,
@@ -1184,6 +1222,7 @@
     SB = { subj: subj, key: key, ready: false, clusters: [], job: job, none: false, gen: [], list: list };
     sbLoad(subj, function (data) {
       if (SB.job !== job) return;
+      if (!data || !data.lessons || !Object.keys(data.lessons).length) data = sbFallback(list);
       var byId = {};
       list.forEach(function (q) { q.cl = null; byId[q.id] = q; });
       var clusters = [];
@@ -1195,7 +1234,7 @@
           var uncl = /^unclassified$/i.test(String(c.n || '').trim());
           if (n < 1) return;
           var tp = Object.keys(tps).sort(function (u, v) { return tps[v] - tps[u]; })[0];
-          var cl = { tp: tp, label: String(c.n || ''), n: n, uncl: uncl, lesson: lesson, short: String((data.short && data.short[lesson]) || lesson) };
+          var cl = { tp: tp, label: String(c.n || ''), n: n, uncl: uncl, fb: !!data.fb, lesson: lesson, short: String((data.short && data.short[lesson]) || lesson) };
           mem.forEach(function (q) { q.cl = cl; });
           /* every copy of a placed question (the same question asked in other
              batches) joins its concept too, so repeats are never left out */
@@ -3056,11 +3095,11 @@
       view.forEach(function (q) { var b = pick[q.dg]; if (!b || rxPick(q, b)) pick[q.dg] = q; });
       view = view.filter(function (q) { return pick[q.dg] === q; });
       view.forEach(function (q) { per[q.cl.id] = (per[q.cl.id] || 0) + 1; });
-      view = view.filter(function (q) { return per[q.cl.id] >= 2 || q.cl.uncl; });
+      view = view.filter(function (q) { return per[q.cl.id] >= 2 || q.cl.uncl || q.cl.fb; });
       if (S.gen !== false && SB.gen && SB.gen.length && SB.subj === SUBJ) {
         var more = S.f.more || [];
         SB.gen.forEach(function (q) {
-          if (!per[q.cl.id] || (per[q.cl.id] < 2 && !q.cl.uncl)) return;
+          if (!per[q.cl.id] || (per[q.cl.id] < 2 && !q.cl.uncl && !q.cl.fb)) return;
           var x = visibleRecorded(q);
           if (more.indexOf('Unanswered') >= 0 && x && !stay[q.id]) return;
           if (more.indexOf('Wrong') >= 0 && !(x && !x.ok)) return;

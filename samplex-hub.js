@@ -4000,11 +4000,13 @@
     if (sxBare(prompt).split(' ').filter(Boolean).length < 3) { prompt = ''; pre = 0; suf = 0; }
     if (!prompt) {
       /* Each stem "instruction: item", worded a little differently per row. */
-      var cut = rows.map(function (v) { var t = sxBare(reflow(v.raw.stem)), m = /^(.{0,160}?\b(?:match|matching|select)\b[^:]{0,140}):\s*(\S[\s\S]*)$/i.exec(t); return m && m[1].split(' ').length >= 3 && [m[1], m[2]]; });
-      if (cut.every(Boolean) && cut.filter(function (c, i) { return cut.map(function (d) { return d[1].toLowerCase(); }).indexOf(c[1].toLowerCase()) === i; }).length === cut.length) {
+      var cut = rows.map(function (v) { var t = sxBare(reflow(v.raw.stem)).replace(/^\s*matching\s*(?:type)?\s*[:.—–-]+\s*/i, ''), m = /^(.{0,160}?\b(?:match|matching|select)\b[^:]{0,140}):\s*(\S[\s\S]*)$/i.exec(t); return m && m[1].split(' ').length >= 3 && [m[1], m[2]]; });
+      /* Dec 26: strip the lead-in even when two items name the same thing
+         (a repeated item is shown as it is rather than with its lead-in). */
+      if (cut.every(Boolean)) {
         var tally = {}, best = cut[0][0];
         cut.forEach(function (c) { tally[c[0]] = (tally[c[0]] || 0) + 1; if (tally[c[0]] > tally[best]) best = c[0]; });
-        return { prompt: best, items: cut.map(function (c) { return sxgItemClean(c[1]); }) };
+        return { prompt: best, items: cut.map(function (c) { return sxgItemClean(c[1]).replace(/^((?:\*\*|<\/?u>|\s)*)([a-z])/, function (m, a, b) { return a + b.toUpperCase(); }); }) };
       }
     }
     else prompt = prompt.charAt(0).toUpperCase() + prompt.slice(1);

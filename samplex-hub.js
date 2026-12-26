@@ -2326,7 +2326,7 @@
     var code=stateKey(SUBJ,stateOwner);clearTimeout(saveT[code]);delete saveT[code];persistState(code,S);
   }
   function loadState() {
-    cancelTopicResume();S=blankState();stateOwner=owner();asking=true;viewKey=null;
+    cancelTopicResume();S=blankState();stateOwner=owner();asking=true;askForced=false;viewKey=null;
     var who=stateOwner,subject=SUBJ,code=stateKey(subject,who),hadLocal=false;
     try {
       var local=JSON.parse(localStorage.getItem(code)||'null');
@@ -2800,7 +2800,7 @@
         adopted = true;
       }
     }
-    if (adopted) { cancelTopicResume(); asking = true; }
+    if (adopted) { cancelTopicResume(); asking = true; askForced = false; }
     save();
   }
   function roundStatus(slot, status) { slot.status = status; if (asking && mounted && mounted.subj === slot.subj && D.length) renderCard(); }

@@ -83,7 +83,7 @@
     '#sxHub button:focus-visible,#sxHub input:focus-visible,#sxHub select:focus-visible{outline:2px solid var(--blue);outline-offset:2px}',
     '#sxHub .sxHead{display:grid;grid-template-columns:minmax(0,1fr) auto;border:1px solid var(--line);background:var(--p);border-radius:6px;overflow:hidden}',
     '#sxHub .sxHL{padding:14px 16px}',
-    '#sxHub .sxHR{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:10px 14px;min-width:118px;background:linear-gradient(135deg,var(--navy),var(--blue2));color:#fff;border-left:1px solid var(--line)}#sxHub .sxHR .sxBand,#sxHub .sxHR .sxModeLab{background:none!important;color:#fff;font:900 clamp(20px,4vw,30px)/1.05 Arial,Helvetica,sans-serif;letter-spacing:.04em;padding:0;min-width:0;border:0;display:block;text-align:center}#sxHub .sxTrendBtn{margin-top:6px;padding:3px 9px;border-radius:999px;border:1px solid rgba(212,175,55,.75);background:rgba(10,14,30,.55);color:#fff;font:700 11px/1.3 system-ui,-apple-system,Segoe UI,sans-serif;cursor:pointer;white-space:nowrap}#sxHub .sxTrendBtn:hover{background:rgba(10,14,30,.75)}#sxHub .sxTrendBtn[aria-pressed=true]{background:#d4af37;color:#111;border-color:#d4af37}',
+    '#sxHub .sxHR{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:2px;padding:10px 18px 10px 70px;min-width:118px;background:linear-gradient(90deg,transparent,var(--navy) 38%,var(--blue2));color:#fff;border:0}#sxHub .sxHR .sxModeLab,#sxHub .sxHR .sxBand{text-align:right!important}#sxHub .sxHR .sxBand,#sxHub .sxHR .sxModeLab{background:none!important;color:#fff;font:900 clamp(20px,4vw,30px)/1.05 Arial,Helvetica,sans-serif;letter-spacing:.04em;padding:0;min-width:0;border:0;display:block;text-align:center}#sxHub .sxTrendBtn{margin-top:6px;padding:3px 9px;border-radius:999px;border:1px solid rgba(212,175,55,.75);background:rgba(10,14,30,.55);color:#fff;font:700 11px/1.3 system-ui,-apple-system,Segoe UI,sans-serif;cursor:pointer;white-space:nowrap}#sxHub .sxTrendBtn:hover{background:rgba(10,14,30,.75)}#sxHub .sxTrendBtn[aria-pressed=true]{background:#d4af37;color:#111;border-color:#d4af37}',
     '#sxHub .sxTypeRow{align-items:center;gap:10px}#sxHub .sxTypeSel{font:700 14px Arial,Helvetica,sans-serif;padding:8px 10px;border:1px solid var(--line);border-radius:4px;background:var(--p);color:var(--ink);min-width:220px}',
     '#sxHub .sxTrendPick{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}#sxHub .sxTrendPick .sxBtn.s-on{border-color:var(--blue);color:var(--lfg);background:var(--lbg)}#sxHub .sxTrendDoc h3{margin:14px 0 6px;font-size:16px}#sxHub .sxTrendDoc h4{margin:12px 0 4px;font-size:14px}#sxHub .sxTrendDoc ul{margin:4px 0 8px 18px;padding:0}#sxHub .sxTrendDoc li{margin:3px 0}#sxHub .sxTrendDoc table{border-collapse:collapse;margin:6px 0 10px;font-size:13px}#sxHub .sxTrendDoc td,#sxHub .sxTrendDoc th{border:1px solid var(--line);padding:4px 8px;text-align:left}#sxHub .sxTrendDoc .sxTrendMeta{color:var(--mute);font-size:12px}',
     '#sxHub .sxHL .sxTitle{margin:0;font:700 clamp(18px,2.6vw,23px)/1.2 Arial,Helvetica,sans-serif;color:var(--ink);letter-spacing:-.2px}',
@@ -3225,11 +3225,19 @@
     if (n) n.textContent = on ? on + ' on' : '';
   }
   var TYPE_LABEL = { sbr: 'SBR', year: 'By batch', type: 'By question type', exam: 'By assessment', case: 'Case analysis', rep: 'Repeats', trend: 'Exam trends' };
+  function trendToggle() { if (S.tab === 'trend') { S.tab = 'sbr'; sbrOpen = true; } else { S.prevTab = S.tab; S.tab = 'trend'; sbrOpen = false; } touch(); all(); var c = document.getElementById('sxHub'); if (c && S.tab === 'trend') { var r = c.getBoundingClientRect(); if (r.top < 0 || r.top > window.innerHeight * 0.6) window.scrollTo(0, window.scrollY + r.top - 8); } }
+  function placeTrendBtn() {
+    var wrap = document.querySelector('#home .lnHeroBtns'), b = document.getElementById('sxTrendBtn');
+    if (!wrap) { var hr = document.querySelector('#sxHub .sxHR'); if (!hr) return b; if (!b) { b = document.createElement('button'); b.type = 'button'; b.id = 'sxTrendBtn'; b.textContent = '\uD83D\uDCC8 Exam trends'; b.onclick = trendToggle; } b.className = 'sxTrendBtn'; if (b.parentNode !== hr) hr.appendChild(b); return b; }
+    if (!b) { b = document.createElement('button'); b.type = 'button'; b.id = 'sxTrendBtn'; b.className = 'lnHeroTab sxTrendHero'; b.textContent = '\uD83D\uDCC8 Exam trends'; b.setAttribute('aria-pressed', 'false'); b.onclick = trendToggle; }
+    if (b.parentNode !== wrap) wrap.appendChild(b);
+    return b;
+  }
   function syncTypeUi() {
-    var sel = $('#sxType'), lab = $('#sxModeLab'), tb = $('#sxTrendBtn');
+    var sel = $('#sxType'), lab = $('#sxModeLab'), tb = placeTrendBtn();
     if (sel && S.tab !== 'trend' && sel.value !== S.tab) sel.value = TYPE_LABEL[S.tab] ? S.tab : 'sbr';
     if (lab) lab.textContent = TYPE_LABEL[S.tab] || 'SBR';
-    if (tb) tb.setAttribute('aria-pressed', String(S.tab === 'trend'));
+    if (tb) { tb.setAttribute('aria-pressed', String(S.tab === 'trend')); if (tb.classList.contains('lnHeroTab')) tb.classList.toggle('on', S.tab === 'trend'); }
   }
   function renderFilters() {
     var rows = {
@@ -4977,7 +4985,7 @@ function comparisonBoxes(parts, neutralFace) {
     var sec = document.createElement('section');
     sec.id = 'sxHub';
     sec.innerHTML =
-      '<div class="sxHead"><div class="sxHL"><div class="sxTitle" role="heading" aria-level="2">Samplex · ' + esc(subjectName()) + '</div><p id="sxSub">Loading…</p><button class="sxBtn" id="sxSync" aria-live="polite">Waiting for response sync…</button>' + subjectSwitcher() + '</div><div class="sxHR"><div class="sxBand">' + esc(SUBJ) + '</div><div class="sxModeLab" id="sxModeLab">SBR</div><button type="button" class="sxTrendBtn" id="sxTrendBtn" aria-pressed="false">📈 Exam trends</button></div></div>' +
+      '<div class="sxHead"><div class="sxHL"><div class="sxTitle" role="heading" aria-level="2">Samplex · ' + esc(subjectName()) + '</div><p id="sxSub">Loading…</p><button class="sxBtn" id="sxSync" aria-live="polite">Waiting for response sync…</button>' + subjectSwitcher() + '</div><div class="sxHR"><div class="sxBand">' + esc(SUBJ) + '</div><div class="sxModeLab" id="sxModeLab">SBR</div></div></div>' +
       '<div class="sxBar"><div class="sxPill" id="sxScore">0 / 0 correct</div><div class="sxBtns">' +
       '<button class="sxBtn" id="sxToLessons">Lessons ↓</button><button class="sxBtn" id="sxFlagsBtn" hidden>⚑ COTE</button></div></div>' +
       '<div class="sxFlagsPanel" id="sxFlagsPanel" hidden></div>' +
@@ -5242,7 +5250,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (t.dataset.crnew || t.dataset.crmis) { crStart(t.dataset.crnew || t.dataset.crmis, !!t.dataset.crmis); return; }
     if (t.dataset.clgo) { idx = S.tab === 'sbr' ? sbNextIn(+t.dataset.clgo) : +t.dataset.clgo; asking = false; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); return; }
     if (t.classList.contains('sxTab')) { sbrOpen = false; S.tab = t.dataset.tab; touch(); all(); return; }
-    if (t.id === 'sxTrendBtn') { if (S.tab === 'trend') { S.tab = 'sbr'; } else { S.prevTab = S.tab; S.tab = 'trend'; } sbrOpen = false; touch(); all(); return; }
+    
     if (t.dataset.trend) { trendPick = t.dataset.trend; renderCard(); return; }
     if (t.dataset.more) { chipOpen[t.dataset.more] = !chipOpen[t.dataset.more]; renderFilters(); return; }
     if (t.dataset.gp) { gridPage = Math.max(0, (gridPage < 0 ? Math.floor(idx / GRID_PAGE) : gridPage) + (+t.dataset.gp)); renderGrid(); return; }

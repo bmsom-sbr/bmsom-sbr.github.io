@@ -1650,10 +1650,44 @@
   /* iPad Safari can report a screen bottom that is higher than the real one (after a window resize in
      Stage Manager, the keyboard, a toolbar change or zoom). Everything pinned to the bottom then floats
      mid-page. The visual viewport still knows the real bottom: shift the bottom bars by the difference. */
-  var vvDy = 0, vvBig = null;
+  var vvDy = 0, vvBig = null, vvProbe = null, vvNudgeAt = 0, vvTouchY = 0;
+  /* Dec 26: in an iPad split view or Stage Manager window, Safari can keep a stale, much shorter screen
+     height after the window changes size. Fixed and sticky things (Prev / Next, the up arrow) then sit on
+     that stale bottom, in the middle of the screen, and the visual viewport may report the same stale
+     height. Other measures still know the real height: CSS large/dynamic viewport units, the root box,
+     and where fingers actually touch the screen. The largest believable one is taken as the real bottom,
+     and the page is nudged by one pixel so Safari recomputes its own height. */
+  function vvRealH() {
+    if (!vvProbe && document.body) {
+      vvProbe = document.createElement('div');
+      vvProbe.setAttribute('aria-hidden', 'true');
+      vvProbe.style.cssText = 'position:fixed;left:-9px;top:0;width:1px;height:100vh;height:100lvh;visibility:hidden;pointer-events:none;z-index:-1';
+      document.body.appendChild(vvProbe);
+    }
+    var ih = window.innerHeight, hs = [ih];
+    if (vvProbe) hs.push(vvProbe.getBoundingClientRect().height);
+    hs.push(document.documentElement.clientHeight);
+    if (vvTouchY) hs.push(vvTouchY + 2);
+    var cap = (window.outerHeight || 0) > 0 ? window.outerHeight : 1e9;
+    return Math.max.apply(null, hs.filter(function (h) { return h > 0 && h <= cap + 4; }));
+  }
+  ['touchstart', 'touchmove'].forEach(function (ev) {
+    window.addEventListener(ev, function (e) {
+      var t = e.touches && e.touches[0]; if (!t) return;
+      if (t.clientY > window.innerHeight + 20 && t.clientY > vvTouchY) { vvTouchY = Math.round(t.clientY); vvFix(); }
+    }, { passive: true });
+  });
+  window.addEventListener('resize', function () { vvTouchY = 0; });
   function vvFix() {
     var vv = window.visualViewport; if (!vv) return;
     var d = Math.round(vv.offsetTop + vv.height - window.innerHeight);
+    var rh = vvRealH(), gap = Math.round(rh - window.innerHeight);
+    if (gap > Math.max(40, window.innerHeight * 0.1)) {
+      /* the real screen is taller than Safari's own height: ask Safari to recompute once in a while */
+      var now0 = Date.now();
+      if (now0 - vvNudgeAt > 3000) { vvNudgeAt = now0; try { var y0 = window.scrollY; window.scrollTo(window.scrollX, y0 + 1); window.scrollTo(window.scrollX, y0); } catch (e) {} }
+      if (gap > d) d = gap;
+    }
     /* Dec 25: only small, real gaps are corrected. While pinch-zoomed, while the keyboard is up (typing in
        Find), or when the two heights disagree by a large amount for a moment (Safari toolbar animating),
        the shift lifted Prev / Next to the middle of the screen and it flickered there. */

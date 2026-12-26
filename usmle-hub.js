@@ -1506,14 +1506,14 @@
     var refs = q.raw.recallVisuals || [];
     var listed = refs.filter(function(v) {
       return v && v.phase === phase && typeof v.src === 'string' &&
-        /^\/usmle\/figures\/mock-recalls\/p\d{3,5}-\d+\.jpg$/.test(v.src);
+        (/^\/usmle\/figures\/mock-recalls\/p\d{3,5}-\d+\.jpg$/.test(v.src) || /^\/usmle\/figures\/nbmsom\/f\d{1,2}-p\d{3,5}-\d+\.jpg$/.test(v.src));
     });
     if (!listed.length) return '';
     return '<div class="usFig usRecallFigures">' + listed.map(function(v) {
       return '<figure class="usCut" style="margin:6px 0;max-width:100%">' +
         img(v.src, phase === 'question' ? 'Question exhibit' : 'Supplemental figure') +
         '<figcaption style="font-size:12px;line-height:1.45">' +
-        esc((v.caption || '') + ' · Supplied 2014 archive, p. ' + v.page) +
+        esc((v.caption || '') + (v.sourceForm ? ' · Source form ' + v.sourceForm + ', p. ' : ' · Supplied 2014 archive, p. ') + v.page) +
         '</figcaption></figure>';
     }).join('') + '</div>';
   }
@@ -1730,14 +1730,15 @@
     var seen=new Set();
     return items.map(function(x){
       if(!x||typeof x.id!=='string'||!x.id.trim()||seen.has(x.id)||typeof x.stem!=='string'||!x.stem.trim()||!x.choices||typeof x.key!=='string'||!x.choices[x.key]) throw Error('Malformed question record');
-      var opts={},why={};
+      var opts={},why={},refs=visuals&&(visuals[x.id]||visuals[x.canonicalId]||visuals[String(x.id).replace(/^NBMSOM-/i,'')])||[];
+      if(!Array.isArray(refs))refs=[];
       Object.keys(x.choices).sort().forEach(function(k){if(!/^[A-K]$/.test(k)||typeof x.choices[k]!=='string'||!x.choices[k].trim())throw Error('Malformed choice');opts[k]=x.choices[k];if(x.perChoice&&typeof x.perChoice[k]==='string')why[k]=x.perChoice[k];});
       if(Object.keys(opts).length<2)throw Error('Malformed options');
       seen.add(x.id);
       return prep({id:x.id,stem:x.stem,choices:opts,correctAnswer:x.key,rationale:(x.rationale||'No source rationale was supplied.')+(x.reconstructionNote?'\n\nReconstruction note: '+x.reconstructionNote:''),choiceRationales:why,
         discipline:x.topic||'Unclassified',lessonLabel:x.topic||'Unclassified',assessmentLabel:x.edition||'Unclassified assessment',
         sourceTitle:x.sourcePage||x.edition||'',questionBankCategory:nb===NB.Recall?'MOCK_RECALLS_RECON':'NBMSOM_COMPLETE',completeBank:true,ungraded:!!x.ungraded,
-        grading:x.grading||'Practice study key',recallVisuals:nb===NB.Recall&&visuals&&Array.isArray(visuals[x.id])?visuals[x.id]:[],imageNeeded:!!x.imageNeeded,canonicalId:x.canonicalId||'',sourceBlock:x.block||'',sourceItem:x.item||''});
+        grading:x.grading||'Practice study key',recallVisuals:refs,imageNeeded:!!x.imageNeeded&&!refs.some(function(v){return v&&v.phase==='question';}),canonicalId:x.canonicalId||'',sourceBlock:x.block||'',sourceItem:x.item||''});
     });
   }
   function fillNbmsom(){
@@ -1772,7 +1773,7 @@
             combined.forEach(function(q){if(ids.has(q.id))throw Error('Duplicate question ID');ids.add(q.id);});
             SUBJ=nb.code;m.subj=SUBJ;loadState();usResetView();restoreUsmleView=false;loading=false;
             show(SUBJ,combined,false);
-            $('#usSub').textContent=recall?combined.length.toLocaleString()+' Mock Recalls questions · '+total.toLocaleString()+' imported practice reconstructions + '+base.length.toLocaleString()+' original mock questions · All available'+(figureWarning?' · Figures temporarily unavailable; reload to retry':''):total.toLocaleString()+' / '+total.toLocaleString()+' NBMSOM questions · All imported questions available · Practice bank';
+            $('#usSub').textContent=recall?combined.length.toLocaleString()+' Mock Recalls questions · '+total.toLocaleString()+' imported practice reconstructions + '+base.length.toLocaleString()+' original mock questions · All available'+(figureWarning?' · Figures temporarily unavailable; reload to retry':''):total.toLocaleString()+' / '+total.toLocaleString()+' NBMSOM questions · All imported questions available · Practice bank'+(figureWarning?' · Figures temporarily unavailable; reload to retry':'');
           }catch(e){fail(e);}
           return;
         }
@@ -1787,7 +1788,9 @@
       ]).then(function(docs){
         if(!current())return;base=nbMap(docs[0],nb);visuals=docs[1];fetchPage(0,0);
       }).catch(fail);
-    }else fetchPage(0,0);
+    }else{
+      fetch('/usmle/data/nbmsom-figures-v1.json',{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){if(!r.ok)throw Error('Exhibits unavailable');return r.json();}).then(function(doc){if(!doc||doc.version!==1||doc.bank!=='nbmsom-public-complete'||!doc.items||typeof doc.items!=='object')throw Error('Malformed exhibits');return doc.items;}).catch(function(){figureWarning=true;return {};}).then(function(items){if(!current())return;visuals=items;fetchPage(0,0);});
+    }
   }
   function selectUsBank(bank) {
     if(!mounted)return;

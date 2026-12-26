@@ -1351,6 +1351,416 @@
         "sourceForm": "30",
         "sourceItem": "NBME30-SOURCE-199"
       }
+    ],
+    "Form29-B1-25": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p025-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 25,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B1-25"
+      }
+    ],
+    "Form29-B1-07": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p007-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 7,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B1-07"
+      }
+    ],
+    "Form29-B1-09": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p009-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 9,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B1-09"
+      }
+    ],
+    "Form29-B1-15": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p015-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 15,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B1-15"
+      }
+    ],
+    "Form29-B1-19": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p019-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 19,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B1-19"
+      }
+    ],
+    "Form29-B1-27": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p027-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 27,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B1-27"
+      }
+    ],
+    "Form29-B3-03": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p103-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 103,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B3-03"
+      }
+    ],
+    "Form29-B1-36": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p036-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 36,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B1-36"
+      }
+    ],
+    "Form29-B1-38": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p038-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 38,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B1-38"
+      }
+    ],
+    "Form29-B1-48": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p048-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 48,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B1-48"
+      }
+    ],
+    "Form29-B2-07": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p057-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 57,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B2-07"
+      }
+    ],
+    "Form29-B2-08": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p058-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 58,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B2-08"
+      }
+    ],
+    "Form29-B2-10": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p060-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 60,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B2-10"
+      }
+    ],
+    "Form29-B2-12": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p062-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 62,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B2-12"
+      }
+    ],
+    "Form29-B2-14": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p064-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 64,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B2-14"
+      }
+    ],
+    "Form29-B2-23": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p073-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 73,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B2-23"
+      }
+    ],
+    "Form29-B2-27": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p077-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 77,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B2-27"
+      }
+    ],
+    "Form29-B2-41": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p091-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 91,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B2-41"
+      }
+    ],
+    "Form29-B2-42": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p092-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 92,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B2-42"
+      }
+    ],
+    "Form29-B2-49": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p099-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 99,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B2-49"
+      }
+    ],
+    "Form29-B3-05": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p105-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 105,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B3-05"
+      }
+    ],
+    "Form29-B2-11": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p061-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 61,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B2-11"
+      }
+    ],
+    "Form29-B3-10": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p110-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 110,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B3-10"
+      }
+    ],
+    "Form29-B3-21": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p121-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 121,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B3-21"
+      }
+    ],
+    "Form29-B3-22": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p122-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 122,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B3-22"
+      }
+    ],
+    "Form29-B3-26": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p126-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 126,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B3-26"
+      }
+    ],
+    "Form29-B3-49": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p149-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 149,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B3-49"
+      }
+    ],
+    "Form29-B1-24": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p024-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 24,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B1-24"
+      }
+    ],
+    "Form29-B3-18": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p118-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 118,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B3-18"
+      }
+    ],
+    "Form29-B3-29": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p129-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 129,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B3-29"
+      }
+    ],
+    "Form29-B4-04": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p154-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 154,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B4-04"
+      }
+    ],
+    "Form29-B4-06": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p156-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 156,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B4-06"
+      }
+    ],
+    "Form29-B4-25": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p175-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 175,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B4-25"
+      }
+    ],
+    "Form29-B4-29": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p179-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 179,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B4-29"
+      }
+    ],
+    "Form29-B4-31": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p181-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 181,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B4-31"
+      }
+    ],
+    "Form29-B4-36": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p186-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 186,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B4-36"
+      }
+    ],
+    "Form29-B4-39": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p189-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 189,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B4-39"
+      }
+    ],
+    "Form29-B4-41": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p191-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 191,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B4-41"
+      }
+    ],
+    "Form29-B4-43": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p193-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 193,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B4-43"
+      }
+    ],
+    "Form29-B4-50": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p200-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 200,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B4-50"
+      }
+    ],
+    "Form29-B3-16": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p116-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 116,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B3-16"
+      }
     ]
   }
 }

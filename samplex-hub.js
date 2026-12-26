@@ -1418,7 +1418,6 @@
       '<div class="sxClProg" title="' + L.done + ' of ' + L.total + ' answered in ' + esc(L.short) + '"><i style="width:' + pct + '%"></i></div>' +
       /* counters (question x of y, answered in lesson) dropped: the dots and the side panel show both */
       '<div class="sxClDots">' + dots + '</div>' + '' + crBox +
-      (genAll ? '<div class="sxGenRow"><button type="button" class="sxBtn sxGenBtn' + (S.gen ? ' s-on' : '') + '" data-gen="1" aria-pressed="' + (S.gen ? 'true' : 'false') + '">' + (S.gen ? '✓ Generated questions included' : '➕ Include generated questions') + '</button></div>' : '') +
       '<div class="sxClNav">' +
       '<div class="sxClBtns"><button type="button" class="sxBtn" data-clgo="' + (at > 0 ? all[at - 1].at : '') + '"' + (at > 0 ? '' : ' disabled') + '>◀ Previous concept</button>' +
       '<button type="button" class="sxBtn" data-clgo="' + (at < all.length - 1 ? all[at + 1].at : '') + '"' + (at < all.length - 1 ? '' : ' disabled') + '>Next concept ▶</button></div></div></div>';
@@ -3050,7 +3049,7 @@
       view = view.filter(function (q) { return pick[q.dg] === q; });
       view.forEach(function (q) { per[q.cl.id] = (per[q.cl.id] || 0) + 1; });
       view = view.filter(function (q) { return per[q.cl.id] >= 2 || q.cl.uncl; });
-      if (S.gen && SB.gen && SB.gen.length && SB.subj === SUBJ) {
+      if (S.gen !== false && SB.gen && SB.gen.length && SB.subj === SUBJ) {
         var more = S.f.more || [];
         SB.gen.forEach(function (q) {
           if (!per[q.cl.id] || (per[q.cl.id] < 2 && !q.cl.uncl)) return;
@@ -3249,6 +3248,11 @@
       sf: chipRow('Source file', 'sf', SFO),
       rc: S.tab === 'rep' ? chipRow('Asked in', 'rc', ['4+ batches', '3 batches', '2 batches']) : ''
     };
+    var genN = (SB.gen && SB.subj === SUBJ) ? SB.gen.length : 0;
+    if (genN && S.tab === 'sbr') {
+      var gOn = S.gen !== false, gchip = '<button class="sxChip ' + (gOn ? 's-on' : '') + '" data-gen="1" aria-pressed="' + (gOn ? 'true' : 'false') + '" title="' + (gOn ? 'Tap to hide generated questions' : 'Tap to show generated questions') + '">' + (gOn ? '✓ ' : '') + 'Generated<b>' + genN + '</b></button>';
+      rows.ty = rows.ty ? rows.ty.replace(/<\/div><\/div>$/, gchip + '</div></div>') : '<div class="sxRow"><span class="sxLab">Type</span><div class="sxChips">' + gchip + '</div></div>';
+    }
     var order = S.tab === 'rep' ? ['rc', 'yr', 'sh', 'tp', 'ty', 'sf', 'src'] : S.tab === 'sbr' ? ['yr', 'ty', 'sf', 'src'] : S.tab === 'type' ? ['ty', 'yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'case' ? ['yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'exam' ? ['yr', 'as', 'sh', 'ty', 'sf', 'src'] : ['yr', 'sh', 'tp', 'ty', 'sf', 'src'];
     var focused = document.activeElement && document.activeElement.id;
     if (S.tab === 'stats') $('#sxFilters').innerHTML = chipRow('Lesson', 'tp', TPO) + chipRow('Batch', 'yr', YRO);
@@ -5247,7 +5251,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (t.dataset.ask) { askPick(t.dataset.ask); return; }
     if (t.id === 'sxSaveNote') { retryMs = 0; flush(); return; }
     if (t.dataset.pad) { padAct(t.dataset.pad); return; }
-    if (t.dataset.gen) { S.gen = !S.gen; var keep = view[idx]; touch(); all(); if (keep && view.indexOf(keep) >= 0) { idx = view.indexOf(keep); soft(); } return; }
+    if (t.dataset.gen) { S.gen = S.gen === false; var keep = view[idx]; touch(); all(); if (keep && view.indexOf(keep) >= 0) { idx = view.indexOf(keep); soft(); } return; }
     if (t.dataset.sbol) { sbOutline = !sbOutline; try { localStorage.setItem('sxSbOutlineM', sbOutline ? '1' : '0'); } catch (e2) {} soft(); var tg = $('.sxOlTog'); if (tg) tg.focus({ preventScroll: true }); return; }
     if (t.dataset.sbles != null) { var lk = +t.dataset.sbles, isOpen = $('[data-sbles="' + lk + '"]').getAttribute('aria-expanded') === 'true'; sbOpen[lk] = !isOpen; soft(); var lb = $('[data-sbles="' + lk + '"]'); if (lb) lb.focus({ preventScroll: true }); return; }
     if (t.dataset.crnew || t.dataset.crmis) { crStart(t.dataset.crnew || t.dataset.crmis, !!t.dataset.crmis); return; }

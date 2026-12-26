@@ -4992,7 +4992,7 @@ function comparisonBoxes(parts, neutralFace) {
     var sec = document.createElement('section');
     sec.id = 'sxHub';
     sec.innerHTML =
-      '<div class="sxHead"><div class="sxHL"><div class="sxTitle" role="heading" aria-level="2">Samplex · ' + esc(subjectName()) + '</div><p id="sxSub">Loading…</p><button class="sxBtn" id="sxSync" aria-live="polite">Waiting for response sync…</button>' + subjectSwitcher() + '</div><div class="sxHR"><div class="sxBand">' + esc(SUBJ) + '</div><div class="sxModeLab" id="sxModeLab">SBR</div></div></div>' +
+      '<div class="sxHead"><div class="sxHL"><div class="sxTitle" role="heading" aria-level="2">' + esc(subjectName()) + '</div><p id="sxSub">Loading…</p><button class="sxBtn" id="sxSync" aria-live="polite">Waiting for response sync…</button>' + subjectSwitcher() + '</div><div class="sxHR"><div class="sxBand">' + esc(SUBJ) + '</div><div class="sxModeLab" id="sxModeLab">SBR</div></div></div>' +
       '<div class="sxBar"><div class="sxPill" id="sxScore">0 / 0 correct</div><div class="sxBtns">' +
       '<button class="sxBtn" id="sxToLessons">Lessons ↓</button><button class="sxBtn" id="sxFlagsBtn" hidden>⚑ COTE</button></div></div>' +
       '<div class="sxFlagsPanel" id="sxFlagsPanel" hidden></div>' +
@@ -5135,7 +5135,7 @@ function comparisonBoxes(parts, neutralFace) {
     var band = $('.sxBand', mounted.sec); if (band) band.textContent = code;
     var title = $('.sxTitle', mounted.sec);
     var nice = (subjectList().filter(function (x) { return x.code === code; })[0] || {}).name || code;
-    if (title) title.textContent = 'Samplex · ' + nice;
+    if (title) title.textContent = nice;
     var sub = $('#sxSub', mounted.sec); if (sub) sub.textContent = 'Loading…';
     $('#sxFilters').hidden = false;
     $('#sxFilters').innerHTML = '<div class="sxLoad" id="sxLoad" style="margin:0">Loading questions…</div>';

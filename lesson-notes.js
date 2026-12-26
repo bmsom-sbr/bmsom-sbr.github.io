@@ -1493,7 +1493,7 @@
     var uf = window.bmsomSubjectUnits, ut = function (u) { return u + (u === 1 ? ' unit' : ' units'); };
     if (uf) document.querySelectorAll('#sxHub.sxHubHome').forEach(function (hub) {
       var sel = hub.querySelector('#sxSubj'), ti = hub.querySelector('.sxHL .sxTitle');
-      if (sel) [].forEach.call(sel.options, function (o) { var u = uf(o.value); if (u && !o.dataset.u) { o.dataset.u = '1'; o.textContent = o.textContent + ' \u00b7 ' + ut(u); } });
+      /* units show beside the title only, not in the Subject picker */
       if (ti && sel) {
         var u = uf(sel.value), sp = ti.querySelector('.lnUnits');
         if (!u) { if (sp) sp.remove(); }

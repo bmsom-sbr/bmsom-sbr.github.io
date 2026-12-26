@@ -4609,10 +4609,10 @@ function comparisonBoxes(parts, neutralFace) {
         : 'No question in this view was asked in two different batches. Tap “All” in a row to widen the filters.') + '</div>';
       return;
     }
+    /* While the bank is still arriving, wait for the question you were on instead of showing (and saving) another one. */
+    var want0 = !(asking && askForced) && ((liveResume && liveResume.id) || S.pos[posKey()]);
+    if (loading && want0 && !view.some(function (x) { return x.id === want0; })) { el.innerHTML = '<div class="sxEmpty">Opening the question you were on…</div>'; return; }
     if (asking && !askForced) {
-      /* While the bank is still arriving, wait for the question you were on instead of jumping to the first open one. */
-      var want0 = (liveResume && liveResume.id) || S.pos[posKey()];
-      if (loading && want0 && !view.some(function (x) { return x.id === want0; })) { el.innerHTML = '<div class="sxEmpty">Opening the question you were on…</div>'; return; }
       var at0 = nextOpen(); if (at0 >= 0) { idx = at0; asking = false; shownAt = Date.now(); }
     }
     if (asking) { renderAsk(el); return; }

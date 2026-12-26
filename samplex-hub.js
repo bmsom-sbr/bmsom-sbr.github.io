@@ -3378,7 +3378,7 @@
   }
   /* Exam trends are written analyses, one per upcoming exam, kept in
      exam-trends/<SUBJECT>.json: {"items":[{"id","label","updated","html"}]}. */
-  var TREND_VER = '1', TRF = {}, trendPick = '';
+  var TREND_VER = '2', TRF = {}, trendPick = '';
   function trendLoad(subj) {
     if (TRF[subj]) return TRF[subj];
     TRF[subj] = { state: 'loading', data: null };

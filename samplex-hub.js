@@ -2949,7 +2949,7 @@
     asking = false; shownAt = Date.now(); soft();
     $('#sxCard').scrollIntoView({ block: 'start' });
   }
-  function askAgain() { asking = true; askForced = true; if (S.tab === 'stats' || S.tab === 'trend') S.tab = 'year'; all(); $('#sxCard').scrollIntoView({ block: 'nearest' }); }
+  function askAgain() { asking = true; askForced = true; if (S.tab === 'stats' || S.tab === 'trend') S.tab = 'sbr'; all(); $('#sxCard').scrollIntoView({ block: 'nearest' }); }
 
   function pass(q, skip) {
     var f = S.f;

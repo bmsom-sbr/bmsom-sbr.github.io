@@ -708,7 +708,11 @@
   }
   function yearOf(q) {
     var n = batchFrom(q.batchYear) || batchFrom(q.samplexBatch) || batchFrom(q.sourceYearBatch);
-    return n ? 'Batch ' + n : 'Batch unknown';
+    if (n) return 'Batch ' + n;
+    /* A source that only gives a span of batches (for example 2014-2017) shows that span, not a single guessed year. */
+    var rg = String(q.batchYear == null ? '' : q.batchYear).match(/^\s*((?:19|20)\d{2})\s*[-\u2013]\s*((?:19|20)\d{2})\s*$/);
+    if (rg && +rg[1] >= BATCH_MIN && +rg[2] <= BATCH_MAX && +rg[1] < +rg[2]) return 'Batch ' + rg[1] + '\u2013' + rg[2];
+    return 'Batch unknown';
   }
   function yearRank(y) { var m = String(y).match(/\d{4}/); return m ? +m[0] : -1; }
   /* A question belongs to the shift of its lesson, as set in the subject's
@@ -1220,7 +1224,7 @@
               var q = prep(raw, 1e6 + n++, subj);
               q.gen = true; q.cl = c; q.dg = q.id; q.ry = -1; q.rs = null; q.rc = '';
               q.yr = '✨ Generated'; q.ex = 'Patterned on samplex'; q.exRaw = ''; q.sf = 'Generated'; q.src = 'Generated';
-              if (raw.fromIdent) { var oq = byId[raw.fromIdent]; q.idmc = true; q.yr = '🧩 From identification · ' + (oq && oq.yr ? oq.yr : raw.fromIdentYear || ''); q.ex = 'Made from an identification question'; }
+              if (raw.fromIdent) { var oq = byId[raw.fromIdent]; q.idmc = true; q.yr = '🧩 From identification · ' + (oq && oq.yr && !/unknown/i.test(oq.yr) ? oq.yr : raw.fromIdentYear || (oq && oq.yr) || ''); q.ex = 'Made from an identification question'; }
               gen.push(q);
             });
           });
@@ -4603,7 +4607,12 @@ function comparisonBoxes(parts, neutralFace) {
         : 'No question in this view was asked in two different batches. Tap “All” in a row to widen the filters.') + '</div>';
       return;
     }
-    if (asking && !askForced) { var at0 = nextOpen(); if (at0 >= 0) { idx = at0; asking = false; shownAt = Date.now(); } }
+    if (asking && !askForced) {
+      /* While the bank is still arriving, wait for the question you were on instead of jumping to the first open one. */
+      var want0 = (liveResume && liveResume.id) || S.pos[posKey()];
+      if (loading && want0 && !view.some(function (x) { return x.id === want0; })) { el.innerHTML = '<div class="sxEmpty">Opening the question you were on…</div>'; return; }
+      var at0 = nextOpen(); if (at0 >= 0) { idx = at0; asking = false; shownAt = Date.now(); }
+    }
     if (asking) { renderAsk(el); return; }
     var q = view[idx], r = q.raw, x = S.ans[q.id], h = S.hint[q.id] || 0;
     S.pos[posKey()] = q.id;

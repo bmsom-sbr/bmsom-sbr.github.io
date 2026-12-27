@@ -18743,7 +18743,7 @@
           "topic": "Respiratory Drugs",
           "lectureLabel": "Respiratory Drugs",
           "questionType": "MCQ",
-          "stem": "ICS-formoterol can be used as BOTH **<u>reliever</u>** and controller because **<u>formoterol</u>** has:",
+          "stem": "Which pharmacologic feature allows selected low-dose ICS–formoterol combinations to serve as both maintenance and reliever therapy in adults with asthma prescribed MART?",
           "choices": {
             "A": "Slow onset and short action",
             "B": "Rapid onset and long action",
@@ -18752,12 +18752,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Rapid onset and long action",
-          "rationale": "Formoterol acts within minutes and lasts 12 hours, so budesonide-formoterol can be taken daily and as needed (maintenance and reliever therapy).",
+          "rationale": "Formoterol's rapid onset and prolonged action support maintenance-and-reliever therapy with specifically studied ICS–formoterol combinations. Not every ICS/LABA product is suitable, formoterol alone is inappropriate, and clinical escalation for severe symptoms may be necessary. Source: GINA 2026 strategy report.",
           "choiceRationales": {
-            "A": "**<u>Salmeterol</u>** has slow onset.",
-            "B": "Formoterol has **<u>rapid onset and long action</u>**.",
-            "C": "Formoterol is not **<u>anticholinergic</u>**.",
-            "D": "**<u>Formoterol</u>** is a beta-2 agonist."
+            "A": "Slow onset is unsuitable for reliever use.",
+            "B": "Rapid onset plus long action permits the dual role in studied ICS–formoterol regimens.",
+            "C": "Formoterol stimulates beta2 receptors, not muscarinic blockade.",
+            "D": "Beta2 agonism is its bronchodilator mechanism."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -25357,7 +25357,7 @@
           "topic": "Diuretics",
           "lectureLabel": "Diuretics",
           "questionType": "MCQ",
-          "stem": "IV **<u>furosemide</u>** relieves dyspnea in **<u>acute pulmonary edema</u>** even before diuresis because it:",
+          "stem": "Which vascular effect has been reported in some studies soon after IV furosemide administration, before substantial diuresis?",
           "choices": {
             "A": "Raises venous capacitance",
             "B": "Dilates the bronchi",
@@ -25366,12 +25366,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Raises venous capacitance",
-          "rationale": "Prostaglandin-mediated venodilation lowers pulmonary pressure within minutes.",
+          "rationale": "Some heart-failure studies describe acute venodilation and increased venous capacitance after IV furosemide, potentially mediated by prostaglandins. Other studies have not observed immediate pulmonary fluid reduction before diuresis, and early preload may rise. Clinical benefit primarily reflects decongestion, not guaranteed immediate extrarenal relief. Sources: PMID 11300428, 2361377, 41773006.",
           "choiceRationales": {
-            "A": "**<u>Raises venous capacitance</u>**: Prostaglandin-mediated venodilation lowers preload and pulmonary pressure within minutes.",
-            "B": "**<u>Dilates the bronchi</u>**: Furosemide is not a bronchodilator.",
-            "C": "**<u>Raises myocardial contractility</u>**: Furosemide has no inotropic effect.",
-            "D": "**<u>Blocks beta receptors</u>**: Furosemide does not block beta receptors."
+            "A": "Increased venous capacitance has been observed, but early effects vary with clinical context.",
+            "B": "Furosemide is not a bronchodilator.",
+            "C": "Furosemide is not a direct positive inotrope.",
+            "D": "Furosemide is not a beta-receptor antagonist."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -25647,7 +25647,7 @@
           "topic": "Diuretics",
           "lectureLabel": "Diuretics",
           "questionType": "MCQ",
-          "stem": "**<u>Ethacrynic acid</u>** is more likely than furosemide to cause:",
+          "stem": "Which serious sensory toxicity is a recognized risk of ethacrynic acid, especially at excessive IV exposure?",
           "choices": {
             "A": "Hyperkalemia",
             "B": "Hypercalciuria reduction",
@@ -25656,12 +25656,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Ototoxicity",
-          "rationale": "Ethacrynic acid is the loop diuretic without a sulfonamide group, so it suits sulfa-allergic patients, but it is the most ototoxic loop diuretic.",
+          "rationale": "Ethacrynic acid can cause ototoxicity, sometimes persistent, especially with renal impairment, excessive IV doses or other ototoxic drugs. It lacks a sulfonamide group, but routine substitution solely for sulfonamide antibiotic allergy is not warranted; furosemide also can cause hearing injury. Sources: FDA ethacrynic acid label; PMID 14573734.",
           "choiceRationales": {
-            "A": "Loop diuretics cause **<u>hypokalemia</u>**, not hyperkalemia.",
-            "B": "Loop diuretics increase **<u>urinary calcium</u>**.",
-            "C": "Ethacrynic acid is the most **<u>ototoxic</u>** loop diuretic.",
-            "D": "It has no sulfonamide group, so it is used in **<u>sulfa allergy</u>**."
+            "A": "Loop diuretics commonly lower potassium through increased renal excretion.",
+            "B": "Loop diuretics generally increase urinary calcium rather than reducing it.",
+            "C": "Ototoxicity is a recognized serious adverse effect of ethacrynic acid.",
+            "D": "It lacks a sulfonamide group, but that alone does not establish a need to replace other loop diuretics in antibiotic sulfonamide allergy."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -29384,7 +29384,7 @@
           "topic": "Antihypertensives",
           "lectureLabel": "Antihypertensives",
           "questionType": "MCQ",
-          "stem": "Which **<u>antihypertensive</u>** should be avoided in a patient with **<u>gout</u>**?",
+          "stem": "In an adult with gout taking antihypertensive therapy, which listed drug should be considered for replacement when clinically feasible because it may increase serum urate?",
           "choices": {
             "A": "Losartan potassium",
             "B": "Prazosin hydrochloride",
@@ -29393,12 +29393,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Hydrochlorothiazide",
-          "rationale": "Thiazides raise uric acid. Losartan modestly lowers it.",
+          "rationale": "The ACR conditionally recommends switching hydrochlorothiazide when feasible and preferentially choosing losartan when feasible in people with gout. This is not an absolute contraindication or a reason to abruptly stop treatment; blood pressure control and other indications matter. Source: ACR guideline, PMC10563586.",
           "choiceRationales": {
-            "A": "**<u>Losartan</u>** is mildly uricosuric, so it is a good choice in gout.",
-            "B": "**<u>Prazosin</u>** does not affect urate and is neutral in gout.",
-            "C": "**<u>Thiazides</u>** reduce urate excretion, raising urate and the risk of gout flares.",
-            "D": "**<u>Amlodipine</u>** has a neutral or slightly favorable effect on urate."
+            "A": "Losartan has a modest uricosuric effect.",
+            "B": "Prazosin is an alpha1 blocker, not the thiazide raising urate in this item.",
+            "C": "Hydrochlorothiazide can increase serum urate and gout risk; switch when clinically feasible.",
+            "D": "Amlodipine is a calcium-channel blocker rather than a thiazide."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -30001,7 +30001,7 @@
           "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
           "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
           "questionType": "MCQ",
-          "stem": "**<u>Nitrates</u>** are contraindicated within **<u>24 hours</u>** of sildenafil because of:",
+          "stem": "Why are organic nitrates contraindicated with recent sildenafil exposure?",
           "choices": {
             "A": "Bleeding",
             "B": "Hyperkalemia",
@@ -30010,12 +30010,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Severe hypotension",
-          "rationale": "Both raise cGMP (nitrates by making it, PDE5 inhibitors by preventing its breakdown), causing profound hypotension.",
+          "rationale": "Nitrates increase nitric oxide–cGMP signaling and sildenafil inhibits cGMP breakdown, potentially causing profound hypotension. The FDA label does not establish that coadministration is safe at exactly 24 hours; clinical assessment is required. Source: FDA sildenafil prescribing information.",
           "choiceRationales": {
-            "A": "**<u>Bleeding</u>**: Bleeding is not the interaction.",
-            "B": "**<u>Hyperkalemia</u>**: Neither drug raises potassium.",
-            "C": "**<u>Severe hypotension</u>**: Both raise cGMP, causing profound hypotension.",
-            "D": "**<u>Symptomatic bradycardia</u>**: Reflex tachycardia, not bradycardia, accompanies the hypotension."
+            "A": "Bleeding is not the main interaction.",
+            "B": "Hyperkalemia is not the main interaction.",
+            "C": "Excessive vasodilation can cause severe hypotension.",
+            "D": "The primary concern is profound hypotension rather than bradycardia."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -31160,7 +31160,7 @@
           "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
           "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
           "questionType": "MCQ",
-          "stem": "Which combination most raises the risk of **<u>statin myopathy</u>**?",
+          "stem": "Which listed statin combination is contraindicated because of increased myopathy and rhabdomyolysis risk?",
           "choices": {
             "A": "Pravastatin with low-dose aspirin",
             "B": "Simvastatin with gemfibrozil",
@@ -31169,12 +31169,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Simvastatin with gemfibrozil",
-          "rationale": "Gemfibrozil blocks statin glucuronidation and hepatic uptake, raising statin levels. Fenofibrate is the safer fibrate with statins.",
+          "rationale": "Simvastatin with gemfibrozil is contraindicated because it increases exposure to statin-related muscle toxicity. Other statin–fibrate combinations require an appropriate indication and assessment of renal function and interactions. Source: FDA simvastatin and gemfibrozil prescribing information.",
           "choiceRationales": {
-            "A": "Aspirin has **<u>no effect</u>** on statin metabolism or muscle toxicity.",
-            "B": "This pairing has the highest **<u>myopathy</u>** risk.",
-            "C": "**<u>Omega-3 fatty acids</u>** do not raise statin levels or myopathy risk.",
-            "D": "**<u>Ezetimibe</u>** adds LDL lowering with little added muscle toxicity."
+            "A": "This pairing does not have the same specific statin–gemfibrozil contraindication.",
+            "B": "Simvastatin with gemfibrozil is explicitly contraindicated owing to muscle toxicity risk.",
+            "C": "Prescription omega-3 with rosuvastatin does not have the same contraindication.",
+            "D": "Ezetimibe can also rarely cause muscle toxicity, but this pairing is not subject to the same contraindication."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -32699,12 +32699,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Afterload and preload",
-          "rationale": "Hydralazine dilates arterioles and nitrates dilate veins; the combination helps especially in Black patients.",
+          "rationale": "Hydralazine predominantly reduces arterial afterload, and isosorbide dinitrate reduces venous preload. A-HeFT observed improved survival and fewer first heart-failure hospitalizations in selected self-identified Black adults with NYHA III–IV HFrEF on background therapy. Selection depends on clinical context and guideline criteria, not race as a sole biological predictor. Sources: PMID 15533851, 17372175; PMC8341828.",
           "choiceRationales": {
-            "A": "Neither drug has a meaningful effect on **<u>potassium</u>** levels.",
-            "B": "Neither drug slows the heart; hydralazine can even cause **<u>reflex tachycardia</u>**.",
-            "C": "They unload the heart rather than reduce contractility, so **<u>cardiac output</u>** tends to rise.",
-            "D": "**<u>Hydralazine</u>** dilates arterioles (lower afterload) and the nitrate dilates veins (lower preload)."
+            "A": "Potassium reduction is not the combination's intended mechanism.",
+            "B": "The combination unloads the heart, not solely by changing heart rate.",
+            "C": "It may improve output through loading conditions; it does not directly reduce contractility.",
+            "D": "Hydralazine primarily decreases afterload, while the nitrate lowers preload."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -33922,7 +33922,7 @@
           "topic": "Anti-Arrythmic Drugs",
           "lectureLabel": "Anti-Arrythmic Drugs",
           "questionType": "MCQ",
-          "stem": "For **<u>rate control</u>** in **<u>atrial fibrillation</u>** with preserved ejection fraction, first-line drugs are:",
+          "stem": "For acute ventricular rate control in a hemodynamically stable adult with atrial fibrillation, rapid ventricular response, preserved ejection fraction and no pre-excitation, which listed drugs are recommended if not otherwise contraindicated?",
           "choices": {
             "A": "Ibutilide given intravenously",
             "B": "Flecainide for rhythm control",
@@ -33931,12 +33931,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Beta blockers or diltiazem",
-          "rationale": "They slow AV conduction; digoxin is added if needed.",
+          "rationale": "Beta blockers or nondihydropyridine calcium-channel blockers such as diltiazem or verapamil (if EF >40%) are recommended for eligible stable adults. Digoxin may be considered if these are ineffective or contraindicated. Hemodynamic instability or pre-excitation requires a different approach. Source: 2023 AF guideline, PMC11104284.",
           "choiceRationales": {
-            "A": "Ibutilide is used to convert **<u>atrial fibrillation</u>** to sinus rhythm, not for long-term rate control.",
-            "B": "**<u>Flecainide</u>** is used for rhythm control in structurally normal hearts, not first-line rate control.",
-            "C": "Beta blockers and non-dihydropyridine **<u>calcium channel blockers</u>** slow the AV node and control ventricular rate.",
-            "D": "**<u>Lidocaine</u>** is used for ventricular arrhythmias and does not control the rate in atrial fibrillation."
+            "A": "Ibutilide can pharmacologically cardiovert selected patients rather than provide routine rate control.",
+            "B": "Flecainide is used for selected rhythm-control patients, not first-line ventricular rate control.",
+            "C": "These agents slow AV nodal conduction in appropriate stable patients.",
+            "D": "Lidocaine is a ventricular antiarrhythmic, not an AF rate-control drug."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

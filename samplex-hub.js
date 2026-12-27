@@ -283,6 +283,7 @@
     '#sxHub .sxRepD{margin:-2px 0 10px;font-size:12.5px;color:var(--mute)}#sxHub .sxRepD summary{cursor:pointer;font-weight:700;color:var(--gold,#c9a84a)}#sxHub .sxRepD ul{margin:6px 0 0;padding-left:18px}#sxHub .sxRepD li{margin:2px 0}#sxHub .sxRepD li.s-me{font-weight:700;color:var(--ink)}',
     '#sxHub .sxNavSide{display:none!important}@container (min-width:640px){#sxHub .sxSbSide .sxNav.sxNavSide{display:flex!important;flex:0 0 auto;position:static!important;-webkit-transform:none!important;transform:none!important;margin:0!important;padding:8px 10px!important;border-top:1px solid var(--line);border-radius:0 0 10px 10px;background:inherit}#sxHub .sxSbMain .sxNav{display:none!important}}#sxHub .sxCard{container-type:inline-size}#sxHub .sxSbWrap{display:flex;flex-direction:column}#sxHub .sxSbMain{min-width:0}#sxHub .sxSbSide .sxOl{margin:0 0 12px}#sxHub .sxOl.s-shut .sxOlL{display:none}#sxHub .sxSbSide .sxOlLes .sxOlT{white-space:normal}@container (min-width:640px){#sxHub .sxSbWrap{display:grid;grid-template-columns:clamp(230px,32%,340px) minmax(0,1fr);grid-template-areas:"side main";gap:16px;align-items:stretch}#sxHub .sxSbMain{grid-area:main}#sxHub .sxSbSide{grid-area:side;min-width:0}#sxHub .sxSbSide .sxOl{position:sticky;top:10px;margin:0;display:flex;flex-direction:column;max-height:calc(100vh - 20px);max-height:calc(100dvh - 20px)}#sxHub .sxSbSide .sxOl.s-shut .sxOlL,#sxHub .sxSbSide .sxOlL{display:block;max-height:none;flex:1 1 auto;min-height:0}#sxHub .sxSbSide .sxOlTog{pointer-events:none;cursor:default}#sxHub .sxSbSide .sxOlCaret{display:none}#sxHub .sxSbSide .sxOlLes{font-size:13px;padding:7px 10px}#sxHub .sxSbSide .sxOlC{padding:5px 10px 5px 26px;font-size:12.5px}#sxHub .sxSbSide .sxOl.s-shut .sxOlKey{display:flex}#sxHub .sxSbSide .sxOlKey{padding:0 10px 8px}#sxHub .sxSbSide .sxOlT{overflow-wrap:anywhere}#sxHub .sxSbSide .sxOlGrp{padding-left:26px}}',
     '#sxHub .sxCl{border:1px solid var(--line);background:var(--p2);border-radius:8px;padding:12px 14px;margin:0 0 12px}#sxHub .sxClTop{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;justify-content:space-between}#sxHub .sxClLes{font-weight:700;color:var(--gold,#c9a84a);font-size:14px}#sxHub .sxClMeta,#sxHub .sxClSub{font-size:12px;color:var(--mute)}#sxHub .sxClName{font-weight:700;font-size:16px;line-height:1.35;color:var(--ink);margin:4px 0 8px}#sxHub .sxClProg{height:5px;border-radius:3px;background:var(--line);overflow:hidden;margin:0 0 5px}#sxHub .sxClProg i{display:block;height:100%;background:var(--okln,#45c97a)}',
+    '#sxHub .sxRxPad{margin:12px 0;padding:14px 16px;border-radius:8px;background:#fffdf6;color:#1f2430;border:1px solid #d9cfb4;font:14px/1.5 Georgia,"Times New Roman",serif;box-shadow:0 2px 6px rgba(0,0,0,.18)}#sxHub .sxRxHd{text-align:center;border-bottom:2px solid #1f2430;padding-bottom:6px;margin-bottom:8px}#sxHub .sxRxHd b{display:block;font-size:15px}#sxHub .sxRxHd span{font-size:12px;color:#555}#sxHub .sxRxPt{display:grid;grid-template-columns:2fr 1fr 1fr;gap:4px 12px;border-bottom:1px solid #d9cfb4;padding-bottom:8px}#sxHub .sxRxLn{display:flex;gap:6px;align-items:baseline}#sxHub .sxRxLb{font-size:12px;color:#555}#sxHub .sxRxLb::after{content:":"}#sxHub .sxRxV{flex:1;border-bottom:1px solid #999;min-height:1.2em;font-weight:700}#sxHub .sxRxBody{display:flex;gap:10px;padding:10px 0 4px}#sxHub .sxRxSym{font-size:34px;line-height:1;font-weight:700}#sxHub .sxRxMain{flex:1;display:grid;gap:3px}#sxHub .sxRxDrug{font-size:16px;font-weight:700}#sxHub .sxRxNote{margin-top:4px;font-size:12.5px;color:#8a3b12}#sxHub .sxRxSign{display:flex;flex-direction:column;align-items:flex-end;gap:1px;margin-top:10px;font-size:12.5px}#sxHub .sxRxLine{width:200px;border-bottom:1px solid #1f2430;margin-bottom:2px}',
     '#sxHub .sxCr{margin:4px 0 10px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--p2)}#sxHub .sxCrHd{font-weight:700;margin-bottom:6px}#sxHub .sxCrGo{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}#sxHub .sxCrPast{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:12.5px;color:var(--mute);margin:4px 0}#sxHub .sxCrR{padding:1px 7px;border-radius:10px;border:1px solid var(--line);white-space:nowrap}#sxHub .sxCrR.s-ok{color:#2fb36f;border-color:#2fb36f}' +
     '#sxHub .sxOl .sxOlL{padding:4px 0}#sxHub .sxOl .sxOlLi{margin:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--p2);overflow:hidden}#sxHub .sxOl .sxOlLi+.sxOlLi{border-top:1px solid var(--line)}#sxHub .sxOl .sxOlLi.s-cur{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue)}#sxHub .sxOl .sxOlLes{padding:8px 10px 6px}#sxHub .sxOl .sxOlLes .sxOlK{flex:0 0 100%;order:-1;margin:0 0 -2px calc(1em + 8px);font:700 10px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}#sxHub .sxOl .sxOlLi.s-cur .sxOlLes .sxOlK{color:var(--blue)}#sxHub .sxOl .sxOlLes .sxOlT{font-size:14px}#sxHub .sxOl .sxOlCs{position:relative;margin:2px 8px 8px 20px;padding:2px 0;border-left:2px solid var(--line);background:transparent;border-radius:0 6px 6px 0}#sxHub .sxOl .sxOlCs .sxOlC{position:relative;padding:6px 8px 6px 22px;border-left:0;font-size:12.5px;min-height:36px}#sxHub .sxOl .sxOlCs .sxOlC::before{content:"";position:absolute;left:0;top:18px;width:14px;height:2px;background:var(--line)}#sxHub .sxOl .sxOlCs .sxOlC.s-cur{background:var(--p2);border-radius:0 6px 6px 0}#sxHub .sxOl .sxOlCs .sxOlC.s-cur::before{background:var(--blue);height:3px}#sxHub .sxOl .sxOlCs .sxOlC.s-cur::after{content:"";position:absolute;left:-2px;top:0;bottom:0;width:2px;background:var(--blue)}#sxHub .sxOl .sxOlCs .sxOlN{min-width:2.3em;font-size:11px}#sxHub .sxOl .sxOlCs .sxOlBar{margin-left:calc(2.3em + 8px);flex-basis:calc(100% - 2.3em - 8px);height:4px}#sxHub .sxClLes .sxClK,#sxHub .sxClName .sxClK{display:inline-block;font:700 10px/1.6 Arial,Helvetica,sans-serif;letter-spacing:.06em;text-transform:uppercase;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:2px}#sxHub .sxClLes .sxClK{background:var(--gold,#c9a84a);color:#1b1b2b}#sxHub .sxClName .sxClK{background:var(--blue);color:#fff}#sxHub .sxClName{padding-left:12px;border-left:3px solid var(--blue);margin-left:2px}' +
     '#sxHub .sxOl .sxOlCs .sxOlC{align-items:flex-start;row-gap:3px}#sxHub .sxOl .sxOlCs .sxOlN{line-height:1.35;padding-top:1px}#sxHub .sxOl .sxOlCs .sxOlT,#sxHub .sxSbSide .sxOl .sxOlCs .sxOlT{flex:1 1 calc(100% - 2.3em - 8px);min-width:0;line-height:1.35;overflow-wrap:normal;word-break:normal;hyphens:none}#sxHub .sxOl .sxOlCs .sxHyC{margin-left:calc(2.3em + 8px)}#sxHub .sxOl .sxOlCs .sxOlP{margin-left:auto;align-self:center}#sxHub .sxOl .sxOlCs .sxHyC+.sxOlP{margin-left:auto}#sxHub .sxOl .sxOlCs .sxOlT+.sxOlP{margin-left:calc(2.3em + 8px)}',
@@ -952,6 +953,36 @@
   function sxEmpTag(q, subj) {
     return '';
   }
+  /* Dec 27, Pharma prescription writing: once a choice is picked, the full prescription shows on a
+     prescription pad in the format of the Batch 2029 2nd Shifting Exam answer key (items 96 to 100):
+     patient line, Rx with the drug and strength, Dispense, Sig, No refill, and the physician's
+     signature line with license and PTR numbers. Written cases carry rxPad; older bank items that
+     list a "Complete prescription" in their rationale are read from that list. */
+  function sxRxParse(text) {
+    var m = /\*\*Complete prescription[^*]*\*\*\s*\n([\s\S]*?)(?:\n\s*\n|$)/i.exec(String(text || ''));
+    if (!m) return null;
+    var p = {};
+    m[1].split('\n').forEach(function (ln) {
+      var t = ln.replace(/^\s*[-•*]\s*/, '').trim(), k;
+      if ((k = /^Rx\s*[:.]?\s*(.+)$/i.exec(t))) p.rx = k[1];
+      else if ((k = /^Dispense\s*[:.]?\s*(.+)$/i.exec(t))) p.disp = k[1];
+      else if ((k = /^Sig\s*[:.]?\s*(.+)$/i.exec(t))) p.sig = k[1];
+      else if (/refill/i.test(t)) p.refill = t;
+    });
+    return p.rx && p.sig ? p : null;
+  }
+  function sxRxPad(q, r) {
+    if (SUBJ !== 'PHARMA') return '';
+    var p = r.rxPad || sxRxParse(r.rationale);
+    if (!p || !p.rx) return '';
+    var ln = function (lb, v) { return '<div class="sxRxLn"><span class="sxRxLb">' + lb + '</span><span class="sxRxV">' + (v ? esc(String(v)) : '') + '</span></div>'; };
+    return '<section class="sxRxPad" aria-label="Complete prescription"><div class="sxRxHd"><b>Physician\u2019s name, MD</b><span>Clinic address \u00b7 Contact number</span></div>' +
+      '<div class="sxRxPt">' + ln('Name', '') + ln('Age', p.age || '') + ln('Sex', p.sex || '') + ln('Address', '') + ln('Date', '') + '</div>' +
+      '<div class="sxRxBody"><span class="sxRxSym" aria-hidden="true">\u211e</span><div class="sxRxMain"><div class="sxRxDrug">' + esc(p.rx) + '</div>' +
+      (p.disp ? '<div><b>Dispense:</b> ' + esc(p.disp) + '</div>' : '') + '<div><b>Sig:</b> ' + esc(p.sig) + '</div><div>' + esc(p.refill || 'No refill') + '</div>' +
+      (p.note ? '<div class="sxRxNote">' + esc(p.note) + '</div>' : '') + '</div></div>' +
+      '<div class="sxRxSign"><span class="sxRxLine"></span><b>Physician\u2019s name and signature, MD</b><span>License No. ________</span><span>PTR No. ________</span>' + (p.s2 ? '<span>S2 No. ________</span>' : '') + '</div></section>';
+  }
   function sxEmpNote(q, subj) {
     var p = sxEmp(q, subj); if (!p) return '';
     return '<div class="sxEmpN" role="note"><strong>📌</strong> <small>' + esc(p[0].label) + '</small><ul>' +
@@ -1152,7 +1183,7 @@
      questions, live in samplex-generated/<SUBJECT>.json, apart from the
      question banks. They appear only in SBR mode, only when the student turns
      them on, and after that concept's samplex questions. */
-  var GEN_FILE_VER = '9', GENF = {};
+  var GEN_FILE_VER = '10', GENF = {};
   function genLoad(subj, done) {
     var f = GENF[subj];
     if (f && f.data !== undefined) return done(f.data);
@@ -1232,9 +1263,9 @@
           (c.ids || []).forEach(function (id) { var q = byId[id]; if (!q || q.cl) return; mem.push(q); tps[q.tp] = (tps[q.tp] || 0) + 1; seenG[q.dg || q.id] = 1; });
           var n = Object.keys(seenG).length;
           var uncl = /^unclassified$/i.test(String(c.n || '').trim());
-          if (n < 1) return;
-          var tp = Object.keys(tps).sort(function (u, v) { return tps[v] - tps[u]; })[0];
-          var cl = { tp: tp, label: String(c.n || ''), n: n, uncl: uncl, fb: !!data.fb, lesson: lesson, short: String((data.short && data.short[lesson]) || lesson) };
+          if (n < 1 && !c.rx) return;
+          var tp = Object.keys(tps).sort(function (u, v) { return tps[v] - tps[u]; })[0] || lesson;
+          var cl = { tp: tp, label: String(c.n || ''), n: n, uncl: uncl, rx: !!c.rx, fb: !!data.fb, lesson: lesson, short: String((data.short && data.short[lesson]) || lesson) };
           mem.forEach(function (q) { q.cl = cl; });
           /* every copy of a placed question (the same question asked in other
              batches) joins its concept too, so repeats are never left out */
@@ -1263,7 +1294,7 @@
          then the biggest concepts first within each lesson. */
       var LO = Object.keys((data && data.lessons) || {});
       var lo = function (c) { var k = LO.indexOf(c.lesson); return k < 0 ? 999 : k; };
-      clusters.sort(function (u, v) { return lo(u) - lo(v) || (u.lesson < v.lesson ? -1 : u.lesson > v.lesson ? 1 : 0) || (u.uncl ? 1 : 0) - (v.uncl ? 1 : 0) || v.n - u.n || (u.label < v.label ? -1 : 1); });
+      clusters.sort(function (u, v) { return lo(u) - lo(v) || (u.lesson < v.lesson ? -1 : u.lesson > v.lesson ? 1 : 0) || (u.uncl ? 2 : u.rx ? 1 : 0) - (v.uncl ? 2 : v.rx ? 1 : 0) || v.n - u.n || (u.label < v.label ? -1 : 1); });
       clusters.forEach(function (c, k) { c.id = 'cl' + k; c.k = k; });
       SB.clusters = clusters; SB.ready = true; SB.none = !clusters.length; SBC[key] = SB;
       if (mounted && mounted.subj === subj && SUBJ === subj && S.tab === 'sbr') all();
@@ -3116,12 +3147,14 @@
       var pick = {}, per = {};
       view.forEach(function (q) { var b = pick[q.dg]; if (!b || rxPick(q, b)) pick[q.dg] = q; });
       view = view.filter(function (q) { return pick[q.dg] === q; });
-      view.forEach(function (q) { per[q.cl.id] = (per[q.cl.id] || 0) + 1; });
+      var perL = {};
+      view.forEach(function (q) { per[q.cl.id] = (per[q.cl.id] || 0) + 1; perL[q.cl.lesson] = 1; });
       /* Dec 27: every question shows, also a concept's only question */
       if (S.gen !== false && SB.gen && SB.gen.length && SB.subj === SUBJ) {
         var more = S.f.more || [];
         SB.gen.forEach(function (q) {
-          if (!q.cl || !per[q.cl.id]) return;
+          /* a lesson's Prescription writing concept shows its written cases whenever the lesson is in view */
+          if (!q.cl || !(per[q.cl.id] || (q.cl.rx && perL[q.cl.lesson]))) return;
           var x = visibleRecorded(q);
           if (more.indexOf('Unanswered') >= 0 && x && !stay[q.id]) return;
           if (more.indexOf('Wrong') >= 0 && !(x && !x.ok)) return;
@@ -4843,6 +4876,7 @@ function comparisonBoxes(parts, neutralFace) {
         html += '<section class="sxXp rBlocks" aria-label="' + ratioLabel + '">' + (worked || tf || tfl ? '<div class="s-h"><strong>' + ratioLabel + '</strong></div>' : '') + sxOptInEquationLines(ratioDisplay, q, x, function(value){return sxWorkedRationale(value, worked);}) + (showRImgs ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + tfFig + diag + refPair + '</section>';
       }
     }
+    if (x && !q.open) html += sxRxPad(q, r);
     if (x) html += sxEmpNote(q, SUBJ);
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr"></span><button class="sxNb" id="sxNext" >' + (idx < view.length - 1 ? 'Next →' : 'Finish ✓') + '</button></div>';
     if(mg&&mg.solo) html='<p class="sxNote"><button type="button" class="sxBtn" data-sxm-grouped="1">Return to grouped matching</button></p>'+html;

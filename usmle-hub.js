@@ -1504,7 +1504,7 @@
   // Supplementary archive exhibits are deliberately separated by reveal phase.
   function isAllowedRecallVisual(v, phase) {
     return v && v.phase === phase && typeof v.src === 'string' &&
-        (/^\/usmle\/figures\/mock-recalls\/p\d{3,5}-\d+\.jpg$/.test(v.src) || /^\/usmle\/figures\/nbmsom\/f\d{1,2}-p\d{3,5}-\d+\.jpg$/.test(v.src));
+        (/^\/usmle\/figures\/mock-recalls\/p\d{3,5}-\d+\.jpg$/.test(v.src) || /^\/usmle\/figures\/nbmsom\/f\d{1,2}-(?:b0[1-4]-)?p\d{3,5}-\d+\.jpg$/.test(v.src) || /^\/usmle\/figures\/nbmsom\/sample20\d{2}-q\d{3}-\d+\.jpg$/.test(v.src));
   }
   function renderRecallVisuals(q, phase) {
     var refs = q.raw.recallVisuals || [];
@@ -1514,7 +1514,7 @@
       return '<figure class="usCut" style="margin:6px 0;max-width:100%">' +
         img(v.src, phase === 'question' ? 'Question exhibit' : 'Supplemental figure') +
         '<figcaption style="font-size:12px;line-height:1.45">' +
-        esc((v.caption || '') + (v.sourceForm ? ' · Source form ' + v.sourceForm + ', p. ' : ' · Supplied 2014 archive, p. ') + v.page) +
+        esc(phase === 'question' ? (v.caption === 'Answer-choice table' ? 'Answer-choice table' : v.caption === 'Laboratory findings' ? 'Laboratory findings' : 'Exhibit') : (v.caption || 'Supplemental figure')) +
         '</figcaption></figure>';
     }).join('') + '</div>';
   }
@@ -1530,13 +1530,15 @@
     }
     var q = view[idx], r = q.raw, x = S.ans[q.id], h = S.hint[q.id] || 0;
     S.pos[posKey()] = q.id;
+    var examUnanswered=nbActive()&&!x;
+    if(examUnanswered)h=0;
     var out = q.open ? '' : eliminated(q), ratioPlan=x&&!q.open?usChoiceRatioPlan(q):null;
-    var html = '<div class="usTags"><span class="usTag s-yr">' + esc(q.yr) + '</span>' + (TYN > 1 ? '<span class="usTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="usTag">' + esc(q.tp) + '</span>' +
+    var html = '<div class="usTags">' + (examUnanswered ? (r.ungraded?'<span class="usTag">Ungraded practice item</span>':'') : '<span class="usTag s-yr">' + esc(q.yr) + '</span>' + (TYN > 1 ? '<span class="usTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="usTag">' + esc(q.tp) + '</span>' +
       (r.subtopic && r.subtopic !== q.tp ? '<span class="usTag">' + esc(r.subtopic) + '</span>' : '') +
       (q.ex && q.as !== q.tp ? '<span class="usTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
       (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="usTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="usTag s-hy">★ High-yield</span>' : '') +
-      (r.completeBank?'<span class="usTag">'+esc(r.grading)+'</span>':'') +
+      (r.completeBank?'<span class="usTag">'+esc(r.grading)+'</span>':'')) +
       '<button class="usStar ' + (S.star[q.id] ? 's-on' : '') + '" id="usStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button></div>' +
       '<div class="usQ"><span class="usN">' + (idx + 1) + '.</span>' + rich(r.stem) + '</div>' +
       (q.fig.length ? '<div class="usFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '') +
@@ -1570,7 +1572,7 @@
       }).join('') + (choiceTable?'</tbody></table></div>':'</div>');
     }
     html += '<div class="usHints">';
-    if (!x && h < 2) html += '<button class="usBtn" id="usHintBtn">💡 Hint ' + (h + 1) + '</button>';
+    if (!examUnanswered && !x && h < 2) html += '<button class="usBtn" id="usHintBtn">💡 Hint ' + (h + 1) + '</button>';
     if (h >= 1) {
       var where = [lessonName(r), r.lecturer ? 'Lecturer: ' + r.lecturer : ''].filter(Boolean).join(' · ');
       html += '<div class="usHint"><b>Hint 1 · Where to look:</b> ' + esc(where || 'This lesson’s trans') + '</div>';
@@ -1711,6 +1713,18 @@
     var p=document.createElement('p');p.className='usEmpty';p.textContent=t;host.append(p);
     if(retry){var b=document.createElement('button');b.id='usRetry';b.className='usBtn';b.type='button';b.textContent='Try again';host.append(b);}
   }
+  // Keep source lineage in the audit while presenting direct clinical questions.
+  function nbExamText(value, isExplanation){
+    if(typeof value!=='string')return value;
+    var phrase=/\b(?:according|acc\.?)\s+to\s+(?:the\s+)?(?:original\s+)?recalls?\b/gi;
+    if(!phrase.test(value))return value;
+    phrase.lastIndex=0;
+    if(isExplanation)return value.replace(phrase,'according to the source record');
+    return value.replace(/\(\s*(?:according|acc\.?)\s+to\s+(?:the\s+)?(?:original\s+)?recalls?\s*\)/gi,'')
+      .replace(/^\s*(?:according|acc\.?)\s+to\s+(?:the\s+)?(?:original\s+)?recalls?\s*[,;:–—-]?\s*/i,'')
+      .replace(phrase,'').replace(/[ \t]+([?!.,;:])/g,'$1').replace(/ {2,}/g,' ')
+      .trim().replace(/^(which|what|how|when|where|why|a|an|the|this|in)\b/i,(m)=>m.charAt(0).toUpperCase()+m.slice(1));
+  }
   function nbMap(doc,nb){
     var seen=new Set(),letters=['A','B','C','D'];
     var str=function(v,n){return typeof v==='string'&&!!v.trim()&&v.length<=n&&!/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/.test(v);};
@@ -1720,8 +1734,8 @@
         (x.block!==undefined&&(!Number.isSafeInteger(x.block)||x.block<1))||!Number.isSafeInteger(x.item)||x.item<1||
         !str(x.stem,15000)||!x.choices||Object.keys(x.choices).length!==4||!letters.every(function(k){return str(x.choices[k],5000);})||
         letters.indexOf(x.key)<0||!str(x.rationale,20000)||(x.reference!==undefined))throw Error('Malformed item');
-      seen.add(x.id);var opts={},why={};letters.forEach(function(k){opts[k]=x.choices[k];if(x.perChoice&&str(x.perChoice[k],10000))why[k]=x.perChoice[k];});
-      return {id:nb.pre+x.id,stem:x.stem,choices:opts,correctAnswer:x.key,rationale:x.rationale,choiceRationales:why,
+      seen.add(x.id);var opts={},why={};letters.forEach(function(k){opts[k]=nbExamText(x.choices[k],false)||x.choices[k];if(x.perChoice&&str(x.perChoice[k],10000))why[k]=nbExamText(x.perChoice[k],true);});
+      return {id:nb.pre+x.id,stem:nbExamText(x.stem,false)||x.stem,choices:opts,correctAnswer:x.key,rationale:nbExamText(x.rationale,true),choiceRationales:why,
         discipline:str(x.discipline,120)?x.discipline:'Unclassified',lessonLabel:str(x.topic,160)?x.topic:'Unclassified',
         assessmentLabel:nb.label,sourceTitle:'',questionBankCategory:nb.code};
     }).map(prep);
@@ -1733,10 +1747,10 @@
       if(!x||typeof x.id!=='string'||!x.id.trim()||seen.has(x.id)||typeof x.stem!=='string'||!x.stem.trim()||!x.choices||typeof x.key!=='string'||!x.choices[x.key]) throw Error('Malformed question record');
       var opts={},why={},refs=visuals&&(visuals[x.id]||visuals[x.canonicalId]||visuals[String(x.id).replace(/^NBMSOM-/i,'')])||[];
       if(!Array.isArray(refs))refs=[];
-      Object.keys(x.choices).sort().forEach(function(k){if(!/^[A-K]$/.test(k)||typeof x.choices[k]!=='string'||!x.choices[k].trim())throw Error('Malformed choice');opts[k]=x.choices[k];if(x.perChoice&&typeof x.perChoice[k]==='string')why[k]=x.perChoice[k];});
+      Object.keys(x.choices).sort().forEach(function(k){if(!/^[A-K]$/.test(k)||typeof x.choices[k]!=='string'||!x.choices[k].trim())throw Error('Malformed choice');opts[k]=nbExamText(x.choices[k],false)||x.choices[k];if(x.perChoice&&typeof x.perChoice[k]==='string')why[k]=nbExamText(x.perChoice[k],true);});
       if(Object.keys(opts).length<2)throw Error('Malformed options');
       seen.add(x.id);
-      return prep({id:x.id,stem:x.stem,choices:opts,correctAnswer:x.key,rationale:(x.rationale||'No source rationale was supplied.')+(x.reconstructionNote?'\n\nReconstruction note: '+x.reconstructionNote:''),choiceRationales:why,
+      return prep({id:x.id,stem:nbExamText(x.stem,false)||x.stem,choices:opts,correctAnswer:x.key,rationale:nbExamText((x.rationale||'No source rationale was supplied.')+(x.reconstructionNote?'\n\nSource note: '+x.reconstructionNote:''),true),choiceRationales:why,
         discipline:x.topic||'Unclassified',lessonLabel:x.topic||'Unclassified',assessmentLabel:x.edition||'Unclassified assessment',
         sourceTitle:x.sourcePage||x.edition||'',questionBankCategory:nb===NB.Recall?'MOCK_RECALLS_RECON':'NBMSOM_COMPLETE',completeBank:true,ungraded:!!x.ungraded,
         grading:x.grading||'Practice study key',recallVisuals:refs,imageNeeded:(!!x.imageNeeded&&!refs.some(function(v){return isAllowedRecallVisual(v,'question');}))||refs.some(function(v){return v&&v.phase==='question'&&!isAllowedRecallVisual(v,'question');}),canonicalId:x.canonicalId||'',sourceBlock:x.block||'',sourceItem:x.item||''});

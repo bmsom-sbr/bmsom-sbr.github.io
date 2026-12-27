@@ -8015,6 +8015,314 @@
         "sourceForm": "2024",
         "sourceItem": "USMLE-SAMPLE2024-B3-Q116"
       }
+    ],
+    "NBME19-B01-I36": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b01-p036-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 36,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B01-I36"
+      }
+    ],
+    "NBME19-B01-I19": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b01-p015-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 15,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B01-I19"
+      }
+    ],
+    "NBME19-B01-I07": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b01-p001-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 1,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B01-I07"
+      }
+    ],
+    "NBME19-B01-I15": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b01-p010-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 10,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B01-I15"
+      }
+    ],
+    "NBME19-B01-I16": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b01-p011-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 11,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B01-I16"
+      }
+    ],
+    "NBME19-B01-I44": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b01-p046-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 46,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B01-I44"
+      }
+    ],
+    "NBME19-B02-I07": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b02-p001-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 1,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B02-I07"
+      }
+    ],
+    "NBME19-B02-I05": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b02-p048-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 48,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B02-I05"
+      }
+    ],
+    "NBME19-B01-I38": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b01-p039-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 39,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B01-I38"
+      }
+    ],
+    "NBME19-B01-I37": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b01-p038-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 38,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B01-I37"
+      }
+    ],
+    "NBME19-B02-I18": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b02-p012-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 12,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B02-I18"
+      }
+    ],
+    "NBME19-B03-I06": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b03-p006-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 6,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B03-I06"
+      }
+    ],
+    "NBME19-B02-I20": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b02-p014-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 14,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B02-I20"
+      }
+    ],
+    "NBME19-B02-I36": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b02-p030-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 30,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B02-I36"
+      }
+    ],
+    "NBME19-B02-I34": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b02-p028-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 28,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B02-I34"
+      }
+    ],
+    "NBME19-B03-I24": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b03-p024-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 24,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B03-I24"
+      },
+      {
+        "src": "/usmle/figures/nbmsom/f19-b03-p024-2.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 24,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B03-I24"
+      }
+    ],
+    "NBME19-B03-I16": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b03-p016-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 16,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B03-I16"
+      }
+    ],
+    "NBME19-B03-I15": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b03-p015-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 15,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B03-I15"
+      }
+    ],
+    "NBME19-B03-I19": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b03-p019-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 19,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B03-I19"
+      }
+    ],
+    "NBME19-B03-I09": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b03-p009-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 9,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B03-I09"
+      }
+    ],
+    "NBME19-B03-I28": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b03-p028-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 28,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B03-I28"
+      }
+    ],
+    "NBME19-B03-I45": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b03-p045-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 45,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B03-I45"
+      }
+    ],
+    "NBME19-B03-I48": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b03-p048-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 48,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B03-I48"
+      }
+    ],
+    "NBME19-B03-I49": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b03-p050-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 50,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B03-I49"
+      }
+    ],
+    "NBME19-B04-I16": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b04-p018-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 18,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B04-I16"
+      }
+    ],
+    "NBME19-B04-I08": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b04-p010-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 10,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B04-I08"
+      }
+    ],
+    "NBME19-B04-I17": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b04-p019-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 19,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B04-I17"
+      }
+    ],
+    "NBME19-B04-I15": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b04-p017-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 17,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B04-I15"
+      }
+    ],
+    "NBME19-B04-I02": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b04-p004-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 4,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B04-I02"
+      }
+    ],
+    "NBME19-B04-I39": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b04-p041-1.jpg",
+        "phase": "question",
+        "caption": "Original question exhibit",
+        "page": 41,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B04-I39"
+      }
     ]
   }
 }

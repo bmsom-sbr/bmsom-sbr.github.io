@@ -1423,6 +1423,22 @@
     if (navs && /<\/div>$/.test(side)) side = side.slice(0, -6) + navs[navs.length - 1].replace('class="sxNav"', 'class="sxNav sxNavSide"') + '</div>';
     return '<div class="sxSbWrap"><aside class="sxSbSide" aria-label="Lessons and concepts">' + side + '</aside><div class="sxSbMain">' + html + '</div></div>';
   }
+  /* Dec 27, "the prev / next button should follow me": the side list is sticky, and a sticky box only sticks
+     inside the nearest ancestor that clips or scrolls. Ancestors with overflow hidden are switched to
+     overflow clip, which still cuts off anything wide but lets the list and its Prev / Next stay in view. */
+  var sxSideFreedAt = 0;
+  function sxSideFree() {
+    var box = document.querySelector('#sxHub .sxSbSide .sxOl'); if (!box) return;
+    var now = Date.now(); if (now - sxSideFreedAt < 4000) return; sxSideFreedAt = now;
+    for (var el = box.parentElement; el && el !== document.documentElement; el = el.parentElement) {
+      var cs = getComputedStyle(el), ox = cs.overflowX, oy = cs.overflowY;
+      if ((ox === 'visible' || ox === 'clip') && (oy === 'visible' || oy === 'clip')) continue;
+      if ((oy === 'auto' || oy === 'scroll') && el.scrollHeight > el.clientHeight + 2 && el.clientHeight < window.innerHeight * 0.95) continue;
+      if (el === document.body && document.scrollingElement === document.body) continue;
+      el.style.setProperty('overflow-x', ox === 'visible' ? 'visible' : 'clip', 'important');
+      el.style.setProperty('overflow-y', oy === 'hidden' || oy === 'clip' ? 'clip' : 'visible', 'important');
+    }
+  }
   function sbOlScroll() {
     var list = $('#sxCard .sxOlL'), cur = list && list.querySelector('.sxOlC.s-cur');
     if (!list || !cur || !list.clientHeight) return;
@@ -4140,7 +4156,7 @@
     html += '</section>';
     html += padHtml(view[g.a]);
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev"' + (g.a === 0 ? ' disabled' : '') + '>← Prev</button><span class="sxCtr"></span><button class="sxNb" id="sxNext">' + (g.b === view.length - 1 ? 'Finish ✓' : 'Next →') + '</button></div>';
-    sxPaint(el, sbWrap(html)); padMount(); sbOlScroll();
+    sxPaint(el, sbWrap(html)); padMount(); sbOlScroll(); sxSideFree();
   }
   var sxgDraft = {};
   function sxgCheck() {
@@ -4882,7 +4898,7 @@ function comparisonBoxes(parts, neutralFace) {
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr"></span><button class="sxNb" id="sxNext" >' + (idx < view.length - 1 ? 'Next →' : 'Finish ✓') + '</button></div>';
     if(mg&&mg.solo) html='<p class="sxNote"><button type="button" class="sxBtn" data-sxm-grouped="1">Return to grouped matching</button></p>'+html;
     if(mg&&mg.reason) html='<p class="sxNote">'+esc(mg.reason)+'</p>'+html;
-    sxPaint(el, sbWrap(html)); padMount(); sbOlScroll();
+    sxPaint(el, sbWrap(html)); padMount(); sbOlScroll(); sxSideFree();
     var inp = $('#sxIdIn'); if (inp && document.activeElement && document.activeElement.closest && document.activeElement.closest('#sxHub')) inp.focus({ preventScroll: true });
   }
   /* When the current card was first shown, so an attempt can carry a response

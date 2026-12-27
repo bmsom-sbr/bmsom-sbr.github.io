@@ -1553,10 +1553,10 @@
     if (UC) { done(); return; }
     if (!ucWait) {
       ucWait = [];
-      fetch('/usmle-concepts.json?v=2', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw Error('HTTP ' + r.status); return r.json(); }).then(function (j) {
+      fetch('/usmle-concepts.json?v=3', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw Error('HTTP ' + r.status); return r.json(); }).then(function (j) {
         var rx = {};
         Object.keys(j.systems || {}).forEach(function (s) { rx[s] = (j.systems[s] || []).map(function (c) { return [c[0], new RegExp(c[1], 'i')]; }); });
-        UC = { rx: rx, ids: j.ids || {}, order: j.order || [], al: (j.alias || []).map(function (a) { return [new RegExp(a[0], 'i'), a[1]]; }) };
+        UC = { rx: rx, ids: j.ids || {}, nb: j.nb || {}, order: j.order || [], al: (j.alias || []).map(function (a) { return [new RegExp(a[0], 'i'), a[1]]; }) };
       }).catch(function () { UC = { rx: {}, order: [], al: [] }; }).then(function () { var w = ucWait; ucWait = null; ucFor = null; w.forEach(function (f) { try { f(); } catch (e) {} }); });
     }
     ucWait.push(done);
@@ -1585,6 +1585,29 @@
     D.forEach(function (q) {
       var r = q.raw || {}, les = q.tp || 'Other questions', name = r.conceptLabel ? String(r.conceptLabel).trim() : '';
       var sys = ucSys(les), rl = (UC && UC.rx[sys]) || [];
+      /* Dec 27, "have all of them classified": NBMSOM questions carry no system, so each one is placed by the map
+         built from its stem and key (usmle-concepts.json "nb", system*100 + concept), and lessons are the 21 systems. */
+      if (!name && UC && UC.nb) {
+        var nk = [q.id, r.canonicalId, String(q.id || '').replace(/^NBMSOM-/i, '')], nv = null;
+        for (var z = 0; z < nk.length && nv == null; z++) if (nk[z] && UC.nb[nk[z]] != null) nv = UC.nb[nk[z]];
+        if (nv != null && UC.order[Math.floor(nv / 100)]) {
+          sys = UC.order[Math.floor(nv / 100)]; rl = UC.rx[sys] || []; les = sys;
+          if (rl[nv % 100]) name = rl[nv % 100][0];
+        }
+      }
+      if (!name && !r.conceptLabel && UC && sys && les !== sys && UC.nb && !UC.ids[q.id]) les = sys;
+      if (!name && !sys && UC && UC.order.length) {
+        var txt = plain(r.stem || '') + ' ' + plain((r.choices && r.choices[q.key]) || ''), gb = '', gs = '', gn = 0;
+        UC.order.forEach(function (sy) {
+          (UC.rx[sy] || []).forEach(function (c) {
+            if (c[1].source === '.') return;
+            var re = new RegExp(c[1].source, 'gi'), m, seen = {}, k = 0;
+            while ((m = re.exec(txt))) { if (!m[0]) { re.lastIndex++; continue; } var w = m[0].toLowerCase(); if (!seen[w]) { seen[w] = 1; k++; } }
+            if (k > gn) { gn = k; gb = c[0]; gs = sy; }
+          });
+        });
+        sys = gs || UC.order[0]; rl = UC.rx[sys] || []; les = sys; name = gb || (rl[0] && rl[0][0]) || '';
+      }
       if (!name && UC && UC.ids && UC.ids[q.id] != null && rl[UC.ids[q.id]]) name = rl[UC.ids[q.id]][0];
       if (!name) {
         var tp = String(r.topic || '');

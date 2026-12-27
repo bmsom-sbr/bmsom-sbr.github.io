@@ -2109,9 +2109,9 @@
     if(recall){
       Promise.all([
         fetch('/usmle/data/'+nb.file,{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){if(!r.ok)throw Error('Original mock practice unavailable');return r.json();}),
-        fetch('/usmle/data/mock-recalls-figures-v1.json',{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){if(!r.ok)throw Error('Exhibits unavailable');return r.json();}).then(function(doc){if(!doc||doc.version!==1||!doc.items||typeof doc.items!=='object')throw Error('Malformed exhibits');return doc.items;}).catch(function(){figureWarning=true;return {};})
+        fetch('/usmle/data/mock-recalls-figures-v1.json',{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){if(!r.ok)throw Error('Exhibits unavailable');return r.json();}).then(function(doc){if(!doc||doc.version!==1||!doc.items||typeof doc.items!=='object')throw Error('Malformed exhibits');return doc;}).catch(function(){figureWarning=true;return {items:{}};})
       ]).then(function(docs){
-        if(!current())return;base=nbMap(docs[0],nb);visuals=docs[1];fetchPage(0,0);
+        if(!current())return;base=nbMap(docs[0],nb);visuals=docs[1].items;corrections=docs[1].displayCorrections&&typeof docs[1].displayCorrections==='object'?docs[1].displayCorrections:{};fetchPage(0,0);
       }).catch(fail);
     }else{
       fetch('/usmle/data/nbmsom-figures-v1.json',{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){if(!r.ok)throw Error('Exhibits unavailable');return r.json();}).then(function(doc){if(!doc||doc.version!==1||doc.bank!=='nbmsom-public-complete'||!doc.items||typeof doc.items!=='object')throw Error('Malformed exhibits');return doc;}).catch(function(){figureWarning=true;return {items:{}};}).then(function(data){if(!current())return;visuals=data.items;corrections=data.displayCorrections&&typeof data.displayCorrections==='object'?data.displayCorrections:{};

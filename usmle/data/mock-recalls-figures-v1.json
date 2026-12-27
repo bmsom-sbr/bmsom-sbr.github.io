@@ -501,5 +501,220 @@
         "sourceForm": "Standalone recall PDF"
       }
     ]
+  },
+  "displayCorrections": {
+    "MOCK-RECON-RM-Q019": {
+      "stem": "A patient develops a murmur consistent with mitral regurgitation after an episode of ST-segment elevation in leads V1–V4. Which of the following mechanical complications is most likely?"
+    },
+    "MOCK-RECON-RM-Q082": {
+      "stem": "A patient develops a rash after sun exposure while taking a medication. Which of the following drugs is most likely responsible?"
+    },
+    "MOCK-RECON-RM-Q085": {
+      "stem": "A patient's middle finger becomes ischemic, especially when holding ice. Which of the following vascular mechanisms best explains this finding?"
+    },
+    "MOCK-RECON-RM-Q093": {
+      "stem": "A patient presents after attending a party with abnormal hand movements and horizontal nystagmus. Which of the following substances is the most likely cause?"
+    },
+    "MOCK-RECON-RM-Q145": {
+      "stem": "A newborn has amputated fingers. Which of the following congenital conditions is most likely responsible?"
+    },
+    "MOCK-RECON-A2014-Q005": {
+      "stem": "A patient has stress urinary incontinence and is advised to strengthen the pelvic floor. Which of the following nerves provides the relevant somatic innervation?"
+    },
+    "MOCK-RECON-A2014-Q009": {
+      "stem": "A patient has a painful mass in the left testis that becomes more prominent on standing. Which of the following is the most likely diagnosis?"
+    },
+    "MOCK-RECON-A2014-Q011": {
+      "stem": "A patient develops increased lactation after starting a medication. Which of the following drug classes is most likely responsible?"
+    },
+    "MOCK-RECON-A2014-Q032": {
+      "stem": "A mother of three children with sickle cell disease begins exercising, and her headaches improve. Which of the following defense mechanisms best explains this behavior?"
+    },
+    "MOCK-RECON-A2014-Q037": {
+      "stem": "A patient has fecal incontinence. Which of the following muscles contributes to maintaining the anorectal angle and continence?"
+    },
+    "MOCK-RECON-A2014-Q040": {
+      "stem": "A patient with a kidney stone and urinary tract infection takes allopurinol. The stone is not visible on plain radiography. Which of the following is the most likely composition of the stone?"
+    },
+    "MOCK-RECON-A2014-Q052": {
+      "stem": "A patient develops muscle pain after exercise without the expected rise in blood lactate. Deficiency of which of the following enzymes best explains these findings?"
+    },
+    "MOCK-RECON-A2014-Q069": {
+      "stem": "In an experiment, destruction of hormone-secreting cells causes a rat to stop eating and lose weight. Which of the following hormones is most likely affected?"
+    },
+    "MOCK-RECON-A2014-Q075": {
+      "stem": "A patient develops retroperitoneal bleeding after an accident. Which of the following bowel segments is most likely to have been injured?"
+    },
+    "MOCK-RECON-A2014-Q080": {
+      "stem": "Which of the following antimicrobial agents is most strongly associated with Stevens–Johnson syndrome?"
+    },
+    "MOCK-RECON-A2014-Q093": {
+      "stem": "A newborn develops hypoglycemia that transiently improves after glucagon administration but then recurs. Which of the following hormonal abnormalities is most likely?"
+    },
+    "MOCK-RECON-A2014-Q094": {
+      "stem": "A patient develops diarrhea and abdominal cramps due to Salmonella gastroenteritis without hemolytic uremic syndrome. Exposure to which of the following animals is a characteristic risk factor?"
+    },
+    "MOCK-RECON-A2014-Q097": {
+      "stem": "An aortic aneurysm contains mural material within its lumen. Which of the following is a major component of this material?"
+    },
+    "MOCK-RECON-A2014-Q120": {
+      "stem": "A patient has hemoptysis, hematuria, and sinusitis. Which of the following is the most likely diagnosis?"
+    },
+    "MOCK-RECON-A2014-Q129": {
+      "stem": "A patient has hematuria, flank pain, hypertension, and a polycystic-appearing kidney. Which of the following complications is associated with this condition?"
+    },
+    "MOCK-RECON-A2014-Q148": {
+      "stem": "A patient has recurrent infections, neurologic symptoms or numbness, and partial albinism. Which of the following disorders is most likely?"
+    },
+    "MOCK-RECON-A2014-Q162": {
+      "stem": "In which of the following tissues would a glucokinase mutation directly impair glucose metabolism?"
+    },
+    "MOCK-RECON-A2014-Q171": {
+      "stem": "A bacteriophage transfers bacterial DNA from one bacterium to another. Which of the following mechanisms of genetic exchange is demonstrated?"
+    },
+    "MOCK-RECON-A2014-Q183": {
+      "stem": "A sexually active woman has malodorous green vaginal discharge. Which of the following organisms is the most likely cause?"
+    },
+    "MOCK-RECON-A2014-Q193": {
+      "stem": "A patient with HIV develops visual difficulty and cytomegalovirus retinitis. Which of the following antiviral agents is most appropriate?"
+    },
+    "MOCK-RECON-A2014-Q202": {
+      "stem": "A woman has changed her lifestyle after being diagnosed with diabetes and is concerned about sustaining these changes. Which stage of behavior change is most consistent with her situation?"
+    },
+    "MOCK-RECON-A2014-Q205": {
+      "stem": "Which of the following physiologic responses is most consistent with beta-adrenergic stimulation?"
+    },
+    "MOCK-RECON-A2014-Q223": {
+      "stem": "A patient develops breast enlargement and milky discharge due to hyperprolactinemia. Which of the following drug classes is most appropriate for treatment?"
+    },
+    "MOCK-RECON-A2014-Q227": {
+      "stem": "A patient with abdominal pain and a gastric ulcer is given a medication that protects the gastric mucosa. Which of the following agents has this action?"
+    },
+    "MOCK-RECON-A2014-Q230": {
+      "stem": "A patient's platelet count decreases after receiving heparin. Heparin-induced thrombocytopenia is suspected. Which of the following anticoagulants is an appropriate alternative?"
+    },
+    "MOCK-RECON-A2014-Q235": {
+      "stem": "A farmer develops a keratotic mass on the sun-exposed neck. Which of the following skin malignancies is most likely?"
+    },
+    "MOCK-RECON-A2014-Q244": {
+      "stem": "A patient has back pain, a serum calcium concentration of approximately 11 mg/dL, and elevated IgG. Which of the following is the most likely diagnosis?"
+    },
+    "MOCK-RECON-A2014-Q261": {
+      "stem": "A patient has facial pustules, sinus tracts, and scarring. Which of the following disorders best explains these findings?"
+    },
+    "MOCK-RECON-A2014-Q289": {
+      "stem": "A patient has lateral hip warmth and pain when lying on the affected side, but no pain on hip rotation. Which of the following is the most likely diagnosis?"
+    },
+    "MOCK-RECON-A2014-Q298": {
+      "stem": "After surgery, a patient awakens with tremor and asks whether the physician is an exterminator because bugs are crawling on the walls. Which of the following syndromes is most likely?"
+    },
+    "MOCK-RECON-A2014-Q319": {
+      "stem": "A kidney transplant recipient develops rejection after six weeks, with interstitial infiltration and vascular changes. Which type of rejection is most likely?"
+    },
+    "MOCK-RECON-A2014-Q321": {
+      "stem": "Two groups of mice undergo coronary artery occlusion followed by reperfusion. Cells die in the nonmutated group but survive in the mutated group. Which of the following antiapoptotic proteins is most likely involved?"
+    },
+    "MOCK-RECON-A2014-Q043": {
+      "stem": "A patient has tiny hemorrhages on the cervix. Two specimens are shown. Which of the following organisms corresponds to the second specimen?"
+    },
+    "MOCK-RECON-A2014-Q061": {
+      "stem": "A cross-section of a vertebral artery is shown. Which of the following vascular lesions is present?"
+    },
+    "MOCK-RECON-A2014-Q103": {
+      "stem": "The cardiac output and venous return curves are shown. Which labeled point represents the response to exercise?"
+    },
+    "MOCK-RECON-A2014-Q260": {
+      "stem": "A patient has a sore on the penile shaft that has persisted for six months. Which of the following malignancies is most likely?"
+    },
+    "MOCK-RECON-A2014-Q348": {
+      "stem": "A patient has Cushing syndrome. An abdominal image demonstrates a lesion in the adrenal region. Which of the following is the most likely cause?"
+    },
+    "MOCK-RECON-A2014-Q357": {
+      "stem": "The peripheral blood smear shows erythrocytes with little or no central pallor. Which of the following erythrocyte morphologies is present?"
+    },
+    "MOCK-RECON-A2014-Q358": {
+      "stem": "A 40-year-old smoker develops dysphagia initially to solids, then to both solids and liquids. Which of the following esophageal malignancies is most likely?"
+    },
+    "MOCK-RECON-A2014-Q360": {
+      "stem": "A man with chronic alcohol use develops testicular atrophy. Which of the following mechanisms contributes to this finding?"
+    },
+    "MOCK-RECON-A2014-Q391": {
+      "stem": "Heat-resistant bedpans are sterilized using moist heat under pressure. Which of the following is the principal mechanism of microbial killing?"
+    },
+    "MOCK-RECON-A2014-Q409": {
+      "stem": "In a patient with colorectal cancer, which of the following genes should be evaluated for mutations before initiating cetuximab therapy?"
+    },
+    "MOCK-RECON-A2014-Q469": {
+      "stem": "A rhythm strip is shown. Which of the following arrhythmias is present?"
+    },
+    "MOCK-RECON-A2014-Q494": {
+      "stem": "A skull radiograph shows a crew-cut appearance. Which pair of chronic anemias can produce this finding due to marrow expansion?"
+    },
+    "MOCK-RECON-A2014-Q497": {
+      "stem": "A patient has recurrent infections and anemia. A peripheral blood smear is shown. Which of the following hematologic malignancies is most likely?"
+    },
+    "MOCK-RECON-A2014-Q451": {
+      "stem": "Lower activity of which of the following enzymes can contribute to reduced first-pass ethanol metabolism in women compared with men?"
+    },
+    "MOCK-RECON-A2014-Q454": {
+      "stem": "A patient with HIV and a CD4 count above 200 cells/µL develops pneumonia. Which of the following is the most likely bacterial pathogen?"
+    },
+    "MOCK-RECON-A2014-Q461": {
+      "stem": "Which of the following medications can cause agranulocytosis?"
+    },
+    "MOCK-RECON-A2014-Q462": {
+      "stem": "A patient with a history of myocardial infarction develops bleeding after drinking alcohol while taking warfarin. Which of the following drug interactions best explains the bleeding?"
+    },
+    "MOCK-RECON-A2014-Q467": {
+      "stem": "An older patient has unilateral sensorineural hearing loss in the left ear. Which cranial nerve is involved?"
+    },
+    "MOCK-RECON-RM-Q004": {
+      "stem": "A patient has difficulty with flexion. An MRI of the humerus shows arrows pointing to a tendon. Which of the following structures is indicated?"
+    },
+    "MOCK-RECON-RM-Q016": {
+      "stem": "The Kaplan–Meier curves compare survival in peritoneal dialysis and hemodialysis patients. What is the estimated 3-year survival for patients receiving hemodialysis?"
+    },
+    "MOCK-RECON-RM-Q022": {
+      "stem": "A patient receives a drug for prophylaxis against altitude sickness. Which curve on the oxygen–hemoglobin dissociation graph represents the change after treatment?"
+    },
+    "MOCK-RECON-RM-Q044": {
+      "stem": "Drug X produces the changes in pituitary size, adrenal gland size, and blood glucose shown in the table. Which of the following hormones does the drug most likely mimic?"
+    },
+    "MOCK-RECON-RM-Q063": {
+      "stem": "The flow-cytometry plot shows a circled TdT-positive, CD3-positive cell population. Which of the following cell populations is most likely represented?"
+    },
+    "MOCK-RECON-A2014-Q480": {
+      "stem": "A child develops urticaria over the trunk. Which of the following histologic changes is characteristic of this condition?"
+    },
+    "MOCK-RECON-A2014-Q482": {
+      "stem": "Which of the following pairs of antihypertensive agents can be used during pregnancy?"
+    },
+    "MOCK-RECON-A2014-Q487": {
+      "stem": "A hypertensive patient has an enlargement near the upper pole of a kidney on CT and intolerance to stress. Which of the following is the most likely diagnosis?"
+    },
+    "MOCK-RECON-A2014-Q488": {
+      "stem": "A nurse has elevated insulin and C-peptide concentrations during suspected factitious hypoglycemia. Which of the following drug exposures is most likely responsible?"
+    },
+    "MOCK-RECON-A2014-Q493": {
+      "stem": "A patient has hemolytic anemia and absent CD55 and CD59 on blood cells. Which of the following is the most likely diagnosis?"
+    },
+    "MOCK-RECON-A2014-Q500": {
+      "stem": "A patient receiving heparin develops suspected heparin-induced thrombocytopenia. Which of the following direct thrombin inhibitors is an appropriate alternative?"
+    },
+    "MOCK-RECON-A2014-Q530": {
+      "stem": "Which of the following changes in body composition is associated with aging?"
+    },
+    "MOCK-RECON-A2014-Q547": {
+      "stem": "A kidney transplant recipient has atypical lymphocytes and a negative heterophile antibody test. Which of the following viruses is most likely responsible?"
+    },
+    "MOCK-RECON-A2014-Q570": {
+      "stem": "Which of the following pairs of antiretroviral agents has activity against both HIV and hepatitis B virus?"
+    },
+    "MOCK-RECON-A2014-Q595": {
+      "stem": "A patient has recurrent fainting associated with hypoglycemia. Which of the following pancreatic endocrine tumors is most likely?"
+    },
+    "MOCK-RECON-A2014-Q600": {
+      "stem": "A patient with salicylate toxicity has low PCO₂ and low bicarbonate after three hours. Which of the following combined acid–base disturbances may be present?"
+    }
   }
 }

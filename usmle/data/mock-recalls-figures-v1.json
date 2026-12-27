@@ -57,8 +57,8 @@
     "MOCK-RECON-A2014-Q079": [
       {
         "src": "/usmle/figures/mock-recalls/p007-2.jpg",
-        "phase": "rationale",
-        "caption": "Archive gross cestode specimen. Morphology alone does not establish species or exposure.",
+        "phase": "question",
+        "caption": "Gross cestode specimen.",
         "page": 7,
         "sourceItem": "2014 Q79"
       }
@@ -102,8 +102,8 @@
     "MOCK-RECON-A2014-Q107": [
       {
         "src": "/usmle/figures/mock-recalls/p011-1.jpg",
-        "phase": "question",
-        "caption": "Calcium and PTH reference-region plot.",
+        "phase": "rationale",
+        "caption": "Archive plot marks low calcium with elevated PTH, which conflicts with the normal calcium/PTH textual recall. It is not evidence for uncomplicated osteoporosis.",
         "page": 11,
         "sourceItem": "2014 Q107"
       }
@@ -112,7 +112,7 @@
       {
         "src": "/usmle/figures/mock-recalls/p011-2.jpg",
         "phase": "rationale",
-        "caption": "Separate archive example: risk difference = 30/1,000 − 3/1,000 = 0.027 (2.7 percentage points). It uses different values from the practice question.",
+        "caption": "Worked archive example: risk difference = 30/1,000 − 3/1,000 = 0.027 (2.7 percentage points).",
         "page": 11,
         "sourceItem": "2014 Q108"
       }
@@ -290,7 +290,7 @@
       {
         "src": "/usmle/figures/mock-recalls/p029-1.jpg",
         "phase": "rationale",
-        "caption": "Archive concentration–response sketch, including answer markings; the independent question tests the standard qualitative competitive antagonism principle.",
+        "caption": "Original dose–response graph: naloxone alone C, combined with morphine E; answer markings visible after submission.",
         "page": 29,
         "sourceItem": "2014 Q304"
       }
@@ -335,7 +335,7 @@
       {
         "src": "/usmle/figures/mock-recalls/p034-1.jpg",
         "phase": "rationale",
-        "caption": "Gross renal tumor specimen from the archive; complementary to the independent metastatic clear-cell morphology question.",
+        "caption": "Archive gross renal tumor specimen; shown after the source-reported metastasis question.",
         "page": 34,
         "sourceItem": "2014 Q349"
       }
@@ -353,7 +353,7 @@
       {
         "src": "/usmle/figures/mock-recalls/p036-1.jpg",
         "phase": "question",
-        "caption": "Marrow specimen. Interpret with the separately specified immunophenotype.",
+        "caption": "Original marrow biopsy image.",
         "page": 36,
         "sourceItem": "2014 Q363"
       }

@@ -975,12 +975,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Clarithromycin",
-          "rationale": "Macrolides such as clarithromycin and erythromycin inhibit CYP3A4. Simvastatin levels rise, increasing the risk of myopathy.",
+          "rationale": "Clarithromycin strongly inhibits CYP3A4 and increases simvastatin exposure, raising the risk of myopathy and rhabdomyolysis. Concomitant use is contraindicated; a clinician may select an alternative antibiotic or manage temporary statin interruption if clarithromycin is essential. Source: FDA clarithromycin prescribing information.",
           "choiceRationales": {
-            "A": "**<u>St. John's wort</u>**, **<u>Rifampin</u>** and **<u>Carbamazepine</u>**: These are CYP3A4 inducers, which would lower simvastatin levels.",
-            "B": "**<u>St. John's wort</u>**, **<u>Rifampin</u>** and **<u>Carbamazepine</u>**: These are CYP3A4 inducers, which would lower simvastatin levels.",
-            "C": "**<u>St. John's wort</u>**, **<u>Rifampin</u>** and **<u>Carbamazepine</u>**: These are CYP3A4 inducers, which would lower simvastatin levels.",
-            "D": "**<u>Clarithromycin</u>**: Clarithromycin inhibits CYP3A4 and raises simvastatin levels, risking myopathy."
+            "A": "St. John's wort is a CYP3A4 inducer rather than inhibitor.",
+            "B": "Rifampin induces CYP3A4 with continued use.",
+            "C": "Carbamazepine induces CYP3A4.",
+            "D": "Clarithromycin inhibits CYP3A4; the combination with simvastatin is contraindicated because of muscle toxicity risk."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2169,12 +2169,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Rate and extent of absorption",
-          "rationale": "Bioequivalence means similar rate and extent of availability, judged from Cmax, Tmax and AUC within accepted limits.",
+          "rationale": "Pharmacokinetic bioequivalence compares rate and extent of systemic exposure using measures such as Cmax and AUC. A typical unscaled average analysis applies 90% confidence intervals of geometric mean ratios within 80–125%, unless product-specific alternatives apply. Tmax describes timing but is not routinely tested at identical equivalence limits. Source: FDA bioequivalence guidance, 2026.",
           "choiceRationales": {
-            "A": "Similar Cmax, Tmax and AUC, the rate and extent of absorption, define **<u>bioequivalence</u>**.",
-            "B": "**<u>Cost</u>** and packaging have no bearing on how a product delivers drug to the blood.",
-            "C": "**<u>Bioequivalent</u>** products often use different excipients; only drug delivery must match.",
-            "D": "**<u>Half-life</u>** is a property of the drug itself, so it says nothing about how two products compare."
+            "A": "Rate and extent of systemic exposure are the core comparison; Cmax and AUC commonly quantify these.",
+            "B": "Price and package design do not establish pharmacokinetic equivalence.",
+            "C": "Excipient composition may differ within applicable regulatory requirements.",
+            "D": "Half-life informs sampling and interpretation but cannot establish product bioequivalence by itself."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -5007,7 +5007,7 @@
           "topic": "Autonomic Nervous System",
           "lectureLabel": "Autonomic Nervous System",
           "questionType": "MCQ",
-          "stem": "**<u>Atropine</u>** should be avoided in a patient with:",
+          "stem": "Which pre-existing condition warrants particular caution with nonurgent systemic atropine because pupil dilation may precipitate an ophthalmic emergency?",
           "choices": {
             "A": "Organophosphate poisoning",
             "B": "Bradycardia after a myocardial infarction",
@@ -5016,12 +5016,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Angle-closure glaucoma",
-          "rationale": "Mydriasis can block aqueous outflow and trigger acute angle closure. Older men with prostatic enlargement are also at risk of urinary retention.",
+          "rationale": "Antimuscarinic mydriasis may precipitate acute angle closure in susceptible eyes. This is an important precaution in nonurgent use, not a reason to delay lifesaving atropine in severe muscarinic poisoning or other emergency indications. Source: FDA atropine injection label.",
           "choiceRationales": {
-            "A": "Atropine is the key antidote for muscarinic excess in **<u>organophosphate</u>** poisoning.",
-            "B": "Atropine is used for symptomatic **<u>bradycardia</u>**.",
-            "C": "Reducing **<u>secretions</u>** is a standard use.",
-            "D": "Pupil dilation can **<u>precipitate</u>** angle closure."
+            "A": "Atropine treats severe muscarinic excess from organophosphate poisoning.",
+            "B": "It may treat symptomatic bradycardia in appropriate circumstances.",
+            "C": "Reduction of secretions is a recognized anesthetic adjunct indication.",
+            "D": "Pupil dilation may precipitate angle closure in susceptible eyes."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -5121,7 +5121,7 @@
           "topic": "Autonomic Nervous System",
           "lectureLabel": "Autonomic Nervous System",
           "questionType": "MCQ",
-          "stem": "**<u>Atropine</u>** is contraindicated in an elderly man with:",
+          "stem": "Which listed condition raises concern for acute urinary retention during nonurgent systemic atropine use in an older man?",
           "choices": {
             "A": "Excessive bronchial secretions",
             "B": "Benign prostatic hyperplasia",
@@ -5130,12 +5130,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Benign prostatic hyperplasia",
-          "rationale": "Antimuscarinics relax the detrusor and can precipitate urinary retention in BPH; they can also trigger angle-closure glaucoma.",
+          "rationale": "Atropine reduces detrusor contraction through antimuscarinic activity; prostatic enlargement increases the risk of urinary retention. This is a precaution rather than a universal absolute contraindication, and urgent lifesaving treatment should not be withheld solely because of BPH. Source: FDA atropine injection label.",
           "choiceRationales": {
-            "A": "**<u>Excessive bronchial secretions</u>**, **<u>Bradycardia</u>** and **<u>Organophosphate poisoning</u>**: These are indications for atropine, not contraindications.",
-            "B": "**<u>Benign prostatic hyperplasia</u>**: Atropine relaxes the detrusor and can precipitate retention with an enlarged prostate.",
-            "C": "**<u>Excessive bronchial secretions</u>**, **<u>Bradycardia</u>** and **<u>Organophosphate poisoning</u>**: These are indications for atropine, not contraindications.",
-            "D": "**<u>Excessive bronchial secretions</u>**, **<u>Bradycardia</u>** and **<u>Organophosphate poisoning</u>**: These are indications for atropine, not contraindications."
+            "A": "Atropine reduces secretions in selected clinical contexts.",
+            "B": "Reduced detrusor contraction can precipitate retention when the outlet is obstructed.",
+            "C": "Symptomatic bradycardia may be an indication in appropriate circumstances.",
+            "D": "Severe muscarinic excess in organophosphate poisoning is a major indication."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -6633,7 +6633,7 @@
           "topic": "Autonomic Nervous System",
           "lectureLabel": "Autonomic Nervous System",
           "questionType": "MCQ",
-          "stem": "At low doses (about 1–3 µg/kg/min), **<u>dopamine</u>** mainly **<u>stimulates</u>**:",
+          "stem": "In the conventional receptor-profile model, which receptor group is preferentially activated at low dopamine infusion rates?",
           "choices": {
             "A": "Bronchial beta-2 receptors",
             "B": "Renal and mesenteric D1 receptors",
@@ -6642,12 +6642,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Renal and mesenteric D1 receptors",
-          "rationale": "Low doses act on D1 receptors, medium doses add beta-1 effects, and high doses add alpha-1 vasoconstriction.",
+          "rationale": "D1-receptor activation may dilate renal and mesenteric vessels in some circumstances. Dose-response bands overlap and do not predict every patient's effects. Low-dose dopamine has not improved renal outcomes or prevented acute kidney injury and is not recommended for renal protection. Sources: PMID 11191541, 16572117.",
           "choiceRationales": {
-            "A": "**<u>Dopamine</u>** has little beta-2 activity at any dose.",
-            "B": "At low infusion rates **<u>dopamine</u>** acts mainly on D1 receptors, dilating renal and mesenteric vessels.",
-            "C": "Alpha-1 **<u>vasoconstriction</u>** appears at high doses, above about 10 µg/kg/min.",
-            "D": "**<u>Beta-1</u>** effects on the heart appear at medium doses, about 3–10 µg/kg/min."
+            "A": "Bronchial beta2 stimulation is not the characteristic low-dose effect.",
+            "B": "The traditional model emphasizes D1 effects at lower exposure, not renal protection.",
+            "C": "Alpha1 vasoconstriction is more prominent with higher exposure, without a universal threshold.",
+            "D": "Beta1 cardiac effects become more prominent at increasing exposure; dose bands overlap."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -6662,7 +6662,7 @@
           "topic": "Autonomic Nervous System",
           "lectureLabel": "Autonomic Nervous System",
           "questionType": "MCQ",
-          "stem": "Which drug increases cardiac **<u>contractility</u>** mainly through beta-1 stimulation, with little change in **<u>blood pressure</u>**, in acute heart failure?",
+          "stem": "Which listed sympathomimetic is used for monitored short-term inotropic support in selected adults with low cardiac output because its predominant cardiac action increases contractility via beta1 receptors?",
           "choices": {
             "A": "Norepinephrine",
             "B": "Dobutamine",
@@ -6671,12 +6671,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Dobutamine",
-          "rationale": "Dobutamine is mainly a beta-1 agonist. Its racemic mixture balances alpha and beta-2 effects, so resistance changes little.",
+          "rationale": "Dobutamine has predominantly beta1-mediated positive inotropic effects, with additional receptor actions. Heart rate and blood pressure responses vary by dose and clinical context; monitored use is required. It is not guaranteed to leave blood pressure unchanged. Source: FDA dobutamine prescribing information.",
           "choiceRationales": {
-            "A": "**<u>Norepinephrine</u>** is a strong vasoconstrictor.",
-            "B": "**<u>Dobutamine</u>** is an inotrope.",
-            "C": "**<u>Phenylephrine</u>** is a pure alpha-1 agonist.",
-            "D": "**<u>Isoproterenol</u>** causes vasodilation and tachycardia."
+            "A": "Norepinephrine has beta1 activity but also substantial alpha-mediated vasoconstriction.",
+            "B": "Dobutamine predominantly increases contractility through beta1 stimulation.",
+            "C": "Phenylephrine is primarily an alpha1 agonist and vasoconstrictor.",
+            "D": "Isoproterenol is a nonselective beta agonist with prominent chronotropic effects."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -7423,7 +7423,7 @@
           "topic": "Autacoids",
           "lectureLabel": "Autacoids",
           "questionType": "MCQ",
-          "stem": "A student wants an **<u>antihistamine</u>** for hay fever that will not make her drowsy during exams. Which is best?",
+          "stem": "Which listed antihistamine is generally less sedating at usual doses for an adult with allergic rhinitis?",
           "choices": {
             "A": "Hydroxyzine",
             "B": "Promethazine",
@@ -7432,12 +7432,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Loratadine",
-          "rationale": "Second-generation agents are less lipid-soluble and are P-glycoprotein substrates, so little enters the brain.",
+          "rationale": "Loratadine is a second-generation H1 antihistamine with limited central effect relative to first-generation drugs. Individual drowsiness can still occur; not every second-generation agent has the same transport or sedation profile. Source: randomized crossover study, PMID 10417497.",
           "choiceRationales": {
-            "A": "**<u>Hydroxyzine</u>** is a first-generation agent used for anxiety and itch, and it causes marked drowsiness.",
-            "B": "Promethazine is a phenothiazine-type first-generation **<u>antihistamine</u>** and is strongly sedating.",
-            "C": "**<u>Loratadine</u>** is a second-generation agent that barely crosses the blood-brain barrier, so it rarely causes drowsiness.",
-            "D": "**<u>Diphenhydramine</u>** is a first-generation agent that enters the brain and is sedating enough to be sold as a sleep aid."
+            "A": "Hydroxyzine is a first-generation drug with significant sedative potential.",
+            "B": "Promethazine is a sedating first-generation antihistamine.",
+            "C": "Loratadine generally causes less sedation, though drowsiness is possible.",
+            "D": "Diphenhydramine readily produces central H1 blockade and sedation."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

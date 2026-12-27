@@ -285,6 +285,7 @@
     '#sxHub .sxCl{border:1px solid var(--line);background:var(--p2);border-radius:8px;padding:12px 14px;margin:0 0 12px}#sxHub .sxClTop{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;justify-content:space-between}#sxHub .sxClLes{font-weight:700;color:var(--gold,#c9a84a);font-size:14px}#sxHub .sxClMeta,#sxHub .sxClSub{font-size:12px;color:var(--mute)}#sxHub .sxClName{font-weight:700;font-size:16px;line-height:1.35;color:var(--ink);margin:4px 0 8px}#sxHub .sxClProg{height:5px;border-radius:3px;background:var(--line);overflow:hidden;margin:0 0 5px}#sxHub .sxClProg i{display:block;height:100%;background:var(--okln,#45c97a)}',
     '#sxHub .sxRxPad{margin:12px 0;padding:14px 16px;border-radius:8px;background:#fffdf6;color:#1f2430;border:1px solid #d9cfb4;font:14px/1.5 Georgia,"Times New Roman",serif;box-shadow:0 2px 6px rgba(0,0,0,.18)}#sxHub .sxRxHd{text-align:center;border-bottom:2px solid #1f2430;padding-bottom:6px;margin-bottom:8px}#sxHub .sxRxHd b{display:block;font-size:15px}#sxHub .sxRxHd span{font-size:12px;color:#555}#sxHub .sxRxPt{display:grid;grid-template-columns:2fr 1fr 1fr;gap:4px 12px;border-bottom:1px solid #d9cfb4;padding-bottom:8px}#sxHub .sxRxLn{display:flex;gap:6px;align-items:baseline}#sxHub .sxRxLb{font-size:12px;color:#555}#sxHub .sxRxLb::after{content:":"}#sxHub .sxRxV{flex:1;border-bottom:1px solid #999;min-height:1.2em;font-weight:700}#sxHub .sxRxBody{display:flex;gap:10px;padding:10px 0 4px}#sxHub .sxRxSym{font-size:34px;line-height:1;font-weight:700}#sxHub .sxRxMain{flex:1;display:grid;gap:3px}#sxHub .sxRxDrug{font-size:16px;font-weight:700}#sxHub .sxRxNote{margin-top:4px;font-size:12.5px;color:#8a3b12}#sxHub .sxRxSign{display:flex;flex-direction:column;align-items:flex-end;gap:1px;margin-top:10px;font-size:12.5px}#sxHub .sxRxLine{width:200px;border-bottom:1px solid #1f2430;margin-bottom:2px}',
     '@container (min-width:640px){#sxHub .sxSbSide .sxOl{height:calc(100vh - 20px);height:calc(100dvh - 20px)}#sxHub .sxSbSide .sxOl .sxOlL{flex:1 1 auto}}',
+    '@container (min-width:640px){#sxHub .sxSbSide .sxOl{position:relative!important;top:auto!important;will-change:transform}}',
     '#sxHub .sxCr{margin:4px 0 10px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--p2)}#sxHub .sxCrHd{font-weight:700;margin-bottom:6px}#sxHub .sxCrGo{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}#sxHub .sxCrPast{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:12.5px;color:var(--mute);margin:4px 0}#sxHub .sxCrR{padding:1px 7px;border-radius:10px;border:1px solid var(--line);white-space:nowrap}#sxHub .sxCrR.s-ok{color:#2fb36f;border-color:#2fb36f}' +
     '#sxHub .sxOl .sxOlL{padding:4px 0}#sxHub .sxOl .sxOlLi{margin:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--p2);overflow:hidden}#sxHub .sxOl .sxOlLi+.sxOlLi{border-top:1px solid var(--line)}#sxHub .sxOl .sxOlLi.s-cur{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue)}#sxHub .sxOl .sxOlLes{padding:8px 10px 6px}#sxHub .sxOl .sxOlLes .sxOlK{flex:0 0 100%;order:-1;margin:0 0 -2px calc(1em + 8px);font:700 10px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}#sxHub .sxOl .sxOlLi.s-cur .sxOlLes .sxOlK{color:var(--blue)}#sxHub .sxOl .sxOlLes .sxOlT{font-size:14px}#sxHub .sxOl .sxOlCs{position:relative;margin:2px 8px 8px 20px;padding:2px 0;border-left:2px solid var(--line);background:transparent;border-radius:0 6px 6px 0}#sxHub .sxOl .sxOlCs .sxOlC{position:relative;padding:6px 8px 6px 22px;border-left:0;font-size:12.5px;min-height:36px}#sxHub .sxOl .sxOlCs .sxOlC::before{content:"";position:absolute;left:0;top:18px;width:14px;height:2px;background:var(--line)}#sxHub .sxOl .sxOlCs .sxOlC.s-cur{background:var(--p2);border-radius:0 6px 6px 0}#sxHub .sxOl .sxOlCs .sxOlC.s-cur::before{background:var(--blue);height:3px}#sxHub .sxOl .sxOlCs .sxOlC.s-cur::after{content:"";position:absolute;left:-2px;top:0;bottom:0;width:2px;background:var(--blue)}#sxHub .sxOl .sxOlCs .sxOlN{min-width:2.3em;font-size:11px}#sxHub .sxOl .sxOlCs .sxOlBar{margin-left:calc(2.3em + 8px);flex-basis:calc(100% - 2.3em - 8px);height:4px}#sxHub .sxClLes .sxClK,#sxHub .sxClName .sxClK{display:inline-block;font:700 10px/1.6 Arial,Helvetica,sans-serif;letter-spacing:.06em;text-transform:uppercase;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:2px}#sxHub .sxClLes .sxClK{background:var(--gold,#c9a84a);color:#1b1b2b}#sxHub .sxClName .sxClK{background:var(--blue);color:#fff}#sxHub .sxClName{padding-left:12px;border-left:3px solid var(--blue);margin-left:2px}' +
     '#sxHub .sxOl .sxOlCs .sxOlC{align-items:flex-start;row-gap:3px}#sxHub .sxOl .sxOlCs .sxOlN{line-height:1.35;padding-top:1px}#sxHub .sxOl .sxOlCs .sxOlT,#sxHub .sxSbSide .sxOl .sxOlCs .sxOlT{flex:1 1 calc(100% - 2.3em - 8px);min-width:0;line-height:1.35;overflow-wrap:normal;word-break:normal;hyphens:none}#sxHub .sxOl .sxOlCs .sxHyC{margin-left:calc(2.3em + 8px)}#sxHub .sxOl .sxOlCs .sxOlP{margin-left:auto;align-self:center}#sxHub .sxOl .sxOlCs .sxHyC+.sxOlP{margin-left:auto}#sxHub .sxOl .sxOlCs .sxOlT+.sxOlP{margin-left:calc(2.3em + 8px)}',
@@ -1439,6 +1440,26 @@
       el.style.setProperty('overflow-y', oy === 'hidden' || oy === 'clip' ? 'clip' : 'visible', 'important');
     }
   }
+  /* Dec 27, "the prev / next button should follow me": the side list (with Prev / Next at its foot) is moved
+     down by script as the page scrolls, so it stays on screen beside the question and stops at the end of it.
+     CSS sticky alone failed on this page because boxes around the hub clip or scroll. */
+  var sideRaf = 0;
+  function sideFollowNow() {
+    sideRaf = 0;
+    var box = document.querySelector('#sxHub .sxSbSide .sxOl'); if (!box) return;
+    var side = box.parentElement, wide = side && getComputedStyle(side).gridArea !== 'auto' && side.offsetWidth < side.parentElement.offsetWidth - 40;
+    if (!wide) { if (box.style.transform) box.style.transform = ''; return; }
+    var r = side.getBoundingClientRect(), max = Math.max(0, side.clientHeight - box.offsetHeight);
+    var y = Math.round(Math.min(max, Math.max(0, 10 - r.top)));
+    var t = y ? 'translateY(' + y + 'px)' : '';
+    if (box.style.transform !== t) box.style.transform = t;
+  }
+  function sideFollow() { if (!sideRaf) sideRaf = requestAnimationFrame(sideFollowNow); }
+  try {
+    document.addEventListener('scroll', sideFollow, { passive: true, capture: true });
+    window.addEventListener('resize', sideFollow, { passive: true });
+    if (window.visualViewport) window.visualViewport.addEventListener('scroll', sideFollow, { passive: true });
+  } catch (e) {}
   function sbOlScroll() {
     var list = $('#sxCard .sxOlL'), cur = list && list.querySelector('.sxOlC.s-cur');
     if (!list || !cur || !list.clientHeight) return;
@@ -4156,7 +4177,7 @@
     html += '</section>';
     html += padHtml(view[g.a]);
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev"' + (g.a === 0 ? ' disabled' : '') + '>← Prev</button><span class="sxCtr"></span><button class="sxNb" id="sxNext">' + (g.b === view.length - 1 ? 'Finish ✓' : 'Next →') + '</button></div>';
-    sxPaint(el, sbWrap(html)); padMount(); sbOlScroll(); sxSideFree();
+    sxPaint(el, sbWrap(html)); padMount(); sbOlScroll(); sxSideFree(); sideFollowNow();
   }
   var sxgDraft = {};
   function sxgCheck() {
@@ -4898,7 +4919,7 @@ function comparisonBoxes(parts, neutralFace) {
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr"></span><button class="sxNb" id="sxNext" >' + (idx < view.length - 1 ? 'Next →' : 'Finish ✓') + '</button></div>';
     if(mg&&mg.solo) html='<p class="sxNote"><button type="button" class="sxBtn" data-sxm-grouped="1">Return to grouped matching</button></p>'+html;
     if(mg&&mg.reason) html='<p class="sxNote">'+esc(mg.reason)+'</p>'+html;
-    sxPaint(el, sbWrap(html)); padMount(); sbOlScroll(); sxSideFree();
+    sxPaint(el, sbWrap(html)); padMount(); sbOlScroll(); sxSideFree(); sideFollowNow();
     var inp = $('#sxIdIn'); if (inp && document.activeElement && document.activeElement.closest && document.activeElement.closest('#sxHub')) inp.focus({ preventScroll: true });
   }
   /* When the current card was first shown, so an attempt can carry a response

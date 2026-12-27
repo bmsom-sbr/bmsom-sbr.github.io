@@ -198,6 +198,7 @@
     '#usHub .sxClDots{display:flex;flex-wrap:wrap;gap:5px;margin:9px 0}#usHub .sxClDots .usSq{width:34px;flex:0 0 34px}#usHub .sxClNav{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}#usHub .sxClSel{display:flex;flex-direction:column;gap:2px;flex:1 1 14rem;min-width:0;font-size:11px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}#usHub .sxClSel select{width:100%;min-width:0;max-width:100%;padding:7px;border:1px solid var(--line);border-radius:5px;background:var(--p);color:var(--ink);font:inherit;font-size:13px;font-weight:400;text-transform:none;letter-spacing:normal}#usHub .sxClBtns{display:flex;gap:6px;flex:1 1 100%}#usHub .sxClBtns .usBtn{flex:1 1 0}',
     '#usHub .usWorkspaceNav,#usHub .usBar,#usHub .usTabs,#usHub .usFiltBar,#usHub #usStudy,#usHub #usResourcePanel{display:none!important}#usHub .usHL p.usSubLine{margin:4px 0 0}',
     '@container (min-width:640px){#usHub .sxSbSide .sxOl{height:calc(100vh - 20px);height:calc(100dvh - 20px)}#usHub .sxSbSide .sxOl .sxOlL{flex:1 1 auto}}',
+    '@container (min-width:640px){#usHub .sxSbSide .sxOl{position:relative!important;top:auto!important;will-change:transform}}',
     '#usHub .usCard{container-type:inline-size}#usHub .sxClDots .usSq{width:34px;height:32px;flex:0 0 34px;line-height:30px;padding:0}#usHub .sxCl .usBtn{flex:1 1 0}#usHub .sxClBtns{display:flex;gap:6px}#usHub .usNavSide .usCtr{font-size:12px}',
   ].join('\n');
   var style = document.createElement('style');
@@ -1679,6 +1680,26 @@
       el.style.setProperty('overflow-y', oy === 'hidden' || oy === 'clip' ? 'clip' : 'visible', 'important');
     }
   }
+  /* Dec 27, "the prev / next button should follow me": the side list (with Prev / Next at its foot) is moved
+     down by script as the page scrolls, so it stays on screen beside the question and stops at the end of it.
+     CSS sticky alone failed on this page because boxes around the hub clip or scroll. */
+  var sideRaf = 0;
+  function sideFollowNow() {
+    sideRaf = 0;
+    var box = document.querySelector('#usHub .sxSbSide .sxOl'); if (!box) return;
+    var side = box.parentElement, wide = side && getComputedStyle(side).gridArea !== 'auto' && side.offsetWidth < side.parentElement.offsetWidth - 40;
+    if (!wide) { if (box.style.transform) box.style.transform = ''; return; }
+    var r = side.getBoundingClientRect(), max = Math.max(0, side.clientHeight - box.offsetHeight);
+    var y = Math.round(Math.min(max, Math.max(0, 10 - r.top)));
+    var t = y ? 'translateY(' + y + 'px)' : '';
+    if (box.style.transform !== t) box.style.transform = t;
+  }
+  function sideFollow() { if (!sideRaf) sideRaf = requestAnimationFrame(sideFollowNow); }
+  try {
+    document.addEventListener('scroll', sideFollow, { passive: true, capture: true });
+    window.addEventListener('resize', sideFollow, { passive: true });
+    if (window.visualViewport) window.visualViewport.addEventListener('scroll', sideFollow, { passive: true });
+  } catch (e) {}
   function ucScroll() {
     var list = $('#usCard .sxOlL'), cur = list && list.querySelector('.sxOlC.s-cur');
     if (!list || !cur || !list.clientHeight) return;
@@ -1778,7 +1799,7 @@
     }
     html += '<div class="usNav"><button class="usNb" id="usPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="usCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="usNb" id="usNext" ' + (idx < view.length - 1 ? '' : 'disabled') + '>Next →</button></div>';
     el.innerHTML = S.tab === 'sbr' ? ucWrap(html) : html;
-    if (S.tab === 'sbr') { ucScroll(); ucFree(); }
+    if (S.tab === 'sbr') { ucScroll(); ucFree(); sideFollowNow(); }
     var inp = $('#usIdIn'); if (inp && document.activeElement && document.activeElement.closest && document.activeElement.closest('#usHub')) inp.focus({ preventScroll: true });
   }
   /* When the current card was first shown, so an attempt can carry a response

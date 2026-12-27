@@ -9567,6 +9567,156 @@
         "sourceForm": "7",
         "sourceItem": "NBME-07-S204"
       }
+    ],
+    "NBME-22-P042": [
+      {
+        "src": "/usmle/figures/nbmsom/f22-p042-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 42,
+        "sourceForm": "22",
+        "sourceItem": "NBME-22-P042"
+      }
+    ],
+    "NBME-24-P012": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p012-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 12,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P012"
+      }
+    ],
+    "NBME-24-P101": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p101-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 101,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P101"
+      }
+    ],
+    "NBME-24-P194": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p194-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 194,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P194"
+      }
+    ],
+    "NBME-27-P047": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p047-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 47,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P047"
+      }
+    ],
+    "NBME-27-P185": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p185-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 185,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P185"
+      }
+    ],
+    "NBME26-B01-I26": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p029-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 29,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B01-I26"
+      }
+    ],
+    "NBME26-B04-I17": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p170-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 170,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B04-I17"
+      }
+    ],
+    "NBME31-B04-I50": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p200-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 200,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B04-I50"
+      }
+    ],
+    "NBME13-B03-I29": [
+      {
+        "src": "/usmle/figures/nbmsom/f13-p133-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 133,
+        "sourceForm": "13",
+        "sourceItem": "NBME13-B03-I29"
+      }
+    ],
+    "NBME-15-S095": [
+      {
+        "src": "/usmle/figures/nbmsom/f15-p095-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 95,
+        "sourceForm": "15",
+        "sourceItem": "NBME-15-S095"
+      }
+    ],
+    "NBME-05-S050": [
+      {
+        "src": "/usmle/figures/nbmsom/f05-p050-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 50,
+        "sourceForm": "5",
+        "sourceItem": "NBME-05-S050"
+      }
+    ],
+    "NBME-05-S104": [
+      {
+        "src": "/usmle/figures/nbmsom/f05-p104-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 104,
+        "sourceForm": "5",
+        "sourceItem": "NBME-05-S104"
+      }
+    ],
+    "NBME-07-S039": [
+      {
+        "src": "/usmle/figures/nbmsom/f07-p039-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 39,
+        "sourceForm": "7",
+        "sourceItem": "NBME-07-S039"
+      }
+    ],
+    "NBME32-REPLICA-119": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p131-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 131,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-119"
+      }
     ]
   },
   "displayCorrections": {
@@ -10147,6 +10297,78 @@
     },
     "NBME04-B01-I27": {
       "stem": "A 16-year-old boy has a 1-week history of a pruritic rash that has been spreading across his feet. He usually wears gym shoes but frequently walks outside without shoes. Physical examination shows erythema, a few tense vesicles and bullae with red bases, and mild scaling on the soles of the feet. The rash extends up the sides of the feet to the malleoli. A photomicrograph of scrapings from the blisters and scales is shown. The most appropriate therapy is topical application of which of the following?"
+    },
+    "NBME-22-P042": {
+      "stem": "A case-control study is conducted to assess the relationship between exposure to environmental tobacco smoke and sinusitis. The table shows the results of the study. Which of the following is the prevalence of sinusitis in the general population?"
+    },
+    "NBME-24-P012": {
+      "stem": "A new screening test for colon cancer is done in 86 patients with colon cancer and 124 persons who do not have colon cancer. The results are shown. The specificity of the test is which of the following?"
+    },
+    "NBME-24-P101": {
+      "stem": "Results of a 5-year screening program for HIV infection in a population of 10,000 commercial sex workers are shown. Which of the following percentages is closest to the average annual incidence of infection in this population?"
+    },
+    "NBME-24-P194": {
+      "stem": "A 7-year-old girl is brought to the emergency department (ED) because of a 1-hour history of excessive sleepiness and slurring of speech. The mother reports that the girl seemed to be feeling well earlier in the day and had eaten lunch 2 hours before this episode. Fingerstick blood glucose concentration ordered on arrival in the ED is 42 mg/dL. Intravenous dextrose is administered, and 5 minutes later her symptoms resolve. The patient has a history of three previous ED visits for similar symptoms during the past year. Her pulse is 94/min, respirations are 24/min, and blood pressure is 102/64 mm Hg. Physical examination shows no abnormalities. Results of serum studies obtained prior to administration of dextrose are now available and are shown: Which of the following is the most likely diagnosis?"
+    },
+    "NBME-27-P047": {
+      "stem": "A group of men between the ages of 25 and 30 years and a group of men between the ages of 75 and 80 years were deprived of water for 24 hours. Renal function measurements for both groups are shown. Which of the following changes associated with aging is the most likely cause of the difference in urine concentrating ability between the two groups?"
+    },
+    "NBME-27-P185": {
+      "stem": "A 37-year-old man with HIV infection comes to the physician for a routine examination. He began treatment with zidovudine (AZT), lamivudine (3TC), and efavirenz 8 months ago. Physical examination today shows no abnormalities. Laboratory findings from 6 months ago and today are shown in the table. The drug resistance in this patient is most likely due to which of the following steps of HIV viral replication?"
+    },
+    "NBME26-B01-I26": {
+      "stem": "A health care screening for diabetes mellitus is conducted at a weekend market with subjects including both men and women ranging in age from 25 to 95 years. Blood samples are obtained, and the blood glucose concentrations are determined. The results are shown in the table. Which of the following best represents the median blood glucose concentration for this group (in mg/dL)?"
+    },
+    "NBME26-B04-I17": {
+      "stem": "A 73-year-old man with polymicrobial sepsis begins treatment with a variety of antibiotics, including gentamicin (current dose indicated in table). Three days later, serum gentamicin concentrations are 8.8 μg/mL (peak) and 2.5 μg/mL (trough). Which of the following dose regimens is most appropriate for achieving a peak serum gentamicin concentration between 4 and 10 μg/mL and a trough concentration of less than 2 μg/mL? Order: IV dose (mg), dose interval (hours).",
+      "choices": {
+        "A": "60 mg every 6 hours",
+        "B": "80 mg every 6 hours",
+        "C": "80 mg every 12 hours",
+        "D": "120 mg every 8 hours",
+        "E": "120 mg every 12 hours"
+      },
+      "replaceChoices": true
+    },
+    "NBME31-B04-I50": {
+      "stem": "A study is conducted to assess the effectiveness of an intervention at decreasing the incidence of hypertension. Patients at risk for this disease are enrolled in the study and are assigned to either a group receiving the intervention or a group that does not receive intervention. The hypothesis states that the intervention decreases the annual incidence of hypertension. The table is a conceptual representation of the randomized clinical trial. Which of the following labeled cells in the table represents a Type II error?"
+    },
+    "NBME13-B03-I29": {
+      "stem": "A 25-year-old woman with obstructive sleep apnea comes to the physician because of oily, fatty bowel movements since starting a drug 1 month ago to aid in weight loss. She has had a 5-kg (11-lb) weight loss during this period. She is 157 cm (5 ft 2 in) tall and now weighs 66 kg (145 lb); BMI is 27 kg/m². Her blood pressure is 130/80 mm Hg; it was 140/85 mm Hg at her last visit 1 month ago. Physical examination shows no other abnormalities. The results of serum lipid studies done 1 month ago and at this visit are shown. Which of the following drugs is the most likely cause of the steatorrhea and changes in lipid serum studies in this patient?"
+    },
+    "NBME-15-S095": {
+      "stem": "A study is conducted to assess a new prenatal test for Down syndrome that is minimally invasive. The number of fetal chromosomes is predicted based on the analysis of multiple single nucleotide polymorphisms for chromosomes 13 and 21. The test is considered positive if the ratios of fetal to maternal DNA for the two chromosomes are different at p < 0.05. The test is administered to 120 women at 12 to 20 weeks’ gestation. A definitive diagnosis of Down syndrome is made by either amniocentesis or postnatal examination. The results are shown. Based on these data, which of the following best represents the specificity of this new test for detecting Down syndrome?"
+    },
+    "NBME-05-S050": {
+      "stem": "A randomized control trial compares the efficacy of methotrexate with that of a placebo for maintaining remission in patients with Crohn disease. The results are shown. These findings found an absolute risk reduction of 26.1% (95% confidence interval: 4.4%–47.8%); p-value is 0.04. If the study randomized 1000 patients instead of 76, which of the following is the expected impact on the confidence interval?"
+    },
+    "NBME-05-S104": {
+      "stem": "A 13-year-old girl is brought to the emergency department by her father after he found her in a semicomatose state with an empty bottle of antihistamine beside her bed. Plasma diphenhydramine concentrations measured hourly for 6 hours are shown. Approximately how long after the first measurement (in hours) will it take for this patient's plasma concentration to drop below 10 ng/mL?",
+      "choices": {
+        "A": "10",
+        "B": "12",
+        "C": "16",
+        "D": "20",
+        "E": "24",
+        "F": "30",
+        "G": "38"
+      },
+      "replaceChoices": true
+    },
+    "NBME-07-S039": {
+      "stem": "A study is conducted to assess the effectiveness of a new test to identify individuals at increased risk for lung cancer. Results are shown. Based on these results, which of the following is the predictive value of a positive test result to establish that an individual in this population has lung cancer?"
+    },
+    "NBME32-REPLICA-119": {
+      "stem": "A study is conducted to assess the effect of a low-calorie diet on the incidence of type 2 diabetes mellitus among adults at high risk for the disease. Two thousand healthy participants are randomized to follow either a prescribed low-calorie diet or their regular diet. Six months later, each patient is evaluated for new-onset type 2 diabetes mellitus. The results are shown in the table. Which of the following best represents the absolute risk reduction for developing type 2 diabetes mellitus associated with the low-calorie diet after 6 months?",
+      "choices": {
+        "A": "0.003",
+        "B": "0.006",
+        "C": "0.03",
+        "D": "0.06",
+        "E": "3",
+        "F": "6"
+      },
+      "replaceChoices": true
     }
   }
 }

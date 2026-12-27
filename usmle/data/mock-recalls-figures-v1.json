@@ -420,6 +420,78 @@
         "page": 42,
         "sourceItem": "2014 Q508"
       }
+    ],
+    "MOCK-RECON-RM-Q004": [
+      {
+        "src": "/usmle/figures/mock-recalls/p50001-1.jpg",
+        "phase": "question",
+        "caption": "Original source MRI with arrows",
+        "page": 1,
+        "sourceItem": "Standalone recall Q4"
+      }
+    ],
+    "MOCK-RECON-RM-Q012": [
+      {
+        "src": "/usmle/figures/mock-recalls/p50003-1.jpg",
+        "phase": "question",
+        "caption": "Foot image supplied in recall (not a confirmed diagnostic exhibit)",
+        "page": 3,
+        "sourceItem": "Standalone recall Q12"
+      }
+    ],
+    "MOCK-RECON-RM-Q016": [
+      {
+        "src": "/usmle/figures/mock-recalls/p50005-1.jpg",
+        "phase": "question",
+        "caption": "Hand-drawn survival curve supplied in the recall",
+        "page": 5,
+        "sourceItem": "Standalone recall Q16"
+      }
+    ],
+    "MOCK-RECON-RM-Q021": [
+      {
+        "src": "/usmle/figures/mock-recalls/p50006-1.jpg",
+        "phase": "rationale",
+        "caption": "Source ECG illustration (contains diagnostic label)",
+        "page": 6,
+        "sourceItem": "Standalone recall Q21"
+      }
+    ],
+    "MOCK-RECON-RM-Q022": [
+      {
+        "src": "/usmle/figures/mock-recalls/p50006-2.jpg",
+        "phase": "question",
+        "caption": "Source oxygen-dissociation curve sketch",
+        "page": 6,
+        "sourceItem": "Standalone recall Q22"
+      }
+    ],
+    "MOCK-RECON-RM-Q025": [
+      {
+        "src": "/usmle/figures/mock-recalls/p50007-1.jpg",
+        "phase": "rationale",
+        "caption": "Reference anatomy image included by source; labels visible",
+        "page": 7,
+        "sourceItem": "Standalone recall Q25"
+      }
+    ],
+    "MOCK-RECON-RM-Q044": [
+      {
+        "src": "/usmle/figures/mock-recalls/p50010-1.jpg",
+        "phase": "question",
+        "caption": "Original handwritten hormone-response table",
+        "page": 10,
+        "sourceItem": "Standalone recall Q44"
+      }
+    ],
+    "MOCK-RECON-RM-Q063": [
+      {
+        "src": "/usmle/figures/mock-recalls/p50012-1.jpg",
+        "phase": "question",
+        "caption": "Original flow-cytometry sketch with circled region",
+        "page": 12,
+        "sourceItem": "Standalone recall Q63"
+      }
     ]
   }
 }

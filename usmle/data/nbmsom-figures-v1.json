@@ -8527,6 +8527,292 @@
         "sourceForm": "20",
         "sourceItem": "NBME-20-P023"
       }
+    ],
+    "NBME18-SOURCE-B1-11": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b01-p012-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 12,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B1-11"
+      }
+    ],
+    "NBME18-SOURCE-B1-16": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b01-p017-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 17,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B1-16"
+      }
+    ],
+    "NBME18-SOURCE-B1-23": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b01-p024-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 24,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B1-23"
+      }
+    ],
+    "NBME18-SOURCE-B1-43": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b01-p044-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit 1",
+        "page": 44,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B1-43"
+      },
+      {
+        "src": "/usmle/figures/nbmsom/f18-b01-p045-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit 2",
+        "page": 45,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B1-43"
+      }
+    ],
+    "NBME18-SOURCE-B2-04": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b02-p005-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 5,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B2-04"
+      }
+    ],
+    "NBME18-SOURCE-B2-05": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b02-p006-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 6,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B2-05"
+      }
+    ],
+    "NBME18-SOURCE-B2-06": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b02-p007-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 7,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B2-06"
+      }
+    ],
+    "NBME18-SOURCE-B2-12": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b02-p014-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 14,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B2-12"
+      }
+    ],
+    "NBME18-SOURCE-B2-18": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b02-p020-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 20,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B2-18"
+      }
+    ],
+    "NBME18-SOURCE-B2-48": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b02-p050-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 50,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B2-48"
+      }
+    ],
+    "NBME18-SOURCE-B3-13": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b03-p014-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 14,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B3-13"
+      }
+    ],
+    "NBME18-SOURCE-B3-32": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b03-p033-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 33,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B3-32"
+      }
+    ],
+    "NBME18-SOURCE-B3-40": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b03-p041-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 41,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B3-40"
+      }
+    ],
+    "NBME18-SOURCE-B3-41": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b03-p042-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 42,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B3-41"
+      }
+    ],
+    "NBME18-SOURCE-B3-43": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b03-p044-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 44,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B3-43"
+      }
+    ],
+    "NBME18-SOURCE-B3-45": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b03-p046-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 46,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B3-45"
+      }
+    ],
+    "NBME18-SOURCE-B4-02": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b04-p003-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 3,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B4-02"
+      }
+    ],
+    "NBME18-SOURCE-B4-06": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b04-p007-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 7,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B4-06"
+      }
+    ],
+    "NBME18-SOURCE-B4-07": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b04-p008-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 8,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B4-07"
+      }
+    ],
+    "NBME18-SOURCE-B4-26": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b04-p028-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 28,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B4-26"
+      }
+    ],
+    "NBME18-SOURCE-B4-35": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b04-p037-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 37,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B4-35"
+      }
+    ],
+    "NBME18-SOURCE-B4-36": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b04-p038-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 38,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B4-36"
+      }
+    ],
+    "NBME18-SOURCE-B4-38": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b04-p040-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 40,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B4-38"
+      }
+    ],
+    "NBME18-SOURCE-B4-41": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b04-p043-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit 1",
+        "page": 43,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B4-41"
+      },
+      {
+        "src": "/usmle/figures/nbmsom/f18-b04-p043-2.jpg",
+        "phase": "question",
+        "caption": "Exhibit 2",
+        "page": 43,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B4-41"
+      }
+    ],
+    "NBME18-SOURCE-B4-45": [
+      {
+        "src": "/usmle/figures/nbmsom/f18-b04-p047-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 47,
+        "sourceForm": "18",
+        "sourceItem": "NBME18-SOURCE-B4-45"
+      }
+    ],
+    "NBME-22-P165": [
+      {
+        "src": "/usmle/figures/nbmsom/f22-p165-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 165,
+        "sourceForm": "22",
+        "sourceItem": "NBME-22-P165"
+      }
+    ],
+    "NBME-20-P190": [
+      {
+        "src": "/usmle/figures/nbmsom/f20-p190-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 190,
+        "sourceForm": "20",
+        "sourceItem": "NBME-20-P190"
+      }
     ]
   }
 }

@@ -500,6 +500,51 @@
         "sourceItem": "Standalone recall Q63",
         "sourceForm": "Standalone recall PDF"
       }
+    ],
+    "MOCK-RECON-A2014-Q350": [
+      {
+        "src": "/usmle/figures/mock-recalls/p034-2.jpg",
+        "phase": "rationale",
+        "caption": "Archived hepatic histology illustrating the central venous region.",
+        "page": 34,
+        "sourceItem": "2014 Q350"
+      }
+    ],
+    "MOCK-RECON-A2014-Q576": [
+      {
+        "src": "/usmle/figures/mock-recalls/p044-1.jpg",
+        "phase": "question",
+        "caption": "Microscopic specimen.",
+        "page": 44,
+        "sourceItem": "2014 Q576"
+      }
+    ],
+    "MOCK-RECON-RM-Q028": [
+      {
+        "src": "/usmle/figures/mock-recalls/p044-2.jpg",
+        "phase": "question",
+        "caption": "Silver-stained specimen, 2014 archive Q577.",
+        "page": 44,
+        "sourceItem": "2014 Q577 (merged related standalone item Q28)"
+      }
+    ],
+    "MOCK-RECON-A2014-Q588": [
+      {
+        "src": "/usmle/figures/mock-recalls/p045-1.jpg",
+        "phase": "rationale",
+        "caption": "Archived cardiac output and venous return curves.",
+        "page": 45,
+        "sourceItem": "2014 Q588"
+      }
+    ],
+    "MOCK-RECON-A2014-Q617": [
+      {
+        "src": "/usmle/figures/mock-recalls/p046-1.jpg",
+        "phase": "question",
+        "caption": "Microscopic specimen.",
+        "page": 46,
+        "sourceItem": "2014 Q617"
+      }
     ]
   },
   "displayCorrections": {
@@ -715,6 +760,99 @@
     },
     "MOCK-RECON-A2014-Q600": {
       "stem": "A patient with salicylate toxicity has low PCO₂ and low bicarbonate after three hours. Which of the following combined acid–base disturbances may be present?"
+    },
+    "MOCK-RECON-RM-Q015": {
+      "stem": "A traveler returns from Uganda and develops lethargy. Which of the following parasites is a possible cause of this presentation?"
+    },
+    "MOCK-RECON-RM-Q028": {
+      "stem": "A patient with HIV is evaluated for pneumonia. A silver-stained specimen is shown. Which of the following organisms is most likely present?"
+    },
+    "MOCK-RECON-RM-Q124-125": {
+      "stem": "A patient with a history of pneumonia and otitis media presents for infertility evaluation. Genitourinary examination is normal. Which of the following abnormalities could explain the infertility?"
+    },
+    "MOCK-RECON-RM-Q137": {
+      "stem": "A patient taking calcium supplements has normal serum calcium and markedly elevated parathyroid hormone. Which of the following medications could be used if phosphate binding is required?"
+    },
+    "MOCK-RECON-A2014-Q021": {
+      "stem": "A patient with diabetes develops a diabetic foot complication. Which of the following mechanisms commonly predisposes to diabetic foot injury?"
+    },
+    "MOCK-RECON-A2014-Q028": {
+      "stem": "A patient has ulnar deviation of the wrist. Which of the following wrist flexors could be targeted for lengthening to address the deformity?"
+    },
+    "MOCK-RECON-A2014-Q053": {
+      "stem": "A patient has a rectal tumor. Which of the following lymph node groups receives lymphatic drainage from the rectum?"
+    },
+    "MOCK-RECON-A2014-Q076": {
+      "stem": "A catheter placed in the aorta passes toward the pulmonary artery without entering the ventricles. Which of the following congenital malformations could account for this finding?"
+    },
+    "MOCK-RECON-A2014-Q077": {
+      "stem": "A disease is more prevalent in one geographic population than in the surrounding population. Which of the following population-genetic processes could explain this finding?"
+    },
+    "MOCK-RECON-A2014-Q096": {
+      "stem": "A traveler walks in contaminated lakes in the Sahara without drinking the water and develops diarrhea and fatigue. Which of the following parasites is most likely responsible?"
+    },
+    "MOCK-RECON-A2014-Q122": {
+      "stem": "A patient sustains a lateral ankle injury during inversion. Which of the following ligaments is susceptible to injury?"
+    },
+    "MOCK-RECON-A2014-Q135": {
+      "stem": "A relatively small group of patients with hypertension participates in a clinical study of a new therapy. Which clinical-trial phase typically evaluates preliminary efficacy in patients with the target disease?"
+    },
+    "MOCK-RECON-A2014-Q279": {
+      "stem": "A patient has recurrent episodes of visual loss, including a similar episode while visiting Arizona the previous year. Which of the following diagnoses is most likely?"
+    },
+    "MOCK-RECON-A2014-Q290": {
+      "stem": "During surgery for a femoral neck fracture in a woman, a glossy mass is discovered. Which primary malignancy can produce this type of bony metastasis?"
+    },
+    "MOCK-RECON-A2014-Q079": {
+      "stem": "The gross cestode specimen is shown. Which food exposure is associated with transmission of this parasite?"
+    },
+    "MOCK-RECON-A2014-Q362": {
+      "stem": "A patient with rheumatoid arthritis and chronic renal failure has persistent disease despite methotrexate and prednisolone. Which of the following medications could be added to the regimen?"
+    },
+    "MOCK-RECON-A2014-Q363": {
+      "stem": "A bone marrow biopsy is shown. Which of the following diagnoses is most consistent with the findings?"
+    },
+    "MOCK-RECON-A2014-Q374": {
+      "stem": "A 30-year-old woman with type 2 diabetes goes into premature labor at 30 weeks of gestation. The estimated fetal weight is 3725 g. Which delivery complication is associated with fetal macrosomia?"
+    },
+    "MOCK-RECON-A2014-Q401": {
+      "stem": "A patient has a skin abscess that does not respond to dicloxacillin. Which of the following organisms is most likely responsible?"
+    },
+    "MOCK-RECON-A2014-Q427": {
+      "stem": "Histology of an intraluminal mass is shown. Which of the following tumors is most consistent with the findings?"
+    },
+    "MOCK-RECON-A2014-Q443": {
+      "stem": "A pregnant woman develops a rash after epidural anesthesia. Which of the following medications can cause this adverse effect?"
+    },
+    "MOCK-RECON-A2014-Q452": {
+      "stem": "Which pair of enteric pathogens can be transmitted through exposure to a dog or cat?"
+    },
+    "MOCK-RECON-A2014-Q457": {
+      "stem": "Which cyclin–CDK complex participates in cell-cycle entry during tissue repair after a burn?"
+    },
+    "MOCK-RECON-A2014-Q458": {
+      "stem": "A patient has a possible toxic exposure associated with paint. Which of the following metals can be a potential cause of poisoning?"
+    },
+    "MOCK-RECON-A2014-Q459": {
+      "stem": "A patient has a possible toxic exposure during painting or art-craft work. Which of the following toxic elements can be associated with this exposure?"
+    },
+    "MOCK-RECON-RM-Q012": {
+      "stem": "A patient with type 1 diabetes develops swelling, sensory loss extending from the foot to the calf, and increased warmth of the involved foot. The foot is shown. Which of the following disorders should be considered in the differential diagnosis?"
+    },
+    "MOCK-RECON-A2014-Q473": {
+      "stem": "An intracardiac mass is identified. Which of the following primary cardiac tumors is a possible diagnosis?"
+    },
+    "MOCK-RECON-A2014-Q541": {
+      "stem": "A mass in the arm has a glistening gross appearance. Which of the following malignancies is consistent with this finding?"
+    },
+    "MOCK-RECON-A2014-Q576": {
+      "stem": "A helminth egg is shown in the microscopic specimen. Which of the following routes transmits this parasitic infection?"
+    },
+    "MOCK-RECON-A2014-Q614": {
+      "stem": "A patient has painless hematuria and a ureteral filling defect on imaging. Which of the following malignancies is most likely?"
+    },
+    "MOCK-RECON-A2014-Q617": {
+      "stem": "Fungal structures are shown in the microscopic specimen. Which of the following routes of entry into the respiratory tract is most likely?"
     }
   }
 }

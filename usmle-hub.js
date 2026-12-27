@@ -200,6 +200,7 @@
     /* Dec 27: "the lessons and concepts shouldnt follow me only the prev next panel should" and "it shoukd extend to the whole question":
        the panel fills the column beside the question from top to bottom and stays put; its list scrolls inside it,
        and only the Prev / Next bar at its foot is moved up by script (--sbNavDy) so it stays on screen. */
+    '#usHub .sxSbMain .usNav:not(.usNavSide)[data-dy]{position:relative;z-index:5;-webkit-transform:translateY(var(--sbNavDy,0px));transform:translateY(var(--sbNavDy,0px));background:var(--p);border:1px solid var(--line);border-radius:10px;padding:8px;box-shadow:0 6px 18px rgba(0,0,0,.35)}',
     '@container (min-width:640px){#usHub .sxSbSide{position:relative;min-height:460px}#usHub .sxSbSide .sxOl{position:absolute!important;top:0!important;left:0!important;right:0!important;bottom:0!important;width:auto!important;height:auto!important;max-height:none!important;margin:0!important;transform:none!important}#usHub .sxSbSide .sxOl .sxOlL{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain}#usHub .sxSbSide .sxOl .usNav.usNavSide{position:relative!important;z-index:4;-webkit-transform:translateY(var(--sbNavDy,0px))!important;transform:translateY(var(--sbNavDy,0px))!important;will-change:transform;box-shadow:0 -6px 14px rgba(0,0,0,.28)}}',
     '#usHub .usCard{container-type:inline-size}#usHub .sxClDots .usSq{width:34px;height:32px;flex:0 0 34px;line-height:30px;padding:0}#usHub .sxCl .usBtn{flex:1 1 0}#usHub .sxClBtns{display:flex;gap:6px}#usHub .usNavSide .usCtr{font-size:12px}',
   ].join('\n');
@@ -1693,7 +1694,8 @@
     var nav = box.querySelector('.usNavSide'); if (!nav) return;
     var side = box.parentElement, wide = side && getComputedStyle(side).gridArea !== 'auto' && side.offsetWidth < side.parentElement.offsetWidth - 40;
     var cur = +nav.getAttribute('data-dy') || 0;
-    if (!wide || !nav.offsetParent) { if (cur) { nav.style.removeProperty('--sbNavDy'); nav.removeAttribute('data-dy'); } return; }
+    if (!wide || !nav.offsetParent) { if (cur) { nav.style.removeProperty('--sbNavDy'); nav.removeAttribute('data-dy'); } mainNavFollow(wide); return; }
+    mainNavFollow(true);
     var vh = window.innerHeight, vv = window.visualViewport;
     if (vv && vv.height > 100) vh = Math.min(vh, vv.offsetTop + vv.height);
     var n = nav.getBoundingClientRect(), b = box.getBoundingClientRect();
@@ -1702,6 +1704,21 @@
     if (dy < lim) dy = Math.min(0, lim);
     dy = Math.round(dy);
     if (dy !== cur) { nav.style.setProperty('--sbNavDy', dy + 'px'); nav.setAttribute('data-dy', dy); }
+  }
+  /* Narrow cards (phone, iPad split view): the side list is a box above the question and Prev / Next sits under
+     the question, so that bar is the one moved up to stay on screen, never above the top of the question. */
+  function mainNavFollow(off) {
+    var nav = document.querySelector('#usHub .sxSbMain .usNav:not(.usNavSide)'); if (!nav) return;
+    var cur = +nav.getAttribute('data-dy') || 0, main = nav.closest('.sxSbMain');
+    if (off || !nav.offsetParent || !main) { if (cur) { nav.style.removeProperty('--sbNavDy'); nav.removeAttribute('data-dy'); } return; }
+    var vh = window.innerHeight, vv = window.visualViewport;
+    if (vv && vv.height > 100) vh = Math.min(vh, vv.offsetTop + vv.height);
+    var n = nav.getBoundingClientRect(), b = main.getBoundingClientRect();
+    var top0 = n.top - cur, bot0 = n.bottom - cur;
+    var dy = Math.min(0, vh - 10 - bot0), lim = b.top + 120 - top0;
+    if (dy < lim) dy = Math.min(0, lim);
+    dy = Math.round(dy);
+    if (dy !== cur) { if (dy) { nav.style.setProperty('--sbNavDy', dy + 'px'); nav.setAttribute('data-dy', dy); } else { nav.style.removeProperty('--sbNavDy'); nav.removeAttribute('data-dy'); } }
   }
   function sideFollow() { if (!sideRaf) sideRaf = requestAnimationFrame(sideFollowNow); }
   try {

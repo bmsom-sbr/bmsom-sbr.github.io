@@ -545,6 +545,24 @@
         "page": 46,
         "sourceItem": "2014 Q617"
       }
+    ],
+    "MOCK-RECON-A2014-Q125": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60013-1.jpg",
+        "phase": "question",
+        "caption": "Illustrative practice table",
+        "page": 13,
+        "sourceItem": "2014 Q125 — original replacement practice table, not archive figure"
+      }
+    ],
+    "MOCK-RECON-V1-Q103": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60032-2.jpg",
+        "phase": "question",
+        "caption": "Original illustrative schematic",
+        "page": 32,
+        "sourceItem": "2014 Q333 — related concept, independently authored waveform (not recovered source figure)"
+      }
     ]
   },
   "displayCorrections": {
@@ -853,6 +871,9 @@
     },
     "MOCK-RECON-A2014-Q617": {
       "stem": "Fungal structures are shown in the microscopic specimen. Which of the following routes of entry into the respiratory tract is most likely?"
+    },
+    "MOCK-RECON-V1-Q103": {
+      "stem": "A patient treated for an atrial arrhythmia develops prolongation of both QRS duration and QT interval. The medication also has antimuscarinic effects. Ventricular action potentials before and after drug exposure are shown. Which of the following antiarrhythmic drug classes best fits these findings?"
     }
   }
 }

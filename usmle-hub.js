@@ -1118,6 +1118,7 @@
     if (n) n.textContent = on ? on + ' on' : '';
   }
   function renderFilters() {
+    if (S && S.tab === 'sbr' && D && D.length) { try { ucAssign(); } catch (e) {} }
     var rows = {
       as: chipRow('Exam', 'as', EXO), yr: chipRow('Discipline', 'yr', YRO), sh: chipRow('Shift', 'sh', SHO),
       tp: chipRow('System', 'tp', TPO), ty: chipRow('Type', 'ty', TYPE_ORDER),
@@ -1608,6 +1609,7 @@
         });
         sys = gs || UC.order[0]; rl = UC.rx[sys] || []; les = sys; name = gb || (rl[0] && rl[0][0]) || '';
       }
+      if (!name && rl.length) name = best(rl, les + ' ' + String(r.topic || '') + ' ' + plain(r.stem || '')) || best(rl, String(r.topic || '')) || rl[rl.length > 7 ? 7 : 0][0];
       if (!name && UC && UC.ids && UC.ids[q.id] != null && rl[UC.ids[q.id]]) name = rl[UC.ids[q.id]][0];
       if (!name) {
         var tp = String(r.topic || '');
@@ -1628,6 +1630,13 @@
     var lo = function (c) { var i = order.indexOf(c.sys); return i < 0 ? 999 : i; };
     list.sort(function (a, b) { return lo(a) - lo(b) || (a.lesson < b.lesson ? -1 : a.lesson > b.lesson ? 1 : 0) || a.ri - b.ri || b.n - a.n || (a.label < b.label ? -1 : 1); });
     list.forEach(function (c, k) { c.id = 'uc' + k; c.k = k; });
+    /* NBMSOM items come with no discipline ("Unclassified"): their Discipline chip shows the system they were placed in */
+    var yc = {}, moved = false;
+    D.forEach(function (q) {
+      if (q.raw && q.raw.questionBankCategory === 'NBMSOM_COMPLETE' && q.cl && q.yr !== q.cl.lesson && (!q.yr0 || q.yr === q.yr0)) { q.yr0 = q.yr0 || q.yr; q.yr = q.cl.lesson; moved = true; }
+      yc[q.yr] = 1;
+    });
+    if (moved) { var od = (UC && UC.order) || []; YRO = Object.keys(yc).sort(function (a, b) { var x = od.indexOf(a), y = od.indexOf(b); return (x < 0 ? 999 : x) - (y < 0 ? 999 : y) || (a < b ? -1 : 1); }); }
   }
   function ucRec(q) { var a = S.ans[q.id]; return a ? a : null; }
   function ucMBar(done, n, bad) {

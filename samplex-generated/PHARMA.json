@@ -45843,6 +45843,35 @@
 "origin": "GENERATED",
 "generationSource": "Multiple choice made from an identification samplex question",
 "fromIdentYear": "Batch 2014"
+},
+{
+"id": "PHA-GEN-20261227-THYS-004",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "A specialist considers cholestyramine as an adjunct to standard antithyroid treatment in an adult with marked thyrotoxicosis. Which mechanism explains how this agent can help lower circulating thyroid hormone?",
+"choices": {
+"A": "Block glandular iodide uptake at the symporter",
+"B": "Bind iodothyronines and reduce intestinal recycling",
+"C": "Inhibit oxidation and coupling within the thyroid gland",
+"D": "Block peripheral conversion of thyroxine by deiodinase"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Bind iodothyronines and reduce intestinal recycling",
+"rationale": "Cholestyramine is a nonabsorbed sequestrant that can bind iodothyronines in the intestine, interrupt enterohepatic recycling and increase fecal elimination. A small randomized crossover study found a faster early decline when used adjunctively. It is not a replacement for standard therapy and may interfere with absorption of other oral medicines.",
+"choiceRationales": {
+"A": "Symporter inhibition is associated with agents such as perchlorate, not cholestyramine.",
+"B": "The resin binds thyroid hormones in the gut, reducing enterohepatic recirculation and increasing fecal elimination.",
+"C": "Thioamides inhibit thyroid peroxidase-mediated hormone synthesis, unlike the intestinal binding mechanism.",
+"D": "Some adjuncts affect peripheral conversion, but cholestyramine acts within the intestine."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice from prior lesson coverage; current public clinical verification: https://pubmed.ncbi.nlm.nih.gov/8435884/",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Bisphosphonates: mechanism, administration, adverse effects": [
@@ -45961,6 +45990,35 @@
 "origin": "GENERATED",
 "generationSource": "Multiple choice made from an identification samplex question",
 "fromIdentYear": "Batch 2015"
+},
+{
+"id": "PHA-GEN-20261227-THYS-003",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "An adult with osteoporosis has a calculated creatinine clearance of 29 mL/min before planned annual Reclast (zoledronic acid) infusion; serum calcium is normal. What is the appropriate interpretation of the labeled renal restriction?",
+"choices": {
+"A": "Administer if the measured calcium is normal",
+"B": "Reduce the dose according to body weight alone",
+"C": "Continue the planned infusion at this clearance",
+"D": "Do not administer at this renal clearance"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Do not administer at this renal clearance",
+"rationale": "For Reclast used for osteoporosis, the current product label contraindicates administration when creatinine clearance is below 35 mL/min or acute renal impairment is present. The label calculates clearance using Cockcroft–Gault and actual body weight. Normal calcium does not negate the renal restriction. This threshold is product- and indication-specific and should not be generalized to every formulation or oncologic zoledronic acid regimen.",
+"choiceRationales": {
+"A": "Normal calcium does not remove a separate renal contraindication.",
+"B": "The label does not recommend a reduced osteoporosis dose to override this contraindication.",
+"C": "The calculated clearance is below the labeled minimum for Reclast use.",
+"D": "Reclast is contraindicated below 35 mL/min creatinine clearance or with evidence of acute renal impairment."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice from prior lesson coverage; current public clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5a9b3737-9ce6-4a89-b76e-6aab79eba9cf",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Denosumab and RANKL": [
@@ -46112,6 +46170,64 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 38, 42 Thyroid & Bone Mineral Drugs",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261227-THYS-001",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "A 68-year-old woman with severe osteoporosis is being assessed for romosozumab. Which feature in her medical history most directly triggers the prescribing information warning not to initiate treatment at this time?",
+"choices": {
+"A": "Controlled hypertension on medication",
+"B": "Hyperlipidemia controlled with a statin",
+"C": "Myocardial infarction four months ago",
+"D": "Remote smoking history without recent events"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Myocardial infarction four months ago",
+"rationale": "Romosozumab is a sclerostin inhibitor. The U.S. product label warns of major adverse cardiovascular events and advises against initiating it in patients who had a myocardial infarction or stroke within the preceding year. Other cardiovascular risks should also be weighed individually. This is a warning-based decision, not a blanket statement that all cardiac risk factors are absolute contraindications.",
+"choiceRationales": {
+"A": "Hypertension is relevant to overall cardiovascular risk, but controlled hypertension alone is not the specified preceding-year event.",
+"B": "Dyslipidemia contributes to cardiovascular risk, but this alone is not the specific preceding-year event in the warning.",
+"C": "The U.S. boxed warning advises against initiating romosozumab after a myocardial infarction or stroke within the previous year.",
+"D": "Remote smoking contributes to risk assessment but is not itself the specific restriction asked about."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice from prior lesson coverage; current public clinical verification: https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=471baba2-7154-4488-9891-0db2f46791e7&type=display",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
+},
+{
+"id": "PHA-GEN-20261227-THYS-002",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "An adult at high risk of osteoporotic fracture is being considered for teriparatide. Which prior history is specifically listed as a reason to avoid this agent because of an increased baseline risk of osteosarcoma?",
+"choices": {
+"A": "Prior radiation involving the skeleton",
+"B": "Prior oral bisphosphonate therapy alone",
+"C": "Previous osteoporotic vertebral fracture",
+"D": "Previously treated vitamin D insufficiency"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Prior radiation involving the skeleton",
+"rationale": "Teriparatide is an intermittent PTH analog. Although osteosarcoma signals in rats prompted warnings, current prescribing information advises avoiding it in patients with elevated baseline osteosarcoma risk, including prior radiation involving the skeleton. It does not establish that teriparatide causes osteosarcoma in all exposed people. The current label also allows consideration of treatment beyond two lifetime years in patients who remain at or return to high fracture risk, unlike an absolute historical two-year rule.",
+"choiceRationales": {
+"A": "The label advises avoiding teriparatide in patients whose skeleton has been exposed to external beam or implant radiation.",
+"B": "Prior bisphosphonate use may affect treatment sequencing but is not the listed osteosarcoma risk factor.",
+"C": "Fragility fractures help establish treatment risk, rather than this osteosarcoma warning.",
+"D": "Treated vitamin D deficiency is not the specific osteosarcoma risk factor asked about."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice from prior lesson coverage; current public clinical verification: https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=aae667c5-381f-4f92-93df-2ed6158d07b0&type=display",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Raloxifene, estrogen and SERMs": [

@@ -34674,13 +34674,13 @@
 "questionType": "MCQ",
 "stem": "An adult has received linezolid for several weeks. Despite adequate oxygen delivery and control of the original infection, repeated nausea and vomiting accompany otherwise unexplained hyperlactatemia and a low serum bicarbonate. Which cellular effect most directly accounts for this adverse reaction?",
 "choices": {
-"A": "Inhibition of mitochondrial protein synthesis and respiratory-chain function",
+"A": "Inhibition of mitochondrial protein synthesis",
 "B": "Inhibition of renal organic anion secretion",
 "C": "Irreversible acetylcholinesterase inhibition",
 "D": "Induction of hepatic microsomal enzymes"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Inhibition of mitochondrial protein synthesis and respiratory-chain function",
+"correctAnswerText": "Inhibition of mitochondrial protein synthesis",
 "rationale": "Linezolid can inhibit mitochondrial translation as well as bacterial translation. Reduced mitochondrial respiratory-chain function can impair aerobic metabolism and increase lactate even in the absence of inadequate oxygen delivery. The unexplained metabolic acidosis and recurrent vomiting require urgent evaluation; other causes of lactate elevation must also be excluded.",
 "choiceRationales": {
 "A": "Impaired mitochondrial protein synthesis can reduce oxidative metabolism and increase lactate.",
@@ -38917,13 +38917,13 @@
 "questionType": "MCQ",
 "stem": "An adult with CMV disease is being considered for parenteral cidofovir by a specialist. Medication reconciliation shows ongoing intravenous gentamicin. Which pharmacologic safety issue should be addressed before initiating cidofovir?",
 "choices": {
-"A": "Gentamicin prevents all cidofovir renal toxicity",
-"B": "Both drugs should always be coadministered to prevent viral resistance",
-"C": "The combination is contraindicated because of additive inhibition of viral terminase",
-"D": "Concomitant nephrotoxic therapy is a contraindication to cidofovir because renal injury is a major dose-limiting toxicity"
+"A": "Concurrent gentamicin lowers cidofovir renal exposure",
+"B": "Concurrent gentamicin reduces risk of viral resistance",
+"C": "The interaction inhibits viral terminase additively",
+"D": "Concurrent nephrotoxic therapy is contraindicated"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Concomitant nephrotoxic therapy is a contraindication to cidofovir because renal injury is a major dose-limiting toxicity",
+"correctAnswerText": "Concurrent nephrotoxic therapy is contraindicated",
 "rationale": "The parenteral cidofovir label contraindicates use in patients receiving other nephrotoxic agents, explicitly including intravenous aminoglycosides such as gentamicin. Proximal tubular injury and renal impairment are major dose-limiting toxicities. The specialist should reconcile this conflict and select a safe plan rather than proceed with combined treatment.",
 "choiceRationales": {
 "A": "Gentamicin is nephrotoxic and does not protect the kidney against cidofovir.",
@@ -39424,10 +39424,10 @@
 "A": "It induces dofetilide metabolism and makes it inactive",
 "B": "It blocks sodium channels in cardiac muscle",
 "C": "It prevents HIV integrase inhibition by binding dofetilide",
-"D": "It inhibits transport involved in dofetilide elimination, increasing potentially dangerous exposure"
+"D": "It inhibits renal secretion, raising dofetilide exposure"
 },
 "correctAnswer": "D",
-"correctAnswerText": "It inhibits transport involved in dofetilide elimination, increasing potentially dangerous exposure",
+"correctAnswerText": "It inhibits renal secretion, raising dofetilide exposure",
 "rationale": "Dolutegravir inhibits renal transporters including OCT2 and MATE1. Dofetilide exposure can increase; due to its narrow safety margin and potential serious adverse effects, coadministration is contraindicated.",
 "choiceRationales": {
 "A": "The interaction increases dofetilide exposure, rather than inducing metabolism and reducing it.",
@@ -47558,11 +47558,11 @@
 "choices": {
 "A": "Increased glucose uptake by skeletal muscle",
 "B": "Excess insulin causing hepatic lipogenesis",
-"C": "Undigested carbohydrates reaching the colon and undergoing fermentation",
+"C": "Colonic bacterial fermentation of carbohydrate",
 "D": "Inhibition of renal glucose reabsorption"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Undigested carbohydrates reaching the colon and undergoing fermentation",
+"correctAnswerText": "Colonic bacterial fermentation of carbohydrate",
 "rationale": "Acarbose inhibits intestinal alpha-glucosidase enzymes, delaying carbohydrate hydrolysis. Carbohydrates reaching the colon are fermented by bacteria, explaining common gastrointestinal symptoms such as gas and bloating.",
 "choiceRationales": {
 "A": "Increased peripheral glucose uptake is not the cause of acarbose-related intestinal gas.",

@@ -1502,12 +1502,13 @@
     return '<figure class="usCut"><img loading="lazy" src="/assets/transseptal-study-route.svg" alt="Femoral vein through the iliac vein and inferior vena cava to the right atrium, then through the interatrial septum at the fossa ovalis to the left atrium."><figcaption>Original anatomy schematic · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11632303/">Reference: 2024 AF ablation consensus</a></figcaption></figure>';
   }
   // Supplementary archive exhibits are deliberately separated by reveal phase.
+  function isAllowedRecallVisual(v, phase) {
+    return v && v.phase === phase && typeof v.src === 'string' &&
+        (/^\/usmle\/figures\/mock-recalls\/p\d{3,5}-\d+\.jpg$/.test(v.src) || /^\/usmle\/figures\/nbmsom\/f\d{1,2}-p\d{3,5}-\d+\.jpg$/.test(v.src));
+  }
   function renderRecallVisuals(q, phase) {
     var refs = q.raw.recallVisuals || [];
-    var listed = refs.filter(function(v) {
-      return v && v.phase === phase && typeof v.src === 'string' &&
-        (/^\/usmle\/figures\/mock-recalls\/p\d{3,5}-\d+\.jpg$/.test(v.src) || /^\/usmle\/figures\/nbmsom\/f\d{1,2}-p\d{3,5}-\d+\.jpg$/.test(v.src));
-    });
+    var listed = refs.filter(function(v) { return isAllowedRecallVisual(v, phase); });
     if (!listed.length) return '';
     return '<div class="usFig usRecallFigures">' + listed.map(function(v) {
       return '<figure class="usCut" style="margin:6px 0;max-width:100%">' +
@@ -1540,7 +1541,7 @@
       '<div class="usQ"><span class="usN">' + (idx + 1) + '.</span>' + rich(r.stem) + '</div>' +
       (q.fig.length ? '<div class="usFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '') +
       renderRecallVisuals(q,'question') +
-      (r.completeBank&&r.imageNeeded?'<p class="usHint">Original exhibit required; public image not yet available.</p>':'');
+      (r.completeBank&&r.imageNeeded?'<p class="usHint">A required or referenced question exhibit is unavailable in this view.</p>':'');
     if (q.open) {
       if (!x) html += '<div class="usIdRow"><input class="usIdIn" id="usIdIn" placeholder="Type your answer" autocomplete="off"><button class="usNb" id="usIdGo">Check</button><button class="usBtn" id="usIdShow">Show answer</button></div>';
     } else {
@@ -1738,7 +1739,7 @@
       return prep({id:x.id,stem:x.stem,choices:opts,correctAnswer:x.key,rationale:(x.rationale||'No source rationale was supplied.')+(x.reconstructionNote?'\n\nReconstruction note: '+x.reconstructionNote:''),choiceRationales:why,
         discipline:x.topic||'Unclassified',lessonLabel:x.topic||'Unclassified',assessmentLabel:x.edition||'Unclassified assessment',
         sourceTitle:x.sourcePage||x.edition||'',questionBankCategory:nb===NB.Recall?'MOCK_RECALLS_RECON':'NBMSOM_COMPLETE',completeBank:true,ungraded:!!x.ungraded,
-        grading:x.grading||'Practice study key',recallVisuals:refs,imageNeeded:!!x.imageNeeded&&!refs.some(function(v){return v&&v.phase==='question';}),canonicalId:x.canonicalId||'',sourceBlock:x.block||'',sourceItem:x.item||''});
+        grading:x.grading||'Practice study key',recallVisuals:refs,imageNeeded:(!!x.imageNeeded&&!refs.some(function(v){return isAllowedRecallVisual(v,'question');}))||refs.some(function(v){return v&&v.phase==='question'&&!isAllowedRecallVisual(v,'question');}),canonicalId:x.canonicalId||'',sourceBlock:x.block||'',sourceItem:x.item||''});
     });
   }
   function fillNbmsom(){

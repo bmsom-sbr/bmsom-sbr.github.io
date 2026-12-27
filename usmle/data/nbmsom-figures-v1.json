@@ -9429,6 +9429,144 @@
         "sourceForm": "4",
         "sourceItem": "NBME04-B04-I22"
       }
+    ],
+    "NBME-22-P189": [
+      {
+        "src": "/usmle/figures/nbmsom/f22-p189-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 189,
+        "sourceForm": "22",
+        "sourceItem": "NBME-22-P189"
+      }
+    ],
+    "NBME-24-P150": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p150-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 150,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P150"
+      }
+    ],
+    "NBME-24-P178": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p178-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 178,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P178"
+      }
+    ],
+    "NBME-24-P056": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p056-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 56,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P056"
+      }
+    ],
+    "NBME-27-P033": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p033-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 33,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P033"
+      }
+    ],
+    "NBME-27-P107": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p107-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 107,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P107"
+      }
+    ],
+    "NBME13-B02-I09": [
+      {
+        "src": "/usmle/figures/nbmsom/f13-p062-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 62,
+        "sourceForm": "13",
+        "sourceItem": "NBME13-B02-I09"
+      }
+    ],
+    "NBME6-SOURCE-B2-46": [
+      {
+        "src": "/usmle/figures/nbmsom/f06-p098-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 98,
+        "sourceForm": "6",
+        "sourceItem": "NBME6-SOURCE-B2-46"
+      }
+    ],
+    "NBME6-SOURCE-B3-14": [
+      {
+        "src": "/usmle/figures/nbmsom/f06-p117-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 117,
+        "sourceForm": "6",
+        "sourceItem": "NBME6-SOURCE-B3-14"
+      }
+    ],
+    "NBME04-B01-I27": [
+      {
+        "src": "/usmle/figures/nbmsom/f04-p028-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 28,
+        "sourceForm": "4",
+        "sourceItem": "NBME04-B01-I27"
+      }
+    ],
+    "NBME02-B02-I35": [
+      {
+        "src": "/usmle/figures/nbmsom/f02-p087-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 87,
+        "sourceForm": "2",
+        "sourceItem": "NBME02-B02-I35"
+      }
+    ],
+    "NBME02-B03-I03": [
+      {
+        "src": "/usmle/figures/nbmsom/f02-p106-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 106,
+        "sourceForm": "2",
+        "sourceItem": "NBME02-B03-I03"
+      },
+      {
+        "src": "/usmle/figures/nbmsom/f02-p106-2.jpg",
+        "phase": "question",
+        "caption": "Source data table",
+        "page": 106,
+        "sourceForm": "2",
+        "sourceItem": "NBME02-B03-I03"
+      }
+    ],
+    "NBME-07-S204": [
+      {
+        "src": "/usmle/figures/nbmsom/f07-p204-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 204,
+        "sourceForm": "7",
+        "sourceItem": "NBME-07-S204"
+      }
     ]
   },
   "displayCorrections": {
@@ -9937,6 +10075,63 @@
         "E": "Truncal ataxia"
       },
       "replaceChoices": true
+    },
+    "NBME-22-P189": {
+      "stem": "A 73-year-old woman dies 7 years after the onset of progressive memory loss and depression. She had severe intellectual deterioration at the time of death. A coronal section of the brain at autopsy is shown. Histologic sections showed numerous neuritic plaques in the cerebral cortex and numerous neurofibrillary tangles in cortical neurons. Which of the following is the most likely cause of the ventricular enlargement?"
+    },
+    "NBME-24-P150": {
+      "stem": "In a study of drug action on neoplastic cells in culture, drug X markedly inhibits cell replication. A microscopic view of a typical cell incubated with drug X is shown. Drug X is most likely to be which of the following?"
+    },
+    "NBME-24-P178": {
+      "choices": {
+        "A": "Capitate",
+        "B": "Hamate",
+        "C": "Lunate",
+        "D": "Pisiform",
+        "E": "Trapezium",
+        "F": "Trapezoid",
+        "G": "Triquetral"
+      },
+      "replaceChoices": true
+    },
+    "NBME-24-P056": {
+      "stem": "A 28-year-old man with AIDS has fever, headache, and lethargy. Examination shows papilledema and nuchal rigidity. A mucicarmine-stained smear of his cerebrospinal fluid is shown. Which of the following is the most likely primary site of infection with this organism?"
+    },
+    "NBME-27-P033": {
+      "stem": "A healthy 25-year-old man participates in a study of muscle function. The electrophysiologic observations made on a muscle biopsy specimen are shown. Via iontophoresis, 1 μM acetylcholine (ACh) was applied to the muscle surface. Extracellular Ca²⁺ concentration was decreased to prevent end-plate potentials from acting as a suprathreshold for muscle action potentials. Based on these findings, which of the following electrophysiologic characteristics is expected in a muscle biopsy specimen from a patient with acute botulism? Values are listed in this order: epp amplitude (mV), mepp amplitude (mV), response to ACh (mV).",
+      "choices": {
+        "A": "1, 0.5, 0.5",
+        "B": "1, 1, 1",
+        "C": "2, 0.2, 0.2",
+        "D": "5, 0.2, 0.1",
+        "E": "15, 1, 1"
+      },
+      "replaceChoices": true
+    },
+    "NBME02-B02-I35": {
+      "stem": "Hepatitis B virus is the major cause of hepatocellular carcinoma. Replication of its nucleic acid is schematically depicted. The enzyme involved at step 2 is most likely to be which of the following?",
+      "choices": {
+        "A": "DNA ligase",
+        "B": "DNA polymerase",
+        "C": "Reverse transcriptase",
+        "D": "RNA ligase",
+        "E": "RNA polymerase"
+      },
+      "replaceChoices": true
+    },
+    "NBME02-B03-I03": {
+      "stem": "In the pedigree illustrating a syndrome associated with various neoplasms, individuals whose symbols are solid black have manifestations of the syndrome. The neoplasms and their ages at onset in the affected individuals are shown in the table. This pedigree illustrates which of the following?",
+      "choices": {
+        "A": "Anticipation",
+        "B": "Genetic heterogeneity",
+        "C": "Incomplete penetrance",
+        "D": "Multifactorial inheritance",
+        "E": "Variable expressivity"
+      },
+      "replaceChoices": true
+    },
+    "NBME-07-S204": {
+      "stem": "Two chemical reactions are shown schematically, each with its ΔG°. C represents the same compound in each reaction. For the reaction shown, which of the following sets of values is most likely correct for ΔG° and direction?"
     }
   }
 }

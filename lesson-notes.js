@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '76';
+  var VER = '77';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -556,7 +556,7 @@
       default: return '';
     }
   }
-  var SUBJ_LAB = { PHARMA: 'PHARMACOTHERAPEUTICS', PATHO: 'PATHOLOGY', MED1: 'MEDICINE I', MCB: 'MICROBIOLOGY', SURG: 'SURGERY', PARA: 'PARASITOLOGY', BEHMED: 'BEHAVIORAL MEDICINE', 'CLIN EPI': 'CLINICAL EPIDEMIOLOGY', ETH: 'MEDICAL ETHICS', ANES: 'ANESTHESIOLOGY' }, SUBJ_ABBR = { PHARMA: 'PHA', PATHO: 'PTL', MED1: 'MED', MCB: 'MCB', SURG: 'SUR', PARA: 'PAR', BEHMED: 'BEH', 'CLIN EPI': 'EPI', ETH: 'ETH', ANES: 'ANE' };
+  var SUBJ_LAB = { OPHTHA: 'OPHTHALMOLOGY', ENT: 'ENT', RADIO: 'RADIOLOGY', REHAB_MED: 'REHABILITATION MEDICINE', MED_NUTRITION: 'MEDICAL NUTRITION', DERMA: 'DERMATOLOGY', MED_2: 'MEDICINE II', SURG_2: 'SURGERY II', CLIN_EP_3: 'CLINICAL EPIDEMIOLOGY 3', LEGAL_MED: 'LEGAL MEDICINE', PHARMA: 'PHARMACOTHERAPEUTICS', PATHO: 'PATHOLOGY', MED1: 'MEDICINE I', MCB: 'MICROBIOLOGY', SURG: 'SURGERY', PARA: 'PARASITOLOGY', BEHMED: 'BEHAVIORAL MEDICINE', 'CLIN EPI': 'CLINICAL EPIDEMIOLOGY', ETH: 'MEDICAL ETHICS', ANES: 'ANESTHESIOLOGY' }, SUBJ_ABBR = { PHARMA: 'PHA', PATHO: 'PTL', MED1: 'MED', MCB: 'MCB', SURG: 'SUR', PARA: 'PAR', BEHMED: 'BEH', 'CLIN EPI': 'EPI', ETH: 'ETH', ANES: 'ANE' };
   function abbrOf(subj) { return SUBJ_ABBR[subj] || String(subj || '').slice(0, 3); }
   function labOf(subj) { return SUBJ_LAB[subj] || String(subj || ''); }
   /* Robbins 10e chapters for each Patho lesson (own study notes only, no book file) */
@@ -914,7 +914,10 @@
     var gen = pg._lnGen = (pg._lnGen || 0) + 1;
     function live() { return pg._lnGen === gen && pg.isConnected; }
     var y3 = /^Y3:/.test(subj), x = HOME.filter(function (h) { return h.code === subj; })[0] || { name: labOf(subj), code: subj };
-    (y3 ? Promise.resolve({ lessons: {} }) : getIdx(subj)).then(function (idx) {
+    /* Dec 27: Year 3 study notes were imported (lesson-notes/<Year 3 code>/), so a Year 3 subject opens its own notes */
+    var c3 = y3 ? ((window.bmsomYear3Subjects || []).filter(function (s) { return 'Y3:' + s.slug === subj; })[0] || {}).code : '';
+    if (c3) subj = c3;
+    (y3 && !c3 ? Promise.resolve({ lessons: {} }) : getIdx(subj)).then(function (idx) {
       if (!live()) return;
       var les = idx.lessons || {}, by = {}, ord = { 1: '1st', 2: '2nd', 3: '3rd', 4: '4th' }, list = [];
       Object.keys(les).forEach(function (id) { var v = les[id]; (by[v.shifting || '?'] = by[v.shifting || '?'] || []).push(v); });
@@ -2076,6 +2079,9 @@
     targets.forEach(function (t) { t.setAttribute('data-ln', '1'); });
     getIdx(subj).then(function (idx) {
       /* questions with no lesson id are matched to their lesson by topic name */
+      /* Year 3: each question is matched to its notes module by question ID (from the Year 3 notes crosswalk) */
+      var qid = card.getAttribute('data-qid') || '';
+      if (qid && idx.q && idx.q[qid]) lid = idx.q[qid][0];
       if (!(idx.lessons && idx.lessons[lid]) && tp && idx.topics) lid = idx.topics[tp] || '';
       var info = idx.lessons && idx.lessons[lid]; if (!info) return;
       searcher(subj, info.slug).then(function (S) {

@@ -2387,7 +2387,7 @@
           "topic": "Fluid and Hemodynamics",
           "lectureLabel": "Fluid and Hemodynamics",
           "questionType": "MCQ",
-          "stem": "Most systemic arterial emboli come from:",
+          "stem": "Which listed source commonly produces systemic arterial emboli, for example after a left ventricular infarct or in atrial fibrillation?",
           "choices": {
             "A": "Cardiac mural thrombi",
             "B": "Pulmonary venous thrombi",
@@ -2396,12 +2396,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Cardiac mural thrombi",
-          "rationale": "Left ventricular infarcts and atrial fibrillation are common causes.",
+          "rationale": "Cardiac thrombi, such as a left ventricular thrombus after infarction or a left atrial appendage thrombus during atrial fibrillation, can enter the systemic arterial circulation. The distribution of sources depends on the presenting site and population; aortic and atherosclerotic sources also occur. (PMID 17353888, 35709858, 39252599.)",
           "choiceRationales": {
-            "A": "**<u>Cardiac mural thrombi</u>**: Mural thrombi from infarcts and atrial fibrillation cause most arterial emboli.",
-            "B": "**<u>Pulmonary venous thrombi</u>** and **<u>Hepatic veins</u>**: Pulmonary and hepatic veins are rare sources of systemic emboli.",
-            "C": "**<u>Deep veins of the leg</u>**: Leg vein thrombi embolize to the lungs.",
-            "D": "**<u>Pulmonary venous thrombi</u>** and **<u>Hepatic veins</u>**: Pulmonary and hepatic veins are rare sources of systemic emboli."
+            "A": "Left-sided intracardiac thrombi can embolize into the systemic arterial circulation.",
+            "B": "Pulmonary venous thrombi may reach the left atrium and systemic arteries but are less common.",
+            "C": "Deep leg-vein thrombi usually embolize to the pulmonary arteries, unless a right-to-left pathway permits paradoxical embolism.",
+            "D": "Hepatic veins normally drain via the inferior vena cava to the right heart and lungs; systemic embolization requires an unusual route."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4391,7 +4391,7 @@
           "topic": "Neoplasia & Cancer Genetics",
           "lectureLabel": "Neoplasia & Cancer Genetics",
           "questionType": "MCQ",
-          "stem": "Cancer cells use aerobic glycolysis (the Warburg effect) because it:",
+          "stem": "Which potential advantage can increased aerobic glycolysis provide to rapidly proliferating cancer cells even when oxygen is available?",
           "choices": {
             "A": "Supplies building blocks for new cells",
             "B": "Prevents angiogenesis",
@@ -4400,12 +4400,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Supplies building blocks for new cells",
-          "rationale": "Intermediates feed synthesis of lipids, proteins and nucleotides.",
+          "rationale": "The Warburg effect is high glucose consumption with lactate formation despite oxygen availability. Metabolic intermediates can support biosynthesis of nucleotides, amino acids and lipids. Its advantages vary across cancers, and many cancer cells retain substantial mitochondrial oxidative phosphorylation. (PMID 23741060, 24982758, 25426557.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Not its role.",
-            "C": "Glucose use rises.",
-            "D": "It makes less ATP."
+            "A": "Glycolytic intermediates can supply precursors for biosynthesis in proliferating cells.",
+            "B": "This metabolic pattern does not prevent angiogenesis.",
+            "C": "Aerobic glycolysis consumes glucose.",
+            "D": "Glycolysis yields less ATP per glucose molecule than complete oxidation, although its rate can be high."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -8562,7 +8562,7 @@
           "topic": "Cardiovascular Pathology",
           "lectureLabel": "Cardiovascular Pathology",
           "questionType": "MCQ",
-          "stem": "Hypertrophic cardiomyopathy is characterized by:",
+          "stem": "Which listed morphologic pattern is classically associated with hypertrophic cardiomyopathy, although other patterns occur?",
           "choices": {
             "A": "Dilation of all four chambers",
             "B": "Asymmetric septal thickening",
@@ -8571,12 +8571,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Asymmetric septal thickening",
-          "rationale": "Most cases are due to sarcomere gene mutations. Myofiber disarray is typical.",
+          "rationale": "Asymmetric septal hypertrophy and myocyte disarray are classic features, but hypertrophic cardiomyopathy may have apical, concentric, or other morphologic patterns. Pathogenic sarcomere variants are important but detectable in only a subset of patients; a negative genetic test alone does not exclude disease. (PMID 16610565, 38880420, 31699273.)",
           "choiceRationales": {
-            "A": "Dilated.",
-            "B": "",
-            "C": "Restrictive.",
-            "D": "Arrhythmogenic."
+            "A": "Four-chamber dilation is more typical of a dilated cardiomyopathy phenotype.",
+            "B": "Asymmetric septal thickening is a classic HCM pattern but not its only form.",
+            "C": "Amyloid deposition may cause infiltrative cardiomyopathy and mimic hypertrophy.",
+            "D": "Fibrofatty right ventricular replacement characterizes arrhythmogenic cardiomyopathy."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9530,7 +9530,7 @@
           "topic": "Pulmonary Pathology",
           "lectureLabel": "Pulmonary Pathology",
           "questionType": "MCQ",
-          "stem": "The lung cancer most strongly linked to smoking and to SIADH is:",
+          "stem": "Which listed lung carcinoma is classically associated with ectopic antidiuretic hormone secretion and SIADH?",
           "choices": {
             "A": "Carcinoid tumor",
             "B": "Large cell carcinoma",
@@ -9539,12 +9539,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Small cell carcinoma",
-          "rationale": "It is central and spreads early.",
+          "rationale": "Small cell lung carcinoma is an aggressive, smoking-associated neuroendocrine carcinoma, commonly central. Ectopic ADH release can produce SIADH in a subset of cases; it does not occur in every tumor. (PMID 3016206, 3006972.)",
           "choiceRationales": {
-            "A": "Not smoking-related.",
-            "B": "Less linked.",
-            "C": "Most common in non-smokers.",
-            "D": ""
+            "A": "Pulmonary carcinoid tumors are neuroendocrine tumors but are not the classic lung carcinoma association with SIADH.",
+            "B": "Large cell carcinoma is not the classic association.",
+            "C": "Adenocarcinoma occurs in smokers and never-smokers, but ectopic ADH is classically associated with small cell carcinoma.",
+            "D": "Small cell carcinoma can secrete ADH ectopically, leading to SIADH."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

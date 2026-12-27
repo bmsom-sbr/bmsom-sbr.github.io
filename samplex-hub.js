@@ -1147,7 +1147,7 @@
   /* SBR concepts are assigned question by question (read by hand, lesson by
      lesson) and published as samplex-concepts/<SUBJECT>.json. Lessons not
      done yet simply don't appear in SBR mode. */
-  var SB_FILE_VER = '16', SBF = {};
+  var SB_FILE_VER = '17', SBF = {};
   /* Generated practice questions, written to match each concept's samplex
      questions, live in samplex-generated/<SUBJECT>.json, apart from the
      question banks. They appear only in SBR mode, only when the student turns
@@ -1241,6 +1241,23 @@
           mem.forEach(function (q) { (q.dm || []).forEach(function (m) { if (!m.cl && !m.gen) m.cl = cl; }); });
           clusters.push(cl);
         });
+      });
+      /* Dec 27: "all questions for each topic should show and if its not under a concept it should be
+         unclassified": every question the concepts file leaves out joins an "Unclassified" concept in its
+         own lesson (the lesson named like its topic, or a lesson of its own when there is none). */
+      var lessonKeys = Object.keys((data && data.lessons) || {}), lkey = {};
+      lessonKeys.forEach(function (l) { lkey[String(l).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()] = l; });
+      var unclOf = {};
+      clusters.forEach(function (c) { if (c.uncl && !unclOf[c.lesson]) unclOf[c.lesson] = c; });
+      list.forEach(function (q) {
+        if (q.cl || q.gen) return;
+        var t = String(q.tp || 'Other questions'), les = lkey[t.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()] || t;
+        var cl = unclOf[les];
+        if (!cl) {
+          cl = unclOf[les] = { tp: t, label: 'Unclassified', n: 0, uncl: true, fb: !!data.fb, lesson: les, short: String((data.short && data.short[les]) || les), extra: true };
+          clusters.push(cl);
+        }
+        q.cl = cl; cl.n++;
       });
       /* Course order (the order lessons are listed in the concepts file),
          then the biggest concepts first within each lesson. */
@@ -2583,7 +2600,7 @@
     if(stateOwner!==owner()){if(mounted.quotaResume){quotaTrace('discard-owner-changed',mounted.quotaResume);mounted.quotaResume.cancelled=true;mounted.quotaResume=null;}persistActive();loadState();if(D.length){hydrateHistory();all();}showPending();}
     seedHistory(SUBJ,force);roundPull(force);
   }
-  function reopenQuestion(id,at){S.reopened[id]=at||Date.now();delete S.ans[id];delete S.hint[id];sxIDForget(id);}
+  function reopenQuestion(id,at){S.reopened[id]=at||Date.now();delete S.ans[id];delete S.hint[id];sxIDForget(id);/* Dec 27: crossed-out choices start fresh each round */try{if(typeof ELIM==='object'&&ELIM)delete ELIM[id];}catch(e){}}
 
   function queueAttempt(q, picked, ok, startedAt) {
     if (!SUBJ || (q && q.gen)) { if (q && q.gen) persistActive(); return; }
@@ -3100,11 +3117,11 @@
       view.forEach(function (q) { var b = pick[q.dg]; if (!b || rxPick(q, b)) pick[q.dg] = q; });
       view = view.filter(function (q) { return pick[q.dg] === q; });
       view.forEach(function (q) { per[q.cl.id] = (per[q.cl.id] || 0) + 1; });
-      view = view.filter(function (q) { return per[q.cl.id] >= 2 || q.cl.uncl || q.cl.fb; });
+      /* Dec 27: every question shows, also a concept's only question */
       if (S.gen !== false && SB.gen && SB.gen.length && SB.subj === SUBJ) {
         var more = S.f.more || [];
         SB.gen.forEach(function (q) {
-          if (!per[q.cl.id] || (per[q.cl.id] < 2 && !q.cl.uncl && !q.cl.fb)) return;
+          if (!q.cl || !per[q.cl.id]) return;
           var x = visibleRecorded(q);
           if (more.indexOf('Unanswered') >= 0 && x && !stay[q.id]) return;
           if (more.indexOf('Wrong') >= 0 && !(x && !x.ok)) return;
@@ -3546,6 +3563,8 @@
   }
   function exitMode() { S.mode = ''; S.modeIds = null; touch(); all(); }
   function newRound(shuffled) {
+    /* Dec 27 (COTE): "the elimination feature should reset in every round" */
+    try { ELIM = {}; } catch (e) {}
     closeRound();
     S.mode = ''; S.modeIds = null; computeView();
     sxmDiscardInView();
@@ -4663,7 +4682,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (S.tab === 'trend') { $('#sxCard').innerHTML = renderExamTrends(); return; }
     var el = $('#sxCard');
     if (!view.length) {
-      if (S.tab === 'sbr') { el.innerHTML = '<div class="sxEmpty">' + (!sbReady() ? (mounted && mounted.quotaPartial && !warmCopy(SUBJ, D.length) ? 'The download was interrupted. Try again above to open SBR, or use By batch for the available questions.' : loading && !warmCopy(SUBJ, D.length) ? 'SBR opens when the rest of the questions arrive.' : 'Grouping the questions into concepts… SBR opens in a moment.') : SB.none ? 'The concept groups for this subject are still being written. Pharmacology lessons come first.' : 'No concept in this view has two or more questions. Tap “All” in a row to widen the filters.') + '</div>'; return; }
+      if (S.tab === 'sbr') { el.innerHTML = '<div class="sxEmpty">' + (!sbReady() ? (mounted && mounted.quotaPartial && !warmCopy(SUBJ, D.length) ? 'The download was interrupted. Try again above to open SBR, or use By batch for the available questions.' : loading && !warmCopy(SUBJ, D.length) ? 'SBR opens when the rest of the questions arrive.' : 'Grouping the questions into concepts… SBR opens in a moment.') : SB.none ? 'The concept groups for this subject are still being written. Pharmacology lessons come first.' : 'No question matches these filters. Tap “All” in a row to widen them.') + '</div>'; return; }
       el.innerHTML = '<div class="sxEmpty">' + (S.tab !== 'rep' ? 'No questions match these filters. Tap “All” in a row to widen them.'
         : !rxReady() ? (mounted && mounted.quotaPartial && !warmCopy(SUBJ, D.length) ? 'The download was interrupted. Try again above to open repeats, or use By batch for the available questions.' : loading && !warmCopy(SUBJ, D.length) ? 'The repeats show when the rest of the questions arrive.' : 'Finding the questions asked in more than one batch…')
         : 'No question in this view was asked in two different batches. Tap “All” in a row to widen the filters.') + '</div>';
@@ -5007,7 +5026,7 @@ function comparisonBoxes(parts, neutralFace) {
     var q = view[idx]; if (asking || !q || sxModifiedErgotamine(q) || S.ans[q.id] || q.open) return;
     if (q.letters.indexOf(l) < 0) return;
     var ok = l === q.key;
-    S.ans[q.id] = { p: l, ok: ok }; record(q, ok); queueAttempt(q, l, ok, shownAt); keepPlace(soft);
+    S.ans[q.id] = { p: l, ok: ok }; delete ELIM[q.id]; record(q, ok); queueAttempt(q, l, ok, shownAt); keepPlace(soft);
   }
   function answerTyped(show) {
     var q = view[idx]; if (!q || sxModifiedErgotamine(q) || S.ans[q.id] || !q.open || sxIdentification(q)) return;

@@ -1741,16 +1741,28 @@
     }).map(prep);
   }
   // Keep the prior complete-bank local progress namespace; no login is required.
-  function nbCompleteMap(items,nb,visuals) {
+  function nbCompleteMap(items,nb,visuals,corrections) {
     var seen=new Set();
     return items.map(function(x){
       if(!x||typeof x.id!=='string'||!x.id.trim()||seen.has(x.id)||typeof x.stem!=='string'||!x.stem.trim()||!x.choices||typeof x.key!=='string'||!x.choices[x.key]) throw Error('Malformed question record');
       var opts={},why={},refs=visuals&&(visuals[x.id]||visuals[x.canonicalId]||visuals[String(x.id).replace(/^NBMSOM-/i,'')])||[];
       if(!Array.isArray(refs))refs=[];
-      Object.keys(x.choices).sort().forEach(function(k){if(!/^[A-K]$/.test(k)||typeof x.choices[k]!=='string'||!x.choices[k].trim())throw Error('Malformed choice');opts[k]=nbExamText(x.choices[k],false)||x.choices[k];if(x.perChoice&&typeof x.perChoice[k]==='string')why[k]=nbExamText(x.perChoice[k],true);});
+      // Source-checked presentation corrections supplement the archived server feed.
+      // Keys, grading, question IDs and progress are deliberately not changed.
+      var display=corrections&&(corrections[x.id]||corrections[x.canonicalId]||corrections[String(x.id).replace(/^NBMSOM-/i,'')]);
+      var stem=x.stem,rawChoices=x.choices;
+      if(display&&typeof display==='object'){
+        if(typeof display.stem==='string'&&display.stem.trim()&&display.stem.length<=15000)stem=display.stem;
+        if(display.choices&&typeof display.choices==='object'&&!Array.isArray(display.choices)){
+          var candidate=display.replaceChoices?Object.assign({},display.choices):Object.assign({},rawChoices,display.choices);
+          var labels=Object.keys(candidate);
+          if(labels.length>=2&&labels.length<=11&&candidate[x.key]&&labels.every(function(k){return /^[A-K]$/.test(k)&&typeof candidate[k]==='string'&&candidate[k].trim()&&candidate[k].length<=5000;}))rawChoices=candidate;
+        }
+      }
+      Object.keys(rawChoices).sort().forEach(function(k){if(!/^[A-K]$/.test(k)||typeof rawChoices[k]!=='string'||!rawChoices[k].trim())throw Error('Malformed choice');opts[k]=nbExamText(rawChoices[k],false)||rawChoices[k];if(x.perChoice&&typeof x.perChoice[k]==='string')why[k]=nbExamText(x.perChoice[k],true);});
       if(Object.keys(opts).length<2)throw Error('Malformed options');
       seen.add(x.id);
-      return prep({id:x.id,stem:nbExamText(x.stem,false)||x.stem,choices:opts,correctAnswer:x.key,rationale:nbExamText((x.rationale||'No source rationale was supplied.')+(x.reconstructionNote?'\n\nSource note: '+x.reconstructionNote:''),true),choiceRationales:why,
+      return prep({id:x.id,stem:nbExamText(stem,false)||stem,choices:opts,correctAnswer:x.key,rationale:nbExamText((x.rationale||'No source rationale was supplied.')+(x.reconstructionNote?'\n\nSource note: '+x.reconstructionNote:''),true),choiceRationales:why,
         discipline:x.topic||'Unclassified',lessonLabel:x.topic||'Unclassified',assessmentLabel:x.edition||'Unclassified assessment',
         sourceTitle:x.sourcePage||x.edition||'',questionBankCategory:nb===NB.Recall?'MOCK_RECALLS_RECON':'NBMSOM_COMPLETE',completeBank:true,ungraded:!!x.ungraded,
         grading:x.grading||'Practice study key',recallVisuals:refs,imageNeeded:(!!x.imageNeeded&&!refs.some(function(v){return isAllowedRecallVisual(v,'question');}))||refs.some(function(v){return v&&v.phase==='question'&&!isAllowedRecallVisual(v,'question');}),canonicalId:x.canonicalId||'',sourceBlock:x.block||'',sourceItem:x.item||''});
@@ -1761,7 +1773,7 @@
     nbClear();loadState();restoreUsmleView=true;var ticket=nbEpoch;
     loading=true;nbStatus('Loading '+nb.name+'…',false);
     function current(){return mounted===m&&m.sec.isConnected&&nbBank()===nb&&ticket===nbEpoch;}
-    var recall=nb===NB.Recall,base=[],visuals={},figureWarning=false;
+    var recall=nb===NB.Recall,base=[],visuals={},corrections={},figureWarning=false;
     if(typeof window.__bmsomCallServer!=='function'){
       loading=false;nbStatus('The '+nb.name+' question feed is unavailable. Try again.',true);return;
     }
@@ -1782,7 +1794,7 @@
         if(got===total){
           try{
             var allItems=Object.keys(parts).map(Number).sort(function(a,b){return a-b;}).reduce(function(out,n){return out.concat(parts[n]);},[]);
-            var mapped=nbCompleteMap(allItems,nb,visuals);
+            var mapped=nbCompleteMap(allItems,nb,visuals,corrections);
             if(mapped.length!==total)throw Error('Missing records');
             var combined=base.concat(mapped),ids=new Set();
             combined.forEach(function(q){if(ids.has(q.id))throw Error('Duplicate question ID');ids.add(q.id);});
@@ -1804,7 +1816,7 @@
         if(!current())return;base=nbMap(docs[0],nb);visuals=docs[1];fetchPage(0,0);
       }).catch(fail);
     }else{
-      fetch('/usmle/data/nbmsom-figures-v1.json',{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){if(!r.ok)throw Error('Exhibits unavailable');return r.json();}).then(function(doc){if(!doc||doc.version!==1||doc.bank!=='nbmsom-public-complete'||!doc.items||typeof doc.items!=='object')throw Error('Malformed exhibits');return doc.items;}).catch(function(){figureWarning=true;return {};}).then(function(items){if(!current())return;visuals=items;fetchPage(0,0);});
+      fetch('/usmle/data/nbmsom-figures-v1.json',{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){if(!r.ok)throw Error('Exhibits unavailable');return r.json();}).then(function(doc){if(!doc||doc.version!==1||doc.bank!=='nbmsom-public-complete'||!doc.items||typeof doc.items!=='object')throw Error('Malformed exhibits');return doc;}).catch(function(){figureWarning=true;return {items:{}};}).then(function(data){if(!current())return;visuals=data.items;corrections=data.displayCorrections&&typeof data.displayCorrections==='object'?data.displayCorrections:{};fetchPage(0,0);});
     }
   }
   function selectUsBank(bank) {

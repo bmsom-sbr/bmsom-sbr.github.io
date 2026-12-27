@@ -9380,5 +9380,469 @@
         "sourceItem": "NBME-25-P199"
       }
     ]
+  },
+  "displayCorrections": {
+    "NBME18-SOURCE-B1-11": {
+      "stem": "A 25-year-old man who has a history of facial flushing and rapid heart rate each time he consumes a small amount of alcohol participates in a study of alcohol intolerance. Molecular analysis shows the presence of a lysine (K487, oriental variant) for glutamate (E487, native variant) substitution in aldehyde dehydrogenase. The kinetic characteristics of the enzyme variants are shown in the table.\nEnzyme | Kₘ(NAD⁺) (µM) | kcat (min⁻¹)\nE487 | 37 | 180\nK487 | 5600 | 9.5\nBased on these findings, which of the following is the most likely cause of this man’s condition?",
+      "choices": {
+        "A": "Decreased catalytic efficiency of K487",
+        "B": "Increased catalytic efficiency of E487",
+        "C": "Less rapid turnover by E487",
+        "D": "More rapid turnover by K487",
+        "E": "Tighter binding of NAD⁺ to K487",
+        "F": "Weaker binding of NAD⁺ to E487"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B1-16": {
+      "stem": "A 45-year-old woman comes to the physician because of a 4-month history of joint pain, muscle aches, and fatigue. She was treated for a renal calculus 6 months ago, and she underwent cholecystectomy 1 year ago. She appears fatigued and depressed. Physical examination shows mucosal pallor. All extremities have full range of motion, but movement produces mild pain. No masses are palpated in the neck or abdomen. Laboratory studies show:\nErythrocyte count: 3 million/mm³\nSerum\nK⁺: 4 mEq/L\nCl⁻: 106 mEq/L\nCa²⁺: 13 mg/dL\nPhosphorus: 2.7 mg/dL\nAlkaline phosphatase: 125 U/L\nA technetium-99m tetrofosmin scan shows a single 1.2-cm nodule in the neck region. The pathologic process in this patient is most likely initiated by a mutation in which of the following genes?",
+      "choices": {
+        "A": "BRCA1",
+        "B": "EGFR",
+        "C": "MEN1",
+        "D": "MLH1",
+        "E": "NF1"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B1-23": {
+      "stem": "A 45-year-old man comes to the physician because of a 6-month history of progressive shortness of breath with exertion. He has a history of frequent nosebleeds since adolescence. He is 178 cm (5 ft 10 in) tall and weighs 79 kg (175 lb); BMI is 25 kg/m². Physical examination shows the findings in the photographs. Inhaled albuterol does not improve his symptoms. Which of the following is the most likely cause of this patient's condition?",
+      "choices": {
+        "A": "Atrial septal defect",
+        "B": "Hypertension",
+        "C": "Pulmonary arteriovenous shunting",
+        "D": "Reactive airway disease",
+        "E": "Thromboembolism"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B1-43": {
+      "stem": "A previously healthy 65-year-old woman comes to the emergency department because of a 6-hour history of fever and shaking chills. Four hours ago, she took four 325-mg aspirin tablets for the fever. Her temperature is 39.4°C (103°F), pulse is 96/min, respirations are 18/min, and blood pressure is 102/60 mm Hg. Physical examination shows marked tenderness bilaterally in the costovertebral areas. Laboratory studies show:\nHemoglobin: 13 g/dL\nHematocrit: 39%\nLeukocyte count: 32,000/mm³\nUrine\npH: 6\nNitrites: 4+\nLeukocyte esterase: 4+\nA photomicrograph of a Wright-stained peripheral blood smear is shown. Which of the following is the most likely cause of this patient's leukocytosis?",
+      "choices": {
+        "A": "Allergic reaction to aspirin",
+        "B": "Chronic myelogenous leukemia",
+        "C": "Inappropriate secretion of ADH (vasopressin)",
+        "D": "Leukemoid reaction",
+        "E": "Myelodysplasia"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B2-04": {
+      "stem": "An 18-year-old woman is brought to the emergency department 12 hours after she ingested approximately 100 aspirin tablets in a suicide attempt. Physical examination shows tachypnea. Which of the following sets of laboratory findings would most likely be found in this patient?\nChoice columns: pH; PaCO₂ (mm Hg); HCO₃⁻ (mEq/L).",
+      "choices": {
+        "A": "6.90; 60; 10",
+        "B": "7.30; 60; 29",
+        "C": "7.32; 15; 8",
+        "D": "7.44; 60; 40",
+        "E": "7.54; 40; 40",
+        "F": "7.64; 20; 40"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B2-05": {
+      "stem": "A 23-year-old woman, gravida 1, para 1, is brought to the physician because she has not felt well since the delivery of her son 2 weeks ago; she has had ongoing fatigue, inability to breast-feed, and episodic light-headedness when in the upright position during this period. Pregnancy was complicated by preeclampsia and resulted in an urgent cesarean delivery. Immediately after delivery, she required blood transfusions because of bleeding and transient hypotension. She was discharged from the hospital after she had a stable hemoglobin concentration of 10.8 g/dL. She appears lethargic. While she is sitting, her pulse is 80/min, and blood pressure is 100/50 mm Hg; while she is standing, pulse is 85/min, and blood pressure is 86/44 mm Hg. Physical examination shows no other abnormalities. Her hemoglobin concentration is 11.6 g/dL, and hematocrit is 35%. Which of the following sets of serum hormone concentrations is most likely in this patient?\nChoice columns: Prolactin; adrenocorticotropic hormone; thyroid-stimulating hormone; aldosterone.",
+      "choices": {
+        "A": "↑; ↑; normal; normal",
+        "B": "↑; normal; normal; normal",
+        "C": "↑; ↓; ↑; ↓",
+        "D": "↓; normal; normal; normal",
+        "E": "↓; ↓; normal; ↓",
+        "F": "↓; ↓; ↓; ↑"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B2-06": {
+      "stem": "A 45-year-old man comes to the physician for a follow-up examination 1 week after he underwent an emergency appendectomy. Physical examination shows mild scleral icterus and a well-healing surgical incision. Laboratory studies show:\nHemoglobin: 12.6 g/dL\nHematocrit: 40%\nSerum\nBilirubin, total: 3.2 mg/dL\nDirect: 0.2 mg/dL\nIndirect: 3 mg/dL\nAST: 32 U/L\nALT: 28 U/L\nWhich of the following best explains these findings?",
+      "choices": {
+        "A": "Cholelithiasis",
+        "B": "Gilbert syndrome",
+        "C": "Hepatitis",
+        "D": "Liver failure",
+        "E": "Surgical bile duct trauma"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B2-12": {
+      "stem": "During a study of the regulation of cholesterol biosynthesis, a transcription factor that activates expression of HMG-CoA reductase is identified. This transcription factor is initially synthesized as a larger precursor protein, with two membrane-spanning domains. The transcriptional activation domain is released by proteolysis when the membrane has a decreased cholesterol concentration. The precursor protein is most likely initially produced in which of the following labeled areas in the schematic diagram of a hepatocyte?",
+      "choices": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D",
+        "E": "E",
+        "F": "F",
+        "G": "G"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B2-18": {
+      "stem": "A 4-year-old boy is brought to the physician by his parents because of fatigue and irritability over the past 2 months. The family visited relatives in rural Louisiana 5 months ago where the patient ran around barefoot. The child is active and appears normal. The conjunctivae are pale. Laboratory studies include a normal leukocyte count with 15% eosinophils. A stool preparation discloses the parasite egg shown. Which of the following is the most likely cause of fatigue and irritability in this patient?",
+      "choices": {
+        "A": "Activation of IgE",
+        "B": "Central nervous system infestation",
+        "C": "Circulating immune complexes",
+        "D": "Microcytic anemia",
+        "E": "Myocarditis"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B2-48": {
+      "stem": "A 34-year-old man has a herniated lumbar intervertebral disc. Laminectomy and removal of the herniated fragment are scheduled. Which of the following labeled sites on the normal lumbar axial CT scan shown is the most appropriate location for surgical entrance to the neural canal?",
+      "choices": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D",
+        "E": "E"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B3-13": {
+      "stem": "A 45-year-old man comes to the physician because of an enlarging face, shoulders, and trunk and thinning of his arms and legs. Physical examination shows a round, plethoric face, fat pad over the upper thoracic spine, and purple striae on the abdomen. Serum studies show an undetectable adrenocorticotropic hormone (ACTH) concentration and an increased cortisol concentration. Administration of low-dose dexamethasone would most likely result in which of the following sets of serum findings?\nChoice columns: ACTH; cortisol.",
+      "choices": {
+        "A": "↑; ↑",
+        "B": "↑; no change",
+        "C": "↑; ↓",
+        "D": "No change; ↑",
+        "E": "No change; no change",
+        "F": "No change; ↓"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B3-32": {
+      "stem": "A 39-year-old man with polycystic kidney disease is brought to the physician for a follow-up examination. He has a 6-month history of intermittent blood in his urine. His temperature is 37°C (98.6°F), pulse is 100/min, respirations are 24/min, and blood pressure is 160/90 mm Hg. Physical examination shows no other abnormalities. His serum urea nitrogen concentration is 100 mg/dL, and serum creatinine concentration is 8 mg/dL. Urinalysis shows blood. Arterial blood gas analysis on room air is most likely to show which of the following sets of findings?\nChoice columns: pH; PaCO₂ (mm Hg); HCO₃⁻ (mEq/L).",
+      "choices": {
+        "A": "7.22; 28; 11",
+        "B": "7.32; 64; 32",
+        "C": "7.38; 40; 23",
+        "D": "7.46; 19; 13",
+        "E": "7.49; 50; 37"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B3-40": {
+      "stem": "A 14-year-old girl with type 1 diabetes mellitus is brought to the emergency department because of a 4-hour history of lethargy, confusion, and disorientation. She has vomited twice during this period, and she says she is thirsty and that her stomach hurts. The symptoms developed gradually overnight after she did not take her usual insulin dose during a sleepover at her friend's house. Her pulse is 110/min; respirations are 24/min, deep, and rapid; and blood pressure is 95/75 mm Hg. Laboratory studies show a serum glucose concentration of 450 mg/dL and arterial pH of 7.15. Arterial blood gas analysis on room air most likely includes which of the following additional findings?\nChoice columns: Arterial PaCO₂; arterial bicarbonate; anion gap.",
+      "choices": {
+        "A": "↑; normal; normal",
+        "B": "↑; ↓; ↑",
+        "C": "↑; ↓; normal",
+        "D": "↓; ↑; ↑",
+        "E": "↓; normal; normal",
+        "F": "↓; ↓; ↑",
+        "G": "↓; ↓; normal"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B3-41": {
+      "stem": "A 35-year-old woman is brought to the emergency department by her husband because she passed out while washing dishes. The patient says she began to feel weak and dizzy but does not remember anything else. While the nursing staff is checking her vital signs and drawing blood, the husband tells the physician that the patient has bulimia nervosa and that she has been binging more frequently over the past 3 weeks. He suspects that she has been vomiting. Which of the following patterns of abnormal laboratory test results most likely indicates recurrent vomiting in this patient?\nChoice columns: K⁺; HCO₃⁻; anion gap; pH.",
+      "choices": {
+        "A": "↓; ↑; normal; ↑",
+        "B": "↓; ↓; normal; ↓",
+        "C": "↓; ↓; ↑; ↓",
+        "D": "↑; ↓; ↑; ↓",
+        "E": "↑; ↓; normal; ↑"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B3-43": {
+      "stem": "A 25-year-old woman comes to the physician because of fatigue for 3 weeks. She also has had intermittent fever during the past 7 days. She had her teeth cleaned 1 month ago, but she did not receive prophylactic antibiotics. She had rheumatic fever as a child and had an episode of endocarditis 4 years ago. A grade 2/6 murmur is heard on auscultation. Ultrasonography shows an abnormal mitral valve. A photomicrograph of the causal organism grown in blood cultures is shown. The causal organism will most likely demonstrate which of the following?",
+      "choices": {
+        "A": "Coagulase production",
+        "B": "Greening reaction on blood agar",
+        "C": "Inhibition by optochin",
+        "D": "Production of indole",
+        "E": "Resistance to novobiocin",
+        "F": "Susceptibility to bacitracin"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B3-45": {
+      "stem": "A 2-month-old female infant is admitted to the hospital because of a temperature of 38.9°C (102°F), vomiting, diarrhea, and dehydration. Examination of a stool suspension by negative-stain electron microscopy shows viral particles with a wheel-like shape. Which of the following best describes the physical and chemical properties of the virus involved?\nChoice columns: Type of nucleic acid; envelope; capsid symmetry.",
+      "choices": {
+        "A": "Double-stranded RNA, linear; no; helical",
+        "B": "Double-stranded RNA, segmented; no; icosahedral",
+        "C": "Single-stranded RNA, linear; no; icosahedral",
+        "D": "Single-stranded RNA, linear; yes; helical",
+        "E": "Single-stranded RNA, segmented; no; icosahedral",
+        "F": "Single-stranded RNA, segmented; yes; helical"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B4-02": {
+      "stem": "A new antiplatelet agent is developed for the prevention of recurrence of stroke. In a large randomized clinical trial with equal numbers of men and women, the rates of stroke are lower in patients receiving the new agent than in patients receiving the standard treatment. Results are shown:\nRecurrent stroke rates per 1000 person-years\nGroup | Standard treatment | New antiplatelet drug\nWomen | 0.12 | 0.04\nMen | 0.24 | 0.08\nOverall | 0.18 | 0.06\nBased on these results, which of the following is the relative risk reduction in women?",
+      "choices": {
+        "A": "8%",
+        "B": "12%",
+        "C": "16%",
+        "D": "33%",
+        "E": "50%",
+        "F": "62%",
+        "G": "67%",
+        "H": "75%"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B4-06": {
+      "stem": "A 25-year-old woman with polycystic kidneys has a 3-month history of progressive weakness and fatigue, headaches, hypertension, loss of appetite, and itching. Her serum creatinine concentration is 4 mg/dL. Which of the following laboratory abnormalities in serum is expected in this patient?\nChoice columns: HCO₃⁻; inorganic phosphate; parathyroid hormone.",
+      "choices": {
+        "A": "Decreased; decreased; increased",
+        "B": "Decreased; decreased; normal",
+        "C": "Decreased; increased; increased",
+        "D": "Increased; increased; decreased",
+        "E": "Increased; normal; decreased",
+        "F": "Normal; decreased; decreased"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B4-07": {
+      "stem": "A 63-year-old man comes to the physician because of an abnormal blood pressure reading taken during a health fair 1 week ago. He has no history of major medical illness. At a previous examination 6 months ago, his blood pressure was 135/85 mm Hg. His blood pressure today is 170/98 mm Hg. A bruit is heard over the left renal artery. Spiral CT angiography shows left arterial stenosis. Which of the following sets of changes is most likely in this patient?\nChoice columns: Total peripheral resistance; plasma renin activity; serum aldosterone concentration.",
+      "choices": {
+        "A": "↑; ↑; ↑",
+        "B": "↑; ↑; ↓",
+        "C": "↑; ↓; ↑",
+        "D": "↑; ↓; ↓",
+        "E": "↓; ↑; ↑",
+        "F": "↓; ↑; ↓",
+        "G": "↓; ↓; ↑",
+        "H": "↓; ↓; ↓"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B4-26": {
+      "stem": "A 52-year-old man is brought to the emergency department 30 minutes after the onset of chest pain and shortness of breath. He had played tennis all day, and he does not remember how much fluid he had consumed. His temperature is 36.7°C (98°F), pulse is 122/min, respirations are 28/min, and blood pressure is 90/50 mm Hg. Physical examination shows dry skin and decreased capillary refill. An ECG and evaluation of cardiac enzymes show no abnormalities. Which of the following findings in the nephron best describes the tubular osmolality, compared with serum, in this patient?\nChoice columns: Proximal tubule; macula densa; medullary collecting duct.",
+      "choices": {
+        "A": "Hypertonic; hypertonic; hypertonic",
+        "B": "Hypertonic; hypertonic; hypotonic",
+        "C": "Hypertonic; hypotonic; hypotonic",
+        "D": "Isotonic; isotonic; isotonic",
+        "E": "Isotonic; hypotonic; hypertonic",
+        "F": "Isotonic; hypotonic; hypotonic",
+        "G": "Hypotonic; hypertonic; hypertonic",
+        "H": "Hypotonic; hypotonic; hypertonic",
+        "I": "Hypotonic; hypotonic; hypotonic"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B4-35": {
+      "stem": "A 45-year-old man comes to the physician for a preemployment examination. He has a 10-year history of hypertension and does not adhere to his medication regimen. His temperature is 37°C (98.6°F), pulse is 80/min, respirations are 14/min, and blood pressure is 160/100 mm Hg. Cardiac examination shows that the apical impulse is displaced laterally. A loud S₂ and an S₄ gallop are heard on auscultation. Echocardiography shows thickening of the left ventricular wall. The most likely mechanism causing the changes in this patient's left ventricle is best represented by which of the following sets of findings in cardiac muscle?\nChoice columns: Transcription factor c-Jun; β-myosin heavy chain; endothelin.",
+      "choices": {
+        "A": "↑; ↑; ↑",
+        "B": "↑; ↓; ↑",
+        "C": "↑; ↓; ↓",
+        "D": "↓; ↑; ↑",
+        "E": "↓; ↑; ↓",
+        "F": "↓; ↓; ↑"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B4-36": {
+      "stem": "A 66-year-old man dies 7 days after being admitted to the hospital for treatment of a myocardial infarction. The gross appearance of the heart at autopsy is shown. Which of the following findings is most likely on histologic examination of tissue around the lesion shown?",
+      "choices": {
+        "A": "Coagulation necrosis of myocardial fibers with no inflammatory cell infiltrate",
+        "B": "Contraction band necrosis of myocardial fibers",
+        "C": "Erythrocytes, cellular debris, macrophages, and early granulation tissue",
+        "D": "Extensive fibrous connective tissue",
+        "E": "Lymphocytes, plasma cells, and giant cells"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B4-38": {
+      "stem": "A 30-year-old man is brought to the emergency department 45 minutes after being involved in a bicycle collision. He says that his right shoulder struck the ground forcefully when he fell. He is unable to flex the right elbow. Sensation to pinprick is decreased over the right lateral forearm. Which of the following labeled structures in the drawing of the right brachial plexus shown is most likely injured in this patient?",
+      "choices": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D",
+        "E": "E"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B4-41": {
+      "stem": "A 45-year-old homeless man is brought to the emergency department by police 30 minutes after he was found unconscious. His breath and clothes smell of alcohol. His temperature is 36.8°C (98.2°F), pulse is 68/min, respirations are 14/min, and blood pressure is 110/55 mm Hg. Physical examination shows bronzed skin and spider angiomata on the chest. Laboratory studies show:\nHemoglobin: 10 g/dL\nHematocrit: 30%\nMean corpuscular volume: 110 µm³\nLeukocyte count: 9000/mm³\nSegmented neutrophils: 70%\nLymphocytes: 20%\nMonocytes: 10%\nPlatelet count: 160,000/mm³\nSerum\nFerritin: 200 ng/mL\nVitamin B₁₂ (cobalamin): 500 pg/mL (N=160–950)\nRBC folate: 20 ng/mL (N=166–640)\n\nA peripheral blood smear shows occasional hypersegmented neutrophils and 3+ oval macrocytes. Serum studies are most likely to show which of the following sets of additional findings?\nChoice columns: Methylmalonic acid; homocysteine.",
+      "choices": {
+        "A": "Increased; increased",
+        "B": "Increased; normal",
+        "C": "Increased; decreased",
+        "D": "Normal; increased",
+        "E": "Normal; normal",
+        "F": "Normal; decreased",
+        "G": "Decreased; increased",
+        "H": "Decreased; normal",
+        "I": "Decreased; decreased"
+      },
+      "replaceChoices": true
+    },
+    "NBME18-SOURCE-B4-45": {
+      "stem": "A 4-day-old boy is brought to the pediatrician's office early in the morning because he had vomited throughout the night after breastfeeding. Physical examination is normal except for lethargy and dry mucous membranes. Laboratory studies show:\nSerum\nNa⁺: 139 mEq/L\nCl⁻: 90 mEq/L\nK⁺: 7.0 mEq/L\nHCO₃⁻: 17 mEq/L\nGlucose: 42 mg/dL\nUrea nitrogen (BUN): 25 mg/dL\nCreatinine: 0.4 mg/dL\n17-Hydroxyprogesterone: increased\nThe most likely explanation for these findings is a deficiency in which of the following enzymes?",
+      "choices": {
+        "A": "20,22-Desmolase",
+        "B": "11β-Hydroxylase",
+        "C": "17α-Hydroxylase",
+        "D": "21-Hydroxylase",
+        "E": "17-Ketoreductase"
+      },
+      "replaceChoices": true
+    },
+    "NBME-20-P190": {
+      "stem": "A 33-year-old man comes to the physician because of a 3-week history of pain in his right thigh, especially when walking. There is no history of trauma. Physical examination shows mild swelling but no erythema. The MRI shown depicts a tumor (white on T₂-weighted signal) in an anterolateral muscle of the thigh. Which of the following muscles is infiltrated with this tumor?",
+      "choices": {
+        "A": "Adductor brevis",
+        "B": "Biceps femoris",
+        "C": "Gracilis",
+        "D": "Rectus femoris",
+        "E": "Vastus intermedius"
+      },
+      "replaceChoices": true
+    },
+    "NBME28-SOURCE-181": {
+      "stem": "A 5-year-old boy is brought to the physician by his parents because of lethargy for 1 week. He has a history of occasional colds and ear infections. Physical examination shows mild pitting edema of the lower extremities. Auscultation of the chest and palpation of the abdomen show no abnormalities. Laboratory studies show:\nHemoglobin: 15 g/dL\nHematocrit: 45%\nLeukocyte count: 7300/mm³\nSerum cholesterol: 380 mg/dL\nUrine\nBlood: absent\nProtein: 3+\n\nIf a kidney biopsy specimen were obtained, light microscopic examination would most likely show which of the following?"
+    },
+    "NBME28-SOURCE-050": {
+      "stem": "A cohort study assessing risk factors for acquisition of infection with a newly identified agent is performed. Only newly diagnosed subjects are eligible, and controls are selected on the basis of age. The results of this study are shown:\nExposure | Infection present | Infection absent\nTurtle exposure | 60 | 20\nNo turtle exposure | 40 | 80\nWhich of the following is the relative risk for the exposure variable?"
+    },
+    "NBME28-SOURCE-124": {
+      "stem": "A 25-year-old woman comes to the physician because of a 6-month history of a white discharge from her breasts. Her last menstrual period was 6 months ago. She has had no headaches or visual field changes. She has never been sexually active. Gentle palpation of both breasts produces expression of a milky discharge. Serum studies show:\nThyroid-stimulating hormone: 1.5 µU/mL\nFollicle-stimulating hormone: 6 mIU/mL\nLuteinizing hormone: 6 mIU/mL\nProlactin: 200 ng/mL\nA 5-day course of medroxyprogesterone fails to induce menses. An MRI of the brain shows an 8-mm lesion in the pituitary gland. The most appropriate treatment for this patient is a drug from which of the following classes?"
+    },
+    "NBME28-SOURCE-073": {
+      "stem": "A case-control study is conducted to determine if obesity is a risk factor for gastroesophageal reflux disease (GERD). A questionnaire is used to select subjects with severe symptoms of GERD and subjects with no symptoms. A BMI is calculated for each subject. The results (in kg/m²) are shown:\nGroup | BMI < 25 | 25 ≤ BMI ≤ 30 | 30 < BMI ≤ 35 | BMI > 35\nSubjects with GERD symptoms | 300 | 900 | 200 | 50\nSubjects with no symptoms | 700 | 900 | 200 | 30\n\nWhich of the following represents the odds ratio for GERD symptoms in subjects with BMIs greater than 35 compared with subjects with BMIs less than 25?"
+    },
+    "NBME28-SOURCE-179": {
+      "stem": "A 1-year-old African American girl is brought to the physician because of a slow growth rate. At birth she was at the 25th percentile for length and 30th percentile for weight. She has been exclusively breast-fed since birth. Her length and weight are now at the 5th percentile. Physical examination shows bowed legs, swelling of the wrists, and a bulging of the costochondral junctions. Her serum calcium concentration is within the reference range, and her serum phosphorus concentration is decreased. Which of the following sets of serum findings is most likely in this patient?\nChoice columns: Parathyroid hormone; 25-hydroxyvitamin D."
+    },
+    "NBME30-SOURCE-038": {
+      "stem": "A 29-year-old woman comes to the physician because of a 6-day history of rash, joint pain, and fatigue. Her temperature is 37.4°C (99.4°F), and blood pressure is 150/90 mm Hg. Physical examination shows a raised, erythematous, blotchy malar rash and mild peripheral edema. There is tenderness and swelling of several joints. Laboratory studies show:\nLeukocyte count: 3200/mm³\nSegmented neutrophils: 62%\nEosinophils: 3%\nLymphocytes: 29%\nMonocytes: 6%\nPlatelet count: 74,000/mm³\nSerum albumin: 2.8 g/dL\nAntinuclear antibody: positive\nAntibody to double-stranded DNA: positive\nUrine\nProtein: 3+\nRBC casts: 2+\nWhich of the following serologic studies is most likely to produce a false-positive result in this patient?"
+    },
+    "NBME30-SOURCE-052": {
+      "stem": "A 22-year-old man is brought to the physician because of a 1-week history of bleeding gums and bruising of his legs and a 3-month history of weakness and fatigue. His temperature is 37°C (98.6°F). Physical examination shows pallor, boggy gingival hypertrophy, and several petechial lesions and ecchymoses scattered over the lower extremities. The spleen tip is palpated 3 cm below the left costal margin. Laboratory studies show:\nHemoglobin: 8.2 g/dL\nHematocrit: 24%\nLeukocyte count: 32,000/mm³\nPlatelet count: 23,000/mm³\nMicroscopic examination of a peripheral blood smear shows 42% blast forms. Which of the following is the most likely diagnosis?"
+    },
+    "NBME30-SOURCE-054": {
+      "stem": "A 34-year-old woman comes to the physician because of a 2-week history of easy fatigability. She is pale. Physical examination shows scleral icterus and mild jaundice. Laboratory studies show:\nHemoglobin: 9.2 g/dL\nReticulocyte count: 10% of red cells\nSerum\nTotal bilirubin: 3.0 mg/dL\nDirect bilirubin: 0.3 mg/dL\nWhich of the following is most likely responsible for the development of anemia in this patient?"
+    },
+    "NBME30-SOURCE-061": {
+      "stem": "A 43-year-old man comes to the physician because of a 1-month history of chronic sinus congestion, occasional bleeding from the nose, and intermittent shortness of breath with exertion. He has had no fever or chills but has felt very \"run down.” His temperature is 37.4°C (99.3°F), pulse is 88/min, respirations are 16/min, and blood pressure is 160/100 mm Hg. Physical examination shows bilateral maxillary and frontal sinus tenderness to palpation and poor transillumination. Isolated crackles are heard in the left mid lung. Cardiac examination shows no abnormalities. Laboratory studies show:\nHemoglobin 9.6 g/dL\nHematocrit 28%\nSerum\nNa⁺ 132 mEq/L\nK⁺ 5 mEq/L\nCl⁻ 100 mEq/L\nHCO₃⁻ 21 mEq/L\nUrea nitrogen 48 mg/dL\nCreatinine 2.4 mg/dL\nAntinuclear antibody negative\nCytoplasmic antineutrophil cytoplasmic antibody (c-ANCA) positive\nAnti-glomerular basement membrane antibody negative\nUrine\npH 6.4\nSpecific gravity 1.015\nBlood 3+\nProtein 1+\nA chest x-ray shows an infiltrate in the lower segment of the left upper lobe of the lung with normal cardiac silhouette and no significant mediastinal adenopathy. A CT scan of the sinuses shows opacities bilaterally. Which of the following patterns of inflammatory vascular injury most likely underlies the pathophysiology of this patient's disease?"
+    },
+    "NBME30-SOURCE-081": {
+      "stem": "The table reports survival of patients who had an operation for a particular form of cancer:\nInterval | Number of patients at the beginning of the interval | Number of patients who died during the interval | Percent of patients surviving this interval\n0–1 year | 500 | 100 | 80\n1–2 years | 400 | 50 | 87.5\n2–3 years | 350 | 35 | 90\n3–4 years | 315 | 31 | 90\nWhich of the following is the probability of a patient surviving 4 years?",
+      "choices": {
+        "A": "(0.875 − 0.80) × 0.90 × 0.90",
+        "B": "0.875",
+        "C": "0.90",
+        "D": "0.80 × 0.875 × 0.90 × 0.90",
+        "E": "(0.875 − 0.80) × 0.90"
+      }
+    },
+    "NBME30-SOURCE-096": {
+      "stem": "A 2-month-old girl is brought to the physician for a follow-up examination 2 days after a complete blood count was found to be abnormal. Her blood group is A, Rh-positive. She was born at term to a healthy 23-year-old woman whose blood group is O, Rh-positive. Birth weight was 3890 g (8 lb 9 oz). Pregnancy and delivery were uncomplicated. The patient has been active and feeding well. Her temperature is 37.6°C (99.7°F), pulse is 120/min, and respirations are 30/min. Physical examination shows no abnormalities. Laboratory studies done since birth are shown.\nPatient age | 24 hours | 1 week | 1 month\nHemoglobin (g/dL; N=11–15) | 16.9 | 15.7 | 12.7\nHematocrit (%; N=28–45) | 51 | 49 | 39\nLeukocyte count (/mm³; N=5000–19,500) | 17,200 | 15,600 | 12,900\nSegmented neutrophils | 4% | 3% | 5%\nEosinophils | 4% | 4% | 2%\nBasophils | 4% | 2% | 1%\nLymphocytes | 69% | 73% | 77%\nMonocytes | 19% | 18% | 15%\nPlatelet count (/mm³; N=150,000–400,000) | 185,000 | 198,000 | 205,000\nWhich of the following is the most likely diagnosis?"
+    },
+    "NBME30-SOURCE-099": {
+      "stem": "A 60-year-old man is being evaluated for episodes of carpopedal spasm. Laboratory studies of serum show:\nCa²⁺: 6.2 mg/dL\nAlbumin: 4.0 g/dL\nPhosphorus: 8.6 mg/dL\nParathyroid hormone: 200 pg/mL (N=10–65 pg/mL)\nWhich of the following conditions would most likely account for these findings?"
+    },
+    "NBME30-SOURCE-109": {
+      "stem": "A 36-year-old man is brought to the emergency department 30 minutes after he sustained burns in a house fire. He is 185 cm (6 ft 1 in) tall and weighs 86 kg (190 lb); BMI is 25 kg/m². Physical examination shows second-degree burns over approximately 40% of the body surface area. Intravenous fluids are administered, and he is admitted to the intensive care unit for supportive care. Compared with a healthy individual, which of the following best represents this patient's nutritional and fluid requirements?\nChoice columns: Nutrition; fluid."
+    },
+    "NBME30-SOURCE-138": {
+      "stem": "A healthy 21-year-old woman is participating in a study of an experimental drug. Various cardiac measurements before and after administration of the drug are shown:\nMeasurement | Before administration | After administration\nPulse | 82/min | 82/min\nCentral venous pressure | 1 cm H₂O (N=5–8) | 6 cm H₂O\nMean arterial pressure | 100 mm Hg | 90 mm Hg\nPulmonary capillary wedge pressure | 3 mm Hg (N=5–16) | 12 mm Hg\nAortic pressure | 134/83 mm Hg | 110/80 mm Hg\nAssuming that no reflex adjustments have occurred, which of the following best describes the mechanism of action of this drug?"
+    },
+    "NBME30-SOURCE-165": {
+      "stem": "A 16-year-old girl is brought to the physician because of excessive dieting, constant studying, and social withdrawal during the past 3 weeks. She is 168 cm (5 ft 6 in) tall and weighs 48 kg (106 lb); BMI is 17 kg/m². Her blood pressure is 95/66 mm Hg. Physical examination shows dry skin and fine hair growth. Laboratory studies show:\nSerum\nNa⁺: 138 mEq/L\nK⁺: 2.2 mEq/L\nCl⁻: 90 mEq/L\nHCO₃⁻: 36 mEq/L\nUrea nitrogen: 25 mg/dL\nCreatinine: 1.2 mg/dL\nArterial blood gas analysis on room air\npH: 7.48\nPCO₂: 48 mm Hg\nPO₂: 97 mm Hg\nThis patient has most likely been abusing which of the following substances?"
+    },
+    "NBME30-SOURCE-166": {
+      "stem": "Virus isolates are obtained from the blood of a man infected with HIV before and after 1 year of treatment with a drug regimen that includes zidovudine (AZT). Sensitivity testing for zidovudine shows:\n50% inhibitory concentration\nBefore zidovudine: 0.025 µM\nAfter zidovudine: 1.16 µM\nThe viral gene most likely to have mutated during the year to cause this change is the one encoding which of the following proteins?"
+    },
+    "NBME30-SOURCE-182": {
+      "stem": "A 23-year-old woman comes to the physician for prenatal care. On examination, she appears euthyroid and the thyroid gland is not palpable. Uterine size is consistent with dates, and fetal pulse is normal. Serum thyroid tests show:\nThyroxine (T₄): 14 µg/dL\nThyroid-stimulating hormone: 2 µU/mL\nChanges in which of the following hormones during pregnancy is primarily responsible for the thyroid test results?"
+    },
+    "NBME30-SOURCE-183": {
+      "stem": "A 60-year-old man comes to the physician for an examination prior to employment. Physical examination shows no abnormalities. Laboratory studies show:\nHemoglobin: 14 g/dL\nHematocrit: 42%\nLeukocyte count: 12,000/mm³\nSegmented neutrophils: 45%\nSmall lymphocytes: 50%\nMonocytes: 5%\nPlatelet count: 250,000/mm³\nFlow cytometry analysis of peripheral lymphocytes shows the following phenotype:\nCD3: 50%\nCD4: 40%\nCD8: 10%\nCD20: 50%\nSurface kappa: 47%\nSurface lambda: 3%\nWhich of the following is most predictive of a clonal lymphoid proliferation in this patient?"
+    },
+    "NBME-25-P003": {
+      "stem": "New reagents are being designed to treat graft-versus-host disease in HLA-unrelated bone marrow transplant recipients. Reagents should be designed that selectively deplete which of the following donor cells?"
+    },
+    "NBME-25-P046": {
+      "stem": "A 53-year-old man comes to the physician for a health maintenance examination. He does not smoke. He is 180 cm (5 ft 11 in) tall and weighs 95 kg (210 lb); BMI is 29 kg/m². His blood pressure is 140/92 mm Hg. Physical examination shows no other abnormalities. Serum studies show:\nCholesterol, total: 240 mg/dL\nHDL-cholesterol: 35 mg/dL\nLDL-cholesterol: 170 mg/dL\nTriglycerides: 175 mg/dL\nIn addition to appropriate pharmacotherapy, it is most appropriate for this patient to decrease his dietary intake of which of the following types of fatty acids?",
+      "choices": {
+        "A": "cis-Unsaturated",
+        "B": "Monounsaturated",
+        "E": "Omega-9",
+        "F": "trans-Unsaturated"
+      }
+    },
+    "NBME-25-P051": {
+      "stem": "A 57-year-old man is brought to the emergency department because of a 6-hour history of acute lower abdominal and flank pain. He also has a 6-week history of fatigue and generalized muscle and bone pain. He appears ill and changes positions to relieve the pain when it occurs. Physical examination shows a 0.5-cm, nontender, movable mass in the left side of the neck. Abdominal examination shows decreased bowel sounds; there is no rebound tenderness. Laboratory studies show:\nSerum\nCa²⁺: 12.8 mg/dL\nUrea nitrogen: 25 mg/dL\nCreatinine: 1.5 mg/dL\nUrine\nRBC: 3–5/hpf\nAn x-ray of the abdomen shows a calculus in the proximal left ureter. Which of the following is the most likely underlying cause of this patient’s condition?"
+    },
+    "NBME-25-P115": {
+      "stem": "An analysis of patients admitted to a specific hospital finds that the risk for myocardial infarction is higher in men with chronic obstructive pulmonary disease (COPD) than in men without COPD (odds ratio 5.4, 95% confidence interval: 1.4-10.1). These results can most reasonably be generalized to which of the following populations?",
+      "choices": {
+        "A": "Men with COPD and myocardial infarction",
+        "B": "Men with COPD in the hospital"
+      }
+    },
+    "NBME-25-P160": {
+      "stem": "A 63-year-old woman comes to the physician because of fatigue and weakness for the past 3 months. She has not had abdominal pain or a change in bowel habits. Findings on physical examination are unremarkable. Laboratory studies show:\nHemoglobin: 9.5 g/dL\nHematocrit: 29%\nMean corpuscular volume: 70 µm³\nMean corpuscular hemoglobin: 20 pg/cell\nAdenocarcinoma of the colon is suspected. Which of the following best describes the most likely location of the primary tumor in the large intestine?"
+    },
+    "NBME-25-P167": {
+      "stem": "A 17-year-old boy comes to the physician for a follow-up examination. One year ago, he sustained a deep laceration to his right lower extremity in a motorcycle collision. He underwent operative repair of a severed neurovascular bundle below the popliteal fossa. During the next 10 months, he received regular physical therapy. Physical examination now shows no apparent atrophy of the right lower extremity. Motor and sensory functions are intact. Which of the following changes is most likely in the muscle fibers of the patient's right foot?"
+    },
+    "NBME-25-P186": {
+      "stem": "A 6-month-old girl is brought to the emergency department by her parents because of vomiting for 6 hours. She has been feeding poorly for 1 day because of an upper respiratory tract infection. Her temperature is 37°C (98.6°F), pulse is 100/min, respirations are 18/min, and blood pressure is 88/58 mm Hg. Physical examination shows lethargy and a clear nasal discharge. Laboratory studies show:\nSerum\nAmmonia: increased\nCitrulline: decreased\nGlutamine: increased\nUrine orotic acid: increased\n\nThis patient most likely has a deficiency of which of the following enzyme activities?",
+      "choices": {
+        "C": "Argininosuccinate synthetase",
+        "E": "Ornithine transcarbamylase"
+      }
+    },
+    "NBME-25-P004": {
+      "stem": "A 9-year-old boy has had alopecia and hypocalcemia since birth. His serum 1,25-dihydroxycholecalciferol concentration is within the reference range; serum 24,25-dihydroxycholecalciferol is undetectable. Serum parathyroid hormone concentration is above the upper limit of the laboratory assay and needs to be reassayed at a dilution. The results are pending. Which of the following is the most likely cause of his condition?",
+      "choices": {
+        "A": "Loss-of-function mutation in the calcium-sensing receptor"
+      }
+    },
+    "NBME-25-P021": {
+      "stem": "An 85-year-old man comes to the physician because of a 4-month history of headaches, shortness of breath, and leg swelling. He has a 15-year history of well-controlled hypertension. His pulse is 80/min, respirations are 18/min, and blood pressure is 210/110 mm Hg. Crackles are heard at the lung bases. There is a bruit in the left flank and edema in both lower extremities. Urinalysis shows:\nSpecific gravity: 1.015 (N=1.001–1.038)\nBlood: trace\nProtein: 30 mg/24 h\nRBC: 6/hpf\nWBC: 0/hpf\nBacteria: negative\nHe dies the next day. Which of the following findings is most likely on autopsy?"
+    },
+    "NBME-25-P038": {
+      "stem": "A 49-year-old woman comes to the emergency department because of a 3-day history of fever, shortness of breath, and confusion. She is a postal worker. Her temperature is 38.4°C (101.2°F), respirations are 28/min, and blood pressure is 100/60 mm Hg. Physical examination shows nuchal rigidity. Breath sounds are decreased on the right side of the chest. A lumbar puncture is done. Analysis of cerebrospinal fluid (CSF) shows:\nGlucose: 18 mg/dL\nTotal protein: 138 mg/dL\nLeukocyte count: 638/mm³\nSegmented neutrophils: 87%\nMonocytes: 13%\nRBC: 2300/mm³\nA Gram stain of CSF shows large, gram-positive, spore-forming bacilli. A chest x-ray shows marked widening of the mediastinum. Which of the following extracellular virulence factors most likely enables the causal organism to evade phagocytosis?",
+      "choices": {
+        "E": "Polyribitol phosphate"
+      }
+    },
+    "NBME-25-P077": {
+      "stem": "A 42-year-old man comes to the physician for an examination prior to beginning an exercise program at a local health club. He has smoked 1 pack of cigarettes daily for 20 years. He is 183 cm (6 ft) tall and weighs 70 kg (155 lb); BMI is 21 kg/m². His blood pressure is 130/80 mm Hg. Physical examination shows no other abnormalities. Serum studies show:\nCholesterol, total: 350 mg/dL\nHDL-cholesterol: 40 mg/dL\nLDL-cholesterol: 280 mg/dL\nTriglycerides: 150 mg/dL\nWhich of the following defects is the most likely cause of this patient's increased serum LDL-cholesterol concentration?"
+    },
+    "NBME-25-P094": {
+      "stem": "A previously healthy 43-year-old man comes to the physician because of a 1-week history of fever; vague, migratory abdominal pain; and generalized muscle pain and weakness. He has no history of a similar illness. His temperature is 38.2°C (100.8°F), pulse is 78/min, respirations are 16/min, and blood pressure is 150/94 mm Hg. Pulmonary examination shows no abnormalities. Abdominal examination shows diffuse tenderness with no organomegaly. There is generalized muscle weakness and tenderness to palpation of various muscle groups. Laboratory studies show:\nHemoglobin: 15 g/dL\nHematocrit: 45%\nLeukocyte count: 22,000/mm³\nPlatelet count: 550,000/mm³\nErythrocyte sedimentation rate: 105 mm/h\nUrine\nBlood: 3+\nProtein: 2+\nBlood cultures are negative. Examination of a muscle biopsy specimen from this patient shows segmental transmural necrotizing arteritis. Which of the following is the most likely diagnosis?"
+    },
+    "NBME-25-P121": {
+      "stem": "In a clinical study of a molecular variant hypothesized to be related to schizophrenia, 200 subjects are examined for a particular single nucleotide polymorphism. The results are shown in the table.\nGenotype | Number of controls\nAA | 50\nAG | 80\nGG | 70\nIf A is one allele and G is the other, which of the following is the frequency of allele A?"
+    },
+    "NBME-25-P156": {
+      "stem": "A pale 62-year-old man has had increasing fatigue and indigestion over the past few months and decreasing appetite over the past few weeks. He has moderate splenomegaly but no lymphadenopathy. Laboratory studies show:\nHemoglobin: 9 g/dL\nHematocrit: 27%\nLeukocyte count: 3100/mm³\nNeutrophils: 20%\nLymphocytes: 75%\nMonocytes: 5%\nPlatelet count: 75,000/mm³\nThe lymphocytes have cytoplasmic projections and positivity for acid phosphatase even in the presence of tartrate. Which of the following is the most likely diagnosis?"
+    },
+    "NBME-25-P192": {
+      "stem": "A 73-year-old man comes to the physician because of a 4-month history of localized mid-back pain. He has hypertension and type 2 diabetes mellitus. He is in mild discomfort but is able to walk without problems. There is pain with percussion over the lower thoracic spine. Neurologic examination shows no focal findings. Serum studies show:\nCa²⁺: 9.2 mg/dL\nPhosphorus: 3.9 mg/dL\nTotal bilirubin: 0.5 mg/dL\nAlkaline phosphatase: 1145 U/L\nAST: 34 U/L\nALT: 23 U/L\nγ-Glutamyltransferase (GGT): 26 U/L (N=0–30)\nX-rays of the spine show vertebral cortical thickening of the end-plates, creating “picture frame” vertebrae. Technetium 99m scan shows increased areas of uptake in the skull, thoracic spine, lumbar spine, and right proximal femur. Which of the following best describes the primary underlying pathophysiologic mechanism of this condition?",
+      "choices": {
+        "E": "Increased production of IL-12"
+      }
+    },
+    "NBME-25-P047": {
+      "stem": "A 1-month-old male newborn is brought to the emergency department by his mother because of a 5-day history of vomiting after feedings. His mother says the vomiting is forceful, and appears to contain only formula. She says he seems eager to feed after each episode. He appears irritable. He is at the 25th percentile for length and weight. His temperature is 37.6°C (99.7°F), pulse is 140/min, respirations are 24/min, and blood pressure is 80/40 mm Hg. Physical examination shows decreased skin turgor. Which of the following sets of serum findings (in mEq/L) is most likely in this newborn at this time? Order: Na⁺ (N=134–146), K⁺ (N=3–6), Cl⁻ (N=95–115), HCO₃⁻ (N=20–28), all in mEq/L."
+    },
+    "NBME-25-P060": {
+      "stem": "An 18-year-old man has a 1-hour history of wheezing, chest tightness, and shortness of breath. He weighs 60 kg (132 lb). Minute ventilation is 14 L/min (N=5–10 L/min). Which of the following sets of arterial blood gas findings is most likely present in this patient? Order: pH, PCO₂ (mm Hg), PO₂ (mm Hg)."
+    },
+    "NBME-25-P083": {
+      "stem": "A 43-year-old woman, gravida 2, para 1, at 10 weeks' gestation comes to the physician for an initial prenatal visit. Physical examination shows a uterus consistent in size with a 10-week gestation. This patient is at increased risk for a child with Down syndrome if she has which of the following sets of ultrasound and serum findings? Order: fetal ultrasound nuchal translucency, maternal serum pregnancy-associated plasma protein, maternal serum human chorionic gonadotropin."
+    },
+    "NBME-25-P084": {
+      "stem": "An investigator is studying a tumor cell line in an experimental animal model in which the expression of class I MHC is completely inhibited. The cell line is assayed as a target for cell-mediated immune response by CD8+ T lymphocytes, CD4+ T lymphocytes, or natural killer cells. Which of the following sets of findings is most likely (+ = killing; − = no killing)? Order: CD8+ T lymphocytes, CD4+ T lymphocytes, natural killer cells."
+    },
+    "NBME-25-P113": {
+      "stem": "The table shows serum osmolality, urine osmolality, and urine flow rate measured at 30-minute intervals in a 30-year-old man:\nTime (minutes) | Serum osmolality (mOsmol/kg) | Urine osmolality (mOsmol/kg) | Urine flow rate (mL/min)\n0 | 290 | 305 | 3.0\n30 | 285 | 410 | 2.0\n60 | 280 | 650 | 1.5\n90 | 275 | 710 | 1.0\n\nWhich of the following substances was most likely administered at time 0?"
+    },
+    "NBME-25-P136": {
+      "stem": "A 40-year-old woman comes to the physician because of pain of her hands, wrists, and knees for 2 weeks. Physical examination shows swelling, tenderness, and warmth of the proximal interphalangeal, wrist, and knee joints. Laboratory studies show an increased erythrocyte sedimentation rate and normochromic, normocytic anemia. A test result for rheumatoid factor is positive. Which of the following sets of findings in synovial fluid obtained from the knee joint is most likely in this patient? Order: complement (C3), segmented neutrophils, interleukin-1 (IL-1), tumor necrosis factor."
+    },
+    "NBME-25-P199": {
+      "stem": "A 75-year-old woman with chronic obstructive pulmonary disease comes to the physician because of a 3-month history of shortness of breath while performing household chores and swelling of her feet at night. She smoked 2½ packs of cigarettes daily for 50 years until she decreased to one-half pack daily 2 years ago. She takes no medications and does not use supplemental oxygen. Her respirations are 18/min and labored. Physical examination shows cyanosis of the lips and fingertips. Crackles, rhonchi, and wheezing are heard over all lung fields bilaterally. There is a markedly prolonged expiration phase. Arterial blood gas analysis on room air is most likely to show which of the following sets of findings in this patient? Order: pH, PO₂ (mm Hg), PCO₂ (mm Hg), HCO₃⁻ (mEq/L)."
+    }
   }
 }

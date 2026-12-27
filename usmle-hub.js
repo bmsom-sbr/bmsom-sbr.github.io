@@ -1663,6 +1663,22 @@
     if (navs && /<\/div>$/.test(side)) side = side.slice(0, -6) + navs[navs.length - 1].replace('class="usNav"', 'class="usNav usNavSide"') + '</div>';
     return '<div class="sxSbWrap"><aside class="sxSbSide" aria-label="Lessons and concepts">' + side + '</aside><div class="sxSbMain">' + html + '</div></div>';
   }
+  /* A sticky box only sticks inside the nearest ancestor that clips or scrolls; boxes around the hub with
+     overflow hidden took the side list's pinning away. Like the Year 2 page, such boxes are switched to
+     overflow clip, which still cuts off anything wide but lets the list and its Prev / Next stay in view. */
+  var ucFreed = 0;
+  function ucFree() {
+    var box = $('#usCard .sxSbSide .sxOl'); if (!box) return;
+    var now = Date.now(); if (now - ucFreed < 4000) return; ucFreed = now;
+    for (var el = box.parentElement; el && el !== document.documentElement; el = el.parentElement) {
+      var cs = getComputedStyle(el), ox = cs.overflowX, oy = cs.overflowY;
+      if ((ox === 'visible' || ox === 'clip') && (oy === 'visible' || oy === 'clip')) continue;
+      if ((oy === 'auto' || oy === 'scroll') && el.scrollHeight > el.clientHeight + 2 && el.clientHeight < window.innerHeight * 0.95) continue;
+      if (el === document.body && document.scrollingElement === document.body) continue;
+      el.style.setProperty('overflow-x', ox === 'visible' ? 'visible' : 'clip', 'important');
+      el.style.setProperty('overflow-y', oy === 'hidden' || oy === 'clip' ? 'clip' : 'visible', 'important');
+    }
+  }
   function ucScroll() {
     var list = $('#usCard .sxOlL'), cur = list && list.querySelector('.sxOlC.s-cur');
     if (!list || !cur || !list.clientHeight) return;
@@ -1762,7 +1778,7 @@
     }
     html += '<div class="usNav"><button class="usNb" id="usPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="usCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="usNb" id="usNext" ' + (idx < view.length - 1 ? '' : 'disabled') + '>Next →</button></div>';
     el.innerHTML = S.tab === 'sbr' ? ucWrap(html) : html;
-    if (S.tab === 'sbr') ucScroll();
+    if (S.tab === 'sbr') { ucScroll(); ucFree(); }
     var inp = $('#usIdIn'); if (inp && document.activeElement && document.activeElement.closest && document.activeElement.closest('#usHub')) inp.focus({ preventScroll: true });
   }
   /* When the current card was first shown, so an attempt can carry a response

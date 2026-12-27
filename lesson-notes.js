@@ -1636,8 +1636,13 @@
   setTimeout(function () { clearInterval(fastT); setInterval(function () { if (!document.hidden) homeTick(); }, 1500); }, 8000);
   /* keep side lists pinned while the page scrolls, even where a parent stops position:sticky */
   function pinSides() {
+    /* Dec 27: the hub now moves its own side list (sideFollowNow in samplex-hub.js). Pinning it here too
+       left an inline left offset that pushed the list over the question, so this only clears old styles. */
     document.querySelectorAll('#sxHub .sxSbSide').forEach(function (side) {
       var ol = side.querySelector('.sxOl'); if (!ol) return;
+      if (ol.style.left || ol.style.position || ol.style.width || ol.style.maxHeight) { ol.style.position = ''; ol.style.top = ''; ol.style.left = ''; ol.style.width = ''; ol.style.bottom = ''; ol.style.maxHeight = ''; ol.style.zIndex = ''; }
+      if (side.style.position) side.style.position = '';
+      return;
       var r = side.getBoundingClientRect(), top = 10, h = Math.min(ol.scrollHeight, window.innerHeight - 2 * top);
       side.style.position = 'relative';
       if (r.top >= top || r.height <= h + 4 || !side.offsetParent) { ol.style.position = ''; ol.style.top = ''; ol.style.left = ''; ol.style.width = ''; ol.style.bottom = ''; return; }

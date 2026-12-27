@@ -197,8 +197,10 @@
     '#usHub .sxOl .sxOlCs .sxOlC{align-items:flex-start;row-gap:3px}#usHub .sxOl .sxOlCs .sxOlN{line-height:1.35;padding-top:1px}#usHub .sxOl .sxOlCs .sxOlT,#usHub .sxSbSide .sxOl .sxOlCs .sxOlT{flex:1 1 calc(100% - 2.3em - 8px);min-width:0;line-height:1.35;overflow-wrap:normal;word-break:normal;hyphens:none}#usHub .sxOl .sxOlCs .sxHyC{margin-left:calc(2.3em + 8px)}#usHub .sxOl .sxOlCs .sxOlP{margin-left:auto;align-self:center}#usHub .sxOl .sxOlCs .sxHyC+.sxOlP{margin-left:auto}#usHub .sxOl .sxOlCs .sxOlT+.sxOlP{margin-left:calc(2.3em + 8px)}',
     '#usHub .sxClDots{display:flex;flex-wrap:wrap;gap:5px;margin:9px 0}#usHub .sxClDots .usSq{width:34px;flex:0 0 34px}#usHub .sxClNav{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}#usHub .sxClSel{display:flex;flex-direction:column;gap:2px;flex:1 1 14rem;min-width:0;font-size:11px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}#usHub .sxClSel select{width:100%;min-width:0;max-width:100%;padding:7px;border:1px solid var(--line);border-radius:5px;background:var(--p);color:var(--ink);font:inherit;font-size:13px;font-weight:400;text-transform:none;letter-spacing:normal}#usHub .sxClBtns{display:flex;gap:6px;flex:1 1 100%}#usHub .sxClBtns .usBtn{flex:1 1 0}',
     '#usHub .usWorkspaceNav,#usHub .usBar,#usHub .usTabs,#usHub .usFiltBar,#usHub #usStudy,#usHub #usResourcePanel{display:none!important}#usHub .usHL p.usSubLine{margin:4px 0 0}',
-    '@container (min-width:640px){#usHub .sxSbSide .sxOl{height:calc(100vh - 20px);height:calc(100dvh - 20px)}#usHub .sxSbSide .sxOl .sxOlL{flex:1 1 auto}}',
-    '@container (min-width:640px){#usHub .sxSbSide .sxOl{position:relative!important;top:auto!important;will-change:transform}}',
+    /* Dec 27: "the lessons and concepts shouldnt follow me only the prev next panel should" and "it shoukd extend to the whole question":
+       the panel fills the column beside the question from top to bottom and stays put; its list scrolls inside it,
+       and only the Prev / Next bar at its foot is moved up by script (--sbNavDy) so it stays on screen. */
+    '@container (min-width:640px){#usHub .sxSbSide{position:relative;min-height:460px}#usHub .sxSbSide .sxOl{position:absolute!important;top:0!important;left:0!important;right:0!important;bottom:0!important;width:auto!important;height:auto!important;max-height:none!important;margin:0!important;transform:none!important}#usHub .sxSbSide .sxOl .sxOlL{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain}#usHub .sxSbSide .sxOl .usNav.usNavSide{position:relative!important;z-index:4;-webkit-transform:translateY(var(--sbNavDy,0px))!important;transform:translateY(var(--sbNavDy,0px))!important;will-change:transform;box-shadow:0 -6px 14px rgba(0,0,0,.28)}}',
     '#usHub .usCard{container-type:inline-size}#usHub .sxClDots .usSq{width:34px;height:32px;flex:0 0 34px;line-height:30px;padding:0}#usHub .sxCl .usBtn{flex:1 1 0}#usHub .sxClBtns{display:flex;gap:6px}#usHub .usNavSide .usCtr{font-size:12px}',
   ].join('\n');
   var style = document.createElement('style');
@@ -1680,19 +1682,26 @@
       el.style.setProperty('overflow-y', oy === 'hidden' || oy === 'clip' ? 'clip' : 'visible', 'important');
     }
   }
-  /* Dec 27, "the prev / next button should follow me": the side list (with Prev / Next at its foot) is moved
+  /* Dec 27, "the prev / next button should follow me" (only Prev / Next, not the panel): the Prev / Next bar at the foot of the side list is moved
      down by script as the page scrolls, so it stays on screen beside the question and stops at the end of it.
      CSS sticky alone failed on this page because boxes around the hub clip or scroll. */
   var sideRaf = 0;
   function sideFollowNow() {
     sideRaf = 0;
     var box = document.querySelector('#usHub .sxSbSide .sxOl'); if (!box) return;
+    if (box.style.transform) box.style.transform = '';
+    var nav = box.querySelector('.usNavSide'); if (!nav) return;
     var side = box.parentElement, wide = side && getComputedStyle(side).gridArea !== 'auto' && side.offsetWidth < side.parentElement.offsetWidth - 40;
-    if (!wide) { if (box.style.transform) box.style.transform = ''; return; }
-    var r = side.getBoundingClientRect(), max = Math.max(0, side.clientHeight - box.offsetHeight);
-    var y = Math.round(Math.min(max, Math.max(0, 10 - r.top)));
-    var t = y ? 'translateY(' + y + 'px)' : '';
-    if (box.style.transform !== t) box.style.transform = t;
+    var cur = +nav.getAttribute('data-dy') || 0;
+    if (!wide || !nav.offsetParent) { if (cur) { nav.style.removeProperty('--sbNavDy'); nav.removeAttribute('data-dy'); } return; }
+    var vh = window.innerHeight, vv = window.visualViewport;
+    if (vv && vv.height > 100) vh = Math.min(vh, vv.offsetTop + vv.height);
+    var n = nav.getBoundingClientRect(), b = box.getBoundingClientRect();
+    var top0 = n.top - cur, bot0 = n.bottom - cur;
+    var dy = Math.min(0, vh - 10 - bot0), lim = b.top + 80 - top0;
+    if (dy < lim) dy = Math.min(0, lim);
+    dy = Math.round(dy);
+    if (dy !== cur) { nav.style.setProperty('--sbNavDy', dy + 'px'); nav.setAttribute('data-dy', dy); }
   }
   function sideFollow() { if (!sideRaf) sideRaf = requestAnimationFrame(sideFollowNow); }
   try {

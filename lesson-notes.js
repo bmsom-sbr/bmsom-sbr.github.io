@@ -1758,6 +1758,8 @@
   }
   function pinNav0() {
     document.querySelectorAll('#sxHub .sxNav, #lnHome .lnxNav').forEach(function (nav) {
+      /* the copy at the bottom of the Lessons and concepts list moves with that list: never pin or float it */
+      if (nav.classList.contains('sxNavSide')) return;
       var card = nav.parentElement; if (!card) return;
       if (nav.offsetParent) freeSticky(nav);
       var ph = nav.previousElementSibling;

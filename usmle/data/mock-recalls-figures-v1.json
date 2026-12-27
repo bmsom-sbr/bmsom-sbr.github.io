@@ -427,7 +427,8 @@
         "phase": "question",
         "caption": "Original source MRI with arrows",
         "page": 1,
-        "sourceItem": "Standalone recall Q4"
+        "sourceItem": "Standalone recall Q4",
+        "sourceForm": "Standalone recall PDF"
       }
     ],
     "MOCK-RECON-RM-Q012": [
@@ -436,7 +437,8 @@
         "phase": "question",
         "caption": "Foot image supplied in recall (not a confirmed diagnostic exhibit)",
         "page": 3,
-        "sourceItem": "Standalone recall Q12"
+        "sourceItem": "Standalone recall Q12",
+        "sourceForm": "Standalone recall PDF"
       }
     ],
     "MOCK-RECON-RM-Q016": [
@@ -445,7 +447,8 @@
         "phase": "question",
         "caption": "Hand-drawn survival curve supplied in the recall",
         "page": 5,
-        "sourceItem": "Standalone recall Q16"
+        "sourceItem": "Standalone recall Q16",
+        "sourceForm": "Standalone recall PDF"
       }
     ],
     "MOCK-RECON-RM-Q021": [
@@ -454,7 +457,8 @@
         "phase": "rationale",
         "caption": "Source ECG illustration (contains diagnostic label)",
         "page": 6,
-        "sourceItem": "Standalone recall Q21"
+        "sourceItem": "Standalone recall Q21",
+        "sourceForm": "Standalone recall PDF"
       }
     ],
     "MOCK-RECON-RM-Q022": [
@@ -463,7 +467,8 @@
         "phase": "question",
         "caption": "Source oxygen-dissociation curve sketch",
         "page": 6,
-        "sourceItem": "Standalone recall Q22"
+        "sourceItem": "Standalone recall Q22",
+        "sourceForm": "Standalone recall PDF"
       }
     ],
     "MOCK-RECON-RM-Q025": [
@@ -472,7 +477,8 @@
         "phase": "rationale",
         "caption": "Reference anatomy image included by source; labels visible",
         "page": 7,
-        "sourceItem": "Standalone recall Q25"
+        "sourceItem": "Standalone recall Q25",
+        "sourceForm": "Standalone recall PDF"
       }
     ],
     "MOCK-RECON-RM-Q044": [
@@ -481,7 +487,8 @@
         "phase": "question",
         "caption": "Original handwritten hormone-response table",
         "page": 10,
-        "sourceItem": "Standalone recall Q44"
+        "sourceItem": "Standalone recall Q44",
+        "sourceForm": "Standalone recall PDF"
       }
     ],
     "MOCK-RECON-RM-Q063": [
@@ -490,7 +497,8 @@
         "phase": "question",
         "caption": "Original flow-cytometry sketch with circled region",
         "page": 12,
-        "sourceItem": "Standalone recall Q63"
+        "sourceItem": "Standalone recall Q63",
+        "sourceForm": "Standalone recall PDF"
       }
     ]
   }

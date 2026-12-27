@@ -37823,13 +37823,13 @@
 "questionType": "MCQ",
 "stem": "A hospital order is changed from amphotericin B deoxycholate to liposomal amphotericin B. A draft prescription automatically carries forward the same milligram-per-kilogram dose. What is the most important pharmacologic reason to review the intended regimen before dispensing?",
 "choices": {
-"A": "Different formulations have different pharmacokinetics and dosing and are not interchangeable milligram-for-milligram",
-"B": "Liposomal amphotericin B contains no active amphotericin B",
-"C": "Both formulations always produce identical tissue distribution and systemic exposure",
-"D": "The lipid carrier makes antifungal activity independent of the delivered dose"
+"A": "Formulation-specific exposure requires different dosing",
+"B": "The liposomal formulation lacks active amphotericin B",
+"C": "Both formulations produce equivalent tissue exposure",
+"D": "The lipid carrier makes antifungal activity dose-independent"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Different formulations have different pharmacokinetics and dosing and are not interchangeable milligram-for-milligram",
+"correctAnswerText": "Formulation-specific exposure requires different dosing",
 "rationale": "Liposomal and conventional amphotericin B contain the same active antifungal but are not equivalent products. Their pharmacokinetics, pharmacodynamics and dose recommendations differ; product labeling explicitly prohibits automatic milligram-for-milligram substitution. The usual lower nephrotoxicity of lipid formulations does not make all doses interchangeable.",
 "choiceRationales": {
 "A": "Formulation-specific exposure and dose recommendations require the intended product and regimen to be checked.",
@@ -40545,9 +40545,9 @@
 "questionType": "MCQ",
 "stem": "An adult prescribed oral atovaquone/proguanil for uncomplicated falciparum malaria routinely takes tablets while fasting. Which counseling is most relevant to avoid reduced exposure?",
 "choices": {
-"A": "Take only with a large glass of water on an empty stomach",
-"B": "Separate from all dietary fat by four hours",
-"C": "Take with a strong laxative",
+"A": "Take with water while fasting",
+"B": "Avoid fat near the time of dosing",
+"C": "Take with a stimulant laxative",
 "D": "Take with food or a milky drink"
 },
 "correctAnswer": "D",
@@ -52095,13 +52095,13 @@
 "questionType": "MCQ",
 "stem": "An adult is hospitalized with accidental medication poisoning. A clinical toxicologist considers multiple-dose activated charcoal to enhance elimination, but the patient has confirmed mechanical bowel obstruction. The airway is already protected. What is the most appropriate interpretation?",
 "choices": {
-"A": "A protected airway eliminates all gastrointestinal contraindications",
-"B": "Intestinal obstruction is a separate contraindication to multiple-dose activated charcoal",
-"C": "Routine cathartic use makes charcoal safe despite obstruction",
-"D": "Multiple-dose charcoal is mandatory if the toxicant can bind it"
+"A": "Airway protection removes the bowel-related contraindication",
+"B": "Bowel obstruction remains a separate contraindication",
+"C": "Adding a cathartic removes the obstruction-related risk",
+"D": "Drug binding alone establishes the need for repeat charcoal"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Intestinal obstruction is a separate contraindication to multiple-dose activated charcoal",
+"correctAnswerText": "Bowel obstruction remains a separate contraindication",
 "rationale": "Multiple-dose activated charcoal is a selective intervention, not routine treatment. Intestinal obstruction is a contraindication, independent of the airway requirement. Bowel complications and aspiration risk must be considered by the treating toxicology team; routine cathartics do not remove this contraindication.",
 "choiceRationales": {
 "A": "Airway protection addresses aspiration risk but cannot resolve mechanical obstruction.",
@@ -52468,13 +52468,13 @@
 "questionType": "MCQ",
 "stem": "During intravenous acetylcysteine therapy for accidental acetaminophen poisoning, an adult develops isolated urticaria without hypotension, respiratory symptoms, or airway swelling. The infusion is temporarily interrupted, symptoms are treated and resolve. The toxicology team confirms ongoing antidote treatment remains indicated. Which approach is consistent with the prescribing information?",
 "choices": {
-"A": "Under medical observation, consider carefully restarting the infusion after symptom resolution",
-"B": "Permanently stop all antidote therapy for any isolated rash",
+"A": "Consider supervised restart after symptom resolution",
+"B": "Stop acetylcysteine permanently after the resolved rash",
 "C": "Replace acetylcysteine with an opioid antagonist",
-"D": "Continue the prior infusion without assessing any recurrent symptoms"
+"D": "Resume the infusion without assessing recurrent symptoms"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Under medical observation, consider carefully restarting the infusion after symptom resolution",
+"correctAnswerText": "Consider supervised restart after symptom resolution",
 "rationale": "Less-severe infusion reactions can be managed according to severity with temporary interruption and appropriate treatment. After acute symptoms resolve, the label permits careful supervised restart when indicated. Recurrence or increasing severity warrants discontinuation and an alternative management plan; serious hypersensitivity requires immediate emergency treatment.",
 "choiceRationales": {
 "A": "Careful clinician-supervised restart after resolution is an option under labeled guidance.",

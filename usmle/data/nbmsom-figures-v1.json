@@ -8455,6 +8455,78 @@
         "sourceFile": "https://drive.google.com/file/d/16zvPLDeDtq1wX7JrhMTrRmIkZ56-cXZD/view#page=146",
         "originalSlide": 51
       }
+    ],
+    "NBME19-B01-I03": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b01-p020-1.jpg",
+        "phase": "question",
+        "caption": "Choices A–B",
+        "page": 20,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B01-I03"
+      },
+      {
+        "src": "/usmle/figures/nbmsom/f19-b01-p025-1.jpg",
+        "phase": "question",
+        "caption": "Choices C–D",
+        "page": 25,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B01-I03"
+      }
+    ],
+    "NBME-07-S040": [
+      {
+        "src": "/usmle/figures/nbmsom/f7-p040-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 40,
+        "sourceForm": "7",
+        "sourceItem": "NBME-07-S040",
+        "sourceFile": "https://drive.google.com/file/d/1zZtey2UHuDrgXjVJsFstFGYHDMRg2lVu/view"
+      }
+    ],
+    "NBME-07-S063": [
+      {
+        "src": "/usmle/figures/nbmsom/f7-p063-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 63,
+        "sourceForm": "7",
+        "sourceItem": "NBME-07-S063",
+        "sourceFile": "https://drive.google.com/file/d/1zZtey2UHuDrgXjVJsFstFGYHDMRg2lVu/view"
+      }
+    ],
+    "NBME-01-S066": [
+      {
+        "src": "/usmle/figures/nbmsom/f1-p066-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 66,
+        "sourceForm": "1",
+        "sourceItem": "NBME-01-S066",
+        "sourceFile": "https://drive.google.com/file/d/1pDOIJxU2bzsImfBgdSOmfhF56Mtv8MGY/view"
+      }
+    ],
+    "NBME-01-S065": [
+      {
+        "src": "/usmle/figures/nbmsom/f1-p065-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 65,
+        "sourceForm": "1",
+        "sourceItem": "NBME-01-S065",
+        "sourceFile": "https://drive.google.com/file/d/1pDOIJxU2bzsImfBgdSOmfhF56Mtv8MGY/view"
+      }
+    ],
+    "NBME-20-P023": [
+      {
+        "src": "/usmle/figures/nbmsom/f20-p023-1.jpg",
+        "phase": "question",
+        "caption": "Exhibit",
+        "page": 23,
+        "sourceForm": "20",
+        "sourceItem": "NBME-20-P023"
+      }
     ]
   }
 }

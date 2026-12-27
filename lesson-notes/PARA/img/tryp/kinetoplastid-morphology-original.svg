@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="650" viewBox="0 0 1024 650" role="img" aria-labelledby="title desc">
+<title id="title">Four kinetoplastid forms — conceptual morphology</title><desc id="desc">Four labeled schematics oriented with posterior left and anterior right; blue nuclei and orange kinetoplasts. Amastigote has no external flagellum; promastigote has anterior kinetoplast and free flagellum; epimastigote has kinetoplast just anterior to nucleus, short undulating membrane; trypomastigote has posterior kinetoplast and long undulating membrane.</desc>
+<rect width="1024" height="650" rx="24" fill="#f6f6f0"/>
+<defs><style>text{font-family:Arial,sans-serif;fill:#17283a}.h{font-size:25px;font-weight:700}.p{font-size:17px}.s{font-size:15px;fill:#32536a}.body{fill:#cdebea;stroke:#247c82;stroke-width:3}.flag{fill:none;stroke:#7b367e;stroke-width:4;stroke-linecap:round}.mem{fill:none;stroke:#7b367e;stroke-width:4;stroke-linecap:round}.panel{fill:#fff;stroke:#c8d5d2;stroke-width:2}.n{fill:#295fa7;stroke:#184783;stroke-width:2}.k{fill:#d47923;stroke:#8c4c14;stroke-width:2}</style></defs>
+<text x="512" y="44" text-anchor="middle" font-size="28" font-weight="700">Kinetoplastid forms: recognition map</text>
+<text x="512" y="72" text-anchor="middle" class="s">Schematic, not to scale • posterior ←    → anterior for elongated forms</text>
+<rect class="panel" x="25" y="96" width="474" height="222" rx="14"/>
+<text class="h" x="48" y="131">Amastigote</text>
+<ellipse class="body" cx="230" cy="214" rx="51" ry="45"/><ellipse class="n" cx="219" cy="213" rx="12" ry="13"/><ellipse class="k" cx="248" cy="195" rx="6" ry="9"/>
+<path class="flag" d="M248 195 Q259 205 260 222" stroke-width="2"/>
+<text x="48" y="293" class="p">Round tissue form; no external flagellum</text>
+<rect class="panel" x="525" y="96" width="474" height="222" rx="14"/>
+<text class="h" x="548" y="131">Promastigote</text>
+<path class="body" d="M593 216 Q646 177 790 209 Q820 216 790 225 Q650 250 593 216Z"/>
+<ellipse class="n" cx="701" cy="216" rx="15" ry="10"/><ellipse class="k" cx="775" cy="206" rx="6" ry="8"/>
+<path class="flag" d="M775 206 Q799 206 816 206 Q845 184 879 204 Q902 218 941 193"/>
+<text x="548" y="293" class="p">Anterior kinetoplast; long free flagellum</text>
+<rect class="panel" x="25" y="336" width="474" height="226" rx="14"/>
+<text class="h" x="48" y="372">Epimastigote</text>
+<path class="body" d="M80 456 Q130 416 321 449 Q343 459 318 469 Q140 489 80 456Z"/>
+<ellipse class="n" cx="215" cy="455" rx="15" ry="10"/><ellipse class="k" cx="252" cy="440" rx="6" ry="8"/>
+<path class="mem" d="M252 440 Q266 429 283 443 Q300 457 316 443 Q332 433 344 447"/>
+<path class="flag" d="M344 447 Q382 429 458 451"/>
+<text x="48" y="533" class="p">Kinetoplast anterior and near nucleus;</text><text x="48" y="553" class="p">short undulating segment</text>
+<rect class="panel" x="525" y="336" width="474" height="226" rx="14"/>
+<text class="h" x="548" y="372">Trypomastigote</text>
+<path class="body" d="M577 462 Q607 408 657 433 Q710 465 753 444 Q807 417 861 450 Q881 457 867 468 Q813 487 753 465 Q699 444 657 466 Q617 488 577 462Z"/>
+<ellipse class="n" cx="737" cy="455" rx="15" ry="10"/><ellipse class="k" cx="605" cy="449" rx="6" ry="8"/>
+<path class="mem" d="M605 449 Q620 423 658 436 Q681 456 701 444 Q720 432 742 446 Q773 464 795 442 Q822 424 848 444 Q867 453 879 442"/>
+<path class="flag" d="M879 442 Q908 427 955 450"/>
+<text x="548" y="533" class="p">Posterior kinetoplast;</text><text x="548" y="553" class="p">undulating membrane along body</text>
+<circle class="n" cx="234" cy="604" r="11"/><text x="253" y="610" class="p">Nucleus</text><ellipse class="k" cx="426" cy="604" rx="7" ry="10"/><text x="443" y="610" class="p">Kinetoplast</text><path class="flag" d="M633 604 Q653 588 674 604"/><text x="686" y="610" class="p">Flagellum / membrane</text>
+<text x="512" y="638" text-anchor="middle" class="s">Original schematic for study; examine real microscopy in CDC DPDx galleries.</text></svg>

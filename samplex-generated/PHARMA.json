@@ -46441,6 +46441,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+},
+{
+"id": "PHA-GEN-20261227-DMS-004",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "An adult with prolonged severe nutritional deprivation develops hypoglycemia. Glucagon produces little rise in blood glucose. Which mechanism best accounts for the limited response?",
+"choices": {
+"A": "Increased peripheral glycogen synthesis",
+"B": "Reduced intestinal carbohydrate transport",
+"C": "Depleted hepatic glycogen reserves",
+"D": "Increased renal reabsorption of glucose"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Depleted hepatic glycogen reserves",
+"rationale": "Emergency glucagon raises glucose largely by mobilizing hepatic glycogen. If those stores are depleted, such as during prolonged starvation, the glucose response can be poor. Current prescribing information specifies direct glucose for hypoglycemia in glycogen-depleted patients; this is a mechanistic study question, not a personal treatment plan.",
+"choiceRationales": {
+"A": "Peripheral glycogen synthesis is not the basis for glucagon's rapid glucose-raising response.",
+"B": "Glucagon acts principally through hepatic glycogenolysis, not intestinal glucose absorption.",
+"C": "Prolonged starvation can deplete hepatic glycogen, limiting rapid glucose release in response to glucagon.",
+"D": "Renal glucose reabsorption would conserve glucose, not explain loss of response to glucagon."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice from prior lesson coverage; current public clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d0fbe4e-6120-4f69-b06d-c939eaeb7708",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Rapid- vs short-acting insulin: structure, onset and meal timing": [
@@ -47125,6 +47154,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+},
+{
+"id": "PHA-GEN-20261227-DMS-002",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "An adult with type 2 diabetes takes repaglinide. A new prescription for gemfibrozil is being considered. Which effect explains the contraindication to combining these agents?",
+"choices": {
+"A": "Reduced repaglinide exposure, worsening hyperglycemia",
+"B": "Increased renal glucose loss, worsening dehydration",
+"C": "Reduced insulin sensitivity, worsening postmeal glucose",
+"D": "Increased repaglinide exposure, worsening hypoglycemia"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Increased repaglinide exposure, worsening hypoglycemia",
+"rationale": "Gemfibrozil markedly increases repaglinide exposure by inhibiting metabolism (particularly CYP2C8) and transporter-mediated uptake. Excess insulin secretagogue exposure can cause prolonged hypoglycemia. Their coadministration is contraindicated in the current prescribing information; the supervising clinician should choose a different plan.",
+"choiceRationales": {
+"A": "The pharmacokinetic interaction increases rather than lowers repaglinide exposure.",
+"B": "Renal glucose loss is the principal SGLT2-inhibitor effect, not the repaglinide–gemfibrozil interaction.",
+"C": "The interaction is pharmacokinetic and raises the secretagogue exposure, not primarily peripheral insulin resistance.",
+"D": "Gemfibrozil inhibits repaglinide clearance via CYP2C8 and transport effects, increasing exposure and the risk of hypoglycemia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice from prior lesson coverage; current public clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=813f781f-7db8-49ed-b4ed-a829c37eddb7 | https://dailymed.nlm.nih.gov/dailymed/downloadpdffile.cfm?setId=c48855b7-215e-453b-b3b1-a0f9dee7221f",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Which antidiabetics need working beta cells": [
@@ -47836,6 +47894,35 @@
 "origin": "GENERATED",
 "generationSource": "Multiple choice made from an identification samplex question",
 "fromIdentYear": "Batch 2026"
+},
+{
+"id": "PHA-GEN-20261227-DMS-001",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "In a large randomized cardiovascular outcomes trial, saxagliptin did not increase the primary ischemic composite versus placebo. Which secondary clinical event was more frequent with saxagliptin?",
+"choices": {
+"A": "Hospitalization for unstable angina",
+"B": "Hospitalization for heart failure",
+"C": "Hospitalization for ischemic stroke",
+"D": "Hospitalization for myocardial infarction"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Hospitalization for heart failure",
+"rationale": "Saxagliptin had a neutral primary ischemic cardiovascular composite in SAVOR-TIMI 53, but heart failure admission was more frequent (3.5% vs 2.8%; HR 1.27). The product label recommends weighing this risk in people predisposed to heart failure. The finding is an agent-specific trial result, not proof that every DPP-4 inhibitor has this effect.",
+"choiceRationales": {
+"A": "Unstable angina was included in the secondary composite, but the identified safety signal was heart failure admission.",
+"B": "SAVOR-TIMI 53 reported heart failure hospitalizations in 3.5% versus 2.8% with placebo (HR 1.27).",
+"C": "The primary cardiovascular composite including ischemic events was neutral overall; stroke was not the identified significant signal.",
+"D": "Myocardial infarction was part of the primary composite, not the excess heart failure hospitalization signal."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice from prior lesson coverage; current public clinical verification: https://pubmed.ncbi.nlm.nih.gov/25189213/ | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e286ffd4-c598-47fb-af06-2e15f7e6f99f",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Pramlintide: the amylin analog": [
@@ -47867,6 +47954,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+},
+{
+"id": "PHA-GEN-20261227-DMS-003",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "An adult using mealtime insulin is being assessed for adjunctive pramlintide. Which documented comorbidity is a specific contraindication in its prescribing information?",
+"choices": {
+"A": "Confirmed diabetic gastroparesis",
+"B": "Prior uncomplicated cholelithiasis",
+"C": "Established peripheral arterial disease",
+"D": "Stable stage 2 chronic kidney disease"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Confirmed diabetic gastroparesis",
+"rationale": "Pramlintide is an amylin analog that slows gastric emptying and suppresses postmeal glucagon release. Confirmed gastroparesis is specifically contraindicated in its current label; other issues including hypoglycemia unawareness and prior serious hypersensitivity also matter. Candidate screening and insulin management require clinician supervision.",
+"choiceRationales": {
+"A": "Pramlintide slows gastric emptying; confirmed gastroparesis is an explicit contraindication.",
+"B": "Previous uncomplicated gallstones alone are not a listed pramlintide contraindication.",
+"C": "Peripheral arterial disease requires individualized care but is not this drug's specific contraindication.",
+"D": "Mild stable chronic kidney disease alone is not the listed contraindication asked about."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice from prior lesson coverage; current public clinical verification: https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=4aea30ff-eb0d-45c1-b114-3127966328ff&type=display",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "SGLT2 inhibitors: mechanism, genital infections, volume loss, renal limits": [

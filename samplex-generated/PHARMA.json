@@ -11791,21 +11791,21 @@
           "topic": "NSAIDs, Analgesia and Anesthesia",
           "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
           "questionType": "MCQ",
-          "stem": "At toxic doses, **<u>aspirin</u>** elimination shifts from **<u>first-order</u>** to:",
+          "stem": "At high salicylate concentrations, which kinetic change follows saturation of major metabolic pathways?",
           "choices": {
             "A": "Faster first-order elimination",
             "B": "Renal excretion with no metabolism",
-            "C": "Zero-order, so levels fall slowly",
+            "C": "Capacity-limited nonlinear elimination",
             "D": "Mainly biliary excretion"
           },
           "correctAnswer": "C",
-          "correctAnswerText": "Zero-order, so levels fall slowly",
-          "rationale": "Its metabolism (glycine and glucuronide conjugation) saturates, so a fixed amount is cleared per hour and the half-life lengthens.",
+          "correctAnswerText": "Capacity-limited nonlinear elimination",
+          "rationale": "Aspirin is rapidly hydrolyzed to salicylate. Major conjugation pathways become capacity-limited as concentrations increase, producing nonlinear elimination that can approximate zero order. Renal excretion and other pathways also contribute, so a fixed amount per hour is not universal. (Primary studies: PMID 1100304, 6857178, 378501.)",
           "choiceRationales": {
-            "A": "Elimination **<u>slows</u>** at toxic doses; it does not speed up.",
-            "B": "Metabolism still occurs but is saturated; it does not stop.",
-            "C": "Metabolism saturates, so a fixed **<u>amount</u>** is cleared per hour and levels fall slowly.",
-            "D": "Biliary excretion is a minor route for **<u>salicylate</u>**."
+            "A": "The fractional elimination rate decreases as capacity-limited pathways saturate.",
+            "B": "Conjugation continues, but its rate becomes limited.",
+            "C": "Saturable metabolism causes nonlinear elimination at high concentrations.",
+            "D": "Biliary excretion is not the principal route."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -11918,11 +11918,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Replenishing glutathione",
-          "rationale": "NAC supplies cysteine for glutathione, which conjugates the toxic metabolite NAPQI. It works best within 8–10 hours of ingestion.",
+          "rationale": "N-acetylcysteine supplies substrate for glutathione synthesis and supports NAPQI detoxification. Early treatment, particularly within eight hours, offers greatest protection. Later presentation does not rule out clinically indicated treatment; urgent toxicology guidance is appropriate. (FDA acetylcysteine prescribing information.)",
           "choiceRationales": {
             "A": "**<u>Activated charcoal</u>** binds drug in the gut.",
             "B": "Urine pH does not affect **<u>paracetamol</u>** toxicity.",
-            "C": "NAC **<u>replenishes glutathione</u>** to detoxify NAPQI.",
+            "C": "NAC restores glutathione and supports detoxification of NAPQI; indicated treatment may still benefit patients who present late.",
             "D": "Inducing CYP2E1 would increase **<u>NAPQI</u>**."
           },
           "questionBankCategory": "GENERATED",
@@ -12055,7 +12055,7 @@
           "topic": "NSAIDs, Analgesia and Anesthesia",
           "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
           "questionType": "MCQ",
-          "stem": "Which **<u>COX-2</u>** selective inhibitor contains a **<u>sulfonamide</u>** group and is avoided in sulfa allergy?",
+          "stem": "Which listed COX-2 inhibitor contains a sulfonamide group and has a US prescribing-label contraindication for known sulfonamide hypersensitivity?",
           "choices": {
             "A": "Celecoxib",
             "B": "Naproxen",
@@ -12064,9 +12064,9 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Celecoxib",
-          "rationale": "Celecoxib has a sulfonamide group; cross-reactivity in sulfonamide allergy is a labelled caution.",
+          "rationale": "Celecoxib contains a sulfonamide group and its US label contraindicates use with known sulfonamide hypersensitivity. This is distinct from proven immunologic cross-reactivity: a sulfonamide antibiotic allergy alone does not reliably predict cross-reactivity with nonantibiotic sulfonamides. Clinicians evaluate the specific drug and reaction history and applicable local labeling. (FDA celecoxib label; PMID 14573734.)",
           "choiceRationales": {
-            "A": "Celecoxib is a **<u>sulfonamide</u>**.",
+            "A": "Celecoxib contains a sulfonamide group; the US label lists the contraindication, but the chemical group alone does not establish cross-reactivity.",
             "B": "**<u>Naproxen</u>** is a propionic acid derivative.",
             "C": "**<u>Meloxicam</u>** is an oxicam.",
             "D": "Etoricoxib is not a **<u>sulfonamide</u>**."
@@ -12843,21 +12843,21 @@
           "topic": "NSAIDs, Analgesia and Anesthesia",
           "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
           "questionType": "MCQ",
-          "stem": "Which **<u>opioid</u>** effect does NOT develop **<u>tolerance</u>** with long-term use?",
+          "stem": "Which listed adverse effect is particularly likely to persist during long-term opioid analgesic therapy despite tolerance to some other effects?",
           "choices": {
-            "A": "Analgesia and sedation",
-            "B": "Euphoria and nausea",
-            "C": "Constipation and miosis",
-            "D": "Respiratory depression and nausea"
+            "A": "Sedation",
+            "B": "Nausea",
+            "C": "Constipation",
+            "D": "Respiratory depression"
           },
           "correctAnswer": "C",
-          "correctAnswerText": "Constipation and miosis",
-          "rationale": "Tolerance develops to analgesia and respiratory depression but not to constipation or miosis.",
+          "correctAnswerText": "Constipation",
+          "rationale": "Opioid-induced constipation often persists because tolerance to the gastrointestinal effects is limited. Tolerance to other effects varies, including miosis and respiratory depression; neither established tolerance nor pupil size guarantees safety. (PMID 31031265, 26344578.)",
           "choiceRationales": {
-            "A": "**<u>Analgesia and sedation</u>**, **<u>Euphoria and nausea</u>** and **<u>Respiratory depression and nausea</u>**: Tolerance develops to these effects.",
-            "B": "**<u>Analgesia and sedation</u>**, **<u>Euphoria and nausea</u>** and **<u>Respiratory depression and nausea</u>**: Tolerance develops to these effects.",
-            "C": "**<u>Constipation and miosis</u>**: Tolerance does not develop to constipation or miosis.",
-            "D": "**<u>Analgesia and sedation</u>**, **<u>Euphoria and nausea</u>** and **<u>Respiratory depression and nausea</u>**: Tolerance develops to these effects."
+            "A": "Tolerance to sedation can develop, although it varies.",
+            "B": "Nausea may improve with continued treatment.",
+            "C": "Reduced bowel motility and constipation often persist.",
+            "D": "Tolerance to respiratory depression may develop but is incomplete and variable."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -13079,7 +13079,7 @@
           "topic": "NSAIDs, Analgesia and Anesthesia",
           "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
           "questionType": "MCQ",
-          "stem": "**<u>Naloxone</u>** given to an opioid-dependent patient will:",
+          "stem": "In a patient physically dependent on opioids, which adverse reaction can naloxone precipitate?",
           "choices": {
             "A": "Precipitate withdrawal",
             "B": "Have no effect at all",
@@ -13088,12 +13088,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Precipitate withdrawal",
-          "rationale": "Displacing the opioid causes sudden withdrawal, so naloxone is titrated to breathing rather than full reversal.",
+          "rationale": "Naloxone competitively antagonizes opioid receptors and can precipitate sudden withdrawal. This risk must not delay lifesaving reversal of respiratory depression. Urgent medical help, monitoring and repeat administration may be needed. (FDA naloxone label.)",
           "choiceRationales": {
-            "A": "**<u>Precipitate withdrawal</u>**: Naloxone displaces the opioid and triggers sudden withdrawal.",
-            "B": "**<u>Have no effect at all</u>**: Naloxone has a strong effect in dependent patients.",
-            "C": "**<u>Cause marked euphoria</u>** and **<u>Deepen the sedation and miosis</u>**: Naloxone reverses opioid effects; it does not add to them.",
-            "D": "**<u>Cause marked euphoria</u>** and **<u>Deepen the sedation and miosis</u>**: Naloxone reverses opioid effects; it does not add to them."
+            "A": "Opioid receptor antagonism can precipitate acute withdrawal in a physically dependent patient.",
+            "B": "Naloxone antagonizes opioid effects.",
+            "C": "It does not act as an opioid agonist.",
+            "D": "It reverses opioid-induced respiratory and central nervous system depression rather than deepening them."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -13662,21 +13662,21 @@
           "topic": "NSAIDs, Analgesia and Anesthesia",
           "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
           "questionType": "MCQ",
-          "stem": "**<u>Etomidate</u>** is chosen for induction in unstable patients because it:",
+          "stem": "Why may etomidate be selected for induction by an anesthesiologist in a patient with limited cardiovascular reserve?",
           "choices": {
-            "A": "Keeps blood pressure stable",
+            "A": "Relative hemodynamic stability",
             "B": "Stimulates the adrenal cortex",
             "C": "Provides strong analgesia",
             "D": "Suppresses vomiting"
           },
           "correctAnswer": "A",
-          "correctAnswerText": "Keeps blood pressure stable",
-          "rationale": "Etomidate keeps blood pressure and cardiac output stable, but it inhibits 11-beta-hydroxylase and suppresses adrenal steroid synthesis.",
+          "correctAnswerText": "Relative hemodynamic stability",
+          "rationale": "Etomidate often produces less hemodynamic depression than other induction agents, but hypotension or reduced cardiac output can still occur in susceptible patients. It also inhibits 11β-hydroxylase and transiently suppresses adrenal steroid synthesis. Choice is individualized. (FDA etomidate label.)",
           "choiceRationales": {
-            "A": "**<u>Keeps blood pressure stable</u>**: Etomidate keeps blood pressure and cardiac output stable.",
-            "B": "**<u>Stimulates the adrenal cortex</u>**: Etomidate suppresses, not stimulates, adrenal steroid synthesis.",
-            "C": "**<u>Provides strong analgesia</u>**: Etomidate has no analgesic action.",
-            "D": "**<u>Suppresses vomiting</u>**: Etomidate often causes nausea and vomiting."
+            "A": "Relative stability is an advantage, not a guarantee of stable blood pressure or cardiac output.",
+            "B": "Etomidate can suppress adrenal steroid synthesis.",
+            "C": "Etomidate does not provide analgesia.",
+            "D": "Nausea and vomiting can occur."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -21389,7 +21389,7 @@
           "topic": "Adrenocorticosteroids",
           "lectureLabel": "Adrenocorticosteroids",
           "questionType": "MCQ",
-          "stem": "A patient on **<u>prednisone 20 mg</u>** daily for 6 weeks stops abruptly. What is the main risk?",
+          "stem": "Which serious complication is a risk if an adult abruptly stops a prolonged supraphysiologic prednisone course?",
           "choices": {
             "A": "Rising blood pressure",
             "B": "Acute adrenal crisis",
@@ -21398,12 +21398,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Acute adrenal crisis",
-          "rationale": "Weeks of steroid suppress ACTH and the adrenals atrophy, so a taper is needed.",
+          "rationale": "HPA-axis suppression becomes more likely with systemic supraphysiologic glucocorticoid exposure lasting at least three to four weeks, but individual risk varies. Abrupt cessation can precipitate adrenal insufficiency or crisis, particularly during illness or stress. Tapering is clinician-managed when the underlying disease is controlled. (2024 ESE/Endocrine Society guideline, PMC11180513.)",
           "choiceRationales": {
-            "A": "**<u>Blood pressure</u>** tends to fall in adrenal insufficiency.",
-            "B": "Six weeks of **<u>prednisone</u>** suppresses the HPA axis, so stopping abruptly can cause adrenal crisis.",
-            "C": "Blood glucose tends to fall rather than rise when **<u>steroids</u>** are stopped.",
-            "D": "Cushing features come from taking **<u>steroids</u>**, not from stopping them."
+            "A": "Adrenal insufficiency can produce hypotension; hypertension is not its characteristic acute complication.",
+            "B": "Prolonged supraphysiologic treatment may suppress the HPA axis and abrupt cessation can precipitate adrenal crisis.",
+            "C": "Hypoglycemia may occur in adrenal insufficiency; rising glucose is not its defining risk.",
+            "D": "Cushing syndrome is caused by glucocorticoid excess, not abrupt withdrawal."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -21720,21 +21720,21 @@
           "topic": "Adrenocorticosteroids",
           "lectureLabel": "Adrenocorticosteroids",
           "questionType": "MCQ",
-          "stem": "**<u>Glucocorticoids</u>** reduce **<u>prostaglandin</u>** and leukotriene production mainly by:",
+          "stem": "Which pathway can contribute to glucocorticoid suppression of arachidonic-acid-derived inflammatory mediators?",
           "choices": {
             "A": "Blocking leukotriene receptors on cells",
             "B": "Inhibiting platelet thromboxane synthase",
             "C": "Inhibiting COX-1 directly at the active site",
-            "D": "Inducing annexin-1 to block phospholipase A2"
+            "D": "Annexin A1-mediated PLA₂ regulation"
           },
           "correctAnswer": "D",
-          "correctAnswerText": "Inducing annexin-1 to block phospholipase A2",
-          "rationale": "Reduced arachidonic acid release lowers all eicosanoids; steroids also reduce COX-2 expression.",
+          "correctAnswerText": "Annexin A1-mediated PLA₂ regulation",
+          "rationale": "Annexin A1-mediated regulation of phospholipase A₂ contributes in some cells to reduced availability of arachidonic acid. Glucocorticoids also modulate COX-2 and inflammatory gene expression; the mechanism is not universal direct PLA₂ blockade. (PMID 12553880, 15753895, 17971499.)",
           "choiceRationales": {
-            "A": "Blocking leukotriene receptors is how **<u>montelukast</u>** works.",
-            "B": "**<u>Thromboxane synthase</u>** inhibition is not their main mechanism.",
-            "C": "Direct COX inhibition is how NSAIDs and **<u>aspirin</u>** work.",
-            "D": "Glucocorticoids induce annexin-1, which inhibits **<u>phospholipase A2</u>** and cuts arachidonic acid supply."
+            "A": "Leukotriene receptor blockade is a mechanism of montelukast.",
+            "B": "Selective thromboxane synthase inhibition is not the characteristic glucocorticoid pathway.",
+            "C": "NSAIDs directly inhibit cyclooxygenase; glucocorticoids mainly regulate inflammatory signaling and gene expression.",
+            "D": "Annexin A1-mediated regulation of PLA₂ may reduce arachidonic acid release in relevant cells."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

@@ -9717,6 +9717,84 @@
         "sourceForm": "32",
         "sourceItem": "NBME32-REPLICA-119"
       }
+    ],
+    "NBME-20-P015": [
+      {
+        "src": "/usmle/figures/nbmsom/f20-p015-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 15,
+        "sourceForm": "20",
+        "sourceItem": "NBME-20-P015"
+      }
+    ],
+    "NBME-20-P028": [
+      {
+        "src": "/usmle/figures/nbmsom/f20-p028-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 28,
+        "sourceForm": "20",
+        "sourceItem": "NBME-20-P028"
+      }
+    ],
+    "NBME-20-P114": [
+      {
+        "src": "/usmle/figures/nbmsom/f20-p114-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 114,
+        "sourceForm": "20",
+        "sourceItem": "NBME-20-P114"
+      }
+    ],
+    "NBME-20-P148": [
+      {
+        "src": "/usmle/figures/nbmsom/f20-p148-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 148,
+        "sourceForm": "20",
+        "sourceItem": "NBME-20-P148"
+      },
+      {
+        "src": "/usmle/figures/nbmsom/f20-p148-2.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 148,
+        "sourceForm": "20",
+        "sourceItem": "NBME-20-P148"
+      }
+    ],
+    "NBME-20-P152": [
+      {
+        "src": "/usmle/figures/nbmsom/f20-p152-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 152,
+        "sourceForm": "20",
+        "sourceItem": "NBME-20-P152"
+      }
+    ],
+    "NBME-20-P177": [
+      {
+        "src": "/usmle/figures/nbmsom/f20-p177-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 177,
+        "sourceForm": "20",
+        "sourceItem": "NBME-20-P177"
+      }
+    ],
+    "NBME-20-P197": [
+      {
+        "src": "/usmle/figures/nbmsom/f20-p197-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 197,
+        "sourceForm": "20",
+        "sourceItem": "NBME-20-P197"
+      }
     ]
   },
   "displayCorrections": {
@@ -10367,6 +10445,67 @@
         "D": "0.06",
         "E": "3",
         "F": "6"
+      },
+      "replaceChoices": true
+    },
+    "NBME-20-P015": {
+      "stem": "A 6-month-old girl is brought to the emergency department by her parents because of vomiting for 6 hours. She has been feeding poorly for 1 day because of an upper respiratory tract infection. Her temperature is 37°C (98.6°F), pulse is 100/min, respirations are 18/min, and blood pressure is 88/58 mm Hg. Physical examination shows lethargy and a clear nasal discharge. Laboratory studies show: This patient most likely has a deficiency of which of the following enzyme activities?"
+    },
+    "NBME-20-P028": {
+      "stem": "A 25-year-old woman is brought to the emergency department after collapsing in the intensive care unit where she works as a nurse. Coworkers report that she had appeared fine all morning, but shortly after lunch she became pale and diaphoretic and then collapsed. She has a history of several episodes of confusion and autonomic symptoms associated with hypoglycemia that occurred at various times of day without apparent precipitants. She is unresponsive. Her temperature is 37.1°C (98.8°F), pulse is 96/min, respirations are 18/min, and blood pressure is 100/60 mm Hg. An initial fingerstick shows a blood glucose concentration less than 20 mg/dL. A bolus of 50% dextrose is administered. Laboratory studies now show: Which of the following is the most likely diagnosis?",
+      "choices": {
+        "A": "Factitious disorder",
+        "B": "Fructose intolerance",
+        "C": "Glycogen storage disease",
+        "D": "Insulin autoimmune hypoglycemia",
+        "E": "Insulinoma",
+        "F": "Non-β cell pancreatic tumor",
+        "G": "Reactive hypoglycemia"
+      },
+      "replaceChoices": true
+    },
+    "NBME-20-P114": {
+      "stem": "An 83-year-old man is brought to the emergency department after being found at home bedridden and confused. He takes no medications. Temperature is 35.6°C (96°F), pulse is 100/min, and blood pressure is 85/50 mm Hg. Blood pressure is unchanged after intravenous infusion of 1 liter of isotonic saline. A pulmonary artery catheter is inserted and the following findings are obtained: Which of the following is the most likely cause of the hypotension?"
+    },
+    "NBME-20-P148": {
+      "stem": "A 36-year-old man comes to the physician because he has not urinated for the past 24 hours. He has a 3-day history of decreased urine output. He has had intermittent renal calculi during the past 5 years. His temperature is 36.9°C (98.4°F), pulse is 112/min, and blood pressure is 150/96 mm Hg. Physical examination shows no other abnormalities. Serum studies are shown. Ultrasonography of the abdomen shows bilateral hydronephrosis. Bilateral nephrostomy tubes are placed. Which of the following best predicts the most likely changes in urine output and urine potassium excretion that will occur during the next 24 hours? Order: urine output, urine potassium.",
+      "choices": {
+        "A": "Decreased, decreased",
+        "B": "Decreased, increased",
+        "C": "Decreased, no change",
+        "D": "Increased, decreased",
+        "E": "Increased, increased",
+        "F": "Increased, no change",
+        "G": "No change, increased",
+        "H": "No change, no change"
+      },
+      "replaceChoices": true
+    },
+    "NBME-20-P152": {
+      "stem": "A 2-year-old boy is brought to the physician because of increased thirst, urinary frequency, and failure to thrive. He appears frail. He is at the 5th percentile for length and 7th percentile for weight. His temperature is 38°C (100.4°F). Physical examination shows dehydration and decreased muscle tone. The diagnosis of Fanconi syndrome is made. Which of the following sets of changes in fractional reabsorption in the kidneys is most likely in this patient? Order: amino acids, glucose, phosphate, HCO₃⁻.",
+      "choices": {
+        "A": "Increased, increased, increased, increased",
+        "B": "Increased, increased, decreased, decreased",
+        "C": "Increased, decreased, increased, increased",
+        "D": "Increased, decreased, decreased, decreased",
+        "E": "Decreased, increased, increased, increased",
+        "F": "Decreased, increased, decreased, decreased",
+        "G": "Decreased, decreased, increased, decreased",
+        "H": "Decreased, decreased, decreased, decreased"
+      },
+      "replaceChoices": true
+    },
+    "NBME-20-P177": {
+      "stem": "A 35-year-old woman with newly diagnosed hypertension comes to the physician for a follow-up examination. Her blood pressure today is 153/106 mm Hg in the right upper extremity and 156/104 mm Hg in the left upper extremity. A bruit is heard just lateral to the umbilicus on the right side of the abdomen. Laboratory studies show: Which of the following additional diagnostic tests is most appropriate to establish the cause of this patient's hypertension?"
+    },
+    "NBME-20-P197": {
+      "stem": "A 32-year-old man comes to the physician because of a 3-month history of swelling and tenderness of both breasts. He has been receiving thyroid hormone and corticosteroid replacement therapy since undergoing surgical removal of a pituitary adenoma 2 years ago. He began human chorionic gonadotropin (hCG) injections 4 months ago. Which of the following is the most likely binding site and action of hCG that is causing the development of gynecomastia in this patient? Order: tissue, effect.",
+      "choices": {
+        "A": "Adrenal gland — 17-hydroxyprogesterone synthesis",
+        "B": "Breast — direct stimulation",
+        "C": "Liver — testosterone metabolism",
+        "D": "Pituitary gland — prolactin secretion",
+        "E": "Testicle — estradiol production"
       },
       "replaceChoices": true
     }

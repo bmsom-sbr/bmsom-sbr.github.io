@@ -51,7 +51,7 @@
       '<script src="/lesson-notes.js?v=111" defer><\/script>' +
       '<script src="/year3-hub.js?v=13" defer><\/script>' +
       '<script src="/bmsom-study-tips.js?v=3" defer><\/script>' +
-      '<script src="/usmle-hub.js?v=60-pc" defer><\/script>' +
+      '<script src="/usmle-hub.js?v=61-nbpc" defer><\/script>' +
       '<script src="/grade-hub.js?v=7" defer><\/script>' +
       '<script src="/practice-bank.js?v=2" defer><\/script>' +
       '<script src="/notes-reader.js?v=7" defer><\/script>' +
@@ -65,7 +65,7 @@
     if (checkForUpdate) {
       inject += '<script>addEventListener("load",function(){setTimeout(function(){' +
         'window.__bmsomCheckForUpdate&&window.__bmsomCheckForUpdate();},5000);});<\/script>' +
-        '<script src="loader.js?v=notes-route-71-source-qc" data-role="updater"><\/script>';
+        '<script src="loader.js?v=nbpc-61" data-role="updater"><\/script>';
     }
     var out = /<head[^>]*>/i.test(html)
       ? html.replace(/<head[^>]*>/i, function (m) { return m + inject; })

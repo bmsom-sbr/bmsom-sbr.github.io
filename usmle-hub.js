@@ -1444,8 +1444,9 @@
     // Only transport line endings and surrounding blank lines are immaterial.
     return String(v==null?'':v).replace(/\r\n?/g,'\n').replace(/^(?:[ \t]*\n)+|(?:\n[ \t]*)+$/g,'');
   }
-  function usRatioSourceLabel(v) {
+  function usRatioSourceLabel(v, allowColon) {
     var same = usRatioExact(v), m = /^\((Choices?) ([A-K](?:[ \t]*(?:,[ \t]*(?:and[ \t]+)?|and[ \t]+|&[ \t]*)[A-K])*)\)[ \t]+/i.exec(same);
+    if (!m && allowColon) m = /^(Choices?) ([A-K](?:[ \t]*(?:,[ \t]*(?:and[ \t]+)?|and[ \t]+|&[ \t]*)[A-K])*)[ \t]*:[ \t]+/i.exec(same);
     if (!m) return {letters:[], text:same};
     var labels = m[2].replace(/,[ \t]*and[ \t]+/gi, ',').split(/[ \t]*(?:,|and|&)[ \t]*/i).map(function(v){return v.toUpperCase();});
     if ((m[1].toLowerCase()==='choice' && labels.length!==1) || (m[1].toLowerCase()==='choices' && labels.length<2) ||
@@ -1466,9 +1467,9 @@
   function usChoiceRatioPlan(q) {
     var r=q.raw, authored=r.authoredChoiceRationale||{}, texts=Object.create(null),
       labels=Object.create(null), groups=new Map(), visible=new Map(), main=r.rationale;
-    var eligible=!q.open&&q.ty!=='True or False';
+    var eligible=!q.open&&q.ty!=='True or False', nbLabels=r.questionBankCategory==='NBMSOM_COMPLETE';
     q.letters.forEach(function(l){
-      var rt=r.choiceRationales&&r.choiceRationales[l], tagged=usRatioSourceLabel(rt);
+      var rt=r.choiceRationales&&r.choiceRationales[l], tagged=usRatioSourceLabel(rt,nbLabels);
       texts[l]=rt;
       if(!eligible || !plain(tagged.text).trim())return;
       // A legacy full explanation projection belongs once in the main section,
@@ -1510,7 +1511,7 @@
         for(var stop=at;stop<pieces.length;stop+=2){
           var block=pieces.slice(at,stop+1).join('');
           if(!block||block.length>longest+128||usRatioProtected(block))break;
-          var mark=usRatioSourceLabel(block), owners=visible.get(usRatioDisplayKey(mark.text));
+          var mark=usRatioSourceLabel(block,nbLabels), owners=visible.get(usRatioDisplayKey(mark.text));
           if(owners&&mark.letters.every(function(l){return owners.indexOf(l)>=0;}))ended=stop+1;
         }
         if(ended>at){for(var i=at;i<ended;i++)pieces[i]='';at=ended-1;changed=true;}
@@ -1822,6 +1823,11 @@
           '<button class="usOpt ' + cl + '" data-l="' + l + '" ' + (x ? 'disabled' : '') + '><span class="s-L">' + l + '</span><span>' + rich(r.choices[l]) + '</span></button>' +
           why + '</div>';
       }).join('') + (choiceTable?'</tbody></table></div>':'</div>');
+      if(x&&r.questionBankCategory==='NBMSOM_COMPLETE'){
+        var missing=q.letters.filter(function(l){return !plain(r.choiceRationales&&r.choiceRationales[l]).trim();});
+        if(missing.length===q.letters.length)html+='<div class="usHint">No separate choice explanations supplied; see the source rationale below.</div>';
+        else if(missing.length)html+='<div class="usHint">Separate explanations were not supplied for '+esc(missing.join(', '))+'.</div>';
+      }
     }
     html += '<div class="usHints">';
     if (!examUnanswered && !x && h < 2) html += '<button class="usBtn" id="usHintBtn">💡 Hint ' + (h + 1) + '</button>';
@@ -1995,11 +2001,39 @@
   }
   // Keep the prior complete-bank local progress namespace; no login is required.
   var NBPC={},NBPC_V='1';
+  // Existing NBMSOM source display only: explicit labelled explanations may
+  // be moved under the named choices. Never infer an unlabelled distractor.
+  function nbSourceChoiceBlocks(value,opts,why,authored) {
+    var proposed=new Map(),rejected=new Set();
+    var owns=function(k){return Object.prototype.hasOwnProperty.call(opts,k);};
+    var has=function(k){return typeof why[k]==='string'&&!!why[k].trim();};
+    function propose(block,owner) {
+      var t=usRatioSourceLabel(block,true),ls=t.letters,d=usRatioDisplayKey(t.text);
+      if(!ls.length||!ls.every(owns)||!d||(owner&&ls.indexOf(owner)<0))return;
+      var group=ls.slice().sort().join(','),signature=group+'\u0000'+d;
+      ls.forEach(function(k){
+        var p=proposed.get(k);
+        if(p&&p.signature!==signature)rejected.add(k);
+        else if(!p)proposed.set(k,{block:block,letters:ls,text:t.text,display:d,signature:signature});
+      });
+    }
+    if(typeof value==='string'&&value.trim())value.replace(/\r\n?/g,'\n').split(/\n[ \t]*\n+/).forEach(function(block){propose(block,'');});
+    Object.keys(opts).forEach(function(k){
+      if(has(k)&&usRatioSourceLabel(why[k],true).letters.length>1)propose(why[k],k);
+    });
+    proposed.forEach(function(p,k){
+      if(has(k)||p.letters.some(function(l){
+        return rejected.has(l)||!proposed.has(l)||proposed.get(l).signature!==p.signature||
+          (has(l)&&usRatioDisplayKey(usRatioSourceLabel(why[l],true).text)!==p.display);
+      }))return;
+      why[k]=p.block;authored[k]=true;
+    });
+  }
   function nbCompleteMap(items,nb,visuals,corrections) {
     var seen=new Set();
     return items.map(function(x){
       if(!x||typeof x.id!=='string'||!x.id.trim()||seen.has(x.id)||typeof x.stem!=='string'||!x.stem.trim()||!x.choices||typeof x.key!=='string'||!x.choices[x.key]) throw Error('Malformed question record');
-      var opts={},why={},refs=visuals&&(visuals[x.id]||visuals[x.canonicalId]||visuals[String(x.id).replace(/^NBMSOM-/i,'')])||[];
+      var opts={},why={},authored={},refs=visuals&&(visuals[x.id]||visuals[x.canonicalId]||visuals[String(x.id).replace(/^NBMSOM-/i,'')])||[];
       if(!Array.isArray(refs))refs=[];
       // Source-checked presentation corrections supplement the archived server feed.
       // Keys, grading, question IDs and progress are deliberately not changed.
@@ -2018,9 +2052,15 @@
       /* written per-choice explanations fill choices that came with none; the key is checked so a mismatched entry is ignored */
       var pcx=nb!==NB.Recall&&(NBPC[x.id]||NBPC[x.canonicalId]||NBPC[String(x.id).replace(/^NBMSOM-/i,'')]),pcUsed=false;
       if(pcx&&pcx.k===x.key&&pcx.pc&&typeof pcx.pc==='object'){Object.keys(opts).forEach(function(k){if(!why[k]&&typeof pcx.pc[k]==='string'&&pcx.pc[k].trim()){why[k]=pcx.pc[k];pcUsed=true;}});}
+      if(nb!==NB.Recall){
+        Object.keys(why).forEach(function(k){
+          if(plain(why[k]).trim()&&(k!==x.key||usRatioExact(why[k]).trim()!==usRatioExact(x.rationale).trim()||usRatioSourceLabel(why[k],true).letters.length))authored[k]=true;
+        });
+        nbSourceChoiceBlocks(nbExamText(x.rationale,true),opts,why,authored);
+      }
       if(pcUsed&&(!x.rationale||!String(x.rationale).trim())&&why[x.key])x=Object.assign({},x,{rationale:why[x.key]});
       seen.add(x.id);
-      return prep({id:x.id,stem:nbExamText(stem,false)||stem,choices:opts,correctAnswer:x.key,rationale:nbExamText((x.rationale||'No source rationale was supplied.')+(x.reconstructionNote?'\n\nSource note: '+x.reconstructionNote:''),true),choiceRationales:why,
+      return prep({id:x.id,stem:nbExamText(stem,false)||stem,choices:opts,correctAnswer:x.key,rationale:nbExamText((x.rationale||'No source rationale was supplied.')+(x.reconstructionNote?'\n\nSource note: '+x.reconstructionNote:''),true),choiceRationales:why,authoredChoiceRationale:authored,
         discipline:x.topic||'Unclassified',lessonLabel:(nb===NB.Recall&&x.discipline&&x.topic?x.discipline:x.topic)||'Unclassified',conceptLabel:nb===NB.Recall&&x.discipline&&x.topic?x.topic:'',topic:x.topic||'',assessmentLabel:x.edition||'Unclassified assessment',
         sourceTitle:x.sourcePage||x.edition||'',questionBankCategory:nb===NB.Recall?'MOCK_RECALLS_RECON':'NBMSOM_COMPLETE',completeBank:true,ungraded:!!x.ungraded,
         grading:x.grading||'Practice study key',recallVisuals:refs,imageNeeded:(!!x.imageNeeded&&!refs.some(function(v){return isAllowedRecallVisual(v,'question');}))||refs.some(function(v){return v&&v.phase==='question'&&!isAllowedRecallVisual(v,'question');}),canonicalId:x.canonicalId||'',sourceBlock:x.block||'',sourceItem:x.item||''});

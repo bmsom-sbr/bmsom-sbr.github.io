@@ -1609,7 +1609,6 @@
         });
         sys = gs || UC.order[0]; rl = UC.rx[sys] || []; les = sys; name = gb || (rl[0] && rl[0][0]) || '';
       }
-      if (!name && rl.length) name = best(rl, les + ' ' + String(r.topic || '') + ' ' + plain(r.stem || '')) || best(rl, String(r.topic || '')) || rl[rl.length > 7 ? 7 : 0][0];
       if (!name && UC && UC.ids && UC.ids[q.id] != null && rl[UC.ids[q.id]]) name = rl[UC.ids[q.id]][0];
       if (!name) {
         var tp = String(r.topic || '');
@@ -1617,6 +1616,7 @@
         if (!name && r.eduObjective) name = best(rl, String(r.eduObjective));
         if (!name) name = best(rl, plain(r.stem || '') + ' ' + plain((r.choices && r.choices[q.key]) || ''));
       }
+      if (!name && rl.length) name = best(rl, les + ' ' + String(r.topic || '') + ' ' + plain(r.stem || '')) || best(rl, String(r.topic || '')) || rl[rl.length > 7 ? 7 : 0][0];
       var uncl = !name; if (uncl) name = 'Unclassified';
       var key = les + '\u0001' + name, c = byKey[key];
       if (!c) {

@@ -1599,21 +1599,21 @@
           "topic": "Inflammation & Repair",
           "lectureLabel": "Inflammation & Repair",
           "questionType": "MCQ",
-          "stem": "Macrophages activated by microbial products and interferon gamma (classical pathway) mainly:",
+          "stem": "In the simplified classical macrophage activation model, which response follows exposure to microbial products and interferon gamma?",
           "choices": {
             "A": "Release growth factors that end inflammation and start tissue repair",
-            "B": "Make nitric oxide and lysosomal enzymes to kill microbes",
+            "B": "Increase microbicidal and inflammatory activity",
             "C": "Lay down collagen directly in the wound",
             "D": "Secrete IgE that coats mast cells"
           },
           "correctAnswer": "B",
-          "correctAnswerText": "Make nitric oxide and lysosomal enzymes to kill microbes",
-          "rationale": "M1 (classical) macrophages kill microbes and drive inflammation; M2 (alternative) macrophages end inflammation and promote repair.",
+          "correctAnswerText": "Increase microbicidal and inflammatory activity",
+          "rationale": "Classical activation promotes microbicidal activity and inflammatory mediator production. Nitric oxide plays an important role in murine models, while human macrophage NOS responses vary. The M1/M2 framework is useful shorthand for a continuum of activation states. Sources: PMID 24530056, 23774601, 7678412.",
           "choiceRationales": {
-            "A": "**<u>Release growth factors that end inflammation and start tissue repair</u>**: Growth factors for repair come from alternatively activated (M2) macrophages.",
-            "B": "**<u>Make nitric oxide and lysosomal enzymes to kill microbes</u>**: Classically activated (M1) macrophages are pro-inflammatory: they make nitric oxide, lysosomal enzymes and inflammatory cytokines.",
-            "C": "**<u>Lay down collagen directly in the wound</u>**: Collagen is laid down by fibroblasts, not macrophages.",
-            "D": "**<u>Secrete IgE that coats mast cells</u>**: IgE is made by plasma cells, not macrophages."
+            "A": "Repair and regulatory mediators are associated with alternative activation, but states overlap.",
+            "B": "Classical activation promotes inflammatory and antimicrobial effector functions.",
+            "C": "Fibroblasts are principal wound collagen-producing cells.",
+            "D": "IgE is produced by antibody-secreting B-lineage cells, not macrophages."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1631,21 +1631,21 @@
           "topic": "Inflammation & Repair",
           "lectureLabel": "Inflammation & Repair",
           "questionType": "MCQ",
-          "stem": "Which function belongs to alternatively activated (M2) macrophages?",
+          "stem": "In the simplified IL-4/IL-13-associated alternative macrophage activation model, which function is characteristic?",
           "choices": {
             "A": "Killing ingested microbes with nitric oxide and reactive oxygen species",
-            "B": "Producing growth factors that end inflammation and promote repair",
+            "B": "Producing mediators supporting regulation and tissue repair",
             "C": "Presenting antigen to B cells in germinal centers",
             "D": "Releasing histamine at the start of acute inflammation"
           },
           "correctAnswer": "B",
-          "correctAnswerText": "Producing growth factors that end inflammation and promote repair",
-          "rationale": "M2 macrophages: anti-inflammatory, growth factors, repair.",
+          "correctAnswerText": "Producing mediators supporting regulation and tissue repair",
+          "rationale": "Alternatively activated macrophages can support regulation and repair and may contribute to fibrosis. Macrophage phenotypes form a continuum rather than mutually exclusive M1/M2 states; alternative activation does not necessarily terminate inflammation. Source: human macrophage activation spectrum, PMID 24530056.",
           "choiceRationales": {
-            "A": "**<u>Killing ingested microbes with nitric oxide and reactive oxygen species</u>**: Microbial killing with nitric oxide and ROS is the role of classically activated (M1) macrophages.",
-            "B": "**<u>Producing growth factors that end inflammation and promote repair</u>**: Alternatively activated macrophages are anti-inflammatory: they make growth factors, end inflammation and promote tissue repair.",
-            "C": "**<u>Presenting antigen to B cells in germinal centers</u>**: Antigen presentation to B cells in germinal centers is done by follicular dendritic cells.",
-            "D": "**<u>Releasing histamine at the start of acute inflammation</u>**: Histamine comes mainly from mast cells."
+            "A": "Classical activation emphasizes antimicrobial functions, but effector responses vary across human and animal systems.",
+            "B": "Alternative activation often produces mediators supporting immune regulation and tissue repair.",
+            "C": "Follicular dendritic cells display antigen in germinal centers.",
+            "D": "Mast cells are a major source of rapidly released histamine."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1876,19 +1876,19 @@
           "questionType": "MCQ",
           "stem": "Long-term glucocorticoid therapy delays wound healing mainly because it:",
           "choices": {
-            "A": "Inhibits TGF-β and fibrosis",
+            "A": "Reduces collagen synthesis",
             "B": "Raises neutrophil counts",
             "C": "Increases collagen deposition",
             "D": "Speeds up angiogenesis"
           },
           "correctAnswer": "A",
-          "correctAnswerText": "Inhibits TGF-β and fibrosis",
-          "rationale": "Steroids also impair inflammation.",
+          "correctAnswerText": "Reduces collagen synthesis",
+          "rationale": "Prolonged glucocorticoid exposure can delay tissue repair by suppressing inflammatory recruitment, fibroblast collagen synthesis and several growth-factor pathways. TGF-beta signaling may be affected in experimental systems, but is not the sole mechanism. Sources: PMID 7734146, 8626581, 10714241.",
           "choiceRationales": {
-            "A": "**<u>Inhibits TGF-β and fibrosis</u>**: Steroids inhibit TGF-β, fibrosis and inflammation, slowing repair.",
-            "B": "**<u>Raises neutrophil counts</u>**: Neutrophilia does not explain the delayed healing.",
-            "C": "**<u>Increases collagen deposition</u>**: Steroids decrease collagen deposition.",
-            "D": "**<u>Speeds up angiogenesis</u>**: Steroids slow angiogenesis."
+            "A": "Reduced fibroblast collagen production and impaired repair contribute to delayed healing.",
+            "B": "Blood neutrophilia can reflect demargination, not enhanced wound inflammatory response.",
+            "C": "Glucocorticoids may decrease rather than increase collagen deposition.",
+            "D": "They can impair angiogenesis rather than accelerate reliable wound repair."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1967,21 +1967,21 @@
           "topic": "Fluid and Hemodynamics",
           "lectureLabel": "Fluid and Hemodynamics",
           "questionType": "MCQ",
-          "stem": "Nutmeg liver in chronic right heart failure shows:",
+          "stem": "Which pattern characterizes chronic congestive hepatopathy due to longstanding right-sided heart failure?",
           "choices": {
-            "A": "Centrilobular congestion and necrosis",
+            "A": "Centrilobular congestion and atrophy",
             "B": "Diffuse fatty change of all hepatocytes",
             "C": "Portal fibrosis without congestion",
             "D": "Periportal necrosis with central sparing"
           },
           "correctAnswer": "A",
-          "correctAnswerText": "Centrilobular congestion and necrosis",
-          "rationale": "Centrilobular cells are farthest from the blood supply.",
+          "correctAnswerText": "Centrilobular congestion and atrophy",
+          "rationale": "Chronic passive congestion produces centrilobular sinusoidal dilatation, hepatocyte atrophy and sometimes fibrosis. Necrosis can occur with superimposed hypoxic or acute cardiogenic injury but is not required. Sources: PMID 28725306, 8280840, 24925051.",
           "choiceRationales": {
-            "A": "**<u>Centrilobular congestion and necrosis</u>**: Dark congested centrilobular areas alternate with pale periportal zones.",
-            "B": "**<u>Diffuse fatty change of all hepatocytes</u>**: Diffuse fatty change is seen in alcohol or metabolic liver disease.",
-            "C": "**<u>Portal fibrosis without congestion</u>**: Nutmeg liver is a congestive change.",
-            "D": "**<u>Periportal necrosis with central sparing</u>**: Central zones, farthest from the blood supply, are hit first, not periportal ones."
+            "A": "Congested dark centrilobular regions contrast with paler peripheral regions; atrophy and fibrosis can occur.",
+            "B": "Diffuse steatosis alone is not the characteristic congestive pattern.",
+            "C": "Congestion is central to congestive hepatopathy; fibrosis may develop around central veins.",
+            "D": "Zone 3 has lower oxygen availability and is vulnerable to congestion and hypoxic injury."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2691,7 +2691,7 @@
           "topic": "Fluid and Hemodynamics",
           "lectureLabel": "Fluid and Hemodynamics",
           "questionType": "MCQ",
-          "stem": "Septic shock causes warm, flushed skin early because of:",
+          "stem": "In an adult with hyperdynamic septic shock and warm, flushed extremities, which mechanism best explains the skin finding?",
           "choices": {
             "A": "Systemic vasodilation",
             "B": "Pulmonary artery blockage",
@@ -2700,12 +2700,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Systemic vasodilation",
-          "rationale": "Low vascular resistance pools blood in the periphery.",
+          "rationale": "Systemic vasodilation lowers vascular resistance and can produce warm skin in distributive shock. Extremity temperature varies with cardiac function, resuscitation and vasopressors; cool or mottled skin can occur and warmth does not exclude hypoperfusion. Source: adult prospective cohort, PMID 37370660.",
           "choiceRationales": {
-            "A": "**<u>Systemic vasodilation</u>**: Mediators lower vascular resistance and pool blood in the periphery.",
-            "B": "**<u>Pulmonary artery blockage</u>**: Pulmonary artery blockage causes obstructive shock.",
-            "C": "**<u>Heart pump failure</u>**: Pump failure causes cardiogenic shock with cold skin.",
-            "D": "**<u>Massive blood loss</u>**: Blood loss causes hypovolemic shock with cold, pale skin."
+            "A": "Reduced systemic vascular resistance can increase peripheral skin perfusion in hyperdynamic distributive shock.",
+            "B": "Pulmonary artery obstruction produces obstructive shock rather than primary systemic vasodilation.",
+            "C": "Cardiac pump failure is a cardiogenic mechanism; skin findings are variable.",
+            "D": "Hemorrhage reduces circulating volume rather than primarily causing systemic vasodilation."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4058,7 +4058,7 @@
           "topic": "Neoplasia & Cancer Genetics",
           "lectureLabel": "Neoplasia & Cancer Genetics",
           "questionType": "MCQ",
-          "stem": "Sarcomas typically spread first by:",
+          "stem": "Which route commonly accounts for distant metastasis of many soft-tissue sarcomas?",
           "choices": {
             "A": "Direct implantation",
             "B": "The bloodstream",
@@ -4067,12 +4067,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "The bloodstream",
-          "rationale": "Carcinomas typically spread first by lymphatics.",
+          "rationale": "Many sarcomas metastasize hematogenously, often to the lungs, but route and risk vary by histology. Lymphatic spread occurs in some sarcomas, and carcinomas can also spread hematogenously. Sources: PMID 29208319, 42612459.",
           "choiceRationales": {
-            "A": "Rare.",
-            "B": "",
-            "C": "Ovarian carcinoma.",
-            "D": "Carcinomas."
+            "A": "Direct implantation is not the usual route of distant sarcoma metastasis.",
+            "B": "Hematogenous spread is common in many soft-tissue sarcomas.",
+            "C": "Transcoelomic seeding is a distinct route, not the typical general pattern.",
+            "D": "Lymphatic metastasis occurs in selected sarcoma histologies; it is not the usual route for many types."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

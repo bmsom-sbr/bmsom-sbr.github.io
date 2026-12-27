@@ -2782,7 +2782,7 @@
           "topic": "Fluid and Hemodynamics",
           "lectureLabel": "Fluid and Hemodynamics",
           "questionType": "MCQ",
-          "stem": "A patient with extensive burns develops hypovolemic shock even without visible blood loss. What is the main mechanism?",
+          "stem": "An adult with extensive burns develops shock despite no major external blood loss. Which mechanism contributes most directly to intravascular volume depletion?",
           "choices": {
             "A": "Fluid leaks from vessels into the interstitium",
             "B": "Blood is lost externally through the burned skin surface",
@@ -2791,12 +2791,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Fluid leaks from vessels into the interstitium",
-          "rationale": "Internal fluid loss (burns, trauma, endotoxemia, anaphylaxis): increased permeability, interstitial fluid, less blood volume, less venous return, low cardiac output.",
+          "rationale": "Extensive burns increase capillary permeability, moving plasma fluid into tissues and reducing effective circulating volume and venous return. Burn shock can have mixed hypovolemic, distributive and myocardial components. Septic and anaphylactic shock are distributive processes that may also involve fluid leakage. Source: American Burn Association adult burn-shock guideline, PMID 38051821.",
           "choiceRationales": {
-            "A": "**<u>Fluid leaks from vessels into the interstitium</u>**: Burns raise vascular permeability, so fluid moves into the interstitium and intravascular volume falls (internal fluid loss).",
-            "B": "**<u>Blood is lost externally through the burned skin surface</u>**: Burns lose plasma into tissues rather than causing major external bleeding.",
-            "C": "**<u>The myocardium is directly injured by heat and fails as a pump</u>**: Direct heat injury to the heart is not the cause; this would be cardiogenic shock.",
-            "D": "**<u>Neural injury causes loss of sympathetic vascular tone</u>**: Loss of sympathetic tone describes neurogenic shock."
+            "A": "Capillary leakage reduces effective circulating volume.",
+            "B": "Intravascular loss can occur without major external hemorrhage.",
+            "C": "Myocardial dysfunction may occur in severe burn shock, but direct heat injury is not the primary explanation for fluid loss.",
+            "D": "Loss of sympathetic vascular tone describes a neurogenic mechanism rather than primary capillary leakage after burns."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4337,12 +4337,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Binds E2F and keeps the cell in G1",
-          "rationale": "Active RB is hypophosphorylated and holds E2F; cyclin D and CDK4 phosphorylate RB and free E2F.",
+          "rationale": "Active RB represses E2F-dependent transcription and restrains G1-to-S progression. CDK-mediated phosphorylation can reduce repression, but cyclin D–CDK4/6-mediated monophosphorylation may preserve RB activity; CDK2-mediated hyperphosphorylation can promote E2F release. Sources: PMC4076869 and PMC3897739.",
           "choiceRationales": {
-            "A": "**<u>Binds E2F and keeps the cell in G1</u>**: Hypophosphorylated (active) RB binds E2F, blocking transcription of S phase genes.",
-            "B": "**<u>Releases E2F so the cell moves into S phase</u>**: Release of E2F happens when RB is hyperphosphorylated (inactive).",
-            "C": "**<u>Is degraded by the HPV E6 protein</u>**: HPV E6 targets p53; it is E7 that binds RB.",
-            "D": "**<u>Phosphorylates cyclin D and CDK4</u>**: Cyclin D and CDK4 phosphorylate RB, not the other way around."
+            "A": "Active RB binds E2F and restrains transcription of S-phase genes.",
+            "B": "Progressive phosphorylation can reduce RB-mediated repression and promote E2F release.",
+            "C": "HPV E6 targets p53; HPV E7 targets RB.",
+            "D": "RB is a CDK substrate rather than a kinase that phosphorylates cyclin D or CDK4."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -7899,7 +7899,7 @@
           "topic": "Cardiovascular Pathology",
           "lectureLabel": "Cardiovascular Pathology",
           "questionType": "MCQ",
-          "stem": "Necrosis of the posterior wall of the left ventricle usually reflects occlusion of the:",
+          "stem": "In the most common pattern of coronary dominance, which epicardial artery gives rise to the posterior descending artery supplying the inferior wall and posterior interventricular septum?",
           "choices": {
             "A": "Left main artery",
             "B": "Left anterior descending artery",
@@ -7908,12 +7908,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Right coronary artery",
-          "rationale": "The RCA is dominant in most people.",
+          "rationale": "The right coronary artery gives rise to the posterior descending artery in right-dominant circulation. The circumflex may give rise to it in left-dominant circulation; posterior or inferolateral infarct location does not uniquely identify the culprit without knowing individual anatomy. Source: angiographic cohort, PMID 18814514.",
           "choiceRationales": {
-            "A": "Large territory.",
-            "B": "Anterior wall and septum.",
-            "C": "Lateral wall.",
-            "D": ""
+            "A": "The left main supplies branches of the left coronary tree.",
+            "B": "The LAD usually supplies the anterior wall and anterior septum.",
+            "C": "The circumflex can provide the posterior descending artery in left dominance.",
+            "D": "The right coronary artery supplies it in the more frequent right-dominant pattern."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9048,7 +9048,7 @@
           "topic": "Pulmonary Pathology",
           "lectureLabel": "Pulmonary Pathology",
           "questionType": "MCQ",
-          "stem": "Atopic asthma differs from non-atopic asthma by:",
+          "stem": "Which immunologic pattern is characteristic of allergic asthma in an adult?",
           "choices": {
             "A": "No eosinophils in the airway",
             "B": "Onset mainly in old age",
@@ -9057,12 +9057,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Raised IgE and a Th2 response",
-          "rationale": "Non-atopic asthma is often triggered by viral infections. The response is to environmental allergens.",
+          "rationale": "Allergen sensitization, IgE responses and type 2 inflammation often characterize allergic asthma. Elevated total IgE and eosinophilia are not required; nonallergic asthma can also have type 2 inflammation. Respiratory viruses may exacerbate either type. Source: GINA 2026 strategy report.",
           "choiceRationales": {
-            "A": "**<u>No eosinophils in the airway</u>**: Eosinophils are prominent in atopic asthma.",
-            "B": "**<u>Onset mainly in old age</u>**: Atopic asthma usually starts in childhood.",
-            "C": "**<u>Raised IgE and a Th2 response</u>**: Atopic asthma is a Th2 and IgE response to environmental allergens.",
-            "D": "**<u>Viral infection as the trigger</u>**: Viral triggers are typical of non-atopic asthma."
+            "A": "Eosinophils are common in type 2 inflammation but not required.",
+            "B": "Age at onset alone does not establish allergic or nonallergic asthma.",
+            "C": "IgE-mediated sensitization and type 2 responses are characteristic, not individually diagnostic.",
+            "D": "Viral infection can exacerbate allergic or nonallergic asthma."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9108,21 +9108,21 @@
           "topic": "Pulmonary Pathology",
           "lectureLabel": "Pulmonary Pathology",
           "questionType": "MCQ",
-          "stem": "Bronchiectasis is permanent dilation of bronchi caused by:",
+          "stem": "Which process can perpetuate bronchial wall injury leading to or worsening bronchiectasis?",
           "choices": {
             "A": "Left heart failure",
-            "B": "Infection and obstruction",
+            "B": "Infection and impaired clearance",
             "C": "Pulmonary embolism",
             "D": "Isolated allergic inflammation"
           },
           "correctAnswer": "B",
-          "correctAnswerText": "Infection and obstruction",
-          "rationale": "Cystic fibrosis and Kartagener syndrome are causes. Chronic infection and obstruction destroy the bronchial wall.",
+          "correctAnswerText": "Infection and impaired clearance",
+          "rationale": "Bronchiectasis is permanent structural bronchial dilation; impaired mucociliary clearance, inflammation, airway infection and airway damage can form a reinforcing cycle. Focal obstruction is one potential cause, not a universal requirement; not every patient has active infection. Source: ERS 2025 adult bronchiectasis guideline, doi:10.1183/13993003.01126-2025.",
           "choiceRationales": {
-            "A": "**<u>Left heart failure</u>**, **<u>Pulmonary embolism</u>** and **<u>Isolated allergic inflammation</u>**: Heart failure, embolism and allergy alone do not destroy bronchial walls.",
-            "B": "**<u>Infection and obstruction</u>**: Chronic infection and obstruction destroy the bronchial wall.",
-            "C": "**<u>Left heart failure</u>**, **<u>Pulmonary embolism</u>** and **<u>Isolated allergic inflammation</u>**: Heart failure, embolism and allergy alone do not destroy bronchial walls.",
-            "D": "**<u>Left heart failure</u>**, **<u>Pulmonary embolism</u>** and **<u>Isolated allergic inflammation</u>**: Heart failure, embolism and allergy alone do not destroy bronchial walls."
+            "A": "Left heart failure causes hydrostatic pulmonary edema rather than the usual structural airway injury mechanism.",
+            "B": "Impaired clearance and recurrent infection can perpetuate inflammation and bronchial wall injury.",
+            "C": "Pulmonary embolism is vascular occlusion, not a typical chronic airway injury mechanism.",
+            "D": "Allergic bronchopulmonary aspergillosis is a specific cause, but isolated allergic inflammation is not the general reinforcing mechanism."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9923,7 +9923,7 @@
           "topic": "Head and Neck",
           "lectureLabel": "Head and Neck",
           "questionType": "MCQ",
-          "stem": "Pain from dental caries begins when decay reaches the:",
+          "stem": "Which tooth compartment contains vascularized tissue that becomes inflamed in pulpitis due to deep dental caries?",
           "choices": {
             "A": "Pulp",
             "B": "Crown surface",
@@ -9932,12 +9932,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Pulp",
-          "rationale": "Pulpitis can lead to a periapical abscess or cyst.",
+          "rationale": "The pulp contains blood vessels and sensory nerves. Deep caries can cause pulpitis and eventually periapical abscess. Sensitivity may occur before direct pulpal involvement because exposed dentin can transmit thermal or osmotic stimuli to pulpal nerves. Sources: PMID 1508916, 1805028; NIDCR tooth decay.",
           "choiceRationales": {
-            "A": "",
-            "B": "Painless.",
-            "C": "Usually painless.",
-            "D": "Painless."
+            "A": "Pulp contains the vascularized and innervated tissue that becomes inflamed.",
+            "B": "The outer crown surface is not the pulpal compartment.",
+            "C": "Dentin can transmit painful stimuli but is not the inflamed vascularized pulp.",
+            "D": "Enamel is not vascularized."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

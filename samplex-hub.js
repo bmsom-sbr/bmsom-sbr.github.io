@@ -215,7 +215,7 @@
     '#sxHub .sxGPick{min-width:44px;min-height:38px;border-radius:3px;font:900 15px Arial,Helvetica,sans-serif;background:var(--lbg);border:1px solid var(--lbd);color:var(--lfg)}#sxHub .sxGPick:hover:not(:disabled){border-color:var(--blue);background:var(--soft)}#sxHub .sxGPick:disabled{cursor:default}',
     '#sxHub .sxGPick.s-ok{background:var(--okl);border-color:var(--okb);color:var(--okt)}#sxHub .sxGPick.s-bad{background:var(--badl);border-color:var(--badb);color:var(--badt)}#sxHub .sxGPick.s-dim{opacity:.5}#sxHub .sxGPick.s-sel{background:var(--blue);border-color:var(--blue);color:#fff}#sxHub .sxGCheck{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;font-size:13px;font-weight:700;color:var(--mute)}#sxHub .sxGCheck .sxNb:disabled{opacity:.45}',
     '#sxHub .sxGVerdict{margin:8px 0 0 26px;font-weight:700;font-size:14px;color:var(--ink)}',
-    '#sxHub .sxGOne .sxGP{display:flex;gap:8px;align-items:baseline;margin:6px 0 0}#sxHub .sxGOne .sxGP>b{flex:none;color:var(--mute)}#sxHub .sxGOne .sxGP.s-key>b{color:var(--okln)}#sxHub .sxGOne .sxGP>div>*:first-child{margin-top:0}#sxHub .sxGOne .sxGLead>*:last-child{margin-bottom:0}#sxHub .sxGWhy{margin:6px 0 0 26px}#sxHub .sxGWhy summary{cursor:pointer;font-weight:700;font-size:13.5px;color:var(--blue)}#sxHub .sxGWhy .sxWhy{margin:6px 0 0}#sxHub .sxGRow.s-ok .sxWhy{border-left-color:var(--okln);background:var(--okrb);color:var(--okrt)}#sxHub .sxGWhy .sxWhy.s-keyWhy{border-left-color:var(--okln);background:var(--okrb);color:var(--okrt)}#sxHub .sxGWhy .sxWhy.s-pickWhy{border-left-color:var(--badln);background:var(--badrb);color:var(--badrt)}#sxHub .sxGWhy .sxWhy>strong{display:block;margin-bottom:3px}',
+    '#sxHub .sxGOne .sxGP{display:flex;gap:8px;align-items:baseline;margin:6px 0 0}#sxHub .sxGOne .sxGP>b{flex:none;color:var(--mute)}#sxHub .sxGOne .sxGP.s-key>b{color:var(--okln)}#sxHub .sxGOne .sxGP>div>*:first-child{margin-top:0}#sxHub .sxGOne .sxGLead>*:last-child{margin-bottom:0}#sxHub .sxGWhy{margin:6px 0 0 26px}#sxHub .sxGWhy summary,#sxHub .sxGWhy .sxGWhyH{cursor:default;font-weight:700;font-size:13.5px;color:var(--blue)}#sxHub .sxGWhy .sxWhy{margin:6px 0 0}#sxHub .sxGRow.s-ok .sxWhy{border-left-color:var(--okln);background:var(--okrb);color:var(--okrt)}#sxHub .sxGWhy .sxWhy.s-keyWhy{border-left-color:var(--okln);background:var(--okrb);color:var(--okrt)}#sxHub .sxGWhy .sxWhy.s-pickWhy{border-left-color:var(--badln);background:var(--badrb);color:var(--badrt)}#sxHub .sxGWhy .sxWhy>strong{display:block;margin-bottom:3px}',
     '@media(max-width:640px){#sxHub .sxGPicks,#sxHub .sxGVerdict,#sxHub .sxGWhy{margin-left:0}}',
     /* justified stems, per-choice rationales and the full rationale */
     '#sxHub .sxQ,#sxHub .sxWhy,#sxHub .sxXp,#sxHub .sxRat{text-align:justify;text-justify:inter-word;-webkit-hyphens:auto;hyphens:auto}',
@@ -4092,7 +4092,8 @@
           (plain(lead) ? '<div class="sxGLead">' + rationaleRich(lead) + '</div>' : '') +
           (plain(main) && plain(keyT) && plain(keyT).length > 12 && plain(main).toLowerCase().indexOf(plain(keyT).toLowerCase().slice(0, 40)) < 0 ? '<div class="sxGP s-key"><b>' + esc(v.key) + '.</b><div>' + rationaleRich(keyT) + '</div></div>' : '') +
           parts.join('') + '</div>' : '';
-        if (body) row += '<details class="sxGWhy"' + (x.ok ? '' : ' open') + '><summary>Explanation</summary>' + body + '</details>';
+        /* Dec 27: "make the explanation exposed instead of drop down": always open, no toggle */
+        if (body) row += '<div class="sxGWhy s-open"><div class="sxGWhyH">Explanation</div>' + body + '</div>';
       }
       return row + '</li>';
     }).join('') + '</ol>';

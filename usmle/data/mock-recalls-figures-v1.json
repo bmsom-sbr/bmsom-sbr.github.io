@@ -5,8 +5,8 @@
     "MOCK-RECON-A2014-Q035": [
       {
         "src": "/usmle/figures/mock-recalls/p003-1.jpg",
-        "phase": "rationale",
-        "caption": "Archive chest radiograph: pleural air illustrates the clinical context; the nerve supply is an anatomy concept.",
+        "phase": "question",
+        "caption": "Original source radiograph",
         "page": 3,
         "sourceItem": "2014 Q35"
       }

@@ -1994,6 +1994,7 @@
     }).map(prep);
   }
   // Keep the prior complete-bank local progress namespace; no login is required.
+  var NBPC={},NBPC_V='1';
   function nbCompleteMap(items,nb,visuals,corrections) {
     var seen=new Set();
     return items.map(function(x){
@@ -2014,6 +2015,10 @@
       }
       Object.keys(rawChoices).sort().forEach(function(k){if(!/^[A-K]$/.test(k)||typeof rawChoices[k]!=='string'||!rawChoices[k].trim())throw Error('Malformed choice');opts[k]=nbExamText(rawChoices[k],false)||rawChoices[k];if(x.perChoice&&typeof x.perChoice[k]==='string')why[k]=nbExamText(x.perChoice[k],true);});
       if(Object.keys(opts).length<2)throw Error('Malformed options');
+      /* written per-choice explanations fill choices that came with none; the key is checked so a mismatched entry is ignored */
+      var pcx=nb!==NB.Recall&&(NBPC[x.id]||NBPC[x.canonicalId]||NBPC[String(x.id).replace(/^NBMSOM-/i,'')]),pcUsed=false;
+      if(pcx&&pcx.k===x.key&&pcx.pc&&typeof pcx.pc==='object'){Object.keys(opts).forEach(function(k){if(!why[k]&&typeof pcx.pc[k]==='string'&&pcx.pc[k].trim()){why[k]=pcx.pc[k];pcUsed=true;}});}
+      if(pcUsed&&(!x.rationale||!String(x.rationale).trim())&&why[x.key])x=Object.assign({},x,{rationale:why[x.key]});
       seen.add(x.id);
       return prep({id:x.id,stem:nbExamText(stem,false)||stem,choices:opts,correctAnswer:x.key,rationale:nbExamText((x.rationale||'No source rationale was supplied.')+(x.reconstructionNote?'\n\nSource note: '+x.reconstructionNote:''),true),choiceRationales:why,
         discipline:x.topic||'Unclassified',lessonLabel:(nb===NB.Recall&&x.discipline&&x.topic?x.discipline:x.topic)||'Unclassified',conceptLabel:nb===NB.Recall&&x.discipline&&x.topic?x.topic:'',topic:x.topic||'',assessmentLabel:x.edition||'Unclassified assessment',
@@ -2069,7 +2074,9 @@
         if(!current())return;base=nbMap(docs[0],nb);visuals=docs[1];fetchPage(0,0);
       }).catch(fail);
     }else{
-      fetch('/usmle/data/nbmsom-figures-v1.json',{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){if(!r.ok)throw Error('Exhibits unavailable');return r.json();}).then(function(doc){if(!doc||doc.version!==1||doc.bank!=='nbmsom-public-complete'||!doc.items||typeof doc.items!=='object')throw Error('Malformed exhibits');return doc;}).catch(function(){figureWarning=true;return {items:{}};}).then(function(data){if(!current())return;visuals=data.items;corrections=data.displayCorrections&&typeof data.displayCorrections==='object'?data.displayCorrections:{};fetchPage(0,0);});
+      fetch('/usmle/data/nbmsom-figures-v1.json',{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){if(!r.ok)throw Error('Exhibits unavailable');return r.json();}).then(function(doc){if(!doc||doc.version!==1||doc.bank!=='nbmsom-public-complete'||!doc.items||typeof doc.items!=='object')throw Error('Malformed exhibits');return doc;}).catch(function(){figureWarning=true;return {items:{}};}).then(function(data){if(!current())return;visuals=data.items;corrections=data.displayCorrections&&typeof data.displayCorrections==='object'?data.displayCorrections:{};
+        /* Dec 27: an explanation under every choice (key unchanged), loaded beside the feed */
+        fetch('/usmle/data/nbmsom-perchoice-v1.json?v='+NBPC_V,{credentials:'omit',cache:'no-cache'}).then(function(r){return r.ok?r.json():{};}).catch(function(){return {};}).then(function(pc){if(!current())return;NBPC=pc&&pc.items&&typeof pc.items==='object'?pc.items:{};fetchPage(0,0);});});
     }
   }
   function selectUsBank(bank) {

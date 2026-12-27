@@ -7535,6 +7535,486 @@
         "sourceForm": "15",
         "sourceItem": "NBME-15-S201"
       }
+    ],
+    "USMLE-SAMPLE2021-B1-Q10": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2021-q010-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 12,
+        "sourceForm": "2021",
+        "sourceItem": "USMLE-SAMPLE2021-B1-Q10"
+      }
+    ],
+    "USMLE-SAMPLE2021-B1-Q18": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2021-q018-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 14,
+        "sourceForm": "2021",
+        "sourceItem": "USMLE-SAMPLE2021-B1-Q18"
+      }
+    ],
+    "USMLE-SAMPLE2021-B1-Q19": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2021-q019-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 15,
+        "sourceForm": "2021",
+        "sourceItem": "USMLE-SAMPLE2021-B1-Q19"
+      }
+    ],
+    "USMLE-SAMPLE2021-B1-Q29": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2021-q029-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 18,
+        "sourceForm": "2021",
+        "sourceItem": "USMLE-SAMPLE2021-B1-Q29"
+      }
+    ],
+    "USMLE-SAMPLE2021-B1-Q31": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2021-q031-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 19,
+        "sourceForm": "2021",
+        "sourceItem": "USMLE-SAMPLE2021-B1-Q31"
+      }
+    ],
+    "USMLE-SAMPLE2021-B2-Q48": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2021-q048-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 25,
+        "sourceForm": "2021",
+        "sourceItem": "USMLE-SAMPLE2021-B2-Q48"
+      }
+    ],
+    "USMLE-SAMPLE2021-B2-Q58": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2021-q058-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 28,
+        "sourceForm": "2021",
+        "sourceItem": "USMLE-SAMPLE2021-B2-Q58"
+      }
+    ],
+    "USMLE-SAMPLE2021-B2-Q64": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2021-q064-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 31,
+        "sourceForm": "2021",
+        "sourceItem": "USMLE-SAMPLE2021-B2-Q64"
+      }
+    ],
+    "USMLE-SAMPLE2021-B2-Q70": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2021-q070-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 33,
+        "sourceForm": "2021",
+        "sourceItem": "USMLE-SAMPLE2021-B2-Q70"
+      }
+    ],
+    "USMLE-SAMPLE2021-B2-Q78": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2021-q078-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 36,
+        "sourceForm": "2021",
+        "sourceItem": "USMLE-SAMPLE2021-B2-Q78"
+      }
+    ],
+    "USMLE-SAMPLE2021-B3-Q97": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2021-q097-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 42,
+        "sourceForm": "2021",
+        "sourceItem": "USMLE-SAMPLE2021-B3-Q97"
+      }
+    ],
+    "USMLE-SAMPLE2021-B3-Q113": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2021-q113-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 46,
+        "sourceForm": "2021",
+        "sourceItem": "USMLE-SAMPLE2021-B3-Q113"
+      }
+    ],
+    "USMLE-SAMPLE2022-B1-Q04": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q004-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 10,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B1-Q04"
+      }
+    ],
+    "USMLE-SAMPLE2022-B1-Q07": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q007-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 11,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B1-Q07"
+      }
+    ],
+    "USMLE-SAMPLE2022-B1-Q11": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q011-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 13,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B1-Q11"
+      }
+    ],
+    "USMLE-SAMPLE2022-B1-Q18": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q018-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 15,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B1-Q18"
+      }
+    ],
+    "USMLE-SAMPLE2022-B1-Q21": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q021-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 16,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B1-Q21"
+      }
+    ],
+    "USMLE-SAMPLE2022-B1-Q30": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q030-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 19,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B1-Q30"
+      }
+    ],
+    "USMLE-SAMPLE2022-B1-Q32": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q032-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 20,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B1-Q32"
+      }
+    ],
+    "USMLE-SAMPLE2022-B1-Q34": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q034-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 21,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B1-Q34"
+      }
+    ],
+    "USMLE-SAMPLE2022-B1-Q36": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q036-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 22,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B1-Q36"
+      }
+    ],
+    "USMLE-SAMPLE2022-B1-Q40": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q040-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 23,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B1-Q40"
+      }
+    ],
+    "USMLE-SAMPLE2022-B2-Q42": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q042-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 24,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B2-Q42"
+      }
+    ],
+    "USMLE-SAMPLE2022-B2-Q44": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q044-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 25,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B2-Q44"
+      }
+    ],
+    "USMLE-SAMPLE2022-B2-Q47": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q047-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 26,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B2-Q47"
+      }
+    ],
+    "USMLE-SAMPLE2022-B2-Q53": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q053-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 28,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B2-Q53"
+      }
+    ],
+    "USMLE-SAMPLE2022-B2-Q56": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q056-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 29,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B2-Q56"
+      }
+    ],
+    "USMLE-SAMPLE2022-B2-Q62": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q062-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 31,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B2-Q62"
+      }
+    ],
+    "USMLE-SAMPLE2022-B2-Q68": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q068-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 33,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B2-Q68"
+      }
+    ],
+    "USMLE-SAMPLE2022-B2-Q77": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q077-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 36,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B2-Q77"
+      }
+    ],
+    "USMLE-SAMPLE2022-B2-Q80": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q080-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 37,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B2-Q80"
+      }
+    ],
+    "USMLE-SAMPLE2022-B3-Q85": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q085-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 39,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B3-Q85"
+      }
+    ],
+    "USMLE-SAMPLE2022-B3-Q88": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q088-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 40,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B3-Q88"
+      }
+    ],
+    "USMLE-SAMPLE2022-B3-Q89": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q089-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 40,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B3-Q89"
+      }
+    ],
+    "USMLE-SAMPLE2022-B3-Q100": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q100-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 44,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B3-Q100"
+      }
+    ],
+    "USMLE-SAMPLE2022-B3-Q105": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q105-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 46,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B3-Q105"
+      }
+    ],
+    "USMLE-SAMPLE2022-B3-Q113": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q113-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 49,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B3-Q113"
+      }
+    ],
+    "USMLE-SAMPLE2022-B3-Q114": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2022-q114-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 50,
+        "sourceForm": "2022",
+        "sourceItem": "USMLE-SAMPLE2022-B3-Q114"
+      }
+    ],
+    "USMLE-SAMPLE2024-B1-Q19": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2024-q019-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 15,
+        "sourceForm": "2024",
+        "sourceItem": "USMLE-SAMPLE2024-B1-Q19"
+      }
+    ],
+    "USMLE-SAMPLE2024-B1-Q40": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2024-q040-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 21,
+        "sourceForm": "2024",
+        "sourceItem": "USMLE-SAMPLE2024-B1-Q40"
+      }
+    ],
+    "USMLE-SAMPLE2024-B2-Q44": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2024-q044-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 23,
+        "sourceForm": "2024",
+        "sourceItem": "USMLE-SAMPLE2024-B2-Q44"
+      }
+    ],
+    "USMLE-SAMPLE2024-B2-Q51": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2024-q051-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 26,
+        "sourceForm": "2024",
+        "sourceItem": "USMLE-SAMPLE2024-B2-Q51"
+      }
+    ],
+    "USMLE-SAMPLE2024-B2-Q53": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2024-q053-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 27,
+        "sourceForm": "2024",
+        "sourceItem": "USMLE-SAMPLE2024-B2-Q53"
+      }
+    ],
+    "USMLE-SAMPLE2024-B2-Q59": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2024-q059-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 29,
+        "sourceForm": "2024",
+        "sourceItem": "USMLE-SAMPLE2024-B2-Q59"
+      }
+    ],
+    "USMLE-SAMPLE2024-B2-Q68": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2024-q068-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 33,
+        "sourceForm": "2024",
+        "sourceItem": "USMLE-SAMPLE2024-B2-Q68"
+      }
+    ],
+    "USMLE-SAMPLE2024-B2-Q79": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2024-q079-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 37,
+        "sourceForm": "2024",
+        "sourceItem": "USMLE-SAMPLE2024-B2-Q79"
+      }
+    ],
+    "USMLE-SAMPLE2024-B3-Q115": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2024-q115-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 51,
+        "sourceForm": "2024",
+        "sourceItem": "USMLE-SAMPLE2024-B3-Q115"
+      }
+    ],
+    "USMLE-SAMPLE2024-B3-Q116": [
+      {
+        "src": "/usmle/figures/nbmsom/sample2024-q116-1.jpg",
+        "phase": "question",
+        "caption": "Original sample question exhibit",
+        "page": 51,
+        "sourceForm": "2024",
+        "sourceItem": "USMLE-SAMPLE2024-B3-Q116"
+      }
     ]
   }
 }

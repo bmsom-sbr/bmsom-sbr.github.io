@@ -9379,6 +9379,56 @@
         "sourceForm": "25",
         "sourceItem": "NBME-25-P199"
       }
+    ],
+    "NBME-20-P057": [
+      {
+        "src": "/usmle/figures/nbmsom/f20-p057-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 57,
+        "sourceForm": "20",
+        "sourceItem": "NBME-20-P057"
+      }
+    ],
+    "NBME26-B03-I45": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p148-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 148,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B03-I45"
+      }
+    ],
+    "NBME03-B02-I30": [
+      {
+        "src": "/usmle/figures/nbmsom/f03-s083-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 83,
+        "sourceForm": "3",
+        "sourceItem": "NBME03-B02-I30"
+      }
+    ],
+    "NBME04-B04-I18": [
+      {
+        "src": "/usmle/figures/nbmsom/f04-s171-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 171,
+        "sourceForm": "4",
+        "sourceItem": "NBME04-B04-I18"
+      }
+    ],
+    "NBME04-B04-I22": [
+      {
+        "src": "/usmle/figures/nbmsom/f04-s175-1.jpg",
+        "phase": "question",
+        "caption": "Source exhibit",
+        "page": 175,
+        "sourceForm": "4",
+        "sourceItem": "NBME04-B04-I22"
+      }
     ]
   },
   "displayCorrections": {
@@ -9843,6 +9893,50 @@
     },
     "NBME-25-P199": {
       "stem": "A 75-year-old woman with chronic obstructive pulmonary disease comes to the physician because of a 3-month history of shortness of breath while performing household chores and swelling of her feet at night. She smoked 2½ packs of cigarettes daily for 50 years until she decreased to one-half pack daily 2 years ago. She takes no medications and does not use supplemental oxygen. Her respirations are 18/min and labored. Physical examination shows cyanosis of the lips and fingertips. Crackles, rhonchi, and wheezing are heard over all lung fields bilaterally. There is a markedly prolonged expiration phase. Arterial blood gas analysis on room air is most likely to show which of the following sets of findings in this patient? Order: pH, PO₂ (mm Hg), PCO₂ (mm Hg), HCO₃⁻ (mEq/L)."
+    },
+    "NBME-20-P057": {
+      "stem": "A female newborn delivered at 36 weeks’ gestation is in respiratory distress. Apgar scores are 3 and 5 at 1 and 5 minutes, respectively. Physical examination shows cyanosis. Endotracheal and nasogastric tubes are placed. The x-ray shown depicts the nasogastric tube in the left hemithorax, displacement of the mediastinum to the right, and absence of bowel gas in the abdomen. This condition most likely results from which of the following embryologic events?",
+      "choices": {
+        "A": "Failure of epimere to migrate",
+        "B": "Failure of hypomere to migrate",
+        "C": "Hypoplasia of the lungs",
+        "D": "Incomplete formation of pleuroperitoneal membrane",
+        "E": "Malrotation of bowel"
+      },
+      "replaceChoices": true
+    },
+    "NBME26-B03-I45": {
+      "stem": "A 60-year-old woman is receiving cisplatin therapy for advanced transitional cell bladder cancer. She develops paresthesias, and the medication is stopped. The medication likely damaged the largest cells in the region labeled \"B\" in the drawing of the spinal cord shown. The damage to these cells would most likely lead to which of the following motor signs?",
+      "choices": {
+        "A": "Babinski sign",
+        "B": "Clonus",
+        "C": "Fibrillations",
+        "D": "Hyporeflexia",
+        "E": "Muscle atrophy"
+      },
+      "replaceChoices": true
+    },
+    "NBME04-B04-I18": {
+      "stem": "A 3-year-old boy with nephroblastoma (Wilms tumor) is brought to the physician for a follow-up examination. Physical examination shows no abnormalities. A CT scan of the chest is shown. Which of the following normal structures is indicated by the arrow?",
+      "choices": {
+        "A": "Brachiocephalic artery",
+        "B": "Left brachiocephalic vein",
+        "C": "Superior vena cava",
+        "D": "Thymus",
+        "E": "Thyroid gland"
+      },
+      "replaceChoices": true
+    },
+    "NBME04-B04-I22": {
+      "stem": "A 10-year-old boy is evaluated for progressive headaches over the past 3 months. An MRI of the head shows a lesion in the structure indicated by the arrow in the section of a normal brain. Which of the following is the most likely associated symptom?",
+      "choices": {
+        "A": "Contralateral dysmetria",
+        "B": "Contralateral gaze-evoked nystagmus",
+        "C": "Ipsilateral hypertonia",
+        "D": "Ipsilateral intention tremor",
+        "E": "Truncal ataxia"
+      },
+      "replaceChoices": true
     }
   }
 }

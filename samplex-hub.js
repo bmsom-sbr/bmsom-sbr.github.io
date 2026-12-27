@@ -4537,6 +4537,19 @@ function comparisonBoxes(parts, neutralFace) {
     });
     return {texts:texts, labels:labels, cuts:cuts, main:sxWithoutRepeatedMainChoiceBodies(r.rationale,comparable,letters,r.choiceRationales)};
   }
+  function sxOrdinaryDisplayedMain(plan,q,r) {
+    if (!plan || q.open || q.vrLike || q.ty !== 'Multiple Choice' || !Array.isArray(q.letters) ||
+        (r.rationaleImages || []).some(Boolean) || q.letters.some(function(l){return (plan.cuts[l]||[]).length>0;}) ||
+        typeof plan.main !== 'string' || /[=÷×≈≤≥±]|\\(?:[\[\]()]|begin\b|frac\b)/.test(plan.main)) return plan && plan.main;
+    var displayed = Object.create(null);
+    q.letters.forEach(function(l){
+      if (!plan.labels[l] && typeof plan.texts[l] === 'string') {
+        var shown = sxNoChoiceLead(plan.texts[l],r.choices[l]);
+        if (shown !== plan.texts[l]) displayed[l] = shown;
+      }
+    });
+    return sxWithoutRepeatedMainChoiceBodies(plan.main,displayed,q.letters,null);
+  }
   /* Choice order. Plain multiple-choice questions show their choices in a new
      order each round, unless a choice points at other choices or at order
      ("both A and B", "all of the above") or a note names choices by letter
@@ -4678,6 +4691,7 @@ function comparisonBoxes(parts, neutralFace) {
       }
     }
     var ratioPlan = x && !q.open && !worked && !tf ? sxChoiceRatioPlan(r,qcs ? sxDisplayedChoiceLetters(q,x) : q.letters,qcs ? null : q.cut,q.key) : null;
+    if (ratioPlan && !qcs && !tfl) ratioPlan.main=sxOrdinaryDisplayedMain(ratioPlan,q,r);
     var ord = !q.open && !qcs && !tf && !tfl && !simpleTF && !idOpen && !worked ? sxChoiceOrder(q, r) : null, show = null;
     if (ord) { show = {}; var back = {}; ord.forEach(function(l, i) { var d = String.fromCharCode(65 + i); show[l] = d; back[d] = l; }); sxShown = { id: q.id, toOrig: back }; }
     else sxShown = { id: q.id, toOrig: null };

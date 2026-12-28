@@ -163,12 +163,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "The non-ionized form",
-          "rationale": "Passive diffusion across lipid membranes depends on lipid solubility. The uncharged (non-ionized) form is lipid-soluble and crosses, while the charged form is trapped in aqueous compartments.",
+          "rationale": "For a weak acid or base, the uncharged fraction generally partitions more readily into the hydrophobic lipid bilayer and is therefore the more permeable form by passive diffusion. Ionized forms are usually less permeable, not absolutely impermeable; actual transport can also involve channels, carriers and aqueous pathways. The pH gradient changes the relative fractions and may cause ion trapping. (PMID 3723320; PMC6303230.)",
           "choiceRationales": {
-            "A": "**<u>Both forms equally well</u>**: Only the uncharged form diffuses readily; the charged form is trapped.",
-            "B": "**<u>The protein-bound form</u>**: Protein-bound drug is too large to leave the plasma by diffusion.",
-            "C": "**<u>The non-ionized form</u>**: The uncharged form is lipid-soluble and diffuses through membranes.",
-            "D": "**<u>The ionized form</u>**: The charged form is polar and cannot easily cross lipid membranes."
+            "A": "The charged and neutral forms generally have different lipid permeability.",
+            "B": "Protein-bound drug must generally dissociate before simple diffusion through the lipid bilayer.",
+            "C": "The neutral fraction usually crosses the lipid phase more readily.",
+            "D": "Charge usually lowers lipid permeability, though it does not exclude every transport pathway."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1033,12 +1033,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "After several days to weeks",
-          "rationale": "Induction needs new enzyme protein to be made, so it builds over several days and also takes days to fade after the inducer is stopped. Inhibition, by contrast, starts as soon as the inhibitor is present.",
+          "rationale": "Repeated rifampin exposure induces expression of intestinal and hepatic CYP3A4. Enzyme synthesis and turnover make the full effect develop over several days to approximately two weeks, depending on tissue and substrate; it can also persist for days after rifampin is stopped. A single dose can produce other interactions but does not reproduce the fully induced state. (PMIDs 12966371, 31218462, 23974699.)",
           "choiceRationales": {
-            "A": "**<u>Induction</u>** is gradual.",
-            "B": "Induction needs **<u>new enzyme synthesis</u>**, so it takes days.",
-            "C": "One dose is not enough to induce enzymes fully.",
-            "D": "Inhibition, not **<u>induction</u>**, works within hours."
+            "A": "Enzyme induction is a developing change in expression; it is not instantly maximal.",
+            "B": "Several days to weeks allow the enzyme pool to increase toward maximal induction.",
+            "C": "An initial dose cannot be assumed to reproduce the effect of repeated rifampin exposure.",
+            "D": "The first hour is too early to assume maximal new enzyme synthesis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1209,12 +1209,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "CYP-mediated oxidation",
-          "rationale": "Phase I reactions (oxidation, reduction, hydrolysis) add or unmask a polar group. Phase II reactions conjugate the drug with an endogenous molecule such as glucuronic acid, sulfate or acetate.",
+          "rationale": "Oxidation, reduction and hydrolysis are phase I functionalization reactions; CYP-mediated oxidation is the best listed example. Phase II reactions transfer endogenous groups to a drug or metabolite. The phases need not occur in a fixed order, and phase I can generate pharmacologically active metabolites; it is not invariably detoxification. (NCI Drug Metabolism C0683140; DailyMed diazepam label, active oxidative metabolites.)",
           "choiceRationales": {
-            "A": "**<u>Acetylation</u>** is phase II.",
-            "B": "**<u>Glucuronidation</u>** is phase II.",
-            "C": "**<u>Sulfation</u>** is phase II.",
-            "D": "**<u>Oxidation</u>** by CYP enzymes is phase I."
+            "A": "N-acetylation adds an acetyl group and is a phase II conjugation reaction.",
+            "B": "Glucuronidation transfers a glucuronic acid moiety and is phase II.",
+            "C": "Sulfation transfers a sulfate group and is phase II.",
+            "D": "CYP-mediated oxidation modifies the substrate directly and is phase I."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

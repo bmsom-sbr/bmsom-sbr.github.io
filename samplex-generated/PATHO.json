@@ -1459,12 +1459,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Hepcidin trapping iron",
-          "rationale": "IL-6 stimulates hepcidin production in the liver.",
+          "rationale": "Inflammatory cytokines, especially IL-6, increase hepatic hepcidin. Hepcidin promotes internalization and degradation of ferroportin, decreasing iron export from macrophages and intestinal enterocytes and restricting iron availability for erythropoiesis. Reduced erythropoietin responses and shortened red-cell survival can also contribute. (PMIDs 15124018, 15514116.)",
           "choiceRationales": {
-            "A": "**<u>Vitamin B12 deficiency</u>**, **<u>Hemolysis of red cells</u>** and **<u>Bone marrow fibrosis and failure</u>**: B12 deficiency, hemolysis and marrow fibrosis are not the mechanism of this anemia.",
-            "B": "**<u>Vitamin B12 deficiency</u>**, **<u>Hemolysis of red cells</u>** and **<u>Bone marrow fibrosis and failure</u>**: B12 deficiency, hemolysis and marrow fibrosis are not the mechanism of this anemia.",
-            "C": "**<u>Hepcidin trapping iron</u>**: IL-6 raises hepcidin, which traps iron in macrophages and stores.",
-            "D": "**<u>Vitamin B12 deficiency</u>**, **<u>Hemolysis of red cells</u>** and **<u>Bone marrow fibrosis and failure</u>**: B12 deficiency, hemolysis and marrow fibrosis are not the mechanism of this anemia."
+            "A": "Vitamin B12 deficiency impairs DNA synthesis and usually produces megaloblastic changes, not the characteristic iron sequestration.",
+            "B": "Hemolysis can cause anemia, but inflammation-related iron restriction is the central mechanism asked for.",
+            "C": "Increased hepcidin reduces ferroportin-mediated iron export and limits iron available for red-cell production.",
+            "D": "Marrow fibrosis may cause anemia independently; it is not the classic hepcidin-mediated mechanism."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2096,12 +2096,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "vWF binding GpIb",
-          "rationale": "Bernard-Soulier syndrome lacks GpIb.",
+          "rationale": "Von Willebrand factor (vWF) binds exposed subendothelial matrix and platelet GPIb-IX-V, promoting initial platelet tethering, especially under high shear. GPVI and integrin α2β1 provide direct platelet-collagen interactions and signaling. GPIIb-IIIa is particularly important for subsequent aggregation. (PMIDs 17408410, 15231520, 19853893.)",
           "choiceRationales": {
-            "A": "That is aggregation.",
-            "B": "",
-            "C": "Carried by vWF but not the bridge.",
-            "D": "Promotes aggregation."
+            "A": "Fibrinogen bridges activated αIIbβ3 (GPIIb-IIIa) receptors mainly during platelet aggregation.",
+            "B": "Collagen-bound vWF binds platelet GPIb-IX-V, supporting initial tethering under shear.",
+            "C": "Factor VIII is transported by vWF but participates in coagulation rather than initial platelet tethering.",
+            "D": "Thromboxane A2 amplifies platelet activation and aggregation rather than forming the initial adhesive vWF bridge."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2125,12 +2125,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "GpIIb-IIIa",
-          "rationale": "Platelets cannot aggregate via fibrinogen bridges.",
+          "rationale": "Glanzmann thrombasthenia is due to a quantitative deficiency or qualitative dysfunction of platelet integrin αIIbβ3 (GPIIb-IIIa). Impaired activation-dependent fibrinogen binding prevents effective platelet aggregation; some affected patients have near-normal receptor quantity but abnormal function. (PMIDs 3818957, 2512684.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Bernard-Soulier.",
-            "C": "Hemophilia B.",
-            "D": "von Willebrand disease."
+            "A": "Deficient or dysfunctional αIIbβ3 prevents effective fibrinogen-mediated platelet aggregation.",
+            "B": "Deficiency of the GPIb-IX-V complex is characteristic of Bernard-Soulier syndrome, an adhesion disorder.",
+            "C": "Factor IX deficiency causes hemophilia B, a coagulation factor disorder.",
+            "D": "Quantitative or functional von Willebrand factor defects produce von Willebrand disease, not Glanzmann thrombasthenia."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2245,12 +2245,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Resists activated protein C",
-          "rationale": "It is the most common inherited hypercoagulable state in people of European ancestry.",
+          "rationale": "Factor V Leiden replaces arginine with glutamine at a cleavage site for activated protein C (classically Arg506Gln). Activated mutant factor V is inactivated less efficiently, sustaining prothrombinase activity and increasing thrombin generation and venous thrombosis risk. It is not factor V absence. (PMIDs 8164741, 7911873.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Not the mechanism.",
-            "C": "Not the mechanism.",
-            "D": "It is produced."
+            "A": "The mutation impairs activated protein C-mediated inactivation of factor Va.",
+            "B": "Antithrombin is a separate anticoagulant pathway; direct antithrombin inhibition is not the Leiden mechanism.",
+            "C": "The mutation primarily alters factor Va inactivation, not platelet binding.",
+            "D": "The mutant protein is produced; true factor V deficiency instead tends to cause bleeding."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

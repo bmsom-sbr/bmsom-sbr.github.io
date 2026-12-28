@@ -1772,7 +1772,7 @@
     var examUnanswered=nbActive()&&!x;
     if(examUnanswered)h=0;
     var out = q.open ? '' : eliminated(q), ratioPlan=x&&!q.open?usChoiceRatioPlan(q):null;
-    var html = (S.tab === 'sbr' ? ucBar(q) : '') + '<div class="usTags">' + (examUnanswered ? (r.ungraded?'<span class="usTag">Ungraded practice item</span>':'') : '<span class="usTag s-yr">' + esc(q.yr) + '</span>' + (TYN > 1 ? '<span class="usTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="usTag">' + esc(q.tp) + '</span>' +
+    var html = (S.tab === 'sbr' ? ucBar(q) : '') + '<div class="usTags">' + (examUnanswered ? (r.ungraded?'<span class="usTag">Ungraded practice item</span>':'') : '<span class="usTag s-yr">' + esc(q.yr) + '</span>' + (TYN > 1 ? '<span class="usTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="usTag">' + esc(/^unclassified$/i.test(String(q.tp||'')) && q.cl && q.cl.label ? q.cl.label : q.tp) + '</span>' +
       (r.subtopic && r.subtopic !== q.tp ? '<span class="usTag">' + esc(r.subtopic) + '</span>' : '') +
       (q.ex && q.as !== q.tp ? '<span class="usTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
       (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="usTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +

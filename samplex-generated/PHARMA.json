@@ -21421,18 +21421,18 @@
           "stem": "A man took methylprednisolone 32 mg daily for 6 weeks on his own and now wants to stop. What is the best advice?",
           "choices": {
             "A": "Switch to fludrocortisone",
-            "B": "Taper the dose gradually",
+            "B": "Seek clinician-supervised dose taper",
             "C": "Stop immediately",
             "D": "Double the dose for a week, then stop"
           },
           "correctAnswer": "B",
-          "correctAnswerText": "Taper the dose gradually",
-          "rationale": "More than about 3 weeks of supraphysiologic doses suppresses the HPA axis; abrupt withdrawal risks adrenal insufficiency.",
+          "correctAnswerText": "Seek clinician-supervised dose taper",
+          "rationale": "Six weeks of supraphysiologic glucocorticoid exposure risks HPA-axis suppression. Tapering should be clinician-managed when the underlying disease no longer requires therapy, with assessment for adrenal insufficiency and stress-dose needs. Abrupt cessation can precipitate adrenal crisis; individual suppression varies.",
           "choiceRationales": {
-            "A": "**<u>Switch to fludrocortisone</u>**: Fludrocortisone replaces only mineralocorticoid, not cortisol.",
-            "B": "**<u>Taper the dose gradually</u>**: More than about 3 weeks of high doses suppresses the HPA axis, so a gradual taper is needed.",
-            "C": "**<u>Stop immediately</u>**: Abrupt withdrawal after 6 weeks risks adrenal insufficiency.",
-            "D": "**<u>Double the dose for a week, then stop</u>**: Doubling the dose deepens suppression, and stopping abruptly still risks crisis."
+            "A": "Fludrocortisone is predominantly mineralocorticoid and does not replace needed glucocorticoid activity.",
+            "B": "Clinician-supervised taper and assessment are appropriate after prolonged exposure.",
+            "C": "Abrupt cessation risks adrenal insufficiency.",
+            "D": "Doubling first is not a safe substitute for clinician-supervised tapering."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -25386,21 +25386,21 @@
           "topic": "Diuretics",
           "lectureLabel": "Diuretics",
           "questionType": "MCQ",
-          "stem": "**<u>Loop diuretics</u>** in chronic **<u>heart failure</u>** mainly:",
+          "stem": "In an adult with chronic heart failure and fluid retention, what is the principal established benefit of loop diuretics?",
           "choices": {
             "A": "Lower mortality like ACE inhibitors",
             "B": "Raise myocardial contractility",
             "C": "Prevent cardiac remodeling",
-            "D": "Relieve congestion, not mortality"
+            "D": "Relieve signs and symptoms of congestion"
           },
           "correctAnswer": "D",
-          "correctAnswerText": "Relieve congestion, not mortality",
-          "rationale": "They control fluid overload. Survival benefit comes from RAAS blockers, beta blockers and SGLT2 inhibitors.",
+          "correctAnswerText": "Relieve signs and symptoms of congestion",
+          "rationale": "Loop diuretics promote natriuresis to relieve fluid retention, improve symptoms and prevent worsening HF. Independent survival benefit remains uncertain; use with phenotype-appropriate disease-modifying therapy, not as a substitute.",
           "choiceRationales": {
-            "A": "**<u>ACE inhibitors</u>**, beta blockers and MRAs lower mortality; loop diuretics have not been shown to.",
-            "B": "**<u>Loop diuretics</u>** do not raise contractility; inotropes such as digoxin or dobutamine do.",
-            "C": "Remodeling is slowed by **<u>ACE inhibitors</u>**, ARBs, beta blockers and MRAs, not by loop diuretics.",
-            "D": "**<u>Loop diuretics</u>** improve symptoms of fluid overload, but no trial shows they reduce death in heart failure."
+            "A": "Evidence-based HFrEF therapies improve survival; independent loop-diuretic mortality benefit is uncertain.",
+            "B": "They do not directly increase contractility.",
+            "C": "Not established disease-modifying anti-remodeling agents.",
+            "D": "Natriuresis reduces congestion and improves symptoms."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -25676,7 +25676,7 @@
           "topic": "Diuretics",
           "lectureLabel": "Diuretics",
           "questionType": "MCQ",
-          "stem": "A patient with severe **<u>sulfonamide allergy</u>** needs a loop diuretic. Which one?",
+          "stem": "A clinician specifically needs a loop diuretic without a sulfonamide group after reviewing a patient’s severe drug hypersensitivity history. Which listed drug fits?",
           "choices": {
             "A": "Ethacrynic acid",
             "B": "Furosemide",
@@ -25685,12 +25685,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Ethacrynic acid",
-          "rationale": "Ethacrynic acid is the only non-sulfonamide loop diuretic; it is more ototoxic.",
+          "rationale": "Ethacrynic acid lacks a sulfonamide group. Sulfonamide antibiotic allergy alone does not imply predictable cross-reactivity with nonantibiotic sulfonamides. Ethacrynic acid can cause serious ototoxicity, especially with renal impairment or other ototoxic drugs; assess the individual reaction history.",
           "choiceRationales": {
-            "A": "**<u>Ethacrynic acid</u>**: Ethacrynic acid is the only loop diuretic that is not a sulfonamide, though it is more ototoxic.",
-            "B": "**<u>Furosemide</u>**, **<u>Hydrochlorothiazide</u>** and **<u>Bumetanide</u>**: These are sulfonamide derivatives that may cross-react.",
-            "C": "**<u>Furosemide</u>**, **<u>Hydrochlorothiazide</u>** and **<u>Bumetanide</u>**: These are sulfonamide derivatives that may cross-react.",
-            "D": "**<u>Furosemide</u>**, **<u>Hydrochlorothiazide</u>** and **<u>Bumetanide</u>**: These are sulfonamide derivatives that may cross-react."
+            "A": "Ethacrynic acid lacks a sulfonamide group; ototoxicity is an important risk.",
+            "B": "Sulfonamide-containing loop diuretic; antibiotic sulfonamide allergy alone does not imply cross-reactivity.",
+            "C": "Thiazide rather than loop diuretic; contains a sulfonamide group.",
+            "D": "Sulfonamide-containing loop diuretic; antibiotic sulfonamide allergy alone does not imply cross-reactivity."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -46192,11 +46192,11 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Black stools",
-          "rationale": "Bismuth forms bismuth sulfide in the gut, harmlessly blackening the stool and tongue; it is part of quadruple H. pylori therapy.",
+          "rationale": "Bismuth can temporarily darken stool and tongue through bismuth sulfide formation. Black stool before use or tarry stool accompanied by bleeding symptoms should not automatically be attributed to bismuth; clinical assessment may be needed. Salicylate-related contraindications and interactions matter.",
           "choiceRationales": {
             "A": "**<u>Hypokalemia</u>**: Hypokalemia is not a typical bismuth effect.",
-            "B": "**<u>Black stools</u>**: Bismuth sulfide harmlessly blackens the stool and tongue.",
-            "C": "**<u>Severe diarrhea</u>**: Bismuth subsalicylate treats, rather than causes, diarrhea.",
+            "B": "Bismuth sulfide causes temporary darkening; suspected gastrointestinal bleeding still requires assessment.",
+            "C": "Severe diarrhea is not the expected discoloration effect; persistent symptoms require review.",
             "D": "**<u>Gynecomastia</u>**: Gynecomastia is linked to cimetidine."
           },
           "questionBankCategory": "GENERATED",

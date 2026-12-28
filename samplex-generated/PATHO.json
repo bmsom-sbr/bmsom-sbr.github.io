@@ -7839,7 +7839,7 @@
           "topic": "Cardiovascular Pathology",
           "lectureLabel": "Cardiovascular Pathology",
           "questionType": "MCQ",
-          "stem": "Unstable angina is usually caused by:",
+          "stem": "Which coronary pathology classically causes atherothrombotic unstable angina, provided acute myocardial infarction has been excluded?",
           "choices": {
             "A": "Valve disease limiting outflow",
             "B": "Coronary spasm without any plaque",
@@ -7848,12 +7848,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Nonocclusive thrombus on plaque",
-          "rationale": "It can progress to infarction.",
+          "rationale": "Plaque disruption (rupture or erosion) with transient or nonocclusive thrombosis can cause acute ischemia. Unstable angina lacks acute myocardial injury; if serial troponin demonstrates an acute rise or fall with ischemia, consider MI instead. Other coronary processes may cause similar presentations.",
           "choiceRationales": {
-            "A": "**<u>Valve disease limiting outflow</u>**: Valve disease is not the usual cause.",
-            "B": "**<u>Coronary spasm without any plaque</u>**: Spasm without plaque causes Prinzmetal angina.",
-            "C": "**<u>Nonocclusive thrombus on plaque</u>**: Plaque disruption with a partial thrombus causes unstable angina.",
-            "D": "**<u>Fixed 70% stenosis of a coronary</u>**: Fixed stenosis causes stable angina."
+            "A": "Aortic valve disease can cause supply-demand ischemia.",
+            "B": "Coronary spasm is a vasospastic mechanism and may coexist with plaque.",
+            "C": "Plaque disruption with partial or transient thrombosis can produce acute ischemia without acute myocardial injury.",
+            "D": "Fixed stenosis may cause chronic exertional ischemia but does not establish acute atherothrombosis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -7877,12 +7877,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Coronary artery spasm",
-          "rationale": "It occurs at rest and responds to vasodilators.",
+          "rationale": "Transient epicardial coronary spasm causes classic variant (Prinzmetal) angina, often at rest with transient ST elevation, and may coexist with atherosclerosis. Vasospastic angina can show other transient ischemic ECG changes. Nitrate responsiveness supports diagnosis; calcium-channel blockers are central preventive therapy.",
           "choiceRationales": {
-            "A": "**<u>Calcific aortic stenosis</u>**, **<u>Severe anemia</u>** and **<u>Plaque rupture</u>**: Aortic stenosis, anemia and plaque rupture cause other forms of ischemia.",
-            "B": "**<u>Calcific aortic stenosis</u>**, **<u>Severe anemia</u>** and **<u>Plaque rupture</u>**: Aortic stenosis, anemia and plaque rupture cause other forms of ischemia.",
-            "C": "**<u>Coronary artery spasm</u>**: Prinzmetal angina is coronary spasm at rest that responds to vasodilators.",
-            "D": "**<u>Calcific aortic stenosis</u>**, **<u>Severe anemia</u>** and **<u>Plaque rupture</u>**: Aortic stenosis, anemia and plaque rupture cause other forms of ischemia."
+            "A": "Outflow obstruction may cause exertional supply-demand ischemia.",
+            "B": "Anemia limits oxygen delivery.",
+            "C": "Transient epicardial coronary spasm is the classic mechanism.",
+            "D": "Plaque rupture can trigger acute atherothrombosis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -7959,7 +7959,7 @@
           "topic": "Cardiovascular Pathology",
           "lectureLabel": "Cardiovascular Pathology",
           "questionType": "MCQ",
-          "stem": "The earliest light-microscopic change of myocardial infarction (within hours) is:",
+          "stem": "Among the listed findings, which can appear very early on routine histology at the border of an acute myocardial infarct?",
           "choices": {
             "A": "Granulation tissue",
             "B": "Dense collagen scar",
@@ -7968,12 +7968,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Wavy myocardial fibers",
-          "rationale": "Coagulative necrosis follows at 4 to 12 hours.",
+          "rationale": "Myocyte stretching and waviness at an infarct margin can be an early finding, sometimes within the first hours. It is not entirely specific by itself; very early routine microscopy can be inconclusive. Necrosis and inflammation evolve variably with reperfusion and sampling.",
           "choiceRationales": {
-            "A": "**<u>Granulation tissue</u>**: Granulation tissue appears after about a week.",
-            "B": "**<u>Dense collagen scar</u>**: A collagen scar forms over weeks.",
-            "C": "**<u>Neutrophil infiltration</u>**: Neutrophils arrive after 12 to 24 hours.",
-            "D": "**<u>Wavy myocardial fibers</u>**: Wavy fibers at the infarct edge appear within hours."
+            "A": "Granulation tissue develops later with healing.",
+            "B": "Mature scar develops over weeks.",
+            "C": "Neutrophil recruitment usually follows early myocyte changes.",
+            "D": "Wavy myocytes can be an early infarct-margin finding but are not diagnostic alone."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -7988,7 +7988,7 @@
           "topic": "Cardiovascular Pathology",
           "lectureLabel": "Cardiovascular Pathology",
           "questionType": "MCQ",
-          "stem": "A myocardial infarct at 3 to 7 days shows:",
+          "stem": "Which histologic finding is characteristic during the first week of healing after a typical myocardial infarction (approximately days 3–7)?",
           "choices": {
             "A": "Wavy myocardial fibers only",
             "B": "Granulation tissue filling the area",
@@ -7997,12 +7997,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Macrophages removing dead myocytes",
-          "rationale": "The infarct is softest now and can rupture. Dying neutrophils are also present.",
+          "rationale": "Macrophage infiltration and clearance of necrotic myocytes characterize the first week; neutrophils may persist, and early granulation tissue develops toward infarct edges. Inflammation and tissue weakness can predispose to rupture. Timing varies with reperfusion, infarct size and sampling.",
           "choiceRationales": {
-            "A": "Early change.",
-            "B": "1 to 2 weeks.",
-            "C": "",
-            "D": "Late."
+            "A": "Isolated waviness is an early feature.",
+            "B": "Granulation tissue may appear at the edges but does not yet generally fill the area.",
+            "C": "Macrophages remove necrotic myocytes during early infarct healing.",
+            "D": "Mature collagen scar develops later."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9346,21 +9346,21 @@
           "topic": "Pulmonary Pathology",
           "lectureLabel": "Pulmonary Pathology",
           "questionType": "MCQ",
-          "stem": "Klebsiella pneumonia is classically seen in:",
+          "stem": "Which adult patient group has a classic association with severe Klebsiella pneumoniae pneumonia in older clinical series, although the association is not universal?",
           "choices": {
-            "A": "Alcoholics",
+            "A": "Adults with heavy chronic alcohol use",
             "B": "Patients with cystic fibrosis",
-            "C": "Young children",
+            "C": "Adults with uncomplicated hypertension",
             "D": "Healthy young adults"
           },
           "correctAnswer": "A",
-          "correctAnswerText": "Alcoholics",
-          "rationale": "It causes necrotizing pneumonia. Sputum is thick and currant-jelly.",
+          "correctAnswerText": "Adults with heavy chronic alcohol use",
+          "rationale": "Older clinical series reported fulminant bacteremic K. pneumoniae pneumonia in adults with heavy alcohol use. Recent studies show geographic and temporal variability and other risks, including diabetes, frailty and healthcare exposure. Necrotizing pneumonia and thick blood-tinged sputum can occur but are not diagnostic; obtain microbiologic evidence.",
           "choiceRationales": {
-            "A": "",
-            "B": "Pseudomonas.",
-            "C": "Not typical.",
-            "D": "Not typical."
+            "A": "Heavy chronic alcohol use is a classic association from older clinical series, not a universal predictor.",
+            "B": "Cystic fibrosis has a strong Pseudomonas association, but Klebsiella can occur.",
+            "C": "Hypertension alone is not the classic historical association.",
+            "D": "Klebsiella can infect healthy young adults; this is not the classic association."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9437,7 +9437,7 @@
           "topic": "Pulmonary Pathology",
           "lectureLabel": "Pulmonary Pathology",
           "questionType": "MCQ",
-          "stem": "Ventilator-associated pneumonia is often caused by:",
+          "stem": "Among the following organisms, which is a common bacterial pathogen in adult ventilator-associated pneumonia?",
           "choices": {
             "A": "Influenza virus",
             "B": "Pneumocystis jirovecii",
@@ -9446,12 +9446,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Pseudomonas aeruginosa",
-          "rationale": "Hospital organisms are often drug resistant.",
+          "rationale": "P. aeruginosa is an important bacterial cause of VAP; S. aureus and other gram-negative organisms also occur. Pathogen distribution and resistance vary by ICU and patient exposure, so local antibiograms and cultures guide therapy.",
           "choiceRationales": {
-            "A": "**<u>Influenza virus</u>**: Influenza is a community-acquired infection.",
-            "B": "**<u>Pneumocystis jirovecii</u>**: Pneumocystis affects immunocompromised patients.",
-            "C": "**<u>Mycoplasma pneumoniae</u>**: Mycoplasma causes community-acquired atypical pneumonia.",
-            "D": "**<u>Pseudomonas aeruginosa</u>**: Pseudomonas and other gram-negatives cause ventilator-associated pneumonia."
+            "A": "Influenza can cause hospital-associated respiratory infection but is not a bacterial VAP pathogen.",
+            "B": "Pneumocystis is associated with immunosuppression rather than classic bacterial VAP.",
+            "C": "Mycoplasma is predominantly a community-acquired pathogen.",
+            "D": "Pseudomonas is an important bacterial VAP pathogen; local epidemiology varies."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

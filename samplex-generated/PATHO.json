@@ -2516,12 +2516,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "The lung",
-          "rationale": "Red infarcts form with venous occlusion, dual circulation or loose tissue. The lung has a dual blood supply.",
+          "rationale": "When pulmonary arterial occlusion causes infarction, bronchial arterial blood can enter the damaged, loosely arranged lung tissue and produce hemorrhagic necrosis. This is the classic red infarct; not every pulmonary embolus causes infarction. Solid tissues with limited collateral supply classically produce pale infarcts, although reperfusion or venous obstruction can cause hemorrhage. (PMID 865513.)",
           "choiceRationales": {
-            "A": "Pale.",
-            "B": "",
-            "C": "Pale.",
-            "D": "Pale."
+            "A": "Arterial occlusion in these dense solid tissues classically gives a pale infarct; reperfusion may alter its appearance.",
+            "B": "Dual pulmonary and bronchial circulation permits hemorrhage into ischemically damaged tissue.",
+            "C": "Arterial occlusion in these dense solid tissues classically gives a pale infarct; reperfusion may alter its appearance.",
+            "D": "Arterial occlusion in these dense solid tissues classically gives a pale infarct; reperfusion may alter its appearance."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3013,12 +3013,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Stimulate the TSH receptor",
-          "rationale": "This is non-cytotoxic, receptor-stimulating type II hypersensitivity.",
+          "rationale": "Stimulating IgG autoantibodies in Graves disease bind the TSH receptor and activate downstream signaling, increasing thyroid hormone production. This is receptor-directed functional type II hypersensitivity, rather than a requirement for cell destruction. (PMIDs 10098493, 19066298.)",
           "choiceRationales": {
-            "A": "",
+            "A": "TSH-receptor stimulation increases cAMP signaling and thyroid hormone production.",
             "B": "Autoimmune hemolytic anemia.",
             "C": "Myasthenia gravis.",
-            "D": "Type III."
+            "D": "Immune-complex deposition is the mechanism of type III hypersensitivity, not Graves thyroid overstimulation."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3073,12 +3073,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Immune complexes deposited in glomeruli",
-          "rationale": "Serum C3 is low during the acute phase. The deposits activate complement.",
+          "rationale": "Post-streptococcal glomerulonephritis is classically an immune-complex disease: antigen–antibody complexes accumulate or form locally in glomeruli, with complement activation and inflammatory injury. Granular C3 with variable immunoglobulin deposition and subepithelial humps are typical; low serum C3 often accompanies the acute phase. (PMIDs 7067173, 6340506.)",
           "choiceRationales": {
-            "A": "Type I.",
-            "B": "Type IV.",
-            "C": "That is anti-GBM disease, type II.",
-            "D": ""
+            "A": "IgE-dependent mast-cell degranulation is a type I mechanism.",
+            "B": "Direct T-cell-mediated injury is type IV, not the central mechanism here.",
+            "C": "Anti-GBM disease involves autoantibodies directed at basement-membrane targets, classically with linear staining.",
+            "D": "Glomerular immune-complex deposition and complement-driven inflammation support type III hypersensitivity."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3433,12 +3433,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "MALT lymphoma",
-          "rationale": "Chronic B-cell stimulation in the glands drives it. This is a marginal zone B-cell lymphoma.",
+          "rationale": "Primary Sjögren disease increases risk of B-cell non-Hodgkin lymphoma, especially extranodal marginal-zone lymphoma of mucosa-associated lymphoid tissue (MALT), often in salivary glands. Persistent salivary gland enlargement and cryoglobulinemia are associated with higher lymphoma risk; lymphoma is not inevitable. (PMIDs 9806368, 30156548.)",
           "choiceRationales": {
-            "A": "Not linked.",
-            "B": "Not linked.",
-            "C": "Not linked.",
-            "D": ""
+            "A": "Not the characteristic lymphoma association of Sjögren disease.",
+            "B": "Not the characteristic lymphoma association of Sjögren disease.",
+            "C": "Not the characteristic lymphoma association of Sjögren disease.",
+            "D": "MALT lymphoma is the characteristic extranodal marginal-zone B-cell lymphoma associated with Sjögren disease."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

@@ -650,11 +650,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Extracellular fluid volume",
-          "rationale": "Polar, ionized drugs cannot cross cell membranes well, so they distribute in the extracellular fluid only. Aminoglycosides have a Vd of about 0.25 L/kg.",
+          "rationale": "Gentamicin is hydrophilic and has limited passive penetration into cells; its apparent distribution volume is generally closest to extracellular fluid (approximately 0.2–0.25 L/kg in healthy adults). Extracellular fluid expansion, ascites or severe illness can substantially increase Vd; the value is not fixed. (PMIDs 8361865, 525648, 2212254.)",
           "choiceRationales": {
-            "A": "**<u>Many times total body water</u>** and **<u>Total body water</u>**: A polar, ionized drug cannot enter cells, so it reaches neither intracellular water nor tissue stores.",
-            "B": "**<u>Many times total body water</u>** and **<u>Total body water</u>**: A polar, ionized drug cannot enter cells, so it reaches neither intracellular water nor tissue stores.",
-            "C": "**<u>Extracellular fluid volume</u>**: A polar drug crosses capillaries but not cell membranes, so it fills extracellular fluid.",
+            "A": "Limited passive membrane penetration favors extracellular rather than widespread intracellular distribution.",
+            "B": "Limited passive membrane penetration favors extracellular rather than widespread intracellular distribution.",
+            "C": "Gentamicin distributes predominantly into plasma and interstitial fluid; this approximates extracellular fluid volume.",
             "D": "**<u>Plasma volume alone</u>**: Gentamicin is little bound to protein, so it leaves the plasma for interstitial fluid."
           },
           "questionBankCategory": "GENERATED",
@@ -679,11 +679,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Total body water",
-          "rationale": "Small water-soluble molecules cross membranes through aqueous channels and distribute throughout total body water (about 0.6 L/kg), the Vd of ethanol.",
+          "rationale": "Ethanol distributes predominantly into the water content of tissues and has negligible plasma protein binding, so its apparent Vd approximates total body water rather than plasma or extracellular fluid alone. It is not identical to total body water: measured values vary with body composition and pharmacokinetic model. (PMID 11696661.)",
           "choiceRationales": {
             "A": "**<u>Ethanol</u>** readily leaves the plasma.",
             "B": "**<u>Ethanol</u>** is not concentrated in tissues.",
-            "C": "Ethanol distributes in **<u>total body water</u>**, about 0.6 L/kg.",
+            "C": "Total body water is the closest listed compartment; the exact apparent Vd varies with body composition and measurement method.",
             "D": "**<u>Ethanol</u>** also enters cells."
           },
           "questionBankCategory": "GENERATED",
@@ -1004,12 +1004,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Develops and fades over days to weeks",
-          "rationale": "Induction needs new enzyme to be made, so it builds over days to weeks and fades as the extra enzyme is broken down. Inhibition is usually seen as soon as the inhibitor reaches the liver.",
+          "rationale": "Transcriptional enzyme induction generally develops over days as enzyme abundance increases and wanes as protein turns over. The full onset and offset vary by enzyme, tissue and inducer; reversible inhibition can act quickly, while mechanism-based inhibition can persist after the inhibitor is removed. (PMIDs 36195807, 31218462, 28157069.)",
           "choiceRationales": {
-            "A": "**<u>Induction</u>** needs new enzyme synthesis, so it takes days to weeks to appear and to wear off.",
-            "B": "An effect within hours is typical of enzyme **<u>inhibition</u>**, which needs no new protein.",
+            "A": "Enzyme accumulation and turnover explain the gradual development and disappearance of transcriptional induction.",
+            "B": "Rapid changes are more typical of reversible inhibition; measurable induction can begin before its maximal effect.",
             "C": "Inducers such as **<u>rifampin</u>** raise both CYP (phase I) and conjugating (phase II) enzymes.",
-            "D": "**<u>Induction</u>** is reversible; enzyme levels return to baseline once the inducer is stopped."
+            "D": "Induction generally wanes after withdrawal as induced protein is degraded; the offset is not immediate."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

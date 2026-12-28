@@ -2259,12 +2259,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Phenytoin",
-          "rationale": "Phenytoin's metabolism saturates within the therapeutic range, so a fixed amount is removed per hour and small dose increases can raise levels a lot. Ethanol and high-dose aspirin behave the same way.",
+          "rationale": "Phenytoin has saturable hepatic metabolism. At concentrations well above its Michaelis constant, elimination approaches a constant amount per unit time; at lower concentrations it is not strictly zero-order. Small dosage increases can cause disproportionately high plasma concentrations and a longer apparent half-life. (DailyMed DILANTIN Clinical Pharmacology.)",
           "choiceRationales": {
-            "A": "**<u>Metformin</u>** is renally cleared with first-order kinetics.",
-            "B": "**<u>Lithium</u>** is renally cleared with first-order kinetics.",
-            "C": "**<u>Phenytoin</u>** has capacity-limited metabolism.",
-            "D": "**<u>Gentamicin</u>** is renally cleared with first-order kinetics."
+            "A": "Metformin is eliminated largely unchanged by the kidneys, rather than through phenytoin-like saturable hepatic metabolism.",
+            "B": "Lithium is eliminated predominantly through renal handling, not capacity-limited hepatic metabolism.",
+            "C": "Phenytoin shows concentration-dependent saturation of metabolism and nonlinear elimination.",
+            "D": "Gentamicin is cleared chiefly by the kidneys; it is not the classic capacity-limited hepatic metabolism example."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2495,12 +2495,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Its large surface and blood flow",
-          "rationale": "The villi and microvilli give the small intestine a huge absorptive surface with rich blood flow, so even weak acids are mostly absorbed there.",
+          "rationale": "Villi and microvilli provide a large absorptive surface, and intestinal perfusion helps maintain the concentration gradient. Many weak acids, including aspirin, can be absorbed extensively in the small intestine despite pH-dependent ionization. Actual absorption also depends on drug, formulation, pH and transit. (PMIDs 23800230, 15001968.)",
           "choiceRationales": {
-            "A": "The huge surface area of villi and microvilli and rich **<u>blood flow</u>** dominate absorption.",
-            "B": "**<u>Ionization</u>** reduces membrane crossing, so it cannot explain good absorption.",
-            "C": "The stomach, not the small **<u>intestine</u>**, has the lowest pH in the gut.",
-            "D": "The gut wall does contain metabolizing enzymes such as CYP3A4 and **<u>P-glycoprotein</u>**."
+            "A": "Large epithelial surface area and perfusion favor absorption.",
+            "B": "Greater ionization does not explain enhanced passive lipid-membrane permeation; solubility and transport also matter.",
+            "C": "Gastric fluid is generally more acidic than intestinal fluid.",
+            "D": "The intestinal wall contains metabolizing enzymes such as CYP3A4 and efflux transporters such as P-glycoprotein; the latter is not a drug-metabolizing enzyme."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

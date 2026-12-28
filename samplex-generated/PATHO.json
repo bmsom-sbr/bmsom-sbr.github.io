@@ -3102,12 +3102,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Local immune complex reaction",
-          "rationale": "It peaks several hours after injection. It occurs at an injection site.",
+          "rationale": "An Arthus reaction is localized type III hypersensitivity: antigen and IgG form immune complexes at a tissue site, inducing inflammatory injury through Fc receptors and recruited leukocytes. Complement can amplify injury, but its contribution varies with tissue and model. (PMIDs 8066448, 11441111.)",
           "choiceRationales": {
-            "A": "**<u>Type II transfusion reaction</u>**: Transfusion reactions are type II.",
-            "B": "**<u>Systemic anaphylactic reaction</u>**: Anaphylaxis is type I.",
-            "C": "**<u>Delayed T cell-mediated reaction</u>**: Delayed T-cell reactions are type IV.",
-            "D": "**<u>Local immune complex reaction</u>**: The Arthus reaction is a local type III vasculitis peaking hours after injection."
+            "A": "Type II targets cell surface or matrix antigens, as in an antibody-mediated hemolytic transfusion reaction.",
+            "B": "Classic systemic anaphylaxis is immediate hypersensitivity rather than localized immune-complex injury.",
+            "C": "Type IV injury requires antigen-responsive T cells rather than deposition of antibody–antigen complexes.",
+            "D": "Localized antigen–antibody complex formation is the defining mechanism."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3193,12 +3193,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "CD4+ T cells and macrophages",
-          "rationale": "It is a delayed-type hypersensitivity.",
+          "rationale": "Tuberculin induration is a delayed, type IV response: antigen-specific memory T cells recognize PPD, produce cytokines including interferon-gamma, and recruit and activate monocytes/macrophages. A predominantly Th1-type infiltrate develops by 24–48 hours; other cells may also contribute. (PMIDs 1458689, 7930311.)",
           "choiceRationales": {
-            "A": "**<u>CD4+ T cells and macrophages</u>**: The tuberculin test is delayed-type hypersensitivity by memory CD4+ T cells and macrophages.",
-            "B": "**<u>IgE antibodies and mast cells</u>**: IgE and mast cells mediate immediate type I reactions.",
-            "C": "**<u>Neutrophils and complement</u>**: Neutrophils and complement mediate immune complex injury.",
-            "D": "**<u>NK cells acting alone</u>**: NK cells do not mediate delayed-type hypersensitivity."
+            "A": "Memory CD4+ T cells and macrophages are the characteristic effectors.",
+            "B": "IgE-triggered mast-cell mediator release causes an immediate reaction, not classic delayed PPD induration.",
+            "C": "Complement and neutrophils may participate in inflammation but are not the defining effectors of the PPD response.",
+            "D": "NK cells alone do not account for antigen-specific delayed recall."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3222,12 +3222,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Type IV hypersensitivity",
-          "rationale": "Small chemicals bind skin proteins and are presented to T cells.",
+          "rationale": "Poison ivy causes delayed T-cell-mediated allergic contact dermatitis. Urushiol can act as a hapten, and human experiments also demonstrate CD1a-mediated recognition of urushiol lipids with inflammatory T-cell responses. This is not primarily IgE-mediated. (PMIDs 1693644, 27548435.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Not IgE.",
-            "C": "Not immune complexes.",
-            "D": "Not antibody to cells."
+            "A": "Allergen-specific T-cell responses produce delayed cutaneous inflammation.",
+            "B": "Immediate IgE-mediated mast-cell reactions are a different mechanism.",
+            "C": "Deposition of soluble immune complexes is not the characteristic mechanism.",
+            "D": "Antibodies directly targeting cell or matrix antigens are not the primary mechanism."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3253,12 +3253,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "T cells killing beta cells",
-          "rationale": "Autoantibodies to islet antigens are markers, not the main cause.",
+          "rationale": "Type 1 diabetes involves immune-mediated beta-cell loss, with islet-reactive T cells, particularly CD8+ cells, demonstrated in human insulitic lesions. Macrophages and other immune cells may contribute. Islet autoantibodies are useful markers of autoimmunity rather than the principal direct cytotoxic mechanism. (PMIDs 22213807, 19128359.)",
           "choiceRationales": {
-            "A": "Seen in type 2.",
-            "B": "Not the mechanism.",
-            "C": "Not the mechanism.",
-            "D": ""
+            "A": "Islet amyloid is associated with type 2 diabetes, not the defining immune lesion of type 1.",
+            "B": "Immune-complex deposition is not the characteristic mechanism of beta-cell loss.",
+            "C": "IgE-dependent immediate hypersensitivity is not the mechanism.",
+            "D": "Autoreactive T cells contribute directly to immune-mediated beta-cell destruction."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3313,12 +3313,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Lymphocyte unresponsiveness",
-          "rationale": "T cells that see antigen without costimulation become anergic.",
+          "rationale": "Anergy is a state of intrinsic functional hyporesponsiveness in a surviving lymphocyte. In a classic human T-cell model, antigen recognition without B7-mediated costimulation induced poor responses on subsequent stimulation; other pathways can also induce or maintain anergy. (PMID 7688125.)",
           "choiceRationales": {
-            "A": "**<u>Death of self-reactive B cells</u>**: Death of self-reactive cells is deletion.",
-            "B": "**<u>Rearrangement of receptor genes</u>**: Receptor gene rearrangement is receptor editing.",
-            "C": "**<u>Suppression by regulatory T cells</u>**: Suppression by regulatory T cells is a separate tolerance mechanism.",
-            "D": "**<u>Lymphocyte unresponsiveness</u>**: Lymphocytes that see antigen without costimulation become lastingly unresponsive."
+            "A": "Cell death removes the clone by deletion, rather than leaving a viable hyporesponsive cell.",
+            "B": "Receptor rearrangement generates antigen-receptor diversity; additional rearrangement can edit autoreactive receptors.",
+            "C": "Regulatory T-cell suppression is an extrinsic tolerance mechanism, distinct from intrinsic anergy.",
+            "D": "The lymphocyte remains alive but responds poorly to stimulation."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

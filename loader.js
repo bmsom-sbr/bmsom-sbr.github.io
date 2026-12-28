@@ -57,6 +57,7 @@
       '<script src="/notes-reader.js?v=7" defer><\/script>' +
       '<script src="/speed.js?v=9" defer><\/script>' +
       '<script src="/ui-fixes.js?v=8" defer><\/script>' +
+      '<script src="/stem-format.js?v=1" defer><\/script>' +
       '<script src="/owner-lock.js?v=1" defer><\/script>' +
       '<script src="/christmas.js?v=5" defer><\/script>' +
       '<style>#home .samplexTrends .samplexTrendHelp{display:none}#home .homeSubjects>h3,#bmsomRecentLessons,#bmsomFinalsOpen,#savedProgressHome,.nrCont,.bmsomYear2Guide,#home #bmsomGradeLedger,#year3 .year3Tools a.year3Guide[href$="#year-3"]{display:none!important}#homeSubjectGrid{display:block!important;height:0!important;min-height:0!important;overflow:hidden!important;margin:0!important;padding:0!important;border:0!important;opacity:0;pointer-events:none}html:not(.lnReady) #home>:not(.homeHeader){visibility:hidden}html:not(.lnReady) .brandBar{visibility:hidden}</style>' +
@@ -65,7 +66,7 @@
     if (checkForUpdate) {
       inject += '<script>addEventListener("load",function(){setTimeout(function(){' +
         'window.__bmsomCheckForUpdate&&window.__bmsomCheckForUpdate();},5000);});<\/script>' +
-        '<script src="loader.js?v=recall-wording-62" data-role="updater"><\/script>';
+        '<script src="loader.js?v=recall-wording-63" data-role="updater"><\/script>';
     }
     var out = /<head[^>]*>/i.test(html)
       ? html.replace(/<head[^>]*>/i, function (m) { return m + inject; })

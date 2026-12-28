@@ -12502,12 +12502,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Chlamydia psittaci",
-          "rationale": "Each MALT site has its typical trigger.",
+          "rationale": "Chlamydia psittaci has been associated with ocular adnexal MALT lymphoma, but detection rates vary across geographic regions and many cases are negative. The association does not establish a universal infectious cause. (PMID 16583361.)",
           "choiceRationales": {
-            "A": "Intestine.",
-            "B": "",
-            "C": "Skin.",
-            "D": "Stomach."
+            "A": "Campylobacter jejuni has been associated with immunoproliferative small intestinal disease.",
+            "B": "C. psittaci is a reported association with ocular adnexal MALT lymphoma, variable by region.",
+            "C": "Borrelia burgdorferi has been investigated in cutaneous marginal-zone lymphoma; the association is geographically variable.",
+            "D": "H. pylori is the classic infectious association with gastric MALT lymphoma."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -12553,7 +12553,7 @@
           "topic": "Hematopathology",
           "lectureLabel": "Hematopathology",
           "questionType": "MCQ",
-          "stem": "In immunosuppressed patients, B-cell lymphomas are most often driven by:",
+          "stem": "Which virus is classically associated with B-cell post-transplant lymphoproliferative disorder (PTLD)?",
           "choices": {
             "A": "EBV",
             "B": "HTLV-1",
@@ -12562,12 +12562,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "EBV",
-          "rationale": "Loss of T-cell control lets infected B cells grow.",
+          "rationale": "EBV-driven B-cell proliferation may occur when immunosuppression impairs T-cell control. EBV-negative PTLD also occurs, particularly with longer latency, so EBV is not the explanation for every immunosuppression-associated B-cell lymphoma. (PMID 25988622.)",
           "choiceRationales": {
-            "A": "",
-            "B": "T-cell.",
-            "C": "Not typical.",
-            "D": "Not typical."
+            "A": "EBV is classically associated with B-cell PTLD, but not every case is EBV-positive.",
+            "B": "HTLV-1 is associated with adult T-cell leukemia/lymphoma.",
+            "C": "Oncogenic HPV is associated with epithelial malignancies rather than classical EBV-associated PTLD.",
+            "D": "HBV is associated with hepatocellular carcinoma, not the classic PTLD viral driver."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -13068,7 +13068,7 @@
           "topic": "Bone, Endocrine and Skin",
           "lectureLabel": "Bone, Endocrine and Skin",
           "questionType": "MCQ",
-          "stem": "The only reliable criterion for diagnosing pituitary carcinoma is:",
+          "stem": "Which finding establishes metastatic pituitary neuroendocrine tumor (PitNET), historically called pituitary carcinoma?",
           "choices": {
             "A": "Marked nuclear atypia",
             "B": "Metastasis",
@@ -13077,12 +13077,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Metastasis",
-          "rationale": "Pituitary carcinoma: metastasis is the only reliable criterion.",
+          "rationale": "Noncontiguous craniospinal or systemic metastasis from a pituitary tumor establishes metastatic PitNET. Local invasion, atypia, mitoses and size alone do not establish metastasis, although nonmetastatic tumors can also behave aggressively. (ESE revised guideline 2025, PMID 40506054; WHO classification, PMID 35291028.)",
           "choiceRationales": {
-            "A": "**<u>Marked nuclear atypia</u>**, **<u>High mitotic count</u>** and **<u>Size over 1 cm</u>**: Atypia, mitoses and size do not separate carcinoma from adenoma.",
-            "C": "**<u>Marked nuclear atypia</u>**, **<u>High mitotic count</u>** and **<u>Size over 1 cm</u>**: Atypia, mitoses and size do not separate carcinoma from adenoma.",
-            "D": "**<u>Marked nuclear atypia</u>**, **<u>High mitotic count</u>** and **<u>Size over 1 cm</u>**: Atypia, mitoses and size do not separate carcinoma from adenoma.",
-            "B": "**<u>Metastasis</u>**: Pituitary carcinoma looks like an adenoma; only metastasis proves it."
+            "A": "Nuclear atypia may suggest aggressive behavior but does not establish metastasis.",
+            "B": "Noncontiguous craniospinal or systemic metastasis establishes metastatic PitNET.",
+            "C": "High mitotic activity can indicate proliferation but does not prove metastasis.",
+            "D": "Size describes the tumor but does not establish metastatic disease."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

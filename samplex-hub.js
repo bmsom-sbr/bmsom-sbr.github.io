@@ -1181,7 +1181,7 @@
   /* SBR concepts are assigned question by question (read by hand, lesson by
      lesson) and published as samplex-concepts/<SUBJECT>.json. Lessons not
      done yet simply don't appear in SBR mode. */
-  var SB_FILE_VER = '17', SBF = {};
+  var SB_FILE_VER = '18', SBF = {};
   /* Generated practice questions, written to match each concept's samplex
      questions, live in samplex-generated/<SUBJECT>.json, apart from the
      question banks. They appear only in SBR mode, only when the student turns
@@ -4139,6 +4139,11 @@
     var gp = g.parts.exactInstruction ? g.parts.prompt : sxgPromptClean(g.parts.prompt);
     html += '<div class="sxQcHead"><span class="sxQcK">Matching</span><span class="sxQcP">' + (gp ? questionFace(gp, done === g.rows.length) : 'Match each item to a choice') + '</span>' +
       (g.solo ? '' : '<span class="sxNote" style="margin:0">' + g.rows.length + ' items</span>') + '</div>';
+    /* Dec 28: a matching set that prints a figure (a graph, a table) shows it once, under the instruction.
+       A lone item borrows the figure from its set mates. */
+    var gFig = [];
+    (g.solo ? (sxgMates(sxgBank(q0)) || []).concat(g.rows) : g.rows).forEach(function (v) { (v.fig || []).forEach(function (f) { if (gFig.indexOf(f) < 0) gFig.push(f); }); });
+    if (gFig.length) html += '<div class="sxFig">' + gFig.slice(0, 2).map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>';
     html += '<ol class="sxGBank" aria-label="Shared choices">' + g.ls.map(function (l) {
       return '<li><span class="s-L">' + l + '</span><span>' + questionFace(r0.choices[l], false) + '</span></li>';
     }).join('') + '</ol>';

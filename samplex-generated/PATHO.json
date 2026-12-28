@@ -1130,12 +1130,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "PECAM-1 (CD31)",
-          "rationale": "Diapedesis occurs mainly in postcapillary venules.",
+          "rationale": "PECAM-1 (CD31) is expressed by leukocytes and endothelial cells and participates in diapedesis across endothelial cell junctions, after selectin-mediated rolling and integrin-mediated adhesion. Other junctional molecules also contribute; PECAM-independent and transcellular routes exist. (PMIDs 8340753, 12468430, 25146919.)",
           "choiceRationales": {
-            "A": "Matrix protein.",
-            "B": "Rolling ligand.",
-            "C": "",
-            "D": "Rolling."
+            "A": "Fibronectin is an extracellular matrix adhesive protein, not the characteristic junctional receptor asked for.",
+            "B": "Sialyl-Lewis X participates in selectin-dependent leukocyte rolling.",
+            "C": "CD31 supports leukocyte transit through endothelial junctions during diapedesis.",
+            "D": "E-selectin facilitates leukocyte rolling rather than the primary junctional step."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1794,12 +1794,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "TGF-beta",
-          "rationale": "It also has anti-inflammatory effects.",
+          "rationale": "TGF-beta is a central profibrotic mediator and stimulates fibroblast production and deposition of collagen and fibronectin. It is the best listed mediator for matrix accumulation; tissue fibrosis reflects multiple signaling pathways rather than a single universally dominant cytokine. (PMIDs 3456347, 3461787, 2424019.)",
           "choiceRationales": {
-            "A": "Drives angiogenesis.",
-            "B": "",
-            "C": "A chemokine.",
-            "D": "Not fibrogenic."
+            "A": "VEGF primarily promotes angiogenesis and vascular permeability.",
+            "B": "TGF-beta stimulates extracellular-matrix synthesis, including collagen, and promotes fibrosis.",
+            "C": "IL-8 (CXCL8) primarily recruits and activates neutrophils.",
+            "D": "Histamine is a rapid vasoactive mediator, not the classic central driver of collagen synthesis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2185,12 +2185,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Factors Va and VIIIa",
-          "rationale": "Thrombomodulin on endothelium helps activate protein C.",
+          "rationale": "Thrombin bound to thrombomodulin activates the protein C zymogen on the endothelial surface. Protein S acts principally as a cofactor for activated protein C in the subsequent proteolytic inactivation of factors Va and VIIIa, limiting thrombin generation; it is not the main enzyme activating protein C. (PMIDs 24835672, 20308596.)",
           "choiceRationales": {
-            "A": "**<u>Factors Va and VIIIa</u>**: Activated protein C with protein S cleaves factors Va and VIIIa.",
-            "B": "**<u>Fibrinogen and fibrin</u>**: Fibrin is broken down by plasmin.",
-            "C": "**<u>Platelet GP IIb/IIIa</u>**: Protein C does not act on platelets.",
-            "D": "**<u>Factors II and X</u>**: Thrombin and factor Xa are inhibited by antithrombin."
+            "A": "Activated protein C with protein S inactivates the activated coagulation cofactors Va and VIIIa.",
+            "B": "Fibrin degradation is primarily a function of plasmin, not activated protein C.",
+            "C": "GPIIb-IIIa is a platelet aggregation receptor, not the key coagulation substrate of activated protein C.",
+            "D": "Antithrombin inhibits activated thrombin and factor Xa; activated protein C does not directly target the listed zymogens II and X."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2305,12 +2305,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Recanalization",
-          "rationale": "Channels partly restore blood flow.",
+          "rationale": "During thrombus organization, connective tissue and vascular structures may develop within the clot. Endothelial-lined channels through the organized thrombus can permit some restoration of flow, termed recanalization. Residual obstruction may persist, and recanalization does not guarantee complete restoration of the original lumen. (PMIDs 25754230, 10953658.)",
           "choiceRationales": {
-            "A": "**<u>Recanalization</u>**: New channels through an organized thrombus partly restore flow.",
-            "B": "**<u>Complete dissolution</u>**: Dissolution removes a fresh thrombus without forming channels.",
-            "C": "**<u>Propagation</u>**: Propagation is growth of the thrombus.",
-            "D": "**<u>Embolization</u>**: Embolization is breaking off of the thrombus."
+            "A": "New vascular channels traversing an organized thrombus constitute recanalization.",
+            "B": "Complete dissolution removes clot rather than creating channels through residual organized material.",
+            "C": "Propagation means extension or growth of a thrombus.",
+            "D": "Embolization occurs when clot material detaches and travels to another vascular site."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

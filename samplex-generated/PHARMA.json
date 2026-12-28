@@ -421,12 +421,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Rise, from blocked tubular secretion",
-          "rationale": "Probenecid competes with penicillin for the organic anion transporter in the proximal tubule, so penicillin secretion falls, its half-life lengthens and blood levels rise.",
+          "rationale": "Probenecid inhibits proximal tubular organic-anion secretion, reducing renal clearance of penicillin and usually increasing systemic exposure. This is a route-independent interaction rather than enhanced absorption; the magnitude varies among penicillins and patients. The probenecid label documents approximately two- to four-fold plasma elevations for various penicillins. (DailyMed probenecid, Clinical Pharmacology.)",
           "choiceRationales": {
-            "A": "Blocking **<u>secretion</u>** slows, not speeds, excretion.",
-            "B": "**<u>Penicillin</u>** is not mainly cleared by the liver.",
-            "C": "**<u>Competition for tubular secretion</u>** prolongs penicillin's half-life.",
-            "D": "**<u>Probenecid</u>** does not reduce oral absorption."
+            "A": "Renal secretion is reduced, not increased.",
+            "B": "Reduced renal tubular transport is the relevant mechanism here, rather than CYP inhibition.",
+            "C": "Inhibition of renal organic-anion secretion prolongs exposure to penicillin.",
+            "D": "The label describes increased plasma levels regardless of antibiotic administration route."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -479,12 +479,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Be passively reabsorbed",
-          "rationale": "Non-ionized, lipid-soluble drug diffuses back across the tubular epithelium into the blood. Changing urine pH to ionize the drug traps it in the urine and speeds its excretion.",
+          "rationale": "A lipid-soluble, uncharged drug generally crosses the tubular epithelium readily, favoring passive reabsorption down its concentration gradient. Urinary pH, flow rate, transporters and other clearance routes determine the net effect; a drug that is ionized in urine may be less readily reabsorbed, but this principle is not a universal elimination rule. (PMIDs 2005576, 3379596.)",
           "choiceRationales": {
-            "A": "Drug is filtered only once at the glomerulus.",
-            "B": "Non-ionized drug is **<u>passively reabsorbed</u>** along the tubule.",
-            "C": "Secretion is an active transport process, not driven by **<u>lipid solubility</u>**.",
-            "D": "Ion trapping applies to the **<u>ionized form</u>**."
+            "A": "Glomerular filtration delivers drug to the tubule; the described downstream process is reabsorption, not filtration.",
+            "B": "A neutral, lipid-soluble drug can diffuse from the tubular fluid back toward blood.",
+            "C": "Active secretion requires transport mechanisms and is not implied by lipid solubility alone.",
+            "D": "Ionized drug tends to have lower lipid permeability and may remain in urine."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -621,12 +621,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Small, close to plasma volume",
-          "rationale": "Drug bound to plasma albumin stays in the vascular space, so plasma concentration stays high relative to dose and the apparent Vd is small (warfarin is about 0.14 L/kg).",
+          "rationale": "Extensive plasma protein binding contributes to warfarin's relatively small apparent Vd. Its prescribing information reports about 0.14 L/kg and approximately 99% protein binding. This Vd is larger than adult plasma volume alone (~0.04 L/kg), so 'close to plasma volume' is the best comparative option rather than an exact equality; tissue binding also influences Vd. (DailyMed warfarin, Clinical Pharmacology.)",
           "choiceRationales": {
-            "A": "**<u>Equal to extracellular fluid</u>**, **<u>Very large, above total body water</u>** and **<u>Equal to total body water</u>**: Albumin binding keeps warfarin in the plasma, so its Vd is not this large.",
-            "B": "**<u>Equal to extracellular fluid</u>**, **<u>Very large, above total body water</u>** and **<u>Equal to total body water</u>**: Albumin binding keeps warfarin in the plasma, so its Vd is not this large.",
-            "C": "**<u>Equal to extracellular fluid</u>**, **<u>Very large, above total body water</u>** and **<u>Equal to total body water</u>**: Albumin binding keeps warfarin in the plasma, so its Vd is not this large.",
-            "D": "**<u>Small, close to plasma volume</u>**: Albumin-bound drug stays in the vessels, giving a Vd near plasma volume."
+            "A": "Warfarin's reported Vd is below the typical extracellular-fluid estimate of about 0.2 L/kg.",
+            "B": "A very large apparent Vd suggests extensive tissue distribution or binding, unlike warfarin's relatively small Vd.",
+            "C": "The reported Vd is well below total body water (roughly 0.6 L/kg).",
+            "D": "High plasma binding favors a small apparent Vd; the measured value is about 0.14 L/kg, not precisely plasma volume."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

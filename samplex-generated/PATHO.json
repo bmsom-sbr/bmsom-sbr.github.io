@@ -5851,12 +5851,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Malignant mesothelioma",
-          "rationale": "Lung cancer risk rises greatly when asbestos and smoking combine.",
+          "rationale": "Asbestos fibers can induce mesothelial malignancy, especially pleural and peritoneal mesothelioma. They also cause lung carcinoma and fibrotic pleuropulmonary disease. Tobacco smoking and asbestos interact strongly to increase lung carcinoma risk, but smoking does not account for the asbestos–mesothelioma association. (NCI Asbestos Exposure and Cancer Risk Fact Sheet; SEER monograph.)",
           "choiceRationales": {
-            "A": "Benzene.",
-            "B": "Aflatoxin.",
-            "C": "",
-            "D": "Aromatic amines."
+            "A": "Benzene exposure is associated with leukemia, rather than the characteristic asbestos-related malignancy.",
+            "B": "Aflatoxin is linked to hepatocellular carcinoma, not the typical asbestos lesion.",
+            "C": "Malignant mesothelioma is classically associated with asbestos exposure; retained fibers provoke tissue injury and carcinogenic changes in mesothelium.",
+            "D": "Certain aromatic amines are occupational bladder carcinogens, distinct from asbestos."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -6850,10 +6850,10 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Severe hemorrhagic fever",
-          "rationale": "It spreads through body fluids. It was first recognized in Africa.",
+          "rationale": "Ebola virus disease is an acute severe systemic febrile illness classically classified as a viral hemorrhagic fever. Initial fever and constitutional symptoms can be followed by vomiting, diarrhea, fluid loss, organ dysfunction and shock. Bleeding can develop but is not universal; absence of hemorrhage does not exclude the disease. (CDC, Clinical Features of Ebola Disease.)",
           "choiceRationales": {
-            "A": "**<u>Severe hemorrhagic fever</u>**: Ebola is a hemorrhagic fever with high mortality spread through body fluids.",
-            "B": "**<u>Mild symptoms like a common cold</u>**: Ebola is severe, not cold-like.",
+            "A": "Ebola can cause severe acute febrile systemic disease and hemorrhagic manifestations; bleeding is variable and is not needed to recognize the disease.",
+            "B": "An early illness may be nonspecific, but progressive severe systemic or gastrointestinal manifestations distinguish Ebola from a typical mild cold.",
             "C": "**<u>Flaccid paralysis without fever</u>**: Flaccid paralysis suggests poliovirus.",
             "D": "**<u>Chronic liver disease over years</u>**: Ebola is acute, not chronic."
           },
@@ -7337,11 +7337,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Cytomegalovirus",
-          "rationale": "Both nuclear and cytoplasmic inclusions are present.",
+          "rationale": "CMV infection can produce enlarged cytomegalic cells with a large intranuclear inclusion surrounded by a clear halo, creating the owl's-eye appearance. Smaller cytoplasmic inclusions may coexist; these are not themselves the owl's-eye lesion. (CDC Public Health Image Library, PHIL 958 and 23470.)",
           "choiceRationales": {
             "A": "**<u>Rabies virus</u>**: Rabies forms Negri bodies.",
             "B": "**<u>Herpes simplex</u>**: Herpes simplex causes multinucleated cells with Cowdry A inclusions.",
-            "C": "**<u>Cytomegalovirus</u>**: CMV enlarges cells and forms owl's eye nuclear and cytoplasmic inclusions.",
+            "C": "Cytomegaly and a prominent haloed intranuclear inclusion distinguish CMV; additional cytoplasmic inclusions may be seen.",
             "D": "**<u>Human papillomavirus</u>**: HPV causes koilocytes."
           },
           "questionBankCategory": "GENERATED",
@@ -7546,12 +7546,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Wuchereria or Brugia",
-          "rationale": "Adult worms block lymphatics.",
+          "rationale": "Adult Wuchereria bancrofti and Brugia species occupy lymph vessels, provoking dilation, altered lymphatic function and host inflammatory injury. Repeated inflammation, fibrosis and superimposed infections can impair lymph drainage and cause lymphedema with thickened skin (elephantiasis). The disease is not simply passive mechanical plugging by worms. (PMIDs 11686393, 1791728.)",
           "choiceRationales": {
-            "A": "Causes malaria.",
-            "B": "Causes liver fibrosis.",
-            "C": "",
-            "D": "Causes Loeffler syndrome."
+            "A": "Blood-stage and liver-stage malaria does not produce lymphatic filariasis.",
+            "B": "Schistosome egg granulomas can cause portal fibrosis; this is a different tissue process.",
+            "C": "Lymph-dwelling filarial worms produce lymphatic injury and remodeling with impaired drainage, leading to chronic lymphedema and elephantiasis.",
+            "D": "Ascaris is an intestinal roundworm with pulmonary larval migration, not a lymphatic filarial parasite."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

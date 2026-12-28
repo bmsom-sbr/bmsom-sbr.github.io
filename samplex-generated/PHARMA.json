@@ -20148,12 +20148,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "A low-dose inhaled steroid",
-          "rationale": "Persistent symptoms show uncontrolled inflammation, and ICS is the main controller.",
+          "rationale": "Treatment should contain inhaled corticosteroid rather than SABA alone. Low-dose ICS is the best option listed, but for adults with asthma the preferred GINA Track 1 regimen uses as-needed low-dose ICS-formoterol, with maintenance-and-reliever therapy when symptom frequency and risk justify it. Night waking, lung function and exacerbation history determine the starting step; confirm diagnosis and check inhaler technique and adherence. (GINA 2026 Strategy Report, Box 4-3 and Track 1.)",
           "choiceRationales": {
             "A": "**<u>More frequent SABA use</u>**: More SABA use leaves the inflammation untreated and raises risk.",
             "B": "**<u>Oral theophylline twice daily</u>**: Theophylline is a weaker add-on with a narrow therapeutic index.",
             "C": "**<u>Daily oral prednisone</u>**: Daily oral steroids are reserved for severe disease because of systemic toxicity.",
-            "D": "**<u>A low-dose inhaled steroid</u>**: Persistent symptoms show uncontrolled inflammation, and a low-dose ICS is the main controller."
+            "D": "The essential addition is inhaled anti-inflammatory treatment. A low-dose ICS is best among the listed choices; a combined ICS-formoterol regimen is preferred when available and appropriate."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -20240,9 +20240,9 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Adding an ICS to LABA + LAMA",
-          "rationale": "In COPD, ICS benefits those with frequent exacerbations and higher eosinophils.",
+          "rationale": "In exacerbation-prone COPD, blood eosinophils help estimate the likely reduction in exacerbations from adding ICS to long-acting bronchodilators. At about 300 cells/µL the expected benefit is substantial; in patients already on LABA/LAMA, GOLD supports ICS escalation at counts of at least 100 cells/µL when exacerbations persist. The response varies continuously, and pneumonia and other ICS risks should also be weighed. (GOLD 2026 Report, Figure 3.9 and ICS section.)",
           "choiceRationales": {
-            "A": "In COPD with frequent exacerbations, **<u>eosinophils</u>** of 300 or more support adding an inhaled steroid.",
+            "A": "Persistent exacerbations plus a blood eosinophil count of 300/µL strongly support adding ICS to dual bronchodilation, provided the individual benefits outweigh adverse effects.",
             "B": "**<u>Montelukast</u>** has no established role in COPD.",
             "C": "**<u>Theophylline</u>** alone is not a preferred COPD treatment.",
             "D": "Long-term **<u>oral steroids</u>** are harmful in COPD."
@@ -21094,12 +21094,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Dexamethasone",
-          "rationale": "Dexamethasone (and betamethasone) have negligible mineralocorticoid activity.",
+          "rationale": "Among these agents, dexamethasone has negligible intrinsic mineralocorticoid activity, so it causes less direct mineralocorticoid-mediated sodium retention than hydrocortisone, cortisone or fludrocortisone. It is not guaranteed to leave blood pressure or edema unchanged: systemic glucocorticoids can still cause fluid retention and hypertension, especially at higher doses. (DailyMed dexamethasone label, Cardio-Renal precautions.)",
           "choiceRationales": {
-            "A": "Hydrocortisone and cortisone have notable **<u>mineralocorticoid</u>** activity.",
+            "A": "Hydrocortisone has appreciable mineralocorticoid activity in addition to glucocorticoid activity.",
             "B": "Fludrocortisone is mostly **<u>mineralocorticoid</u>**.",
-            "C": "Hydrocortisone and cortisone have notable **<u>mineralocorticoid</u>** activity.",
-            "D": "**<u>Dexamethasone</u>** will not worsen edema or BP through salt retention."
+            "C": "Cortisone is converted to cortisol and has appreciable sodium-retaining activity compared with dexamethasone.",
+            "D": "Dexamethasone minimizes mineralocorticoid-mediated salt retention relative to the alternatives; it does not eliminate all cardiovascular or fluid-related adverse effects."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -30371,10 +30371,10 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Prefers fibrin-bound plasminogen",
-          "rationale": "tPA has little activity until bound to fibrin, so it lyses the clot with less systemic fibrinogen breakdown.",
+          "rationale": "Alteplase is tissue-type plasminogen activator. Its activation of plasminogen is enhanced by fibrin at a thrombus, producing more localized plasmin generation than a non-fibrin-selective activator such as streptokinase. Fibrin selectivity is relative, not absolute: circulating fibrinogen can fall and serious systemic bleeding can occur. (DailyMed Activase, sections 5.1 and 12.1–12.2.)",
           "choiceRationales": {
-            "A": "**<u>Streptokinase</u>** is the bacterial product, which is why it is antigenic and not clot selective.",
-            "B": "TPA is **<u>fibrin</u>** selective.",
+            "A": "Streptokinase is a bacterial protein that complexes with plasminogen; alteplase is tissue-type plasminogen activator.",
+            "B": "Binding fibrin enhances plasminogen activation within the clot; systemic proteolysis is limited but not absent.",
             "C": "Direct thrombin inhibition is the action of bivalirudin or **<u>dabigatran</u>**, not of plasminogen activators.",
             "D": "**<u>Alteplase</u>** acts on plasminogen; antiplatelet drugs are what act on platelets."
           },
@@ -31959,12 +31959,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Nausea and yellow vision",
-          "rationale": "GI upset, visual changes and almost any arrhythmia occur; Digoxin immune Fab is the antidote.",
+          "rationale": "Nausea, anorexia, vomiting and color-vision disturbances (including yellow vision) are classic clues to digoxin toxicity. Bradyarrhythmias, AV block or ventricular arrhythmias can also occur. The symptoms prompt evaluation of ECG, renal function, electrolytes and appropriately timed digoxin concentrations, not automatic antidote use. Digoxin immune Fab is for life-threatening or potentially life-threatening toxicity or overdose. (DailyMed DigiFab indications and warnings.)",
           "choiceRationales": {
             "A": "**<u>Hair loss and brittle nails</u>**: Hair and nail changes are not digoxin effects.",
-            "B": "**<u>Rising blood pressure and headache</u>**: Digoxin toxicity does not cause hypertension and headache.",
+            "B": "Hypertension with headache is not a characteristic diagnostic pairing for digoxin toxicity; brady- or tachyarrhythmias may be more informative.",
             "C": "**<u>High blood sugar and thirst</u>**: Hyperglycemia and thirst are not digoxin effects.",
-            "D": "**<u>Nausea and yellow vision</u>**: GI upset, visual changes and arrhythmias suggest toxicity; digoxin immune Fab is the antidote."
+            "D": "GI symptoms together with altered color vision support digoxin toxicity; cardiac conduction abnormalities may accompany them. Immune Fab is reserved for severe or potentially life-threatening toxicity."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -47211,10 +47211,10 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Giving key nutrients above normal needs",
-          "rationale": "Immunonutrients are fed in pharmacologic amounts to influence inflammatory and immune responses.",
+          "rationale": "Immunonutrition refers to selected nutrients supplied to modify immune and inflammatory responses rather than simply meet caloric needs. This is a definition, not a recommendation for universal high-dose supplementation in ICU patients. In REDOXS, early glutamine supplementation in adults with multiorgan failure did not improve outcomes and was associated with increased hospital and six-month mortality. Use is formulation- and patient-specific. (Heyland et al., NEJM 2013; DOI 10.1056/NEJMoa1212722.)",
           "choiceRationales": {
             "A": "**<u>Giving vitamins at recommended levels only</u>**: Recommended daily levels are ordinary nutrition, not immunonutrition.",
-            "B": "**<u>Giving key nutrients above normal needs</u>**: Nutrients like glutamine, arginine and omega-3 are given above normal needs to modulate immunity.",
+            "B": "Selected nutrients can be used to modulate immune responses at amounts beyond ordinary nutritional replacement. Benefits are indication-dependent; routine supraphysiologic glutamine in critically ill patients with multiorgan failure is not supported.",
             "C": "**<u>Fasting the patient to rest the gut</u>**: Fasting is not a form of nutrition support.",
             "D": "**<u>Giving standard calories only</u>**: Standard calories alone are ordinary nutrition support."
           },
@@ -48329,12 +48329,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Binding RANKL to block osteoclasts",
-          "rationale": "Stopping it suddenly can cause rebound vertebral fractures.",
+          "rationale": "Denosumab binds RANKL and prevents its interaction with RANK, suppressing osteoclast formation, activity and survival. Bone resorption falls, but the effect is reversible; discontinuation without planned alternative antiresorptive therapy increases the risk of vertebral fractures. Severe hypocalcemia is a boxed-warning risk in advanced CKD, especially CKD-MBD. (DailyMed Prolia label, sections 5.1, 5.6 and 12.1.)",
           "choiceRationales": {
             "A": "**<u>Raloxifene</u>** acts on estrogen receptors; denosumab does not.",
-            "B": "Inhibiting farnesyl diphosphate synthase is how **<u>bisphosphonates</u>** work.",
+            "B": "Nitrogen-containing bisphosphonates inhibit farnesyl diphosphate synthase in osteoclasts; denosumab instead neutralizes RANKL.",
             "C": "Stimulating osteoblasts is how teriparatide and **<u>abaloparatide</u>** work.",
-            "D": "**<u>Denosumab</u>** is a monoclonal antibody against RANKL, so fewer osteoclasts form."
+            "D": "A monoclonal antibody against RANKL suppresses osteoclast differentiation, function and survival, decreasing resorption."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

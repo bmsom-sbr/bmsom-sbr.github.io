@@ -12143,6 +12143,166 @@
         "sourceForm": "15",
         "sourceItem": "NBME-15-S199"
       }
+    ],
+    "NBME-01-S008": [
+      {
+        "src": "/usmle/figures/nbmsom/f1-p008-1.jpg",
+        "phase": "question",
+        "caption": "Vital signs",
+        "page": 8,
+        "sourceForm": "1",
+        "sourceItem": "NBME-01-S008"
+      }
+    ],
+    "NBME-01-S020": [
+      {
+        "src": "/usmle/figures/nbmsom/f1-p020-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 20,
+        "sourceForm": "1",
+        "sourceItem": "NBME-01-S020"
+      }
+    ],
+    "NBME-01-S025": [
+      {
+        "src": "/usmle/figures/nbmsom/f1-p025-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 25,
+        "sourceForm": "1",
+        "sourceItem": "NBME-01-S025"
+      }
+    ],
+    "NBME-01-S027": [
+      {
+        "src": "/usmle/figures/nbmsom/f1-p027-1.jpg",
+        "phase": "question",
+        "caption": "Study data",
+        "page": 27,
+        "sourceForm": "1",
+        "sourceItem": "NBME-01-S027"
+      }
+    ],
+    "NBME-01-S035": [
+      {
+        "src": "/usmle/figures/nbmsom/f1-p035-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 35,
+        "sourceForm": "1",
+        "sourceItem": "NBME-01-S035"
+      }
+    ],
+    "NBME-01-S038": [
+      {
+        "src": "/usmle/figures/nbmsom/f1-p038-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 38,
+        "sourceForm": "1",
+        "sourceItem": "NBME-01-S038"
+      }
+    ],
+    "NBME-01-S045": [
+      {
+        "src": "/usmle/figures/nbmsom/f1-p045-1.jpg",
+        "phase": "question",
+        "caption": "Free energy values",
+        "page": 45,
+        "sourceForm": "1",
+        "sourceItem": "NBME-01-S045"
+      }
+    ],
+    "NBME-01-S054": [
+      {
+        "src": "/usmle/figures/nbmsom/f1-p054-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 54,
+        "sourceForm": "1",
+        "sourceItem": "NBME-01-S054"
+      }
+    ],
+    "NBME-01-S114": [
+      {
+        "src": "/usmle/figures/nbmsom/f1-p114-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 114,
+        "sourceForm": "1",
+        "sourceItem": "NBME-01-S114"
+      }
+    ],
+    "NBME-01-S121": [
+      {
+        "src": "/usmle/figures/nbmsom/f1-p121-1.jpg",
+        "phase": "question",
+        "caption": "Vital signs",
+        "page": 121,
+        "sourceForm": "1",
+        "sourceItem": "NBME-01-S121"
+      }
+    ],
+    "NBME-01-S126": [
+      {
+        "src": "/usmle/figures/nbmsom/f1-p126-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 126,
+        "sourceForm": "1",
+        "sourceItem": "NBME-01-S126"
+      }
+    ],
+    "NBME-01-S163": [
+      {
+        "src": "/usmle/figures/nbmsom/f1-p163-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 163,
+        "sourceForm": "1",
+        "sourceItem": "NBME-01-S163"
+      }
+    ],
+    "NBME-01-S167": [
+      {
+        "src": "/usmle/figures/nbmsom/f1-p167-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 167,
+        "sourceForm": "1",
+        "sourceItem": "NBME-01-S167"
+      }
+    ],
+    "NBME-01-S193": [
+      {
+        "src": "/usmle/figures/nbmsom/f1-p193-1.jpg",
+        "phase": "question",
+        "caption": "Vital signs",
+        "page": 193,
+        "sourceForm": "1",
+        "sourceItem": "NBME-01-S193"
+      }
+    ],
+    "NBME-01-S195": [
+      {
+        "src": "/usmle/figures/nbmsom/f1-p195-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 195,
+        "sourceForm": "1",
+        "sourceItem": "NBME-01-S195"
+      }
+    ],
+    "NBME-01-S201": [
+      {
+        "src": "/usmle/figures/nbmsom/f1-p201-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 201,
+        "sourceForm": "1",
+        "sourceItem": "NBME-01-S201"
+      }
     ]
   },
   "displayCorrections": {
@@ -14165,6 +14325,130 @@
         "D": "Osteoblast activity: ↓; Osteoclast activity: ↑; RANKL concentration: ↑",
         "E": "Osteoblast activity: ↓; Osteoclast activity: ↑; RANKL concentration: ↓",
         "F": "Osteoblast activity: ↓; Osteoclast activity: ↓; RANKL concentration: ↓"
+      },
+      "replaceChoices": true
+    },
+    "NBME-01-S008": {
+      "stem": "A 50-year-old man has a 10-year history of poorly controlled hypertension. Vital signs are shown.\n\nWith the patient in the left lateral decubitus position, a late diastolic sound is heard best with the bell at the apex. Which of the following is the most likely explanation for this auscultatory finding?"
+    },
+    "NBME-01-S020": {
+      "stem": "A 72-year-old man comes to the physician because of an 8-month history of feeling light-headed when he stands up. Blood pressure is 130/85 mm Hg while supine and 94/64 mm Hg while standing. High-dose fludrocortisone therapy is started. After 5 days of treatment, laboratory studies are most likely to show which of the following changes?",
+      "choices": {
+        "A": "Serum K⁺: ↓; Serum renin: ↑; Urine K⁺ excretion: ↑",
+        "B": "Serum K⁺: ↓; Serum renin: ↑; Urine K⁺ excretion: ↓",
+        "C": "Serum K⁺: ↓; Serum renin: ↓; Urine K⁺ excretion: ↑",
+        "D": "Serum K⁺: ↑; Serum renin: ↑; Urine K⁺ excretion: ↓",
+        "E": "Serum K⁺: ↑; Serum renin: ↓; Urine K⁺ excretion: ↑",
+        "F": "Serum K⁺: ↑; Serum renin: ↓; Urine K⁺ excretion: ↓"
+      },
+      "replaceChoices": true
+    },
+    "NBME-01-S025": {
+      "stem": "A 4-month-old boy is admitted to the hospital with disseminated candidiasis. He has had several episodes of upper respiratory viral infections and has a history of tetany. Two months ago, his serum calcium concentration was 2.0 mg/dL. Truncus arteriosus was diagnosed. He was given vitamin D and calcium supplements and was discharged at 1 month of age. Which of the following sets of laboratory findings is most likely at this time?",
+      "choices": {
+        "A": "Gamma globulins: Decreased; Peripheral lymphocytes: decreased; Mediastinal shadow on x-ray films: narrowed",
+        "B": "Gamma globulins: Normal; Peripheral lymphocytes: decreased; Mediastinal shadow on x-ray films: widened",
+        "C": "Gamma globulins: Normal; Peripheral lymphocytes: decreased; Mediastinal shadow on x-ray films: narrowed",
+        "D": "Gamma globulins: Increased; Peripheral lymphocytes: increased; Mediastinal shadow on x-ray films: widened",
+        "E": "Gamma globulins: Increased; Peripheral lymphocytes: increased; Mediastinal shadow on x-ray films: narrowed"
+      },
+      "replaceChoices": true
+    },
+    "NBME-01-S027": {
+      "stem": "The prevalence of breast cancer is compared in two groups of women based on parity. The following data are obtained at age 70 in both groups.\n\nBased on these data, what is the relative risk (risk ratio) for development of breast cancer in childless women compared with women who have children?"
+    },
+    "NBME-01-S035": {
+      "stem": "The presence of which of the following is characteristic of the infectious agent of bovine spongiform encephalopathy?",
+      "choices": {
+        "A": "RNA: +; DNA: +; Protein: +",
+        "B": "RNA: +; DNA: +; Protein: −",
+        "C": "RNA: +; DNA: −; Protein: +",
+        "D": "RNA: +; DNA: −; Protein: −",
+        "E": "RNA: −; DNA: +; Protein: +",
+        "F": "RNA: −; DNA: +; Protein: −",
+        "G": "RNA: −; DNA: −; Protein: −",
+        "H": "RNA: −; DNA: −; Protein: +"
+      },
+      "replaceChoices": true
+    },
+    "NBME-01-S038": {
+      "stem": "A 25-year-old woman has had generalized bone pain for 9 years. She has frequent episodes of loose bulky stools. Examination shows muscle weakness and a distended abdomen. X-ray films show generalized demineralization of bones, absence of the lamina dura, and fracture-like lines in the bones of the feet. Which of the following sets of findings in serum is most likely in this patient?",
+      "choices": {
+        "A": "Calcium: ↓; Phosphorus: ↓; Alkaline phosphatase: ↑; Parathyroid hormone: ↑",
+        "B": "Calcium: ↓; Phosphorus: ↑; Alkaline phosphatase: ↑; Parathyroid hormone: ↓",
+        "C": "Calcium: ↓; Phosphorus: ↑; Alkaline phosphatase: ↑; Parathyroid hormone: ↑",
+        "D": "Calcium: ↑; Phosphorus: ↓; Alkaline phosphatase: ↓; Parathyroid hormone: ↓",
+        "E": "Calcium: ↑; Phosphorus: ↓; Alkaline phosphatase: ↓; Parathyroid hormone: ↑"
+      },
+      "replaceChoices": true
+    },
+    "NBME-01-S045": {
+      "stem": "From the values given in the table, which compound in the overall metabolic pathway V ↔ W ↔ X ↔ Y ↔ Z will accumulate in the largest amount at equilibrium?"
+    },
+    "NBME-01-S054": {
+      "stem": "A 32-year-old man has had malaise, a low-grade fever, and a 4.5-kg (10-lb) weight loss over the past 3 months. He has unilateral cervical lymphadenopathy. Laboratory study results are shown.\n\nExamination of tissue obtained on biopsy of a lymph node shows Hodgkin’s disease, nodular sclerosing type. The most likely cause of the anemia is:"
+    },
+    "NBME-01-S114": {
+      "stem": "An asymptomatic 42-year-old man with essential hypertension is started on an angiotensin-converting enzyme inhibitor. Which of the following shows the most likely effect of treatment on circulating levels of aldosterone, renin, and bradykinin?",
+      "choices": {
+        "A": "Aldosterone: ↓; Renin: ↓; Bradykinin: ↓",
+        "B": "Aldosterone: ↓; Renin: ↓; Bradykinin: ↑",
+        "C": "Aldosterone: ↓; Renin: ↑; Bradykinin: ↑",
+        "D": "Aldosterone: ↑; Renin: ↑; Bradykinin: no change",
+        "E": "Aldosterone: ↑; Renin: ↑; Bradykinin: ↑",
+        "F": "Aldosterone: ↑; Renin: ↑; Bradykinin: ↓"
+      },
+      "replaceChoices": true
+    },
+    "NBME-01-S121": {
+      "stem": "A 22-year-old woman comes to the emergency department because she has had fever, dysuria, and flank pain for the past 2 days. Vital signs are shown.\n\nShe has anuria. Blood cultures grow Escherichia coli. Intravenous broad-spectrum antibiotic therapy is started. Which of the following cytokines contribute to her current illness?"
+    },
+    "NBME-01-S126": {
+      "stem": "A 32-year-old woman with pulmonary fibrosis is most likely to minimize the work of breathing by using which of the following breathing patterns?",
+      "choices": {
+        "A": "Respiratory frequency: ↓; Tidal volume: ↓",
+        "B": "Respiratory frequency: ↓; Tidal volume: normal",
+        "C": "Respiratory frequency: ↓; Tidal volume: ↑",
+        "D": "Respiratory frequency: Normal; Tidal volume: ↓",
+        "E": "Respiratory frequency: Normal; Tidal volume: normal",
+        "F": "Respiratory frequency: Normal; Tidal volume: ↑",
+        "G": "Respiratory frequency: ↑; Tidal volume: ↓",
+        "H": "Respiratory frequency: ↑; Tidal volume: normal",
+        "I": "Respiratory frequency: ↑; Tidal volume: ↑"
+      },
+      "replaceChoices": true
+    },
+    "NBME-01-S163": {
+      "stem": "Which of the following best describes the movement of Na⁺ and K⁺ during one cycle of the Na⁺-K⁺ pump (ATPase) in neurons?",
+      "choices": {
+        "A": "Na⁺: 2 in; K⁺: 2 out",
+        "B": "Na⁺: 2 in; K⁺: 3 out",
+        "C": "Na⁺: 3 in; K⁺: 2 out",
+        "D": "Na⁺: 2 out; K⁺: 2 in",
+        "E": "Na⁺: 3 out; K⁺: 2 in"
+      },
+      "replaceChoices": true
+    },
+    "NBME-01-S167": {
+      "stem": "A 22-year-old woman is participating in a study that measures renal function. Evaluation of serum and urine shows the following results.\n\nAssuming a urine flow of 1 mL/min, which of the following best represents her filtration fraction?"
+    },
+    "NBME-01-S193": {
+      "stem": "A 55-year-old man with a 10-year history of poorly controlled hypertension has had increasing dyspnea for the past 3 days. Last night he slept sitting in a chair. Vital signs are shown.\n\nThe apical impulse is felt 2 cm lateral to the midclavicular line in the sixth intercostal space. Over the apex, there is an early diastolic low-frequency sound after S₂. This sound is most likely:"
+    },
+    "NBME-01-S195": {
+      "stem": "A 32-year-old woman who is an editor for a publishing company comes to the physician because of intermittent diarrhea for the past 10 years, which occurs three to four times per year, lasts 2 to 4 days, and is associated with deadlines at work. During these episodes, the stool is loose and contains no melena or bright blood. Between episodes of diarrhea, she occasionally has one bowel movement every 4 to 7 days; the stool is hard and \"pellet-like.\" She drinks one glass of wine daily. Physical examination shows no abnormalities. Laboratory study results are shown.\n\nWhich of the following is the most likely diagnosis?"
+    },
+    "NBME-01-S201": {
+      "stem": "A 14-month-old girl is brought to the physician’s office by her father for a well-child visit. The father is concerned because his older daughter started to walk when she was 10 months old, and this child has only just started to walk. She can say five words, pick up a piece of cereal with her thumb and index finger, scribble, and pile two blocks. Which of the following best describes her development?",
+      "choices": {
+        "A": "Cognitive: Delayed; Motor: delayed; Social: delayed",
+        "B": "Cognitive: Delayed; Motor: delayed; Social: normal",
+        "C": "Cognitive: Delayed; Motor: normal; Social: delayed",
+        "D": "Cognitive: Delayed; Motor: normal; Social: normal",
+        "E": "Cognitive: Normal; Motor: delayed; Social: delayed",
+        "F": "Cognitive: Normal; Motor: delayed; Social: normal",
+        "G": "Cognitive: Normal; Motor: normal; Social: delayed",
+        "H": "Cognitive: Normal; Motor: normal; Social: normal"
       },
       "replaceChoices": true
     }

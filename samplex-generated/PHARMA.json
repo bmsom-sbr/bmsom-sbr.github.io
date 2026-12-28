@@ -50162,9 +50162,9 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Reducing appetite and intake",
-          "rationale": "Nausea is common early.",
+          "rationale": "GLP-1 receptor agonism reduces hunger and increases satiety, decreasing energy intake. Gastric emptying may slow, but sustained weight loss does not require persistent gastric slowing or higher resting energy expenditure. Nausea is an adverse effect, not the intended mechanism. (Semaglutide prescribing information; PMIDs 28266779, 33269530.)",
           "choiceRationales": {
-            "A": "**<u>Reducing appetite and intake</u>**: GLP-1 agonists slow gastric emptying and act centrally to reduce appetite.",
+            "A": "Greater satiety and reduced hunger lower caloric intake; delayed gastric emptying may contribute, particularly early in therapy.",
             "B": "**<u>Inhibiting intestinal fat absorption</u>**: Fat absorption is blocked by orlistat.",
             "C": "**<u>Raising metabolic rate through thyroid</u>**: GLP-1 agonists do not act through the thyroid.",
             "D": "**<u>Increasing urinary glucose excretion</u>**: Urinary glucose loss is how SGLT2 inhibitors act."
@@ -50335,12 +50335,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Linagliptin",
-          "rationale": "Linagliptin is mainly excreted in bile.",
+          "rationale": "Linagliptin needs no renal dose adjustment because elimination is predominantly via the enterohepatic route rather than the kidney. In a human radiolabel study, roughly 80% of administered radioactivity was eliminated through the enterohepatic system and 5% in urine. (DailyMed Tradjenta, sections 8.6 and 12.3.)",
           "choiceRationales": {
             "A": "**<u>Sitagliptin</u>** needs adjustment.",
             "B": "Alogliptin needs adjustment.",
             "C": "**<u>Saxagliptin</u>** needs adjustment.",
-            "D": "**<u>Linagliptin</u>** is not renally cleared."
+            "D": "Linagliptin has limited renal elimination (about 5% urinary recovery), unlike other listed DPP-4 inhibitors; its labeled dose does not require adjustment for renal impairment."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -56436,11 +56436,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Vitamin K plus PCC",
-          "rationale": "Vitamin K alone takes hours to work.",
+          "rationale": "Major warfarin-associated bleeding requiring immediate reversal is managed with interruption of warfarin, bleeding-source control, intravenous vitamin K, and rapid clotting-factor replacement with four-factor PCC. PCC rapidly restores vitamin K-dependent factors; vitamin K enables sustained hepatic synthesis and prevents rebound anticoagulation. Plasma is an alternative when four-factor PCC is unavailable. (2020 ACC Expert Consensus Decision Pathway.)",
           "choiceRationales": {
             "A": "**<u>Naloxone</u>** reverses opioids.",
             "B": "**<u>Protamine</u>** reverses heparin, not warfarin.",
-            "C": "**<u>Vitamin K</u>** restores clotting factor synthesis and PCC replaces factors quickly in major bleeding.",
+            "C": "Four-factor PCC rapidly provides factors II, VII, IX and X; concurrent IV vitamin K restores ongoing synthesis. Vitamin K alone is too slow for urgent major bleeding.",
             "D": "**<u>Deferoxamine</u>** treats iron poisoning."
           },
           "questionBankCategory": "GENERATED",
@@ -56494,11 +56494,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Octreotide",
-          "rationale": "Octreotide stops further insulin release from the pancreas.",
+          "rationale": "Sulfonylureas stimulate pancreatic beta-cell insulin secretion, which can persist after initial glucose replacement. Dextrose corrects the immediate hypoglycemia but may also stimulate further insulin release, leading to recurrence. Octreotide suppresses insulin secretion and is an adjunct to glucose replacement with ongoing glucose monitoring. (PMIDs 17764782, 8445035.)",
           "choiceRationales": {
             "A": "Masks symptoms.",
             "B": "Effect is brief.",
-            "C": "**<u>Octreotide</u>**.",
+            "C": "The somatostatin analogue suppresses further insulin release and reduces recurrent sulfonylurea-related hypoglycemia after initial glucose correction.",
             "D": "Worsens **<u>hypoglycemia</u>**."
           },
           "questionBankCategory": "GENERATED",
@@ -57118,9 +57118,9 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Inhibiting calcineurin in T cells",
-          "rationale": "They do not cause skin atrophy, so they are useful on the face.",
+          "rationale": "Tacrolimus and pimecrolimus bind FKBP-12 and inhibit calcineurin phosphatase activity. NFAT remains phosphorylated and cannot efficiently enter the nucleus, reducing transcription of T-cell inflammatory cytokines such as IL-2. As nonsteroidal topical immunomodulators, they do not have the same skin-atrophy mechanism as topical glucocorticoids. (DailyMed tacrolimus ointment and pimecrolimus cream.)",
           "choiceRationales": {
-            "A": "**<u>Inhibiting calcineurin in T cells</u>**: Tacrolimus and pimecrolimus block calcineurin and T-cell activation.",
+            "A": "FKBP-12 binding produces a complex that inhibits calcineurin, limiting NFAT-dependent cytokine transcription and T-cell activation.",
             "B": "**<u>Blocking ergosterol synthesis in fungi</u>**: Blocking ergosterol synthesis is the action of azole antifungals.",
             "C": "**<u>Activating toll-like receptors on cells</u>**: Activating toll-like receptors is the action of imiquimod.",
             "D": "**<u>Binding glucocorticoid receptors in skin</u>**: Binding glucocorticoid receptors is how steroids act; these drugs avoid steroid atrophy."

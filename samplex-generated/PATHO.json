@@ -7217,12 +7217,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Foamy macrophages with bacilli",
-          "rationale": "Weak T-cell immunity cannot form granulomas. Granulomas are few.",
+          "rationale": "Advanced HIV can impair effective cell-mediated containment of disseminated Mycobacterium avium complex. A characteristic tissue finding is broad aggregates of pale, foamy or striated macrophages loaded with acid-fast bacilli. Well-formed granulomas are often sparse but can occur; immune recovery may change the inflammatory pattern. (PMIDs 3596587, 9387480.)",
           "choiceRationales": {
             "A": "**<u>No visible organisms</u>**: MAI organisms are abundant.",
-            "B": "**<u>Foamy macrophages with bacilli</u>**: Weak T-cell immunity leaves macrophages stuffed with bacilli and few granulomas.",
-            "C": "**<u>Neutrophilic abscesses</u>**: MAI does not form neutrophilic abscesses.",
-            "D": "**<u>Well-formed caseating granulomas</u>**: Well-formed granulomas need intact T-cell immunity."
+            "B": "Numerous acid-fast bacilli within foamy macrophages are the characteristic finding when cell-mediated immunity is severely impaired.",
+            "C": "A neutrophil-predominant abscess is not the classic pattern of disseminated MAC in advanced HIV.",
+            "D": "Well-formed necrotizing granulomas are less characteristic in severe immunosuppression but are not impossible."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -7666,12 +7666,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Microscopic agglutination",
-          "rationale": "Weil disease is the severe icteric form.",
+          "rationale": "The microscopic agglutination test (MAT) is the reference serologic method for leptospirosis. It detects serum antibodies that agglutinate Leptospira serovars. Antibody sensitivity increases in the second week, so paired sera may be needed; PCR on blood early in illness can establish the diagnosis before a robust antibody response. (CDC Yellow Book, Leptospirosis.)",
           "choiceRationales": {
-            "A": "Rickettsia.",
-            "B": "EBV.",
-            "C": "Typhoid.",
-            "D": ""
+            "A": "A historical rickettsial serologic assay using Proteus antigens, not a Leptospira assay.",
+            "B": "A heterophile antibody assay used for infectious mononucleosis, not leptospirosis.",
+            "C": "An agglutination assay associated with enteric fever, not the reference test for leptospirosis.",
+            "D": "MAT assesses antibody-mediated agglutination of Leptospira and is the reference serologic test."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -8179,12 +8179,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Concentric LV hypertrophy",
-          "rationale": "Sarcomeres are added in parallel.",
+          "rationale": "Sustained pressure overload increases systolic wall stress. During compensated remodeling, myocytes increase cross-sectional area by adding contractile units in parallel, yielding a thicker ventricular wall relative to chamber size: concentric hypertrophy. Chronic volume overload more typically increases chamber size through longitudinal growth; decompensation can ultimately produce dilation even after pressure overload. (PMIDs 20447409, 22639476.)",
           "choiceRationales": {
-            "A": "Not the response.",
-            "B": "Volume overload.",
-            "C": "",
-            "D": "Not the response."
+            "A": "Wall thinning is not the typical early adaptive response to sustained LV pressure overload.",
+            "B": "Eccentric remodeling with chamber enlargement is classically associated with sustained volume overload.",
+            "C": "Parallel sarcomere addition increases cardiomyocyte width and relative LV wall thickness.",
+            "D": "Systemic hypertension predominantly loads the left ventricle; right ventricular atrophy is not its characteristic adaptation."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -8844,12 +8844,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Type II pneumocytes proliferate",
-          "rationale": "Some patients go on to fibrosis.",
+          "rationale": "Diffuse alveolar damage, a common histologic pattern in ARDS, evolves from an exudative injury with edema and hyaline membranes to a proliferative/organizing phase in which surviving type II alveolar epithelial cells proliferate and fibroblasts become prominent. The stages can overlap; fibrosis is variable rather than inevitable. (Autopsy cohorts, PMIDs 24429204, 23896934.)",
           "choiceRationales": {
-            "A": "**<u>Hyaline membranes form for the first time</u>**, **<u>Edema is the only change present</u>** and **<u>Neutrophils first appear in the alveoli</u>**: Edema, neutrophils and new hyaline membranes belong to the early exudative phase.",
-            "B": "**<u>Hyaline membranes form for the first time</u>**, **<u>Edema is the only change present</u>** and **<u>Neutrophils first appear in the alveoli</u>**: Edema, neutrophils and new hyaline membranes belong to the early exudative phase.",
-            "C": "**<u>Type II pneumocytes proliferate</u>**: In the organizing phase type II cells proliferate and fibroblasts lay down collagen.",
-            "D": "**<u>Hyaline membranes form for the first time</u>**, **<u>Edema is the only change present</u>** and **<u>Neutrophils first appear in the alveoli</u>**: Edema, neutrophils and new hyaline membranes belong to the early exudative phase."
+            "A": "Hyaline membranes characteristically appear in the acute exudative phase and can persist during organization.",
+            "B": "Edema is prominent in early exudative injury, but organization includes active epithelial repair and fibroblastic changes.",
+            "C": "Type II pneumocytes proliferate to restore the damaged alveolar lining during the organizing phase.",
+            "D": "Inflammatory cell recruitment occurs during early injury; first neutrophil appearance does not define the organizing phase."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9026,12 +9026,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Gland-to-wall thickness ratio",
-          "rationale": "It is raised in chronic bronchitis.",
+          "rationale": "The Reid index is the thickness of the bronchial submucosal mucous gland layer divided by the wall thickness measured from the epithelial basement membrane to the perichondrium of the cartilage at the same site. Submucosal gland enlargement in chronic bronchitis increases this ratio. It is a histologic index, not a spirometric measure. (Reid, Thorax 1960; PMID 14437095; PMCID PMC5370700.)",
           "choiceRationales": {
-            "A": "**<u>Size of the alveolar spaces</u>**, **<u>Bronchial smooth muscle thickness</u>** and **<u>Goblet cells in the alveoli</u>**: Alveolar size, smooth muscle and goblet cells are not what the Reid index measures.",
-            "B": "**<u>Size of the alveolar spaces</u>**, **<u>Bronchial smooth muscle thickness</u>** and **<u>Goblet cells in the alveoli</u>**: Alveolar size, smooth muscle and goblet cells are not what the Reid index measures.",
-            "C": "**<u>Gland-to-wall thickness ratio</u>**: The Reid index is mucous gland thickness over bronchial wall thickness.",
-            "D": "**<u>Size of the alveolar spaces</u>**, **<u>Bronchial smooth muscle thickness</u>** and **<u>Goblet cells in the alveoli</u>**: Alveolar size, smooth muscle and goblet cells are not what the Reid index measures."
+            "A": "Airspace enlargement is a feature of emphysema, not the gland-to-wall index.",
+            "B": "Smooth muscle thickness is not the numerator in the Reid index.",
+            "C": "It quantifies the proportion of the bronchial wall between the epithelial basement membrane and cartilage occupied by the mucous gland layer.",
+            "D": "Goblet-cell hyperplasia may contribute to excess mucus but does not enter the Reid index."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9266,12 +9266,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Tuberculosis",
-          "rationale": "Silica impairs macrophage killing.",
+          "rationale": "Crystalline silica exposure disrupts pulmonary macrophage function and host control of Mycobacterium tuberculosis. Both epidemiologic studies of silicotic workers and experimental macrophage studies support a substantially increased TB risk. This association is distinct from the strong association between asbestos exposure and mesothelioma. (PMIDs 2303918, 24278357.)",
           "choiceRationales": {
-            "A": "Asbestos.",
-            "B": "Not linked.",
-            "C": "",
-            "D": "Not linked."
+            "A": "Mesothelioma is classically linked to asbestos exposure rather than crystalline silica.",
+            "B": "Structural airway disease can coexist, but it is not the characteristic infectious risk highlighted in silicosis.",
+            "C": "Silica-associated impairment of pulmonary host defense predisposes to active pulmonary tuberculosis.",
+            "D": "Asthma is an inflammatory airway disease, not the hallmark infection associated with silicosis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

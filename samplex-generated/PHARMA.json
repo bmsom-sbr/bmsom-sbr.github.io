@@ -5249,10 +5249,10 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Oxybutynin",
-          "rationale": "Oxybutynin blocks M3 receptors on the detrusor, reducing involuntary contractions.",
+          "rationale": "Oxybutynin antagonizes muscarinic acetylcholine signaling in bladder smooth muscle, reducing involuntary detrusor contractions and urgency and increasing bladder capacity. It is not exclusively an M3-selective drug; dry mouth, constipation and urinary retention reflect antimuscarinic effects elsewhere. (DailyMed oxybutynin chloride extended-release, sections 5, 6 and 12.)",
           "choiceRationales": {
             "A": "**<u>Neostigmine</u>** increases bladder activity.",
-            "B": "**<u>Oxybutynin</u>** relaxes the detrusor.",
+            "B": "Inhibiting muscarinic signaling relaxes detrusor smooth muscle, delays urgency and reduces involuntary bladder contractions; it does not selectively act only at M3 receptors.",
             "C": "Pilocarpine is a **<u>muscarinic agonist</u>**.",
             "D": "**<u>Bethanechol</u>** contracts the bladder and treats retention."
           },
@@ -5310,11 +5310,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Stimulates M3 receptors on the detrusor",
-          "rationale": "Bethanechol is a muscarinic agonist resistant to cholinesterase. It contracts the detrusor and has little nicotinic action.",
+          "rationale": "Bethanechol directly stimulates muscarinic receptors, including M3 receptors that mediate detrusor contraction, and resists hydrolysis by cholinesterase. Its labeled use in postoperative urinary retention is restricted to nonobstructive functional retention; mechanical outflow obstruction and situations in which bladder contraction would be unsafe must be excluded. (DailyMed bethanechol chloride, indications and contraindications.)",
           "choiceRationales": {
             "A": "It acts directly, not through **<u>cholinesterase</u>** inhibition.",
             "B": "Alpha-1 blockade describes **<u>tamsulosin</u>**.",
-            "C": "It is a **<u>muscarinic agonist</u>**.",
+            "C": "A direct muscarinic agonist increases detrusor tone and aids emptying in selected nonobstructive retention; it should not be used to force urine against a mechanical obstruction.",
             "D": "Bethanechol activates **<u>muscarinic receptors</u>**; it does not block nicotinic ones."
           },
           "questionBankCategory": "GENERATED",
@@ -5368,9 +5368,9 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Pilocarpine",
-          "rationale": "Pilocarpine is lipid-soluble and stimulates salivary glands. Cevimeline is used the same way.",
+          "rationale": "Orally administered pilocarpine is a direct muscarinic agonist that increases exocrine secretions, including saliva. Clinical studies show increased salivary flow and benefit for xerostomia in Sjögren syndrome. Cevimeline is another muscarinic agonist used for this indication, but pilocarpine is the listed answer. Systemic muscarinic adverse effects include sweating. (DailyMed pilocarpine hydrochloride tablets, Clinical Pharmacology and Clinical Studies.)",
           "choiceRationales": {
-            "A": "**<u>Pilocarpine</u>** treats xerostomia.",
+            "A": "Pilocarpine stimulates salivary gland muscarinic receptors and is orally active for dry mouth associated with Sjögren syndrome.",
             "B": "Carbachol is used mainly in the eye.",
             "C": "Methacholine is used for **<u>bronchial</u>** challenge testing.",
             "D": "**<u>Bethanechol</u>** is a quaternary choline ester."
@@ -5903,12 +5903,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Glucagon",
-          "rationale": "Glucagon raises cAMP in the heart through its own receptor, bypassing the blocked beta receptors.",
+          "rationale": "Glucagon activates its own receptor and increases cardiac cAMP independently of beta-adrenergic receptor signaling, which can support cardiac function despite beta blockade. In refractory anaphylaxis in a patient taking a beta blocker, parenteral glucagon may be considered as an adjunct; supporting clinical evidence is limited. It does not replace epinephrine, intravenous fluids or appropriate emergency resuscitation. (World Allergy Organization guidance 2020, PMID 33204386.)",
           "choiceRationales": {
             "A": "More beta **<u>blockade</u>** would make it worse.",
             "B": "Atropine treats **<u>bradycardia</u>** but not the shock itself.",
             "C": "**<u>Phentolamine</u>** would worsen hypotension.",
-            "D": "**<u>Glucagon</u>** bypasses beta blockade."
+            "D": "Glucagon can bypass beta-receptor blockade and is an adjunct to emergency resuscitation in selected epinephrine-refractory cases, not first-line anaphylaxis monotherapy."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -6083,12 +6083,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "To avoid first-dose fainting",
-          "rationale": "Alpha-1 blockade can drop the pressure sharply on standing with the first dose, so it is taken lying down at night.",
+          "rationale": "Prazosin blocks vascular alpha-1 receptors, interfering with reflex vasoconstriction on standing. Initial doses can therefore cause abrupt symptomatic orthostatic hypotension or syncope, commonly soon after the first dose. Bedtime initiation reduces exposure to upright activity during the highest-risk period, but cannot eliminate the risk; a low initial dose, gradual titration and standing precautions are also important. (DailyMed prazosin hydrochloride, warnings and dosage.)",
           "choiceRationales": {
-            "A": "The first dose can cause marked **<u>orthostatic hypotension</u>** and syncope, so it is taken lying down at night.",
-            "B": "Prazosin has **<u>no effect</u>** on blood glucose.",
+            "A": "The first-dose phenomenon is orthostatic hypotension and possible syncope from impaired compensatory vasoconstriction; bedtime timing reduces risk without eliminating it.",
+            "B": "Hypoglycemia is not the reason for bedtime initiation; the principal early concern is symptomatic hypotension.",
             "C": "**<u>Prazosin</u>** can improve urine flow in BPH, but nocturia is not why the first dose is timed.",
-            "D": "**<u>Prazosin</u>** is not significantly sedating."
+            "D": "Drowsiness can occur, but preventing injury from hypotension and syncope is the rationale for first-dose timing."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -6112,10 +6112,10 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Alpha-1A receptors in the prostate",
-          "rationale": "Alpha-1A receptors dominate in prostate smooth muscle, so tamsulosin relaxes it with less effect on blood pressure.",
+          "rationale": "Tamsulosin preferentially antagonizes alpha-1A and alpha-1D receptors over alpha-1B, with alpha-1A being an important receptor in prostatic smooth muscle. This reduces dynamic resistance to urine flow in benign prostatic hyperplasia. Relative uroselectivity does not eliminate vascular effects: orthostatic hypotension and even syncope can occur, particularly when starting or restarting therapy. (PMIDs 9294627, 22223340 and 24192967; DailyMed tamsulosin.)",
           "choiceRationales": {
-            "A": "Vascular alpha-1B blockade causes **<u>hypotension</u>**.",
-            "B": "It targets **<u>prostate</u>** alpha-1A.",
+            "A": "Vascular alpha-1B blockade contributes to hypotension; tamsulosin has relatively less affinity for this subtype, not complete vascular sparing.",
+            "B": "Alpha-1A receptor antagonism in prostate smooth muscle helps relieve dynamic bladder outlet resistance; tamsulosin also has substantial alpha-1D activity.",
             "C": "Alpha-2 **<u>blockade</u>** is not used for BPH.",
             "D": "Beta-2 receptors are not the target."
           },
@@ -6346,12 +6346,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "They mask the warning signs of hypoglycemia",
-          "rationale": "The adrenergic warning signs of hypoglycemia are blunted, and recovery from it can be slowed. Sweating is cholinergic and stays.",
+          "rationale": "Beta blockade can reduce adrenergic indicators of hypoglycemia, particularly palpitations, tachycardia and tremor, making an episode less recognizable. Sweating is sympathetically cholinergic and often remains or becomes more pronounced; not all warning symptoms disappear. Nonselective beta blockers can also impair glucose recovery, though effects differ by agent. (PMIDs 1974143, 85053 and 6125193.)",
           "choiceRationales": {
             "A": "**<u>They cause hyperglycemia that cannot be treated</u>**: Beta blockers do not cause untreatable hyperglycemia.",
             "B": "**<u>They cause diabetic ketoacidosis</u>**: Beta blockers do not cause ketoacidosis.",
-            "C": "**<u>They raise insulin secretion</u>**: Beta blockade tends to reduce, not raise, insulin secretion.",
-            "D": "**<u>They mask the warning signs of hypoglycemia</u>**: Beta blockade hides the tachycardia and tremor that warn of hypoglycemia."
+            "C": "Effects on insulin secretion vary by agent; stimulation of insulin release is not the principal reason for caution.",
+            "D": "Beta blockade can blunt tachycardia, palpitations and tremor, whereas sweating and other symptoms may persist. Hypoglycemia awareness is not necessarily abolished."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -6404,12 +6404,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Pindolol",
-          "rationale": "Pindolol and acebutolol are partial agonists, so they cause less resting bradycardia and less lipid change than pure antagonists.",
+          "rationale": "Pindolol combines beta-receptor blockade with partial agonist activity at the same receptor. This intrinsic sympathomimetic activity permits some basal signaling when catecholamine tone is low, so resting heart rate generally falls less than with beta blockers without ISA. It still inhibits responses to adrenergic stimulation and is not an unrestricted beta agonist. (DailyMed pindolol, Clinical Pharmacology.)",
           "choiceRationales": {
             "A": "**<u>Propranolol</u>** is a pure nonselective antagonist.",
             "B": "**<u>Atenolol</u>** is a pure beta-1 antagonist.",
             "C": "**<u>Metoprolol</u>** is a pure beta-1 antagonist.",
-            "D": "**<u>Pindolol</u>** has intrinsic sympathomimetic activity."
+            "D": "Pindolol is a nonselective beta blocker with partial agonist activity, expressed clinically as a smaller reduction in resting heart rate."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

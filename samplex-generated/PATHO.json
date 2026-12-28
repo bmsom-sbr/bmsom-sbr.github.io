@@ -798,12 +798,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Damaged tissue, normal serum calcium",
-          "rationale": "Examples include atheromas, damaged valves and caseous foci.",
+          "rationale": "Dystrophic calcification is local mineral deposition in injured or necrotic tissue, classically despite normal circulating calcium and phosphate. Examples include damaged valves, atheromatous plaques and sites of tissue necrosis. By contrast, metastatic calcification can deposit calcium salts in previously viable tissues when systemic calcium or phosphate balance is disturbed; one need not have elevated calcium alone. (PMIDs 21434985 and 2269376.)",
           "choiceRationales": {
-            "A": "**<u>Damaged tissue, normal serum calcium</u>**: Dystrophic calcification occurs in dead or damaged tissue with normal serum calcium.",
-            "B": "**<u>Healthy tissue, elevated serum calcium</u>** and **<u>Normal lung and kidney interstitium</u>**: Calcium in healthy tissue such as lung and kidney, with high serum calcium, is metastatic calcification.",
-            "C": "**<u>Healthy tissue, elevated serum calcium</u>** and **<u>Normal lung and kidney interstitium</u>**: Calcium in healthy tissue such as lung and kidney, with high serum calcium, is metastatic calcification.",
-            "D": "**<u>Healthy tissue, normal serum calcium</u>**: Healthy tissue with normal calcium does not calcify."
+            "A": "Local tissue injury provides a site for calcium-phosphate deposition even when systemic mineral concentrations are normal.",
+            "B": "Calcification of previously viable tissue from systemic calcium or phosphate imbalance is termed metastatic calcification.",
+            "C": "The lung and kidney are classic sites for metastatic mineral deposition, especially with systemic mineral imbalance.",
+            "D": "Intact tissue and normal serum mineral values do not define dystrophic calcification; local injury is the distinguishing feature."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -858,12 +858,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Smooth ER hypertrophy",
-          "rationale": "More SER means more cytochrome P450 for drug metabolism.",
+          "rationale": "Phenobarbital induces hepatic microsomal drug-metabolizing enzymes and increases smooth endoplasmic reticulum membrane content. This adaptive organelle proliferation enlarges hepatocytes without requiring primary cell necrosis. Ultrastructural studies of treated liver demonstrate smooth ER proliferation associated with enzyme induction. (PMIDs 6103924 and 948753.)",
           "choiceRationales": {
-            "A": "Not the change.",
-            "B": "",
-            "C": "Not the change.",
-            "D": "Not the change."
+            "A": "Mitochondrial swelling is a sign of cellular injury, not the characteristic adaptive response to hepatic enzyme induction.",
+            "B": "Smooth ER expands to accommodate induced microsomal enzymes, including cytochrome P450 enzymes, increasing hepatocyte cytoplasmic volume.",
+            "C": "Lysosomal disruption is a mechanism of severe cellular injury rather than of adaptive enzyme induction.",
+            "D": "Fatty change is intracellular triglyceride accumulation; the characteristic adaptation here is smooth ER proliferation."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1854,12 +1854,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Extends beyond the wound edges",
-          "rationale": "Keloids are more common in people of African descent.",
+          "rationale": "Keloids and hypertrophic scars both involve excessive collagen deposition. A keloid extends horizontally beyond the original wound margin and usually persists, while a hypertrophic scar remains within that margin and may regress. Histology can support the distinction, but thick hyalinized keloidal collagen is not present in every keloid. (PMIDs 20010415, 15365369 and 8030742.)",
           "choiceRationales": {
-            "A": "**<u>Contains no collagen at all</u>**: Keloids are made of thick collagen bundles.",
-            "B": "**<u>Usually regresses with time</u>** and **<u>Stays confined within the wound edges</u>**: Regression with time and staying within the wound edges describe a hypertrophic scar.",
-            "C": "**<u>Usually regresses with time</u>** and **<u>Stays confined within the wound edges</u>**: Regression with time and staying within the wound edges describe a hypertrophic scar.",
-            "D": "**<u>Extends beyond the wound edges</u>**: A keloid grows beyond the original wound edges."
+            "A": "Both kinds of excessive scar contain abundant collagen; thick hyalinized collagen can favor keloid histologically.",
+            "B": "Hypertrophic scars may regress; keloids typically persist.",
+            "C": "Confinement to the original wound is characteristic of a hypertrophic scar.",
+            "D": "Extension into skin beyond the original wound is the key clinical feature distinguishing a keloid."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4583,10 +4583,10 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Burkitt lymphoma",
-          "rationale": "It infects B cells and some epithelial cells. It is also linked to nasopharyngeal carcinoma.",
+          "rationale": "Burkitt lymphoma is an aggressive mature B-cell lymphoma associated with Epstein-Barr virus, particularly the endemic form. EBV is not required for every case of Burkitt lymphoma, and MYC rearrangement is a hallmark genetic alteration. EBV is also associated with nasopharyngeal carcinoma and other malignancies. (PMIDs 4361687, 9454768 and 7630634.)",
           "choiceRationales": {
             "A": "HHV-8.",
-            "B": "",
+            "B": "EBV occurs frequently in endemic Burkitt lymphoma, although sporadic tumors may be EBV-negative. The association is not unique to this malignancy.",
             "C": "HBV and HCV.",
             "D": "HPV."
           },

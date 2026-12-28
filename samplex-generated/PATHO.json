@@ -2267,7 +2267,7 @@
           "topic": "Fluid and Hemodynamics",
           "lectureLabel": "Fluid and Hemodynamics",
           "questionType": "MCQ",
-          "stem": "Lines of Zahn indicate that a thrombus:",
+          "stem": "Well-developed platelet-fibrin bands alternating with erythrocyte-rich layers (lines of Zahn) favor a thrombus that:",
           "choices": {
             "A": "Formed in flowing blood",
             "B": "Formed after death",
@@ -2276,12 +2276,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Formed in flowing blood",
-          "rationale": "Alternating platelet-fibrin and red cell layers form in moving blood.",
+          "rationale": "Thick bands of platelet aggregates enclosed in fibrin support formation while blood was circulating. However, thin fibrin strands and clumps can occur in both ante- and postmortem specimens, and agonal thrombi complicate definitive timing. Interpret the true structural pattern with the other gross and microscopic features. (PMID36626295, PMID25974689.)",
           "choiceRationales": {
-            "A": "**<u>Formed in flowing blood</u>**: Alternating platelet-fibrin and red cell layers form in moving blood before death.",
-            "B": "**<u>Formed after death</u>**: Postmortem clots lack lines of Zahn.",
-            "C": "**<u>Is infected by bacteria</u>**: Lines of Zahn do not indicate infection.",
-            "D": "**<u>Is made only of red cells</u>**: Lines of Zahn are alternating layers, not red cells alone."
+            "A": "Well-developed platelet-fibrin lamination favors thrombus formation in flowing blood.",
+            "B": "Thin fibrin strands can occur after death; true well-developed platelet-fibrin bands favor antemortem thrombus.",
+            "C": "Lamination is unrelated to bacterial infection.",
+            "D": "Lines of Zahn contain platelet-fibrin components as well as erythrocytes."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3856,12 +3856,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Disorganized native tissue",
-          "rationale": "Pulmonary hamartoma is a common example.",
+          "rationale": "A hamartoma describes an abnormal arrangement of mature tissue elements normally found at that location. Some named hamartomas are clonal benign neoplasms: pulmonary chondroid hamartomas have demonstrated mesenchymal chromosomal rearrangements. This contrasts with a choristoma, which is mature tissue at an ectopic site. (PMID7536462.)",
           "choiceRationales": {
-            "A": "That is a choristoma.",
-            "B": "Not a hamartoma.",
-            "C": "That is a teratoma.",
-            "D": ""
+            "A": "A choristoma contains mature tissue in an abnormal location.",
+            "B": "A hamartoma is generally benign and is not defined by a malignant mixed neoplasm.",
+            "C": "Teratomas derive from germ cells and can contain multiple tissue types.",
+            "D": "Disorganized mature native tissue is the characteristic morphological description."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4207,7 +4207,7 @@
           "topic": "Neoplasia & Cancer Genetics",
           "lectureLabel": "Neoplasia & Cancer Genetics",
           "questionType": "MCQ",
-          "stem": "EGFR is an example of an oncogene encoding a:",
+          "stem": "The EGFR proto-oncogene encodes which type of protein?",
           "choices": {
             "A": "Tumor suppressor",
             "B": "Cyclin-dependent kinase",
@@ -4216,12 +4216,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Growth factor receptor",
-          "rationale": "Mutated EGFR is common in lung adenocarcinoma of non-smokers.",
+          "rationale": "EGFR encodes a membrane growth-factor receptor with intrinsic tyrosine kinase activity. Activating mutations can drive lung adenocarcinoma; mutations are enriched in never-smokers but also occur in smokers. The receptor's normal function is distinct from constitutively oncogenic mutant signaling. (PMIDs 15329413, 15741570.)",
           "choiceRationales": {
-            "A": "**<u>Tumor suppressor</u>**: EGFR is a proto-oncogene, not a tumor suppressor.",
-            "B": "**<u>Cyclin-dependent kinase</u>** and **<u>Transcription factor</u>**: Cyclin-dependent kinases and transcription factors such as MYC are other oncogene classes.",
-            "C": "**<u>Growth factor receptor</u>**: EGFR is a receptor tyrosine kinase for epidermal growth factor.",
-            "D": "**<u>Cyclin-dependent kinase</u>** and **<u>Transcription factor</u>**: Cyclin-dependent kinases and transcription factors such as MYC are other oncogene classes."
+            "A": "EGFR is a growth-promoting proto-oncogene, not a tumor suppressor.",
+            "B": "CDKs regulate cell-cycle progression and are not extracellular growth-factor receptors.",
+            "C": "EGFR is the epidermal growth-factor receptor tyrosine kinase.",
+            "D": "Transcription factors such as MYC regulate gene expression downstream; EGFR is a membrane receptor."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

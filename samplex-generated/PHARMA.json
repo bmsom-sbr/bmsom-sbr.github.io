@@ -4398,7 +4398,7 @@
           "topic": "Pharmacodynamics",
           "lectureLabel": "Pharmacodynamics",
           "questionType": "MCQ",
-          "stem": "An asthmatic on a LABA for months notices it works less well; adding an inhaled corticosteroid restores the response. The loss of response was due to:",
+          "stem": "With repeated β2-agonist exposure, the airway response to subsequent β2 stimulation can become attenuated despite unchanged drug delivery. Which pharmacodynamic mechanism best explains this?",
           "choices": {
             "A": "Pharmacokinetic tolerance from enzyme induction",
             "B": "Receptor downregulation (desensitization)",
@@ -4407,12 +4407,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Receptor downregulation (desensitization)",
-          "rationale": "Continued β2 stimulation downregulates receptors; corticosteroids increase β2-receptor expression.",
+          "rationale": "Repeated β2-receptor activation can cause functional desensitization through impaired coupling and, for some agonists, receptor internalization or downregulation. The degree and reversibility vary among drugs and outcomes; corticosteroids can mitigate some tolerance mechanisms but do not guarantee reversal. Asthma requires ICS-containing treatment, not LABA monotherapy. (PMID 21306583; GINA 2026.)",
           "choiceRationales": {
-            "A": "LABAs do not induce their own **<u>metabolism</u>**.",
-            "B": "**<u>Receptor regulation</u>** (downregulation) explains the waning response.",
-            "C": "**<u>Spare receptors</u>** increase sensitivity rather than cause loss of response.",
-            "D": "No opposing drug acts on another receptor, so it is not **<u>physiologic antagonism</u>**."
+            "A": "This is receptor-level pharmacodynamic tolerance, not evidence of increased drug metabolism.",
+            "B": "Receptor uncoupling and sometimes internalization or downregulation reduce response to repeated stimulation.",
+            "C": "Receptor reserve can maintain maximal response despite some loss of available receptors.",
+            "D": "Opposing effects at different receptors define physiologic antagonism, not this mechanism."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -5220,12 +5220,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "It is poorly absorbed when inhaled",
-          "rationale": "Ipratropium is charged, so inhaled doses act in the airway with few systemic antimuscarinic effects.",
+          "rationale": "Ipratropium is a quaternary ammonium muscarinic antagonist with limited systemic absorption after inhalation and comparatively low CNS penetration. It blocks vagally mediated bronchoconstriction locally, but systemic antimuscarinic effects and ocular exposure are still possible. It is short-acting; tiotropium is longer acting. (Atrovent and Spiriva DailyMed, sections 5 and 12.)",
           "choiceRationales": {
-            "A": "**<u>It acts mainly on the central nervous system</u>**: Ipratropium is a charged quaternary amine and does not enter the brain.",
-            "B": "**<u>It is a beta-2 agonist</u>**: Ipratropium is a muscarinic antagonist, not a beta-2 agonist.",
-            "C": "**<u>It lasts longer than tiotropium</u>**: Tiotropium lasts longer than ipratropium.",
-            "D": "**<u>It is poorly absorbed when inhaled</u>**: Ipratropium is charged, so inhaled doses stay in the airway with few systemic effects."
+            "A": "Its charged structure limits CNS entry; its intended effect is local airway smooth muscle relaxation.",
+            "B": "It antagonizes muscarinic receptors, not β2 receptors.",
+            "C": "Tiotropium has a longer bronchodilator duration.",
+            "D": "Limited absorption reduces systemic exposure associated with inhaled ipratropium."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -8072,12 +8072,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Cimetidine",
-          "rationale": "Cimetidine inhibits several CYPs and has anti-androgen effects. The newer H2 blockers lack these problems.",
+          "rationale": "Cimetidine inhibits hepatic drug-metabolizing enzymes and is associated with gynecomastia, particularly with prolonged exposure. Other H2 antagonists generally have fewer such interactions, but not zero: famotidine labeling warns about weak CYP1A2 inhibition and a potential interaction with tizanidine. (Cimetidine and famotidine DailyMed; PMID8136667.)",
           "choiceRationales": {
-            "A": "Cimetidine inhibits several CYP enzymes and has antiandrogen effects that cause **<u>gynecomastia</u>**.",
-            "B": "**<u>Famotidine</u>** does not inhibit CYP enzymes in a meaningful way and has no antiandrogen effect.",
-            "C": "Nizatidine has negligible CYP inhibition and does not cause **<u>gynecomastia</u>**.",
-            "D": "**<u>Ranitidine</u>** inhibits CYP enzymes far less than cimetidine and lacks its antiandrogen effect."
+            "A": "Cimetidine has both characteristic CYP inhibition and an increased risk of gynecomastia.",
+            "B": "Famotidine lacks cimetidine’s characteristic broad inhibition, but a weak CYP1A2 interaction remains possible.",
+            "C": "Nizatidine labeling does not identify inhibition of the hepatic CYP system.",
+            "D": "Ranitidine has substantially less characteristic CYP inhibition and gynecomastia risk than cimetidine."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -8808,12 +8808,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Aprepitant",
-          "rationale": "Aprepitant blocks substance P at NK1 receptors and is combined with a 5-HT3 blocker and dexamethasone.",
+          "rationale": "Aprepitant antagonizes substance P at NK1 receptors and is used as part of combination prophylaxis for both acute and delayed chemotherapy-induced nausea and vomiting. Regimens depend on emetogenic risk; aprepitant interacts with CYP3A4 substrates including dexamethasone, so the complete regimen matters. It is not established as rescue treatment of already-present symptoms. (Aprepitant DailyMed, sections 1, 7 and 12.)",
           "choiceRationales": {
-            "A": "**<u>Ondansetron</u>** blocks 5-HT3 and works best for acute, not delayed, vomiting.",
-            "B": "Meclizine is an H1 blocker used for **<u>motion sickness</u>** and vertigo.",
-            "C": "**<u>Metoclopramide</u>** blocks D2 receptors and speeds gastric emptying.",
-            "D": "Aprepitant blocks **<u>substance P</u>** at NK1 receptors and helps most in delayed vomiting."
+            "A": "Ondansetron antagonizes 5-HT3 and is an important component of prophylaxis, especially for the acute phase.",
+            "B": "Meclizine is an H1 antagonist used for motion sickness and vertigo.",
+            "C": "Metoclopramide primarily antagonizes D2 receptors and promotes upper GI motility.",
+            "D": "NK1 blockade targets substance P-mediated emesis and contributes to acute and delayed prophylaxis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -10187,7 +10187,7 @@
           "topic": "Autacoids",
           "lectureLabel": "Autacoids",
           "questionType": "MCQ",
-          "stem": "**<u>Tolvaptan</u>** treats **<u>hyponatremia</u>** from SIADH by:",
+          "stem": "In selected patients with clinically significant euvolemic hyponatremia from SIADH, tolvaptan increases electrolyte-free water excretion by:",
           "choices": {
             "A": "Blocking aldosterone",
             "B": "Inhibiting NKCC2",
@@ -10196,12 +10196,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Blocking V2 receptors",
-          "rationale": "V2 antagonists (vaptans) cause aquaresis. Sodium must be corrected slowly to avoid osmotic demyelination.",
+          "rationale": "Tolvaptan blocks V2 receptors, reducing vasopressin-mediated water reabsorption in collecting ducts and increasing aquaresis. SAMSCA labeling requires monitored hospital initiation and re-initiation due to rapid sodium correction risk. It is not used for urgent correction and its hyponatremia treatment course is limited because of liver injury risk. (SAMSCA DailyMed, sections 1, 2, 5, 12.)",
           "choiceRationales": {
-            "A": "**<u>Spironolactone</u>** and eplerenone block aldosterone receptors.",
-            "B": "**<u>Loop diuretics</u>** such as furosemide inhibit NKCC2.",
-            "C": "**<u>Tolvaptan</u>** blocks V2 receptors in the collecting duct and causes free-water loss.",
-            "D": "Stimulating V2 (as desmopressin does) would retain more water and worsen **<u>hyponatremia</u>**."
+            "A": "Aldosterone antagonists alter distal sodium handling, not the V2-mediated water pathway.",
+            "B": "Loop diuretics inhibit NKCC2 and impair the medullary concentrating gradient.",
+            "C": "V2 antagonism reduces collecting-duct water permeability, increasing free-water loss.",
+            "D": "V2 agonism increases water reabsorption."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -12264,7 +12264,7 @@
           "topic": "NSAIDs, Analgesia and Anesthesia",
           "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
           "questionType": "MCQ",
-          "stem": "Which **<u>NSAID</u>** has a **<u>long half-life</u>** that allows once-daily dosing?",
+          "stem": "Which listed NSAID has a terminal elimination half-life of approximately 50 hours, permitting once-daily conventional dosing?",
           "choices": {
             "A": "Ibuprofen",
             "B": "Ketorolac",
@@ -12273,12 +12273,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Piroxicam",
-          "rationale": "Piroxicam's half-life is about 50 hours. It carries a higher risk of GI bleeding, especially in the elderly.",
+          "rationale": "Piroxicam has a long half-life and accumulates with repeat dosing. Once-daily scheduling alone does not prove a long elimination half-life: extended-release diclofenac can be dosed once daily despite an approximately 2-hour terminal half-life. Piroxicam retains important NSAID gastrointestinal, renal and cardiovascular risks. (Piroxicam and diclofenac ER labeling, section 12.3.)",
           "choiceRationales": {
-            "A": "Ibuprofen's **<u>half-life</u>** is about 2 hours.",
-            "B": "**<u>Ketorolac</u>** is short-acting.",
-            "C": "**<u>Piroxicam</u>** is once daily.",
-            "D": "**<u>Diclofenac</u>** is short-acting."
+            "A": "Ibuprofen has an approximately 2-hour half-life.",
+            "B": "Ketorolac has a much shorter half-life and is restricted to short-term use.",
+            "C": "The approximately 50-hour half-life supports once-daily dosing and slow accumulation.",
+            "D": "Extended-release diclofenac may be once daily, but that reflects formulation rather than a prolonged terminal half-life."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

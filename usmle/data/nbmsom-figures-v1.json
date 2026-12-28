@@ -11051,6 +11051,322 @@
         "sourceForm": "32",
         "sourceItem": "NBME32-REPLICA-192"
       }
+    ],
+    "Form29-B1-10": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p010-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 10,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B1-10"
+      }
+    ],
+    "Form29-B1-12": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p012-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 12,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B1-12"
+      }
+    ],
+    "Form29-B1-23": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p023-1.jpg",
+        "phase": "question",
+        "caption": "Study results",
+        "page": 23,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B1-23"
+      }
+    ],
+    "Form29-B1-30": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p030-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 30,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B1-30"
+      }
+    ],
+    "Form29-B1-32": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p032-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 32,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B1-32"
+      }
+    ],
+    "Form29-B1-35": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p035-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 35,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B1-35"
+      }
+    ],
+    "Form29-B1-39": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p039-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 39,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B1-39"
+      }
+    ],
+    "Form29-B2-04": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p054-1.jpg",
+        "phase": "question",
+        "caption": "Study results",
+        "page": 54,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B2-04"
+      },
+      {
+        "src": "/usmle/figures/nbmsom/f29-p054-2.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 54,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B2-04"
+      }
+    ],
+    "Form29-B2-25": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p075-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 75,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B2-25"
+      }
+    ],
+    "Form29-B2-30": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p080-1.jpg",
+        "phase": "question",
+        "caption": "Study results",
+        "page": 80,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B2-30"
+      }
+    ],
+    "Form29-B2-37": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p087-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 87,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B2-37"
+      }
+    ],
+    "Form29-B2-44": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p094-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 94,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B2-44"
+      }
+    ],
+    "Form29-B3-15": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p115-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 115,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B3-15"
+      }
+    ],
+    "Form29-B3-20": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p120-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 120,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B3-20"
+      }
+    ],
+    "Form29-B3-25": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p125-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 125,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B3-25"
+      }
+    ],
+    "Form29-B3-27": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p127-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 127,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B3-27"
+      }
+    ],
+    "Form29-B3-28": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p128-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 128,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B3-28"
+      }
+    ],
+    "Form29-B3-30": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p130-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 130,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B3-30"
+      }
+    ],
+    "Form29-B4-21": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p171-1.jpg",
+        "phase": "question",
+        "caption": "Study results",
+        "page": 171,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B4-21"
+      },
+      {
+        "src": "/usmle/figures/nbmsom/f29-p171-2.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 171,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B4-21"
+      }
+    ],
+    "Form29-B4-22": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p172-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 172,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B4-22"
+      }
+    ],
+    "Form29-B4-40": [
+      {
+        "src": "/usmle/figures/nbmsom/f29-p190-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 190,
+        "sourceForm": "29",
+        "sourceItem": "Form29-B4-40"
+      }
+    ],
+    "NBME31-B04-I46": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p196-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 196,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B04-I46"
+      }
+    ],
+    "Form33-B1-37": [
+      {
+        "src": "/usmle/figures/nbmsom/f33-p037-1.jpg",
+        "phase": "question",
+        "caption": "Vaccine strains",
+        "page": 37,
+        "sourceForm": "33",
+        "sourceItem": "Form33-B1-37"
+      }
+    ],
+    "Form33-B2-15": [
+      {
+        "src": "/usmle/figures/nbmsom/f33-p065-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 65,
+        "sourceForm": "33",
+        "sourceItem": "Form33-B2-15"
+      }
+    ],
+    "Form33-B2-37": [
+      {
+        "src": "/usmle/figures/nbmsom/f33-p087-1.jpg",
+        "phase": "question",
+        "caption": "Electrophysiologic measurements",
+        "page": 87,
+        "sourceForm": "33",
+        "sourceItem": "Form33-B2-37"
+      }
+    ],
+    "Form33-B2-44": [
+      {
+        "src": "/usmle/figures/nbmsom/f33-p094-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 94,
+        "sourceForm": "33",
+        "sourceItem": "Form33-B2-44"
+      }
+    ],
+    "Form33-B3-10": [
+      {
+        "src": "/usmle/figures/nbmsom/f33-p110-1.jpg",
+        "phase": "question",
+        "caption": "Physical examination findings",
+        "page": 110,
+        "sourceForm": "33",
+        "sourceItem": "Form33-B3-10"
+      }
+    ],
+    "Form33-B4-30": [
+      {
+        "src": "/usmle/figures/nbmsom/f33-p180-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 180,
+        "sourceForm": "33",
+        "sourceItem": "Form33-B4-30"
+      }
+    ],
+    "Form33-B4-32": [
+      {
+        "src": "/usmle/figures/nbmsom/f33-p182-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 182,
+        "sourceForm": "33",
+        "sourceItem": "Form33-B4-32"
+      }
+    ],
+    "Form33-B4-40": [
+      {
+        "src": "/usmle/figures/nbmsom/f33-p190-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 190,
+        "sourceForm": "33",
+        "sourceItem": "Form33-B4-40"
+      }
     ]
   },
   "displayCorrections": {
@@ -12476,6 +12792,193 @@
     },
     "NBME32-REPLICA-192": {
       "stem": "A 37-year-old woman develops acute fever, a severe headache, photophobia, and a stiff neck. The results of cerebrospinal fluid examination are shown. Which of the following is the most likely causal virus?"
+    },
+    "Form29-B1-10": {
+      "stem": "A 33-year-old woman comes to the physician because of fatigue for 2 months; she feels well otherwise. She has a 10-year history of systemic lupus erythematosus treated with prednisone. Physical examination shows no abnormalities. Laboratory studies yield the results shown. Which of the following is the most likely cause of this patient's anemia?"
+    },
+    "Form29-B1-12": {
+      "stem": "A 45-year-old man comes to the physician for a follow-up examination 2 weeks after beginning treatment with hydrochlorothiazide for hypertension. He says that he feels faint, light-headed, and dizzy when he gets out of bed and when he rises from a seated position too quickly. His pulse is 75/min, respirations are 12/min, and blood pressure is 130/85 mm Hg while supine. Physical examination shows no abnormalities. Which of the following sets of changes best characterizes changes in the cardiovascular system as this man goes from the supine to the standing position?",
+      "choices": {
+        "A": "Venous return: increased; Carotid sinus baroreceptor activity: increased; Cerebral blood flow: increased",
+        "B": "Venous return: increased; Carotid sinus baroreceptor activity: increased; Cerebral blood flow: decreased",
+        "C": "Venous return: increased; Carotid sinus baroreceptor activity: decreased; Cerebral blood flow: increased",
+        "D": "Venous return: increased; Carotid sinus baroreceptor activity: decreased; Cerebral blood flow: decreased",
+        "E": "Venous return: decreased; Carotid sinus baroreceptor activity: increased; Cerebral blood flow: increased",
+        "F": "Venous return: decreased; Carotid sinus baroreceptor activity: increased; Cerebral blood flow: decreased",
+        "G": "Venous return: decreased; Carotid sinus baroreceptor activity: decreased; Cerebral blood flow: increased",
+        "H": "Venous return: decreased; Carotid sinus baroreceptor activity: decreased; Cerebral blood flow: decreased"
+      },
+      "replaceChoices": true
+    },
+    "Form29-B1-23": {
+      "stem": "The table shows survival information for patients who had an operation for a particular form of cancer. Based on this information, if a patient survives for 3 years, which of the following best represents the probability that he or she will survive for 4 years?",
+      "choices": {
+        "A": "0.80",
+        "B": "0.8 × 0.875 × 0.9 × 0.901",
+        "C": "(0.8 + 0.875 + 0.9 + 0.901)/4",
+        "D": "(0.8 × 0.875 + 0.9 + 0.901)/4",
+        "E": "0.901",
+        "F": "0.91 − (0.9 + 0.875 + 0.80)/3"
+      },
+      "replaceChoices": true
+    },
+    "Form29-B1-30": {
+      "stem": "An overweight 50-year-old man comes to the physician because of a 3-day history of intermittent severe abdominal and interscapular pain associated with nausea and vomiting. He has had an 18-kg (40-lb) weight loss during the past 6 months by caloric restriction and exercise. He has not used appetite suppressants. He is in mild distress. Abdominal examination shows tenderness of the right upper quadrant. Laboratory studies yield the results shown. Test of the stool for occult blood is negative. Which of the following is the most likely diagnosis?"
+    },
+    "Form29-B1-32": {
+      "stem": "A 52-year-old woman with type 2 diabetes mellitus has chronic renal failure. She takes no medications other than glipizide. Creatinine clearance is 20% of normal. Which of the following sets of laboratory findings in serum is most likely in this patient?",
+      "choices": {
+        "A": "Calcium: increased; Phosphate: decreased; Parathyroid hormone: decreased",
+        "B": "Calcium: increased; Phosphate: decreased; Parathyroid hormone: increased",
+        "C": "Calcium: decreased; Phosphate: increased; Parathyroid hormone: increased",
+        "D": "Calcium: decreased; Phosphate: decreased; Parathyroid hormone: decreased",
+        "E": "Calcium: increased; Phosphate: increased; Parathyroid hormone: increased",
+        "F": "Calcium: decreased; Phosphate: decreased; Parathyroid hormone: increased"
+      },
+      "replaceChoices": true
+    },
+    "Form29-B1-35": {
+      "stem": "A 58-year-old man is brought to the emergency department 2 hours after having a generalized tonic-clonic seizure. He has been treated numerous times in the past for seizures caused by alcohol withdrawal. On arrival, he is awake but confused and tremulous. His pulse is 110/min, and blood pressure is 160/90 mm Hg. Physical examination shows bilateral asterixis. Laboratory studies yield the results shown. Which of the following is the most likely cause of this patient's anemia?",
+      "choices": {
+        "A": "Folic acid deficiency",
+        "B": "Iron deficiency",
+        "C": "Lead toxicity",
+        "D": "β-Thalassemia",
+        "E": "Vitamin B₁ (thiamine) deficiency"
+      },
+      "replaceChoices": true
+    },
+    "Form29-B1-39": {
+      "stem": "A 17-year-old boy is brought to the emergency department 15 minutes after he was found unarousable in the high school's bathroom. Approximately twenty 5-mg oxycodone tablets were found in his pocket. He has a history of using multiple illicit drugs. Which of the following sets of clinical findings is most likely in this patient?",
+      "choices": {
+        "A": "Pulse: increased; Respirations: normal; Pupil examination: constricted; Glasgow Coma Score: 12",
+        "B": "Pulse: increased; Respirations: decreased; Pupil examination: normal; Glasgow Coma Score: 15",
+        "C": "Pulse: normal; Respirations: increased; Pupil examination: dilated; Glasgow Coma Score: 15",
+        "D": "Pulse: normal; Respirations: normal; Pupil examination: dilated; Glasgow Coma Score: 7",
+        "E": "Pulse: decreased; Respirations: increased; Pupil examination: normal; Glasgow Coma Score: 12",
+        "F": "Pulse: decreased; Respirations: decreased; Pupil examination: constricted; Glasgow Coma Score: 7"
+      },
+      "replaceChoices": true
+    },
+    "Form29-B2-04": {
+      "stem": "During a clinical study, nine patients are given a new antihypertensive drug. One week later, their serum creatinine concentrations are measured, and the results are shown. If one of the 0.9 values were now mistakenly entered as 1.2, which of the following would the most likely effect be on the mean, median, and mode?",
+      "choices": {
+        "A": "Mean: increased; Median: increased; Mode: increased",
+        "B": "Mean: increased; Median: increased; Mode: no change",
+        "C": "Mean: increased; Median: no change; Mode: no change",
+        "D": "Mean: no change; Median: increased; Mode: increased",
+        "E": "Mean: no change; Median: increased; Mode: no change",
+        "F": "Mean: no change; Median: no change; Mode: no change"
+      },
+      "replaceChoices": true
+    },
+    "Form29-B2-25": {
+      "stem": "A 76-year-old man with a 5-year history of progressive dementia, Alzheimer type, is brought to the emergency department by his son, who found him weak and unable to get out of bed. The patient has had increasing problems caring for himself while living alone and has lost 11 kg (25 lb) over the past year. He takes no medications. He is 173 cm (5 ft 8 in) tall and weighs 42 kg (92 lb); BMI is 14 kg/m². He is alert and talkative. Vital signs are normal. Physical examination shows sparse brittle hair and a red smooth tongue. There is general atrophy of interosseous and temporalis muscles, loss of subcutaneous fat, and edema of the lower extremities. He is oriented to person but not to place or time. Laboratory studies yield the results shown. Liver function tests show no abnormalities. An x-ray of the chest shows a healed granuloma in the right upper lobe of the lung. Which of the following is the most likely explanation for this patient's condition?"
+    },
+    "Form29-B2-30": {
+      "stem": "The table summarizes the result of a study of the relationship between smoking and death from lung cancer. Which of the following best describes the attributable (excess) risk per 1000 persons from heavy smoking in those with lung cancer?"
+    },
+    "Form29-B2-37": {
+      "stem": "A 70-year-old woman comes to the physician because of a 3-month history of frequent constipation and fatigue. She has had a 4.5-kg (10-lb) weight loss during this period. Her vital signs are within normal limits. Abdominal examination shows mild tenderness. Rectal examination shows a 10-cm firm mass. Laboratory studies yield the results shown. This patient is at greatest risk for complications involving which of the following organs?"
+    },
+    "Form29-B2-44": {
+      "stem": "A 25-year-old man is lost in the desert for 1 week with an ample supply of water but no food. Which of the following changes in enzyme activities and regulatory molecule concentrations in liver is most likely in this patient?",
+      "choices": {
+        "A": "Fructose 2,6-bisphosphate: increased; Glucose 6-phosphatase: increased; Phosphoenolpyruvate carboxykinase: increased; Pyruvate kinase: decreased",
+        "B": "Fructose 2,6-bisphosphate: increased; Glucose 6-phosphatase: increased; Phosphoenolpyruvate carboxykinase: decreased; Pyruvate kinase: decreased",
+        "C": "Fructose 2,6-bisphosphate: increased; Glucose 6-phosphatase: decreased; Phosphoenolpyruvate carboxykinase: decreased; Pyruvate kinase: increased",
+        "D": "Fructose 2,6-bisphosphate: decreased; Glucose 6-phosphatase: increased; Phosphoenolpyruvate carboxykinase: increased; Pyruvate kinase: decreased",
+        "E": "Fructose 2,6-bisphosphate: decreased; Glucose 6-phosphatase: increased; Phosphoenolpyruvate carboxykinase: decreased; Pyruvate kinase: decreased",
+        "F": "Fructose 2,6-bisphosphate: decreased; Glucose 6-phosphatase: decreased; Phosphoenolpyruvate carboxykinase: increased; Pyruvate kinase: increased",
+        "G": "Fructose 2,6-bisphosphate: decreased; Glucose 6-phosphatase: decreased; Phosphoenolpyruvate carboxykinase: decreased; Pyruvate kinase: increased",
+        "H": "Fructose 2,6-bisphosphate: decreased; Glucose 6-phosphatase: decreased; Phosphoenolpyruvate carboxykinase: decreased; Pyruvate kinase: decreased"
+      },
+      "replaceChoices": true
+    },
+    "Form29-B3-15": {
+      "stem": "A 72-year-old man with severe congestive heart failure is brought to the emergency department because of a 5-day history of malaise and vomiting. He takes no medications. His pulse is 104/min, respirations are 35/min, and blood pressure is 90/64 mm Hg. Physical examination shows dusky-colored skin, peripheral cyanosis, and 10-cm jugular venous distention. Crackles are heard over the lung bases bilaterally. Cardiac examination shows an S₃. There is 2+ pitting edema to the knees bilaterally. Laboratory studies yield the results shown. Which of the following is the most likely cause of the anion gap in this patient?"
+    },
+    "Form29-B3-20": {
+      "stem": "A 23-year-old woman comes to the physician because of a 2-week history of increasingly severe itching and yellow-tinged skin. Three months ago, she started taking a combination oral contraceptive. She does not smoke. She consumes two to three alcoholic beverages only on the weekends. Physical examination shows mild jaundice and scleral icterus. The liver span is 11 cm with no tenderness. Serum studies yield the results shown. Serologic studies for acute viral hepatitis are negative. Which of the following is the most likely cause of these findings?"
+    },
+    "Form29-B3-25": {
+      "stem": "A 55-year-old man comes to the physician because of pain and stiffness of his right hand and wrist for 3 months. The pain is exacerbated by hand movement and is relieved by rest. He was a professional boxer for 15 years. Physical examination shows moderate swelling over the dorsum of the right wrist. Examination of fluid aspirated from the wrist yields the results shown. Which of the following is the most likely cause of this patient's condition?"
+    },
+    "Form29-B3-27": {
+      "stem": "A 22-year-old woman is admitted to the hospital because of a 10-day history of polydipsia and polyuria. She says that the urge to urinate often awakens her at night. She has been taking lithium carbonate for 2 years for bipolar disorder; her dosage was increased 6 months ago because of recurrent severe manic episodes. Her vital signs are within normal limits. Physical examination shows no abnormalities. Over the next 24 hours, urine excretion totals 6.5 L. Laboratory studies at this time show a serum sodium concentration of 148 mEq/L, serum osmolality of 315 mOsmol/kg, and urine osmolality of 75 mOsmol/kg. After administration of desmopressin, urine output and osmolality do not change. Which of the following findings in the nephron best describes the tubular osmolality, compared with serum, in this patient?",
+      "choices": {
+        "A": "Proximal tubule: hypertonic; Juxtaglomerular apparatus: hypertonic; Medullary collecting duct: hypertonic",
+        "B": "Proximal tubule: hypertonic; Juxtaglomerular apparatus: hypertonic; Medullary collecting duct: hypotonic",
+        "C": "Proximal tubule: hypertonic; Juxtaglomerular apparatus: hypotonic; Medullary collecting duct: hypotonic",
+        "D": "Proximal tubule: isotonic; Juxtaglomerular apparatus: isotonic; Medullary collecting duct: isotonic",
+        "E": "Proximal tubule: isotonic; Juxtaglomerular apparatus: hypotonic; Medullary collecting duct: hypertonic",
+        "F": "Proximal tubule: isotonic; Juxtaglomerular apparatus: hypotonic; Medullary collecting duct: hypotonic",
+        "G": "Proximal tubule: hypotonic; Juxtaglomerular apparatus: hypertonic; Medullary collecting duct: hypertonic",
+        "H": "Proximal tubule: hypotonic; Juxtaglomerular apparatus: hypotonic; Medullary collecting duct: hypertonic",
+        "I": "Proximal tubule: hypotonic; Juxtaglomerular apparatus: hypotonic; Medullary collecting duct: hypotonic"
+      },
+      "replaceChoices": true
+    },
+    "Form29-B3-28": {
+      "stem": "A 58-year-old woman with type 2 diabetes mellitus is brought to the emergency department because of an 18-hour history of fever, confusion, and pain of her left leg. Her temperature is 39.6°C (103.3°F), pulse is 124/min, respirations are 22/min, and blood pressure is 94/60 mm Hg. Physical examination shows a diffuse, erythematous rash and conjunctival injection. Erythema and edema extend from the dorsum of the left foot to the knee. She is oriented to person but not to place or time. Neurologic examination shows no other abnormalities. Serum studies yield the results shown. One day later, blood cultures grow gram-positive cocci in chains. These bacteria most likely produced a toxin that caused this patient's condition via which of the following mechanisms?"
+    },
+    "Form29-B3-30": {
+      "stem": "A 25-year-old man comes to the physician because of a 2-month history of recurrent episodes of chest pain and shortness of breath. He has a 2-year history of nodules on his hands and feet. Physical examination shows numerous 1- to 2-cm yellow nodules that are palpable on both Achilles tendons and on the extensor tendons of the hands. Ophthalmologic examination shows corneal arcus. Serum studies yield the results shown. An ECG shows no abnormalities. This patient most likely has an impairment in function involving which of the following structures?"
+    },
+    "Form29-B4-21": {
+      "stem": "A randomized, double-blind, clinical trial of a new medication for acute stroke was just completed. The results are summarized in the table. Compared with the placebo group, which of the following sets best summarizes the relative risks in the active drug group?",
+      "choices": {
+        "A": "Relative risk of disability: significantly higher; Relative risk of mortality: significantly higher",
+        "B": "Relative risk of disability: significantly higher; Relative risk of mortality: no significant difference",
+        "C": "Relative risk of disability: significantly higher; Relative risk of mortality: significantly lower",
+        "D": "Relative risk of disability: no significant difference; Relative risk of mortality: significantly higher",
+        "E": "Relative risk of disability: no significant difference; Relative risk of mortality: no significant difference",
+        "F": "Relative risk of disability: no significant difference; Relative risk of mortality: significantly lower",
+        "G": "Relative risk of disability: significantly lower; Relative risk of mortality: significantly higher",
+        "H": "Relative risk of disability: significantly lower; Relative risk of mortality: no significant difference",
+        "I": "Relative risk of disability: significantly lower; Relative risk of mortality: significantly lower"
+      },
+      "replaceChoices": true
+    },
+    "Form29-B4-22": {
+      "stem": "A 65-year-old man with hypertension volunteers to participate in a clinical trial of a newly developed loop diuretic. As part of the study, his acid-base/volume status is monitored. After 3 days of treatment, which of the following sets of findings is most likely in this patient?",
+      "choices": {
+        "A": "Acid-base: metabolic acidosis; Volume contraction: yes",
+        "B": "Acid-base: metabolic acidosis; Volume contraction: no",
+        "C": "Acid-base: metabolic alkalosis; Volume contraction: yes",
+        "D": "Acid-base: metabolic alkalosis; Volume contraction: no"
+      },
+      "replaceChoices": true
+    },
+    "Form29-B4-40": {
+      "stem": "A 41-year-old woman comes to the physician for a follow-up examination 6 weeks after the diagnosis of hypertension was made. Her blood pressure today is 162/104 mm Hg. A right abdominal bruit is heard. Physical examination shows no other abnormalities. Serum studies yield the results shown. On renal arteriography, sampling shows a left renal vein renin activity of 5 µU/mL (N=5-97) and right renal vein renin activity of 176 µU/mL (N=5-97). The systemic hypertension in this patient is directly mediated by a vasoconstrictor that emerges from which of the following?"
+    },
+    "NBME31-B04-I46": {
+      "stem": "A 68-year-old woman comes to the physician for a follow-up examination after a routine endoscopy for dyspepsia showed large esophageal varices. She has a 25-year history of type 2 diabetes mellitus. She also has hypertension and hyperlipidemia. She does not have any history of liver disease, blood transfusions, or intravenous drug use, and she does not drink alcohol. Her current medications are 81-mg aspirin, insulin, lisinopril, and simvastatin. She appears alert. She is 168 cm (5 ft 6 in) tall and weighs 110 kg (242 lb); BMI is 39 kg/m². Physical examination shows scattered spider angiomata over the chest and upper extremities. Abdominal examination shows no ascites. The spleen tip is palpated 4 cm below the left costal margin. Laboratory studies yield the results shown. Ultrasonography shows coarsened liver echotexture with increased echogenicity. Which of the following is the most likely cause of the liver findings in this patient?"
+    },
+    "Form33-B1-37": {
+      "stem": "An investigator from the Centers for Disease Control and Prevention (CDC) is studying the efficacy of the influenza vaccine during a specific year. The majority of the circulating influenza viruses during that influenza season in the USA were influenza A (H3N2). The influenza vaccine used in the USA that year included the strains shown. The CDC expected early in the season that this influenza vaccine would have lower than expected efficacy in the US population. Which of the following is the most likely cause of the decreased efficacy of the influenza vaccine in the USA during this season?"
+    },
+    "Form33-B2-15": {
+      "stem": "A 26-year-old woman comes to the physician because of a 3-month history of palpitations; she has had a 5.4-kg (12-lb) weight loss during this period. She has had no neck pain. She does not smoke cigarettes or drink alcohol. She is 165 cm (5 ft 5 in) tall and now weighs 48 kg (105 lb); BMI is 18 kg/m². Her temperature is 37°C (98.6°F), pulse is 110/min, respirations are 18/min, and blood pressure is 100/60 mm Hg. Physical examination shows a nontender, nonpalpable thyroid gland; there is no exophthalmos. Deep tendon reflexes are 3+ and brisk. Serum studies yield the results shown. Which of the following is the most likely cause of this patient's condition?"
+    },
+    "Form33-B2-37": {
+      "stem": "A 25-year-old man is scheduled to undergo an operation for a thymoma. He says that he had muscle weakness before the operation. He regularly eats at sushi bars. Sevoflurane and pancuronium are used perioperatively. Postoperatively, the patient has profound residual neuromuscular block. If electrophysiologic evaluation of skeletal muscle were done at this time, results would be as shown. Which of the following is the most likely cause of these findings?"
+    },
+    "Form33-B2-44": {
+      "stem": "A 19-year-old woman is brought to the emergency department 1 hour after the sudden onset of palpitations, sweating, tremor, a choking sensation, chest pain, nausea, dizziness, and numbness of her hands. Her temperature is 37°C (98.6°F), pulse is 100/min, respirations are 18/min, and blood pressure is 110/70 mm Hg. Neurologic and mental status examinations show no abnormalities. Laboratory studies yield the results shown. Her symptoms resolve within 1 hour without treatment. She continues to have similar episodes during the next 5 years and worries about having them. Which of the following is the most likely diagnosis?"
+    },
+    "Form33-B3-10": {
+      "stem": "A 53-year-old man comes to the physician because of cough and shortness of breath for 6 days. Physical examination findings are shown in the table. Which of the following is the most likely cause of the right-sided physical examination findings in this patient?"
+    },
+    "Form33-B4-30": {
+      "stem": "A 45-year-old woman comes to the emergency department 8 hours after developing nausea, vomiting, and severe abdominal pain that radiates to the back. She has a history of several similar episodes during the past year, usually lasting 1 to 2 hours. She has type 2 diabetes mellitus, osteoarthritis, and hypertension. Current medications include ibuprofen, glyburide, and hydrochlorothiazide. She is 173 cm (5 ft 8 in) tall and weighs 93 kg (205 lb); BMI is 31 kg/m². Her temperature is 37.5°C (99.5°F), pulse is 110/min, and blood pressure is 140/90 mm Hg. Physical examination shows scleral icterus. There is tenderness of the right upper quadrant of the abdomen with no masses. Laboratory studies yield the results shown. Which of the following is the most likely cause of these findings?"
+    },
+    "Form33-B4-32": {
+      "stem": "A 6-month-old infant has a convulsion 2 days after starting antibiotic therapy and intravenous fluids for bacterial meningitis. Laboratory evaluation yields the results shown. Which of the following is the most likely diagnosis?"
+    },
+    "Form33-B4-40": {
+      "stem": "A 49-year-old man comes to the physician because of a 2-month history of progressive fatigue. He also has had a 6.8-kg (15-lb) weight loss during the past 4 months. He has smoked 1 pack of cigarettes daily for 30 years. His blood pressure is 162/92 mm Hg. Physical examination shows mild, right-sided costovertebral angle tenderness. Laboratory studies yield the results shown. A chest x-ray shows two small peripheral masses in the right lower lung lobe. Fine-needle aspiration of one mass shows a malignant clear cell tumor containing a spindle cell component. Tumor cells express cytokeratin, carcinoembryonic antigen, and epithelial membrane antigen, but they do not express thyroid transcription factor-1 or S-100. Which of the following is the most likely diagnosis?"
     }
   }
 }

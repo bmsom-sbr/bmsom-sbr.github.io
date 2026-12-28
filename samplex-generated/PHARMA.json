@@ -818,7 +818,7 @@
           "topic": "Pharmacokinetics",
           "lectureLabel": "Pharmacokinetics",
           "questionType": "MCQ",
-          "stem": "Which form of a drug in plasma can cross **<u>membranes</u>**, act at the receptor and be filtered at the glomerulus?",
+          "stem": "Which circulating drug fraction is generally available for receptor binding and glomerular filtration when the glomerular barrier is intact?",
           "choices": {
             "A": "All forms equally",
             "B": "Drug bound to alpha-1 acid glycoprotein",
@@ -827,12 +827,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Free (unbound) drug",
-          "rationale": "Only unbound drug diffuses to sites of action and is filtered. Bound drug acts as a circulating reservoir.",
+          "rationale": "Unbound drug is generally available for receptor binding, distribution and filtration; protein-bound drug can dissociate and replenish this fraction. Membrane permeability and transporters also determine distribution, so freedom from plasma protein binding does not guarantee entry into every tissue. For filtration alone, clearance is approximately fu × GFR; tubular secretion and reabsorption alter net renal clearance. (PMIDs 24000044, 1147061.)",
           "choiceRationales": {
-            "A": "**<u>Binding</u>** clearly limits what the bound drug can do.",
-            "B": "Bound to any **<u>protein</u>**, the drug is held in plasma.",
-            "C": "The **<u>free fraction</u>** is the active, filterable form.",
-            "D": "Albumin-bound drug is too large to be filtered or to cross most **<u>membranes</u>**."
+            "A": "Protein binding limits immediately available free drug.",
+            "B": "Alpha-1 acid glycoprotein-bound drug must generally dissociate to become available.",
+            "C": "The free fraction is immediately available for filtration and receptor access, subject to tissue permeability.",
+            "D": "In an intact glomerulus, albumin-bound drug is not readily filtered."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2081,12 +2081,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "20%",
-          "rationale": "F = fraction absorbed × \\(( 1 - \\text{extraction ratio} ) = 1 \\times ( 1 - 0.8 ) = 0.2\\).",
+          "rationale": "Under the stated maximum, Fa=1 and Fg=1 (no intestinal presystemic loss). Hepatic availability \\( F_h=1-0.8=0.2 \\). Oral bioavailability \\( F=F_a\\times F_g\\times F_h=1\\times 1\\times 0.2=20\\% \\). Gut metabolism can lower actual availability. (PMID 42665228.)",
           "choiceRationales": {
-            "A": "**<u>Bioavailability</u>** would be 100% only with no first-pass loss.",
+            "A": "100% would require no hepatic or other presystemic loss.",
             "B": "80% is the **<u>fraction</u>** removed by the liver, not the fraction that gets through.",
             "C": "8% misplaces the decimal; F = 1 − ER = 0.2, or 20%.",
-            "D": "Only **<u>20%</u>** escapes the liver on the first pass."
+            "D": "20% escapes hepatic first-pass extraction; this is the upper limit if intestinal availability is complete."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2128,7 +2128,7 @@
           "topic": "Pharmacokinetics",
           "lectureLabel": "Pharmacokinetics",
           "questionType": "MCQ",
-          "stem": "A drug has a high hepatic extraction ratio. Which route would NOT raise its **<u>bioavailability</u>**?",
+          "stem": "Which listed administration route ordinarily exposes an absorbed drug to hepatic first-pass extraction through the portal circulation?",
           "choices": {
             "A": "Oral tablet",
             "B": "Sublingual tablet",
@@ -2137,12 +2137,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Oral tablet",
-          "rationale": "Bioavailability improves only by routes that bypass the portal circulation; any oral form still passes the liver first.",
+          "rationale": "Swallowed oral drugs generally reach the liver through portal blood. Sublingual absorption and transdermal delivery bypass this initial portal passage, whereas rectal absorption can bypass it only partly depending on absorption site and formulation. Bypassing the liver does not guarantee high bioavailability because absorption and other losses matter. (PMIDs 498711, 24277250, 3828485.)",
           "choiceRationales": {
-            "A": "**<u>Oral tablet</u>**: An oral tablet is absorbed into the portal vein and still meets first-pass loss.",
-            "B": "**<u>Sublingual tablet</u>**, **<u>Rectal suppository</u>** and **<u>Transdermal patch</u>**: These routes largely bypass the portal circulation and first-pass metabolism.",
-            "C": "**<u>Sublingual tablet</u>**, **<u>Rectal suppository</u>** and **<u>Transdermal patch</u>**: These routes largely bypass the portal circulation and first-pass metabolism.",
-            "D": "**<u>Sublingual tablet</u>**, **<u>Rectal suppository</u>** and **<u>Transdermal patch</u>**: These routes largely bypass the portal circulation and first-pass metabolism."
+            "A": "Portal drainage of absorbed oral drug permits hepatic first-pass metabolism.",
+            "B": "Sublingual mucosal absorption can bypass the portal route; swallowed portions may not.",
+            "C": "Lower rectal drainage can bypass the liver, whereas upper rectal drainage is portal.",
+            "D": "Absorption through skin enters systemic blood without initial portal passage."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2227,12 +2227,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Bioequivalence",
-          "rationale": "Bioequivalent products deliver the same rate (Cmax, Tmax) and extent (AUC) of drug to the circulation.",
+          "rationale": "For an approved generic oral product, bioequivalence means comparable rate and extent of absorption within regulatory limits, not identical curves. AUC and Cmax are pivotal pharmacokinetic measures; Tmax is not generally a universal primary acceptance endpoint. FDA also requires pharmaceutical equivalence, quality and other approval criteria. (FDA Statistical Approaches to Establishing Bioequivalence; Generic Drugs Q&A.)",
           "choiceRationales": {
-            "A": "**<u>The same color and tablet shape</u>**, **<u>A longer half-life</u>** and **<u>Higher potency</u>**: None of these is required; the generic must match the innovator's rate and extent of absorption.",
-            "B": "**<u>The same color and tablet shape</u>**, **<u>A longer half-life</u>** and **<u>Higher potency</u>**: None of these is required; the generic must match the innovator's rate and extent of absorption.",
-            "C": "**<u>The same color and tablet shape</u>**, **<u>A longer half-life</u>** and **<u>Higher potency</u>**: None of these is required; the generic must match the innovator's rate and extent of absorption.",
-            "D": "**<u>Bioequivalence</u>**: Bioequivalence means similar AUC and Cmax, so the generic can be substituted."
+            "A": "Appearance may differ.",
+            "B": "A longer half-life is not required.",
+            "C": "The generic must not have intentionally higher potency.",
+            "D": "Comparable systemic exposure meeting regulatory bioequivalence criteria supports generic approval."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

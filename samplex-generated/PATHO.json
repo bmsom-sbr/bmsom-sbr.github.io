@@ -40,7 +40,7 @@
           "topic": "Cellular Adaptation, Injury and Death",
           "lectureLabel": "Cellular Adaptation, Injury and Death",
           "questionType": "MCQ",
-          "stem": "Cardiac muscle enlarges in chronic hypertension by hypertrophy alone because cardiomyocytes:",
+          "stem": "Cardiac muscle enlarges predominantly by hypertrophy in chronic hypertension because adult cardiomyocytes:",
           "choices": {
             "A": "Lack contractile proteins",
             "B": "Respond only to estrogen",
@@ -49,12 +49,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Are permanent cells",
-          "rationale": "Permanent cells add proteins and myofilaments instead of dividing.",
+          "rationale": "Adult cardiomyocytes are conventionally classified as permanent cells with very limited proliferation. The adult human heart does show low-level cardiomyocyte renewal, but that does not permit a substantial hyperplastic response to pressure overload. Instead, cells synthesize additional contractile proteins and enlarge. (PMID19342590.)",
           "choiceRationales": {
-            "A": "**<u>Lack contractile proteins</u>**: Cardiomyocytes are packed with contractile proteins and add more in hypertrophy.",
-            "B": "**<u>Respond only to estrogen</u>**: Cardiac hypertrophy is driven by workload and growth factors, not estrogen.",
-            "C": "**<u>Are labile cells</u>**: Labile cells divide constantly, which cardiomyocytes do not.",
-            "D": "**<u>Are permanent cells</u>**: Cardiomyocytes are permanent cells that cannot divide, so they only enlarge."
+            "A": "Cardiomyocytes contain abundant contractile proteins.",
+            "B": "Hemodynamic load and growth signaling drive hypertrophy.",
+            "C": "Labile cells divide continuously; adult cardiomyocyte turnover is low.",
+            "D": "Minimal proliferative capacity favors enlargement of existing myocytes."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -191,7 +191,7 @@
           "topic": "Cellular Adaptation, Injury and Death",
           "lectureLabel": "Cellular Adaptation, Injury and Death",
           "questionType": "MCQ",
-          "stem": "Which finding shows that cell injury is still reversible?",
+          "stem": "Which listed morphologic finding is most consistent with potentially reversible cell injury?",
           "choices": {
             "A": "Karyolysis of the nucleus",
             "B": "Amorphous mitochondrial densities",
@@ -200,12 +200,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Cell swelling with small blebs",
-          "rationale": "Swelling and fatty change are reversible; nuclear loss and lysosome rupture are not.",
+          "rationale": "ATP depletion impairs ionic homeostasis and promotes cellular swelling. Small membrane blebs may occur in potentially reversible injury before loss of membrane integrity, but swelling alone cannot prove reversibility; persistent ischemia and membrane disruption indicate progression. (PMIDs 4064260, 11133231.)",
           "choiceRationales": {
-            "A": "Nuclear dissolution means death.",
-            "B": "Amorphous mitochondrial densities mean irreversible injury.",
-            "C": "Lysosomal rupture means death.",
-            "D": ""
+            "A": "Karyolysis is dissolution of nuclear material in necrosis.",
+            "B": "Amorphous mitochondrial densities are associated with severe irreversible injury.",
+            "C": "Major lysosomal membrane disruption with enzyme release contributes to irreversible injury.",
+            "D": "Cell swelling with small blebs is a classic early finding if membrane integrity is maintained."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1190,12 +1190,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "NADPH oxidase",
-          "rationale": "Without the respiratory burst, catalase-positive organisms survive.",
+          "rationale": "Chronic granulomatous disease reflects impaired phagocyte NADPH oxidase activity. Deficient superoxide production compromises oxidative microbial killing, predisposing to recurrent infections including certain catalase-positive organisms; residual oxidase function varies and predicts prognosis. (PMIDs 21190454, 12254.)",
           "choiceRationales": {
-            "A": "Leukocyte adhesion deficiency.",
-            "B": "Chediak-Higashi.",
-            "C": "",
-            "D": "Milder disease."
+            "A": "Integrin defects impair leukocyte adhesion.",
+            "B": "Defective lysosomal trafficking characterizes Chediak–Higashi syndrome.",
+            "C": "Deficient NADPH oxidase impairs the respiratory burst.",
+            "D": "Myeloperoxidase deficiency impairs downstream hypochlorous acid generation; it is distinct from CGD."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1250,12 +1250,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Caspase-1, making active IL-1",
-          "rationale": "This explains acute inflammation in gout.",
+          "rationale": "Monosodium urate crystals activate the NLRP3 inflammasome (typically after priming), promoting caspase-1 activation and cleavage of pro-IL-1β to mature IL-1β, which drives acute gout inflammation. Caspase-1 can also process IL-18. (PMIDs 16407889, 30824640.)",
           "choiceRationales": {
-            "A": "Not the inflammasome.",
-            "B": "",
-            "C": "Not the inflammasome.",
-            "D": "Not the inflammasome."
+            "A": "Mast-cell degranulation is a separate inflammatory mechanism.",
+            "B": "Inflammasome-mediated caspase-1 activation generates mature IL-1β.",
+            "C": "T-cell IFN-γ is not the immediate inflammasome cleavage product.",
+            "D": "Complement activation is a distinct extracellular cascade."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1370,12 +1370,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "C3b",
-          "rationale": "It coats microbes for phagocytosis.",
+          "rationale": "C3b deposited on microbial surfaces supports recognition by complement receptors such as CR1. Its breakdown product iC3b also facilitates phagocytosis, especially via CR3/CR4. C3a and C5a are inflammatory mediators and C5b initiates membrane attack complex formation. (PMIDs 36609665, 16530040.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Chemotaxis.",
-            "C": "Membrane attack complex.",
-            "D": "Anaphylatoxin."
+            "A": "C3b labels surfaces for complement-receptor-mediated recognition.",
+            "B": "C5a is a potent inflammatory chemoattractant.",
+            "C": "C5b-9 forms the membrane attack complex.",
+            "D": "C3a is an anaphylatoxin rather than the main opsonin."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

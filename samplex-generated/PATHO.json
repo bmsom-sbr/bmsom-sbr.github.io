@@ -3366,19 +3366,19 @@
           "questionType": "MCQ",
           "stem": "Libman-Sacks endocarditis in lupus consists of:",
           "choices": {
-            "A": "Small sterile vegetations on both valve sides",
+            "A": "Sterile vegetations that may involve either valve surface",
             "B": "Small beady vegetations on closure lines only",
             "C": "Large friable vegetations that are infected",
             "D": "Calcified nodules on the aortic cusps"
           },
           "correctAnswer": "A",
-          "correctAnswerText": "Small sterile vegetations on both valve sides",
-          "rationale": "They are nonbacterial.",
+          "correctAnswerText": "Sterile vegetations that may involve either valve surface",
+          "rationale": "Libman-Sacks endocarditis in SLE or APS produces sterile, sessile vegetations, particularly on mitral and aortic valves. Lesions may occur on either or both surfaces, including beyond closure lines; size varies. Leaflet thickening and dysfunction may occur.",
           "choiceRationales": {
-            "A": "",
-            "B": "Rheumatic fever.",
-            "C": "Infective endocarditis.",
-            "D": "Calcific stenosis."
+            "A": "Sterile vegetations are not restricted to one valve surface or closure line.",
+            "B": "Rheumatic verrucae classically lie along closure lines; Libman-Sacks lesions are not confined there.",
+            "C": "Infected vegetations suggest infective endocarditis.",
+            "D": "Calcific nodules suggest degenerative calcific aortic valve disease."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3404,9 +3404,9 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Lymphocytes in exocrine glands",
-          "rationale": "Patients have dry eyes and dry mouth and a higher risk of lymphoma. Anti-SS-A and anti-SS-B antibodies are typical.",
+          "rationale": "Focal lymphocytic sialadenitis and inflammatory damage to exocrine glands produce sicca symptoms. Anti-SSA/Ro and focal lymphocytic sialadenitis are heavily weighted in 2016 ACR/EULAR classification; isolated anti-SSB/La is not a criterion. Classification does not replace clinical diagnosis.",
           "choiceRationales": {
-            "A": "**<u>Lymphocytes in exocrine glands</u>**: Lymphocytes destroy salivary and lacrimal glands, causing dry mouth and dry eyes.",
+            "A": "Inflammatory lymphocytic infiltration damages salivary and lacrimal gland function.",
             "B": "**<u>Noncaseating granulomas in the lungs</u>**: Noncaseating lung granulomas describe sarcoidosis.",
             "C": "**<u>Granulomatous vasculitis of large arteries</u>**: Granulomatous large-artery vasculitis describes giant cell arteritis.",
             "D": "**<u>Fibrosis of the skin and internal organs</u>**: Fibrosis of skin and organs describes systemic sclerosis."
@@ -4027,7 +4027,7 @@
           "topic": "Neoplasia & Cancer Genetics",
           "lectureLabel": "Neoplasia & Cancer Genetics",
           "questionType": "MCQ",
-          "stem": "The best predictor of prognosis for most cancers is:",
+          "stem": "For a typical solid tumor assessed using TNM, which listed characteristic most directly summarizes the anatomical extent of disease and is used to estimate prognosis?",
           "choices": {
             "A": "Stage",
             "B": "Tumor color",
@@ -4036,12 +4036,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Stage",
-          "rationale": "TNM staging reflects size, nodes and metastasis.",
+          "rationale": "Stage reflects extent, commonly primary tumor size/local extent (T), regional nodes (N), and distant metastasis (M). Grade, molecular subtype, age and health also influence prognosis; not all tumors use TNM.",
           "choiceRationales": {
-            "A": "",
-            "B": "Not relevant.",
-            "C": "Less predictive.",
-            "D": "Less predictive."
+            "A": "Stage summarizes anatomical disease extent.",
+            "B": "Color is not a validated staging variable.",
+            "C": "Age can affect prognosis but does not summarize anatomical extent.",
+            "D": "Grade reflects histologic differentiation or proliferation rather than anatomical extent."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4454,7 +4454,7 @@
           "topic": "Neoplasia & Cancer Genetics",
           "lectureLabel": "Neoplasia & Cancer Genetics",
           "questionType": "MCQ",
-          "stem": "Loss of E-cadherin helps carcinoma cells to:",
+          "stem": "Loss of E-cadherin-mediated adhesion can facilitate which step of carcinoma invasion?",
           "choices": {
             "A": "Divide more rapidly",
             "B": "Avoid apoptosis",
@@ -4463,12 +4463,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Detach and invade",
-          "rationale": "It is the first step of invasion.",
+          "rationale": "Reduced E-cadherin weakens intercellular adherens junctions and may facilitate detachment and invasion. It is not a universal obligatory first step; some tumors invade collectively and retain E-cadherin.",
           "choiceRationales": {
-            "A": "**<u>Divide more rapidly</u>**, **<u>Avoid apoptosis</u>** and **<u>Recruit vessels</u>**: Proliferation, apoptosis and angiogenesis are controlled by other pathways.",
-            "B": "**<u>Divide more rapidly</u>**, **<u>Avoid apoptosis</u>** and **<u>Recruit vessels</u>**: Proliferation, apoptosis and angiogenesis are controlled by other pathways.",
-            "C": "**<u>Divide more rapidly</u>**, **<u>Avoid apoptosis</u>** and **<u>Recruit vessels</u>**: Proliferation, apoptosis and angiogenesis are controlled by other pathways.",
-            "D": "**<u>Detach and invade</u>**: Loss of E-cadherin loosens cell adhesion, the first step of invasion."
+            "A": "Cell division is not the direct adhesion effect.",
+            "B": "Avoidance of apoptosis is not the direct adhesion effect.",
+            "C": "Recruiting vessels is angiogenesis.",
+            "D": "Weakened intercellular adhesion may facilitate detachment and invasion."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4494,12 +4494,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Mismatch repair genes like MLH1",
-          "rationale": "Seen in Lynch syndrome colon cancers.",
+          "rationale": "Loss of DNA mismatch repair allows replication errors at repetitive microsatellite sequences, causing length changes. MSI-high can occur in Lynch syndrome from germline MMR defects or in sporadic tumors, often through somatic MLH1 promoter methylation. MSI alone does not prove hereditary disease.",
           "choiceRationales": {
-            "A": "Homologous recombination.",
-            "B": "Checkpoint.",
-            "C": "Cell cycle.",
-            "D": ""
+            "A": "BRCA1 participates in homologous recombination.",
+            "B": "p53 controls DNA damage responses.",
+            "C": "RB controls G1/S cell-cycle progression.",
+            "D": "Mismatch repair deficiency can cause microsatellite instability in hereditary or sporadic tumors."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4665,7 +4665,7 @@
           "topic": "Neoplasia & Cancer Genetics",
           "lectureLabel": "Neoplasia & Cancer Genetics",
           "questionType": "MCQ",
-          "stem": "Cushing syndrome as a paraneoplastic effect is most typical of:",
+          "stem": "Among the following tumors, which has the classic association with ectopic ACTH-mediated Cushing syndrome?",
           "choices": {
             "A": "Renal cell carcinoma",
             "B": "Hepatocellular carcinoma",
@@ -4674,12 +4674,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Small cell lung carcinoma",
-          "rationale": "Small cell carcinoma also causes SIADH.",
+          "rationale": "Small cell lung carcinoma is a neuroendocrine cancer that can produce ectopic ACTH, causing hypercortisolism with hypokalemia, hypertension and hyperglycemia. This occurs in a minority of SCLC patients; bronchial neuroendocrine tumors can also cause ectopic ACTH. SIADH is a separate paraneoplastic syndrome.",
           "choiceRationales": {
-            "A": "**<u>Renal cell carcinoma</u>**: Renal cell carcinoma typically makes erythropoietin.",
-            "B": "**<u>Hepatocellular carcinoma</u>**: Hepatocellular carcinoma may cause hypoglycemia or polycythemia.",
-            "C": "**<u>Squamous cell lung carcinoma</u>**: Squamous cell lung carcinoma typically makes PTHrP.",
-            "D": "**<u>Small cell lung carcinoma</u>**: Small cell carcinoma makes ACTH and also causes SIADH."
+            "A": "Renal cell carcinoma can produce erythropoietin, but is not the classic ACTH association.",
+            "B": "Hepatocellular carcinoma may cause hypoglycemia or polycythemia, rather than the classic ACTH association.",
+            "C": "Squamous cell lung carcinoma can produce PTHrP; ectopic ACTH is not its classic association.",
+            "D": "SCLC has a classic association with ectopic ACTH and can also cause SIADH separately."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

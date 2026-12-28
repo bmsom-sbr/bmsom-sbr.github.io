@@ -12113,21 +12113,21 @@
           "topic": "NSAIDs, Analgesia and Anesthesia",
           "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
           "questionType": "MCQ",
-          "stem": "A patient with a prior myocardial infarction needs an anti-inflammatory for arthritis. Why is **<u>celecoxib</u>** a poor choice?",
+          "stem": "An adult with prior myocardial infarction requires review of anti-inflammatory therapy for arthritis. Which pharmacologic effect of celecoxib helps explain its thrombotic risk?",
           "choices": {
-            "A": "It lowers prostacyclin but spares thromboxane",
+            "A": "Reduces prostacyclin while largely sparing platelet thromboxane",
             "B": "It has more GI toxicity than nonselective NSAIDs",
             "C": "It blocks COX-1 in platelets strongly",
             "D": "It irreversibly inhibits platelets and causes bleeding"
           },
           "correctAnswer": "A",
-          "correctAnswerText": "It lowers prostacyclin but spares thromboxane",
-          "rationale": "COX-2 is the inducible enzyme in inflammation and also makes vascular prostacyclin; selective inhibitors tilt the balance toward thrombosis.",
+          "correctAnswerText": "Reduces prostacyclin while largely sparing platelet thromboxane",
+          "rationale": "COX-2 inhibition reduces systemic prostacyclin synthesis while relatively sparing platelet COX-1-mediated aggregation. This may favor thrombosis. All systemic NSAIDs carry cardiovascular risk; PRECISION found moderate-dose celecoxib noninferior to ibuprofen or naproxen, not risk-free. Prior MI warrants careful review and avoidance of NSAIDs when feasible.",
           "choiceRationales": {
-            "A": "**<u>It lowers prostacyclin but spares thromboxane</u>**: COX-2 inhibition lowers prostacyclin while thromboxane persists, favoring thrombosis.",
-            "B": "**<u>It has more GI toxicity than nonselective NSAIDs</u>**: Celecoxib has less, not more, GI toxicity.",
-            "C": "**<u>It blocks COX-1 in platelets strongly</u>**: Celecoxib spares platelet COX-1.",
-            "D": "**<u>It irreversibly inhibits platelets and causes bleeding</u>**: Celecoxib does not inhibit platelets."
+            "A": "Reduced prostacyclin with comparatively preserved platelet thromboxane can favor thrombosis.",
+            "B": "COX-2 selectivity may reduce some GI events relative to traditional NSAIDs but does not eliminate them.",
+            "C": "Celecoxib has comparatively little platelet COX-1 inhibition at usual exposure.",
+            "D": "It does not strongly and irreversibly inhibit platelet COX-1."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -12174,21 +12174,21 @@
           "topic": "NSAIDs, Analgesia and Anesthesia",
           "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
           "questionType": "MCQ",
-          "stem": "Which drug is co-prescribed to protect the stomach in a high-risk patient needing long-term **<u>NSAIDs</u>**?",
+          "stem": "An adult at elevated gastroduodenal ulcer risk still requires a long-term NSAID after benefit-risk review. Which listed medication reduces NSAID-associated gastric and duodenal ulcer risk?",
           "choices": {
             "A": "Aluminum hydroxide",
             "B": "Omeprazole",
             "C": "Bismuth",
-            "D": "Sucralfate alone at bedtime"
+            "D": "Sucralfate"
           },
           "correctAnswer": "B",
           "correctAnswerText": "Omeprazole",
-          "rationale": "Proton pump inhibitors reduce NSAID ulcers. Misoprostol also works but causes diarrhea.",
+          "rationale": "Omeprazole, a PPI, reduces gastroduodenal ulcer risk during ongoing NSAID use. Misoprostol is also effective but commonly causes GI adverse effects. PPIs do not eliminate all GI or non-GI NSAID risks.",
           "choiceRationales": {
-            "A": "**<u>Antacids</u>** do not prevent NSAID ulcers.",
-            "B": "**<u>PPIs</u>** are the usual choice.",
-            "C": "**<u>Bismuth</u>** is used against H. pylori.",
-            "D": "**<u>Sucralfate</u>** is less effective for prevention."
+            "A": "Antacids are not an established substitute for PPI prophylaxis.",
+            "B": "Omeprazole reduces NSAID-associated gastroduodenal ulcer risk.",
+            "C": "Bismuth is not a standard substitute for PPI prophylaxis.",
+            "D": "Sucralfate is not an established equivalent to PPI prophylaxis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -12322,7 +12322,7 @@
           "topic": "NSAIDs, Analgesia and Anesthesia",
           "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
           "questionType": "MCQ",
-          "stem": "**<u>Ketorolac</u>** use is limited to **<u>5 days</u>** because of:",
+          "stem": "Under US prescribing information, why is the combined IV/IM and oral ketorolac treatment duration limited to five days in adults?",
           "choices": {
             "A": "Respiratory depression and apnea",
             "B": "GI bleeding and kidney injury",
@@ -12331,12 +12331,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "GI bleeding and kidney injury",
-          "rationale": "Ketorolac is a potent parenteral NSAID analgesic, but longer use sharply raises the risk of GI bleeding and renal failure.",
+          "rationale": "Ketorolac is an NSAID with risks of serious GI ulceration or bleeding, platelet dysfunction and renal injury. Risk can occur even with brief use. Five days is the maximum combined duration, not five days per formulation or a guarantee of safety.",
           "choiceRationales": {
-            "A": "**<u>Respiratory depression and apnea</u>** and **<u>Opioid dependence</u>**: Ketorolac is an NSAID, not an opioid, so this does not apply.",
-            "B": "**<u>GI bleeding and kidney injury</u>**: Longer use sharply raises the risk of GI bleeding and renal failure.",
-            "C": "**<u>Hepatic necrosis</u>**: Hepatic necrosis is a paracetamol risk.",
-            "D": "**<u>Respiratory depression and apnea</u>** and **<u>Opioid dependence</u>**: Ketorolac is an NSAID, not an opioid, so this does not apply."
+            "A": "Unlike opioids, ketorolac does not characteristically suppress respiration.",
+            "B": "Serious GI bleeding and kidney injury are key reasons for limiting use.",
+            "C": "Liver injury is possible, but the duration limit is driven especially by GI, renal and bleeding risks.",
+            "D": "Ketorolac is an NSAID, not an opioid dependence-producing agonist."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -13459,7 +13459,7 @@
           "topic": "NSAIDs, Analgesia and Anesthesia",
           "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
           "questionType": "MCQ",
-          "stem": "QUANTITATIVE COMPARISON: Potency: (1) **<u>anesthetic</u>** with MAC 0.75% (2) anesthetic with MAC 104%",
+          "stem": "QUANTITATIVE COMPARISON: Inhaled anesthetic potency at the same reference conditions: (1) MAC 0.75% (2) MAC 104%.",
           "choices": {
             "A": "1 > 2",
             "B": "1 < 2",
@@ -13467,11 +13467,11 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "1 > 2",
-          "rationale": "Potency is inversely related to MAC. Isoflurane (MAC about 1.2%) is far more potent than nitrous oxide (MAC over 100%).",
+          "rationale": "MAC is the alveolar concentration preventing movement to surgical incision in half of patients. Lower MAC indicates greater immobilizing potency; 0.75% is lower than 104%, so (1) is more potent. MAC varies with age and physiological factors and does not measure speed of induction.",
           "choiceRationales": {
-            "A": "The lower MAC is **<u>more potent</u>**.",
-            "B": "A MAC over 100% is very weak.",
-            "C": "Their potencies **<u>differ</u>** greatly."
+            "A": "Lower MAC corresponds to greater potency.",
+            "B": "Higher MAC indicates lower potency.",
+            "C": "Different MAC values indicate unequal potency at comparable conditions."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

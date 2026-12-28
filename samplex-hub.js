@@ -1422,8 +1422,8 @@
     return '<div class="sxSbWrap"><aside class="sxSbSide" aria-label="Lessons and concepts">' + side + '</aside><div class="sxSbMain">' + html + '</div></div>';
   }
   /* Keep the real question footer at the bottom of the visible viewport while
-     its natural position is below the screen. Translating the in-flow row
-     avoids sticky/fixed containing-block bugs and preserves its original slot. */
+     the question is visible, even when the question is short. Translating the
+     in-flow row avoids fixed containing-block bugs and keeps its original slot. */
   var sideRaf = 0;
   function sideFollowNow() {
     sideRaf = 0;
@@ -1431,24 +1431,32 @@
     if (!nav || !nav.getClientRects().length) return;
     var main = nav.closest('.sxSbMain') || nav.parentElement;
     if (!main) return;
-    var vv = window.visualViewport, edge = window.innerHeight;
-    if (vv && vv.height > 0) edge = Math.min(edge, vv.offsetTop + vv.height);
+    var vv = window.visualViewport, edge = window.innerHeight, visibleTop = 0;
+    if (vv && vv.height > 0) {
+      visibleTop = vv.offsetTop || 0;
+      edge = Math.min(edge, visibleTop + vv.height);
+    }
     // Respect a real nested scrolling viewport instead of forcing the row outside it.
     for (var el = main; el && el !== document.body && el !== document.documentElement; el = el.parentElement) {
       var cs = getComputedStyle(el);
       if (/^(auto|scroll|hidden)$/.test(cs.overflowY) && el.clientHeight > 0) {
-        edge = Math.min(edge, el.getBoundingClientRect().top + el.clientTop + el.clientHeight);
+        var clipTop = el.getBoundingClientRect().top + el.clientTop;
+        visibleTop = Math.max(visibleTop, clipTop);
+        edge = Math.min(edge, clipTop + el.clientHeight);
       }
     }
     var cur = parseFloat(nav.style.getPropertyValue('--bm-nav-y')) || 0;
     var rect = nav.getBoundingClientRect(), question = main.getBoundingClientRect();
-    var naturalTop = rect.top - cur, naturalBottom = rect.bottom - cur;
-    var dy = Math.round(Math.min(0, Math.max(question.top - naturalTop, edge - naturalBottom)));
+    var scale = nav.offsetHeight ? rect.height / nav.offsetHeight : 1;
+    if (!isFinite(scale) || scale < .1) scale = 1;
+    var naturalTop = rect.top - cur * scale, naturalBottom = rect.bottom - cur * scale;
+    var active = question.top < edge && question.bottom > visibleTop && edge > visibleTop;
+    var dy = active ? Math.round(Math.max(question.top - naturalTop, edge - naturalBottom) / scale) : 0;
     if (dy !== cur) {
       if (dy) nav.style.setProperty('--bm-nav-y', dy + 'px');
       else nav.style.removeProperty('--bm-nav-y');
     }
-    nav.toggleAttribute('data-bm-docked', dy < 0);
+    nav.toggleAttribute('data-bm-docked', dy !== 0);
   }
   function sideFollow() { if (!sideRaf) sideRaf = requestAnimationFrame(sideFollowNow); }
   try {

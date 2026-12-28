@@ -80,6 +80,15 @@
     'body.darkMode #usHub .usTag.s-hy{color:#f0cd6a;background:#3a2f12;border-color:#6d5a24}',
     '#usHub .usStar{margin-left:auto;border:1px solid var(--line);background:var(--p2);border-radius:4px;padding:5px 10px;font-size:12px;font-weight:700;color:var(--mute)}',
     '#usHub .usStar.s-on{background:#fff8e4;border-color:#e2c37a;color:#b07c00}',
+    /* Dec 28: Year 2 tools in this bank too: COTE, cross-out and scratch */
+    '#usHub .usFlag{margin-left:6px;border:1px solid var(--line);background:var(--p2);border-radius:4px;padding:5px 10px;font-size:12px;font-weight:700;color:var(--mute);cursor:pointer}#usHub .usFlag.s-on{border-color:#d9534f;color:#d9534f}',
+    '#usHub .usFlagBox{margin:8px 0 12px;padding:10px 12px;border:1px solid #e3a19a;border-left:4px solid #d9534f;border-radius:8px;background:var(--p2)}#usHub .usFlagBox label{display:block;font-size:13px;font-weight:700;margin-bottom:6px}#usHub .usFlagBox textarea,#usHub .usFlagsPanel textarea{width:100%;box-sizing:border-box;min-height:52px;font:14px/1.4 Arial,Helvetica,sans-serif;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--p);color:var(--ink)}#usHub .usFlagAct{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}',
+    '#usHub .usFlagShow{margin:6px 0 10px;font-size:13px;color:#b3261e}body.darkMode #usHub .usFlagShow{color:#f2a49c}#usHub .usFlagShow button{margin-left:8px}',
+    '#usHub .usFlagsPanel{margin:8px 0;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--p2)}#usHub .usFlagsPanel textarea{min-height:120px;font:12px/1.4 ui-monospace,Menlo,Consolas,monospace}#usHub .usFlagsPanel p{margin:0 0 6px;font-size:13px}',
+    '#usHub .usXw{position:relative;display:block}#usHub .usXw>.usOpt{padding-right:46px}',
+    '#usHub .usX{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:30px;height:30px;min-height:0;padding:0;border-radius:50%;border:1px solid var(--line);background:var(--p);color:var(--mute);font:700 13px/1 Arial,Helvetica,sans-serif;cursor:pointer;opacity:.75;z-index:2}#usHub .usX:hover,#usHub .usX.s-on{opacity:1;color:#e5484d;border-color:#e5484d}',
+    '#usHub .usOpt.s-x{opacity:.45;text-decoration:line-through}',
+    '#usHub .usPadT.s-on{border-color:var(--blue);color:var(--blue)}#usHub .usPad{border:1px solid var(--line);border-radius:8px;background:var(--p2);padding:8px;margin:10px 0 12px}#usHub .usPadTools{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 8px}#usHub .usPadTools .usBtn.s-on{border-color:var(--blue);color:var(--blue)}#usHub .usPadTools .usBtn,#usHub .usHints .usBtn{min-height:0;padding:4px 10px;font-size:12.5px;line-height:1.3;border-radius:6px}#usHub .usPadCv{display:block;width:100%;background-color:#2b2f36;background-image:linear-gradient(rgba(255,255,255,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.11) 1px,transparent 1px);background-size:20px 20px;background-position:-1px -1px;border:1px dashed var(--line);border-radius:6px;touch-action:none;cursor:crosshair}#usHub .usPadNote{display:block;width:100%;box-sizing:border-box;margin:8px 0 0;padding:8px;border:1px solid var(--line);border-radius:6px;background:#2b2f36;color:#f3f5fa;font:14px/1.45 Arial,Helvetica,sans-serif;resize:vertical}',
     'body.darkMode #usHub .usStar.s-on{background:#3a2f12;border-color:#6d5a24;color:#f0cd6a}',
     '#usHub .usQ{font:500 17px/1.55 Arial,Helvetica,sans-serif;margin:0 0 14px;color:var(--ink);overflow-wrap:anywhere}',
     '#usHub .usQ .usN{font-weight:900;color:var(--blue);margin-right:8px}',
@@ -723,7 +732,7 @@
   var SUBJ = '', D = [], view = [], idx = 0, S = null, mounted = null, loading = false;
   var TPO = [], YRO = [], EXO = [], SFO = [], SHO = ['1st shifting', '2nd shifting', 'Other'], TYN = 0;
   function blankState() {
-    return { tab: 'sbr', ucV: 1, f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [] }, qx: '', ans: {}, hint: {}, star: {}, pos: {}, shuffle: 0, h: {}, rounds: [], mode: '', modeIds: null };
+    return { tab: 'sbr', ucV: 1, f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [] }, qx: '', ans: {}, hint: {}, star: {}, pos: {}, shuffle: 0, h: {}, rounds: [], mode: '', modeIds: null, fl: {}, notes: {}, padOn: false };
   }
   var restoreUsmleView = false;
   function loadState() {
@@ -742,6 +751,8 @@
         });
         S.f = restored;
         if (typeof S.qx !== 'string') S.qx = '';
+        if (!S.fl || typeof S.fl !== 'object') S.fl = {};
+        if (!S.notes || typeof S.notes !== 'object') S.notes = {};
         /* Dec 27: the hub has one view, Lessons and concepts, like the Year 2 page */
         S.tab = 'sbr'; S.ucV = 1; S.mode = ''; S.modeIds = null; S.shuffle = 0;
         if (!/^(mistakes|unfinished|dues|studyCoverage|studyReview)$/.test(S.mode) ||
@@ -969,6 +980,7 @@
         var m = f.more[i];
         if (m === 'High-yield ★' && !q.hy) return false;
         if (m === 'Starred' && !S.star[q.id]) return false;
+        if (m === 'COTE' && !flagOn(q.id)) return false;
         /* Answered and wrong mean answered anywhere, not just in this view:
            S.h carries the shared record, so a question done from a lesson
            samplex button is not offered again here as unanswered. */
@@ -1049,13 +1061,14 @@
       '</div></div>';
   }
   function moreRow() {
-    var opts = ['High-yield ★', 'Starred', 'Unanswered', 'Wrong', 'Missed 2+'];
-    var counts = { 'High-yield ★': 0, Starred: 0, Unanswered: 0, Wrong: 0, 'Missed 2+': 0 };
+    var opts = ['High-yield ★', 'Starred', 'COTE', 'Unanswered', 'Wrong', 'Missed 2+'];
+    var counts = { 'High-yield ★': 0, Starred: 0, COTE: 0, Unanswered: 0, Wrong: 0, 'Missed 2+': 0 };
     D.forEach(function (q) {
       if (!pass(q, 'more')) return;
       var a = S.ans[q.id], h = S.h[q.id];
       if (q.hy) counts['High-yield ★']++;
       if (S.star[q.id]) counts.Starred++;
+      if (flagOn(q.id)) counts.COTE++;
       if (!a && !(h && h.n)) counts.Unanswered++;
       if (a ? !a.ok : (h && h.n && !h.l)) counts.Wrong++;
       if (h && h.w >= 2) counts['Missed 2+']++;
@@ -1384,6 +1397,7 @@
   }
   function exitMode() { S.mode = ''; S.modeIds = null; all(); }
   function newRound() {
+    ELIM = {};
     closeRound();
     S.mode = ''; S.modeIds = null; computeView();
     view.forEach(function (q) { delete S.ans[q.id]; delete S.hint[q.id]; });
@@ -1757,6 +1771,159 @@
     for (var i = 0; i < view.length; i++) { var id = view[i].id; if (!S.ans[id] && !(S.h[id] && S.h[id].n)) return i; }
     return 0;
   }
+  /* ---------- Dec 28: Year 2 tools ----------
+     COTE uses the same device list as Year 2 and Year 3, so one copy holds every bank.
+     Cross-outs last for the visit and reset each round. Scratch notes save with this
+     bank's progress; drawings stay on this device. */
+  var FLAG_KEY = 'bmsom-sx-flags-v1', flagEdit = '';
+  function flagOn(id) { var f = S && S.fl && S.fl[id]; return !!(f && f.t && !f.d); }
+  function flagStore() { try { var o = JSON.parse(localStorage.getItem(FLAG_KEY) || '{}'); return o && typeof o === 'object' ? o : {}; } catch (e) { return {}; } }
+  function flagMirror() {
+    if (!SUBJ || !S) return;
+    var all = flagStore(), mine = {}, byId = {};
+    D.forEach(function (q) { byId[q.id] = q; });
+    Object.keys(S.fl || {}).forEach(function (id) {
+      var f = S.fl[id]; if (!f || !f.t || f.d) return;
+      var q = byId[id], old = all[SUBJ] && all[SUBJ][id] || {};
+      mine[id] = { t: f.t, n: f.n || '', yr: q ? q.yr : old.yr || '', tp: q ? q.tp : old.tp || '',
+        q: q ? plain(q.raw && q.raw.stem || '').replace(/\s+/g, ' ').slice(0, 140) : old.q || '' };
+    });
+    if (Object.keys(mine).length) all[SUBJ] = mine; else delete all[SUBJ];
+    try { localStorage.setItem(FLAG_KEY, JSON.stringify(all)); } catch (e) {}
+  }
+  function flagSet(q, on, note) {
+    S.fl = S.fl || {};
+    var o = S.fl[q.id] || {};
+    S.fl[q.id] = { t: Date.now(), n: note == null ? (o.n || '') : String(note).trim().slice(0, 300), d: on ? 0 : 1 };
+    flagMirror(); save();
+  }
+  function flagCount() { var all = flagStore(), n = 0; Object.keys(all).forEach(function (k) { n += Object.keys(all[k] || {}).length; }); return n; }
+  function flagText() {
+    var all = flagStore(), rows = ['Subject\tQuestion ID\tCOTE at\tBatch\tTopic\tNote\tQuestion'];
+    Object.keys(all).sort().forEach(function (sj) {
+      Object.keys(all[sj]).sort(function (a, b) { return all[sj][a].t - all[sj][b].t; }).forEach(function (id) {
+        var f = all[sj][id], cl = function (v) { return String(v == null ? '' : v).replace(/[\t\r\n]+/g, ' ').trim(); };
+        rows.push([sj, id, new Date(f.t).toISOString().slice(0, 16).replace('T', ' '), cl(f.yr), cl(f.tp), cl(f.n), cl(f.q)].join('\t'));
+      });
+    });
+    return rows.join('\n');
+  }
+  function flagPanel(open) {
+    var pn = $('#usFlagsPanel'); if (!pn) return;
+    if (!open) { pn.hidden = true; pn.innerHTML = ''; return; }
+    var n = flagCount();
+    pn.hidden = false;
+    pn.innerHTML = '<p><strong>' + n + ' COTE question' + (n === 1 ? '' : 's') + '</strong> on this device, every bank. Copy them and paste them in your chat so they get fixed.</p>' +
+      '<textarea id="usFlagsText" readonly aria-label="COTE questions">' + esc(flagText()) + '</textarea>' +
+      '<div class="usFlagAct"><button class="usBtn" id="usFlagsCopy">Copy</button><button class="usBtn" id="usFlagsClose">Close</button></div>';
+  }
+  var ELIM = {};
+  function usElimDecorate() {
+    var card = $('#usCard'), q = view[idx]; if (!card || !q || !q.id || q.open) return;
+    var st = ELIM[q.id] || {};
+    if (Array.isArray(q.letters) && q.letters.length <= 2) return;
+    Array.prototype.forEach.call(card.querySelectorAll('.usOpts .usOpt[data-l]'), function (b) {
+      if (b.closest('table')) return;
+      var l = b.dataset.l, on = !b.disabled && !!st[l];
+      b.classList.toggle('s-x', on);
+      var w = b.parentNode && b.parentNode.classList.contains('usXw') ? b.parentNode : null;
+      if (b.disabled) { if (w) { var ox = w.querySelector('.usX'); if (ox) ox.parentNode.removeChild(ox); } return; }
+      if (!w) { w = document.createElement('div'); w.className = 'usXw'; b.parentNode.insertBefore(w, b); w.appendChild(b); }
+      var x = w.querySelector('.usX');
+      if (!x) { x = document.createElement('button'); x.type = 'button'; x.className = 'usX'; x.dataset.x = l; x.textContent = '\u2715'; w.appendChild(x); }
+      x.classList.toggle('s-on', on); x.setAttribute('aria-pressed', on ? 'true' : 'false');
+      x.setAttribute('aria-label', (on ? 'Bring back choice ' : 'Cross out choice ') + l);
+      x.title = on ? 'Bring back' : 'Cross out';
+    });
+  }
+  function usElimToggle(l) {
+    var q = view[idx]; if (!q || !q.id) return;
+    var st = ELIM[q.id] || (ELIM[q.id] = {}); st[l] = !st[l];
+    usElimDecorate();
+  }
+  var PAD_KEY = 'bmsom-sx-pad|', padPencil = false, padTool = 'pen', padClearAt = 0, padNoteT = 0;
+  function padLoad(id) { try { return JSON.parse(localStorage.getItem(PAD_KEY + id) || 'null') || { h: 260, s: [] }; } catch (e) { return { h: 260, s: [] }; } }
+  function padSave(id, d) { try { if (!d.s.length && d.h <= 260) localStorage.removeItem(PAD_KEY + id); else localStorage.setItem(PAD_KEY + id, JSON.stringify(d)); } catch (e) {} }
+  function padHtml(q, part) {
+    var id = q ? String(q.id) : ''; if (!id) return '';
+    var d = padLoad(id), note = (S.notes && S.notes[id]) || '', has = d.s.length || note;
+    if (part === 'btn') return '<button type="button" class="usBtn usPadT' + (S.padOn ? ' s-on' : '') + '" data-pad="toggle" aria-expanded="' + (S.padOn ? 'true' : 'false') + '">✏️ Scratch' + (has && !S.padOn ? ' · has work' : '') + '</button>';
+    if (!S.padOn) return '';
+    return '<div class="usPad" data-padid="' + esc(id) + '">' +
+      '<div class="usPadTools" role="toolbar" aria-label="Scratch tools">' +
+      '<button type="button" class="usBtn' + (padTool === 'pen' ? ' s-on' : '') + '" data-pad="pen">✒️ Pen</button>' +
+      '<button type="button" class="usBtn' + (padTool === 'erase' ? ' s-on' : '') + '" data-pad="erase">🧽 Eraser</button>' +
+      '<button type="button" class="usBtn" data-pad="undo">↶ Undo</button>' +
+      '<button type="button" class="usBtn" data-pad="clear">' + (Date.now() - padClearAt < 3000 ? 'Tap again to clear' : '🗑 Clear') + '</button>' +
+      '<button type="button" class="usBtn" data-pad="taller">↕ More space</button></div>' +
+      '<canvas class="usPadCv" id="usPadCv" style="height:' + d.h + 'px" aria-label="Drawing area for working this question"></canvas>' +
+      '<textarea class="usPadNote" id="usPadNote" rows="2" placeholder="Typed notes for this question">' + esc(note) + '</textarea></div>';
+  }
+  function padStroke(c, st, w) {
+    var pts = st.p; if (!pts || pts.length < 2) return;
+    c.globalCompositeOperation = st.e ? 'destination-out' : 'source-over';
+    c.strokeStyle = '#ffffff'; c.lineWidth = st.e ? 22 : 2.2;
+    c.beginPath(); c.moveTo(pts[0] / 1000 * w, pts[1]);
+    if (pts.length === 2) c.lineTo(pts[0] / 1000 * w + 0.1, pts[1]);
+    for (var i = 2; i < pts.length; i += 2) c.lineTo(pts[i] / 1000 * w, pts[i + 1]);
+    c.stroke(); c.globalCompositeOperation = 'source-over';
+  }
+  function padDraw(cv, d) {
+    var r = window.devicePixelRatio || 1, w = cv.clientWidth, h = d.h;
+    if (!w) return;
+    cv.width = Math.round(w * r); cv.height = Math.round(h * r);
+    var c = cv.getContext('2d'); if (!c) return;
+    c.setTransform(r, 0, 0, r, 0, 0); c.clearRect(0, 0, w, h);
+    c.lineCap = 'round'; c.lineJoin = 'round';
+    d.s.forEach(function (st) { padStroke(c, st, w); });
+  }
+  function padMount() {
+    var box = document.querySelector('#usHub .usPad'), cv = box && box.querySelector('#usPadCv');
+    if (!cv) return;
+    var id = box.getAttribute('data-padid'), d = padLoad(id), cur = null;
+    padDraw(cv, d);
+    var pm = { id: id, d: d };
+    if (padPencil) cv.style.touchAction = 'pan-y';
+    function pt(e) { var b = cv.getBoundingClientRect(); return [Math.round((e.clientX - b.left) / b.width * 1000), Math.round(e.clientY - b.top)]; }
+    cv.addEventListener('pointerdown', function (e) {
+      if (e.pointerType === 'pen' && !padPencil) { padPencil = true; cv.style.touchAction = 'pan-y'; }
+      if (e.pointerType === 'touch' && padPencil) return;
+      e.preventDefault();
+      try { cv.setPointerCapture(e.pointerId); } catch (_) {}
+      var p = pt(e); cur = { p: p.slice() }; if (padTool === 'erase') cur.e = 1;
+    });
+    cv.addEventListener('pointermove', function (e) {
+      if (!cur) return; e.preventDefault();
+      var evs = e.getCoalescedEvents ? e.getCoalescedEvents() : [e]; if (!evs.length) evs = [e];
+      var c = cv.getContext('2d'), w = cv.clientWidth;
+      evs.forEach(function (ev) { var p = pt(ev); cur.p.push(p[0], p[1]); });
+      c.lineCap = 'round'; c.lineJoin = 'round';
+      padStroke(c, { p: cur.p.slice(-6 - 2 * evs.length), e: cur.e }, w);
+    });
+    var end = function () { if (!cur) return; pm.d.s.push(cur); cur = null; padSave(pm.id, pm.d); padDraw(cv, pm.d); };
+    cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end);
+    cv.addEventListener('touchstart', function (e) { if (!padPencil || (e.touches[0] && e.touches[0].touchType === 'stylus')) e.preventDefault(); }, { passive: false });
+    var note = box.querySelector('#usPadNote');
+    if (note) note.addEventListener('input', function () {
+      var v = note.value; S.notes = S.notes || {};
+      if (v.trim()) S.notes[pm.id] = v.slice(0, 4000); else delete S.notes[pm.id];
+      clearTimeout(padNoteT); padNoteT = setTimeout(save, 700);
+    });
+  }
+  function padAct(a) {
+    var box = document.querySelector('#usHub .usPad'), id = box ? box.getAttribute('data-padid') : '';
+    if (a === 'toggle') { S.padOn = !S.padOn; soft(); return; }
+    if (a === 'pen' || a === 'erase') { padTool = a; soft(); return; }
+    if (!id) return;
+    var d = padLoad(id);
+    if (a === 'undo') { d.s.pop(); padSave(id, d); }
+    else if (a === 'taller') { d.h = Math.min(1200, d.h + 200); padSave(id, d); }
+    else if (a === 'clear') {
+      if (Date.now() - padClearAt < 3000) { padClearAt = 0; d.s = []; d.h = 260; padSave(id, d); }
+      else { padClearAt = Date.now(); setTimeout(function () { if (padClearAt && Date.now() - padClearAt >= 3000) { padClearAt = 0; soft(); } }, 3100); }
+    }
+    soft();
+  }
   function renderCard() {
     if (S.tab === 'stats') { $('#usCard').innerHTML = renderStats(); return; }
     if (S.tab === 'trend') { $('#usCard').innerHTML = renderTrends(); return; }
@@ -1778,7 +1945,13 @@
       (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="usTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="usTag s-hy">★ High-yield</span>' : '') +
       (r.completeBank?'<span class="usTag">'+esc(r.grading)+'</span>':'')) +
-      '<button class="usStar ' + (S.star[q.id] ? 's-on' : '') + '" id="usStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button></div>' +
+      '<button class="usStar ' + (S.star[q.id] ? 's-on' : '') + '" id="usStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button>' +
+      '<button class="usFlag ' + (flagOn(q.id) ? 's-on' : '') + '" id="usFlagBtn" aria-pressed="' + flagOn(q.id) + '" title="COTE: mark this question for fixing">' + (flagOn(q.id) ? '⚑ COTE ✓' : '⚑ COTE') + '</button></div>' +
+      (flagEdit === q.id && flagOn(q.id) ? '<div class="usFlagBox"><label for="usFlagNote">COTE. What looks wrong? (optional)</label>' +
+        '<textarea id="usFlagNote" maxlength="300" placeholder="Wrong key, typo, missing text, rationale…">' + esc(S.fl[q.id].n || '') + '</textarea>' +
+        '<div class="usFlagAct"><button class="usBtn" id="usFlagSave">Save</button><button class="usBtn" id="usFlagDel">Remove flag</button></div></div>'
+       : flagOn(q.id) ? '<p class="usFlagShow">⚑ COTE' + (S.fl[q.id].n ? ': ' + esc(S.fl[q.id].n) : '') + '<button class="usBtn" id="usFlagsBtn">All COTE (' + flagCount() + ')</button></p>' : '') +
+      '<div class="usFlagsPanel" id="usFlagsPanel" hidden></div>' +
       '<div class="usQ"><span class="usN">' + (idx + 1) + '.</span>' + rich(r.stem) + '</div>' +
       (q.fig.length ? '<div class="usFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '') +
       renderRecallVisuals(q,'question') +
@@ -1817,6 +1990,7 @@
     }
     html += '<div class="usHints">';
     if (!examUnanswered && !x && h < 2) html += '<button class="usBtn" id="usHintBtn">💡 Hint ' + (h + 1) + '</button>';
+    html += padHtml(q, 'btn');
     if (h >= 1) {
       var where = [lessonName(r), r.lecturer ? 'Lecturer: ' + r.lecturer : ''].filter(Boolean).join(' · ');
       html += '<div class="usHint"><b>Hint 1 · Where to look:</b> ' + esc(where || 'This lesson’s trans') + '</div>';
@@ -1830,6 +2004,7 @@
       } else html += '<div class="usHint"><b>Hint 2 · Clue:</b> reread the stem’s underlined words.</div>';
     }
     html += '</div>';
+    html += padHtml(q, 'pad');
     if (x) {
       html += '<div class="usFb ' + (x.ok ? 's-ok' : 's-bad') + '"><div class="usVd">' + (r.completeBank&&r.ungraded?(x.ok?'Matches study key (ungraded)':'Does not match study key (ungraded) — you picked '+esc(x.p)+'.'):(x.ok ? '✔ Correct' : (q.open ? '✘ Not quite.' : '✘ Not quite — you picked ' + esc(x.p) + '.'))) + '</div>';
       if (q.open) {
@@ -1849,6 +2024,7 @@
     }
     html += '<div class="usNav"><button class="usNb" id="usPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="usCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="usNb" id="usNext" ' + (idx < view.length - 1 ? '' : 'disabled') + '>Next →</button></div>';
     el.innerHTML = S.tab === 'sbr' ? ucWrap(html) : html;
+    try { padMount(); usElimDecorate(); } catch (e) {}
     if (S.tab === 'sbr') ucScroll();
     sideFollowNow();
     var inp = $('#usIdIn'); if (inp && document.activeElement && document.activeElement.closest && document.activeElement.closest('#usHub')) inp.focus({ preventScroll: true });
@@ -2389,6 +2565,9 @@
       var resumeTopic = enterTopic ? v : k === 'tp' && !!v && S.f.tp.length === 1 ? S.f.tp[0] : null;
       all(resumeTopic); return;
     }
+    if (t.dataset.pad) { padAct(t.dataset.pad); return; }
+    if (t.classList.contains('usX')) { usElimToggle(t.dataset.x); return; }
+    if (t.classList.contains('usOpt') && t.classList.contains('s-x')) { usElimToggle(t.dataset.l); return; }
     if (t.classList.contains('usOpt')) { answer(t.dataset.l); return; }
     if (t.classList.contains('usSq')) { idx = +t.dataset.i; soft(); $('#usCard').scrollIntoView({ block: 'nearest', behavior: 'smooth' }); return; }
     switch (t.id) {
@@ -2399,6 +2578,15 @@
       case 'usIdGo': answerTyped(false); break;
       case 'usIdShow': answerTyped(true); break;
       case 'usCountOk': var q = view[idx]; if (q && S.ans[q.id]) { S.ans[q.id].ok = true; soft(); } break;
+      case 'usFlagBtn': var qf = view[idx]; if (qf) { if (!flagOn(qf.id)) { flagSet(qf, true); flagEdit = qf.id; } else flagEdit = flagEdit === qf.id ? '' : qf.id; soft(); var na = $('#usFlagNote'); if (na) na.focus(); } break;
+      case 'usFlagSave': var qn = view[idx], ta = $('#usFlagNote'); if (qn) { flagSet(qn, true, ta ? ta.value : ''); flagEdit = ''; soft(); var fbn = $('#usFlagBtn'); if (fbn) fbn.focus(); } break;
+      case 'usFlagDel': var qd = view[idx]; if (qd) { flagSet(qd, false); flagEdit = ''; soft(); var fbd = $('#usFlagBtn'); if (fbd) fbd.focus(); } break;
+      case 'usFlagsBtn': var pnl = $('#usFlagsPanel'); flagPanel(pnl && pnl.hidden); break;
+      case 'usFlagsClose': flagPanel(false); break;
+      case 'usFlagsCopy': var txt = flagText(), tb = $('#usFlagsText'), done = function () { t.textContent = 'Copied'; setTimeout(function () { t.textContent = 'Copy'; }, 1800); };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, function () { if (tb) { tb.focus(); tb.select(); } });
+        else if (tb) { tb.focus(); tb.select(); try { document.execCommand('copy'); done(); } catch (e) {} }
+        break;
       case 'usStarBtn': var qs = view[idx]; if (qs) { if (S.star[qs.id]) delete S.star[qs.id]; else S.star[qs.id] = 1; soft(); } break;
       case 'usShuffle': S.shuffle = S.shuffle ? 0 : (Date.now() % 100000) + 1; all(); break;
       case 'usNewRound': newRound(); break;

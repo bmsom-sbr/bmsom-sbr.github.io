@@ -738,12 +738,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "A wear-and-tear pigment",
-          "rationale": "It is golden-brown and harmless, but marks free-radical injury.",
+          "rationale": "Lipofuscin is a yellow-brown autofluorescent lysosomal residual pigment that accumulates with age, especially in long-lived cells, from incompletely degraded oxidized macromolecules. It is a classic wear-and-tear marker, but accumulation is not necessarily biologically inert; experimental evidence links it with lysosomal dysfunction and oxidative stress.",
           "choiceRationales": {
             "A": "**<u>Iron from broken-down hemoglobin</u>**: Iron from hemoglobin is hemosiderin.",
             "B": "**<u>An exogenous pigment from smoke</u>**: Exogenous pigment from smoke is carbon.",
             "C": "**<u>Bile pigment from heme breakdown</u>**: Bile pigment from heme is bilirubin.",
-            "D": "**<u>A wear-and-tear pigment</u>**: Lipofuscin is a golden-brown wear-and-tear pigment of aging cells."
+            "D": "A lysosomal residual pigment associated with aging and oxidative damage; its accumulation may also impair cellular function."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -822,17 +822,17 @@
           "choices": {
             "A": "An old tuberculous lesion",
             "B": "A psammomatous ovarian tumor",
-            "C": "Hyperparathyroidism",
+            "C": "Hyperparathyroidism with hypercalcemia",
             "D": "Calcific aortic stenosis"
           },
           "correctAnswer": "C",
-          "correctAnswerText": "Hyperparathyroidism",
-          "rationale": "High serum calcium deposits calcium in normal tissues such as lung and kidney.",
+          "correctAnswerText": "Hyperparathyroidism with hypercalcemia",
+          "rationale": "Metastatic calcification is calcium-phosphate deposition in otherwise viable tissue due to disturbed calcium or phosphate metabolism, classically hypercalcemia from hyperparathyroidism. Hyperphosphatemia and CKD-related mineral disorders can also contribute; serum calcium need not always be elevated. Lung and kidney are common sites.",
           "choiceRationales": {
-            "A": "Dystrophic.",
-            "B": "Dystrophic.",
-            "C": "",
-            "D": "Dystrophic."
+            "A": "An old damaged tuberculous lesion is a typical location for dystrophic calcification.",
+            "B": "Psammoma bodies represent local calcification, not systemic mineral imbalance.",
+            "C": "Hyperparathyroidism with hypercalcemia promotes mineral deposition in otherwise viable tissues.",
+            "D": "Degenerative aortic valve calcification is typically local dystrophic calcification."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1390,21 +1390,21 @@
           "topic": "Inflammation & Repair",
           "lectureLabel": "Inflammation & Repair",
           "questionType": "MCQ",
-          "stem": "The classical complement pathway starts when:",
+          "stem": "In antibody-dependent classical complement activation, which initiating recognition event occurs?",
           "choices": {
-            "A": "C3 is hydrolysed on microbial surfaces",
+            "A": "Fluid-phase C3 undergoes spontaneous hydrolysis",
             "B": "C5a binds neutrophils",
-            "C": "C1 binds antibody attached to antigen",
+            "C": "C1q binds antigen-bound IgM or clustered IgG",
             "D": "Mannose-binding lectin binds sugars"
           },
           "correctAnswer": "C",
-          "correctAnswerText": "C1 binds antibody attached to antigen",
-          "rationale": "The alternative and lectin pathways do not need antibody.",
+          "correctAnswerText": "C1q binds antigen-bound IgM or clustered IgG",
+          "rationale": "C1q recognition of antigen-bound antibody activates associated C1r/C1s and leads to C4/C2 cleavage. Classical pathway activation can also occur through antibody-independent ligands, such as surface-bound CRP. The alternative and lectin pathways have distinct initiation mechanisms.",
           "choiceRationales": {
-            "A": "Alternative pathway.",
-            "B": "Not initiation.",
-            "C": "",
-            "D": "Lectin pathway."
+            "A": "Spontaneous C3 hydrolysis is a model of alternative-pathway initiation.",
+            "B": "C5a recruits and activates leukocytes downstream.",
+            "C": "C1q recognizes appropriately arranged antibody Fc regions, activating C1r/C1s.",
+            "D": "Lectin pathway recognition."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -6159,21 +6159,21 @@
           "topic": "Environmental Pathology",
           "lectureLabel": "Environmental Pathology",
           "questionType": "MCQ",
-          "stem": "Benzene exposure most often causes:",
+          "stem": "Which listed hematologic consequences are characteristically associated with chronic occupational benzene exposure?",
           "choices": {
             "A": "Fibrosis of the lungs",
-            "B": "Peripheral neuropathy only",
+            "B": "Peripheral neuropathy",
             "C": "Stones in the kidneys",
             "D": "Aplastic anemia and AML"
           },
           "correctAnswer": "D",
           "correctAnswerText": "Aplastic anemia and AML",
-          "rationale": "It damages bone marrow stem cells.",
+          "rationale": "Benzene is marrow-toxic and may cause cytopenias or aplastic anemia. Chronic occupational exposure has a causal association with AML. Risk depends on exposure and individual susceptibility; not every exposed person will develop either condition.",
           "choiceRationales": {
-            "A": "Not typical.",
-            "B": "Not typical.",
-            "C": "Not typical.",
-            "D": ""
+            "A": "Not the characteristic hematologic consequence.",
+            "B": "Neuropathy is not the distinguishing marrow toxicity.",
+            "C": "Renal stones are not the characteristic hematologic consequence.",
+            "D": "Bone marrow injury can cause aplastic anemia; chronic exposure increases AML risk."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

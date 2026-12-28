@@ -28294,21 +28294,21 @@
           "topic": "Antihypertensives",
           "lectureLabel": "Antihypertensives",
           "questionType": "MCQ",
-          "stem": "A hypertensive patient has a history of **<u>myocardial infarction</u>**. Which β-blocker has proven mortality benefit after MI?",
+          "stem": "A stable hypertensive adult with prior myocardial infarction and symptomatic HFrEF (LVEF 35%) needs an evidence-based beta blocker. Which listed agent has demonstrated survival benefit in HFrEF?",
           "choices": {
-            "A": "Acebutolol for every patient",
-            "B": "Metoprolol",
+            "A": "Acebutolol",
+            "B": "Metoprolol succinate extended-release",
             "C": "Pindolol",
-            "D": "Sotalol as first choice"
+            "D": "Sotalol"
           },
           "correctAnswer": "B",
-          "correctAnswerText": "Metoprolol",
-          "rationale": "β-blockers without ISA (metoprolol, propranolol, timolol, carvedilol) reduce post-MI mortality; drugs with ISA (pindolol) are less suitable.",
+          "correctAnswerText": "Metoprolol succinate extended-release",
+          "rationale": "MERIT-HF demonstrated survival benefit with metoprolol CR/XL in stable symptomatic HFrEF. Prior MI alone does not establish indefinite beta blockade for all patients; a pooled randomized-trial analysis found no benefit in patients with LVEF ≥50% and no other indication.",
           "choiceRationales": {
-            "A": "Acebutolol also has **<u>ISA</u>** and is not the standard choice.",
-            "B": "**<u>Metoprolol</u>** reduces mortality after MI.",
-            "C": "Pindolol has **<u>ISA</u>** and lacks this benefit.",
-            "D": "Sotalol is mainly an **<u>antiarrhythmic</u>** with torsades risk."
+            "A": "Acebutolol has intrinsic sympathomimetic activity and is not an evidence-based HFrEF beta blocker.",
+            "B": "Metoprolol succinate extended-release has demonstrated HFrEF survival benefit.",
+            "C": "Pindolol has intrinsic sympathomimetic activity and lacks established HFrEF survival benefit.",
+            "D": "Sotalol is an antiarrhythmic with QT-related risk, not a standard HFrEF survival therapy."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -28476,7 +28476,7 @@
           "topic": "Antihypertensives",
           "lectureLabel": "Antihypertensives",
           "questionType": "MCQ",
-          "stem": "A patient on metoprolol is scheduled for an **<u>exercise stress test</u>**. Why is the β-blocker usually withheld beforehand?",
+          "stem": "A patient taking metoprolol is scheduled for diagnostic exercise stress testing for ischemia. Why might the supervising clinician consider withholding it beforehand?",
           "choices": {
             "A": "It causes coronary vasospasm during exercise",
             "B": "It shortens the QT interval and hides ischemia",
@@ -28485,12 +28485,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "It blunts the heart-rate response",
-          "rationale": "β blockade caps the chronotropic response; the test may then miss ischemia (false negative). Stopping it beforehand avoids this.",
+          "rationale": "Beta blockade blunts the chronotropic and rate-pressure-product response, which can reduce the sensitivity for detecting ischemia. Whether to withhold the drug depends on the test purpose and underlying indication; testing on treatment may be appropriate. Medications must not be stopped without the supervising clinician's instructions.",
           "choiceRationales": {
             "A": "**<u>It causes coronary vasospasm during exercise</u>**: Coronary vasospasm is not the reason for withholding it.",
-            "B": "**<u>It shortens the QT interval and hides ischemia</u>**: β-blockers do not shorten the QT interval.",
-            "C": "**<u>It blunts the heart-rate response</u>**: β blockade caps the heart-rate rise, so the target rate may not be reached and ischemia may be missed.",
-            "D": "**<u>It falsely raises troponin levels</u>**: β-blockers do not affect troponin."
+            "B": "QT shortening is not the reason for considering withholding.",
+            "C": "A smaller heart-rate response can reduce the sensitivity of exercise testing for ischemia; the clinician decides based on the indication.",
+            "D": "Falsely elevating troponin is not the reason."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -28519,12 +28519,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Ankle edema",
-          "rationale": "Arteriolar dilation raises capillary pressure, causing edema not relieved by diuretics.",
+          "rationale": "Amlodipine can cause dose-related dependent edema through arteriolar dilation that raises capillary hydrostatic pressure; this is not necessarily systemic volume overload. Diuretics do not address the primary mechanism. Clinician-directed dose reduction, switching, or appropriate ACE inhibitor/ARB combination may improve edema.",
           "choiceRationales": {
             "A": "DHPs can cause **<u>reflex tachycardia</u>**.",
             "B": "Cough is an **<u>ACE inhibitor</u>** effect.",
             "C": "**<u>Constipation</u>** is typical of verapamil.",
-            "D": "**<u>Edema</u>** is typical."
+            "D": "Arteriolar dilation raises capillary hydrostatic pressure, producing dependent ankle edema without necessarily indicating fluid overload."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -28836,7 +28836,7 @@
           "topic": "Antihypertensives",
           "lectureLabel": "Antihypertensives",
           "questionType": "MCQ",
-          "stem": "In acute aortic dissection, which drug is given first to lower **<u>heart rate</u>** and shear **<u>stress</u>**?",
+          "stem": "In a hemodynamically stable adult with acute aortic dissection and no beta-blocker contraindication, which initial medication is used for anti-impulse therapy?",
           "choices": {
             "A": "IV furosemide bolus",
             "B": "IV hydralazine bolus",
@@ -28845,12 +28845,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "IV esmolol or labetalol",
-          "rationale": "Beta blockade lowers the force of each beat before vasodilators are added.",
+          "rationale": "IV beta blockade reduces heart rate and the rate of rise of ventricular pressure before adding a vasodilator if BP remains high. It is not appropriate in every patient with shock, bradycardia, severe acute aortic regurgitation or contraindication. Acute type A dissection requires urgent surgical evaluation and repair, not medical treatment alone.",
           "choiceRationales": {
             "A": "**<u>IV furosemide bolus</u>**: Diuresis does not lower heart rate or shear stress.",
             "B": "**<u>IV hydralazine bolus</u>**: Hydralazine alone causes reflex tachycardia and more shear stress.",
             "C": "**<u>Sublingual nifedipine capsule</u>**: Nifedipine causes reflex tachycardia and unpredictable BP drops.",
-            "D": "**<u>IV esmolol or labetalol</u>**: Beta blockade lowers rate and the force of each beat before vasodilators are added."
+            "D": "IV beta blockade reduces pulse rate and pressure impulse; vasodilators may follow if needed. Urgent definitive dissection management remains essential."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -29322,7 +29322,7 @@
           "topic": "Antihypertensives",
           "lectureLabel": "Antihypertensives",
           "questionType": "MCQ",
-          "stem": "A 64-year-old man has hypertension and urinary hesitancy from **<u>benign prostatic hyperplasia</u>**. Which single drug best treats both problems?",
+          "stem": "A 64-year-old man has hypertension and bothersome BPH-related urinary hesitancy. Which listed drug lowers BP and directly relaxes prostate and bladder-neck smooth muscle?",
           "choices": {
             "A": "Propranolol",
             "B": "Finasteride",
@@ -29331,12 +29331,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Terazosin",
-          "rationale": "Nonselective α1 blockers (terazosin, doxazosin) relax both arterioles and prostate/bladder-neck smooth muscle. Tamsulosin is the uroselective α1A blocker, chosen when the BP effect is not wanted.",
+          "rationale": "Terazosin blocks vascular and prostatic alpha-1 receptors, improving lower urinary tract symptoms while lowering BP. Orthostatic hypotension and syncope are important risks; alpha blockers are not generally preferred first-line monotherapy for uncomplicated hypertension. Tamsulosin is relatively uroselective and tends to affect BP less.",
           "choiceRationales": {
             "A": "Propranolol lowers BP but has no effect on **<u>prostatic smooth muscle</u>**.",
             "B": "Finasteride shrinks the prostate by blocking **<u>5α-reductase</u>**, but it does not lower BP.",
             "C": "A thiazide lowers BP but increases urine volume, which can worsen **<u>urinary symptoms</u>**.",
-            "D": "**<u>Terazosin</u>** blocks α1 receptors in vessels and the prostate, so it lowers BP and eases outflow."
+            "D": "Terazosin relaxes vascular and bladder outlet smooth muscle through alpha-1 blockade; monitor orthostatic symptoms."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -29506,7 +29506,7 @@
           "topic": "Antihypertensives",
           "lectureLabel": "Antihypertensives",
           "questionType": "MCQ",
-          "stem": "A patient's BP stays above goal on full doses of an ACE inhibitor, amlodipine and a thiazide. Which drug is the preferred fourth agent for this **<u>resistant hypertension</u>**?",
+          "stem": "An adherent adult with confirmed out-of-office resistant hypertension remains above goal despite maximally tolerated ACE inhibitor, amlodipine and chlorthalidone. eGFR is 65 mL/min/1.73 m² and potassium is 4.2 mmol/L. Which listed fourth drug is preferred?",
           "choices": {
             "A": "Losartan potassium",
             "B": "Minoxidil",
@@ -29515,12 +29515,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Spironolactone",
-          "rationale": "The lecture reserves spironolactone for resistant hypertension; much of it is driven by aldosterone excess and volume.",
+          "rationale": "Spironolactone reduced home BP more than placebo, bisoprolol or doxazosin in PATHWAY-2. Confirm adherence, exclude white-coat effect and investigate secondary causes. Use when renal function and potassium allow, with close monitoring, especially with an ACE inhibitor.",
           "choiceRationales": {
             "A": "**<u>Losartan potassium</u>**: Adding an ARB to an ACE inhibitor adds harm without benefit.",
-            "B": "**<u>Minoxidil</u>**: Minoxidil is kept for refractory cases because of fluid retention and hirsutism.",
+            "B": "Minoxidil is generally a later option because of fluid retention, reflex tachycardia and hypertrichosis.",
             "C": "**<u>Aliskiren</u>**: Aliskiren with an ACE inhibitor raises hyperkalemia and kidney risk.",
-            "D": "**<u>Spironolactone</u>**: Resistant hypertension is often driven by aldosterone excess, so spironolactone is the preferred fourth drug."
+            "D": "Spironolactone is preferred as a fourth agent in suitable resistant hypertension; monitor potassium and kidney function."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

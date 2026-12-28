@@ -3335,7 +3335,7 @@
           "topic": "Diseases of the Immune System",
           "lectureLabel": "Diseases of the Immune System",
           "questionType": "MCQ",
-          "stem": "The antibody most specific for systemic lupus erythematosus is:",
+          "stem": "Which listed antibody is relatively specific for systemic lupus erythematosus when measured by an appropriately validated assay?",
           "choices": {
             "A": "Anti-histone",
             "B": "Anti-dsDNA",
@@ -3344,10 +3344,10 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Anti-dsDNA",
-          "rationale": "Anti-Smith antibody is also highly specific.",
+          "rationale": "Both anti-dsDNA and anti-Sm are SLE-specific antibodies in the 2019 EULAR/ACR classification criteria. Anti-dsDNA specificity depends on assay; the criteria require at least 90% specificity against relevant disease controls. ANA is sensitive but not specific. Classification criteria are not synonymous with clinical diagnosis.",
           "choiceRationales": {
             "A": "**<u>Anti-histone</u>**: Anti-histone is typical of drug-induced lupus.",
-            "B": "**<u>Anti-dsDNA</u>**: Anti-dsDNA, with anti-Smith, is highly specific for lupus.",
+            "B": "Anti-dsDNA is highly specific with a suitably validated assay; anti-Sm is also specific.",
             "C": "**<u>Rheumatoid factor</u>**: Rheumatoid factor is seen in rheumatoid arthritis.",
             "D": "**<u>Antinuclear antibody</u>**: ANA is sensitive but not specific."
           },
@@ -7117,7 +7117,7 @@
           "topic": "Infectious Diseases",
           "lectureLabel": "Infectious Diseases",
           "questionType": "MCQ",
-          "stem": "The gold standard for diagnosing tuberculosis is:",
+          "stem": "Which listed test is the microbiologic reference standard for laboratory confirmation of active tuberculosis?",
           "choices": {
             "A": "Mycobacterial culture",
             "B": "Chest radiography",
@@ -7126,11 +7126,11 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Mycobacterial culture",
-          "rationale": "Culture also allows drug-sensitivity testing; molecular tests are faster.",
+          "rationale": "Culture identifies viable Mycobacterium tuberculosis and supports phenotypic susceptibility testing. Rapid molecular testing should be obtained early in suspected pulmonary TB. Culture can be negative in true disease; evaluation and necessary treatment should not wait for culture alone.",
           "choiceRationales": {
-            "A": "**<u>Mycobacterial culture</u>**: Culture confirms the organism and allows drug-sensitivity testing.",
+            "A": "Culture is the microbiologic reference standard and permits susceptibility testing, but a negative culture does not exclude TB.",
             "B": "**<u>Chest radiography</u>**: Radiographs suggest but cannot confirm TB.",
-            "C": "**<u>Tuberculin skin test</u>**: The skin test shows sensitization, not disease.",
+            "C": "TST identifies sensitization and cannot distinguish latent from active disease.",
             "D": "**<u>Sputum AFB smear microscopy</u>**: AFB smears are less sensitive and cannot tell species apart."
           },
           "questionBankCategory": "GENERATED",
@@ -7299,7 +7299,7 @@
           "topic": "Infectious Diseases",
           "lectureLabel": "Infectious Diseases",
           "questionType": "MCQ",
-          "stem": "Multinucleated giant cells with intranuclear inclusions on a Tzanck smear suggest:",
+          "stem": "Multinucleated giant cells with intranuclear inclusions on a Tzanck smear are classic cytologic findings associated with which infection?",
           "choices": {
             "A": "Measles virus",
             "B": "Molluscum contagiosum",
@@ -7308,11 +7308,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Herpesvirus infection",
-          "rationale": "Nuclei are molded and have a ground-glass look.",
+          "rationale": "HSV or VZV may produce multinucleation, nuclear molding and ground-glass chromatin. Tzanck testing is insensitive and nonspecific; it cannot distinguish HSV from VZV reliably. Lesion-specific NAAT/PCR or appropriate culture is preferred for confirmation.",
           "choiceRationales": {
             "A": "**<u>Measles virus</u>**: Measles giant cells are Warthin-Finkeldey cells, not seen on Tzanck smears of vesicles.",
             "B": "**<u>Molluscum contagiosum</u>**: Molluscum shows large cytoplasmic molluscum bodies.",
-            "C": "**<u>Herpesvirus infection</u>**: HSV and VZV give multinucleated cells with molded, ground-glass nuclei and inclusions.",
+            "C": "HSV and VZV produce similar cytologic changes; a Tzanck smear cannot reliably distinguish them.",
             "D": "**<u>Candida yeasts</u>**: Candida shows yeasts and pseudohyphae."
           },
           "questionBankCategory": "GENERATED",
@@ -9710,21 +9710,21 @@
           "topic": "Pulmonary Pathology",
           "lectureLabel": "Pulmonary Pathology",
           "questionType": "MCQ",
-          "stem": "A pleural effusion is an exudate when it has:",
+          "stem": "Which listed result by itself meets Light's criteria for an exudative pleural effusion?",
           "choices": {
-            "A": "High protein and LDH",
-            "B": "No cells",
-            "C": "Low specific gravity",
-            "D": "Low protein"
+            "A": "Pleural-fluid/serum protein ratio > 0.5",
+            "B": "No nucleated cells on microscopy",
+            "C": "Low pleural-fluid specific gravity",
+            "D": "Low pleural-fluid protein alone"
           },
           "correctAnswer": "A",
-          "correctAnswerText": "High protein and LDH",
-          "rationale": "Infection and cancer cause exudates. Both are high relative to serum.",
+          "correctAnswerText": "Pleural-fluid/serum protein ratio > 0.5",
+          "rationale": "An exudate meets any one of three criteria: pleural-fluid/serum protein ratio > 0.5, pleural-fluid/serum LDH ratio > 0.6, or pleural-fluid LDH > two-thirds of the serum laboratory upper limit. Both protein and LDH need not be elevated. Diuretic treatment can cause some transudates to meet exudative criteria; interpret with clinical context.",
           "choiceRationales": {
-            "A": "",
-            "B": "Transudate.",
-            "C": "Transudate.",
-            "D": "Transudate."
+            "A": "A pleural-fluid/serum protein ratio > 0.5 is sufficient to meet one of Light's criteria.",
+            "B": "Cell count is not one of Light's criteria.",
+            "C": "Specific gravity is not one of Light's criteria.",
+            "D": "Low pleural-fluid protein alone does not establish an exudate."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

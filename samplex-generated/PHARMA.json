@@ -22802,7 +22802,7 @@
           "topic": "DMARDS",
           "lectureLabel": "DMARDS",
           "questionType": "MCQ",
-          "stem": "High-dose **<u>methotrexate</u>** toxicity is treated with:",
+          "stem": "Which reduced-folate agent is used for rescue after high-dose methotrexate?",
           "choices": {
             "A": "Pyridoxine (vitamin B6)",
             "B": "Intramuscular vitamin B12",
@@ -22811,12 +22811,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Leucovorin (folinic acid)",
-          "rationale": "Leucovorin bypasses blocked dihydrofolate reductase and rescues normal cells.",
+          "rationale": "Leucovorin bypasses inhibition of DHFR and supports normal cells during methotrexate rescue. Delayed clearance in kidney impairment with toxic methotrexate concentrations can also require glucarpidase; hydration, urine alkalinization and level-guided rescue are essential. Leucovorin must be separated from glucarpidase by at least two hours.",
           "choiceRationales": {
             "A": "Pyridoxine is the antidote for isoniazid toxicity and has no role in **<u>methotrexate</u>** rescue.",
             "B": "Vitamin B12 does not bypass DHFR and does not reverse **<u>methotrexate</u>** toxicity.",
-            "C": "**<u>Leucovorin</u>** is already reduced folate, so it bypasses the blocked DHFR enzyme and rescues normal cells.",
-            "D": "Plain folic acid must be reduced by DHFR, which **<u>methotrexate</u>** blocks, so it cannot rescue in an overdose."
+            "C": "Leucovorin supplies reduced folate, bypassing DHFR inhibition and supporting normal cells.",
+            "D": "Folic acid is not a substitute for reduced-folate rescue after high-dose methotrexate."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -22990,7 +22990,7 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Is an oral small molecule that blocks JAK",
-          "rationale": "JAK inhibitors block cytokine signalling inside cells. Herpes zoster and clot risks are noted.",
+          "rationale": "Tofacitinib is a targeted synthetic oral JAK inhibitor, not a biologic. Boxed warnings include serious infection, mortality, malignancy, major cardiovascular events and thrombosis. Herpes zoster is also a recognized risk. Selection requires individualized risk assessment.",
           "choiceRationales": {
             "A": "Tofacitinib is an oral small molecule that **<u>inhibits</u>** Janus kinases inside cells, unlike injected biologics.",
             "B": "Tofacitinib does not bind TNF; it **<u>blocks</u>** JAK signalling downstream of several cytokines.",
@@ -38837,12 +38837,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "It causes optic neuritis",
-          "rationale": "Ethambutol optic neuritis reduces acuity and red-green discrimination; it is reversible if caught early. Pyrazinamide causes hyperuricemia.",
+          "rationale": "Ethambutol can cause optic neuropathy with reduced acuity, impaired color discrimination and scotomas. Prompt recognition and discontinuation under clinician guidance may allow recovery, but permanent visual loss is possible. Baseline and periodic assessment and prompt evaluation of symptoms are important.",
           "choiceRationales": {
-            "A": "**<u>It causes glaucoma</u>**, **<u>It causes cataracts</u>**, **<u>It causes retinal detachment</u>**: This is not an adverse effect of ethambutol.",
-            "B": "**<u>It causes glaucoma</u>**, **<u>It causes cataracts</u>**, **<u>It causes retinal detachment</u>**: This is not an adverse effect of ethambutol.",
-            "C": "**<u>It causes optic neuritis</u>**: Ethambutol optic neuritis reduces acuity and red-green color vision.",
-            "D": "**<u>It causes glaucoma</u>**, **<u>It causes cataracts</u>**, **<u>It causes retinal detachment</u>**: This is not an adverse effect of ethambutol."
+            "A": "Glaucoma is not the characteristic ethambutol-associated visual toxicity.",
+            "B": "Cataracts are not the reason for monitoring color discrimination.",
+            "C": "Optic neuropathy may impair acuity and color vision; recovery is not guaranteed.",
+            "D": "Retinal detachment is not the characteristic toxicity."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -40493,7 +40493,7 @@
           "topic": "Antivirals",
           "lectureLabel": "Antivirals",
           "questionType": "MCQ",
-          "stem": "**<u>Acyclovir-resistant</u>** HSV is usually treated with:",
+          "stem": "Which listed drug is preferred for confirmed acyclovir-resistant mucocutaneous HSV in an immunocompromised adult?",
           "choices": {
             "A": "Famciclovir",
             "B": "Oseltamivir",
@@ -40502,9 +40502,9 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Foscarnet",
-          "rationale": "Resistance usually comes from thymidine kinase loss; foscarnet does not need viral kinase activation. Valacyclovir and famciclovir share the same resistance.",
+          "rationale": "IV foscarnet directly inhibits viral DNA polymerase without requiring viral thymidine kinase activation. All acyclovir-resistant strains resist valacyclovir, but most rather than all resist famciclovir. Specialist guidance and susceptibility testing are important.",
           "choiceRationales": {
-            "A": "**<u>Famciclovir</u>** is cross-resistant.",
+            "A": "Most acyclovir-resistant strains also resist famciclovir; it is not reliable empiric salvage therapy.",
             "B": "**<u>Oseltamivir</u>** treats influenza.",
             "C": "**<u>Valacyclovir</u>** is cross-resistant.",
             "D": "**<u>Foscarnet</u>** works without thymidine kinase."
@@ -40889,12 +40889,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Zanamivir",
-          "rationale": "Zanamivir is inhaled and can trigger bronchospasm; neuraminidase inhibitors work best within 48 hours.",
+          "rationale": "Inhaled zanamivir can cause serious bronchospasm and is not recommended in people with asthma or COPD. Early antiviral treatment is preferable, but hospitalized, severe or high-risk influenza should not be denied treatment solely because more than 48 hours have elapsed.",
           "choiceRationales": {
             "A": "Oseltamivir is **<u>oral</u>** with GI effects.",
-            "B": "Amantadine causes **<u>CNS</u>** effects and is rarely used now.",
+            "B": "Adamantanes are not recommended for seasonal influenza because of resistance.",
             "C": "Baloxavir is an oral **<u>cap-dependent endonuclease</u>** inhibitor.",
-            "D": "**<u>Inhaled zanamivir</u>** can cause bronchospasm."
+            "D": "Inhaled zanamivir is not recommended in underlying airway disease because of bronchospasm risk."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

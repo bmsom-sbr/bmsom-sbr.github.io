@@ -10185,6 +10185,236 @@
         "sourceForm": "24",
         "sourceItem": "NBME-24-P125"
       }
+    ],
+    "NBME-27-P010": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p010-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 10,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P010"
+      }
+    ],
+    "NBME-27-P024": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p024-1.jpg",
+        "phase": "question",
+        "caption": "Chest examination findings",
+        "page": 24,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P024"
+      }
+    ],
+    "NBME-27-P048": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p048-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 48,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P048"
+      }
+    ],
+    "NBME-27-P128": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p128-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 128,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P128"
+      }
+    ],
+    "NBME-27-P135": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p135-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 135,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P135"
+      }
+    ],
+    "NBME-27-P159": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p159-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 159,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P159"
+      }
+    ],
+    "NBME-27-P181": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p181-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 181,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P181"
+      }
+    ],
+    "NBME-27-P082": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p082-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 82,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P082"
+      }
+    ],
+    "NBME-27-P092": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p092-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 92,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P092"
+      }
+    ],
+    "NBME-27-P104": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p104-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 104,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P104"
+      }
+    ],
+    "NBME-27-P152": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p152-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 152,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P152"
+      }
+    ],
+    "NBME-27-P079": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p079-1.jpg",
+        "phase": "question",
+        "caption": "Study results",
+        "page": 79,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P079"
+      }
+    ],
+    "NBME-27-P081": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p081-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 81,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P081"
+      }
+    ],
+    "NBME-27-P157": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p157-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 157,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P157"
+      }
+    ],
+    "NBME-27-P160": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p160-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 160,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P160"
+      }
+    ],
+    "NBME-27-P165": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p165-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 165,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P165"
+      }
+    ],
+    "NBME-27-P189": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p189-1.jpg",
+        "phase": "question",
+        "caption": "MRI of the head",
+        "page": 189,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P189"
+      }
+    ],
+    "NBME-27-P102": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p102-1.jpg",
+        "phase": "question",
+        "caption": "Study results",
+        "page": 102,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P102"
+      }
+    ],
+    "NBME-27-P085": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p085-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 85,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P085"
+      }
+    ],
+    "NBME-27-P122": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p122-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 122,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P122"
+      }
+    ],
+    "NBME-27-P136": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p136-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 136,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P136"
+      }
+    ],
+    "NBME-27-P193": [
+      {
+        "src": "/usmle/figures/nbmsom/f27-p193-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 193,
+        "sourceForm": "27",
+        "sourceItem": "NBME-27-P193"
+      }
+    ],
+    "NBME-25-P116": [
+      {
+        "src": "/usmle/figures/nbmsom/f25-p116-1.jpg",
+        "phase": "question",
+        "caption": "Study results",
+        "page": 116,
+        "sourceForm": "25",
+        "sourceItem": "NBME-25-P116"
+      }
     ]
   },
   "displayCorrections": {
@@ -11167,6 +11397,178 @@
     },
     "NBME-24-P125": {
       "stem": "A 9-year-old boy who was adopted from an African country 2 weeks ago is brought to the physician because of difficulty walking and fatigue. Femoral, popliteal, posterior tibial, and dorsalis pedis pulses are equal and full. Neurologic examination shows weakness of plantar dorsiflexion and foot intrinsics. He has a broad-based, ataxic gait. Sensation to light touch is decreased over the lower extremities; vibration sense is absent. Laboratory study results are shown. This patient most likely has a deficiency of which of the following vitamins?"
+    },
+    "NBME-27-P010": {
+      "stem": "A 28-year-old man comes to the physician for a routine health maintenance examination. He is from Jamaica. He has practiced Rastafarianism all his life and follows a diet consisting only of natural juices, fruits, and grains. He also regularly smokes marijuana as part of his religion. Physical examination shows no abnormalities. His hematocrit is 32%, and serum vitamin B₁₂ (cobalamin) concentration is within the reference range. Which of the following best describes the erythrocytes in this patient?",
+      "choices": {
+        "A": "Color: Normal; Size: small; Shape: normal",
+        "B": "Color: Normal; Size: small; Shape: 10% sickle, 90% normal",
+        "C": "Color: Normal; Size: large; Shape: normal",
+        "D": "Color: Normal; Size: large; Shape: 10% sickle, 90% normal",
+        "E": "Color: Pale; Size: small; Shape: normal",
+        "F": "Color: Pale; Size: small; Shape: 10% sickle, 90% normal",
+        "G": "Color: Pale; Size: large; Shape: normal",
+        "H": "Color: Pale; Size: large; Shape: 10% sickle, 90% normal"
+      },
+      "replaceChoices": true
+    },
+    "NBME-27-P024": {
+      "stem": "A 60-year-old man comes to the physician because of a 1-month history of progressive shortness of breath with exertion. Chest examination findings are shown. Which of the following is the most likely diagnosis?"
+    },
+    "NBME-27-P048": {
+      "stem": "A 4-year-old boy is brought to the emergency department by his mother 6 hours after she noticed that his urine was red. He is otherwise feeling well. Fifteen days ago, the patient had a sore throat, fever, and cough. His mother thought he had the flu and treated him symptomatically with rest and analgesics, and his status improved until now. His temperature is 38.5°C (101.3°F), pulse is 110/min, respirations are 22/min, and blood pressure is 100/50 mm Hg. Physical examination shows normal breath and cardiac sounds, no organomegaly, and 1+ lower extremity edema, bilaterally. Laboratory study results are shown. Which of the following is the most likely diagnosis?"
+    },
+    "NBME-27-P128": {
+      "stem": "An investigator is studying the human immune response to tumor cell antigens in malignancies. Which of the following sets of cancer types and tumor antigens is most likely to produce the highest antibody titer?",
+      "choices": {
+        "A": "B-cell lymphoma — CD19",
+        "B": "Breast cancer — HER2/neu",
+        "C": "Cervical cancer — human papillomavirus type 16 E6 protein",
+        "D": "Melanoma — tyrosinase",
+        "E": "Prostate cancer — prostatic acid phosphatase"
+      },
+      "replaceChoices": true
+    },
+    "NBME-27-P135": {
+      "stem": "An 18-year-old woman comes to the physician because of frequent, loose stools since the age of 3 years. Her 42-year-old mother and her 67-year-old maternal grandfather have similar symptoms. She is 163 cm (5 ft 4 in) tall and weighs 53 kg (116 lb); BMI is 20 kg/m². Physical examination shows no other abnormalities. Serum study results are shown. Stool analysis shows an increased fat concentration. Her affected family members have had similar laboratory findings. This patient most likely has a mutation in which of the following genes?",
+      "choices": {
+        "A": "APOA",
+        "B": "APOB",
+        "C": "APOC",
+        "D": "APOD",
+        "E": "APOE"
+      },
+      "replaceChoices": true
+    },
+    "NBME-27-P159": {
+      "stem": "A 56-year-old man comes to the physician because of a 4-day history of fatigue and malaise. He has hypertension treated with a diuretic and an ACE inhibitor and osteoarthritis and gout treated with nonsteroidal anti-inflammatory drugs. Two weeks ago, allopurinol was added to his medication regimen. His temperature is 38.1°C (100.6°F). Physical examination shows an erythematous rash over the anterior trunk. Laboratory study results are shown. A renal biopsy specimen shows normal glomeruli and a prominent lymphocytic/histiocytic infiltrate in the periglomerular and peritubular tissues. An occasional eosinophil and rare segmented neutrophils are also present. There is no necrosis. Which of the following is the most likely pathogenesis of the disease process in this patient?"
+    },
+    "NBME-27-P181": {
+      "stem": "Clomiphene enhances female fertility because of which of the following characteristics?",
+      "choices": {
+        "A": "Antiestrogenic activity — decreased FSH and LH release",
+        "B": "Antiestrogenic activity — increased FSH and LH release",
+        "C": "Estrogenic activity — decreased FSH and LH release",
+        "D": "Estrogenic activity — increased FSH and LH release"
+      },
+      "replaceChoices": true
+    },
+    "NBME-27-P082": {
+      "stem": "A 57-year-old man comes to the physician because of increasingly severe joint pain and weakness during the past 2 months. Physical examination shows pallor. Laboratory study results are shown. A chimeric growth-promoting protein with which of the following activities is most likely encoded in this patient due to the presence of this chromosome?"
+    },
+    "NBME-27-P092": {
+      "stem": "A 1-year-old girl is admitted to the hospital because of failure to thrive. She has had frequent, loose stools for 6 months. She has not gained weight satisfactorily during this period. She is at the 3rd percentile for length and weight. Physical examination shows facial edema. Laboratory studies show hypoalbuminemia. Postprandial findings on examination of the duodenal contents are shown. A deficiency of which of the following enzymes is the most likely cause of these findings?"
+    },
+    "NBME-27-P104": {
+      "stem": "A 30-year-old woman has excessive gingival bleeding 8 hours after a tooth extraction. She has taken 400 mg of acetaminophen every 3 hours since the procedure. Laboratory study results are shown. Which of the following is the most likely diagnosis?",
+      "choices": {
+        "A": "End-stage hepatic disease",
+        "B": "Hemophilia A",
+        "C": "Hemophilia B",
+        "D": "Vitamin K deficiency",
+        "E": "von Willebrand disease"
+      },
+      "replaceChoices": true
+    },
+    "NBME-27-P152": {
+      "stem": "A clinical trial is conducted to compare the efficacy of a surgical procedure versus medical management of gastroesophageal reflux disease. In the study, 800 patients are randomly assigned to either the surgical procedure group or the medical management group; each group consists of 400 patients. Of the patients assigned to the surgical procedure group, 75 do not undergo the operation during the study period. Of the patients assigned to the medical management group, 50 undergo the operation during the study period. In an intention-to-treat analysis, which of the following most accurately represents how many patients would be analyzed in the surgical procedure and medical management groups, respectively?",
+      "choices": {
+        "A": "Procedure group: 325; medical management group: 350",
+        "B": "Procedure group: 375; medical management group: 425",
+        "C": "Procedure group: 400; medical management group: 400",
+        "D": "Procedure group: 425; medical management group: 350",
+        "E": "Procedure group: 450; medical management group: 325"
+      },
+      "replaceChoices": true
+    },
+    "NBME-27-P079": {
+      "stem": "A 65-year-old man comes to the physician because of a 3-month history of substernal chest pain that occurs after eating. Physical examination shows no abnormalities except for systolic hypertension. Results of an exercise stress test are positive. The table shows the results of an exercise stress test in 1000 patients at similar risk compared with the presence or absence of coronary artery disease (CAD). Based on these data, which of the following is the pretest probability of CAD in this patient?"
+    },
+    "NBME-27-P081": {
+      "stem": "A 10-year-old girl is brought to the physician by her mother because of increased hair growth on her face and increased muscle mass during the past 3 months. Breast development is Tanner stage 1, and pubic hair development is Tanner stage 5. Physical examination shows clitorimegaly. Pelvic examination shows a normal-appearing vagina. Serum study results are shown. An unregulated increase in hormone production by which of the following types of cells is the most likely cause of this patient's hirsutism?"
+    },
+    "NBME-27-P157": {
+      "stem": "A 55-year-old man comes to the office for an initial visit at the insistence of his wife. He has not seen a physician for the past 15 years. He has a 1-month history of mild shortness of breath when climbing stairs. He also has had a 23-kg (50-lb) weight gain during the past 15 years. He is 175 cm (5 ft 9 in) tall and now weighs 113 kg (250 lb); BMI is 37 kg/m². His waist circumference is 107 cm (42 in). His pulse is 95/min, respirations are 20/min, and blood pressure is 160/90 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 97%. Physical examination shows no other abnormalities. Serum study results are shown. The physician explains to the patient that he is at significant risk for atherosclerotic heart disease. The most appropriate therapy to decrease this patient's risk for a myocardial infarction has which of the following effects?"
+    },
+    "NBME-27-P160": {
+      "stem": "A 48-year-old man is brought to the emergency department because of a 2-day history of shortness of breath, fatigue, decreased appetite, and cough productive of blood-tinged sputum. He has a 2-month history of hypertension that is currently untreated. His temperature is 37.1°C (98.8°F), pulse is 88/min, respirations are 18/min, and blood pressure is 150/85 mm Hg. Physical examination shows no rash. A few scattered, coarse crackles are heard on auscultation. Laboratory study results are shown. Which of the following is the most likely diagnosis?"
+    },
+    "NBME-27-P165": {
+      "stem": "A slender 58-year-old woman with back pain has a vertebral compression fracture. Bone mineral density is 3.5 standard deviations below peak bone density of a reference group. Laboratory findings are shown. Which of the following is the most likely diagnosis?"
+    },
+    "NBME-27-P189": {
+      "stem": "The neoplasm indicated by X in the MRI of the head is most likely to first cause which of the following symptoms?",
+      "choices": {
+        "A": "Dilated pupil",
+        "B": "Diplopia",
+        "C": "Dry cornea",
+        "D": "Ptosis",
+        "E": "Visual field deficit"
+      },
+      "replaceChoices": true
+    },
+    "NBME-27-P102": {
+      "stem": "In a historical study, 4753 nulliparous women with confirmed pregnancies were randomized to either folic acid supplementation or trace element supplementation. In both the folic acid and trace element groups, 88% of the women had pregnancies ending in live birth, late fetal death, stillbirth, or termination of pregnancy after prenatal diagnosis of a defect. The pregnancy outcomes are shown. Based on these data, using the trace element group as a control group, which of the following best represents how many nulliparous women with confirmed pregnancies would have to be treated with folic acid to prevent one congenital abnormality?"
+    },
+    "NBME-27-P085": {
+      "stem": "A 1-year-old boy is admitted to the hospital for antimicrobial treatment of perianal pain and erythema. He has a history of recurrent infections, including an admission to the hospital at the age of 2 weeks because of high-grade fever and swelling and redness around the umbilical cord stump. Physical examination shows perianal erythema and tenderness but no fluctuance. Laboratory study results are shown. This patient most likely has a genetic deficiency of which of the following immune system components?",
+      "choices": {
+        "A": "C9",
+        "B": "IgG",
+        "C": "β₂ integrin",
+        "D": "Interferon alpha",
+        "E": "Tumor necrosis factor-α"
+      },
+      "replaceChoices": true
+    },
+    "NBME-27-P122": {
+      "stem": "An animal study is conducted to assess the effects of smoking on pulmonary defense and maintenance mechanisms. For 1 week, normal male rats are exposed to levels of cigarette smoke comparable to those encountered by humans who smoke cigarettes. Results of pulmonary testing are compared with baseline levels obtained the week before the smoke exposure. Which of the following sets of changes is most likely to be observed?",
+      "choices": {
+        "A": "Mucus production and secretion: increased; Activity of airway cilia: increased; Alveolar macrophage function: increased",
+        "B": "Mucus production and secretion: increased; Activity of airway cilia: increased; Alveolar macrophage function: decreased",
+        "C": "Mucus production and secretion: increased; Activity of airway cilia: decreased; Alveolar macrophage function: decreased",
+        "D": "Mucus production and secretion: decreased; Activity of airway cilia: increased; Alveolar macrophage function: increased",
+        "E": "Mucus production and secretion: decreased; Activity of airway cilia: decreased; Alveolar macrophage function: increased",
+        "F": "Mucus production and secretion: decreased; Activity of airway cilia: decreased; Alveolar macrophage function: decreased"
+      },
+      "replaceChoices": true
+    },
+    "NBME-27-P136": {
+      "stem": "A 20-year-old man comes to the emergency department because of a 2-day history of profuse watery diarrhea that began shortly after he returned from a trip to Central America. He appears alert. His temperature is 38.1°C (100.6°F), pulse is 120/min, respirations are 24/min, and blood pressure is 90/60 mm Hg. Physical examination shows dry mucous membranes and poor peripheral perfusion. Compared with a healthy individual, laboratory studies are most likely to show which of the following sets of findings in this patient?",
+      "choices": {
+        "A": "Serum K⁺: increased; HCO₃⁻: increased; pH: increased; PCO₂: increased",
+        "B": "Serum K⁺: increased; HCO₃⁻: increased; pH: decreased; PCO₂: increased",
+        "C": "Serum K⁺: increased; HCO₃⁻: decreased; pH: decreased; PCO₂: decreased",
+        "D": "Serum K⁺: decreased; HCO₃⁻: increased; pH: decreased; PCO₂: increased",
+        "E": "Serum K⁺: decreased; HCO₃⁻: decreased; pH: increased; PCO₂: decreased",
+        "F": "Serum K⁺: decreased; HCO₃⁻: decreased; pH: decreased; PCO₂: decreased"
+      },
+      "replaceChoices": true
+    },
+    "NBME-27-P193": {
+      "stem": "A 16-year-old girl with bulimia nervosa is brought to the physician by her mother because of a 4-month history of nonbloody diarrhea. Her mother is concerned that she is abusing laxatives to maintain a low body weight. The patient is 165 cm (5 ft 5 in) tall and weighs 52 kg (115 lb); BMI is 19 kg/m². Her temperature is 37.5°C (99.5°F), pulse is 120/min, respirations are 30/min, and blood pressure is 89/61 mm Hg. Which of the following sets of serum electrolyte concentrations is most likely in this patient?",
+      "choices": {
+        "A": "Potassium: increased; Chloride: increased; Bicarbonate: normal",
+        "B": "Potassium: increased; Chloride: decreased; Bicarbonate: decreased",
+        "C": "Potassium: unchanged; Chloride: increased; Bicarbonate: decreased",
+        "D": "Potassium: decreased; Chloride: increased; Bicarbonate: decreased",
+        "E": "Potassium: decreased; Chloride: normal; Bicarbonate: increased"
+      },
+      "replaceChoices": true
+    },
+    "NBME-25-P116": {
+      "stem": "The table shows data about cancer prevalence and mortality collected in a small city for a calendar year. Which of the following is the period prevalence of ovarian cancer in women in this city in this calendar year?",
+      "choices": {
+        "A": "5/183",
+        "B": "5/407",
+        "C": "5/47,000",
+        "D": "5/90,000",
+        "E": "8/183",
+        "F": "8/407",
+        "G": "8/47,000",
+        "H": "8/90,000"
+      },
+      "replaceChoices": true
     }
   }
 }

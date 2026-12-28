@@ -2198,12 +2198,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Area under the curve (AUC)",
-          "rationale": "\\(F = \\frac{AUC ( \\text{oral} )}{AUC ( IV )}\\) for the same dose, because AUC reflects the total amount that reached the circulation.",
+          "rationale": "Absolute oral bioavailability compares systemic exposure after oral and IV administration. For equal doses, \\(F=\\frac{AUC_{oral}}{AUC_{IV}}\\), assuming comparable systemic clearance and linear pharmacokinetics. AUC reflects exposure, not an absolute drug amount independent of clearance. (FDA clinical pharmacology review 206619.)",
           "choiceRationales": {
-            "A": "**<u>Time to peak level (Tmax)</u>**, **<u>Elimination half-life</u>** and **<u>Volume of distribution (Vd)</u>**: None of these measures the total amount of drug reaching the circulation.",
-            "B": "**<u>Time to peak level (Tmax)</u>**, **<u>Elimination half-life</u>** and **<u>Volume of distribution (Vd)</u>**: None of these measures the total amount of drug reaching the circulation.",
-            "C": "**<u>Time to peak level (Tmax)</u>**, **<u>Elimination half-life</u>** and **<u>Volume of distribution (Vd)</u>**: None of these measures the total amount of drug reaching the circulation.",
-            "D": "**<u>Area under the curve (AUC)</u>**: Bioavailability equals oral AUC divided by IV AUC after equal doses."
+            "A": "Tmax describes the time at which the peak occurs, not total systemic exposure.",
+            "B": "Elimination half-life depends on clearance and distribution; it is not a direct measure of oral absorption.",
+            "C": "Vd relates the amount in the body to plasma concentration, not the fraction bioavailable.",
+            "D": "The oral-to-IV AUC ratio estimates absolute bioavailability at equal doses and comparable systemic clearance."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2464,12 +2464,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Higher bioavailability",
-          "rationale": "More of the dose reaching the circulation raises the level. A larger Vd, slower absorption or more first-pass loss all lower it.",
+          "rationale": "For the same oral dose, greater bioavailability raises peak concentration when absorption rate, distribution and elimination are otherwise unchanged. Cmax depends on both the extent and rate of absorption, so bioavailability alone cannot predict Cmax if other parameters also change. (PMIDs1748540,8058642.)",
           "choiceRationales": {
-            "A": "Higher F gives more drug in plasma.",
-            "B": "A larger Vd spreads the drug out and **<u>lowers</u>** the level.",
-            "C": "More **<u>first-pass</u>** loss means less drug reaches plasma.",
-            "D": "Slower absorption **<u>flattens</u>** the peak."
+            "A": "With other pharmacokinetic parameters unchanged, higher F increases systemic drug input and Cmax.",
+            "B": "A larger apparent distribution volume generally lowers peak plasma concentration for the same systemic input.",
+            "C": "Greater first-pass metabolism generally reduces systemic bioavailability and the peak.",
+            "D": "Slower absorption generally produces a lower, later peak when elimination and the absorbed fraction are comparable."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3185,12 +3185,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Digoxin",
-          "rationale": "Digoxin's toxic level is close to its effective level, so small changes in dose, kidney function or interacting drugs can cause toxicity.",
+          "rationale": "Digoxin has a narrow margin between effective and toxic exposure. Renal function, interactions and electrolyte status alter toxicity risk. Obtain serum levels when clinically indicated, preferably before the next dose or at least six hours after the last dose; interpret the result with the clinical findings rather than alone. (DailyMed digoxin prescribing information.)",
           "choiceRationales": {
-            "A": "Amoxicillin has a wide **<u>margin of safety</u>**.",
-            "B": "Loratadine has a wide **<u>margin of safety</u>**.",
-            "C": "**<u>Digoxin</u>** needs careful monitoring.",
-            "D": "**<u>Paracetamol</u>** is safe at usual doses; toxicity follows overdose."
+            "A": "Amoxicillin does not routinely require drug-level monitoring in standard treatment.",
+            "B": "Loratadine does not ordinarily require therapeutic drug monitoring.",
+            "C": "Digoxin concentration monitoring helps assess efficacy and potential toxicity when appropriate; timing and clinical context matter.",
+            "D": "Routine therapeutic-level monitoring is not needed at recommended doses; a timed acetaminophen level can guide assessment after suspected acute overdose."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

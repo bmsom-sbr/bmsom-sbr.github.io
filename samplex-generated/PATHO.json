@@ -1281,12 +1281,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Vasodilation and leaky venules",
-          "rationale": "It is released from mast cells within seconds.",
+          "rationale": "Histamine, released predominantly from mast cells early in acute inflammation, promotes vasodilation and transient leakage across postcapillary venules. H1 receptor activation increases blood flow and disrupts the endothelial junctional barrier, contributing to erythema and edema. (PMIDs26158531,1566906.)",
           "choiceRationales": {
-            "A": "**<u>Fever through the hypothalamus</u>**: Fever is due to IL-1, TNF and prostaglandins.",
-            "B": "**<u>Fibrosis of injured tissue</u>**: Fibrosis is a late repair change.",
-            "C": "**<u>Chemotaxis of neutrophils</u>**: Neutrophil chemotaxis is due to IL-8, C5a and LTB4.",
-            "D": "**<u>Vasodilation and leaky venules</u>**: Histamine from mast cells dilates arterioles and makes venules leak within seconds."
+            "A": "Pyrogenic cytokines and prostaglandin E2 mediate fever rather than histamine's principal early vascular action.",
+            "B": "Fibrosis involves fibroblast activation and extracellular matrix deposition during repair, not an immediate histamine effect.",
+            "C": "Important neutrophil chemoattractants include CXCL8 (IL-8), C5a and leukotriene B4.",
+            "D": "Histamine rapidly dilates vessels and increases venular permeability, facilitating fluid and protein extravasation."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1430,12 +1430,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "IL-1 and TNF",
-          "rationale": "NSAIDs lower fever by blocking prostaglandin synthesis.",
+          "rationale": "Among these options, IL-1 and TNF are the endogenous pyrogens. Together with IL-6, they drive prostaglandin E2 production and increase the thermoregulatory set point. Cyclooxygenase inhibition reduces fever by limiting prostaglandin synthesis. (PMIDs1773338,25429137.)",
           "choiceRationales": {
-            "A": "**<u>C3b and C5a</u>**, **<u>Bradykinin</u>** and **<u>Histamine and serotonin</u>**: Complement, bradykinin, histamine and serotonin do not reset the hypothalamic set point.",
-            "B": "**<u>C3b and C5a</u>**, **<u>Bradykinin</u>** and **<u>Histamine and serotonin</u>**: Complement, bradykinin, histamine and serotonin do not reset the hypothalamic set point.",
-            "C": "**<u>C3b and C5a</u>**, **<u>Bradykinin</u>** and **<u>Histamine and serotonin</u>**: Complement, bradykinin, histamine and serotonin do not reset the hypothalamic set point.",
-            "D": "**<u>IL-1 and TNF</u>**: IL-1 and TNF raise PGE2 in the hypothalamus, resetting the temperature set point."
+            "A": "C3b promotes opsonization; C5a attracts inflammatory cells and promotes inflammation, but these are not the principal pyrogenic pair.",
+            "B": "Bradykinin contributes to pain, vasodilation and vascular permeability.",
+            "C": "Histamine and serotonin chiefly affect vascular responses rather than constituting the principal pyrogenic cytokines.",
+            "D": "IL-1 and TNF promote fever through prostaglandin-mediated signaling; IL-6 also contributes importantly."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1579,12 +1579,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Parasites and allergies",
-          "rationale": "Major basic protein kills helminths.",
+          "rationale": "Eosinophils are characteristic of type 2 inflammatory responses, especially allergies and tissue-invasive helminth infections. Their granule proteins can injure certain parasites and also host tissue; eosinophilia is not universal across all parasitic infections. (PMID24626328, CDC Yellow Book.)",
           "choiceRationales": {
-            "A": "Lymphocytes.",
-            "B": "Granulomas.",
-            "C": "",
-            "D": "Neutrophils."
+            "A": "Acute viral hepatitis typically shows predominantly mononuclear inflammatory cells, including lymphocytes.",
+            "B": "Pulmonary tuberculosis classically produces a macrophage-rich granulomatous response with lymphocytes.",
+            "C": "Allergic inflammation and tissue-invasive helminth infections commonly recruit eosinophils.",
+            "D": "Acute pyogenic bacterial infection typically elicits a neutrophil-predominant response."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2893,12 +2893,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Intracellular peptides to CD8+ T cells",
-          "rationale": "Viral and tumor peptides are shown this way.",
+          "rationale": "Classical MHC class I presentation displays intracellularly generated peptides to CD8+ T cells, enabling recognition of infected or transformed cells. Dendritic cells can additionally cross-present exogenous antigens on MHC class I; intracellular origin is typical, not exclusive. (PMID12933572; Nature Communications 2018, 10.1038/s41467-018-04985-0.)",
           "choiceRationales": {
-            "A": "That is class II.",
-            "B": "Not their role.",
-            "C": "",
-            "D": "Not their role."
+            "A": "Classical MHC class II presentation displays peptides from extracellularly acquired proteins to CD4+ T cells.",
+            "B": "CD1 molecules present lipid antigens to specialized T-cell populations; NK cells monitor MHC class I expression through regulatory receptors rather than recognizing classical peptide–MHC I as CD8+ T cells do.",
+            "C": "MHC class I typically presents intracellular peptides to CD8+ cytotoxic T cells, with cross-presentation as an important exception.",
+            "D": "B-cell receptors recognize intact antigen directly rather than relying on MHC class I peptide presentation."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

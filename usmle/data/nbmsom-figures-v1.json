@@ -10415,6 +10415,214 @@
         "sourceForm": "25",
         "sourceItem": "NBME-25-P116"
       }
+    ],
+    "NBME26-B01-I12": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p015-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 15,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B01-I12"
+      }
+    ],
+    "NBME26-B01-I13": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p016-1.jpg",
+        "phase": "question",
+        "caption": "Synovial fluid findings",
+        "page": 16,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B01-I13"
+      }
+    ],
+    "NBME26-B01-I29": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p032-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 32,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B01-I29"
+      }
+    ],
+    "NBME26-B01-I33": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p036-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 36,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B01-I33"
+      },
+      {
+        "src": "/usmle/figures/nbmsom/f26-p036-2.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 36,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B01-I33"
+      }
+    ],
+    "NBME26-B01-I48": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p051-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 51,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B01-I48"
+      }
+    ],
+    "NBME26-B02-I47": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p100-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 100,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B02-I47"
+      }
+    ],
+    "NBME26-B03-I46": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p149-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 149,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B03-I46"
+      }
+    ],
+    "NBME26-B02-I14": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p067-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 67,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B02-I14"
+      }
+    ],
+    "NBME26-B02-I43": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p096-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 96,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B02-I43"
+      }
+    ],
+    "NBME26-B02-I45": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p098-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 98,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B02-I45"
+      }
+    ],
+    "NBME26-B02-I48": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p101-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 101,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B02-I48"
+      }
+    ],
+    "NBME26-B03-I07": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p110-1.jpg",
+        "phase": "question",
+        "caption": "Neutrophil function studies",
+        "page": 110,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B03-I07"
+      }
+    ],
+    "NBME26-B03-I12": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p115-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 115,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B03-I12"
+      }
+    ],
+    "NBME26-B03-I23": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p126-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 126,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B03-I23"
+      }
+    ],
+    "NBME26-B03-I30": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p133-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 133,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B03-I30"
+      }
+    ],
+    "NBME26-B03-I41": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p144-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 144,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B03-I41"
+      }
+    ],
+    "NBME26-B04-I28": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p181-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 181,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B04-I28"
+      }
+    ],
+    "NBME26-B04-I31": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p184-1.jpg",
+        "phase": "question",
+        "caption": "Study results",
+        "page": 184,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B04-I31"
+      }
+    ],
+    "NBME26-B04-I43": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p196-1.jpg",
+        "phase": "question",
+        "caption": "Blood group and HLA typing",
+        "page": 196,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B04-I43"
+      }
+    ],
+    "NBME26-B04-I49": [
+      {
+        "src": "/usmle/figures/nbmsom/f26-p202-1.jpg",
+        "phase": "question",
+        "caption": "Pulmonary function test results",
+        "page": 202,
+        "sourceForm": "26",
+        "sourceItem": "NBME26-B04-I49"
+      }
     ]
   },
   "displayCorrections": {
@@ -11569,6 +11777,110 @@
         "H": "8/90,000"
       },
       "replaceChoices": true
+    },
+    "NBME26-B01-I12": {
+      "stem": "A previously healthy 35-year-old woman develops hypoxemia 35 minutes after ingesting a near-lethal dose of barbiturates. She has not aspirated. Which of the following sets of arterial blood gas values (in mm Hg) is most likely in this patient?",
+      "choices": {
+        "A": "PO₂: 40; PCO₂: 50; (A−a)O₂: 35",
+        "B": "PO₂: 40; PCO₂: 60; (A−a)O₂: 40",
+        "C": "PO₂: 50; PCO₂: 25; (A−a)O₂: 10",
+        "D": "PO₂: 50; PCO₂: 80; (A−a)O₂: 10",
+        "E": "PO₂: 60; PCO₂: 35; (A−a)O₂: 25"
+      },
+      "replaceChoices": true
+    },
+    "NBME26-B01-I13": {
+      "stem": "A 64-year-old woman develops pain and stiffness of the proximal interphalangeal joints and the right knee. The pain is made worse by activity and is relieved by rest. X-rays of the knee show a narrowed joint space with radiodense subchondral bone and cyst formation. Knee fluid aspirate findings are shown. Which of the following is the most likely cause of her condition?"
+    },
+    "NBME26-B01-I29": {
+      "stem": "A 40-year-old woman comes to the physician for a follow-up examination 1 week after having a second increased blood pressure measurement. Her pulse is 72/min, and blood pressure is 168/104 mm Hg in both arms while sitting. Physical examination shows no other abnormalities. Treatment with lisinopril and hydrochlorothiazide is initiated. One month later her blood pressure is 120/80 mm Hg. Which of the following sets of hormonal changes is most likely in this patient?",
+      "choices": {
+        "A": "Angiotensin I: increased; Angiotensin II: increased; Bradykinin: no change",
+        "B": "Angiotensin I: increased; Angiotensin II: decreased; Bradykinin: increased",
+        "C": "Angiotensin I: increased; Angiotensin II: decreased; Bradykinin: decreased",
+        "D": "Angiotensin I: decreased; Angiotensin II: increased; Bradykinin: increased",
+        "E": "Angiotensin I: decreased; Angiotensin II: increased; Bradykinin: decreased"
+      },
+      "replaceChoices": true
+    },
+    "NBME26-B01-I33": {
+      "stem": "A 45-year-old homeless man is brought to the emergency department by police 30 minutes after he was found unconscious. His breath and clothes smell of alcohol. His temperature is 36.8°C (98.2°F), pulse is 68/min, respirations are 14/min, and blood pressure is 110/55 mm Hg. Physical examination shows bronzed skin and spider angiomata on the chest. Laboratory study results are shown. A peripheral blood smear shows occasional hypersegmented neutrophils and 3+ oval macrocytes. Serum studies are most likely to show which of the following sets of additional findings?",
+      "choices": {
+        "A": "Methylmalonic acid: increased; Homocysteine: increased",
+        "B": "Methylmalonic acid: increased; Homocysteine: normal",
+        "C": "Methylmalonic acid: increased; Homocysteine: decreased",
+        "D": "Methylmalonic acid: normal; Homocysteine: increased",
+        "E": "Methylmalonic acid: normal; Homocysteine: normal",
+        "F": "Methylmalonic acid: normal; Homocysteine: decreased",
+        "G": "Methylmalonic acid: decreased; Homocysteine: increased",
+        "H": "Methylmalonic acid: decreased; Homocysteine: normal",
+        "I": "Methylmalonic acid: decreased; Homocysteine: decreased"
+      },
+      "replaceChoices": true
+    },
+    "NBME26-B01-I48": {
+      "stem": "A 23-year-old woman is brought to the emergency department because of shortness of breath for 2 weeks. Her respirations are 28/min. Physical examination shows no other abnormalities. Laboratory study results are shown. Which of the following is the most likely diagnosis?"
+    },
+    "NBME26-B02-I47": {
+      "stem": "A 66-year-old woman comes to the physician for a follow-up examination 3 months after she underwent a total colectomy for ulcerative colitis. She subsequently required an ileostomy. She feels generally well and has resumed a nearly normal diet. Her temperature is 37°C (98.6°F), pulse is 92/min, and blood pressure is 100/60 mm Hg. Physical examination shows mildly decreased skin turgor and a well-healed ileostomy site. Laboratory study results are shown. Which of the following best describes this patient’s acid-base disturbance?"
+    },
+    "NBME26-B03-I46": {
+      "stem": "A 35-year-old woman comes to the emergency department 3 hours after the sudden onset of severe right-sided back pain. She has a history of recurrent urinary tract infections. Her most recent infection was 1 month ago; she was successfully treated for Klebsiella pneumoniae with antibiotics. The patient is not taking any medications. She says that she has been eating more fast food and drinking less water during the past month because of a busy schedule. She is sexually active and uses a spermicidal cream for contraception. Her temperature is 37°C (98.6°F), pulse is 100/min, respirations are 14/min, and blood pressure is 138/66 mm Hg. Physical examination shows marked tenderness to palpation over the right flank. Urinalysis results are shown. An excess of which of the following is the most likely underlying cause of this patient’s flank pain?"
+    },
+    "NBME26-B02-I14": {
+      "stem": "A 13-month-old boy is brought to the emergency department because of lethargy for 3 hours. He has not eaten well for the past 24 hours. He had cardiorespiratory arrest associated with hypoglycemia after an episode of diarrhea 10 months ago. On arrival, he is unresponsive. His temperature is 37°C (98.6°F), pulse is 140/min, respirations are 25/min, and blood pressure is 100/60 mm Hg. Physical examination shows hepatomegaly. Laboratory study results are shown. Following intravenous administration of glucose, he becomes responsive. Medium-chain triglycerides are administered daily for 6 months. At a follow-up examination, his serum glucose concentration is within the reference range. A deficiency of which of the following enzymes is the most likely cause of these findings?"
+    },
+    "NBME26-B02-I43": {
+      "stem": "A 15-year-old girl is brought to the physician because of a 3-day history of fever, sore throat and malaise. Her temperature is 39.2°C (102.6°F). Physical examination shows diffuse pharyngeal erythema, moderately enlarged tonsils, and tender anterior and posterior cervical lymphadenopathy. Complete blood count results are shown. Incubation of this patient’s serum with sheep erythrocytes results in agglutination. The atypical lymphocytes in this patient are most likely which of the following cell types?"
+    },
+    "NBME26-B02-I45": {
+      "stem": "A 10-year-old boy with spinal muscular atrophy is brought to the emergency department because of a 2-week history of nausea and vomiting. He also has had decreased appetite during this period. One week prior to his illness, his entire family had similar symptoms, which improved after a few days. Physical examination shows decreased skin turgor, dry mucous membranes, and diffuse muscle weakness and atrophy. Laboratory study results are shown. Which of the following biochemical cycles in the liver is most likely providing this patient's brain with an energy source at this time?"
+    },
+    "NBME26-B02-I48": {
+      "stem": "A 65-year-old man who is a veteran comes to the office because of a 3-month history of increasingly severe pain of his low back. He has no history of major medical illness. Physical examination shows point tenderness over the spine at the level of L5. Laboratory study results are shown. X-rays of the spine show a compression fracture at L5 and four lytic lesions in the iliac crest. Examination of a bone marrow biopsy specimen confirms the diagnosis and the presence of a chromosomal translocation. Treatment with a chemotherapeutic regimen, including a proteasome inhibitor, is started. Which of the following is most likely to occur in the affected cells as a result of this therapy?"
+    },
+    "NBME26-B03-I07": {
+      "stem": "A 2-year-old boy has had recurrent bacterial infections with markedly increased absolute neutrophil counts in the blood (30,000–150,000/mm³). Results of studies of neutrophils are shown. Which of the following is the most likely diagnosis?"
+    },
+    "NBME26-B03-I12": {
+      "stem": "A 62-year-old man has had petechiae and easy bruising for the past month. He has a 2-year history of alcoholic cirrhosis with portal hypertension. Laboratory study results are shown. Which of the following is the most likely cause of the pancytopenia?"
+    },
+    "NBME26-B03-I23": {
+      "stem": "A 68-year-old man comes to the physician because of a 1-month history of not being able to sustain an erection for sexual intercourse, although he has no difficulty during masturbation. His wife of 40 years died 2 years ago after a prolonged illness. He began dating recently. He has a multinodular goiter but takes no medications. His serum thyroid-stimulating hormone concentration is 4.0 μU/mL and serum testosterone concentration is within the reference range. He does not have any symptoms of major depressive disorder. Which of the following pairs of additional findings is most likely to be found on history taking?",
+      "choices": {
+        "A": "Libido: decreased; Nocturnal erections: decreased",
+        "B": "Libido: decreased; Nocturnal erections: normal",
+        "C": "Libido: normal; Nocturnal erections: decreased",
+        "D": "Libido: normal; Nocturnal erections: normal"
+      },
+      "replaceChoices": true
+    },
+    "NBME26-B03-I30": {
+      "stem": "A healthy 70-year-old woman has participated in a longitudinal study of the effects of aging on performance during pulmonary function tests for the past 50 years. She has undergone a complete set of tests, including arterial blood gas analyses, every 5 years. Which of the following sets of changes best represents this woman now compared with her results at the age of 20 years?",
+      "choices": {
+        "A": "Residual volume: increased; Arterial PO₂: increased; Alveolar–arterial PO₂ difference: decreased",
+        "B": "Residual volume: increased; Arterial PO₂: decreased; Alveolar–arterial PO₂ difference: increased",
+        "C": "Residual volume: no change; Arterial PO₂: increased; Alveolar–arterial PO₂ difference: increased",
+        "D": "Residual volume: no change; Arterial PO₂: increased; Alveolar–arterial PO₂ difference: decreased",
+        "E": "Residual volume: decreased; Arterial PO₂: increased; Alveolar–arterial PO₂ difference: decreased",
+        "F": "Residual volume: decreased; Arterial PO₂: decreased; Alveolar–arterial PO₂ difference: decreased"
+      },
+      "replaceChoices": true
+    },
+    "NBME26-B03-I41": {
+      "stem": "A 6-year-old girl is brought to the physician for a follow-up examination. She has been receiving treatment with potassium citrate monohydrate since the diagnosis of renal tubular acidosis was made at the age of 2 years. Physical examination shows no abnormalities. Serum study results are shown. A defect in renal ammoniagenesis is suspected. Which of the following substrates is the most likely source of ammonia production in this patient?"
+    },
+    "NBME26-B04-I28": {
+      "stem": "A 52-year-old man comes to the physician because of a 5-day history of headaches and muscle weakness. His blood pressure is 175/95 mm Hg. Physical examination shows no other abnormalities. Laboratory study results are shown. Plasma renin activity is undetectable. Which of the following is the most likely cause of this patient’s hypertension?"
+    },
+    "NBME26-B04-I31": {
+      "stem": "A study is conducted to assess the prevalence and incidence of obesity in a group of middle-aged men. A total of 900 men between the ages of 40 and 50 years are chosen to participate. The table shows the number of participants at baseline and at the follow-up study 5 years later for each BMI range. The prevalence of obesity in this study population after 5 years is which of the following?"
+    },
+    "NBME26-B04-I43": {
+      "stem": "A 15-year-old girl with acute myelogenous leukemia undergoes a bone marrow transplant procedure. Her 19-year-old brother is the donor. Blood group and human leukocyte antigen (HLA) typing results of patient and donor leukocytes are shown. Three weeks later she develops a temperature of 37.4°C (99.3°F), a diffuse erythematous rash over most of the body including the palmar and plantar surfaces, and watery diarrhea. Serum studies show an AST activity of 120 U/L (N=5–55) and ALT activity of 180 U/L (N=5–45). Which of the following is the most likely diagnosis?"
+    },
+    "NBME26-B04-I49": {
+      "stem": "A 62-year-old man with hypertension comes to the physician because of a 10-day history of fatigue and shortness of breath. His temperature is 37.4°C (99.4°F), pulse is 102/min, respirations are 18/min, and blood pressure is 110/70 mm Hg. Pulmonary examination shows diffusely decreased breath sounds and a prolonged expiratory phase. Cardiac examination shows distant heart sounds. There is 1+ pretibial edema of the lower extremities. Pulmonary function test results are shown. Which of the following is the most likely diagnosis?"
     }
   }
 }

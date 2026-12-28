@@ -392,12 +392,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Interrupts enterohepatic recycling",
-          "rationale": "Multiple-dose charcoal binds drug secreted into the bile and gut lumen, so it cannot be reabsorbed. This 'gut dialysis' interrupts enterohepatic recycling and lowers blood levels.",
+          "rationale": "Oral charcoal adsorbs drug that reaches the intestinal lumen, reducing reabsorption during enterohepatic and/or enteroenteric circulation. This intestinal clearance can enhance phenobarbital elimination even after IV administration; it is not simply prevention of initial absorption. Clinical benefit is not assured and use in poisoning requires specialist assessment. (PMIDs 7050705, 6726981.)",
           "choiceRationales": {
-            "A": "**<u>Increases glomerular filtration rate</u>** and **<u>Induces hepatic enzymes</u>**: Charcoal is not absorbed, so it acts on neither the kidney nor the liver.",
-            "B": "**<u>Interrupts enterohepatic recycling</u>**: Charcoal binds drug secreted into bile and gut, breaking enterohepatic recycling.",
-            "C": "**<u>Increases glomerular filtration rate</u>** and **<u>Induces hepatic enzymes</u>**: Charcoal is not absorbed, so it acts on neither the kidney nor the liver.",
-            "D": "**<u>Alkalinizes the urine</u>**: Charcoal does not change urine pH; bicarbonate does that."
+            "A": "The increased clearance is nonrenal rather than increased filtration.",
+            "B": "Adsorption in the gut reduces reabsorption of drug delivered from the circulation; both biliary recycling and direct intestinal exchange may contribute.",
+            "C": "Charcoal enhances intestinal clearance without inducing hepatic metabolism.",
+            "D": "Urinary alkalinization is a separate mechanism, not the action of charcoal."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1238,12 +1238,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Hydrolysis by esterases",
-          "rationale": "Ester drugs are hydrolyzed by plasma and tissue esterases (such as plasma cholinesterase), a phase I reaction, which is why their action is short.",
+          "rationale": "Procaine and succinylcholine are both rapidly hydrolyzed by plasma butyrylcholinesterase (pseudocholinesterase), a phase I process. Reduced enzyme activity can markedly prolong succinylcholine's neuromuscular blockade; not all ester-containing drugs share this metabolism or duration. (DailyMed NOVOCAIN and ANECTINE labels.)",
           "choiceRationales": {
-            "A": "**<u>Conjugation</u>** is not the main route for esters.",
-            "B": "**<u>Hydrolysis</u>** by esterases is a phase I reaction.",
-            "C": "They are metabolized, not excreted **<u>unchanged</u>**.",
-            "D": "**<u>Ester local anesthetics</u>** are not mainly oxidized."
+            "A": "Glucuronidation is a conjugation reaction, not the principal route for these drugs.",
+            "B": "Plasma butyrylcholinesterase cleaves ester bonds in both named drugs.",
+            "C": "Hydrolysis is the major metabolism pathway rather than unchanged renal elimination.",
+            "D": "CYP3A4 oxidation is not the main pathway for either named drug."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1296,12 +1296,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Glucuronidation and sulfation",
-          "rationale": "Most paracetamol is conjugated by glucuronidation and sulfation. In overdose these saturate, more drug goes through CYP2E1 to NAPQI, and glutathione is used up.",
+          "rationale": "D identifies the principal nontoxic conjugation pathways and is the best listed answer. The wording about simultaneous saturation is an exam simplification: sulfation is capacity-limited and becomes saturated readily, whereas glucuronidation can continue substantially even after overdose. CYP-mediated NAPQI production and depletion of glutathione contribute to hepatotoxicity. (Human overdose metabolite study, PMC4553102.)",
           "choiceRationales": {
-            "A": "**<u>Renal excretion</u>** of unchanged drug is minor.",
-            "B": "These are minor pathways for **<u>paracetamol</u>**.",
-            "C": "**<u>Paracetamol</u>** is not mainly hydrolyzed or reduced.",
-            "D": "**<u>Glucuronidation and sulfation</u>** saturate in overdose."
+            "A": "Renal excretion does not explain the hepatic formation of NAPQI.",
+            "B": "Acetylation and methylation are not the major protective conjugation routes.",
+            "C": "Hydrolysis and reduction are not the principal conjugation routes.",
+            "D": "These are the major nontoxic conjugation pathways; sulfation saturates more readily than glucuronidation, which may continue substantially in overdose."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

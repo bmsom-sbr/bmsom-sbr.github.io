@@ -1550,12 +1550,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "24–48 hours",
-          "rationale": "Neutrophils are short-lived; monocytes arrive later and last longer.",
+          "rationale": "In the classic acute inflammatory sequence, neutrophils predominate early and monocytes/macrophages often predominate by approximately 24–48 hours. Recruitment overlaps rather than occurring at a strict switch; the actual timing varies with tissue, stimulus and organism. Experimental lesions show monocytes entering earlier and sometimes predominating by 12 hours. (PMID 7013494.)",
           "choiceRationales": {
-            "A": "**<u>24–48 hours</u>**: Neutrophils dominate for the first day or two, then monocytes take over.",
-            "B": "**<u>2 weeks</u>** and **<u>7 to 10 days</u>**: Macrophages are already dominant well before 7 days or 2 weeks.",
-            "C": "**<u>30 to 60 minutes</u>**: At 30 to 60 minutes neutrophils are only starting to arrive.",
-            "D": "**<u>2 weeks</u>** and **<u>7 to 10 days</u>**: Macrophages are already dominant well before 7 days or 2 weeks."
+            "A": "This is the conventional approximate timing, not an absolute biological threshold.",
+            "B": "Macrophages commonly become prominent much earlier than two weeks.",
+            "C": "Monocytes can enter early, but 30–60 minutes is not the conventional time for macrophage predominance.",
+            "D": "Seven to ten days is later than the standard acute-inflammation sequence."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1945,12 +1945,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "High protein content",
-          "rationale": "Exudates form when vessels become leaky in inflammation. Its specific gravity is above 1.020.",
+          "rationale": "Exudates are generally richer in protein than transudates because local vascular permeability increases or drainage is impaired. Specific gravity varies and a single cutoff is not reliable for all fluids. Pleural effusions are commonly classified using protein and LDH-based Light criteria, interpreted in clinical context. (PMIDs 4642731, 10705257.)",
           "choiceRationales": {
-            "A": "**<u>Specific gravity below 1.012</u>**, **<u>Absent inflammatory cells</u>** and **<u>Low protein and few cells</u>**: Low specific gravity, low protein and few or no cells describe a transudate.",
-            "B": "**<u>High protein content</u>**: Exudates are protein-rich with specific gravity above 1.020 because vessels leak.",
-            "C": "**<u>Specific gravity below 1.012</u>**, **<u>Absent inflammatory cells</u>** and **<u>Low protein and few cells</u>**: Low specific gravity, low protein and few or no cells describe a transudate.",
-            "D": "**<u>Specific gravity below 1.012</u>**, **<u>Absent inflammatory cells</u>** and **<u>Low protein and few cells</u>**: Low specific gravity, low protein and few or no cells describe a transudate."
+            "A": "Low specific gravity may accompany a transudate but is unreliable as a stand-alone discriminator.",
+            "B": "Increased permeability permits protein-rich fluid to accumulate.",
+            "C": "Inflammatory cell counts vary by cause; their absence is not a defining feature of exudate.",
+            "D": "Low protein content is typical of a transudate."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2156,12 +2156,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Extrinsic and common pathways",
-          "rationale": "PTT tests the intrinsic and common pathways. It covers factors VII, X, V, II and fibrinogen.",
+          "rationale": "Prothrombin time (PT) assesses the tissue-factor (extrinsic) and common coagulation pathways, including factors VII, X, V, II and fibrinogen. APTT evaluates intrinsic and common pathways. Assay sensitivity depends on reagents and factor activity; a prolonged PT does not identify the cause by itself. (PMID 26338156.)",
           "choiceRationales": {
-            "A": "**<u>Fibrinolytic activity</u>**: Fibrinolysis is assessed by D-dimer and fibrin degradation products.",
-            "B": "**<u>Intrinsic and common pathways</u>**: The intrinsic and common pathways are tested by the PTT.",
-            "C": "**<u>Extrinsic and common pathways</u>**: PT measures factors VII, X, V, II and fibrinogen.",
-            "D": "**<u>Platelet plug function</u>**: Platelet function is assessed by bleeding time or platelet function tests."
+            "A": "PT measures clot formation, not specifically fibrin breakdown.",
+            "B": "The intrinsic and common pathways are assessed by aPTT.",
+            "C": "PT uses tissue factor to initiate coagulation and assesses the extrinsic and common pathways.",
+            "D": "PT is a plasma coagulation assay, not a direct platelet function assay."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3524,12 +3524,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Neisseria species",
-          "rationale": "The membrane attack complex is needed to kill Neisseria.",
+          "rationale": "Deficiency of terminal complement components C5–C9 compromises assembly of the membrane attack complex and serum bactericidal activity. This particularly predisposes to invasive or recurrent Neisseria infection, especially meningococcal disease, although other infections and complement defects can occur. (PMIDs 451601, 2570284, 25663093.)",
           "choiceRationales": {
-            "A": "Not linked.",
-            "B": "Not linked.",
-            "C": "Not specific.",
-            "D": ""
+            "A": "Recurrent invasive fungal infection suggests other immune defects rather than the characteristic terminal-complement pattern.",
+            "B": "Antiviral defense depends heavily on cellular immunity; viral infection is not the characteristic association.",
+            "C": "Recurrent invasive staphylococcal infections may suggest phagocyte defects; they are not the classic terminal-complement association.",
+            "D": "Terminal pathway defects impair complement-mediated killing of Neisseria."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

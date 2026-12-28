@@ -80,12 +80,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Decreased workload",
-          "rationale": "Disuse atrophy follows reduced workload; cells shrink by autophagy and proteasomal breakdown.",
+          "rationale": "Immobilization reduces the mechanical workload of skeletal muscle, causing disuse atrophy. Human cast-immobilization studies show reduced muscle mass and suppressed myofibrillar protein synthesis, including reduced anabolic response to food. Catabolic pathways can also contribute; their importance varies with timing and context. (PMIDs 26578714, 24168489.)",
           "choiceRationales": {
-            "A": "Blood supply is normal.",
-            "B": "The nerve is intact.",
-            "C": "No hormone is lost.",
-            "D": ""
+            "A": "Ischemic atrophy requires impaired blood supply; that is not described.",
+            "B": "Denervation can produce muscle atrophy but nerve interruption is not described.",
+            "C": "Loss of trophic hormone stimulation is a different mechanism.",
+            "D": "Reduced mechanical demand during immobilization causes disuse atrophy."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -140,12 +140,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Squamous metaplasia",
-          "rationale": "Reprogrammed stem cells produce a tougher epithelium that loses mucus and cilia.",
+          "rationale": "Chronic irritant exposure can replace differentiated ciliated bronchial epithelium with stratified squamous epithelium. Biopsy studies document this metaplastic phenotype in smokers, particularly in COPD. It compromises normal mucociliary function; dysplasia involves additional cytologic and architectural abnormalities and is not implied by metaplasia alone. (PMIDs 7265186, 27228128.)",
           "choiceRationales": {
-            "A": "No atypia is described.",
-            "B": "Cell type changes, not just number.",
-            "C": "",
-            "D": "Cells are replaced, not shrunk."
+            "A": "Dysplasia includes disordered growth and atypical morphology, not simply a change in epithelial type.",
+            "B": "Hyperplasia increases cell number, rather than replacing one mature epithelial type with another.",
+            "C": "Replacement of ciliated columnar cells by squamous epithelium is metaplasia.",
+            "D": "Atrophy means reduced cell size or tissue mass, not epithelial replacement."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -649,12 +649,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Blocking cytochrome c release",
-          "rationale": "BAX and BAK promote cytochrome c release; BCL-2 blocks them.",
+          "rationale": "Anti-apoptotic BCL-2 restrains the mitochondrial intrinsic pathway by opposing pro-apoptotic BCL-2 family effectors such as BAX and BAK. This prevents mitochondrial outer-membrane permeabilization, cytochrome c release, apoptosome formation and downstream caspase activation. Direct experiments demonstrate prevention of cytochrome c release by BCL-2. (PMIDs 9027314, 9027315.)",
           "choiceRationales": {
-            "A": "",
-            "B": "It inhibits caspase activation.",
-            "C": "Not its role.",
-            "D": "Not its role."
+            "A": "Retention of mitochondrial cytochrome c inhibits activation of the intrinsic caspase cascade.",
+            "B": "Executioner caspases mediate apoptotic cellular dismantling rather than protection.",
+            "C": "Fas ligand engages Fas in the extrinsic death-receptor pathway; it is not BCL-2’s direct target.",
+            "D": "Nuclear DNA cleavage is a downstream apoptotic event."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1339,12 +1339,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Cyclooxygenase",
-          "rationale": "Less prostaglandin means less vasodilation, pain and fever. Less COX activity means fewer prostaglandins.",
+          "rationale": "Aspirin acetylates cyclooxygenase, inhibiting formation of prostaglandin endoperoxides from arachidonic acid. Reduced inflammatory prostaglandin synthesis contributes to its analgesic, antipyretic and anti-inflammatory effects; platelet COX inhibition additionally lowers thromboxane synthesis. (PMIDs 810797, 5284360.)",
           "choiceRationales": {
-            "A": "Not its action.",
-            "B": "Not affected by aspirin.",
-            "C": "",
-            "D": "Steroids act there."
+            "A": "Direct inhibition of mast-cell histamine release does not explain aspirin’s characteristic effect.",
+            "B": "Lipoxygenase generates leukotrienes; it is not aspirin’s principal anti-inflammatory target.",
+            "C": "Cyclooxygenase acetylation reduces prostaglandin synthesis.",
+            "D": "Phospholipase A2 acts upstream to release arachidonic acid; aspirin mainly acts downstream at COX."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1734,12 +1734,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "New capillaries and fibroblasts",
-          "rationale": "It is pink, soft and granular on the surface of healing wounds. It also has loose connective tissue and inflammatory cells.",
+          "rationale": "Granulation tissue is vascularized reparative connective tissue with proliferating fibroblasts and newly formed microvessels in a loose extracellular matrix, often with inflammatory cells. Human wound studies demonstrate increased vascularity and fibroblastic cellularity; organization and remodeling produce a more collagen-rich scar. (PMIDs 12191007, 33511324.)",
           "choiceRationales": {
-            "A": "",
-            "B": "That is a granuloma.",
-            "C": "That is a scar.",
-            "D": "That is an exudate."
+            "A": "Angiogenesis and fibroblast-mediated matrix production are characteristic components of granulation tissue.",
+            "B": "Epithelioid macrophages and multinucleated giant cells characterize many granulomas, which are distinct from granulation tissue.",
+            "C": "Dense mature collagen with fewer cells and vessels is more typical of a remodeled scar.",
+            "D": "Neutrophils and fibrin may be present in acute inflammatory exudates but do not define reparative granulation tissue."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1823,12 +1823,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Myofibroblasts",
-          "rationale": "They are fibroblasts with smooth muscle features.",
+          "rationale": "Contractile fibroblastic cells in granulation tissue, termed myofibroblasts, develop actin-rich stress fibers, often expressing alpha-smooth muscle actin. Their forces on extracellular matrix help narrow open wounds; other fibroblasts and matrix remodeling can also contribute, particularly in human wounds. (PMIDs 941801, 9655417.)",
           "choiceRationales": {
-            "A": "Not their role.",
-            "B": "",
-            "C": "Not their role.",
-            "D": "Not their role."
+            "A": "Plasma cells primarily produce antibodies.",
+            "B": "Myofibroblasts contribute contractile forces to the healing wound matrix.",
+            "C": "Endothelial cells predominantly support vascular growth and repair.",
+            "D": "Neutrophils participate in early inflammatory clearance rather than the characteristic contractile mechanism."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2065,12 +2065,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Weakens collagen in vessel walls",
-          "rationale": "Hydroxylation of collagen needs vitamin C.",
+          "rationale": "Ascorbate is required for collagen hydroxylation and normal triple-helix formation and secretion. Deficiency impairs connective tissue integrity and increases capillary fragility, explaining petechiae, gingival bleeding and other hemorrhages in scurvy. Human fibroblast experiments and a documented adult scurvy case support this mechanism. (PMIDs 6266492, 11508601.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Platelets are normal.",
-            "C": "That is vitamin K.",
-            "D": "Not the mechanism."
+            "A": "Defective collagen maturation weakens vascular support and promotes bleeding.",
+            "B": "Reduced platelet count is not the characteristic primary mechanism of scurvy-related hemorrhage.",
+            "C": "Vitamin K rather than vitamin C is required for gamma-carboxylation of several clotting factors.",
+            "D": "Excess fibrinolysis is not the defining cause of hemorrhage in scurvy."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

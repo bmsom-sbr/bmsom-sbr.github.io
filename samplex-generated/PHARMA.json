@@ -1620,11 +1620,11 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "An increase in 1 will decrease 2",
-          "rationale": "Half-life is inversely related to clearance (\\(t_{1/2} = \\frac{0.693 \\times V_d}{CL}\\)).",
+          "rationale": "For first-order elimination in a one-compartment model, \\(t_{1/2}=\\frac{0.693\\times V_d}{CL}\\). With the relevant distribution volume fixed, increasing clearance shortens elimination half-life. For multicompartment terminal half-life, the relevant volume is the terminal-phase volume, not necessarily Vss. (PMIDs 29038495, 31863732.)",
           "choiceRationales": {
-            "A": "**<u>Half-life</u>** depends directly on clearance.",
-            "B": "Raising clearance lowers **<u>half-life</u>**.",
-            "C": "A higher clearance shortens **<u>half-life</u>**."
+            "A": "At fixed Vd, half-life changes inversely with clearance.",
+            "B": "An increase in clearance raises the elimination rate constant and shortens half-life.",
+            "C": "A longer half-life would follow reduced clearance at fixed Vd."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

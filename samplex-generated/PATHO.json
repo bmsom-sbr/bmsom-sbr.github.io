@@ -260,12 +260,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Less ATP from oxidative phosphorylation",
-          "rationale": "Falling ATP slows the sodium pump, so the cell swells.",
+          "rationale": "Reduced oxygen availability impairs mitochondrial electron transport and oxidative phosphorylation. Reduced ATP production is an early biochemical consequence; as ATP falls, energy-dependent ion homeostasis fails, causing intracellular sodium and water accumulation. Anaerobic glycolysis may temporarily supply ATP. Nuclear DNA fragmentation and lysosomal membrane breakdown are later manifestations of injury rather than its earliest biochemical effect. (Experimental chemical-hypoxia studies, PMIDs 1613511, 7737643.)",
           "choiceRationales": {
-            "A": "This comes later.",
-            "B": "",
-            "C": "Calcium flows in, not out.",
-            "D": "This comes later."
+            "A": "DNA fragmentation typically occurs later during irreversible cell injury or apoptosis.",
+            "B": "Without sufficient oxygen at the respiratory chain, mitochondrial ATP production falls; the ATP-dependent membrane pumps become vulnerable.",
+            "C": "Calcium dysregulation may occur with progression, but impaired oxidative ATP production is the earlier biochemical change.",
+            "D": "Lysosomal leakage reflects more advanced organelle membrane injury."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -709,12 +709,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Reversible if drinking stops",
-          "rationale": "Triglycerides build up in hepatocytes but can clear.",
+          "rationale": "Alcohol-associated hepatic steatosis is accumulation of triglyceride droplets in hepatocytes and is often reversible with abstinence, particularly in isolated fatty change. It differs from inflammatory steatohepatitis and established fibrosis or cirrhosis, which may not resolve completely. Coexisting metabolic risk can sustain steatosis despite alcohol cessation. (PMIDs 21940381, 29343427.)",
           "choiceRationales": {
             "A": "**<u>A form of apoptosis</u>**: Fatty change is a reversible injury, not cell death.",
-            "B": "**<u>Reversible if drinking stops</u>**: Triglycerides build up in hepatocytes but can clear once drinking stops.",
+            "B": "Isolated steatosis often regresses after abstinence; reversal may be incomplete with additional metabolic causes or advanced structural liver injury.",
             "C": "**<u>A type of calcification</u>**: Fatty change is lipid accumulation, not calcium.",
-            "D": "**<u>Permanent even if drinking stops</u>**: Fatty change clears with abstinence."
+            "D": "Lipid accumulation can improve when the insult stops, unlike irreversible cell death or established scar tissue."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2336,12 +2336,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Deep leg veins above the knee",
-          "rationale": "Iliac, femoral and popliteal veins are the main sources.",
+          "rationale": "Pulmonary thromboemboli most commonly enter the pulmonary arteries from lower-extremity deep venous thrombi. Proximal DVT involving the popliteal, femoral or iliac veins is particularly important clinically. Thrombi can begin in calf veins and extend proximally; pelvic and upper-extremity deep veins are also possible sources. Autopsy series demonstrate lower-extremity predominance, not an exclusive above-knee origin. (PMIDs 25669120, 35102008, 27087868.)",
           "choiceRationales": {
-            "A": "Rarely embolize.",
-            "B": "Systemic.",
-            "C": "",
-            "D": "Systemic emboli."
+            "A": "Superficial thrombi are less common embolic sources than deep thrombosis, but may become dangerous if they extend into the deep venous system.",
+            "B": "Carotid plaques embolize into cerebral arterial circulation, not normally pulmonary arteries.",
+            "C": "Proximal lower-extremity deep veins are the best listed source. Distal calf thrombosis can extend proximally and embolize, so above-knee origin is not universal.",
+            "D": "Left atrial thrombi travel to systemic arteries rather than the pulmonary circulation unless unusual circulatory anatomy is present."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4614,12 +4614,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "PD-L1",
-          "rationale": "Checkpoint inhibitors block PD-1 or PD-L1. PD-L1 inhibits T cells through PD-1.",
+          "rationale": "Tumor PD-L1 can engage PD-1 on activated T cells and attenuate T-cell receptor-mediated effector responses, reducing tumor killing. Anti-PD-1 or anti-PD-L1 treatment interrupts this inhibitory signaling so antitumor responses can recover in suitable settings. PD-L1 is one among several mechanisms of immune escape and is not required for every tumor. (PMIDs 12218188, 12091876.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Would stimulate T cells.",
-            "C": "Would help immunity.",
-            "D": "Would help T cells see them."
+            "A": "PD-L1 binding to PD-1 dampens T-cell activation and cytotoxic function, providing a mechanism of immune evasion.",
+            "B": "IL-2 can support T-cell proliferation; it is not the inhibitory checkpoint in this question.",
+            "C": "Additional presented tumor antigens can facilitate T-cell recognition rather than directly provide PD-1 inhibitory signaling.",
+            "D": "MHC class I can present tumor antigen to CD8 T cells; its downregulation, rather than increased expression, is one separate escape mechanism."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

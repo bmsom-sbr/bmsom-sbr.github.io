@@ -36380,12 +36380,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Their uptake needs oxygen",
-          "rationale": "Aminoglycoside entry is driven by an oxygen-dependent process.",
+          "rationale": "The classical explanation is that aminoglycoside entry depends on energy-linked electron transport and membrane potential. Strictly anaerobic conditions often impair this uptake even though the ribosomal target remains present. Oxygen itself is not an obligatory chemical reactant: some anaerobic respiratory pathways support limited uptake. This explains their unreliable activity against obligate anaerobes. (Bryan et al., PMID 218500.)",
           "choiceRationales": {
             "A": "Beta-lactamase does not break down **<u>aminoglycosides</u>**.",
             "B": "All bacteria have ribosomes, including **<u>anaerobes</u>**.",
             "C": "Molecule size is not why anaerobes resist **<u>aminoglycosides</u>**.",
-            "D": "**<u>Aminoglycoside</u>** uptake into bacteria uses an oxygen-dependent transport system that anaerobes lack."
+            "D": "Oxygen-dependent respiration normally supports energy-linked aminoglycoside uptake. The underlying requirement is energized membrane transport, which is inefficient in many anaerobes, rather than absence of ribosomes."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -36438,11 +36438,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Amikacin",
-          "rationale": "Amikacin's side chain protects it from many aminoglycoside-modifying enzymes.",
+          "rationale": "Amikacin's side-chain modification protects it against several enzymes that inactivate gentamicin or tobramycin, so some resistant Pseudomonas isolates remain susceptible. Resistance to amikacin can still occur, including through other mechanisms or enzyme profiles; susceptibility testing is required rather than inferring a guaranteed response from gentamicin/tobramycin resistance. (DailyMed amikacin sulfate injection, Microbiology and Clinical Pharmacology.)",
           "choiceRationales": {
             "A": "Neomycin is too toxic for **<u>systemic</u>** use.",
             "B": "Streptomycin is mainly used for **<u>TB</u>** and plague.",
-            "C": "**<u>Amikacin</u>** resists most modifying enzymes.",
+            "C": "Amikacin can avoid inactivation by certain modifying enzymes affecting other aminoglycosides, but the individual Pseudomonas isolate must be shown susceptible.",
             "D": "Spectinomycin is an **<u>aminocyclitol</u>** formerly used for gonorrhea."
           },
           "questionBankCategory": "GENERATED",
@@ -38449,10 +38449,10 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Being converted to pyrazinoic acid",
-          "rationale": "Pyrazinamide is a prodrug activated by pyrazinamidase; it works best at acidic pH inside macrophages.",
+          "rationale": "Pyrazinamide requires conversion by mycobacterial pyrazinamidase (PncA) to pyrazinoic acid. Its full antibacterial mechanism is not completely established. Drug accumulation and efficacy are enhanced in acidified phagosomes, but susceptibility varies among intracellular compartments; not all macrophage-resident bacilli face the same conditions. (PMIDs 34155215, 39208342.)",
           "choiceRationales": {
             "A": "**<u>Inhibiting mycolic acid synthesis via InhA</u>**: Inhibition of mycolic acid synthesis via InhA is the action of isoniazid.",
-            "B": "**<u>Being converted to pyrazinoic acid</u>**: Pyrazinamide is converted to pyrazinoic acid, which works best in acidic sites.",
+            "B": "PncA converts the prodrug to pyrazinoic acid; activity is enhanced in acidic microenvironments rather than uniformly restricted to all intracellular bacilli.",
             "C": "**<u>Inhibiting RNA polymerase</u>**: RNA polymerase is inhibited by rifampicin.",
             "D": "**<u>Inhibiting arabinosyl transferase</u>**: Arabinosyl transferase is inhibited by ethambutol."
           },
@@ -39042,11 +39042,11 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Isoniazid and rifampicin",
-          "rationale": "Bedaquiline, linezolid and fluoroquinolones are used in MDR regimens.",
+          "rationale": "MDR-TB requires resistance to both isoniazid and rifampicin. Rifampicin-resistant TB may or may not also be isoniazid-resistant; current WHO guidance groups MDR and RR TB for treatment decisions. Pre-XDR denotes rifampicin resistance plus fluoroquinolone resistance, and XDR additionally involves resistance to bedaquiline or linezolid. Treatment is selected from susceptibility-guided regimens rather than any arbitrary group of second-line agents. (WHO Global Tuberculosis Report 2025, section 2.4.)",
           "choiceRationales": {
             "A": "Resistance to **<u>streptomycin</u>** alone is single-drug resistance, not MDR-TB.",
-            "B": "MDR-TB is defined as resistance to at least **<u>isoniazid and rifampicin</u>**.",
-            "C": "Resistance to **<u>pyrazinamide</u>** alone is single-drug resistance, not MDR-TB.",
+            "B": "Resistance to both isoniazid and rifampicin defines MDR-TB, regardless of additional resistance.",
+            "C": "Resistance to pyrazinamide and ethambutol represents resistance to multiple drugs, but does not meet the specific MDR-TB definition without isoniazid and rifampicin resistance.",
             "D": "**<u>Resistance</u>** to ethambutol alone is single-drug resistance, not MDR-TB."
           },
           "questionBankCategory": "GENERATED",
@@ -39514,12 +39514,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Reduce nephrotoxicity",
-          "rationale": "They deliver drug to tissues with less kidney exposure.",
+          "rationale": "Liposomal amphotericin B changes the drug's disposition and reduces toxicity relative to conventional amphotericin B deoxycholate. Randomized evidence demonstrates less nephrotoxicity with the liposomal preparation, while renal injury and infusion reactions remain possible. Lipid formulations are not interchangeable by dose, and kidney function and electrolytes still need monitoring. (PMIDs 10856108, 20536366.)",
           "choiceRationales": {
-            "A": "Lipid formulations deliver less drug to the kidney, so they cause less **<u>nephrotoxicity</u>**.",
-            "B": "Lipid formulations cause fewer infusion reactions too, but their main **<u>benefit</u>** is less kidney damage.",
+            "A": "Liposomal delivery reduces renal toxicity relative to amphotericin B deoxycholate, without eliminating the risk.",
+            "B": "Liposomal therapy may reduce infusion-related adverse effects as well, but improved renal tolerability is a major difference.",
             "C": "**<u>Amphotericin B</u>** has no antibacterial activity because bacteria have no ergosterol.",
-            "D": "**<u>Amphotericin B</u>** is not absorbed orally in any form, so it is always given IV for systemic infection."
+            "D": "Lipid formulation is intended to alter parenteral exposure and toxicity; it does not produce reliable oral systemic therapy."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -41604,11 +41604,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Slow nirmatrelvir metabolism",
-          "rationale": "Ritonavir raises levels but causes many interactions.",
+          "rationale": "Nirmatrelvir inhibits the SARS-CoV-2 main protease. Ritonavir strongly inhibits CYP3A metabolism, increasing nirmatrelvir exposure and enabling effective antiviral concentrations. This pharmacokinetic enhancement also increases exposure to some concomitant drugs, and strong inducers may lower antiviral exposure. Medication interaction review and renal-function-specific dosing are essential. (DailyMed Paxlovid sections 2, 7 and 12.)",
           "choiceRationales": {
             "A": "**<u>Block viral entry into the cell</u>**: Ritonavir does not block viral entry.",
             "B": "**<u>Replace the need for vaccination</u>**: Paxlovid does not replace vaccination.",
-            "C": "**<u>Slow nirmatrelvir metabolism</u>**: Ritonavir inhibits CYP3A4, raising nirmatrelvir levels.",
+            "C": "Ritonavir inhibits CYP3A-mediated elimination of nirmatrelvir; the viral main-protease inhibition is principally due to nirmatrelvir.",
             "D": "**<u>Reduce lung inflammation directly</u>**: Ritonavir has no direct anti-inflammatory action in the lung."
           },
           "questionBankCategory": "GENERATED",
@@ -44419,11 +44419,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Dilated cardiomyopathy",
-          "rationale": "Anthracycline free radicals damage myocardium; dexrazoxane (iron chelator) protects.",
+          "rationale": "Doxorubicin can cause cumulative-dose-related left ventricular dysfunction and dilated cardiomyopathy, including delayed heart failure. Reactive oxygen species and cardiomyocyte topoisomerase IIβ-mediated DNA injury both contribute. Selected regimens use dexrazoxane for cardioprotection; its effects involve topoisomerase II and cannot be explained solely by iron chelation. (PMIDs 23104132, 25406834.)",
           "choiceRationales": {
             "A": "**<u>Peripheral neuropathy</u>**: Peripheral neuropathy is caused by vincristine.",
             "B": "**<u>Hemorrhagic cystitis</u>**: Hemorrhagic cystitis is caused by cyclophosphamide.",
-            "C": "**<u>Dilated cardiomyopathy</u>**: Anthracycline free radicals cause cumulative dilated cardiomyopathy.",
+            "C": "Cumulative anthracycline injury to cardiomyocytes can produce left ventricular systolic dysfunction and dilated cardiomyopathy through multiple mechanisms, including topoisomerase IIβ-associated injury.",
             "D": "**<u>Interstitial pulmonary fibrosis</u>**: Pulmonary fibrosis is caused by bleomycin."
           },
           "questionBankCategory": "GENERATED",
@@ -45499,12 +45499,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Cisplatin — nephrotoxicity",
-          "rationale": "Each drug has a characteristic limiting toxicity.",
+          "rationale": "Cisplatin-associated renal tubular injury and electrolyte losses are major dose-limiting toxicities. Injury is dose-related and can worsen with repeated courses. Hydration and renal function/electrolyte monitoring are important; neurotoxicity, ototoxicity and severe nausea may also limit therapy. By contrast, classic toxicities of doxorubicin, vincristine and bleomycin are cardiomyopathy, neuropathy and pulmonary injury, respectively. (DailyMed cisplatin injection, Nephrotoxicity warning.)",
           "choiceRationales": {
             "A": "Doxorubicin limits through **<u>cardiotoxicity</u>**.",
             "B": "**<u>Vincristine</u>** limits through neuropathy.",
             "C": "**<u>Bleomycin</u>** limits through lung toxicity.",
-            "D": "This pairing is right."
+            "D": "Cisplatin can cause significant dose-related nephrotoxicity, especially renal tubular injury and magnesium loss; kidney function and electrolytes guide treatment decisions."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

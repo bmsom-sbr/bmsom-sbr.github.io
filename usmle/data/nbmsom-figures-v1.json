@@ -8258,7 +8258,15 @@
       {
         "src": "/usmle/figures/nbmsom/f19-b03-p050-1.jpg",
         "phase": "question",
-        "caption": "Original question exhibit",
+        "caption": "Photograph of the left hand",
+        "page": 50,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B03-I49"
+      },
+      {
+        "src": "/usmle/figures/nbmsom/f19-b03-p050-2.jpg",
+        "phase": "question",
+        "caption": "Serum study results",
         "page": 50,
         "sourceForm": "19",
         "sourceItem": "NBME19-B03-I49"
@@ -8308,8 +8316,8 @@
       {
         "src": "/usmle/figures/nbmsom/f19-b04-p004-1.jpg",
         "phase": "question",
-        "caption": "Original question exhibit",
-        "page": 4,
+        "caption": "Parasagittal MRI",
+        "page": 3,
         "sourceForm": "19",
         "sourceItem": "NBME19-B04-I02"
       }
@@ -11737,6 +11745,196 @@
         "sourceForm": "30",
         "sourceItem": "NBME30-SOURCE-094"
       }
+    ],
+    "NBME19-B01-I02": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b01-p012-1.jpg",
+        "phase": "question",
+        "caption": "Study data",
+        "page": 12,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B01-I02"
+      }
+    ],
+    "NBME19-B01-I23": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b01-p021-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 21,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B01-I23"
+      }
+    ],
+    "NBME19-B01-I24": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b01-p022-1.jpg",
+        "phase": "question",
+        "caption": "Pulmonary function testing",
+        "page": 22,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B01-I24"
+      }
+    ],
+    "NBME19-B01-I26": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b01-p024-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 24,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B01-I26"
+      }
+    ],
+    "NBME19-B01-I45": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b01-p047-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 47,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B01-I45"
+      }
+    ],
+    "NBME19-B01-I48": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b01-p048-1.jpg",
+        "phase": "question",
+        "caption": "Blood gas values",
+        "page": 48,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B01-I48"
+      }
+    ],
+    "NBME19-B01-I50": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b01-p049-1.jpg",
+        "phase": "question",
+        "caption": "Pressure measurements",
+        "page": 49,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B01-I50"
+      }
+    ],
+    "NBME19-B01-I47": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b01-p051-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 51,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B01-I47"
+      }
+    ],
+    "NBME19-B02-I25": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b02-p019-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 19,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B02-I25"
+      }
+    ],
+    "NBME19-B02-I29": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b02-p023-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 23,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B02-I29"
+      }
+    ],
+    "NBME19-B02-I31": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b02-p025-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 25,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B02-I31"
+      }
+    ],
+    "NBME19-B02-I39": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b02-p033-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 33,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B02-I39"
+      }
+    ],
+    "NBME19-B02-I45": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b02-p039-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 39,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B02-I45"
+      }
+    ],
+    "NBME19-B03-I10": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b03-p010-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 10,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B03-I10"
+      }
+    ],
+    "NBME19-B03-I13": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b03-p013-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 13,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B03-I13"
+      }
+    ],
+    "NBME19-B03-I37": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b03-p037-1.jpg",
+        "phase": "question",
+        "caption": "Study data",
+        "page": 37,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B03-I37"
+      }
+    ],
+    "NBME19-B04-I24": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b04-p026-1.jpg",
+        "phase": "question",
+        "caption": "Arterial blood values",
+        "page": 26,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B04-I24"
+      }
+    ],
+    "NBME19-B04-I30": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b04-p032-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 32,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B04-I30"
+      }
+    ],
+    "NBME19-B04-I42": [
+      {
+        "src": "/usmle/figures/nbmsom/f19-b04-p044-1.jpg",
+        "phase": "question",
+        "caption": "Test characteristics",
+        "page": 44,
+        "sourceForm": "19",
+        "sourceItem": "NBME19-B04-I42"
+      }
     ]
   },
   "displayCorrections": {
@@ -13555,6 +13753,85 @@
     },
     "NBME30-SOURCE-094": {
       "stem": "A 3-month-old boy is brought to the physician because of yellow eyes and skin and weakness since birth. Physical examination shows jaundice, large fontanels, a flat midfacial area, hypotonia, and hepatomegaly. Serum studies yield the results shown. A liver biopsy specimen shows foamy, lipid-filled hepatocytes, necrosis, and absence of a specific organelle. This organelle is most likely which of the following?"
+    },
+    "NBME19-B01-I02": {
+      "stem": "A case-control study examining the relationship of a risk factor and disease generated the data shown.\n\nWhich of the following is the estimated odds ratio of the presence of the risk factor and development of disease?"
+    },
+    "NBME19-B01-I23": {
+      "stem": "A 35-year-old man with HIV infection comes to the physician for a routine examination. He has been receiving highly active antiretroviral therapy for 2 years. Physical examination shows thin extremities, wide abdominal girth, and a buffalo hump on the upper back. Laboratory study results are shown.\n\nResults of a glucose tolerance test are abnormal. A drug from which of the following classes is the most likely cause of these laboratory findings?"
+    },
+    "NBME19-B01-I24": {
+      "stem": "A 44-year-old man has the pulmonary function test results shown.\n\nThis pattern of pulmonary function represents which of the following?"
+    },
+    "NBME19-B01-I26": {
+      "stem": "A 56-year-old man is brought to the hospital because of lethargy for the past month. He is not taking any medications. He does not have postural hypotension or edema. Laboratory study results are shown. These findings are most likely associated with which of the following neoplasms?"
+    },
+    "NBME19-B01-I45": {
+      "stem": "A 40-year-old man comes to the physician because of a 1-month history of increasing malaise, nausea, and abdominal pain and a 1-week history of light-colored stools. Abdominal examination shows tenderness of the right upper quadrant. Laboratory study results are shown.\n\nFurther observation shows that CD8+ T lymphocytes bind to antigens, resulting in liver injury. These antigens are most likely to occur in which of the following locations?"
+    },
+    "NBME19-B01-I48": {
+      "stem": "The blood gas values shown were measured in a resting patient.\n\nThese values are most consistent with which of the following?"
+    },
+    "NBME19-B01-I50": {
+      "stem": "A 48-year-old man comes to the physician for a follow-up examination. Three years ago, he underwent operative removal of his right kidney and adrenal gland for well-encapsulated renal cell carcinoma. His two previous annual examinations since then showed no abnormalities. He does not drink alcohol or smoke cigarettes. His pulse is 75/min, and blood pressure is 130/88 mm Hg. Physical examination shows no abnormalities. Serum studies show mildly increased total bilirubin concentration and alkaline phosphatase, AST, and ALT activities. A CT scan of the abdomen shows widening of hepatic venules. Catheters guided by radiographic fluorography to measure pressures across the liver yield the results shown.\n\nFurther evaluation is most likely to show which of the following?"
+    },
+    "NBME19-B01-I47": {
+      "stem": "A 39-year-old man who is a police officer comes to the physician with his wife because of a 6-month history of headache, muscle aches, and fatigue. He has a 1-month history of intermittent crampy epigastric pain, which he attributes to work stress. He has become increasingly irritable and distractible while instructing people at the firing range and was asked to take a leave of absence 1 week ago. His wife notes that he has also been uncharacteristically irritable and forgetful at home. Vital signs are normal. Neurologic examination shows bilateral distal motor weakness of the extremities and moderate impairment of concentration. Recent and remote memory functions are intact. Laboratory study results are shown. A peripheral blood smear is most likely to show which of the following?"
+    },
+    "NBME19-B02-I25": {
+      "stem": "A 30-year-old woman with Marfan syndrome is brought to the emergency department 30 minutes after the onset of tearing chest pain. An echocardiogram obtained 1 year ago showed the aortic root to be 5.5 cm (N<4.0). She stopped taking her prescribed propranolol 1 year ago because of fatigue. Her pulse is 120/min, and blood pressure is 80/40 mm Hg. Physical examination shows jugular venous distention 6 cm above the sternal angle that does not decrease with inspiration. The point of maximum impulse is not palpable, and the heart sounds cannot be distinguished. Which of the following sets of findings is most likely on cardiac catheterization of this patient?",
+      "choices": {
+        "A": "Cardiac index: 2.0; RA pressure: 2; PCWP: 5; PA diastolic pressure: 6; SVR: 600",
+        "B": "Cardiac index: 2.0; RA pressure: 5; PCWP: 15; PA diastolic pressure: 15; SVR: 1200",
+        "C": "Cardiac index: 2.0; RA pressure: 18; PCWP: 18; PA diastolic pressure: 20; SVR: 2000",
+        "D": "Cardiac index: 4.0; RA pressure: 2; PCWP: 5; PA diastolic pressure: 6; SVR: 600",
+        "E": "Cardiac index: 4.0; RA pressure: 5; PCWP: 15; PA diastolic pressure: 15; SVR: 1200",
+        "F": "Cardiac index: 4.0; RA pressure: 18; PCWP: 18; PA diastolic pressure: 20; SVR: 2000"
+      },
+      "replaceChoices": true
+    },
+    "NBME19-B02-I31": {
+      "stem": "A 35-year-old woman comes to the physician because of fatigue for the past 3 months. She has followed a vegetarian diet for the past 12 years. She eats no meat, dairy products, fish, or chicken. Examination shows a loss of vibratory sensation in her lower distal extremities. Laboratory study results are shown.\n\nWhich of the following nutritional deficiencies is most likely?"
+    },
+    "NBME19-B02-I39": {
+      "stem": "A 20-year-old man is brought to the emergency department 30 minutes after being involved in a motorcycle collision. Physical examination shows severe contusions on the chest and abdomen. He has an unsteady gait and slurred speech. The patient is admitted to the hospital for observation for possible damage to the spleen. By the third night, he becomes restless and begins having generalized tonic-clonic seizures. The diagnosis of substance withdrawal is made. Which of the following best describes the patient's substance withdrawal and the immediate treatment required?",
+      "choices": {
+        "A": "Withdrawal: Buspirone; Medication: lorazepam",
+        "B": "Withdrawal: Cocaine; Medication: haloperidol",
+        "C": "Withdrawal: Ethanol; Medication: diazepam",
+        "D": "Withdrawal: Heroin; Medication: naloxone",
+        "E": "Withdrawal: Δ9-THC; Medication: phenytoin"
+      },
+      "replaceChoices": true
+    },
+    "NBME19-B03-I10": {
+      "stem": "A 24-year-old man is brought to the emergency department 1 hour after a motor vehicle collision. He has lost an estimated 2 L of blood from the trauma associated with a left femoral fracture. His blood pressure is 70/40 mm Hg. Following immediate operative repair, physical examination shows multiple ecchymoses over the medial aspects of the upper arms. There is bleeding from venipuncture sites. Laboratory study results are shown.\n\nWhich of the following coagulation abnormalities is most likely in this patient?"
+    },
+    "NBME19-B03-I13": {
+      "stem": "A 73-year-old man comes to the physician because of a 4-month history of localized mid-back pain. He has hypertension and type 2 diabetes mellitus. He is in mild discomfort but is able to walk without problems. There is pain with percussion over the lower thoracic spine. Neurologic examination shows no focal findings. X-rays of the spine show vertebral cortical thickening of the end-plates, creating “picture frame” vertebrae. Which of the following sets of serum studies is most likely in this patient?",
+      "choices": {
+        "A": "Calcium: ↑; Phosphorus: No change; Alkaline phosphatase: No change; Parathyroid hormone: No change",
+        "B": "Calcium: ↑; Phosphorus: ↓; Alkaline phosphatase: No change; Parathyroid hormone: ↑",
+        "C": "Calcium: ↑; Phosphorus: No change; Alkaline phosphatase: No change; Parathyroid hormone: ↓",
+        "D": "Calcium: No change; Phosphorus: No change; Alkaline phosphatase: ↑; Parathyroid hormone: ↑",
+        "E": "Calcium: No change; Phosphorus: No change; Alkaline phosphatase: ↑; Parathyroid hormone: No change"
+      },
+      "replaceChoices": true
+    },
+    "NBME19-B03-I37": {
+      "stem": "Serum cholesterol concentrations are measured as part of a community study. The mean and standard deviation are shown for women by age group.\n\nAssuming serum cholesterol concentrations follow a normal (gaussian) distribution, which of the following is the probability that a woman between the ages of 50 and 54 years has a serum cholesterol concentration greater than 296 mg/dL?"
+    },
+    "NBME19-B03-I49": {
+      "stem": "A 60-year-old woman is brought to the physician because of increasingly severe joint pain and swelling during the past 8 years. She says that she is now almost incapacitated because of her condition. Physical examination shows irregular, asymmetric enlargements of multiple joints of the fingers and toes, left elbow, and right knee, with focal ulceration of the overlying skin. A photograph of the left hand is shown. Serum study results are shown. Which of the following is the most likely diagnosis?"
+    },
+    "NBME19-B04-I24": {
+      "stem": "A newborn has cyanosis, tachypnea, and retractions of the muscles of the chest wall during inspiration. She weighs 2500 g (5 lb 8 oz). Arterial blood values while she breathes room air are shown. Which of the following best describes her acid-base balance?"
+    },
+    "NBME19-B04-I30": {
+      "stem": "A 66-year-old man comes to the physician because of a 2-month history of the inability to maintain an erection. He also has had fatigue and difficulty sleeping and concentrating during this period. Three months ago, he had a cerebral infarction with right hemiparesis that has gradually resolved. Physical examination shows no abnormalities. Which of the following additional pairs of findings in this patient is most likely on history taking?"
+    },
+    "NBME19-B04-I42": {
+      "stem": "Three inexpensive tests are available to evaluate children with diarrhea for rotavirus. The sensitivity and specificity of each test are summarized in the table. If it is important to treat only those who actually have the disease because of the toxicity of the treatment, which of the following testing strategies is most appropriate?"
     }
   }
 }

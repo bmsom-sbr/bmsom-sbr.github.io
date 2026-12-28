@@ -21540,7 +21540,7 @@
           "topic": "Adrenocorticosteroids",
           "lectureLabel": "Adrenocorticosteroids",
           "questionType": "MCQ",
-          "stem": "**<u>Prednisone</u>** must be converted to its **<u>active</u>** form in the:",
+          "stem": "Prednisone is converted to its active glucocorticoid metabolite primarily at which site and to which compound?",
           "choices": {
             "A": "Gut, to hydrocortisone",
             "B": "Lung, to dexamethasone",
@@ -21549,12 +21549,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Liver, to prednisolone",
-          "rationale": "11β-HSD1 in the liver converts prednisone to prednisolone, so prednisolone is preferred in severe liver disease.",
+          "rationale": "Hepatic 11β-HSD1 converts prednisone to prednisolone. Advanced liver disease may reduce conversion, but clearance and protein binding also change, so relative exposure is variable; do not assume one agent is preferred for every hepatic condition. (Primary PK studies PMID 7364321, 4639403, 3512355, 744499.)",
           "choiceRationales": {
-            "A": "**<u>Hydrocortisone</u>** is not formed.",
-            "B": "**<u>Dexamethasone</u>** is not formed.",
-            "C": "The kidney inactivates cortisol to **<u>cortisone</u>**.",
-            "D": "The liver **<u>activates</u>** it."
+            "A": "Hydrocortisone is not the activation product.",
+            "B": "Dexamethasone is a distinct synthetic glucocorticoid.",
+            "C": "Renal 11β-HSD2 inactivates cortisol to cortisone; this is not prednisone activation.",
+            "D": "Prednisone is converted mainly in the liver to prednisolone."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -21901,7 +21901,7 @@
           "topic": "Adrenocorticosteroids",
           "lectureLabel": "Adrenocorticosteroids",
           "questionType": "MCQ",
-          "stem": "Long-term **<u>glucocorticoids</u>** cause **<u>osteoporosis</u>** mainly by:",
+          "stem": "Which listed direct skeletal effect contributes to osteoporosis during prolonged systemic glucocorticoid therapy?",
           "choices": {
             "A": "Raised gut calcium absorption",
             "B": "Raised vitamin D activation",
@@ -21910,12 +21910,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Less osteoblast bone formation",
-          "rationale": "Steroids inhibit osteoblasts, reduce intestinal calcium absorption and increase renal loss. Bisphosphonates are used for prevention.",
+          "rationale": "Glucocorticoids reduce osteoblast formation and function, also producing early increased bone resorption and other calcium and muscle effects. Prevention and treatment depend on individualized fracture risk; bisphosphonates or anabolic therapy may be appropriate in selected patients. (ACR glucocorticoid-induced osteoporosis guideline; PMID 18003959, 19877063.)",
           "choiceRationales": {
-            "A": "**<u>Raised gut calcium absorption</u>**: Steroids reduce, not raise, gut calcium absorption.",
-            "B": "**<u>Raised vitamin D activation</u>**: Steroids oppose vitamin D action on the gut.",
-            "C": "**<u>More osteoblast activity in bone</u>**: Steroids inhibit osteoblasts.",
-            "D": "**<u>Less osteoblast bone formation</u>**: Steroids inhibit osteoblasts, cut gut calcium absorption and raise renal calcium loss."
+            "A": "Glucocorticoids tend to reduce intestinal calcium absorption.",
+            "B": "Increased vitamin D activation is not the defining mechanism.",
+            "C": "Osteoblast-mediated bone formation declines.",
+            "D": "Persistent suppression of osteoblast activity reduces bone formation."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -45684,7 +45684,7 @@
           "topic": "GI Drugs & Pharmaconutrition",
           "lectureLabel": "GI Drugs & Pharmaconutrition",
           "questionType": "MCQ",
-          "stem": "**<u>Omeprazole</u>** is best taken:",
+          "stem": "For an adult prescribed conventional once-daily delayed-release omeprazole for GERD, when should it be taken to optimize acid suppression?",
           "choices": {
             "A": "Only when epigastric pain occurs",
             "B": "30–60 minutes before breakfast",
@@ -45693,12 +45693,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "30–60 minutes before breakfast",
-          "rationale": "PPIs are acid-activated prodrugs that bind pumps activated by a meal.",
+          "rationale": "For conventional once-daily delayed-release PPIs, premeal administration aligns drug absorption with meal-activated proton pumps. Twice-daily regimens use appropriate premeal timing. Selected patients with nonerosive disease may use on-demand therapy; the optimal schedule depends on formulation and clinical indication. (ACG GERD guideline, PMC8754510.)",
           "choiceRationales": {
-            "A": "**<u>Only when epigastric pain occurs</u>**: PPIs work best as regular daily doses, not on demand.",
-            "B": "**<u>30–60 minutes before breakfast</u>**: PPIs bind pumps activated by a meal, so they are taken before breakfast.",
-            "C": "**<u>At bedtime with a light snack</u>**: Few pumps are active at bedtime, so the drug works less well.",
-            "D": "**<u>Right after each main meal</u>**: After a meal the drug level peaks too late for the active pumps."
+            "A": "On-demand treatment is an option for selected nonerosive GERD, but does not describe optimal timing of this prescribed daily regimen.",
+            "B": "Prebreakfast administration allows drug availability when the meal activates proton pumps.",
+            "C": "Conventional bedtime dosing is generally less effective than premeal dosing.",
+            "D": "After-meal dosing is not preferred for standard delayed-release PPI timing."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -46805,9 +46805,9 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "An osmotic agent",
-          "rationale": "PEG solutions retain water in the bowel without significant fluid or electrolyte shifts, cleansing the colon before colonoscopy.",
+          "rationale": "PEG retains water in the intestinal lumen. Electrolyte-balanced lavage products aim to limit net fluid and electrolyte changes, but clinically important dehydration, electrolyte disturbances, renal injury or arrhythmias may still occur. Assess patient risks and use the prescribed formulation. (FDA PEG/electrolyte label.)",
           "choiceRationales": {
-            "A": "**<u>An osmotic agent</u>**: PEG is a non-absorbed osmotic agent that holds water in the bowel.",
+            "A": "PEG is an osmotic agent that retains intestinal water, not a guarantee against fluid or electrolyte shifts.",
             "B": "**<u>A stool softener</u>**: Docusate is a stool softener.",
             "C": "**<u>A bulk-forming fiber</u>**: Psyllium is a bulk-forming fiber.",
             "D": "**<u>A stimulant laxative</u>**: Bisacodyl and senna are stimulant laxatives."
@@ -48615,21 +48615,21 @@
           "topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
           "lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
           "questionType": "MCQ",
-          "stem": "**<u>Cinacalcet</u>** treats secondary hyperparathyroidism by:",
+          "stem": "In an adult receiving dialysis for chronic kidney disease, cinacalcet lowers secondary hyperparathyroidism through which mechanism?",
           "choices": {
             "A": "Binding phosphate",
             "B": "Blocking parathyroid vitamin D receptors",
             "C": "Inhibiting osteoclasts",
-            "D": "Activating the calcium-sensing receptor"
+            "D": "Increasing CaSR sensitivity to calcium"
           },
           "correctAnswer": "D",
-          "correctAnswerText": "Activating the calcium-sensing receptor",
-          "rationale": "Cinacalcet is a calcimimetic that makes parathyroid cells more sensitive to calcium, lowering PTH.",
+          "correctAnswerText": "Increasing CaSR sensitivity to calcium",
+          "rationale": "Cinacalcet is a positive allosteric calcimimetic at the parathyroid calcium-sensing receptor. Increased receptor sensitivity to extracellular calcium suppresses PTH and may lower serum calcium. The US secondary hyperparathyroidism indication covers CKD patients on dialysis, not nondialysis CKD due to hypocalcemia risk. (FDA cinacalcet label.)",
           "choiceRationales": {
-            "A": "**<u>Binding phosphate</u>**: Phosphate is bound by sevelamer.",
-            "B": "**<u>Blocking parathyroid vitamin D receptors</u>**: Vitamin D analogs activate, not block, vitamin D receptors.",
-            "C": "**<u>Inhibiting osteoclasts</u>**: Osteoclasts are inhibited by bisphosphonates.",
-            "D": "**<u>Activating the calcium-sensing receptor</u>**: Cinacalcet is a calcimimetic that activates the calcium-sensing receptor, lowering PTH."
+            "A": "Phosphate binders reduce intestinal phosphate absorption.",
+            "B": "Calcitriol activates vitamin D receptors; this is a different mechanism.",
+            "C": "Bisphosphonates inhibit osteoclast-mediated bone resorption.",
+            "D": "Cinacalcet increases CaSR sensitivity to extracellular calcium, suppressing PTH."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -48674,7 +48674,7 @@
           "topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
           "lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
           "questionType": "MCQ",
-          "stem": "For a patient with very high **<u>fracture</u>** risk and multiple **<u>vertebral fractures</u>**, which is often started first?",
+          "stem": "In a postmenopausal adult with severe osteoporosis, multiple vertebral fractures and no contraindications, which listed initial bone-active treatment is an appropriate anabolic option?",
           "choices": {
             "A": "Calcitonin nasal spray",
             "B": "Vitamin D and calcium only",
@@ -48683,12 +48683,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Teriparatide injections",
-          "rationale": "Anabolic therapy followed by an antiresorptive gives the largest gains.",
+          "rationale": "Teriparatide is an anabolic PTH analogue and an option for very high fracture risk. The VERO trial found fewer new vertebral fractures with teriparatide than risedronate in severe osteoporosis. Subsequent antiresorptive treatment can help maintain gains; treatment choice remains individualized. (PMID 29129436; Endocrine Society osteoporosis guidance.)",
           "choiceRationales": {
-            "A": "**<u>Calcitonin nasal spray</u>**, **<u>Vitamin D and calcium only</u>**, **<u>Raloxifene on its own</u>**: This is too weak for very high fracture risk.",
-            "B": "**<u>Calcitonin nasal spray</u>**, **<u>Vitamin D and calcium only</u>**, **<u>Raloxifene on its own</u>**: This is too weak for very high fracture risk.",
-            "C": "**<u>Teriparatide injections</u>**: Anabolic therapy like teriparatide is started first in very high-risk patients.",
-            "D": "**<u>Calcitonin nasal spray</u>**, **<u>Vitamin D and calcium only</u>**, **<u>Raloxifene on its own</u>**: This is too weak for very high fracture risk."
+            "A": "Calcitonin has a more limited role and is not an anabolic option.",
+            "B": "Nutritional supplementation is supportive but is not the sole active therapy for very high fracture risk.",
+            "C": "Teriparatide stimulates bone formation with intermittent administration.",
+            "D": "Raloxifene is an antiresorptive SERM with vertebral fracture benefit, not an anabolic agent."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -49704,7 +49704,7 @@
           "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
           "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
           "questionType": "MCQ",
-          "stem": "Which drug **<u>lowers glucose</u>** without needing functioning beta cells?",
+          "stem": "Which listed drug lowers glucose through a renal mechanism that does not directly require pancreatic beta-cell insulin secretion?",
           "choices": {
             "A": "Glibenclamide",
             "B": "Repaglinide",
@@ -49713,12 +49713,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Dapagliflozin",
-          "rationale": "SGLT2 inhibitors act in the kidney; metformin and acarbose also work without beta cells.",
+          "rationale": "Dapagliflozin inhibits proximal tubular SGLT2, increasing urinary glucose loss without directly stimulating beta-cell insulin secretion. This does not make it an insulin replacement: the US label does not indicate it for type 1 glycemic control because of ketoacidosis risk. (FDA dapagliflozin label.)",
           "choiceRationales": {
-            "A": "**<u>Glibenclamide</u>**, **<u>Repaglinide</u>**: Insulin secretagogues need working beta cells.",
-            "B": "**<u>Glibenclamide</u>**, **<u>Repaglinide</u>**: Insulin secretagogues need working beta cells.",
-            "C": "**<u>Dapagliflozin</u>**: Dapagliflozin acts in the kidney, independent of beta cells.",
-            "D": "**<u>Sitagliptin</u>**: DPP-4 inhibitors raise insulin release, so they need beta cells."
+            "A": "Glibenclamide stimulates insulin release from beta cells.",
+            "B": "Repaglinide is a short-acting insulin secretagogue.",
+            "C": "SGLT2 inhibition reduces renal glucose reabsorption rather than directly stimulating insulin secretion.",
+            "D": "DPP-4 inhibition prolongs incretin activity, affecting glucose-dependent insulin and glucagon secretion."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -50444,7 +50444,7 @@
           "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
           "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
           "questionType": "MCQ",
-          "stem": "When **<u>pramlintide</u>** is started, the mealtime **<u>insulin</u>** dose is:",
+          "stem": "Under US prescribing information, when a clinician starts adjunctive pramlintide in an adult using mealtime insulin, how is the initial mealtime insulin dose adjusted?",
           "choices": {
             "A": "Reduced by about half",
             "B": "Kept exactly the same",
@@ -50453,12 +50453,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Reduced by about half",
-          "rationale": "Pramlintide slows gastric emptying and suppresses glucagon.",
+          "rationale": "Pramlintide is an amylin analogue that slows gastric emptying and suppresses meal-related glucagon. The US label calls for initially reducing mealtime insulin by 50% to mitigate severe hypoglycemia, with frequent glucose monitoring and individualized subsequent titration. It does not replace insulin. (FDA pramlintide label.)",
           "choiceRationales": {
-            "A": "**<u>Reduced by about half</u>**: Mealtime insulin is cut by about half to avoid severe hypoglycemia.",
-            "B": "**<u>Kept exactly the same</u>**: Keeping the same dose risks hypoglycemia.",
-            "C": "**<u>Stopped and replaced fully</u>**: Pramlintide is an add-on and does not replace insulin.",
-            "D": "**<u>Increased to cover meals</u>**: Pramlintide lowers, not raises, mealtime insulin needs."
+            "A": "The label recommends an initial reduction, then individualized titration with monitoring.",
+            "B": "An unchanged initial dose raises hypoglycemia risk.",
+            "C": "Pramlintide is adjunctive, not an insulin replacement.",
+            "D": "Routine initial insulin increase is not the labeled approach."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

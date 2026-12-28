@@ -11829,12 +11829,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Respiratory alkalosis",
-          "rationale": "Salicylates directly stimulate the respiratory center, causing early respiratory alkalosis; this is followed by an anion gap metabolic acidosis.",
+          "rationale": "Salicylates directly stimulate ventilation, so early adult poisoning commonly produces a primary respiratory alkalosis. Uncoupling of oxidative phosphorylation contributes to organic acid accumulation and an anion-gap metabolic acidosis, which can coexist with respiratory alkalosis rather than appearing at a fixed later time. Near-normal pH can conceal a serious mixed disorder. (American College of Medical Toxicology guidance, PMCID PMC4371029.)",
           "choiceRationales": {
             "A": "**<u>No acid-base disturbance</u>**: Salicylates disturb acid-base balance early.",
             "B": "**<u>Metabolic alkalosis</u>**: Metabolic alkalosis is not a salicylate pattern.",
-            "C": "**<u>Respiratory acidosis</u>**: Respiratory acidosis appears late or with sedative co-ingestion.",
-            "D": "**<u>Respiratory alkalosis</u>**: Salicylates stimulate the respiratory center first, causing respiratory alkalosis."
+            "C": "Hypoventilation and respiratory acidosis may occur in severe toxicity or with sedative co-ingestion, but are not the characteristic early disorder; loss of compensatory hyperventilation is dangerous.",
+            "D": "Direct stimulation of ventilation lowers PaCO₂, generating primary respiratory alkalosis; metabolic acidosis can develop concurrently."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -20269,11 +20269,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Long-acting bronchodilators",
-          "rationale": "LAMA and LABA reduce symptoms and exacerbations; inhaled steroids are added for frequent exacerbations or high eosinophils.",
+          "rationale": "Long-acting inhaled bronchodilators are the foundation of symptomatic COPD maintenance: LAMA and LABA reduce airflow limitation, symptoms and exacerbations. Dual bronchodilation is often favored in symptomatic patients. Adding ICS depends on exacerbation history and blood eosinophils, not eosinophilia alone; coexisting asthma requires ICS-containing therapy. Long-term azithromycin is an option for selected persistently exacerbating patients despite appropriate inhalers, not the universal first-line treatment. (GOLD 2027 report, Fig. 3.9 and anti-inflammatory maintenance therapy.)",
           "choiceRationales": {
-            "A": "**<u>Inhaled steroid alone</u>**: Inhaled steroids are added only for frequent exacerbations or high eosinophils.",
-            "B": "**<u>Daily prophylactic antibiotics</u>**: Antibiotics treat infective exacerbations, not routine maintenance.",
-            "C": "**<u>Long-acting bronchodilators</u>**: LAMA and LABA reduce symptoms and exacerbations.",
+            "A": "ICS alone is not standard COPD maintenance. ICS is generally added to bronchodilators when exacerbation risk and eosinophils support benefit, or when asthma coexists.",
+            "B": "Selected patients with persistent exacerbations despite optimal inhaled treatment may benefit from long-term azithromycin, with resistance, QT and hearing risks considered. It is not first-line maintenance for all symptomatic COPD.",
+            "C": "LABA and LAMA provide sustained bronchodilation; the choice of single versus dual therapy and additional agents depends on symptoms and exacerbations.",
             "D": "**<u>Oral theophylline alone</u>**: Theophylline is a weak, toxic add-on, not the mainstay."
           },
           "questionBankCategory": "GENERATED",
@@ -23048,10 +23048,10 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Janus kinases",
-          "rationale": "Tofacitinib and baricitinib are oral JAK inhibitors that block cytokine signaling; they raise infection, herpes zoster and thrombosis risk.",
+          "rationale": "Tofacitinib is an oral Janus kinase inhibitor that interrupts cytokine signaling through the JAK–STAT pathway. Its US label carries boxed warnings for serious infections, malignancy, major adverse cardiovascular events, thrombosis and increased mortality. The comparative safety signal was demonstrated in a rheumatoid arthritis population aged at least 50 years with additional cardiovascular risk, versus TNF inhibitors. (DailyMed XELJANZ, boxed warning and sections 5, 12.1.)",
           "choiceRationales": {
             "A": "**<u>CD20 B cells</u>**: CD20 is targeted by rituximab.",
-            "B": "**<u>Janus kinases</u>**: Tofacitinib is an oral JAK inhibitor that blocks cytokine signaling.",
+            "B": "Inhibiting JAK-dependent intracellular signaling reduces inflammatory cytokine activity; the drug is not a biologic antibody against a specific surface receptor.",
             "C": "**<u>TNF-alpha</u>**: TNF-alpha is blocked by infliximab, adalimumab and etanercept.",
             "D": "**<u>The IL-6 receptor</u>**: The IL-6 receptor is blocked by tocilizumab."
           },
@@ -23222,11 +23222,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Eye examinations",
-          "rationale": "Hydroxychloroquine can cause irreversible retinopathy, so baseline and periodic eye screening is needed.",
+          "rationale": "Long-term hydroxychloroquine can cause irreversible retinal toxicity. Risk increases with cumulative exposure, doses above the recommended 5 mg/kg/day actual body weight, renal impairment and tamoxifen use. The 2025 American Academy of Ophthalmology update recommends baseline assessment and periodic retinal screening using optical coherence tomography and fundus autofluorescence; screening frequency depends on duration and risk. (PMID 41232611.)",
           "choiceRationales": {
             "A": "**<u>Hearing loss</u>** is not typical.",
             "B": "**<u>Marrow</u>** toxicity is rare.",
-            "C": "It can cause **<u>retinal toxicity</u>**.",
+            "C": "Retinal screening detects parafoveal or pericentral photoreceptor damage before visual symptoms emerge; OCT and wide-pattern fundus autofluorescence are preferred screening tools.",
             "D": "Kidney biopsy is not needed."
           },
           "questionBankCategory": "GENERATED",
@@ -23368,9 +23368,9 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Inhibits 6-MP breakdown",
-          "rationale": "Azathioprine becomes 6-mercaptopurine, which is inactivated by xanthine oxidase; allopurinol raises 6-MP levels and marrow toxicity.",
+          "rationale": "Azathioprine is a prodrug of 6-mercaptopurine. Xanthine oxidase is one route of thiopurine inactivation; allopurinol blocks that route, raising the risk of severe myelosuppression. The US azathioprine label recommends reducing the dose substantially, generally to approximately one-third or one-quarter of its usual dose if combined, with clinician-directed blood-count monitoring. Febuxostat coadministration is not recommended. (DailyMed azathioprine, Drug Interactions.)",
           "choiceRationales": {
-            "A": "**<u>Inhibits 6-MP breakdown</u>**: Allopurinol blocks xanthine oxidase, which inactivates 6-MP, so marrow toxicity rises.",
+            "A": "Allopurinol inhibits xanthine oxidase-dependent inactivation of 6-mercaptopurine, increasing thiopurine exposure and marrow toxicity; this is a clinically important interaction.",
             "B": "**<u>Induces azathioprine metabolism</u>**: Allopurinol does not induce azathioprine metabolism.",
             "C": "**<u>Increases renal excretion</u>**: Increased excretion would lower, not raise, toxicity.",
             "D": "**<u>Blocks azathioprine absorption</u>**: Allopurinol does not affect azathioprine absorption."
@@ -49000,12 +49000,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "B28/B29 swap means fewer hexamers",
-          "rationale": "Monomers are absorbed quickly, so it is injected just before meals.",
+          "rationale": "Lispro reverses the positions of proline and lysine at B28/B29 relative to regular human insulin, reducing self-association after subcutaneous injection and allowing more rapid absorption. Formulated insulin can still contain hexamers; the important change is more rapid dissociation under physiological conditions. The US HUMALOG label permits subcutaneous dosing within 15 minutes before a meal or immediately afterward. Both U-100 and U-200 lispro formulations exist. (PMID 9699089; DailyMed HUMALOG, sections 2 and 12.)",
           "choiceRationales": {
-            "A": "Swapping proline and lysine at B28 and B29 reduces hexamer **<u>formation</u>**, so it is absorbed faster.",
-            "B": "**<u>Lispro</u>** is usually given subcutaneously.",
+            "A": "The B28/B29 amino-acid exchange weakens self-association, allowing more rapidly available insulin monomers after injection.",
+            "B": "Lispro is commonly administered subcutaneously; U-100 may also be used intravenously under medical supervision.",
             "C": "**<u>Albumin</u>** binding is how detemir lasts longer, not how lispro acts faster.",
-            "D": "Concentration is not the reason; **<u>lispro</u>** is usually the same U-100 strength."
+            "D": "Concentration is not the explanation for the rapid action; lispro is available in both U-100 and U-200 formulations."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

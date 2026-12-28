@@ -7157,12 +7157,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Granulomas with few bacilli",
-          "rationale": "It reflects a strong Th1 response. The lepromin test is positive.",
+          "rationale": "Tuberculoid leprosy reflects effective cell-mediated immunity to Mycobacterium leprae. The skin lesions contain organized epithelioid granulomas with very few or no demonstrable bacilli. In lepromatous disease, poor organism-specific cellular immunity allows abundant bacilli to accumulate in foamy macrophages. The lepromin response is generally positive toward the tuberculoid pole and negative toward the lepromatous pole; it is a historical immune-response distinction rather than proof of infection. (PMIDs 166795, 8812674, 3895802.)",
           "choiceRationales": {
-            "A": "Lepromatous.",
-            "B": "Lepromatous.",
-            "C": "Lepromatous.",
-            "D": ""
+            "A": "Diffuse nodular infiltration can produce leonine facies toward the lepromatous pole.",
+            "B": "Lepra cells are foamy macrophages containing abundant bacilli in lepromatous disease.",
+            "C": "A negative lepromin response is typical toward the lepromatous pole; tuberculoid patients usually show a positive response.",
+            "D": "Organized granulomas with sparse bacilli reflect strong organism-specific cell-mediated immunity."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -8359,12 +8359,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Aschoff body",
-          "rationale": "It contains Anitschkow cells and is found in all heart layers.",
+          "rationale": "Aschoff bodies are characteristic granulomatous inflammatory lesions of rheumatic carditis, typically in perivascular myocardial interstitium or near valves. Their proliferative stage contains altered connective tissue with lymphocytes and activated macrophages, including Anitschkow cells with caterpillar-like nuclei. Rheumatic carditis can involve all cardiac layers, but the characteristic Aschoff body should not be assumed to be found uniformly throughout each layer. Small sterile verrucae may also form along valve closure lines. (PMCID PMC10606607, PMC11551934.)",
           "choiceRationales": {
-            "A": "TB.",
-            "B": "Syphilis.",
-            "C": "",
-            "D": "Seen in endocarditis."
+            "A": "Caseating granulomas are associated classically with tuberculosis rather than rheumatic carditis.",
+            "B": "A gumma is a granulomatous lesion of tertiary syphilis.",
+            "C": "An Aschoff body is a focal inflammatory lesion with characteristic activated histiocytes, including Anitschkow cells.",
+            "D": "Vegetations can occur in both infective endocarditis and acute rheumatic valvulitis; they are not specific to rheumatic fever."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9477,12 +9477,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Bloodstream spread",
-          "rationale": "Many tiny yellow-white nodules form in many organs.",
+          "rationale": "Miliary tuberculosis develops when tubercle bacilli disseminate hematogenously. Numerous small lesions produce a millet-seed appearance in the lungs and may involve other organs. This is not synonymous with a localized Ghon focus or airway spread from a cavity. (CDC Clinical Overview of Tuberculosis Disease.)",
           "choiceRationales": {
-            "A": "Local.",
-            "B": "Not spread.",
-            "C": "Not the route.",
-            "D": ""
+            "A": "Cavitation is local tissue destruction and does not by itself establish hematogenous dissemination.",
+            "B": "A Ghon focus is the localized primary pulmonary lesion; miliary disease requires dissemination beyond that focus.",
+            "C": "Airway spread may seed other lung regions, but does not explain the classic hematogenous miliary pattern.",
+            "D": "Tubercle bacilli enter the blood and seed multiple sites, producing the characteristic fine nodular pattern."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

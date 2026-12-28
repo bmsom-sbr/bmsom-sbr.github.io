@@ -32147,9 +32147,9 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Inhibiting PDE3",
-          "rationale": "It is an inodilator used short-term; long-term use increased mortality.",
+          "rationale": "Milrinone inhibits phosphodiesterase 3, increasing cAMP in myocardium and vascular smooth muscle. This improves contractility and reduces vascular resistance, but can cause arrhythmias and hypotension. Long-term oral milrinone increased deaths and admissions in severe chronic heart failure in PROMISE; the US injection label is for short-term monitored IV treatment of acute decompensated heart failure. (PMID 1944425; DailyMed milrinone injection.)",
           "choiceRationales": {
-            "A": "**<u>Inhibiting PDE3</u>**: Raised cAMP increases contractility in the heart and relaxes vascular smooth muscle.",
+            "A": "PDE3 inhibition reduces cAMP degradation, enhancing cardiac contraction and causing vascular smooth muscle relaxation.",
             "B": "**<u>Releasing nitric oxide</u>**: Nitric oxide release is nitrates and nitroprusside.",
             "C": "**<u>Inhibiting Na/K ATPase</u>**: Na/K ATPase inhibition is digoxin.",
             "D": "**<u>Stimulating beta-1 receptors</u>**: Beta-1 stimulation is dobutamine."
@@ -40860,11 +40860,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Cap-dependent endonuclease",
-          "rationale": "Baloxavir marboxil blocks the viral cap-dependent endonuclease, stopping viral mRNA synthesis; a single dose is given.",
+          "rationale": "Oral baloxavir marboxil is a prodrug of baloxavir. The active metabolite inhibits the cap-dependent endonuclease of the influenza polymerase acidic (PA) protein, preventing the cap-snatching process needed for viral mRNA transcription. Single-dose treatment applies to approved uncomplicated influenza indications; this is not a universal regimen for severe hospitalized disease. (DailyMed XOFLUZA, sections 1, 2 and 12.)",
           "choiceRationales": {
-            "A": "**<u>The M2 ion channel</u>**: The M2 ion channel is blocked by amantadine.",
+            "A": "Amantadine targets the influenza A M2 channel; that mechanism differs from baloxavir.",
             "B": "**<u>Viral reverse transcriptase</u>**: Reverse transcriptase is not an influenza enzyme.",
-            "C": "**<u>Cap-dependent endonuclease</u>**: Baloxavir blocks the cap-dependent endonuclease, stopping viral mRNA synthesis.",
+            "C": "Active baloxavir inhibits the PA endonuclease, preventing viral transcription.",
             "D": "**<u>Neuraminidase</u>**: Neuraminidase is inhibited by oseltamivir and zanamivir."
           },
           "questionBankCategory": "GENERATED",
@@ -41099,12 +41099,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Inhibit CYP3A4 and raise their levels",
-          "rationale": "Boosting allows less frequent dosing but causes many drug interactions.",
+          "rationale": "Low-dose ritonavir is used as a pharmacokinetic enhancer: it strongly inhibits CYP3A4, reducing metabolism and increasing exposure to susceptible partner protease inhibitors. It can facilitate effective dosing, but the dosing interval depends on the partner and regimen. Ritonavir also affects other enzymes and transporters, so drug interactions must be assessed individually. (NIH Adult and Adolescent ARV Guidelines, Drug–Drug Interactions and Appendix A; PMID 20002087.)",
           "choiceRationales": {
             "A": "**<u>Ritonavir</u>** adds its own side effects and many drug interactions rather than reducing them.",
             "B": "By blocking CYP3A4, ritonavir slows the **<u>clearance</u>** of the partner drug.",
-            "C": "Low-dose **<u>ritonavir</u>** blocks CYP3A4, so the partner protease inhibitor reaches higher, longer levels.",
-            "D": "At booster doses **<u>ritonavir</u>** adds little antiviral effect; full doses are poorly tolerated."
+            "C": "CYP3A4 inhibition increases exposure to a susceptible coadministered protease inhibitor.",
+            "D": "Ritonavir has intrinsic HIV protease-inhibitor activity, but low-dose boosting is used primarily to raise partner-drug exposure."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -41128,11 +41128,11 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Lipodystrophy",
-          "rationale": "Protease inhibitors cause fat redistribution, insulin resistance and dyslipidemia; they also have many CYP3A4 interactions.",
+          "rationale": "Fat redistribution is a classic association of older antiretroviral regimens. Increased trunk fat has been observed with PI-containing regimens, but a causal relationship is not established for every PI; lipoatrophy is especially associated with prior thymidine-analogue NRTIs (stavudine or zidovudine). Boosted PIs commonly alter lipid levels, while glucose effects and individual risk vary. Among the listed choices, lipodystrophy is the classic association. (NIH Adult and Adolescent ARV Guidelines, Table 20 and Appendix A.)",
           "choiceRationales": {
             "A": "**<u>Hypokalemia</u>**: Hypokalemia is not a typical protease inhibitor effect.",
-            "B": "**<u>Lipodystrophy</u>**: Protease inhibitors cause lipodystrophy with insulin resistance and dyslipidemia.",
-            "C": "**<u>Hypoglycemia</u>**: Protease inhibitors raise, not lower, blood glucose.",
+            "B": "Fat redistribution is historically associated with PI-containing regimens, but it is not inevitable or unique to this drug class.",
+            "C": "Some PI regimens have metabolic adverse effects such as hyperglycemia; hypoglycemia is not the characteristic class association.",
             "D": "**<u>Hypothyroidism</u>**: Hypothyroidism is not a protease inhibitor effect."
           },
           "questionBankCategory": "GENERATED",
@@ -45984,11 +45984,11 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Blocks the pump reversibly",
-          "rationale": "It acts quickly regardless of meal timing.",
+          "rationale": "Vonoprazan inhibits gastric H⁺/K⁺-ATPase by competing with potassium and binding reversibly without covalent modification or prior acid activation. Conventional PPIs are acid-activated prodrugs that covalently inhibit active pumps. Vonoprazan can be taken with or without food; rapid acid suppression does not imply that every patient responds more quickly than with a PPI. (DailyMed VOQUEZNA, sections 2 and 12.1–12.3.)",
           "choiceRationales": {
             "A": "**<u>Blocks histamine H2 receptors</u>**: H2 receptors are blocked by H2 blockers.",
-            "B": "**<u>Blocks the pump reversibly</u>**: Vonoprazan blocks the pump reversibly and needs no acid activation.",
-            "C": "**<u>Lowers gastrin release from G cells</u>**: Vonoprazan does not act by lowering gastrin.",
+            "B": "Potassium-competitive, noncovalent binding reversibly inhibits the gastric proton pump; no acid activation is required.",
+            "C": "Vonoprazan suppresses acid at the pump, and fasting gastrin can rise in response to reduced acid.",
             "D": "**<u>Is a prodrug activated by acid</u>**: Acid-activated prodrugs are PPIs, not vonoprazan."
           },
           "questionBankCategory": "GENERATED",
@@ -56645,10 +56645,10 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Hydrates skin and boosts penetration",
-          "rationale": "Occlusion can raise absorption about tenfold, along with side effects.",
+          "rationale": "Occlusion reduces water loss from skin and hydrates the stratum corneum, increasing penetration of many topical corticosteroids. The magnitude depends on the formulation, skin-barrier integrity, treated area and duration; a tenfold increase is not a universal rule. Increased local exposure and systemic absorption can increase the risk of skin atrophy and hypothalamic-pituitary-adrenal suppression. Occlusion should be used only when indicated. (DailyMed hydrocortisone topical labeling; PMID 3385214.)",
           "choiceRationales": {
-            "A": "Occlusion hydrates the stratum corneum, which lets more **<u>steroid</u>** pass through and raises its potency.",
-            "B": "Occlusion does the **<u>opposite</u>**: it raises absorption, which is also why it increases the risk of side effects.",
+            "A": "An occlusive dressing increases stratum corneum hydration and can enhance delivery of the steroid; it changes exposure rather than intrinsic receptor potency.",
+            "B": "Occlusion can increase, rather than reduce, penetration and systemic absorption.",
             "C": "Plastic wrap does not break down the **<u>steroid</u>**; it keeps it in place and increases how much is absorbed.",
             "D": "Occlusion actually warms and hydrates the skin; cooling is not how it boosts the **<u>steroid</u>** effect."
           },
@@ -56854,11 +56854,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Releasing oxygen radicals that kill C. acnes",
-          "rationale": "Bacteria do not develop resistance to it.",
+          "rationale": "Benzoyl peroxide is an oxidizing antimicrobial that reduces viable Cutibacterium acnes, including many antibiotic-resistant isolates. Combining it with prescribed acne antibiotics helps limit selection of antibiotic resistance. Avoid claiming that reduced susceptibility is impossible: a 2025 isolate study found lower benzoyl peroxide susceptibility among certain C. acnes clade C strains, without proving clinical treatment failure. (AAD 2024 acne guideline; PMIDs 35300432, 40381801.)",
           "choiceRationales": {
             "A": "**<u>Retinoic acid</u>** receptor binding is how tretinoin and adapalene work; benzoyl peroxide is not a retinoid.",
             "B": "Shrinking sebaceous glands and cutting sebum is the action of oral **<u>isotretinoin</u>**, not benzoyl peroxide.",
-            "C": "Benzoyl peroxide releases free **<u>oxygen</u>** radicals that kill C. acnes and has a mild comedolytic effect.",
+            "C": "Oxidative injury kills C. acnes through a mechanism distinct from conventional antibiotic targets; it can retain activity against antibiotic-resistant isolates.",
             "D": "Androgen receptor blockade is how **<u>spironolactone</u>** helps acne; benzoyl peroxide has no hormonal action."
           },
           "questionBankCategory": "GENERATED",

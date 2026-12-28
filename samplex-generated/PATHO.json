@@ -8150,12 +8150,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Pulmonary edema",
-          "rationale": "Heart failure cells appear in the lungs.",
+          "rationale": "Elevated left-sided filling pressure is transmitted to the pulmonary veins and capillaries, increasing hydrostatic filtration into lung interstitium and alveoli. Chronic venous congestion may produce hemosiderin-laden alveolar macrophages (heart failure cells), which are not specific to heart failure. Systemic venous congestion is more typical of right-sided failure but may coexist in biventricular disease. (AHA Types of Heart Failure; PMIDs 31946374, 15860168.)",
           "choiceRationales": {
-            "A": "**<u>Raised jugular venous pressure</u>**, **<u>Ascites</u>** and **<u>Congestive hepatomegaly</u>**: Raised jugular pressure, ascites and hepatomegaly are signs of right-sided failure.",
-            "B": "**<u>Raised jugular venous pressure</u>**, **<u>Ascites</u>** and **<u>Congestive hepatomegaly</u>**: Raised jugular pressure, ascites and hepatomegaly are signs of right-sided failure.",
-            "C": "**<u>Pulmonary edema</u>**: Backup into the lungs causes congestion, edema and heart failure cells.",
-            "D": "**<u>Raised jugular venous pressure</u>**, **<u>Ascites</u>** and **<u>Congestive hepatomegaly</u>**: Raised jugular pressure, ascites and hepatomegaly are signs of right-sided failure."
+            "A": "Elevated right atrial and systemic venous pressures cause jugular venous distention; this can coexist with left-sided failure.",
+            "B": "Ascites reflects systemic venous congestion, often with right-sided or biventricular failure.",
+            "C": "Raised pulmonary capillary hydrostatic pressure drives fluid into the lung, producing pulmonary edema.",
+            "D": "Elevated hepatic venous pressure can congest and enlarge the liver; this points to systemic venous congestion."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -8966,11 +8966,11 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "α1-antitrypsin deficiency",
-          "rationale": "Uncontrolled elastase destroys whole acini.",
+          "rationale": "Severe alpha-1 antitrypsin deficiency reduces antiprotease protection against neutrophil elastase, favoring panacinar destruction with lower-lobe predominance. This pattern is a classic clue, not a diagnostic test: smoking-related emphysema can also have basal panlobular changes and some deficient patients have different patterns. (PMIDs 15619203, 29940576, 15882941.)",
           "choiceRationales": {
-            "A": "**<u>Long-standing asthma</u>**: Asthma does not cause emphysema.",
-            "B": "**<u>α1-antitrypsin deficiency</u>**: Unopposed elastase destroys whole acini, worst in the lower lobes.",
-            "C": "**<u>Cigarette smoking alone</u>**: Smoking causes centriacinar emphysema of the upper lobes.",
+            "A": "Asthma classically causes inflammatory airway narrowing and remodeling; it is not the typical cause of this panacinar pattern.",
+            "B": "Reduced protection from neutrophil elastase can lead to basal-predominant destruction throughout the acinus.",
+            "C": "Smoking classically favors centriacinar upper-lobe emphysema, but patterns overlap and smoking can accelerate lung destruction in alpha-1 antitrypsin deficiency.",
             "D": "**<u>Asbestos exposure at work</u>**: Asbestos causes fibrosis and pleural plaques."
           },
           "questionBankCategory": "GENERATED",
@@ -9086,11 +9086,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Basement membrane thickening",
-          "rationale": "Curschmann spirals and Charcot-Leyden crystals appear in sputum. Goblet cell hyperplasia also occurs.",
+          "rationale": "Long-standing asthma can remodel the conducting airway wall through subepithelial extracellular matrix deposition, causing reticular basement membrane thickening, together with airway smooth muscle hypertrophy and goblet cell changes. Sputum mucus spirals and eosinophil-derived Charcot–Leyden crystals can accompany airway inflammation, but are not themselves structural remodeling. Reticular membrane thickening is not specific to asthma alone. (Bronchial-biopsy studies, PMIDs 19436691, 37805024.)",
           "choiceRationales": {
             "A": "**<u>Honeycomb cysts in the bases</u>**: Honeycomb cysts are seen in pulmonary fibrosis.",
             "B": "**<u>Non-caseating granulomas</u>**: Non-caseating granulomas are seen in sarcoidosis.",
-            "C": "**<u>Basement membrane thickening</u>**: Remodeling thickens the basement membrane and adds smooth muscle and goblet cells.",
+            "C": "Subepithelial matrix deposition thickens the reticular basement membrane; smooth muscle and mucous cell remodeling may also occur.",
             "D": "**<u>Destruction of alveolar walls</u>**: Alveolar wall destruction is emphysema."
           },
           "questionBankCategory": "GENERATED",

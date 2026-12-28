@@ -29413,7 +29413,7 @@
           "topic": "Antihypertensives",
           "lectureLabel": "Antihypertensives",
           "questionType": "MCQ",
-          "stem": "Which antihypertensive should be **<u>avoided</u>** in a patient with gout?",
+          "stem": "Which listed antihypertensive is most likely to raise serum urate and worsen gout?",
           "choices": {
             "A": "Losartan",
             "B": "Lisinopril",
@@ -29422,12 +29422,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Hydrochlorothiazide",
-          "rationale": "Thiazides raise uric acid; losartan has a mild uricosuric effect.",
+          "rationale": "Thiazides can raise serum urate. The 2020 ACR gout guideline conditionally recommends replacing hydrochlorothiazide and preferentially choosing losartan when feasible, rather than declaring thiazides absolutely contraindicated. (ACR guideline PMC10563586.)",
           "choiceRationales": {
-            "A": "**<u>Losartan</u>**: Losartan has a mild uricosuric effect and suits gout.",
-            "D": "**<u>Hydrochlorothiazide</u>**: Thiazides raise uric acid and can trigger gout.",
-            "B": "**<u>Lisinopril</u>** and **<u>Amlodipine besylate</u>**: These do not raise uric acid.",
-            "C": "**<u>Lisinopril</u>** and **<u>Amlodipine besylate</u>**: These do not raise uric acid."
+            "A": "Losartan can modestly lower serum urate.",
+            "D": "Hydrochlorothiazide can reduce renal urate excretion and worsen hyperuricemia.",
+            "B": "Lisinopril is not a thiazide and does not share its characteristic urate retention.",
+            "C": "Amlodipine is a calcium-channel blocker, not a thiazide."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -30224,12 +30224,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "The funny current in the SA node",
-          "rationale": "Blocking If slows phase 4 depolarization in the SA node without lowering contractility or blood pressure.",
+          "rationale": "Ivabradine selectively inhibits the HCN-mediated If pacemaker current, slowing phase 4 depolarization and sinus rate without direct negative inotropy. Bradycardia, atrial fibrillation and luminous visual phenomena are recognized adverse effects; blood pressure is not guaranteed unchanged. (Corlanor DailyMed section 12.)",
           "choiceRationales": {
-            "A": "**<u>Late sodium current</u>** block is ranolazine's mechanism; it does not slow the heart.",
-            "B": "Nodal L-type channel block is how **<u>verapamil</u>** and diltiazem slow the heart, with negative inotropy as well.",
-            "C": "Beta-1 blockade slows the heart too, but that is the **<u>beta blockers</u>**' mechanism, which also lowers contractility.",
-            "D": "**<u>Ivabradine</u>** blocks the If (HCN) current."
+            "A": "Ranolazine principally inhibits late sodium current; this is not ivabradine’s mechanism.",
+            "B": "Verapamil and diltiazem inhibit L-type calcium channels.",
+            "C": "Beta blockers antagonize beta-adrenergic receptors.",
+            "D": "If inhibition slows spontaneous sinus-node pacemaker activity."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -32072,7 +32072,7 @@
           "topic": "Drugs for Heart Failure",
           "lectureLabel": "Drugs for Heart Failure",
           "questionType": "MCQ",
-          "stem": "The most common site, and often the earliest sign, of **<u>digitalis toxicity</u>** is the:",
+          "stem": "Which noncardiac manifestation is particularly common in adults with digoxin toxicity?",
           "choices": {
             "A": "Retina (yellow vision)",
             "B": "Skin (rash)",
@@ -32081,12 +32081,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Gastrointestinal tract (nausea)",
-          "rationale": "GI symptoms are the most frequent and earliest; visual and CNS effects occur but less often.",
+          "rationale": "Anorexia, nausea, vomiting and fatigue are common in adults with digoxin toxicity. Cardiac arrhythmias can occur even without GI symptoms and can be life-threatening; presentation and order of symptoms vary. (Digoxin DailyMed, sections 5 and 10.)",
           "choiceRationales": {
-            "B": "**<u>Skin (rash)</u>**: Rash is uncommon with digitalis.",
-            "D": "**<u>Gastrointestinal tract (nausea)</u>**: Anorexia, nausea and vomiting are the most frequent and earliest signs.",
-            "A": "**<u>Retina (yellow vision)</u>** and **<u>Central nervous system (confusion)</u>**: These occur but less often and later than GI symptoms.",
-            "C": "**<u>Retina (yellow vision)</u>** and **<u>Central nervous system (confusion)</u>**: These occur but less often and later than GI symptoms."
+            "B": "Rash is not a characteristic common toxicity manifestation.",
+            "D": "GI symptoms such as anorexia, nausea and vomiting are frequent.",
+            "A": "Yellow or altered color vision may occur but is not the most common listed presentation.",
+            "C": "Confusion can occur, especially in chronic toxicity."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -32824,7 +32824,7 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Acting as recombinant BNP",
-          "rationale": "Nesiritide is recombinant BNP; receptor guanylyl cyclase raises cGMP, causing vasodilation and natriuresis.",
+          "rationale": "Nesiritide is recombinant human BNP, stimulating natriuretic peptide receptor guanylyl cyclase and raising cGMP. It lowers cardiac filling pressures, but ASCEND-HF found no significant benefit for mortality or readmission and hypotension was more frequent; it is not routine ADHF treatment. (PMIDs 21732835, 25281655.)",
           "choiceRationales": {
             "A": "**<u>Blocking AT1 receptors</u>**: AT1 blockade is the ARBs.",
             "B": "**<u>Inhibiting PDE3 in the heart</u>**: PDE3 inhibition is milrinone.",
@@ -45751,10 +45751,10 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Meals activate the proton pumps",
-          "rationale": "PPIs are prodrugs activated in the acidic canaliculus and bind only active pumps; rabeprazole has the fastest onset.",
+          "rationale": "For conventional delayed-release omeprazole, pre-meal dosing allows absorption before meal-stimulated proton pump activation. Acid activates the prodrug in parietal cell canaliculi; it then covalently inhibits active H+/K+-ATPase. The ACG recommends 30–60 minutes before a meal for GERD control. (ACG GERD guideline PMC8754510.)",
           "choiceRationales": {
             "A": "**<u>Food destroys omeprazole completely</u>**: Food does not destroy omeprazole.",
-            "B": "**<u>Meals activate the proton pumps</u>**: PPIs bind only active pumps, and meals activate them.",
+            "B": "Meal-stimulated pump activation helps maximize delivery of activated omeprazole to its target.",
             "C": "**<u>It causes drowsiness</u>**: Omeprazole does not cause drowsiness.",
             "D": "**<u>It acts as an antacid</u>**: Omeprazole is a proton pump inhibitor, not an antacid."
           },

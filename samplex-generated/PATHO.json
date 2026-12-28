@@ -8088,12 +8088,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Cardiac tamponade",
-          "rationale": "It peaks 3 to 7 days after the infarct. Blood fills the pericardial sac.",
+          "rationale": "An infarcted ventricular free wall can rupture and spill blood into the pericardial space, producing acute tamponade, shock or collapse. Timing varies, particularly with delayed or ineffective reperfusion; do not exclude rupture solely because the classic post-infarction window has not elapsed. (AHA mechanical complications statement PMC9364424.)",
           "choiceRationales": {
-            "A": "Not related.",
-            "B": "",
-            "C": "Not related.",
-            "D": "Not related."
+            "A": "Mitral stenosis is a chronic narrowing of the valve; papillary muscle rupture instead causes acute mitral regurgitation.",
+            "B": "Hemopericardium from free wall rupture compresses the heart and impairs filling.",
+            "C": "Aortic dissection originates in the aortic wall, not the ventricular myocardium.",
+            "D": "Pulmonary embolism obstructs pulmonary arterial flow."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -8988,7 +8988,7 @@
           "topic": "Pulmonary Pathology",
           "lectureLabel": "Pulmonary Pathology",
           "questionType": "MCQ",
-          "stem": "Chronic bronchitis is defined clinically as:",
+          "stem": "What is the classic clinical definition of chronic bronchitis after excluding other causes of sputum production?",
           "choices": {
             "A": "Dyspnea with clear lungs",
             "B": "Cough lasting less than 1 week",
@@ -8997,12 +8997,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Productive cough, 3 months for 2 years",
-          "rationale": "The Reid index rises from mucous gland hypertrophy.",
+          "rationale": "Chronic bronchitis is classically cough with sputum production for at least three months in each of two consecutive years, without another explanation. It is a clinical phenotype and can occur without spirometric COPD. Mucous gland enlargement and goblet cell changes may be present. (GOLD 2026 report p26.)",
           "choiceRationales": {
-            "A": "**<u>Dyspnea with clear lungs</u>**: Dyspnea with clear lungs does not define bronchitis.",
-            "B": "**<u>Cough lasting less than 1 week</u>**: A short cough is acute bronchitis.",
-            "C": "**<u>Productive cough, 3 months for 2 years</u>**: Chronic bronchitis is a productive cough for at least 3 months in 2 consecutive years.",
-            "D": "**<u>Episodic wheezing triggered by allergens</u>**: Wheezing triggered by allergens suggests asthma."
+            "A": "Dyspnea alone does not establish chronic bronchitis.",
+            "B": "Short cough duration does not satisfy the chronic definition.",
+            "C": "Sputum-producing cough must occur for at least three months in each of two consecutive years.",
+            "D": "Allergen-triggered wheeze can suggest asthma."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -10587,7 +10587,7 @@
           "topic": "Head and Neck",
           "lectureLabel": "Head and Neck",
           "questionType": "MCQ",
-          "stem": "Acinic cell carcinoma cells contain PAS-positive:",
+          "stem": "In well-differentiated salivary acinic cell carcinoma, which cytoplasmic feature is characteristically PAS-positive and diastase-resistant?",
           "choices": {
             "A": "Zymogen granules",
             "B": "Intracellular mucin",
@@ -10596,12 +10596,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Zymogen granules",
-          "rationale": "They resemble serous acinar cells.",
+          "rationale": "Serous acinar differentiation produces PAS-positive diastase-resistant zymogen granules. Poorly differentiated or granule-poor tumors may lack prominent granules; nuclear NR4A3 staining can support the diagnosis in the appropriate morphology. (PMIDs 31094928, 35034042.)",
           "choiceRationales": {
-            "A": "**<u>Zymogen granules</u>**: Acinic cells resemble serous acinar cells with PAS-positive zymogen granules.",
-            "B": "**<u>Intracellular mucin</u>**: Mucin is seen in mucoepidermoid carcinoma.",
-            "C": "**<u>Keratin pearls</u>**: Keratin pearls are seen in squamous carcinoma.",
-            "D": "**<u>Lipid vacuoles</u>**: Lipid vacuoles are seen in sebaceous tumors."
+            "A": "Zymogen granules indicate serous acinar differentiation.",
+            "B": "Mucin favors other diagnoses, such as mucoepidermoid carcinoma.",
+            "C": "Keratin pearls indicate squamous differentiation.",
+            "D": "Lipid vacuoles do not identify acinar differentiation."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -12473,12 +12473,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "H. pylori eradication",
-          "rationale": "Tumors with t(11;18) usually do not respond.",
+          "rationale": "Many localized gastric MALT lymphomas regress after H. pylori eradication because antigen-driven signaling supports tumor growth. BIRC3::MALT1 t(11;18) predicts a substantially lower probability of response or durable remission, but is not an absolute exclusion. Endoscopic and histologic follow-up confirms response. (PMIDs 11984515, 21890816, 30327875.)",
           "choiceRationales": {
-            "A": "**<u>H. pylori eradication</u>**: The lymphoma depends on H. pylori-driven T-cell help, unless it has t(11;18).",
-            "B": "**<u>Removal of the spleen</u>**, **<u>Antiviral therapy</u>** and **<u>Vaccination</u>**: Splenectomy, antivirals and vaccination do not remove the antigenic drive.",
-            "C": "**<u>Removal of the spleen</u>**, **<u>Antiviral therapy</u>** and **<u>Vaccination</u>**: Splenectomy, antivirals and vaccination do not remove the antigenic drive.",
-            "D": "**<u>Removal of the spleen</u>**, **<u>Antiviral therapy</u>** and **<u>Vaccination</u>**: Splenectomy, antivirals and vaccination do not remove the antigenic drive."
+            "A": "Eradication can remove the chronic antigenic stimulus and induce remission.",
+            "B": "Splenectomy does not treat the gastric antigenic stimulus.",
+            "C": "Antiviral therapy does not eradicate H. pylori.",
+            "D": "Vaccination is not an established treatment of gastric MALT lymphoma."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

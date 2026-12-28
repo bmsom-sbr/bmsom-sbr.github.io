@@ -11935,6 +11935,214 @@
         "sourceForm": "19",
         "sourceItem": "NBME19-B04-I42"
       }
+    ],
+    "NBME-15-S018": [
+      {
+        "src": "/usmle/figures/nbmsom/f15-p018-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 18,
+        "sourceForm": "15",
+        "sourceItem": "NBME-15-S018"
+      }
+    ],
+    "NBME-15-S027": [
+      {
+        "src": "/usmle/figures/nbmsom/f15-p027-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 27,
+        "sourceForm": "15",
+        "sourceItem": "NBME-15-S027"
+      }
+    ],
+    "NBME-15-S039": [
+      {
+        "src": "/usmle/figures/nbmsom/f15-p039-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 39,
+        "sourceForm": "15",
+        "sourceItem": "NBME-15-S039"
+      }
+    ],
+    "NBME-15-S045": [
+      {
+        "src": "/usmle/figures/nbmsom/f15-p045-1.jpg",
+        "phase": "question",
+        "caption": "Arterial blood gas values",
+        "page": 45,
+        "sourceForm": "15",
+        "sourceItem": "NBME-15-S045"
+      }
+    ],
+    "NBME-15-S049": [
+      {
+        "src": "/usmle/figures/nbmsom/f15-p049-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 49,
+        "sourceForm": "15",
+        "sourceItem": "NBME-15-S049"
+      }
+    ],
+    "NBME-15-S056": [
+      {
+        "src": "/usmle/figures/nbmsom/f15-p056-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 56,
+        "sourceForm": "15",
+        "sourceItem": "NBME-15-S056"
+      }
+    ],
+    "NBME-15-S069": [
+      {
+        "src": "/usmle/figures/nbmsom/f15-p069-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 69,
+        "sourceForm": "15",
+        "sourceItem": "NBME-15-S069"
+      }
+    ],
+    "NBME-15-S074": [
+      {
+        "src": "/usmle/figures/nbmsom/f15-p074-1.jpg",
+        "phase": "question",
+        "caption": "Arterial and venous blood gas values",
+        "page": 74,
+        "sourceForm": "15",
+        "sourceItem": "NBME-15-S074"
+      }
+    ],
+    "NBME-15-S093": [
+      {
+        "src": "/usmle/figures/nbmsom/f15-p093-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 93,
+        "sourceForm": "15",
+        "sourceItem": "NBME-15-S093"
+      }
+    ],
+    "NBME-15-S111": [
+      {
+        "src": "/usmle/figures/nbmsom/f15-p111-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 111,
+        "sourceForm": "15",
+        "sourceItem": "NBME-15-S111"
+      }
+    ],
+    "NBME-15-S126": [
+      {
+        "src": "/usmle/figures/nbmsom/f15-p126-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 126,
+        "sourceForm": "15",
+        "sourceItem": "NBME-15-S126"
+      }
+    ],
+    "NBME-15-S128": [
+      {
+        "src": "/usmle/figures/nbmsom/f15-p128-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 128,
+        "sourceForm": "15",
+        "sourceItem": "NBME-15-S128"
+      }
+    ],
+    "NBME-15-S135": [
+      {
+        "src": "/usmle/figures/nbmsom/f15-p135-1.jpg",
+        "phase": "question",
+        "caption": "Electrophysiologic study results",
+        "page": 135,
+        "sourceForm": "15",
+        "sourceItem": "NBME-15-S135"
+      },
+      {
+        "src": "/usmle/figures/nbmsom/f15-p135-2.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 135,
+        "sourceForm": "15",
+        "sourceItem": "NBME-15-S135"
+      }
+    ],
+    "NBME-15-S137": [
+      {
+        "src": "/usmle/figures/nbmsom/f15-p137-1.jpg",
+        "phase": "question",
+        "caption": "Enzyme activity data",
+        "page": 137,
+        "sourceForm": "15",
+        "sourceItem": "NBME-15-S137"
+      }
+    ],
+    "NBME-15-S151": [
+      {
+        "src": "/usmle/figures/nbmsom/f15-p151-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 151,
+        "sourceForm": "15",
+        "sourceItem": "NBME-15-S151"
+      }
+    ],
+    "NBME-15-S159": [
+      {
+        "src": "/usmle/figures/nbmsom/f15-p159-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 159,
+        "sourceForm": "15",
+        "sourceItem": "NBME-15-S159"
+      }
+    ],
+    "NBME-15-S171": [
+      {
+        "src": "/usmle/figures/nbmsom/f15-p171-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 171,
+        "sourceForm": "15",
+        "sourceItem": "NBME-15-S171"
+      }
+    ],
+    "NBME-15-S179": [
+      {
+        "src": "/usmle/figures/nbmsom/f15-p179-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 179,
+        "sourceForm": "15",
+        "sourceItem": "NBME-15-S179"
+      }
+    ],
+    "NBME-15-S197": [
+      {
+        "src": "/usmle/figures/nbmsom/f15-p197-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 197,
+        "sourceForm": "15",
+        "sourceItem": "NBME-15-S197"
+      }
+    ],
+    "NBME-15-S199": [
+      {
+        "src": "/usmle/figures/nbmsom/f15-p199-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 199,
+        "sourceForm": "15",
+        "sourceItem": "NBME-15-S199"
+      }
     ]
   },
   "displayCorrections": {
@@ -13832,6 +14040,133 @@
     },
     "NBME19-B04-I42": {
       "stem": "Three inexpensive tests are available to evaluate children with diarrhea for rotavirus. The sensitivity and specificity of each test are summarized in the table. If it is important to treat only those who actually have the disease because of the toxicity of the treatment, which of the following testing strategies is most appropriate?"
+    },
+    "NBME-15-S018": {
+      "stem": "A 6-year-old girl is brought to the physician for a follow-up examination. She has been receiving treatment with potassium citrate monohydrate since the diagnosis of renal tubular acidosis was made at the age of 2 years. Physical examination shows no abnormalities. Serum study results are shown.\n\nA defect in renal ammoniagenesis is suspected. Which of the following substrates is the most likely source of ammonia production in this patient?"
+    },
+    "NBME-15-S027": {
+      "stem": "A previously healthy 27-year-old woman is brought to the emergency department because of a 6-hour history of high-grade fever, rash, and progressive confusion. She underwent a sinus operation for removal of nasal polyps 2 days ago. On arrival, she is difficult to arouse. Her temperature is 39.2°C (102.5°F), pulse is 110/min and thready, respirations are 18/min, and blood pressure is 86/60 mm Hg. Physical examination shows a diffuse rash with erythroderma and hyperemic oral mucous membranes. Cardiopulmonary examination shows no abnormalities. The liver edge is palpable just below the right costal margin. Removal of surgical packing in the nares shows erythematous nasal mucosa. Laboratory study results are shown.\n\nA Gram stain of a nasal swab specimen shows gram-positive cocci in clusters. The causal organism most likely produced the systemic syndrome in this patient via which of the following mechanisms?"
+    },
+    "NBME-15-S039": {
+      "stem": "A 42-year-old woman comes to the physician for an examination prior to employment. She has no history of major medical illness. Her vital signs are within normal limits. Physical examination shows no abnormalities. Laboratory study results are shown.\n\nWhich of the following is the most likely diagnosis?"
+    },
+    "NBME-15-S045": {
+      "stem": "A 47-year-old man is admitted to the hospital for treatment of a myocardial infarction. On admission, pulse oximetry on 30% oxygen shows an oxygen saturation greater than or equal to 95%. Three hours later, the patient develops shortness of breath. Pulse oximetry now shows an oxygen saturation of 90%. Crackles are heard at the lung bases, and a grade 2/6 systolic murmur is heard. Arterial blood gas results on 30% oxygen are shown.\n\nWhich of the following is the most likely cause of this patient's hypoxemia?"
+    },
+    "NBME-15-S049": {
+      "stem": "A 45-year-old woman is admitted to the hospital for treatment of pneumococcal pneumonia and bacteremia. She is intubated and mechanically ventilated. Her temperature is 39.4°C (102.9°F), pulse is 120/min, and blood pressure is 90/50 mm Hg. Bilateral crackles are heard on auscultation. Laboratory study results are shown.\n\nProduction of which of the following proteins is most likely necessary for the leukocyte count to return to the reference range in this patient?"
+    },
+    "NBME-15-S056": {
+      "stem": "A 65-year-old man with hypertension volunteers to participate in a clinical trial of a newly developed loop diuretic. As part of the study, his acid-base/volume status is monitored. After 3 days of treatment, which of the following sets of findings is most likely in this patient?",
+      "choices": {
+        "A": "Acid-base: Metabolic acidosis; Volume contraction: yes",
+        "B": "Acid-base: Metabolic acidosis; Volume contraction: no",
+        "C": "Acid-base: Metabolic alkalosis; Volume contraction: yes",
+        "D": "Acid-base: Metabolic alkalosis; Volume contraction: no"
+      },
+      "replaceChoices": true
+    },
+    "NBME-15-S069": {
+      "stem": "A 30-year-old nulligravid woman comes to the physician because she has been unable to conceive for 2 years. She has had a 36-kg (80-lb) weight gain during this period. Her last menstrual period was 4 months ago. Menses had occurred at regular 28-day intervals until the age of 25 years. They now occur every 90 to 120 days. She is 168 cm (5 ft 6 in) tall and now weighs 98 kg (215 lb); BMI is 35 kg/m². Her blood pressure is 130/90 mm Hg. Physical and pelvic examinations show no other abnormalities. A pregnancy test result is negative. Serum study results are shown.\n\nThe patient has withdrawal bleeding after a progestin challenge test. The most likely cause of this patient’s oligomenorrhea is an increased production of which of the following hormones?"
+    },
+    "NBME-15-S074": {
+      "stem": "A 50-year-old man comes to the emergency department because of a 2-week history of progressive shortness of breath. His pulse is 90/min, respirations are 26/min, and blood pressure is 120/80 mm Hg. Physical examination shows no other abnormalities. Laboratory study results are shown.\n\nWhich of the following is the most likely explanation for these findings?"
+    },
+    "NBME-15-S093": {
+      "stem": "A 2-month-old girl is brought to the physician for a follow-up examination 2 days after a complete blood count was found to be abnormal. Her blood group is A, Rh-positive. She was born at term to a healthy 23-year-old woman whose blood group is O, Rh-positive. Birth weight was 3890 g (8 lb 9 oz). Pregnancy and delivery were uncomplicated. The patient has been active and feeding well. Her temperature is 37.6°C (99.7°F), pulse is 120/min, and respirations are 30/min. Physical examination shows no abnormalities. Laboratory studies done since birth are shown.\n\nWhich of the following is the most likely diagnosis?"
+    },
+    "NBME-15-S111": {
+      "stem": "A 59-year-old man comes to the physician because of a 10-day history of shortness of breath, fatigue, and cough. His respirations are 12/min. The lungs are clear to auscultation and percussion. Laboratory study results are shown.\n\nWhich of the following is the most appropriate pharmacotherapy for this patient?"
+    },
+    "NBME-15-S126": {
+      "stem": "A 38-year-old homeless man comes to the emergency department because of stomach cramps for 2 hours. He appears drunk and says that he began feeling ill after ingesting a homemade alcoholic beverage provided by a friend. His respirations are 33/min. Physical examination shows no other abnormalities. Fifteen minutes after arrival, he has visual disturbances. Laboratory study results are shown.\n\nA loading dose of an antidote is administered. Which of the following best describes the mechanism of action of the antidote in this patient?"
+    },
+    "NBME-15-S128": {
+      "stem": "A 22-year-old man comes to the physician because of an 8-year history of episodes of yellow-tinged eyes. He is a medical student, and he says that he has noticed that the symptom occurs during studying for final exams and other periods of intense stress. He has had no pain. Physical examination shows mild scleral icterus. Serum study results are shown.\n\nWhich of the following best explains this patient's signs?"
+    },
+    "NBME-15-S135": {
+      "stem": "A healthy 25-year-old man participates in a study of muscle function. The electrophysiologic observations made on a muscle biopsy specimen are shown. Via iontophoresis, 1 μM acetylcholine (ACh) was applied to the muscle surface. Extracellular Ca²⁺ concentration was decreased to prevent end-plate potentials from acting as a suprathreshold for muscle action potentials.\n\nepp = end-plate potential; mepp = miniature epp.\n\nBased on these findings, which of the following electrophysiologic characteristics is expected in a muscle biopsy specimen from a patient with acute botulism?",
+      "choices": {
+        "A": "epp amplitude (mV): 1; mepp amplitude (mV): 0.5; Response to ACh (mV): 0.5",
+        "B": "epp amplitude (mV): 1; mepp amplitude (mV): 1; Response to ACh (mV): 1",
+        "C": "epp amplitude (mV): 2; mepp amplitude (mV): 0.2; Response to ACh (mV): 0.2",
+        "D": "epp amplitude (mV): 5; mepp amplitude (mV): 0.2; Response to ACh (mV): 0.1",
+        "E": "epp amplitude (mV): 15; mepp amplitude (mV): 1; Response to ACh (mV): 1"
+      },
+      "replaceChoices": true
+    },
+    "NBME-15-S137": {
+      "stem": "A 6-year-old boy with severe mental retardation and choreoathetosis is being evaluated for Lesch-Nyhan syndrome. Leukocytes are obtained for an assay of hypoxanthine-guanine phosphoribosyltransferase at saturating concentrations of phosphoribosylpyrophosphate and varying concentrations of guanine. Results of the assay are shown.\n\nWhich of the following is the approximate Michaelis constant [Kₘ] (in mM) for guanine in this patient?"
+    },
+    "NBME-15-S151": {
+      "stem": "A previously healthy 35-year-old woman develops hypoxemia 35 minutes after ingesting a near-lethal dose of barbiturates. She has not aspirated. Which of the following sets of arterial blood gas values (in mm Hg) is most likely in this patient?",
+      "choices": {
+        "A": "PO₂: 40; PCO₂: 50; (A–a)O₂: 35",
+        "B": "PO₂: 40; PCO₂: 60; (A–a)O₂: 40",
+        "C": "PO₂: 50; PCO₂: 25; (A–a)O₂: 10",
+        "D": "PO₂: 50; PCO₂: 80; (A–a)O₂: 10",
+        "E": "PO₂: 60; PCO₂: 35; (A–a)O₂: 25"
+      },
+      "replaceChoices": true
+    },
+    "NBME-15-S159": {
+      "stem": "A 1-month-old male newborn is brought to the physician for a well-child examination. He was delivered at term after an uncomplicated pregnancy. Physical examination shows exceptionally pale skin, fine white hair on the scalp, and blue eyes. His appearance was the same at birth. If a biopsy specimen of the skin were obtained in this patient, it would most likely show which of the following sets of findings?",
+      "choices": {
+        "A": "Number of melanocytes: Normal; Melanin: normal",
+        "B": "Number of melanocytes: Normal; Melanin: decreased",
+        "C": "Number of melanocytes: Decreased; Melanin: normal",
+        "D": "Number of melanocytes: Decreased; Melanin: decreased"
+      },
+      "replaceChoices": true
+    },
+    "NBME-15-S171": {
+      "stem": "A 2-month-old male infant with a ventricular septal defect is brought to the physician because of poor weight gain and a 5-day history of rapid breathing and difficulty feeding. The diagnosis of congestive heart failure is made, and an operation to place a synthetic patch across the septal defect is planned. Compared with heart pressures prior to the operation, which of the following heart pressures are most likely 1 month after a successful operation?",
+      "choices": {
+        "A": "Left ventricular pressure: Increased; Right ventricular pressure: increased; Left atrial pressure: no change",
+        "B": "Left ventricular pressure: Increased; Right ventricular pressure: decreased; Left atrial pressure: decreased",
+        "C": "Left ventricular pressure: No change; Right ventricular pressure: increased; Left atrial pressure: decreased",
+        "D": "Left ventricular pressure: Decreased; Right ventricular pressure: no change; Left atrial pressure: decreased",
+        "E": "Left ventricular pressure: Decreased; Right ventricular pressure: decreased; Left atrial pressure: increased"
+      },
+      "replaceChoices": true
+    },
+    "NBME-15-S179": {
+      "stem": "A 45-year-old man comes to the physician for a follow-up examination 2 weeks after beginning treatment with hydrochlorothiazide for hypertension. He says that he feels faint, light-headed, and dizzy when he gets out of bed and when he rises from a seated position too quickly. His pulse is 75/min, respirations are 12/min, and blood pressure is 130/85 mm Hg while supine. Physical examination shows no abnormalities. Which of the following sets of changes best characterizes changes in the cardiovascular system as this man goes from the supine to the standing position?",
+      "choices": {
+        "A": "Venous return: ↑; Carotid sinus baroreceptor activity: ↑; Cerebral blood flow: ↑",
+        "B": "Venous return: ↑; Carotid sinus baroreceptor activity: ↑; Cerebral blood flow: ↓",
+        "C": "Venous return: ↑; Carotid sinus baroreceptor activity: ↓; Cerebral blood flow: ↑",
+        "D": "Venous return: ↑; Carotid sinus baroreceptor activity: ↓; Cerebral blood flow: ↓",
+        "E": "Venous return: ↓; Carotid sinus baroreceptor activity: ↑; Cerebral blood flow: ↑",
+        "F": "Venous return: ↓; Carotid sinus baroreceptor activity: ↑; Cerebral blood flow: ↓",
+        "G": "Venous return: ↓; Carotid sinus baroreceptor activity: ↓; Cerebral blood flow: ↑",
+        "H": "Venous return: ↓; Carotid sinus baroreceptor activity: ↓; Cerebral blood flow: ↓"
+      },
+      "replaceChoices": true
+    },
+    "NBME-15-S197": {
+      "stem": "A 6-year-old boy is brought to the physician by his mother because of a 3-month history of pubic and axillary hair growth. On previous visits, he has been at the 50th percentile for height and weight. Pubic and axillary hair development is Tanner stage 2. Physical examination shows mild enlargement of the testes. If left untreated, which of the following combinations would best describe the likely course of growth in this patient?",
+      "choices": {
+        "A": "In 1 year: 25th; As an adult: 25th",
+        "B": "In 1 year: 25th; As an adult: 75th",
+        "C": "In 1 year: 50th; As an adult: 25th",
+        "D": "In 1 year: 50th; As an adult: 75th",
+        "E": "In 1 year: 75th; As an adult: 25th",
+        "F": "In 1 year: 75th; As an adult: 75th"
+      },
+      "replaceChoices": true
+    },
+    "NBME-15-S199": {
+      "stem": "A 65-year-old woman comes to the physician for a follow-up examination after a DEXA scan showed a decrease in bone density. Physical examination shows no abnormalities. Which of the following sets of findings in bone is most likely in this patient?",
+      "choices": {
+        "A": "Osteoblast activity: ↑; Osteoclast activity: ↑; RANKL concentration: ↑",
+        "B": "Osteoblast activity: ↑; Osteoclast activity: ↓; RANKL concentration: ↑",
+        "C": "Osteoblast activity: ↑; Osteoclast activity: ↓; RANKL concentration: ↓",
+        "D": "Osteoblast activity: ↓; Osteoclast activity: ↑; RANKL concentration: ↑",
+        "E": "Osteoblast activity: ↓; Osteoclast activity: ↑; RANKL concentration: ↓",
+        "F": "Osteoblast activity: ↓; Osteoclast activity: ↓; RANKL concentration: ↓"
+      },
+      "replaceChoices": true
     }
   }
 }

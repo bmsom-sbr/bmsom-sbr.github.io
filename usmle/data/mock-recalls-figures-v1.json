@@ -572,6 +572,33 @@
         "page": 182,
         "sourceItem": "Aleppo 2014 Q1"
       }
+    ],
+    "MOCK-RECON-ALEP14-P191-OR": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60191-1.jpg",
+        "phase": "question",
+        "caption": "Case-control study data.",
+        "page": 191,
+        "sourceItem": "Aleppo 2014 Q56"
+      }
+    ],
+    "MOCK-RECON-ALEP14-P193-E2F": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60193-1.jpg",
+        "phase": "question",
+        "caption": "Source illustration of ocular finding.",
+        "page": 193,
+        "sourceItem": "Aleppo 2014 Q65"
+      }
+    ],
+    "MOCK-RECON-ALEP14-P194-COOMBS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60194-1.jpg",
+        "phase": "question",
+        "caption": "Peripheral blood smear (source illustration).",
+        "page": 194,
+        "sourceItem": "Aleppo 2014 Q83"
+      }
     ]
   },
   "displayCorrections": {

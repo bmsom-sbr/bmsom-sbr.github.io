@@ -3126,10 +3126,10 @@
           "questionType": "MCQ",
           "stem": "The basic difference between type II and type III hypersensitivity is:",
           "choices": {
-            "A": "The antibody class involved",
+            "A": "Which immunoglobulin class mediates the injury",
             "B": "Direct antibody targets versus immune-complex injury",
-            "C": "Whether complement is used",
-            "D": "Whether T cells take part"
+            "C": "Whether complement activation accompanies injury",
+            "D": "Whether T cells participate in tissue injury"
           },
           "correctAnswer": "B",
           "correctAnswerText": "Direct antibody targets versus immune-complex injury",
@@ -10052,12 +10052,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Non-keratinizing and p16 positive",
-          "rationale": "It often presents with a small primary and large neck nodes. It has a better prognosis.",
+          "rationale": "HPV-associated oropharyngeal SCC often has nonkeratinizing morphology and strong diffuse p16 expression. p16 immunohistochemistry is a useful HPV surrogate in oropharyngeal tissue, but discordant morphology or other caveat scenarios warrant HPV-specific testing. HPV-associated tumors generally have better prognosis than HPV-independent tumors. (CAP 2025 HPV guideline; NEJMoa0912217.)",
           "choiceRationales": {
-            "A": "",
-            "B": "p16 is positive.",
-            "C": "Not usual.",
-            "D": "Smoking-related."
+            "A": "Nonkeratinizing morphology with diffuse p16 expression is typical, although neither feature is universal.",
+            "B": "Negative p16 is not the typical pattern.",
+            "C": "Tonsils and base of tongue are characteristic oropharyngeal sites, not anterior oral tongue.",
+            "D": "Keratinizing tobacco-related SCC is a contrasting classic pattern; smoking does not exclude HPV association."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -10472,12 +10472,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Carcinoma ex pleomorphic adenoma",
-          "rationale": "The epithelial part becomes malignant.",
+          "rationale": "Rapid enlargement of an established pleomorphic adenoma raises suspicion for carcinoma ex pleomorphic adenoma, although growth alone is not diagnostic. A contemporary cohort found that age and size, not tumor duration alone, were associated with carcinoma detection. Histopathologic confirmation is needed. (PMID37824134.)",
           "choiceRationales": {
-            "A": "**<u>Mucocele of the parotid</u>**, **<u>Warthin tumor arising nearby</u>** and **<u>Sialadenitis from salivary duct stones</u>**: A mucocele, Warthin tumor or stone sialadenitis does not explain sudden growth of an old adenoma.",
-            "B": "**<u>Mucocele of the parotid</u>**, **<u>Warthin tumor arising nearby</u>** and **<u>Sialadenitis from salivary duct stones</u>**: A mucocele, Warthin tumor or stone sialadenitis does not explain sudden growth of an old adenoma.",
-            "C": "**<u>Carcinoma ex pleomorphic adenoma</u>**: Sudden growth in a long-standing pleomorphic adenoma suggests malignant change.",
-            "D": "**<u>Mucocele of the parotid</u>**, **<u>Warthin tumor arising nearby</u>** and **<u>Sialadenitis from salivary duct stones</u>**: A mucocele, Warthin tumor or stone sialadenitis does not explain sudden growth of an old adenoma."
+            "A": "A mucus retention or extravasation lesion does not explain suspected malignant transformation.",
+            "B": "A separate Warthin tumor does not account for concerning growth of the established adenoma.",
+            "C": "A malignant component arising in a pleomorphic adenoma is the concern.",
+            "D": "Stone-related sialadenitis classically causes obstructive symptoms rather than malignant change of an adenoma."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -12181,12 +12181,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "PLA2R on podocytes",
-          "rationale": "Primary membranous nephropathy: anti-PLA2R antibodies, subepithelial deposits.",
+          "rationale": "PLA2R is a major podocyte antigen in membranous nephropathy, recognized in 26 of 37 idiopathic cases in the original study. Negative serum testing does not exclude PLA2R-associated disease; other antigens may be involved. Associated infections, systemic disease, malignancy and medications still require evaluation regardless of antibody status. (PMID19571279; KDIGO 2021 MN guideline.)",
           "choiceRationales": {
-            "A": "**<u>PLA2R on podocytes</u>**: About 70% of primary cases have antibodies to PLA2R, a podocyte antigen; complexes deposit subepithelially.",
-            "B": "**<u>Type IV collagen alpha-3 chain</u>**: Antibodies to type IV collagen cause anti-GBM disease.",
-            "C": "**<u>Streptococcal antigens</u>**: Streptococcal antigens drive poststreptococcal glomerulonephritis.",
-            "D": "**<u>Double-stranded DNA</u>**: Anti-dsDNA points to lupus, a secondary cause."
+            "A": "Anti-PLA2R is commonly present, with subepithelial glomerular immune deposition.",
+            "B": "Anti-alpha3 type IV collagen is characteristic of anti-GBM disease.",
+            "C": "Streptococcal antigens are associated with postinfectious glomerulonephritis.",
+            "D": "Anti-dsDNA supports SLE, which can cause membranous lupus nephritis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -12934,7 +12934,7 @@
           "topic": "Bone, Endocrine and Skin",
           "lectureLabel": "Bone, Endocrine and Skin",
           "questionType": "MCQ",
-          "stem": "Ewing sarcoma is defined by a gene fusion involving:",
+          "stem": "Which listed gene is the most common fusion partner of an ETS-family transcription factor in Ewing sarcoma?",
           "choices": {
             "A": "EWSR1",
             "B": "SS18-SSX",
@@ -12943,12 +12943,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "EWSR1",
-          "rationale": "EWS gene = Ewing sarcoma.",
+          "rationale": "EWSR1::FLI1 is the most frequent Ewing sarcoma fusion; other EWSR1::ETS and rare FUS::ETS fusions occur. EWSR1 rearrangement alone is not specific for Ewing sarcoma. (PMID26690869; NCI Ewing PDQ.)",
           "choiceRationales": {
-            "A": "**<u>EWSR1</u>**: Ewing sarcoma carries an EWS (EWSR1) gene fusion, most often with FLI1.",
-            "B": "**<u>SS18-SSX</u>**: SS18-SSX fusions define synovial sarcoma.",
-            "C": "**<u>PAX3</u>**: PAX3 fusions occur in alveolar rhabdomyosarcoma.",
-            "D": "**<u>FUS</u>**: FUS fusions occur in myxoid liposarcoma."
+            "A": "EWSR1 most often fuses with FLI1.",
+            "B": "SS18::SSX defines synovial sarcoma.",
+            "C": "PAX3::FOXO1 occurs in fusion-positive rhabdomyosarcoma.",
+            "D": "Rare FUS::ETS fusions can occur in Ewing sarcoma but are much less common than EWSR1::ETS."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -13100,7 +13100,7 @@
           "topic": "Bone, Endocrine and Skin",
           "lectureLabel": "Bone, Endocrine and Skin",
           "questionType": "MCQ",
-          "stem": "Which finding favors primary parathyroid hyperplasia over a parathyroid adenoma?",
+          "stem": "Which finding favors multiglandular parathyroid disease (historically primary hyperplasia) over a solitary adenoma?",
           "choices": {
             "A": "Involvement of more than one gland",
             "B": "A rim of normal parathyroid tissue around the lesion",
@@ -13109,12 +13109,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Involvement of more than one gland",
-          "rationale": "Primary hyperplasia: multiple glands, chief cell or water-clear, no normal rim; carcinoma needs invasion or metastasis.",
+          "rationale": "Multigland involvement favors multiglandular parathyroid disease, the term adopted for many cases previously called primary hyperplasia. A normal-appearing tissue rim may be present in either condition; morphology alone cannot reliably distinguish them. Unequivocal invasion or metastatic disease establishes carcinoma. (WHO5 review PMID38697830; ESES consensus PMC4747992.)",
           "choiceRationales": {
-            "A": "**<u>Involvement of more than one gland</u>**: Primary hyperplasia usually involves more than one gland, with no rim of normal tissue.",
-            "B": "**<u>A rim of normal parathyroid tissue around the lesion</u>** and **<u>A single enlarged gland</u>**: A rim of normal tissue and a single gland point to adenoma.",
-            "C": "**<u>A rim of normal parathyroid tissue around the lesion</u>** and **<u>A single enlarged gland</u>**: A rim of normal tissue and a single gland point to adenoma.",
-            "D": "**<u>Invasion of surrounding tissue</u>**: Invasion and metastasis are the criteria for carcinoma."
+            "A": "Enlargement of more than one gland favors multiglandular disease.",
+            "B": "A normal-appearing rim can occur in either disease, so it is not definitive.",
+            "C": "One enlarged gland with other glands normal supports a solitary adenoma.",
+            "D": "Unequivocal invasive growth raises concern for carcinoma."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

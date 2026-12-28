@@ -96,7 +96,7 @@
           "topic": "Pharmacokinetics",
           "lectureLabel": "Pharmacokinetics",
           "questionType": "MCQ",
-          "stem": "A patient takes an oral drug after a large, fatty meal that **<u>delays gastric emptying</u>**. What is the usual effect on its absorption?",
+          "stem": "An oral, rapidly dissolving drug absorbed predominantly in the small intestine is taken after a meal that delays gastric emptying. If other determinants of absorption are unchanged, what is the likely effect on absorption rate?",
           "choices": {
             "A": "Faster onset and higher peak",
             "B": "No change in absorption",
@@ -105,12 +105,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Slower onset and later peak",
-          "rationale": "Most absorption happens in the small intestine, so anything that holds a drug in the stomach longer delays its arrival there. The time to peak (Tmax) lengthens and the peak may be lower.",
+          "rationale": "Slower delivery to the small intestine can delay onset and Tmax when gastric emptying is rate limiting. An actual meal can also alter dissolution, bile secretion, permeability and systemic exposure, so the net effect on bioavailability is drug- and formulation-specific. (FDA Food-Effect BA guidance; PMID34371727.)",
           "choiceRationales": {
-            "A": "Faster gastric emptying, not **<u>delayed</u>**, speeds absorption.",
-            "B": "**<u>Gastric emptying</u>** rate is a major determinant of absorption rate.",
-            "C": "Absorption is **<u>delayed</u>**, not abolished; total extent is often similar.",
-            "D": "**<u>Delayed gastric emptying</u>** slows delivery to the small intestine, so onset is slower and Tmax is later."
+            "A": "Faster delivery, not the stipulated slowing, would favor earlier absorption.",
+            "B": "A change in gastric emptying can change absorption timing in this model.",
+            "C": "A slower rate does not necessarily eliminate absorption.",
+            "D": "Delayed intestinal delivery favors a later peak under the stated assumptions."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -847,21 +847,21 @@
           "topic": "Pharmacokinetics",
           "lectureLabel": "Pharmacokinetics",
           "questionType": "MCQ",
-          "stem": "**<u>Displacement</u>** from **<u>albumin</u>** is usually NOT clinically important because:",
+          "stem": "In a low-extraction drug with linear kinetics, fixed dosing and unchanged intrinsic clearance, why is displacement from plasma albumin alone often of little clinical consequence at steady state?",
           "choices": {
-            "A": "Free drug is cleared faster",
+            "A": "Increased total-drug clearance offsets the rise in free fraction",
             "B": "Displaced drug is inactive",
             "C": "Bound drug acts on receptors",
             "D": "Albumin levels always rise"
           },
           "correctAnswer": "A",
-          "correctAnswerText": "Free drug is cleared faster",
-          "rationale": "When a drug is displaced, the free concentration rises briefly, but clearance of the free drug also rises, so steady-state free levels return to normal. It matters mainly for drugs with low clearance and narrow therapeutic index.",
+          "correctAnswerText": "Increased total-drug clearance offsets the rise in free fraction",
+          "rationale": "If binding decreases while unbound elimination capacity and dosing remain unchanged, apparent total-drug clearance rises and steady-state unbound exposure may remain similar, despite a lower total concentration. Transient changes, high-extraction drugs and simultaneous metabolism or clearance changes are important caveats. (PMID11907485; Japanese NIHS drug-interaction guidance.)",
           "choiceRationales": {
-            "A": "Higher free drug leads to **<u>higher clearance</u>**, restoring free levels.",
-            "B": "Displaced drug is active **<u>free drug</u>**.",
-            "C": "Only **<u>free drug</u>** acts on receptors.",
-            "D": "**<u>Albumin</u>** levels do not rise with displacement."
+            "A": "More unbound drug is available for elimination; under this model the rise in total-drug clearance compensates for the higher free fraction.",
+            "B": "Unbound drug is pharmacologically available.",
+            "C": "Receptor effects often depend on unbound drug.",
+            "D": "Displacement does not itself raise albumin concentration."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -28296,13 +28296,13 @@
           "questionType": "MCQ",
           "stem": "A stable hypertensive adult with prior myocardial infarction and symptomatic HFrEF (LVEF 35%) needs an evidence-based beta blocker. Which listed agent has demonstrated survival benefit in HFrEF?",
           "choices": {
-            "A": "Acebutolol",
-            "B": "Metoprolol succinate extended-release",
-            "C": "Pindolol",
-            "D": "Sotalol"
+            "A": "Acebutolol hydrochloride",
+            "B": "Metoprolol succinate ER",
+            "C": "Pindolol oral tablets",
+            "D": "Sotalol hydrochloride"
           },
           "correctAnswer": "B",
-          "correctAnswerText": "Metoprolol succinate extended-release",
+          "correctAnswerText": "Metoprolol succinate ER",
           "rationale": "MERIT-HF demonstrated survival benefit with metoprolol CR/XL in stable symptomatic HFrEF. Prior MI alone does not establish indefinite beta blockade for all patients; a pooled randomized-trial analysis found no benefit in patients with LVEF ≥50% and no other indication.",
           "choiceRationales": {
             "A": "Acebutolol has intrinsic sympathomimetic activity and is not an evidence-based HFrEF beta blocker.",

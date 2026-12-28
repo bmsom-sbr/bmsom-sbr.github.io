@@ -26034,12 +26034,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Hypokalemia lowers insulin release",
-          "rationale": "Potassium loss impairs insulin release; keeping potassium normal reduces the effect.",
+          "rationale": "Hypokalemia can impair glucose-stimulated insulin secretion and may partly mediate thiazide-associated hyperglycemia. A secondary analysis of SHEP found a potassium-mediated association, but PEAR did not find an individual potassium–glucose correlation during hydrochlorothiazide treatment. Maintaining normal potassium is important but does not guarantee prevention of hyperglycemia. (PMIDs 18981326, 19792989.)",
           "choiceRationales": {
-            "A": "**<u>They stimulate glucagon directly</u>**: Thiazides do not stimulate glucagon.",
-            "B": "**<u>Hypokalemia lowers insulin release</u>**: Potassium loss impairs insulin release; keeping potassium normal reduces the effect.",
-            "C": "**<u>They block insulin receptors</u>**: Thiazides do not block insulin receptors.",
-            "D": "**<u>They inhibit renal glucose excretion</u>**: Thiazides do not reduce glucose excretion."
+            "A": "Direct glucagon stimulation is not the established explanation.",
+            "B": "Potassium depletion can impair insulin secretion; other mechanisms also contribute.",
+            "C": "Direct blockade of insulin receptors is not the mechanism.",
+            "D": "Thiazides do not directly inhibit renal glucose excretion."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -26270,12 +26270,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Increased distal H+ secretion",
-          "rationale": "Aldosterone rises and the collecting duct secretes more H+ and K+ (contraction alkalosis).",
+          "rationale": "Loop and thiazide diuretics increase distal sodium delivery and activate the renin–angiotensin–aldosterone system, promoting distal hydrogen and potassium secretion. Chloride and potassium depletion can sustain bicarbonate retention; this is not explained solely by volume contraction. Human furosemide experiments showed chloride repletion can correct alkalosis without restoring plasma volume. (PMIDs 2450456, 3039234.)",
           "choiceRationales": {
-            "A": "**<u>They make the kidney retain chloride</u>**: Diuretics increase chloride loss.",
-            "B": "**<u>They block bicarbonate secretion</u>**: Diuretics do not block bicarbonate secretion.",
-            "C": "**<u>Increased distal H+ secretion</u>**: More distal sodium and raised aldosterone increase H+ and K+ secretion, with contraction alkalosis.",
-            "D": "**<u>They inhibit carbonic anhydrase</u>**: Carbonic anhydrase inhibition by acetazolamide causes acidosis."
+            "A": "These drugs cause chloride loss rather than initial chloride retention.",
+            "B": "There is no direct transporter blockade of bicarbonate secretion, although chloride depletion may impede renal bicarbonate excretion.",
+            "C": "Increased distal sodium delivery and aldosterone promote hydrogen secretion; chloride and potassium depletion help sustain alkalosis.",
+            "D": "Acetazolamide inhibits carbonic anhydrase and promotes bicarbonate loss, causing metabolic acidosis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -26833,12 +26833,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Anuric renal failure and heart failure",
-          "rationale": "If it cannot be excreted, mannitol expands blood volume and can cause pulmonary edema.",
+          "rationale": "Established anuria and severe pulmonary congestion or pulmonary edema are contraindications to IV mannitol; extracellular fluid expansion can precipitate or aggravate heart failure. Stable heart failure without congestion is not equivalent to every labeled contraindication. Routine mannitol for rhabdomyolysis-associated kidney injury prevention is not advised; evidence has not shown renal benefit. (DailyMed OSMITROL prescribing information; EAST guideline PMID 34836603.)",
           "choiceRationales": {
-            "A": "Acute **<u>glaucoma</u>** is an indication.",
-            "B": "It can cause **<u>fluid overload</u>**.",
-            "C": "Raised ICP is an **<u>indication</u>**.",
-            "D": "Some use it **<u>there</u>** with good urine flow."
+            "A": "Reduction of elevated intraocular pressure is a recognized indication in appropriately selected patients.",
+            "B": "Anuria prevents clearance; severe pulmonary congestion makes extracellular fluid expansion hazardous.",
+            "C": "Selected patients with raised intracranial pressure may receive mannitol, subject to clinical contraindications and monitoring.",
+            "D": "Mannitol is not recommended routinely for rhabdomyolysis-associated acute kidney injury prevention, but this is distinct from the labeled contraindications in B."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -27423,12 +27423,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Blocking distal sodium uptake",
-          "rationale": "Sequential nephron blockade overcomes distal adaptation, but electrolytes must be watched closely.",
+          "rationale": "Metolazone is a thiazide-like diuretic that inhibits compensatory distal tubular sodium reabsorption after loop blockade. Sequential nephron blockade increases natriuresis but risks hyponatremia, hypokalemia and deteriorating renal function. In heart failure, reserve combination therapy for inadequate response to moderate or high doses of loop diuretic. (2022 AHA/ACC/HFSA guideline, doi:10.1161/CIR.0000000000001063.)",
           "choiceRationales": {
-            "A": "**<u>Raising furosemide absorption</u>**: Metolazone does not change furosemide absorption.",
-            "B": "**<u>Blocking aldosterone receptors</u>**: Aldosterone receptor blockade is spironolactone.",
-            "C": "**<u>Raising the GFR</u>**: Metolazone does not raise GFR.",
-            "D": "**<u>Blocking distal sodium uptake</u>**: Sequential nephron blockade overcomes distal adaptation to loop diuretics."
+            "A": "The benefit comes from an additional nephron site, not improved furosemide absorption.",
+            "B": "Mineralocorticoid antagonists block aldosterone signaling; metolazone is thiazide-like.",
+            "C": "Raising GFR is not the mechanism; renal function can deteriorate during aggressive diuresis.",
+            "D": "Blocking distal sodium reabsorption offsets adaptation to loop diuretics and augments natriuresis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

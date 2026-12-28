@@ -4007,12 +4007,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Differentiation and mitoses",
-          "rationale": "Stage, not grade, uses size and spread.",
+          "rationale": "Histologic grade estimates biological aggressiveness from microscopic features, often including differentiation and proliferation or mitotic activity. Specific grading criteria vary by tumor type and may include architecture or necrosis. Anatomical stage instead describes tumor extent and spread, although some prognostic staging systems incorporate grade or biomarkers. (NCI Tumor Grade.)",
           "choiceRationales": {
-            "A": "**<u>Size of the primary tumor</u>**, **<u>Spread to regional lymph nodes</u>** and **<u>Distant metastasis</u>**: Tumor size, nodal spread and metastasis determine stage, not grade.",
-            "B": "**<u>Differentiation and mitoses</u>**: Grade is based on differentiation and mitotic activity.",
-            "C": "**<u>Size of the primary tumor</u>**, **<u>Spread to regional lymph nodes</u>** and **<u>Distant metastasis</u>**: Tumor size, nodal spread and metastasis determine stage, not grade.",
-            "D": "**<u>Size of the primary tumor</u>**, **<u>Spread to regional lymph nodes</u>** and **<u>Distant metastasis</u>**: Tumor size, nodal spread and metastasis determine stage, not grade."
+            "A": "Primary tumor extent contributes to anatomical stage.",
+            "B": "Differentiation and mitotic activity are common histologic grading features; exact criteria are tumor-specific.",
+            "C": "Regional nodal involvement contributes to anatomical stage.",
+            "D": "Distant metastasis is a staging feature."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -8479,12 +8479,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Large, friable and destructive",
-          "rationale": "They can embolize to brain, kidney and spleen.",
+          "rationale": "Infective endocarditis characteristically produces friable vegetations containing infected thrombotic material, sometimes with valve destruction or perivalvular abscess. Size varies and small vegetations may also be infective. Left-sided lesions may embolize into systemic organs such as brain, kidney and spleen; right-sided lesions may produce septic pulmonary emboli. (2023 ESC endocarditis guideline; PMIDs 35416004, 34971762.)",
           "choiceRationales": {
-            "A": "**<u>Small and beady along closure lines</u>**: Small beady vegetations on closure lines describe rheumatic fever.",
-            "B": "**<u>Calcified nodules</u>**: Calcified nodules describe degenerative valve disease.",
-            "C": "**<u>Small and sterile on both surfaces</u>**: Small sterile vegetations on both surfaces describe Libman-Sacks endocarditis.",
-            "D": "**<u>Large, friable and destructive</u>**: Infective vegetations are bulky, friable and can destroy the valve and embolize."
+            "A": "Small verrucae along valve closure lines typify acute rheumatic valvulitis.",
+            "B": "Calcified nodules are characteristic of calcific valve degeneration.",
+            "C": "Sterile vegetations on either valve surface suggest Libman–Sacks endocarditis rather than infection.",
+            "D": "Friable infected vegetations may be bulky and destructive, although not every lesion is large."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9177,12 +9177,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Usual interstitial pneumonia",
-          "rationale": "Honeycombing develops at the lung bases. It shows patchy fibrosis and fibroblastic foci.",
+          "rationale": "Usual interstitial pneumonia (UIP) is the characteristic histologic pattern in IPF. It shows patchy subpleural or paraseptal fibrosis, architectural remodeling, fibroblastic foci and possible honeycombing. UIP is a pattern rather than an etiologic diagnosis; other fibrosing diseases can produce it and clinical evaluation must exclude alternative causes. (2022 ATS/ERS/JRS/ALAT guideline PMC9851481.)",
           "choiceRationales": {
-            "A": "**<u>Usual interstitial pneumonia</u>**: IPF shows a UIP pattern of patchy fibrosis, fibroblastic foci and basal honeycombing.",
-            "B": "**<u>Hyaline membranes</u>**: Hyaline membranes are seen in ARDS.",
-            "C": "**<u>Non-necrotizing epithelioid granulomas</u>**: Non-necrotizing granulomas are seen in sarcoidosis.",
-            "D": "**<u>Eosinophilic infiltrates</u>**: Eosinophilic infiltrates are seen in eosinophilic pneumonia."
+            "A": "UIP is the typical pattern of IPF, with heterogeneous peripheral fibrosis and fibroblastic foci.",
+            "B": "Hyaline membranes suggest acute diffuse alveolar damage.",
+            "C": "Non-necrotizing granulomas suggest a granulomatous process such as sarcoidosis.",
+            "D": "Eosinophilic infiltration suggests eosinophilic lung disease rather than classic UIP."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -11655,12 +11655,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Immunity from vaccination",
-          "rationale": "Vaccination produces only anti-HBs.",
+          "rationale": "Isolated anti-HBs positivity with negative HBsAg and total anti-HBc is the typical pattern after hepatitis B vaccination. Protection is interpreted with a documented completed series and an appropriate antibody response; recently administered HBIG can also produce passive anti-HBs. Resolved natural infection usually retains anti-HBc. (CDC 2023 HBV screening recommendations, MMWR rr7201a1; CDC Pink Book chapter 10.)",
           "choiceRationales": {
-            "A": "",
-            "B": "HBsAg would be positive.",
-            "C": "Anti-HBc would be positive.",
-            "D": "HBsAg would be positive."
+            "A": "Vaccine-induced surface antibody without core antibody is the characteristic pattern, interpreted with vaccination history.",
+            "B": "Acute infection usually has HBsAg and IgM anti-HBc; neither is supported by this profile.",
+            "C": "Resolved natural infection usually has total anti-HBc along with anti-HBs.",
+            "D": "Chronic infection generally has persistent HBsAg and total anti-HBc; this profile does not fit usual chronic infection."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

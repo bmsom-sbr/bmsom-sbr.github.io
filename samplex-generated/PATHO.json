@@ -6009,9 +6009,9 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Acute tubular necrosis",
-          "rationale": "Mercury: gut ulceration with bloody diarrhea, acute tubular necrosis, and nephrotic syndrome with chronic exposure.",
+          "rationale": "An acute nephrotoxic mercury exposure, especially to inorganic salts, can injure renal tubular epithelium and cause acute tubular injury or necrosis. Exposure-related renal lesions also include glomerular disease with nephrotic syndrome after longer exposure, commonly membranous nephropathy in reported cohorts. The chemical form, dose and duration influence the pattern. (PMIDs 7041618, 35694560, 20089494.)",
           "choiceRationales": {
-            "A": "**<u>Acute tubular necrosis</u>**: Mercury injures tubules, causing acute tubular necrosis and renal failure; chronic exposure can cause nephrotic syndrome.",
+            "A": "Acute toxic tubular epithelial injury can produce acute kidney injury; longer mercury exposure can instead produce a glomerular nephrotic pattern.",
             "B": "**<u>Renal cell carcinoma</u>**: Renal cell carcinoma is linked to smoking and cadmium, not acute mercury.",
             "C": "**<u>Uric acid kidney stones</u>**: Uric acid stones come from high uric acid levels, not mercury.",
             "D": "**<u>Papillary necrosis from analgesics</u>**: Papillary necrosis follows long-term analgesic use and diabetes."
@@ -10021,12 +10021,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Is aggressive and recurs",
-          "rationale": "It shows a palisaded basal layer and parakeratin. Multiple cysts suggest Gorlin syndrome.",
+          "rationale": "The odontogenic keratocyst is a developmental jaw cyst with locally aggressive growth and meaningful recurrence risk. Classic histology includes a thin corrugated parakeratinized lining and palisaded basal cells; satellite cysts or basal budding can contribute to recurrence. Risk varies with lesion features and treatment. Multiple lesions may suggest nevoid basal cell carcinoma syndrome. (PMIDs 38690256, 27050804.)",
           "choiceRationales": {
-            "A": "",
-            "B": "It recurs often.",
-            "C": "Developmental.",
-            "D": "Not malignant."
+            "A": "Locally aggressive expansion and recurrence distinguish this cyst from many other developmental odontogenic cysts.",
+            "B": "Recurrence is well documented, especially in some lesions with basal budding or satellite cysts; removal does not guarantee cure.",
+            "C": "It is a developmental odontogenic cyst, not primarily an inflammatory cyst.",
+            "D": "Locally aggressive behavior does not make it an intrinsically malignant lesion."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -11835,12 +11835,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Pipestem periportal fibrosis",
-          "rationale": "Eggs lodge in portal vein branches. Portal hypertension follows.",
+          "rationale": "Eggs trapped in small portal venules provoke host granulomatous inflammation, followed by concentric periportal fibrosis. In hepatosplenic S. mansoni disease, Symmers pipestem fibrosis causes presinusoidal portal hypertension, splenomegaly and varices; it is distinct from the nodular architectural remodeling of ordinary cirrhosis. (PMIDs 717638, 23435257.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Not typical.",
-            "C": "Not typical.",
-            "D": "Not typical."
+            "A": "Egg-related granulomas scar around portal tracts, producing characteristic Symmers pipestem fibrosis with presinusoidal portal hypertension.",
+            "B": "Steatosis is not the characteristic hepatic lesion caused by trapped schistosome eggs.",
+            "C": "An adenoma is a benign hepatocellular neoplasm, not egg-induced periportal scarring.",
+            "D": "Regenerative nodules with diffuse architectural distortion describe cirrhosis; the classic schistosomal lesion is periportal rather than nodular."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -12533,12 +12533,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Human T-lymphotropic virus 1",
-          "rationale": "It is endemic in Japan and the Caribbean.",
+          "rationale": "HTLV-1 is an oncogenic retrovirus associated with adult T-cell leukemia/lymphoma. Persistent proviral integration and expansion of infected mature T-cell clones can eventually lead to malignant transformation, but only a minority of infected people develop ATL. Clonal expansion by itself is not sufficient to establish malignancy. (PMIDs 24735963, 29296760, 25219595.)",
           "choiceRationales": {
             "A": "**<u>Human herpesvirus 8</u>**: HHV-8 causes Kaposi sarcoma and primary effusion lymphoma.",
             "B": "**<u>Human immunodeficiency virus</u>**: HIV predisposes to B-cell lymphomas.",
             "C": "**<u>Epstein-Barr virus</u>**: EBV causes Burkitt and other B-cell lymphomas.",
-            "D": "**<u>Human T-lymphotropic virus 1</u>**: HTLV-1 causes adult T-cell leukemia/lymphoma, endemic in Japan and the Caribbean."
+            "D": "HTLV-1 drives a mature T-cell malignancy after multistep evolution in a small subset of chronically infected individuals."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

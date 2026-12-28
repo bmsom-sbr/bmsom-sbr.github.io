@@ -39862,12 +39862,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Resistance develops rapidly",
-          "rationale": "Flucytosine is combined with amphotericin B for induction; its toxicity is bone marrow suppression.",
+          "rationale": "Resistance can develop when flucytosine is given by itself, so cryptococcal meningitis induction uses combination therapy. Flucytosine reaches CSF and is converted within susceptible fungi to fluorinated metabolites that disrupt nucleic acid synthesis. Myelosuppression is an important host toxicity, especially with accumulation in renal impairment. (DailyMed flucytosine label.)",
           "choiceRationales": {
             "A": "**<u>It is only available topically</u>**: Flucytosine is given orally.",
             "B": "**<u>It does not enter the CSF</u>**: Flucytosine enters the CSF well.",
-            "C": "**<u>It is too nephrotoxic alone</u>**: Its main toxicity is bone marrow suppression, not nephrotoxicity.",
-            "D": "**<u>Resistance develops rapidly</u>**: Resistance emerges quickly with monotherapy, so it is combined with amphotericin B."
+            "C": "Marrow toxicity is important; renal impairment increases flucytosine accumulation, but resistance is the reason to avoid monotherapy.",
+            "D": "Flucytosine monotherapy selects resistant fungi, whereas combination treatment limits this risk and improves antifungal activity."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -42000,11 +42000,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "PfCRT mutations",
-          "rationale": "PfCRT mutations pump chloroquine out of the parasite food vacuole; DHFR mutations cause pyrimethamine resistance.",
+          "rationale": "Resistance-conferring variants of PfCRT on the parasite digestive vacuole membrane transport chloroquine out of the acidic vacuole, lowering drug accumulation at its site of action. This differs from DHFR alterations in resistance to antifolate therapy. Transport experiments directly support drug efflux by mutant PfCRT rather than a nonspecific change in vacuolar pH alone. (PMIDs 19779197, 20598081, 26420308.)",
           "choiceRationales": {
             "A": "**<u>Loss of thymidine kinase</u>**: Thymidine kinase loss is linked to antiviral resistance.",
             "B": "**<u>Altered PBPs</u>**: Altered PBPs cause beta-lactam resistance in bacteria.",
-            "C": "**<u>PfCRT mutations</u>**: PfCRT mutations pump chloroquine out of the parasite food vacuole.",
+            "C": "Resistance-associated PfCRT variants reduce chloroquine accumulation by transporting it out of the digestive vacuole.",
             "D": "**<u>DHFR mutations</u>**: DHFR mutations cause pyrimethamine resistance."
           },
           "questionBankCategory": "GENERATED",
@@ -42795,9 +42795,9 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Paromomycin",
-          "rationale": "Metronidazole does not clear cysts in the bowel lumen.",
+          "rationale": "Metronidazole treats invasive Entamoeba histolytica tissue infection, but it is not sufficient to eradicate luminal organisms. A luminal amebicide such as paromomycin is subsequently needed to clear residual intestinal infection and reduce recurrence or transmission. Paromomycin alone is not adequate for an invasive liver abscess. (CDC Yellow Book, Amebiasis.)",
           "choiceRationales": {
-            "A": "A luminal agent such as paromomycin clears cysts left in the colon after **<u>metronidazole</u>**.",
+            "A": "Paromomycin acts in the bowel lumen after tissue-active therapy; it is not a substitute for metronidazole or tinidazole in an abscess.",
             "B": "**<u>Chloroquine</u>** was once used for hepatic amebiasis but does not clear luminal cysts.",
             "C": "**<u>Albendazole</u>** treats roundworms and some tapeworms; it has no activity against Entamoeba.",
             "D": "**<u>Praziquantel</u>** treats flukes and tapeworms, not amebae."
@@ -44096,12 +44096,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Rescue normal cells past DHFR",
-          "rationale": "Urine alkalinization and hydration also speed methotrexate excretion.",
+          "rationale": "Leucovorin supplies reduced folate downstream of DHFR inhibition, limiting high-dose methotrexate damage to normal marrow and gastrointestinal cells. Rescue timing and duration depend on methotrexate clearance and renal function. Hydration and urine alkalinization address crystallization and renal elimination; they do not replace folate rescue. (FDA leucovorin calcium prescribing information.)",
           "choiceRationales": {
-            "A": "**<u>Leucovorin</u>** is already-reduced folate, so normal cells can make DNA even though DHFR is blocked.",
+            "A": "Reduced folate bypasses the DHFR block to support DNA synthesis in normal cells; the rescue schedule is individualized using methotrexate levels.",
             "B": "Leucovorin lowers **<u>methotrexate</u>** toxicity; with 5-FU it boosts effect, but that is a different use.",
             "C": "**<u>Hemorrhagic cystitis</u>** is prevented by mesna with cyclophosphamide or ifosfamide.",
-            "D": "Excretion is sped up by hydration and alkalinizing the urine, not by **<u>leucovorin</u>**."
+            "D": "Hydration and urine alkalinization support renal elimination and prevent precipitation; leucovorin instead provides folate rescue."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -44300,11 +44300,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Cytarabine",
-          "rationale": "Cytarabine (ara-C) is a pyrimidine antimetabolite; 5-FU and capecitabine are equivalent options for colon cancer.",
+          "rationale": "Cytarabine is converted by intracellular kinases to ara-CTP, which inhibits DNA polymerase and is incorporated into DNA, impairing elongation. Activity is greatest during S phase, explaining its role in AML regimens. Cisplatin forms DNA adducts; vincristine disrupts mitosis; doxorubicin targets topoisomerase II. (DailyMed cytarabine prescribing information.)",
           "choiceRationales": {
             "A": "Cisplatin **<u>cross-links</u>** DNA.",
             "B": "Vincristine blocks **<u>microtubules</u>**.",
-            "C": "**<u>Cytarabine</u>** inhibits DNA polymerase and chain elongation.",
+            "C": "The active nucleotide ara-CTP competes with normal DNA precursors, inhibits DNA polymerase and impairs chain elongation during DNA synthesis.",
             "D": "Doxorubicin intercalates and inhibits **<u>topoisomerase II</u>**."
           },
           "questionBankCategory": "GENERATED",
@@ -44361,12 +44361,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Dilated cardiomyopathy",
-          "rationale": "Risk rises with cumulative dose; dexrazoxane reduces it.",
+          "rationale": "Doxorubicin can cause cumulative-dose-related cardiomyopathy, with left ventricular systolic dysfunction and heart failure developing during therapy or years later. Risk is also influenced by other cardiotoxic treatments. Assess cardiac function before, during and after therapy; dexrazoxane reduces risk in selected regimens, but does not eliminate it. (DailyMed doxorubicin and dexrazoxane prescribing information.)",
           "choiceRationales": {
             "A": "**<u>Hemorrhagic cystitis</u>**: Hemorrhagic cystitis is caused by cyclophosphamide.",
             "B": "**<u>Progressive pulmonary fibrosis</u>**: Pulmonary fibrosis is caused by bleomycin.",
             "C": "**<u>Peripheral neuropathy</u>**: Peripheral neuropathy is caused by vincristine.",
-            "D": "**<u>Dilated cardiomyopathy</u>**: Doxorubicin causes cumulative, dose-related dilated cardiomyopathy."
+            "D": "Cumulative anthracycline exposure can cause delayed left ventricular dysfunction and dilated cardiomyopathy; risk rises with total dose."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

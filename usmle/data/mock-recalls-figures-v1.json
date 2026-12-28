@@ -563,6 +563,15 @@
         "page": 32,
         "sourceItem": "2014 Q333 — related concept, independently authored waveform (not recovered source figure)"
       }
+    ],
+    "MOCK-RECON-ALEP14-P182-FLOW": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60182-1.jpg",
+        "phase": "question",
+        "caption": "Flow cytometry plot (illustrative chart from the source archive).",
+        "page": 182,
+        "sourceItem": "Aleppo 2014 Q1"
+      }
     ]
   },
   "displayCorrections": {

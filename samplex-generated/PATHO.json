@@ -9812,12 +9812,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Is more often dysplastic",
-          "rationale": "Red lesions are more worrying than white ones. It is much more likely to show dysplasia or carcinoma.",
+          "rationale": "Oral erythroplakia is a persistent red mucosal patch not readily attributable to another condition. Compared with conventional homogeneous leukoplakia, it is much more likely to harbor high-grade dysplasia or carcinoma at biopsy: in a classic series of 58 specimens, 91% showed severe dysplasia, carcinoma in situ or invasive carcinoma. The degree of dysplasia cannot be established from surface color alone. (PMIDs 1182656 and 17823667.)",
           "choiceRationales": {
-            "A": "**<u>Is less often malignant</u>**: Erythroplakia is more, not less, often malignant.",
-            "B": "**<u>Is caused by Candida infection</u>** and **<u>Scrapes off easily</u>**: A lesion from Candida that scrapes off is thrush, not erythroplakia.",
-            "C": "**<u>Is more often dysplastic</u>**: Erythroplakia is much more likely than leukoplakia to show dysplasia or carcinoma.",
-            "D": "**<u>Is caused by Candida infection</u>** and **<u>Scrapes off easily</u>**: A lesion from Candida that scrapes off is thrush, not erythroplakia."
+            "A": "Erythroplakia is more often associated with advanced dysplasia or carcinoma than conventional homogeneous leukoplakia.",
+            "B": "Candidiasis is an alternative diagnosis for an oral red or white lesion, not the defining cause of erythroplakia.",
+            "C": "A red mucosal patch meeting erythroplakia criteria has a high probability of dysplasia or carcinoma on biopsy.",
+            "D": "Scrapable white pseudomembranes suggest candidiasis; erythroplakia is a mucosal red patch rather than a removable coating."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9963,12 +9963,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "The crown of an unerupted tooth",
-          "rationale": "It is lined by thin squamous epithelium. It is often a wisdom tooth.",
+          "rationale": "A dentigerous cyst is a developmental odontogenic cyst that encloses the crown of an unerupted tooth, characteristically attaching near the cementoenamel junction. It frequently involves impacted mandibular third molars. Radiographic appearance can overlap ameloblastoma and odontogenic keratocyst, so clinicopathologic correlation is important. (Imaging series PMID 38165531; PMID 24380070.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Not typical.",
-            "C": "Not dental.",
-            "D": "Periapical cyst."
+            "A": "The cyst surrounds an unerupted crown and attaches at the cementoenamel junction, forming a pericoronal radiolucency.",
+            "B": "A dentigerous cyst is primarily pericoronal, not a cyst limited to the root of an erupted tooth.",
+            "C": "Salivary duct obstruction produces salivary retention lesions, not a developmental odontogenic cyst.",
+            "D": "A radicular or periapical cyst is associated with a nonvital tooth apex rather than an unerupted crown."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -10443,12 +10443,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Epithelium in a myxoid stroma",
-          "rationale": "It is the most common salivary tumor and recurs if not fully removed. It also has myoepithelial cells and cartilage-like areas.",
+          "rationale": "Pleomorphic adenoma is a benign salivary gland neoplasm composed of epithelial and modified myoepithelial cells in variable myxoid, chondroid or hyalinized matrix. The apparently mesenchymal-like matrix is largely produced by the neoplastic epithelial/myoepithelial component. Architecture varies across tumors, so not every specimen has conspicuous cartilage-like stroma. (Histopathology series PMID 19179950; ultrastructural/IHC study PMID 6209992.)",
           "choiceRationales": {
             "A": "**<u>Oncocytes over lymphoid tissue</u>**: Oncocytes over lymphoid tissue describe Warthin tumor.",
             "B": "**<u>Basaloid cells around nerves</u>**: Basaloid cells around nerves describe adenoid cystic carcinoma.",
             "C": "**<u>Squamous and mucous cells</u>**: Squamous and mucous cells describe mucoepidermoid carcinoma.",
-            "D": "**<u>Epithelium in a myxoid stroma</u>**: Pleomorphic adenoma mixes epithelial and myoepithelial cells with myxoid and cartilage-like stroma."
+            "D": "Epithelial and myoepithelial cells are intermingled with variable myxoid or chondromyxoid matrix, the classic pleomorphic adenoma pattern."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -10503,10 +10503,10 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Oncocytes over lymphoid stroma",
-          "rationale": "It occurs almost only in the parotid, often in smokers. The epithelium is double-layered.",
+          "rationale": "Warthin tumor is a benign salivary epithelial neoplasm, usually located in the parotid. It has papillary and cystic structures lined by two layers of oncocytic epithelium, supported by prominent lymphoid tissue often containing germinal centers. The bilayered architecture distinguishes it from Warthin-like variants of mucoepidermoid carcinoma, which may also contain lymphoid stroma. (PMIDs 39255670, 34124768 and 35879827.)",
           "choiceRationales": {
             "A": "**<u>Zymogen-filled acinar cells</u>**: Zymogen-filled cells describe acinic cell carcinoma.",
-            "B": "**<u>Oncocytes over lymphoid stroma</u>**: Warthin tumor has double-layered oncocytic epithelium over lymphoid stroma.",
+            "B": "Two-layered oncocytic epithelium forming papillary cystic structures with lymphoid stroma and often germinal centers is characteristic.",
             "C": "**<u>Mixed mucous and squamous cells</u>**: Mucous and squamous cells describe mucoepidermoid carcinoma.",
             "D": "**<u>Myxoid stroma with islands of cartilage</u>**: Myxoid stroma with cartilage describes pleomorphic adenoma."
           },
@@ -10565,12 +10565,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Perineural invasion",
-          "rationale": "It has a cribriform, Swiss-cheese pattern.",
+          "rationale": "Adenoid cystic carcinoma of salivary gland origin has a propensity for perineural invasion, which can cause burning or neuralgia-like pain. Pain is not obligatory, and its presence or absence does not prove whether nerves are involved. The tumor may exhibit tubular, cribriform or solid patterns; local recurrence and late distant spread may occur despite relatively slow growth. (Minor salivary gland cohort PMID 21396798; head and neck cohort PMID 24166847.)",
           "choiceRationales": {
-            "A": "**<u>Perineural invasion</u>**: Adenoid cystic carcinoma spreads along nerves, causing pain.",
-            "B": "**<u>Rapid tumor growth</u>**: It grows slowly.",
+            "A": "Perineural invasion is characteristic and can produce neuralgia-like pain; some tumors with invasion may be painless.",
+            "B": "Growth may be relatively slow, but the tumor can still infiltrate locally and metastasize; rapid growth is not the classic explanation for pain.",
             "C": "**<u>Cartilaginous stroma</u>**: Cartilage is a feature of pleomorphic adenoma.",
-            "D": "**<u>Secondary infection</u>**: Infection is not the cause of pain."
+            "D": "Secondary infection is not the characteristic explanation; invasion of nerves is the relevant tumor feature."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

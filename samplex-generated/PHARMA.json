@@ -24557,11 +24557,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Raise levels by blocking tubular secretion",
-          "rationale": "Probenecid inhibits organic anion transport, prolonging penicillin action.",
+          "rationale": "Probenecid inhibits renal organic-anion transport involved in the proximal tubular secretion of penicillin. By decreasing secretion, it increases exposure and prolongs circulating concentrations of susceptible penicillins; this is a pharmacokinetic interaction, not inhibition of bacterial resistance or protection against allergy. The magnitude varies among drugs, and increased exposure may also increase adverse reactions. (DailyMed probenecid set ID f2375d90-4132-4fb6-aee7-c4f9d11e98d5.)",
           "choiceRationales": {
             "A": "**<u>Beta-lactamase</u>** is blocked by clavulanate or tazobactam, not probenecid.",
             "B": "**<u>Probenecid</u>** has no effect on penicillin allergy.",
-            "C": "**<u>Probenecid</u>** blocks the organic anion transporter that secretes penicillin, so blood levels stay higher.",
+            "C": "Inhibiting proximal tubular organic-anion secretion decreases penicillin renal clearance, usually increasing plasma concentrations. This effect varies by antibiotic.",
             "D": "**<u>Probenecid</u>** slows penicillin excretion rather than speeding it up."
           },
           "questionBankCategory": "GENERATED",
@@ -49173,12 +49173,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Exercising the limb or local heat",
-          "rationale": "More blood flow speeds absorption.",
+          "rationale": "Heat and exercise near a subcutaneous insulin depot can accelerate insulin absorption; healthy-volunteer and patient studies show effects vary by injection site, formulation and intervention. Increased tissue perfusion may contribute but is not the sole determinant: exercise and massage can accelerate absorption independently of measured blood flow. This may increase hypoglycemia risk, so avoid intentionally altering depot conditions without guidance. (PMIDs 7049512, 3542450, 25883166.)",
           "choiceRationales": {
             "A": "Lipohypertrophied tissue absorbs **<u>insulin</u>** slowly and erratically.",
             "B": "Cold skin reduces **<u>blood flow</u>** and slows absorption.",
             "C": "The resting thigh absorbs more slowly than the abdomen.",
-            "D": "Exercise and heat raise **<u>local blood flow</u>**, so insulin is absorbed faster."
+            "D": "Exercise of the injected limb or local heating can accelerate absorption; the effect is variable and not explained solely by increased blood flow."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -49234,10 +49234,10 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "It precipitates and dissolves slowly",
-          "rationale": "Its acidic solution forms microprecipitates under the skin; it should not be mixed with other insulins.",
+          "rationale": "Insulin glargine U-100 is formulated as an acidic solution that becomes less soluble when neutralized in subcutaneous tissue. The resulting microprecipitates release insulin gradually, producing a flatter, prolonged basal profile compared with NPH; it is relatively peakless, not perfectly constant in every patient. The LANTUS label advises against mixing or diluting it with other insulins. (DailyMed LANTUS set ID f2149727-c2df-41b0-97f1-45ea75e0aa1a.)",
           "choiceRationales": {
             "A": "Protamine is what slows **<u>NPH insulin</u>**.",
-            "B": "Glargine is soluble at **<u>acidic pH</u>** but forms microprecipitates at tissue pH, which dissolve slowly.",
+            "B": "Neutralization of glargine's acidic formulation in subcutaneous tissue produces microprecipitates that slowly release insulin, yielding a relatively flat basal profile.",
             "C": "**<u>Albumin</u>** binding is how detemir is prolonged.",
             "D": "**<u>Monomers</u>** are absorbed quickly; that describes rapid-acting analogs."
           },
@@ -49622,12 +49622,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Glibenclamide (glyburide)",
-          "rationale": "It has active metabolites cleared by the kidney.",
+          "rationale": "Glibenclamide (glyburide) is longer acting than several other sulfonylureas and can produce severe or prolonged hypoglycemia, particularly in older adults and in renal or hepatic impairment. Shorter-acting glipizide may have lower prolonged hypoglycemia risk, but every sulfonylurea can cause hypoglycemia; selection depends on the clinical context. (DailyMed glyburide set ID bc8df889-25e0-49a0-bbec-a3dfae8bbb8a; PMID 9399622.)",
           "choiceRationales": {
-            "A": "Gliclazide carries a lower **<u>hypoglycemia</u>** risk and is often preferred.",
-            "B": "**<u>Glipizide</u>** is shorter acting and safer in the elderly.",
-            "C": "**<u>Glibenclamide</u>** is long acting with active metabolites, so it causes prolonged hypoglycemia in older people.",
-            "D": "Tolbutamide is **<u>short acting</u>** and less likely to cause prolonged lows."
+            "A": "Gliclazide can cause hypoglycemia but generally has less prolonged-risk concern than glyburide.",
+            "B": "Glipizide is shorter acting; hypoglycemia remains possible, particularly with inadequate food intake or impaired renal function.",
+            "C": "Glyburide is longer acting, and older adults with impaired clearance are especially susceptible to prolonged or severe hypoglycemia.",
+            "D": "Tolbutamide is shorter acting but still stimulates insulin secretion and can cause hypoglycemia."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -49895,12 +49895,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Activating PPAR-gamma in fat tissue",
-          "rationale": "Gene changes take weeks, so its full effect is delayed.",
+          "rationale": "Pioglitazone is a thiazolidinedione agonist of the nuclear receptor PPAR-gamma. It changes transcription of genes involved in insulin-responsive glucose and lipid metabolism, improving peripheral insulin sensitivity and reducing hepatic glucose output. It requires the presence of insulin and does not directly stimulate pancreatic insulin release. Its genomic action contributes to a delayed full clinical effect. (DailyMed pioglitazone set ID c5c81c67-90cf-4e64-acb5-58b0358fa742, section 12.1.)",
           "choiceRationales": {
             "A": "Blocking SGLT2 is how gliflozins such as **<u>empagliflozin</u>** work.",
             "B": "Inhibiting alpha-glucosidase is how **<u>acarbose</u>** slows carbohydrate absorption.",
             "C": "Closing KATP channels is how **<u>sulfonylureas</u>** release insulin.",
-            "D": "Pioglitazone activates PPAR-gamma, changing gene expression to **<u>improve insulin sensitivity</u>**."
+            "D": "PPAR-gamma activation modifies gene transcription in insulin-responsive tissues and improves insulin sensitivity without directly stimulating insulin secretion."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

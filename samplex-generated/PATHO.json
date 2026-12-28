@@ -500,11 +500,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Saponification of fat by lipase",
-          "rationale": "This enzymatic fat necrosis is visible at surgery.",
+          "rationale": "Pancreatic lipolytic enzymes hydrolyze triglycerides in adjacent adipose tissue, releasing fatty acids. Their calcium salts form insoluble, chalky deposits in areas of enzymatic fat necrosis. (PMIDs 7279784, 7829678.)",
           "choiceRationales": {
             "A": "**<u>Coagulation of tissue proteins</u>**: Protein coagulation is coagulative necrosis.",
             "B": "**<u>Iron deposition from old bleeding</u>**: Iron deposition from bleeding is hemosiderin, which is brown.",
-            "C": "**<u>Saponification of fat by lipase</u>**: Released lipase splits fat, and fatty acids bind calcium to form chalky soaps.",
+            "C": "Lipolysis releases fatty acids that bind calcium and form insoluble calcium soaps; these produce chalky white fat-necrosis foci.",
             "D": "**<u>Caseation within granulomas</u>**: Caseation is seen in granulomas, not pancreatitis."
           },
           "questionBankCategory": "GENERATED",
@@ -887,12 +887,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Recycling their own organelles",
-          "rationale": "It is a key process in atrophy.",
+          "rationale": "During starvation, autophagic sequestration and lysosomal breakdown of intracellular constituents supply metabolites and help maintain cellular homeostasis. This can support survival but is not always sufficient to prevent cell death. (ATG5 inducible deletion and expression study, PMID 22981315.)",
           "choiceRationales": {
-            "A": "**<u>Activating inflammation</u>**: Autophagy does not activate inflammation.",
-            "B": "**<u>Recycling their own organelles</u>**: Autophagy digests the cell's own organelles to supply nutrients.",
-            "C": "**<u>Releasing mitochondrial cytochrome c</u>**: Cytochrome c release triggers apoptosis.",
-            "D": "**<u>Increasing cell division</u>**: Starving cells shrink rather than divide."
+            "A": "Autophagy can regulate inflammatory signaling, but nutrient recycling is the relevant survival mechanism here.",
+            "B": "Delivery of cytoplasmic constituents and organelles to lysosomes permits recycling of metabolites during nutrient deprivation.",
+            "C": "Mitochondrial cytochrome c release into the cytosol activates the intrinsic apoptotic pathway.",
+            "D": "Increasing cell division is not the principal response that supplies nutrients during starvation."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1703,12 +1703,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Inert material like sutures",
-          "rationale": "Immune granulomas form against persistent antigens like TB. The material cannot be digested.",
+          "rationale": "A foreign-body granuloma forms around material such as suture fragments that is difficult for macrophages to clear; giant cells may form around it. Immune granulomas may form against persistent microbial or other antigens. Inhaled antigens can cause hypersensitivity pneumonitis with poorly formed granulomas, so not every inhaled-antigen response is an immediate allergy. (ATS/JRS/ALAT adult HP guideline PMC7397797.)",
           "choiceRationales": {
-            "A": "**<u>Inhaled allergens</u>**: Inhaled allergens cause type I hypersensitivity, not granulomas.",
-            "B": "**<u>Mycobacteria and fungi</u>**: Mycobacteria and fungi cause immune granulomas.",
-            "C": "**<u>Circulating immune complexes</u>**: Immune complexes cause vasculitis, not granulomas.",
-            "D": "**<u>Inert material like sutures</u>**: Foreign body granulomas form around inert material that macrophages cannot digest."
+            "A": "Ordinary immediate allergy differs from a foreign-body response, but inhaled antigens may also cause immune granulomas in hypersensitivity pneumonitis.",
+            "B": "Persistent microbial antigens can cause immune granulomas rather than the classic suture-associated foreign-body reaction.",
+            "C": "Immune-complex injury is not the usual mechanism for a granuloma surrounding a retained suture.",
+            "D": "Retained material such as sutures may be surrounded by macrophages and multinucleated foreign-body giant cells."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2485,11 +2485,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Nitrogen bubbles on rapid ascent",
-          "rationale": "Gas dissolved at high pressure comes out of solution.",
+          "rationale": "During decompression, a reduction in ambient pressure may make dissolved inert gas supersaturate tissues and blood; bubbles can form and injure tissues. Nitrogen is the main inert gas in compressed-air diving, but other inert gases such as helium can also contribute. Rapid ascent raises risk, and symptoms can occur despite apparently controlled ascent. (PMIDs 21609722, 8653060.)",
           "choiceRationales": {
-            "A": "**<u>Air entering veins during descent</u>**: Decompression sickness occurs on ascent, not descent.",
+            "A": "The bubbles arise from dissolved inert gas during or following decompression; gas entering vessels from pulmonary barotrauma represents a different mechanism.",
             "B": "**<u>Carbon dioxide retention</u>**: Carbon dioxide retention does not form bubbles.",
-            "C": "**<u>Nitrogen bubbles on rapid ascent</u>**: Nitrogen dissolved at high pressure forms bubbles when pressure drops quickly.",
+            "C": "Nitrogen supersaturation and bubble formation are characteristic in air diving after pressure decreases.",
             "D": "**<u>Oxygen toxicity at depth</u>**: Oxygen toxicity is a separate diving hazard."
           },
           "questionBankCategory": "GENERATED",

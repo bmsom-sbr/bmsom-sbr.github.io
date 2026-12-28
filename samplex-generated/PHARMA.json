@@ -3763,9 +3763,9 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Phenoxybenzamine",
-          "rationale": "Phenoxybenzamine forms a covalent bond with alpha receptors. Its effect lasts until new receptors are made, and more agonist cannot overcome it.",
+          "rationale": "Phenoxybenzamine covalently inactivates alpha-adrenoceptors, so the affected receptor cannot be rescued by increasing agonist concentration. Functional recovery depends on replacement of inactivated receptors; however, a tissue's spare receptors can preserve Emax after partial inactivation. (PMIDs 6317400, 2880992.)",
           "choiceRationales": {
-            "A": "**<u>Phenoxybenzamine</u>**: Phenoxybenzamine binds alpha receptors covalently, so its block is irreversible.",
+            "A": "Covalent alpha-receptor inactivation is irreversible at the occupied receptor; remaining spare receptors may still support a response.",
             "B": "**<u>Prazosin</u>** and **<u>Phentolamine</u>**: Both are reversible competitive alpha blockers.",
             "C": "**<u>Phenylpropanolamine</u>**: Phenylpropanolamine is an indirect sympathomimetic, not an antagonist.",
             "D": "**<u>Prazosin</u>** and **<u>Phentolamine</u>**: Both are reversible competitive alpha blockers."
@@ -3819,12 +3819,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Lower Emax, not surmountable",
-          "rationale": "Irreversible antagonists remove receptors from use, so with no spare receptors left the maximal response falls and more agonist cannot overcome it. Recovery needs new receptor synthesis.",
+          "rationale": "Phenoxybenzamine irreversibly inactivates alpha-adrenoceptors; agonist cannot displace the covalently bound antagonist. When receptor reserve is exhausted, the maximal response decreases. If spare receptors remain, an initial rightward shift with preserved Emax is possible. (PMID 2880992.)",
           "choiceRationales": {
             "A": "**<u>Higher Emax, same EC50</u>**: An antagonist never raises the maximal response.",
-            "B": "**<u>Parallel right shift, same Emax</u>**: A parallel right shift with the same Emax is competitive antagonism.",
+            "B": "Classical reversible competitive antagonism gives this pattern, but it may also occur during partial irreversible inactivation while receptor reserve remains.",
             "C": "**<u>Left shift, same Emax</u>**: A left shift would mean sensitization, not blockade.",
-            "D": "**<u>Lower Emax, not surmountable</u>**: Covalent block removes receptors, so Emax falls and more agonist cannot restore it."
+            "D": "The expected insurmountable pattern once receptor reserve is exhausted is a lower Emax."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3848,12 +3848,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Lowers the maximal effect (efficacy)",
-          "rationale": "Irreversible or noncompetitive block removes receptors from use, so more agonist cannot overcome it; Emax falls. A reversible competitive antagonist shifts the curve right (lower potency) without lowering Emax.",
+          "rationale": "An antagonist that produces insurmountable inhibition can reduce agonist Emax. With irreversible receptor inactivation, receptor reserve may initially allow the same Emax with a rightward shift; Emax falls when that reserve is exhausted. Noncompetitive and irreversible are not synonymous: negative allosteric modulation may be reversible. (PMIDs 2880992, 26928545.)",
           "choiceRationales": {
-            "A": "A parallel right shift is **<u>competitive</u>** antagonism.",
-            "B": "Antagonists never raise Emax or make the agonist **<u>more potent</u>**.",
-            "C": "Loss of usable receptors cuts the **<u>maximal effect</u>**.",
-            "D": "Antagonists never raise Emax or make the agonist **<u>more potent</u>**."
+            "A": "A parallel rightward shift with unchanged maximum is the classic reversible competitive pattern, but partial irreversible receptor inactivation may also initially show this pattern if spare receptors remain.",
+            "B": "Increasing Emax is not the expected outcome of insurmountable inhibition.",
+            "C": "Once functional receptor reserve is exhausted, fewer usable signaling receptors reduce the maximum.",
+            "D": "A leftward shift indicates enhanced apparent agonist potency, not the usual effect of insurmountable inhibition."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4057,10 +4057,10 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Prednisone",
-          "rationale": "Corticosteroids cross the cell membrane and bind cytoplasmic receptors that move to the nucleus to regulate genes, so their effects take hours to appear.",
+          "rationale": "Prednisone is a glucocorticoid whose active metabolite prednisolone binds intracellular glucocorticoid receptors and regulates gene transcription. Genomic effects generally take longer to develop, but glucocorticoids can also produce rapid nongenomic signaling; not all actions require hours. (PMID 31908022.)",
           "choiceRationales": {
             "A": "**<u>Diazepam</u>** modulates the GABA-A chloride channel.",
-            "B": "**<u>Glucocorticoid</u>** receptors are intracellular.",
+            "B": "The classical glucocorticoid receptor is intracellular and regulates gene transcription; rapid nongenomic effects also exist.",
             "C": "**<u>Epinephrine</u>** acts on G protein-coupled receptors.",
             "D": "**<u>Insulin</u>** acts on a receptor tyrosine kinase at the membrane."
           },
@@ -4176,12 +4176,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Concentration occupying 50% of receptors",
-          "rationale": "Kd is the equilibrium dissociation constant. A lower Kd means higher affinity.",
+          "rationale": "For a simple one-site equilibrium binding model, Kd is the free ligand concentration at which half the available receptors are occupied. A smaller Kd indicates greater affinity under the same assay conditions. EC50 instead describes the concentration giving half-maximal functional response and may differ because of receptor reserve or signaling amplification. (PMIDs 7856859, 26928545, 2880992.)",
           "choiceRationales": {
-            "A": "**<u>Concentration occupying 50% of receptors</u>**: Kd is the concentration at which half the receptors are bound.",
+            "A": "In the one-site equilibrium model, half occupancy occurs when free ligand concentration equals Kd.",
             "B": "**<u>Dose that kills 50% of the animals</u>**: This is the LD50.",
             "C": "**<u>Maximal number of binding sites</u>**: This is Bmax.",
-            "D": "**<u>Concentration giving 50% of maximal effect</u>**: This is the EC50, a measure of potency."
+            "D": "EC50 measures functional potency, which is not necessarily equal to binding Kd."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4261,11 +4261,11 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Higher receptor affinity",
-          "rationale": "Kd is the concentration that occupies half the receptors, so a lower Kd means the drug binds more tightly, which is higher affinity. The receptor number is Bmax, and efficacy is Emax.",
+          "rationale": "A lower equilibrium dissociation constant indicates stronger binding affinity under comparable conditions. In a simple one-site equilibrium model it also means less free ligand is required to occupy half the sites. Bmax reflects binding-site capacity; Emax is the maximal functional response and reflects efficacy in that system. (PMIDs 26928545, 7856859.)",
           "choiceRationales": {
-            "A": "**<u>Greater efficacy</u>**: Efficacy is reflected by Emax, not Kd.",
-            "B": "**<u>Higher receptor affinity</u>**: A lower Kd means less drug occupies half the receptors, so affinity is higher.",
-            "C": "**<u>A larger number of receptors</u>**: Receptor number is Bmax, not Kd.",
+            "A": "Emax reflects maximal functional effect within a defined system; Kd measures affinity, not efficacy.",
+            "B": "A smaller Kd indicates higher affinity; in the one-site equilibrium model less free ligand produces half occupancy.",
+            "C": "Bmax measures total available binding-site capacity, not binding affinity.",
             "D": "**<u>Lower receptor affinity</u>**: A higher Kd, not a lower one, means lower affinity."
           },
           "questionBankCategory": "GENERATED",
@@ -4349,12 +4349,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Receptor up-regulation, rebound",
-          "rationale": "Chronic blockade increases receptor number. Stopping suddenly exposes the extra receptors to catecholamines, causing tachycardia, hypertension or angina.",
+          "rationale": "Chronic beta blockade can increase beta-adrenoceptor density or responsiveness, especially with drugs without intrinsic sympathomimetic activity such as propranolol. Abrupt withdrawal can cause rebound sympathetic effects and exacerbate angina. Receptor adaptation varies by drug, receptor subtype and tissue; pindolol may decrease beta-2 receptor density in some settings. (PMIDs 2571431, 2439825, 6138470.)",
           "choiceRationales": {
-            "A": "Chronic blockade up-regulates beta receptors, so stopping suddenly can cause rebound **<u>tachycardia</u>** and angina.",
-            "B": "Down-regulation follows chronic agonist exposure, not chronic **<u>blockade</u>**.",
-            "C": "Chronic **<u>blockade</u>** does change receptor number; the cell adds receptors to compensate.",
-            "D": "Blockers occupy receptors reversibly; they do not remove them."
+            "A": "Up-regulation or increased responsiveness can occur with chronic blockade, contributing to rebound after abrupt withdrawal.",
+            "B": "Chronic agonism can down-regulate receptors; some beta blockers with partial agonist activity can also do so in specific receptor populations.",
+            "C": "No change is not a universal prediction; receptor adaptation depends on the drug and tissue.",
+            "D": "Clinically used reversible beta blockers do not eliminate all beta receptors."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4526,12 +4526,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Warfarin bleeding",
-          "rationale": "CYP2C9 variants slow warfarin metabolism and VKORC1 variants raise sensitivity to it, so these patients need lower doses. Primaquine hemolysis is G6PD-linked, succinylcholine apnea is pseudocholinesterase-linked, and isoniazid neuropathy is acetylator-linked.",
+          "rationale": "Reduced-function CYP2C9 alleles can slow S-warfarin clearance, and VKORC1 variants that reduce expression can increase warfarin sensitivity. These genotypes often lower dose requirements and may increase overanticoagulation risk at an inappropriate dose. Effects depend on the particular variants and clinical factors; INR-guided adjustment remains necessary. (CPIC 2017 update, PMID 28198005; prospective study PMID 17111199.)",
           "choiceRationales": {
             "A": "Isoniazid neuropathy is linked to slow **<u>acetylation</u>**.",
             "B": "**<u>Primaquine</u>** hemolysis is linked to G6PD deficiency.",
             "C": "**<u>Prolonged</u>** apnea is linked to atypical pseudocholinesterase.",
-            "D": "**<u>CYP2C9 and VKORC1</u>** variants affect warfarin dosing."
+            "D": "Reduced-function CYP2C9 and sensitivity-associated VKORC1 variants can lower dose requirements and increase bleeding risk if dosing is not appropriately adjusted."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

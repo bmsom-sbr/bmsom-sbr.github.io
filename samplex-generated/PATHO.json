@@ -2628,7 +2628,7 @@
           "topic": "Fluid and Hemodynamics",
           "lectureLabel": "Fluid and Hemodynamics",
           "questionType": "MCQ",
-          "stem": "Laboratory findings in DIC include:",
+          "stem": "Which classic laboratory pattern supports overt disseminated intravascular coagulation in the appropriate clinical context?",
           "choices": {
             "A": "High fibrinogen, normal PT, low D-dimer",
             "B": "Low platelets, long PT, high D-dimer",
@@ -2637,12 +2637,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Low platelets, long PT, high D-dimer",
-          "rationale": "Fibrinolysis raises D-dimer. The PTT is also prolonged.",
+          "rationale": "Falling platelets, prolonged PT and elevated D-dimer are typical evidence of systemic coagulation activation and fibrin turnover. Fibrinogen may fall but can remain normal or elevated as an acute-phase reactant; aPTT need not be prolonged. Interpret serial results and clinical context. No isolated result establishes or excludes DIC.",
           "choiceRationales": {
-            "A": "**<u>High fibrinogen, normal PT, low D-dimer</u>**, **<u>High platelets, short PT, normal D-dimer</u>** and **<u>Normal platelets, normal PT, normal D-dimer</u>**: DIC consumes fibrinogen and platelets and raises D-dimer.",
-            "B": "**<u>Low platelets, long PT, high D-dimer</u>**: Consumption lowers platelets and prolongs PT, and fibrinolysis raises D-dimer.",
-            "C": "**<u>High fibrinogen, normal PT, low D-dimer</u>**, **<u>High platelets, short PT, normal D-dimer</u>** and **<u>Normal platelets, normal PT, normal D-dimer</u>**: DIC consumes fibrinogen and platelets and raises D-dimer.",
-            "D": "**<u>High fibrinogen, normal PT, low D-dimer</u>**, **<u>High platelets, short PT, normal D-dimer</u>** and **<u>Normal platelets, normal PT, normal D-dimer</u>**: DIC consumes fibrinogen and platelets and raises D-dimer."
+            "A": "High fibrinogen alone does not exclude DIC, but normal PT and low D-dimer are less supportive of overt consumption.",
+            "B": "Falling platelets, prolonged PT and elevated D-dimer strongly support overt DIC in the appropriate clinical context.",
+            "C": "High platelets, short PT and normal D-dimer are less consistent with overt consumptive coagulopathy.",
+            "D": "A normal panel is less supportive of overt DIC, but evolving disease can require serial testing."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4118,7 +4118,7 @@
           "topic": "Neoplasia & Cancer Genetics",
           "lectureLabel": "Neoplasia & Cancer Genetics",
           "questionType": "MCQ",
-          "stem": "Fine needle aspiration cannot show:",
+          "stem": "Which feature is least reliably assessed by routine fine-needle aspiration cytology of an epithelial tumor?",
           "choices": {
             "A": "Stromal invasion",
             "B": "Mitotic figures",
@@ -4127,12 +4127,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Stromal invasion",
-          "rationale": "FNA gives cells, not tissue architecture.",
+          "rationale": "FNA primarily samples cells or small fragments. It may suggest stromal invasion when infiltrated tissue is sampled, but distinguishing in situ from invasive carcinoma generally requires preserved tissue architecture from core or excision biopsy. Mitoses, pleomorphism and morphology can be evaluated cytologically.",
           "choiceRationales": {
-            "A": "**<u>Stromal invasion</u>**: FNA yields loose cells without tissue architecture, so invasion cannot be judged.",
-            "B": "**<u>Mitotic figures</u>**, **<u>Nuclear pleomorphism</u>** and **<u>Tumor cell type</u>**: Mitoses, pleomorphism and cell type can all be seen in aspirated cells.",
-            "C": "**<u>Mitotic figures</u>**, **<u>Nuclear pleomorphism</u>** and **<u>Tumor cell type</u>**: Mitoses, pleomorphism and cell type can all be seen in aspirated cells.",
-            "D": "**<u>Mitotic figures</u>**, **<u>Nuclear pleomorphism</u>** and **<u>Tumor cell type</u>**: Mitoses, pleomorphism and cell type can all be seen in aspirated cells."
+            "A": "Stromal invasion requires reliable architectural context; FNA cannot reliably exclude it.",
+            "B": "Mitotic figures can be assessed in adequately sampled cells.",
+            "C": "Nuclear pleomorphism is a cytologic finding.",
+            "D": "Morphology and ancillary tests can help identify tumor cell type."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4147,7 +4147,7 @@
           "topic": "Neoplasia & Cancer Genetics",
           "lectureLabel": "Neoplasia & Cancer Genetics",
           "questionType": "MCQ",
-          "stem": "Carcinoembryonic antigen (CEA) is a tumor marker most often used for:",
+          "stem": "Serial serum carcinoembryonic antigen (CEA) measurement is commonly used in postoperative surveillance of which cancer?",
           "choices": {
             "A": "Colorectal carcinoma",
             "B": "Germ cell tumors",
@@ -4156,12 +4156,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Colorectal carcinoma",
-          "rationale": "It is used to follow treatment more than to diagnose.",
+          "rationale": "CEA is used in follow-up of selected colorectal cancer patients alongside clinical assessment and other surveillance tests. It is not sufficiently sensitive or specific for standalone screening or diagnosis; benign conditions, smoking and other cancers can elevate it.",
           "choiceRationales": {
-            "A": "",
-            "B": "AFP and hCG.",
-            "C": "Alpha-fetoprotein.",
-            "D": "PSA."
+            "A": "CEA is a surveillance marker in selected colorectal cancer patients, not a standalone screening or diagnostic test.",
+            "B": "AFP and hCG are used for selected germ cell tumors.",
+            "C": "AFP can aid assessment in selected hepatocellular carcinoma settings.",
+            "D": "PSA is used in prostate cancer assessment and surveillance."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

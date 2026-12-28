@@ -32104,7 +32104,7 @@
           "topic": "Drugs for Heart Failure",
           "lectureLabel": "Drugs for Heart Failure",
           "questionType": "MCQ",
-          "stem": "A patient with severe digoxin overdose has life-threatening ventricular arrhythmias and high-grade AV block. Besides a temporary pacemaker, the specific treatment is:",
+          "stem": "An adult with severe digoxin poisoning develops life-threatening ventricular arrhythmia and symptomatic high-grade AV block. Which specific antidote is indicated?",
           "choices": {
             "A": "Hemodialysis",
             "B": "IV atropine alone",
@@ -32113,12 +32113,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Digoxin immune Fab",
-          "rationale": "Digoxin-specific antibody fragments bind free digoxin; a temporary pacemaker supports the heart through severe block.",
+          "rationale": "Digoxin immune Fab binds circulating digoxin and is the mainstay for life-threatening toxicity. Temporary pacing is not automatically required and should be undertaken only by an expert team when needed. Monitor ECG, potassium and renal function after Fab.",
           "choiceRationales": {
-            "A": "Digoxin's large **<u>volume of distribution</u>** makes dialysis ineffective.",
-            "B": "Atropine may help bradycardia but does not remove the drug or stop **<u>ventricular arrhythmias</u>**.",
-            "C": "Extra calcium adds to the cell's **<u>Ca²⁺ overload</u>** and can worsen arrhythmias.",
-            "D": "**<u>Digoxin immune Fab</u>** neutralizes the drug and reverses toxicity."
+            "A": "Dialysis is generally ineffective because of the drug's extensive tissue distribution.",
+            "B": "Atropine may temporarily help bradyarrhythmia but is not a specific antidote.",
+            "C": "Calcium is not a digoxin-specific antidote; hyperkalemia requires expert assessment, with Fab the priority in severe toxicity.",
+            "D": "Digoxin immune Fab binds digoxin and reverses life-threatening toxicity."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -32476,7 +32476,7 @@
           "topic": "Drugs for Heart Failure",
           "lectureLabel": "Drugs for Heart Failure",
           "questionType": "MCQ",
-          "stem": "A heart failure patient on enalapril develops a persistent dry cough. Which drug gives similar hemodynamic benefit and blocks **<u>AT1 receptors</u>** while sparing AT2?",
+          "stem": "An adult with symptomatic HFrEF develops persistent dry cough on enalapril, and ARNI therapy is not feasible. Which listed drug selectively blocks AT1 receptors?",
           "choices": {
             "A": "Losartan",
             "B": "Hydralazine alone",
@@ -32485,9 +32485,9 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Losartan",
-          "rationale": "ARBs block AT1 (the harmful receptor) and leave AT2 alone; they are reserved for patients who cannot tolerate ACE inhibitors.",
+          "rationale": "Losartan is an ARB. Unlike ACE inhibitors, it does not inhibit bradykinin breakdown, so cough is less common. ARNI is generally preferred when feasible, while an ARB is recommended when an ACE inhibitor is not tolerated and ARNI cannot be used.",
           "choiceRationales": {
-            "A": "**<u>Losartan</u>** avoids bradykinin build-up, so cough is rare.",
+            "A": "Losartan selectively blocks AT1 and is an alternative when ACE inhibitors are not tolerated and ARNI cannot be used.",
             "B": "Hydralazine is a direct arteriolar dilator and does not **<u>block the RAS</u>**.",
             "C": "Aliskiren blocks **<u>renin</u>**, not the AT1 receptor, and is not an HF drug.",
             "D": "Spironolactone blocks **<u>aldosterone</u>** and is added to, not substituted for, RAS blockade."
@@ -32910,21 +32910,21 @@
           "topic": "Drugs for Heart Failure",
           "lectureLabel": "Drugs for Heart Failure",
           "questionType": "MCQ",
-          "stem": "**<u>Cardiac resynchronization therapy</u>** (biventricular pacing) is indicated in HFrEF with:",
+          "stem": "An adult with LVEF 30%, sinus rhythm and persistent NYHA class II–III symptoms despite guideline-directed therapy is being assessed for CRT. Which listed ECG finding most strongly supports conventional biventricular CRT?",
           "choices": {
             "A": "Atrial flutter with fast ventricular rate",
             "B": "Sinus bradycardia from β-blockers",
             "C": "Preserved ejection fraction",
-            "D": "A wide QRS from ventricular dyssynchrony"
+            "D": "LBBB with QRS duration ≥150 ms"
           },
           "correctAnswer": "D",
-          "correctAnswerText": "A wide QRS from ventricular dyssynchrony",
-          "rationale": "CRT re-times left and right ventricular contraction when a wide QRS (often LBBB) shows dyssynchrony.",
+          "correctAnswerText": "LBBB with QRS duration ≥150 ms",
+          "rationale": "In symptomatic HFrEF (LVEF ≤35%) on guideline-directed therapy, sinus rhythm with LBBB and QRS ≥150 ms is a strong indication for CRT. Other selected conduction patterns or pacing indications may qualify; a wide QRS alone is insufficient.",
           "choiceRationales": {
-            "A": "Atrial flutter needs **<u>rate or rhythm control</u>**, not resynchronization.",
-            "B": "Drug-induced bradycardia needs dose change or a **<u>standard pacemaker</u>**.",
-            "C": "CRT is for **<u>reduced EF</u>** with dyssynchrony.",
-            "D": "A **<u>wide QRS</u>** marks the dyssynchrony that CRT corrects."
+            "A": "Atrial flutter alone does not establish a CRT indication.",
+            "B": "Drug-induced bradycardia alone does not establish a CRT indication.",
+            "C": "Preserved EF alone is not the indication tested.",
+            "D": "LBBB and QRS ≥150 ms in the specified setting support resynchronization."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -44825,10 +44825,10 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Saline hydration",
-          "rationale": "Chloride diuresis and amifostine protect the kidney.",
+          "rationale": "Adequate IV saline hydration before, during and after cisplatin reduces nephrotoxicity risk. Monitor renal function and electrolytes, including magnesium. Regimen and electrolyte supplementation depend on the oncology protocol.",
           "choiceRationales": {
             "A": "**<u>Dexrazoxane before each dose</u>**: Dexrazoxane protects against anthracycline cardiotoxicity.",
-            "B": "**<u>Saline hydration</u>**: Saline hydration (chloride diuresis) and amifostine protect the kidney.",
+            "B": "Saline hydration reduces cisplatin nephrotoxicity risk; renal function and electrolytes require monitoring.",
             "C": "**<u>Mesna with each dose</u>**: Mesna protects the bladder from cyclophosphamide.",
             "D": "**<u>Leucovorin rescue</u>**: Leucovorin rescues normal cells from methotrexate."
           },
@@ -45225,7 +45225,7 @@
           "topic": "Antineoplastic Agents",
           "lectureLabel": "Antineoplastic Agents",
           "questionType": "MCQ",
-          "stem": "**<u>Trastuzumab</u>** carries a risk of:",
+          "stem": "Which trastuzumab-associated toxicity explains the recommendation for baseline and serial left ventricular ejection fraction assessment?",
           "choices": {
             "A": "Hemorrhagic cystitis",
             "B": "Neuropathy",
@@ -45234,12 +45234,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Cardiotoxicity",
-          "rationale": "HER2 blockade can lower ejection fraction, especially with anthracyclines.",
+          "rationale": "Trastuzumab-related cardiomyopathy can manifest as reduced LVEF or clinical heart failure, particularly with anthracyclines. Baseline and serial LVEF evaluation are required. Pulmonary toxicity, including pneumonitis and pulmonary fibrosis, is also recognized, but is not the reason for LVEF monitoring.",
           "choiceRationales": {
-            "A": "**<u>Hemorrhagic cystitis</u>** comes from acrolein after cyclophosphamide, not from antibodies.",
-            "B": "Neuropathy is linked to **<u>vincristine</u>**, taxanes and platinum agents rather than trastuzumab.",
-            "C": "**<u>Pulmonary fibrosis</u>** is linked to bleomycin, busulfan and amiodarone, not trastuzumab.",
-            "D": "**<u>Trastuzumab</u>** blocks HER2 signals that heart cells use, so ejection fraction is monitored."
+            "A": "Hemorrhagic cystitis is associated with the acrolein metabolite of oxazaphosphorines; it does not explain LVEF measurements.",
+            "B": "Peripheral neuropathy may occur in regimens containing taxanes or platinum agents, but does not explain LVEF monitoring.",
+            "C": "Pulmonary toxicity including fibrosis can occur, but LVEF assessment monitors cardiac function.",
+            "D": "Cardiomyopathy and a decline in LVEF are the toxicities specifically monitored by serial assessment."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -45263,7 +45263,7 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "CD20",
-          "rationale": "Rituximab binds CD20 on B cells and is used in B-cell lymphomas, CLL and rheumatoid arthritis; it can reactivate hepatitis B.",
+          "rationale": "Rituximab targets CD20 on B cells and is used in selected B-cell lymphomas, CLL and rheumatoid arthritis. Hepatitis B reactivation can be fatal even in resolved infection; screen HBsAg and anti-HBc before initiation and arrange appropriate expert-directed prevention and monitoring.",
           "choiceRationales": {
             "A": "Cetuximab targets **<u>EGFR</u>**.",
             "B": "**<u>Trastuzumab</u>** targets HER2.",

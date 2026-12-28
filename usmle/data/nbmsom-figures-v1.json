@@ -11367,6 +11367,376 @@
         "sourceForm": "33",
         "sourceItem": "Form33-B4-40"
       }
+    ],
+    "NBME-21-P017": [
+      {
+        "src": "/usmle/figures/nbmsom/f21-p017-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 17,
+        "sourceForm": "21",
+        "sourceItem": "NBME-21-P017"
+      }
+    ],
+    "NBME-21-P030": [
+      {
+        "src": "/usmle/figures/nbmsom/f21-p030-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 30,
+        "sourceForm": "21",
+        "sourceItem": "NBME-21-P030"
+      }
+    ],
+    "NBME-21-P031": [
+      {
+        "src": "/usmle/figures/nbmsom/f21-p031-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 31,
+        "sourceForm": "21",
+        "sourceItem": "NBME-21-P031"
+      }
+    ],
+    "NBME-21-P036": [
+      {
+        "src": "/usmle/figures/nbmsom/f21-p036-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 36,
+        "sourceForm": "21",
+        "sourceItem": "NBME-21-P036"
+      }
+    ],
+    "NBME-21-P050": [
+      {
+        "src": "/usmle/figures/nbmsom/f21-p050-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 50,
+        "sourceForm": "21",
+        "sourceItem": "NBME-21-P050"
+      }
+    ],
+    "NBME-21-P051": [
+      {
+        "src": "/usmle/figures/nbmsom/f21-p051-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 51,
+        "sourceForm": "21",
+        "sourceItem": "NBME-21-P051"
+      }
+    ],
+    "NBME-21-P059": [
+      {
+        "src": "/usmle/figures/nbmsom/f21-p059-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 59,
+        "sourceForm": "21",
+        "sourceItem": "NBME-21-P059"
+      }
+    ],
+    "NBME-21-P060": [
+      {
+        "src": "/usmle/figures/nbmsom/f21-p060-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 60,
+        "sourceForm": "21",
+        "sourceItem": "NBME-21-P060"
+      }
+    ],
+    "NBME-21-P067": [
+      {
+        "src": "/usmle/figures/nbmsom/f21-p067-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 67,
+        "sourceForm": "21",
+        "sourceItem": "NBME-21-P067"
+      }
+    ],
+    "NBME-21-P073": [
+      {
+        "src": "/usmle/figures/nbmsom/f21-p073-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 73,
+        "sourceForm": "21",
+        "sourceItem": "NBME-21-P073"
+      }
+    ],
+    "NBME-21-P075": [
+      {
+        "src": "/usmle/figures/nbmsom/f21-p075-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 75,
+        "sourceForm": "21",
+        "sourceItem": "NBME-21-P075"
+      }
+    ],
+    "NBME-21-P083": [
+      {
+        "src": "/usmle/figures/nbmsom/f21-p083-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 83,
+        "sourceForm": "21",
+        "sourceItem": "NBME-21-P083"
+      }
+    ],
+    "NBME-21-P101": [
+      {
+        "src": "/usmle/figures/nbmsom/f21-p101-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 101,
+        "sourceForm": "21",
+        "sourceItem": "NBME-21-P101"
+      }
+    ],
+    "NBME-21-P163": [
+      {
+        "src": "/usmle/figures/nbmsom/f21-p163-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 163,
+        "sourceForm": "21",
+        "sourceItem": "NBME-21-P163"
+      }
+    ],
+    "NBME23-S4-Q038": [
+      {
+        "src": "/usmle/figures/nbmsom/f23-p003-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 3,
+        "sourceForm": "23",
+        "sourceItem": "NBME23-S4-Q038"
+      }
+    ],
+    "NBME23-B01-I23": [
+      {
+        "src": "/usmle/figures/nbmsom/f23-p040-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 40,
+        "sourceForm": "23",
+        "sourceItem": "NBME23-B01-I23"
+      }
+    ],
+    "NBME23-B01-I45": [
+      {
+        "src": "/usmle/figures/nbmsom/f23-p063-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 63,
+        "sourceForm": "23",
+        "sourceItem": "NBME23-B01-I45"
+      }
+    ],
+    "NBME23-B02-I02": [
+      {
+        "src": "/usmle/figures/nbmsom/f23-p074-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 74,
+        "sourceForm": "23",
+        "sourceItem": "NBME23-B02-I02"
+      }
+    ],
+    "NBME23-B02-I15": [
+      {
+        "src": "/usmle/figures/nbmsom/f23-p084-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 84,
+        "sourceForm": "23",
+        "sourceItem": "NBME23-B02-I15"
+      }
+    ],
+    "NBME23-B04-I48": [
+      {
+        "src": "/usmle/figures/nbmsom/f23-p014-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 14,
+        "sourceForm": "23",
+        "sourceItem": "NBME23-B04-I48"
+      }
+    ],
+    "NBME23-B01-I13": [
+      {
+        "src": "/usmle/figures/nbmsom/f23-p029-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 29,
+        "sourceForm": "23",
+        "sourceItem": "NBME23-B01-I13"
+      }
+    ],
+    "NBME23-B01-I21": [
+      {
+        "src": "/usmle/figures/nbmsom/f23-p038-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 38,
+        "sourceForm": "23",
+        "sourceItem": "NBME23-B01-I21"
+      }
+    ],
+    "NBME23-B01-I28": [
+      {
+        "src": "/usmle/figures/nbmsom/f23-p045-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 45,
+        "sourceForm": "23",
+        "sourceItem": "NBME23-B01-I28"
+      }
+    ],
+    "NBME23-B01-I32": [
+      {
+        "src": "/usmle/figures/nbmsom/f23-p050-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 50,
+        "sourceForm": "23",
+        "sourceItem": "NBME23-B01-I32"
+      }
+    ],
+    "NBME23-B02-I17": [
+      {
+        "src": "/usmle/figures/nbmsom/f23-p086-1.jpg",
+        "phase": "question",
+        "caption": "Study results",
+        "page": 86,
+        "sourceForm": "23",
+        "sourceItem": "NBME23-B02-I17"
+      }
+    ],
+    "NBME23-B02-I34": [
+      {
+        "src": "/usmle/figures/nbmsom/f23-q-p105-1.jpg",
+        "phase": "question",
+        "caption": "Cardiac catheterization findings",
+        "page": 105,
+        "sourceForm": "23",
+        "sourceItem": "NBME23-B02-I34"
+      }
+    ],
+    "NBME23-B02-I37": [
+      {
+        "src": "/usmle/figures/nbmsom/f23-p108-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 108,
+        "sourceForm": "23",
+        "sourceItem": "NBME23-B02-I37"
+      }
+    ],
+    "NBME23-B02-I49": [
+      {
+        "src": "/usmle/figures/nbmsom/f23-p120-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 120,
+        "sourceForm": "23",
+        "sourceItem": "NBME23-B02-I49"
+      }
+    ],
+    "NBME23-B03-I13": [
+      {
+        "src": "/usmle/figures/nbmsom/f23-p132-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 132,
+        "sourceForm": "23",
+        "sourceItem": "NBME23-B03-I13"
+      }
+    ],
+    "NBME23-B03-I34": [
+      {
+        "src": "/usmle/figures/nbmsom/f23-p153-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 153,
+        "sourceForm": "23",
+        "sourceItem": "NBME23-B03-I34"
+      }
+    ],
+    "NBME23-B03-I39": [
+      {
+        "src": "/usmle/figures/nbmsom/f23-p158-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 158,
+        "sourceForm": "23",
+        "sourceItem": "NBME23-B03-I39"
+      }
+    ],
+    "NBME23-B03-I45": [
+      {
+        "src": "/usmle/figures/nbmsom/f23-p165-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 165,
+        "sourceForm": "23",
+        "sourceItem": "NBME23-B03-I45"
+      }
+    ],
+    "NBME23-B04-I28": [
+      {
+        "src": "/usmle/figures/nbmsom/f23-p197-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 197,
+        "sourceForm": "23",
+        "sourceItem": "NBME23-B04-I28"
+      }
+    ],
+    "NBME23-B04-I34": [
+      {
+        "src": "/usmle/figures/nbmsom/f23-p203-1.jpg",
+        "phase": "question",
+        "caption": "Answer choice matrix",
+        "page": 203,
+        "sourceForm": "23",
+        "sourceItem": "NBME23-B04-I34"
+      }
+    ],
+    "NBME28-SOURCE-045": [
+      {
+        "src": "/usmle/figures/nbmsom/f28-p046-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 46,
+        "sourceForm": "28",
+        "sourceItem": "NBME28-SOURCE-045"
+      }
+    ],
+    "NBME28-SOURCE-140": [
+      {
+        "src": "/usmle/figures/nbmsom/f28-p141-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 141,
+        "sourceForm": "28",
+        "sourceItem": "NBME28-SOURCE-140"
+      }
+    ],
+    "NBME30-SOURCE-094": [
+      {
+        "src": "/usmle/figures/nbmsom/f30-p094-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 94,
+        "sourceForm": "30",
+        "sourceItem": "NBME30-SOURCE-094"
+      }
     ]
   },
   "displayCorrections": {
@@ -12979,6 +13349,212 @@
     },
     "Form33-B4-40": {
       "stem": "A 49-year-old man comes to the physician because of a 2-month history of progressive fatigue. He also has had a 6.8-kg (15-lb) weight loss during the past 4 months. He has smoked 1 pack of cigarettes daily for 30 years. His blood pressure is 162/92 mm Hg. Physical examination shows mild, right-sided costovertebral angle tenderness. Laboratory studies yield the results shown. A chest x-ray shows two small peripheral masses in the right lower lung lobe. Fine-needle aspiration of one mass shows a malignant clear cell tumor containing a spindle cell component. Tumor cells express cytokeratin, carcinoembryonic antigen, and epithelial membrane antigen, but they do not express thyroid transcription factor-1 or S-100. Which of the following is the most likely diagnosis?"
+    },
+    "NBME-21-P017": {
+      "stem": "A 27-year-old primigravid woman at 34 weeks’ gestation is admitted to the hospital because of nausea and vomiting, and abdominal pain for 12 hours. Her pregnancy has been otherwise unremarkable. Prior laboratory studies, including a complete blood count and serologic tests for HIV and hepatitis, have shown no abnormalities. Her blood pressure now is 164/102 mm Hg. Abdominal examination shows right upper quadrant tenderness. Laboratory studies yield the results shown. Examination of a peripheral blood smear is most likely to show a predominance of which of the following in this patient?"
+    },
+    "NBME-21-P030": {
+      "stem": "A 25-year-old woman has a 3-week history of bleeding gums while brushing her teeth and easy bruising. She appears anxious but alert. There is no lymphadenopathy or organomegaly. Irregular bruises are noted on her legs, thighs, and arms. Numerous petechiae are noted on the left arm distal to where the blood pressure cuff is used. She delivered a healthy child 9 months ago and is not taking any medications except for an oral contraceptive. Laboratory studies yield the results shown. Which of the following is the most likely cause of her condition?"
+    },
+    "NBME-21-P031": {
+      "stem": "A 34-year-old woman is brought to the emergency department 30 minutes after she fell unconscious on a downtown sidewalk of apparent alcohol intoxication. At the scene, her companion tells the emergency medical technicians that the patient regularly ingests alcoholic beverages but \"can usually hold her liquor better.” On arrival, she is intubated. Physical examination shows no other abnormalities except for mild cyanosis. Laboratory studies yield the results shown. Which of the following is the most likely interpretation of the arterial blood gas findings in this patient?"
+    },
+    "NBME-21-P036": {
+      "stem": "A 55-year-old woman comes to the physician because of a 6-month history of bone pain. She has a 20-year history of type 2 diabetes mellitus and has been receiving hemodialysis for the past 5 years. She cannot recall which medications she is taking, but she admits that she often forgets to take all of them. Physical examination shows no abnormalities. Serum studies yield the results shown. This patient’s bone pain is most likely caused by which of the following changes in serum concentrations?"
+    },
+    "NBME-21-P050": {
+      "stem": "A 48-year-old man comes to the physician because of increasing bronzing of his skin, weakness, and fatigue during the past 3 months. Physical examination shows bronzing of the skin, hepatomegaly, and small testes. Serum studies yield the results shown. Which of the following best explains the findings in this patient?"
+    },
+    "NBME-21-P051": {
+      "stem": "A 35-year-old woman comes to the physician because of a 2-day history of blistering lesions on the sun-exposed areas of her face, arms, and hands. She has had recurrent episodes of these skin lesions for several years. She has been taking a combined oral contraceptive for 15 years. Physical examination shows fluid-filled vesicles and bullae on the face and upper extremities. Laboratory studies yield the results shown. Deficiency of which of the following enzymes is the most likely cause of this patient's disorder?"
+    },
+    "NBME-21-P059": {
+      "stem": "A 55-year-old man comes to the physician because of a 2-month history of fatigue and a 3-day history of nausea and diarrhea. He has had a 5.4-kg (12-lb) weight loss during the past 2 weeks. His temperature is 37.8°C (100°F), pulse is 110/min, respirations are 24/min, and blood pressure is 98/60 mm Hg. Physical examination shows dry skin with hyperpigmentation and delayed capillary refill. Serum studies yield the results shown. Which of the following serum hormone concentrations is most likely decreased in this patient?"
+    },
+    "NBME-21-P060": {
+      "stem": "A clinical trial is conducted to compare the efficacy of a surgical procedure versus medical management of gastroesophageal reflux disease. In the study, 800 patients are randomly assigned to either the surgical procedure group or the medical management group; each group consists of 400 patients. Of the patients assigned to the surgical procedure group, 75 do not undergo the operation during the study period. Of the patients assigned to the medical management group, 50 undergo the operation during the study period. In an intention-to-treat analysis, which of the following most accurately represents how many patients would be analyzed in the surgical procedure and medical management groups, respectively?",
+      "choices": {
+        "A": "Surgical procedure group: 325; Medical management group: 350",
+        "B": "Surgical procedure group: 375; Medical management group: 425",
+        "C": "Surgical procedure group: 400; Medical management group: 400",
+        "D": "Surgical procedure group: 425; Medical management group: 350",
+        "E": "Surgical procedure group: 450; Medical management group: 325"
+      },
+      "replaceChoices": true
+    },
+    "NBME-21-P067": {
+      "stem": "A 40-year-old man is brought to the emergency department 45 minutes after his wife found him unresponsive. His temperature is 37°C (98.6°F). Laboratory studies yield the results shown. Which of the following best describes the acid-base status in this patient?"
+    },
+    "NBME-21-P073": {
+      "stem": "An 18-year-old man comes to the physician because of a 2-week history of extreme fatigue. Physical examination shows scleral icterus. Laboratory studies yield the results shown. This patient most likely has a deficiency of the activity of which of the following enzymes in erythrocytes?"
+    },
+    "NBME-21-P075": {
+      "stem": "A 50-year-old man with rheumatoid arthritis comes to the physician because of recent worsening of symptoms as well as increasing fatigue 1 month after starting therapy. Laboratory studies yield the results shown. Which of the following is the most likely diagnosis?"
+    },
+    "NBME-21-P083": {
+      "stem": "A 68-year-old man comes to the physician because of a 1-month history of not being able to sustain an erection for sexual intercourse, although he has no difficulty during masturbation. His wife of 40 years died 2 years ago after a prolonged illness. He began dating recently. He has a multinodular goiter but takes no medications. His serum thyroid-stimulating hormone concentration is 4.0 µU/mL, and serum testosterone concentration is within the reference range. He does not have any symptoms of major depressive disorder. Which of the following pairs of additional findings is most likely to be found on history taking?",
+      "choices": {
+        "A": "Libido: decreased; Nocturnal erections: decreased",
+        "B": "Libido: decreased; Nocturnal erections: normal",
+        "C": "Libido: normal; Nocturnal erections: decreased",
+        "D": "Libido: normal; Nocturnal erections: normal"
+      },
+      "replaceChoices": true
+    },
+    "NBME-21-P101": {
+      "stem": "A 28-year-old man develops a temperature of 39.9°C (103.8°F) and rigors after receiving high-dose chemotherapy for acute leukemia. Laboratory studies yield the results shown. After appropriate cultures are done, antibiotic therapy is started. Administration of which of the following is most appropriate at this time?"
+    },
+    "NBME-21-P163": {
+      "stem": "A 53-year-old woman who underwent an operation for breast cancer begins taking tamoxifen. Which of the following best represents the effects of tamoxifen on estrogen receptors in breast and uterine tissue in this woman?",
+      "choices": {
+        "A": "Breast: agonist; Uterus: agonist",
+        "B": "Breast: antagonist; Uterus: antagonist",
+        "C": "Breast: antagonist; Uterus: partial agonist",
+        "D": "Breast: partial agonist; Uterus: antagonist",
+        "E": "Breast: partial agonist; Uterus: partial agonist"
+      },
+      "replaceChoices": true
+    },
+    "NBME23-S4-Q038": {
+      "stem": "A 39-year-old man comes to the physician because of darkening of his skin and fatigue during the past 4 months. He has a 3-year history of type 1 diabetes mellitus treated with insulin. Physical examination shows hepatomegaly and testicular atrophy. Serum studies yield the results shown. Which of the following serum concentrations is most likely to be abnormal in this patient?"
+    },
+    "NBME23-B01-I23": {
+      "stem": "An 18-year-old woman comes to the physician because of a 6-month history of progressive muscle weakness, poor exercise tolerance, and shortness of breath with exertion. She also has had difficulty following moving objects with her eyes, especially when she is tired. Her pulse is 110/min, respirations are 22/min, and blood pressure is 105/85 mm Hg. Physical examination shows bilateral ptosis. Muscle strength is 3/5 to 4/5 in all extremities. Examination of a muscle biopsy specimen shows abnormal accumulations of mitochondria in the subsarcolemmal regions. Which of the following additional sets of findings is most likely in this patient?"
+    },
+    "NBME23-B01-I45": {
+      "stem": "A 63-year-old woman comes to the physician because of a 2-month history of progressive shortness of breath with exertion. Her pulse is 80/min, respirations are 8/min, and blood pressure is 125/80 mm Hg. Physical examination shows no other abnormalities. A chest x-ray shows a mass pressing against the outside of the trachea just above the carina. Pulmonary function testing is most likely to show which of the following sets of results in this patient?"
+    },
+    "NBME23-B02-I02": {
+      "stem": "A 33-year-old woman comes to the physician for a routine follow-up examination. She has celiac sprue and fat malabsorption. Physical examination shows asthenia. Laboratory studies show a serum calcium concentration of 7.8 mg/dL. Which of the following additional sets of serum findings is most likely in this patient?"
+    },
+    "NBME23-B02-I15": {
+      "stem": "A 44-year-old woman comes to the physician because of steatorrhea, flatulence, and a 10-kg (22-lb) weight loss over the past 6 months. Findings on physical examination are unremarkable. Laboratory studies yield the results shown. Test of the stool for occult blood is negative; stool cultures and stool examination for parasites are negative. A lateral x-ray of the chest shows mild osteopenia. Which of the following is the most likely explanation for these findings?"
+    },
+    "NBME23-B04-I48": {
+      "stem": "Which of the following sets of serum findings is most likely in a 50-year-old man with recently diagnosed chronic renal failure?",
+      "choices": {
+        "A": "Phosphate: increased; Calcium: increased; Parathyroid hormone: increased",
+        "B": "Phosphate: increased; Calcium: increased; Parathyroid hormone: decreased",
+        "C": "Phosphate: increased; Calcium: decreased; Parathyroid hormone: increased",
+        "D": "Phosphate: increased; Calcium: decreased; Parathyroid hormone: decreased",
+        "E": "Phosphate: decreased; Calcium: increased; Parathyroid hormone: increased",
+        "F": "Phosphate: decreased; Calcium: increased; Parathyroid hormone: decreased",
+        "G": "Phosphate: decreased; Calcium: decreased; Parathyroid hormone: increased",
+        "H": "Phosphate: decreased; Calcium: decreased; Parathyroid hormone: decreased"
+      },
+      "replaceChoices": true
+    },
+    "NBME23-B01-I13": {
+      "stem": "A 55-year-old man comes to the physician because of a 1-year history of progressive shortness of breath. He recently retired after 30 years as a construction worker. He does not smoke. Bilateral basilar, fine, end-inspiratory crackles are heard over the lung fields. A chest x-ray shows diffuse, bilateral parenchymal opacities with a reticular pattern and bilateral diaphragmatic pleural plaques. Microscopic examination of a sputum sample shows no atypical cells. Pulmonary function testing is likely to show which of the following sets of results in this patient?",
+      "choices": {
+        "A": "FEV₁/FVC: decreased; FVC: decreased; Diffusing capacity for carbon monoxide: decreased",
+        "B": "FEV₁/FVC: decreased; FVC: decreased; Diffusing capacity for carbon monoxide: normal",
+        "C": "FEV₁/FVC: decreased; FVC: normal; Diffusing capacity for carbon monoxide: normal",
+        "D": "FEV₁/FVC: normal; FVC: decreased; Diffusing capacity for carbon monoxide: decreased",
+        "E": "FEV₁/FVC: normal; FVC: decreased; Diffusing capacity for carbon monoxide: normal",
+        "F": "FEV₁/FVC: normal; FVC: normal; Diffusing capacity for carbon monoxide: normal"
+      },
+      "replaceChoices": true
+    },
+    "NBME23-B01-I21": {
+      "stem": "A 46-year-old woman has a 1-day history of high-grade fever, productive cough, and pleuritic chest pain. Laboratory studies yield the results shown. Which of the following findings most reliably distinguishes a leukemoid reaction from chronic myelogenous leukemia in this patient?"
+    },
+    "NBME23-B01-I28": {
+      "stem": "A 22-year-old man is brought to the emergency department 30 minutes after a friend found him unconscious on the floor. A drug overdose is suspected. His pulse is 120/min, respirations are 4/min with apparent low tidal volumes, and blood pressure is 120/100 mm Hg. Physical examination shows mild cyanosis. He is intubated and mechanically ventilated with positive pressure ventilation (rate = 12/min; Vₜ = 7 mL/kg) using 10 cm H₂O positive end-expiratory pressure (PEEP). Which of the following sets of findings best describes the effects of the mechanical ventilation with PEEP on this patient's alveolar (Pₐ) and intrapleural (Pᵢₚ) pressures?",
+      "choices": {
+        "A": "Peak inspiratory alveolar pressure: positive; End-tidal alveolar pressure: positive; Peak inspiratory intrapleural pressure: positive; End-tidal intrapleural pressure: positive",
+        "B": "Peak inspiratory alveolar pressure: positive; End-tidal alveolar pressure: zero; Peak inspiratory intrapleural pressure: positive; End-tidal intrapleural pressure: negative",
+        "C": "Peak inspiratory alveolar pressure: zero; End-tidal alveolar pressure: zero; Peak inspiratory intrapleural pressure: zero; End-tidal intrapleural pressure: negative",
+        "D": "Peak inspiratory alveolar pressure: zero; End-tidal alveolar pressure: negative; Peak inspiratory intrapleural pressure: zero; End-tidal intrapleural pressure: zero",
+        "E": "Peak inspiratory alveolar pressure: negative; End-tidal alveolar pressure: positive; Peak inspiratory intrapleural pressure: positive; End-tidal intrapleural pressure: positive",
+        "F": "Peak inspiratory alveolar pressure: negative; End-tidal alveolar pressure: zero; Peak inspiratory intrapleural pressure: negative; End-tidal intrapleural pressure: negative"
+      },
+      "replaceChoices": true
+    },
+    "NBME23-B01-I32": {
+      "stem": "A 70-year-old man with severe congestive heart failure has had progressive orthopnea for the past 4 weeks. He has not been taking his medications. During this time, his urine output has progressively decreased to 300 mL/day. Which of the following sets of laboratory findings is most likely?",
+      "choices": {
+        "A": "Serum BUN (mg/dL): 10; Serum creatinine (mg/dL): 1; Urine sodium (mEq/L): 50; Urine specific gravity: 1.010",
+        "B": "Serum BUN (mg/dL): 20; Serum creatinine (mg/dL): 2; Urine sodium (mEq/L): 40; Urine specific gravity: 1.025",
+        "C": "Serum BUN (mg/dL): 30; Serum creatinine (mg/dL): 2; Urine sodium (mEq/L): 30; Urine specific gravity: 1.005",
+        "D": "Serum BUN (mg/dL): 40; Serum creatinine (mg/dL): 2; Urine sodium (mEq/L): 5; Urine specific gravity: 1.025",
+        "E": "Serum BUN (mg/dL): 50; Serum creatinine (mg/dL): 4; Urine sodium (mEq/L): 10; Urine specific gravity: 1.010"
+      },
+      "replaceChoices": true
+    },
+    "NBME23-B02-I17": {
+      "stem": "Investigators conduct a prospective, community-based study to assess the effectiveness of an intervention to promote early language acquisition among children during the first 3 years of life. Delivered over 6 months across five day-care centers, the intervention consisted of providing monthly classes to a cohort of mothers, beginning when each child was 2 years of age. Each child's language skills were assessed independently at the ages of 2 and 3 years; scores were normalized for age. The results are summarized in the table. Which of the following sets of characteristics of this study best supports a causal relationship between the intervention and child language scores?"
+    },
+    "NBME23-B02-I34": {
+      "stem": "A 24-year-old man has a grade 3/6 systolic murmur. Cardiac catheterization yields the results shown. Which of the following is the most likely diagnosis?"
+    },
+    "NBME23-B02-I37": {
+      "stem": "A 16-year-old girl with bulimia nervosa is brought to the physician by her mother because of a 4-month history of nonbloody diarrhea. Her mother is concerned that she is abusing laxatives to maintain a low body weight. The patient is 165 cm (5 ft 5 in) tall and weighs 52 kg (115 lb); BMI is 19 kg/m². Her temperature is 37.5°C (99.5°F), pulse is 120/min, respirations are 30/min, and blood pressure is 89/61 mm Hg. Which of the following sets of serum electrolyte concentrations is most likely in this patient?",
+      "choices": {
+        "A": "Potassium: increased; Chloride: increased; Bicarbonate: normal",
+        "B": "Potassium: increased; Chloride: decreased; Bicarbonate: decreased",
+        "C": "Potassium: unchanged; Chloride: increased; Bicarbonate: decreased",
+        "D": "Potassium: decreased; Chloride: increased; Bicarbonate: decreased",
+        "E": "Potassium: decreased; Chloride: normal; Bicarbonate: increased"
+      },
+      "replaceChoices": true
+    },
+    "NBME23-B02-I49": {
+      "stem": "A 60-year-old man comes to the physician because of a 1-month history of headache and dizziness. His blood pressure is 160/85 mm Hg. Physical examination shows moderate splenomegaly. Laboratory studies yield the results shown. Which of the following analytes is most likely to be decreased in this patient?"
+    },
+    "NBME23-B03-I13": {
+      "stem": "A 70-year-old man comes to the physician because of decreased urinary output and fatigue during the past 2 days. At his last visit 2 weeks ago, he had a 6-month history of bilateral pain in the joints of his fingers. His pulse was 72/min, and blood pressure was 130/82 mm Hg. Physical examination showed tenderness with full flexion of the proximal and distal interphalangeal joints; there was no synovial thickening. There were bony prominences on the distal interphalangeal joints. Laboratory studies were ordered. Treatment with ibuprofen (600 mg three times daily) was started 2 weeks ago. Laboratory studies yield the results shown. Which of the following most likely caused the change in this patient's serum urea nitrogen and creatinine concentrations?"
+    },
+    "NBME23-B03-I34": {
+      "stem": "A 24-year-old woman comes to the physician because of a 2-week history of small purple spots over her legs. She feels well otherwise. Three months ago, she underwent splenectomy for immune thrombocytopenic purpura. Her temperature is 37.5°C (99.5°F), pulse is 60/min and regular, respirations are 14/min, and blood pressure is 120/75 mm Hg. Physical examination shows a well-healed surgical scar. The lungs are clear. Cardiac and abdominal examinations show no abnormalities. Laboratory studies yield the results shown. Platelet counts done preoperatively, 1 week postoperatively, and 6 weeks postoperatively were 20,000/mm³, 100,000/mm³, and 220,000/mm³, respectively. Today, a peripheral blood smear shows normal erythrocyte morphology and no Howell-Jolly bodies; a peripheral blood smear done 6 weeks postoperatively showed the presence of Howell-Jolly bodies. Which of the following best explains this patient's current laboratory findings?"
+    },
+    "NBME23-B03-I39": {
+      "stem": "A 68-year-old woman has a 6-month history of weakness, fatigue, and weight loss associated with widespread autoimmune destruction of both adrenal glands. She has no other glandular dysfunction. Which of the following sets of findings in serum is most likely?",
+      "choices": {
+        "A": "Na⁺: increased; K⁺: increased; pH: increased",
+        "B": "Na⁺: increased; K⁺: increased; pH: decreased",
+        "C": "Na⁺: increased; K⁺: decreased; pH: increased",
+        "D": "Na⁺: increased; K⁺: decreased; pH: decreased",
+        "E": "Na⁺: decreased; K⁺: increased; pH: increased",
+        "F": "Na⁺: decreased; K⁺: increased; pH: decreased",
+        "G": "Na⁺: decreased; K⁺: decreased; pH: increased",
+        "H": "Na⁺: decreased; K⁺: decreased; pH: decreased"
+      },
+      "replaceChoices": true
+    },
+    "NBME23-B03-I45": {
+      "stem": "A 50-kg (110-lb) experimental animal receives 1 L of 5% saline intravenously. Which of the following changes in body fluid volume or osmolality is most likely in response to the 5% saline?",
+      "choices": {
+        "A": "Intracellular volume: decreased; Intracellular osmolality: increased; Extracellular volume: increased; Extracellular osmolality: decreased",
+        "B": "Intracellular volume: no change; Intracellular osmolality: decreased; Extracellular volume: no change; Extracellular osmolality: increased",
+        "C": "Intracellular volume: increased; Intracellular osmolality: decreased; Extracellular volume: decreased; Extracellular osmolality: increased",
+        "D": "Intracellular volume: decreased; Intracellular osmolality: increased; Extracellular volume: decreased; Extracellular osmolality: increased",
+        "E": "Intracellular volume: decreased; Intracellular osmolality: no change; Extracellular volume: increased; Extracellular osmolality: no change",
+        "F": "Intracellular volume: decreased; Intracellular osmolality: increased; Extracellular volume: increased; Extracellular osmolality: increased"
+      },
+      "replaceChoices": true
+    },
+    "NBME23-B04-I28": {
+      "stem": "A 34-year-old woman with a 5-year history of hepatitis C comes to the physician because of progressive fatigue during the past month. Her vital signs are within normal limits. Her liver is not palpable. Serum studies yield the results shown. Her serum α-fetoprotein concentration is within the reference range. A liver biopsy specimen is most likely to show which of the following?"
+    },
+    "NBME23-B04-I34": {
+      "stem": "A researcher is asked to prospectively investigate the prevalence and incidence of decubitus ulcers in 100 residents of a nursing care facility during a 2-year period. At the beginning of the study, 10 residents are found to have decubitus ulcers. During the first year, five additional residents develop decubitus ulcers, and another 10 residents develop decubitus ulcers during the second year. Three of the previously noted ulcers have completely healed by the end of the 2-year period. National standards for nursing care facilities mandate that the prevalence of decubitus ulcers should be less than 20% of the total residents in the facility, and the incidence of new decubitus ulcers should be less than 50 per 1000 patient years. Which of the following is the most appropriate conclusion regarding the prevalence and incidence of decubitus ulcers in this population at the end of the 2-year period?",
+      "choices": {
+        "A": "Prevalence: above the standard; Incidence: above the standard",
+        "B": "Prevalence: above the standard; Incidence: below the standard",
+        "C": "Prevalence: below the standard; Incidence: above the standard",
+        "D": "Prevalence: below the standard; Incidence: below the standard"
+      },
+      "replaceChoices": true
+    },
+    "NBME28-SOURCE-045": {
+      "stem": "A 76-year-old man comes to the physician for a follow-up examination. He has hypertension treated with a β-adrenergic antagonist. He lives on a farm in central California and says he has always distilled his own liquor. Before retiring 10 years ago, he worked in a hat factory and subsequently in a textile factory. He has smoked 2 packs of cigarettes daily for the past 55 years. He tells the physician that he has had several episodes of painful swelling of his right great toe. Physical examination shows several lesions consistent with gouty tophi over the elbows bilaterally. Laboratory studies yield the results shown. The most likely cause of this patient’s condition is which of the following?"
+    },
+    "NBME28-SOURCE-140": {
+      "stem": "A 54-year-old woman with chronic kidney disease comes to the physician because of a 2-week history of itchy skin, increasingly severe nausea, and decreased urination. Current medications are hydrochlorothiazide and lisinopril. Her pulse is 80/min, respirations are 14/min, and blood pressure is 160/90 mm Hg. Physical examination shows no abnormalities except for excoriations from itching. Laboratory studies yield the results shown. Which of the following is the most likely cause of the findings in this patient?"
+    },
+    "NBME30-SOURCE-094": {
+      "stem": "A 3-month-old boy is brought to the physician because of yellow eyes and skin and weakness since birth. Physical examination shows jaundice, large fontanels, a flat midfacial area, hypotonia, and hepatomegaly. Serum studies yield the results shown. A liver biopsy specimen shows foamy, lipid-filled hepatocytes, necrosis, and absence of a specific organelle. This organelle is most likely which of the following?"
     }
   }
 }

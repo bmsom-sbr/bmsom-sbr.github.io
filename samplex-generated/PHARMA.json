@@ -18390,7 +18390,7 @@
           "topic": "Respiratory Drugs",
           "lectureLabel": "Respiratory Drugs",
           "questionType": "MCQ",
-          "stem": "Which drug **<u>raises theophylline</u>** levels by inhibiting its metabolism?",
+          "stem": "Which listed exposure raises theophylline levels by inhibiting its metabolism?",
           "choices": {
             "A": "Phenytoin",
             "B": "Cigarette smoking",
@@ -18399,12 +18399,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Ciprofloxacin",
-          "rationale": "Ciprofloxacin and erythromycin inhibit CYP1A2. Rifampin, phenytoin and smoking speed theophylline clearance.",
+          "rationale": "Ciprofloxacin inhibits CYP1A2 and can reduce theophylline clearance, increasing toxicity risk. Erythromycin may also reduce clearance, but its interaction is not simply the same CYP1A2 mechanism. Tobacco smoke, phenytoin and rifampin can increase clearance; changes in exposure require clinical monitoring. (FDA theophylline and ciprofloxacin labeling.)",
           "choiceRationales": {
-            "A": "**<u>Phenytoin</u>** induces metabolism.",
-            "B": "Smoking **<u>induces</u>** CYP1A2.",
-            "C": "**<u>Ciprofloxacin</u>** inhibits CYP1A2.",
-            "D": "**<u>Rifampin</u>** induces metabolism."
+            "A": "Phenytoin induces metabolism and can increase theophylline clearance.",
+            "B": "Tobacco smoke induces CYP1A2; cessation may raise theophylline exposure.",
+            "C": "Ciprofloxacin inhibits CYP1A2 and can raise theophylline concentrations.",
+            "D": "Rifampin induces metabolizing enzymes."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -19071,21 +19071,21 @@
           "topic": "Respiratory Drugs",
           "lectureLabel": "Respiratory Drugs",
           "questionType": "MCQ",
-          "stem": "Which advice reduces oral thrush from an **<u>inhaled corticosteroid</u>**?",
+          "stem": "Which advice reduces oral thrush from an inhaled corticosteroid delivered by a pressurized metered-dose inhaler (pMDI)?",
           "choices": {
             "A": "Use a higher dose fewer times a day",
             "B": "Take it after meals only",
-            "C": "Rinse the mouth and use a spacer",
+            "C": "Rinse and spit; use a compatible spacer",
             "D": "Swallow the dose"
           },
           "correctAnswer": "C",
-          "correctAnswerText": "Rinse the mouth and use a spacer",
-          "rationale": "Rinsing and a spacer reduce drug deposited in the mouth and throat.",
+          "correctAnswerText": "Rinse and spit; use a compatible spacer",
+          "rationale": "Rinsing and spitting after use removes residual corticosteroid. A compatible spacer or valved holding chamber reduces oropharyngeal deposition with a pMDI. Spacers are not used with dry-powder inhalers. (GINA 2026.)",
           "choiceRationales": {
-            "A": "**<u>Use a higher dose fewer times a day</u>**: A higher dose leaves more steroid in the mouth and raises thrush risk.",
-            "B": "**<u>Take it after meals only</u>**: Meal timing does not change how much drug stays in the mouth.",
-            "C": "**<u>Rinse the mouth and use a spacer</u>**: Rinsing and a spacer reduce drug deposited in the mouth and throat.",
-            "D": "**<u>Swallow the dose</u>**: Swallowing adds systemic exposure and does not clear drug from the mouth."
+            "A": "A higher dose is not a substitute for correct inhaler technique or rinsing.",
+            "B": "Meal timing alone does not prevent residual oropharyngeal deposition.",
+            "C": "Rinsing and spitting removes drug residue; a compatible spacer reduces deposition from a pMDI.",
+            "D": "Swallowing residual drug does not provide the intended mouth-rinsing benefit."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -19100,7 +19100,7 @@
           "topic": "Respiratory Drugs",
           "lectureLabel": "Respiratory Drugs",
           "questionType": "MCQ",
-          "stem": "Why do **<u>inhaled corticosteroids</u>** cause fewer systemic effects than **<u>oral steroids</u>**?",
+          "stem": "Which pharmacokinetic property limits systemic exposure from the swallowed portion of many inhaled corticosteroids?",
           "choices": {
             "A": "They are mineralocorticoids, not steroids",
             "B": "They are not absorbed into blood at all",
@@ -19109,12 +19109,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "High first-pass liver inactivation",
-          "rationale": "Drugs like fluticasone and budesonide are largely inactivated by the liver after swallowing.",
+          "rationale": "Extensive presystemic metabolism limits entry of swallowed drug into the systemic circulation. Drug absorbed through the lung bypasses hepatic first-pass metabolism, so systemic effects remain possible, especially with high doses or interactions. Inhaled delivery permits lower total doses for many patients. (FDA inhaled fluticasone prescribing information.)",
           "choiceRationales": {
-            "A": "**<u>They are mineralocorticoids, not steroids</u>**: Inhaled corticosteroids are glucocorticoids.",
-            "B": "**<u>They are not absorbed into blood at all</u>**: Some drug is absorbed from the lung and gut, so systemic effects occur at high doses.",
-            "C": "**<u>High first-pass liver inactivation</u>**: Swallowed fluticasone or budesonide is largely inactivated by the liver before reaching the circulation.",
-            "D": "**<u>They do not bind glucocorticoid receptors</u>**: They act by binding glucocorticoid receptors."
+            "A": "Inhaled corticosteroids act primarily as glucocorticoids.",
+            "B": "Some inhaled drug reaches systemic circulation through the lung or gut.",
+            "C": "High first-pass metabolism reduces exposure from the swallowed portion, not directly from pulmonary absorption.",
+            "D": "These drugs bind glucocorticoid receptors."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -19692,7 +19692,7 @@
           "topic": "Respiratory Drugs",
           "lectureLabel": "Respiratory Drugs",
           "questionType": "MCQ",
-          "stem": "**<u>Cromolyn</u>** is useful in **<u>asthma</u>** only when it is:",
+          "stem": "For preventing predictable exposure-induced bronchospasm, when is cromolyn used?",
           "choices": {
             "A": "Given by IV injection",
             "B": "Taken before trigger exposure",
@@ -19701,12 +19701,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Taken before trigger exposure",
-          "rationale": "It prevents mediator release but does not reverse bronchospasm once it has started.",
+          "rationale": "Inhaled cromolyn can be used before predictable triggers or as regular preventive treatment. It inhibits mediator release and does not act as an immediate rescue bronchodilator for acute bronchospasm. (FDA cromolyn inhalation label.)",
           "choiceRationales": {
-            "A": "**<u>Given by IV injection</u>**: Cromolyn is given by inhalation, not IV.",
-            "B": "**<u>Taken before trigger exposure</u>**: Cromolyn stabilizes mast cells, so it works only when taken before exposure.",
-            "C": "**<u>Taken during an acute asthma attack</u>**: Cromolyn cannot reverse bronchospasm once an attack has started.",
-            "D": "**<u>Swallowed as a tablet</u>**: Oral cromolyn is poorly absorbed and is not used for asthma."
+            "A": "Inhalational administration is used for this respiratory indication.",
+            "B": "Administration before a predictable trigger is preventive; regular preventive use is also possible.",
+            "C": "It is not an acute rescue bronchodilator.",
+            "D": "Oral formulations are not used for this respiratory indication."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -22684,21 +22684,21 @@
           "topic": "DMARDS",
           "lectureLabel": "DMARDS",
           "questionType": "MCQ",
-          "stem": "Which test should be done regularly in a patient on **<u>methotrexate</u>**?",
+          "stem": "Which laboratory monitoring is appropriate during low-dose methotrexate therapy?",
           "choices": {
             "A": "Yearly dilated eye examination",
             "B": "Serum uric acid levels",
             "C": "Thyroid function and lipid profile",
-            "D": "Liver enzymes and CBC"
+            "D": "CBC, liver enzymes and renal function"
           },
           "correctAnswer": "D",
-          "correctAnswerText": "Liver enzymes and CBC",
-          "rationale": "Methotrexate can cause liver toxicity and bone marrow suppression.",
+          "correctAnswerText": "CBC, liver enzymes and renal function",
+          "rationale": "Methotrexate can cause marrow suppression and hepatotoxicity. Renal dysfunction can increase its exposure, so blood counts, liver enzymes and renal function are important during therapy. Monitoring frequency is individualized. (FDA methotrexate label.)",
           "choiceRationales": {
-            "A": "**<u>Yearly dilated eye examination</u>**: Eye exams are needed for hydroxychloroquine.",
-            "B": "**<u>Serum uric acid levels</u>**: Uric acid monitoring is for gout therapy.",
-            "C": "**<u>Thyroid function and lipid profile</u>**: Methotrexate does not affect thyroid function or lipids.",
-            "D": "**<u>Liver enzymes and CBC</u>**: Methotrexate can cause liver toxicity and bone marrow suppression."
+            "A": "Retinal screening is associated with hydroxychloroquine rather than the routine methotrexate safety panel.",
+            "B": "Serum urate is used for assessing urate-lowering therapy, not the core methotrexate safety panel.",
+            "C": "Thyroid and lipid tests are not the core routine methotrexate laboratory safety panel.",
+            "D": "CBC, liver enzymes and renal function monitor important toxicity and clearance risks."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -23193,10 +23193,10 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Is less toxic to the retina",
-          "rationale": "Both can damage the retina, but hydroxychloroquine less so. Yearly eye checks after 5 years are advised.",
+          "rationale": "Hydroxychloroquine is less retinotoxic than chloroquine but still carries a cumulative retinal toxicity risk. AAO 2025 guidance recommends baseline retinal assessment soon after starting and annual OCT plus wide-pattern fundus autofluorescence; annual screening can be deferred during the first five years only when significant risk factors are absent. Renal disease, tamoxifen use and older age at initiation increase risk. (PMID 41232611.)",
           "choiceRationales": {
             "A": "**<u>Has no side effects at usual doses</u>**: Hydroxychloroquine still causes retinal, GI and skin effects.",
-            "B": "**<u>Is less toxic to the retina</u>**: Both can damage the retina, but hydroxychloroquine less so.",
+            "B": "It is less retinotoxic than chloroquine, but baseline and risk-appropriate ongoing retinal screening remain important.",
             "C": "**<u>Starts working within a few days</u>**: Antimalarials take weeks to months to act in rheumatic disease.",
             "D": "**<u>Is more potent against malaria</u>**: Hydroxychloroquine is not more potent against malaria."
           },
@@ -23510,7 +23510,7 @@
           "topic": "DMARDS",
           "lectureLabel": "DMARDS",
           "questionType": "MCQ",
-          "stem": "Which drug is the first-line **<u>DMARD</u>** for **<u>rheumatoid arthritis</u>**?",
+          "stem": "Which listed drug is a preferred initial DMARD for an untreated adult with moderate-to-high activity rheumatoid arthritis and no methotrexate contraindication?",
           "choices": {
             "A": "Acetaminophen",
             "B": "Ibuprofen",
@@ -23519,12 +23519,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Methotrexate",
-          "rationale": "Low-dose weekly methotrexate slows joint damage. Folic acid reduces its side effects.",
+          "rationale": "Weekly low-dose methotrexate is a preferred anchor DMARD in moderate-to-high activity rheumatoid arthritis when appropriate. Folic acid helps reduce adverse effects; lower disease activity may favor other conventional DMARDs. (ACR rheumatoid arthritis guideline, PMC9273041.)",
           "choiceRationales": {
-            "C": "**<u>Prednisone</u>**: Prednisone is a bridging anti-inflammatory, not a DMARD.",
-            "D": "**<u>Methotrexate</u>**: Low-dose weekly methotrexate is the anchor DMARD that slows joint damage.",
-            "A": "**<u>Acetaminophen</u>** and **<u>Ibuprofen</u>**: These relieve symptoms but do not slow joint damage.",
-            "B": "**<u>Acetaminophen</u>** and **<u>Ibuprofen</u>**: These relieve symptoms but do not slow joint damage."
+            "C": "Glucocorticoids may provide short-term relief but do not substitute for an ongoing DMARD strategy.",
+            "D": "Methotrexate is a preferred initial anchor DMARD in this clinical setting.",
+            "A": "Acetaminophen may help pain, but does not control the underlying inflammatory disease.",
+            "B": "Ibuprofen may relieve symptoms but is not a disease-modifying regimen."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -23993,21 +23993,21 @@
           "topic": "Anti-Gout",
           "lectureLabel": "Anti-Gout",
           "questionType": "MCQ",
-          "stem": "Colchicine works best when given:",
+          "stem": "When should low-dose colchicine for an acute gout flare ideally be initiated, if appropriate?",
           "choices": {
             "A": "As a single dose a month",
             "B": "Only after a week of symptoms",
-            "C": "Within 36 hours of onset",
+            "C": "As early as possible after symptom onset",
             "D": "Only to lower serum urate"
           },
           "correctAnswer": "C",
-          "correctAnswerText": "Within 36 hours of onset",
-          "rationale": "Colchicine binds tubulin and blocks neutrophil migration; it is most effective early. Diarrhea is its common dose-limiting effect. It does not lower urate.",
+          "correctAnswerText": "As early as possible after symptom onset",
+          "rationale": "Colchicine inhibits microtubule-dependent neutrophil inflammation. Early treatment of a flare is preferred and low-dose regimens are favored. Diarrhea is common; kidney/liver function and drug interactions matter. It does not lower serum urate. (FDA colchicine label; ACR gout guideline, PMC10563586.)",
           "choiceRationales": {
-            "A": "**<u>As a single dose a month</u>**: A monthly dose has no effect on a flare.",
-            "B": "**<u>Only after a week of symptoms</u>**: Colchicine loses effect when started late.",
-            "C": "**<u>Within 36 hours of onset</u>**: Colchicine blocks neutrophil migration and works best when started early.",
-            "D": "**<u>Only to lower serum urate</u>**: Colchicine does not lower urate."
+            "A": "A monthly single dose does not describe acute flare treatment.",
+            "B": "Delaying treatment is not the preferred approach.",
+            "C": "Early low-dose colchicine may help suppress flare inflammation when clinically appropriate.",
+            "D": "Colchicine treats inflammatory flares; it is not a urate-lowering agent."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

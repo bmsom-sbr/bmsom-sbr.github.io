@@ -20361,12 +20361,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "About 1–5 µm",
-          "rationale": "Larger particles deposit in the mouth and throat, very small ones are breathed back out.",
+          "rationale": "Aerodynamic diameters around 1–5 µm are useful for inhaled drug deposition within conducting airways. Human albuterol aerosol experiments showed smaller micrometer particles reached more peripheral regions, while larger particles deposited more in the oropharynx; inhalation flow and device also influence deposition. Very tiny nanoparticles do not simply all get exhaled, because Brownian diffusion can lead to deposition. (PMIDs 16192448, 40185037.)",
           "choiceRationales": {
-            "A": "1–5 µm reaches the airways.",
-            "B": "Very small particles are exhaled.",
-            "C": "Large particles stop in the **<u>mouth</u>**.",
-            "D": "Large particles stop in the **<u>mouth</u>**."
+            "A": "Micrometer-sized particles in this range can penetrate smaller airways.",
+            "B": "A 10-nm particle behaves differently: diffusion can deposit it, rather than providing predictable targeting by a conventional drug inhaler.",
+            "C": "Very large droplets have high inertial impaction, limiting distal penetration.",
+            "D": "Particles this large tend to impact in proximal airways or the mouth rather than efficiently reach small airways."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -28121,12 +28121,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Bilateral renal artery stenosis",
-          "rationale": "In renal artery stenosis, GFR depends on angiotensin II constricting the efferent arteriole.",
+          "rationale": "In significant bilateral renal artery stenosis, or stenosis supplying a solitary functioning kidney, angiotensin II-dependent efferent arteriolar tone helps maintain glomerular filtration. ACE inhibition or AT1 blockade reduces this support, potentially producing a substantial fall in GFR. Prospective captopril studies demonstrate this risk. AKI can also occur in other settings (e.g., volume depletion), so kidney function and potassium require monitoring. (PMIDs 3015794, 9551408; KDIGO 2024.)",
           "choiceRationales": {
-            "A": "They protect the kidney here.",
-            "B": "They are **<u>indicated</u>** here.",
-            "C": "They are safe here.",
-            "D": "They remove efferent support."
+            "A": "ACE inhibitors/ARBs benefit selected albuminuric diabetic kidney disease, but AKI remains possible under adverse hemodynamic conditions.",
+            "B": "RAS blockade benefits appropriate patients with heart failure, but renal function still requires monitoring.",
+            "C": "Hypertension alone does not imply dependence on angiotensin II to preserve filtration; these agents are not universally risk-free.",
+            "D": "Loss of efferent arteriolar support in bilateral stenosis can markedly reduce filtration."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

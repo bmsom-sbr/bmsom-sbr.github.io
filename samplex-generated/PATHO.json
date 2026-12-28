@@ -7066,12 +7066,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Blocking phagolysosome fusion",
-          "rationale": "It grows in the phagosome until T-cell immunity develops.",
+          "rationale": "Mycobacterium tuberculosis survives in macrophages partly by arresting phagosome maturation and limiting fusion with lysosomes and acidification. Experiments in human macrophages show altered calcium-calmodulin signaling, while bacterial SecA2 mutant studies show restoration of maturation and reduced intracellular growth. This mechanism helps persistence but is not the only virulence mechanism. (PMIDs 11207296, 22215736.)",
           "choiceRationales": {
-            "A": "",
-            "B": "It is intracellular.",
-            "C": "It makes no classic exotoxin.",
-            "D": "Not its strategy."
+            "A": "Maturation arrest limits delivery of lysosomal antimicrobial mechanisms.",
+            "B": "The organism survives within macrophages; this question concerns its intracellular niche.",
+            "C": "Classic secreted exotoxin-mediated injury is not the principal explanation for phagosomal persistence.",
+            "D": "A conventional antiphagocytic polysaccharide capsule does not explain this intracellular maturation block."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -8210,12 +8210,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Right heart enlargement from lung disease",
-          "rationale": "Acute cor pulmonale follows massive pulmonary embolism. Pulmonary hypertension of any lung cause can lead to it.",
+          "rationale": "Cor pulmonale denotes right ventricular structural or functional alteration caused by pulmonary disease or pulmonary vascular pathology. Elevated pulmonary vascular resistance creates RV pressure load: chronic disease can produce hypertrophy and dilation, while acute pulmonary embolism can abruptly dilate the RV without time for hypertrophy. Left-sided heart disease and congenital heart lesions are excluded from the classic definition. (PMIDs 3364448, 10859287.)",
           "choiceRationales": {
-            "A": "Not right.",
-            "B": "",
-            "C": "Systemic hypertensive disease.",
-            "D": "Not right."
+            "A": "Pericardial disease can cause right-sided congestion but is not the defining pulmonary cause.",
+            "B": "Pulmonary pathology can create RV pressure overload, enlargement and dysfunction.",
+            "C": "Systemic hypertension primarily increases LV afterload; secondary right HF from left-heart disease is not classic cor pulmonale.",
+            "D": "A congenital shunt can produce pulmonary hypertension, but congenital heart disease is outside the classic definition."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -8600,12 +8600,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Restrictive cardiomyopathy",
-          "rationale": "The ventricles cannot fill normally.",
+          "rationale": "Extracellular amyloid deposition thickens and stiffens the ventricular walls, impairs diastolic filling and raises filling pressures. Restrictive cardiomyopathy is the classic advanced phenotype; early disease may show less severe relaxation abnormalities, and systolic dysfunction can occur later. Increased wall thickness due to deposition does not establish sarcomeric hypertrophic cardiomyopathy. (PMIDs 2647814, 17001235.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Not typical.",
-            "C": "Not typical.",
-            "D": "Not typical."
+            "A": "Infiltration reduces ventricular compliance, giving restrictive physiology.",
+            "B": "Myocarditis primarily involves inflammatory myocardial injury rather than extracellular amyloid deposition.",
+            "C": "A dilated, poorly contracting chamber is not the typical initial amyloid phenotype, although advanced disease may impair systolic function.",
+            "D": "Amyloid-related wall thickening is infiltrative, not necessarily primary myocyte hypertrophy."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -8815,12 +8815,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Hyaline membranes",
-          "rationale": "Membranes are made of fibrin and dead cell debris.",
+          "rationale": "Acute diffuse alveolar damage is an exudative injury to the alveolar-capillary barrier, causing protein-rich edema and epithelial cell injury. Fibrin-rich material and cellular debris line damaged alveoli as eosinophilic hyaline membranes. Histologic studies document their development; inflammatory cells may coexist, and organization/fibrosis can follow later. DAD is a histologic pattern rather than proof of a particular cause. (PMIDs 26183849, 20396350.)",
           "choiceRationales": {
-            "A": "Late or chronic.",
-            "B": "Not typical.",
-            "C": "Bacterial pneumonia.",
-            "D": ""
+            "A": "Honeycombing reflects established architectural fibrosis rather than the acute exudative lesion.",
+            "B": "Granulomas suggest a different inflammatory pattern.",
+            "C": "Neutrophils can be present with acute lung injury or infection, but are not its characteristic defining lesion.",
+            "D": "Eosinophilic hyaline membranes line injured alveolar surfaces in acute DAD."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -8937,12 +8937,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Cigarette smoking",
-          "rationale": "Respiratory bronchioles are destroyed first. It mostly affects the upper lobes.",
+          "rationale": "Centriacinar (centrilobular) emphysema primarily destroys the proximal acinus around respiratory bronchioles, often with upper-lobe predominance. Autopsy studies link this pattern especially strongly to smoking. Alpha-1 antitrypsin deficiency is classically panacinar and more basal, but CT patterns overlap, so morphology alone cannot exclude deficiency. (PMIDs 14137940, 29940576.)",
           "choiceRationales": {
-            "A": "Panacinar, lower lobes.",
-            "B": "",
-            "C": "Not the pattern.",
-            "D": "Irregular."
+            "A": "Alpha-1 antitrypsin deficiency classically produces panacinar emphysema, often lower-lobe predominant; overlap can occur.",
+            "B": "Smoking has a strong association with bronchiolar-centered emphysematous destruction.",
+            "C": "Age-related airspace changes alone do not account for the characteristic smoking-related pattern.",
+            "D": "Emphysema adjacent to scarring is often irregular or paracicatricial."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9841,12 +9841,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Epstein-Barr virus",
-          "rationale": "It is not premalignant. It occurs in immunocompromised people.",
+          "rationale": "Oral hairy leukoplakia is associated with productive EBV infection in the differentiated squamous epithelium, classically presenting as corrugated, usually non-scrapable lateral tongue plaques in immunosuppression. Biopsies demonstrate replicating EBV in superficial epithelial cells; HPV is not the causal agent of classic OHL. It is distinct from potentially premalignant conventional leukoplakia. (PMIDs 1661074, 2169191.)",
           "choiceRationales": {
-            "A": "Not the cause.",
-            "B": "",
-            "C": "May coexist.",
-            "D": "Not the cause."
+            "A": "HPV can produce oral warts but is not the characteristic cause of oral hairy leukoplakia.",
+            "B": "Replicating EBV is demonstrated within epithelial cells of typical lesions.",
+            "C": "Candida may coexist, but candidiasis is a separate process; pseudomembranous plaques often scrape off.",
+            "D": "Tobacco exposure is associated with conventional leukoplakia and oral malignancy risk, not the specific EBV lesion."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

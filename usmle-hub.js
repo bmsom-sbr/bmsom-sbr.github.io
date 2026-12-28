@@ -122,7 +122,8 @@
     /* justified stems, per-choice rationales and the full rationale */
     '#usHub .usQ,#usHub .usWhy,#usHub .usXp,#usHub .usRat{text-align:justify;text-justify:inter-word;-webkit-hyphens:auto;hyphens:auto}',
     '#usHub .usXp summary{cursor:pointer;font-weight:700;color:var(--blue)}',
-    '#usHub .usNav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px}',
+    '#usHub .usNav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;position:relative;z-index:16;transform:translateY(var(--bm-nav-y,0px));background:var(--p);border:1px solid var(--line);border-radius:8px;padding:8px 10px max(8px,env(safe-area-inset-bottom,0px));box-sizing:border-box}',
+    '#usHub .usNav[data-bm-docked]{box-shadow:0 -5px 16px rgba(0,0,0,.28)}',
     '#usHub .usNb{border:1px solid var(--blue2);background:var(--blue2);color:#fff;border-radius:4px;padding:9px 18px;font-weight:700;min-height:42px}',
     '#usHub .usNb:hover:not(:disabled){filter:brightness(1.1)}',
     '#usHub .usNb:disabled{opacity:.35;cursor:default}',
@@ -191,17 +192,14 @@
     '#usHub .sxOlLes,#usHub .sxOlC{flex-wrap:wrap;row-gap:4px}#usHub .sxOlLes .sxOlBar,#usHub .sxOlC .sxOlBar{order:9;flex:0 0 calc(100% - 1.7em - 8px);width:auto;height:5px;margin:0 0 2px calc(1.7em + 8px)}#usHub .sxOlLes .sxOlBar{flex-basis:calc(100% - 2.7em - 16px);margin-left:calc(2.7em + 16px);height:7px}#usHub .sxOlBar.s-prog b{background:var(--blue)}#usHub .sxOlBar.s-fix b{background:#e0a030}#usHub .sxOlBar.s-ok b{background:#2fb36f}#usHub .sxOlC.s-fixme .sxOlP{color:#d08a14;font-weight:700}#usHub .sxOlC.s-done .sxOlP{color:#2fb36f}',
     '#usHub .sxOlKey{display:flex;flex-wrap:wrap;gap:4px 12px;padding:0 12px 8px;font:600 11px Arial,Helvetica,sans-serif;color:var(--mute)}#usHub .sxOlKey span{display:inline-flex;align-items:center;gap:5px}#usHub .sxOlKey i{display:inline-block;width:14px;height:6px;border-radius:3px}#usHub .sxOlKey .s-prog{background:var(--blue)}#usHub .sxOlKey .s-fix{background:#e0a030}#usHub .sxOlKey .s-ok{background:#2fb36f}#usHub .sxOl.s-shut .sxOlKey{display:none}',
     '#usHub .sxHyC{display:inline-flex;gap:3px;flex:none;align-items:center}#usHub .sxHyC b,#usHub .sxOlKey b{display:inline-block;min-width:1.9em;text-align:center;font:700 10px/16px Arial,Helvetica,sans-serif;border-radius:8px;color:#fff;padding:0 4px}#usHub .sxHyC b.s-29,#usHub .sxOlKey b.s-29{background:#e8590c}#usHub .sxHyC b.s-28,#usHub .sxOlKey b.s-28{background:#1098ad}#usHub .sxHyC b.s-emp,#usHub .sxOlKey b.s-emp{background:none;min-width:0;padding:0;font-size:12px}#usHub .sxClName .sxHyC{margin-left:8px;vertical-align:2px}#usHub .sxClKey{display:flex;flex-wrap:wrap;gap:4px 12px;margin:-3px 0 9px;font:600 11px Arial,Helvetica,sans-serif;color:var(--mute)}#usHub .sxClKey i{display:inline-block;width:14px;height:4px;border-radius:2px;margin-right:5px;vertical-align:middle}',
-    '#usHub .usNavSide{display:none!important}@container (min-width:640px){#usHub .sxSbSide .usNav.usNavSide{display:flex!important;flex:0 0 auto;position:static!important;-webkit-transform:none!important;transform:none!important;margin:0!important;padding:8px 10px!important;border-top:1px solid var(--line);border-radius:0 0 10px 10px;background:inherit}#usHub .sxSbMain .usNav{display:none!important}}#usHub .usCard{container-type:inline-size}#usHub .sxSbWrap{display:flex;flex-direction:column}#usHub .sxSbMain{min-width:0}#usHub .sxSbSide .sxOl{margin:0 0 12px}#usHub .sxOl.s-shut .sxOlL{display:none}#usHub .sxSbSide .sxOlLes .sxOlT{white-space:normal}@container (min-width:640px){#usHub .sxSbWrap{display:grid;grid-template-columns:clamp(230px,32%,340px) minmax(0,1fr);grid-template-areas:"side main";gap:16px;align-items:stretch}#usHub .sxSbMain{grid-area:main}#usHub .sxSbSide{grid-area:side;min-width:0}#usHub .sxSbSide .sxOl{position:sticky;top:10px;margin:0;display:flex;flex-direction:column;max-height:calc(100vh - 20px);max-height:calc(100dvh - 20px)}#usHub .sxSbSide .sxOl.s-shut .sxOlL,#usHub .sxSbSide .sxOlL{display:block;max-height:none;flex:1 1 auto;min-height:0}#usHub .sxSbSide .sxOlTog{pointer-events:none;cursor:default}#usHub .sxSbSide .sxOlCaret{display:none}#usHub .sxSbSide .sxOlLes{font-size:13px;padding:7px 10px}#usHub .sxSbSide .sxOlC{padding:5px 10px 5px 26px;font-size:12.5px}#usHub .sxSbSide .sxOl.s-shut .sxOlKey{display:flex}#usHub .sxSbSide .sxOlKey{padding:0 10px 8px}#usHub .sxSbSide .sxOlT{overflow-wrap:anywhere}#usHub .sxSbSide .sxOlGrp{padding-left:26px}}',
+    '#usHub .usCard{container-type:inline-size}#usHub .sxSbWrap{display:flex;flex-direction:column}#usHub .sxSbMain{min-width:0}#usHub .sxSbSide .sxOl{margin:0 0 12px}#usHub .sxOl.s-shut .sxOlL{display:none}#usHub .sxSbSide .sxOlLes .sxOlT{white-space:normal}@container (min-width:640px){#usHub .sxSbWrap{display:grid;grid-template-columns:clamp(230px,32%,340px) minmax(0,1fr);grid-template-areas:"side main";gap:16px;align-items:stretch}#usHub .sxSbMain{grid-area:main}#usHub .sxSbSide{grid-area:side;min-width:0}#usHub .sxSbSide .sxOl{position:sticky;top:10px;margin:0;display:flex;flex-direction:column;max-height:calc(100vh - 20px);max-height:calc(100dvh - 20px)}#usHub .sxSbSide .sxOl.s-shut .sxOlL,#usHub .sxSbSide .sxOlL{display:block;max-height:none;flex:1 1 auto;min-height:0}#usHub .sxSbSide .sxOlTog{pointer-events:none;cursor:default}#usHub .sxSbSide .sxOlCaret{display:none}#usHub .sxSbSide .sxOlLes{font-size:13px;padding:7px 10px}#usHub .sxSbSide .sxOlC{padding:5px 10px 5px 26px;font-size:12.5px}#usHub .sxSbSide .sxOl.s-shut .sxOlKey{display:flex}#usHub .sxSbSide .sxOlKey{padding:0 10px 8px}#usHub .sxSbSide .sxOlT{overflow-wrap:anywhere}#usHub .sxSbSide .sxOlGrp{padding-left:26px}}',
     '#usHub .sxCl{border:1px solid var(--line);background:var(--p2);border-radius:8px;padding:12px 14px;margin:0 0 12px}#usHub .sxClTop{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;justify-content:space-between}#usHub .sxClLes{font-weight:700;color:var(--gold,#c9a84a);font-size:14px}#usHub .sxClMeta,#usHub .sxClSub{font-size:12px;color:var(--mute)}#usHub .sxClName{font-weight:700;font-size:16px;line-height:1.35;color:var(--ink);margin:4px 0 8px}#usHub .sxClProg{height:5px;border-radius:3px;background:var(--line);overflow:hidden;margin:0 0 5px}#usHub .sxClProg i{display:block;height:100%;background:var(--okln,#45c97a)}',
     '#usHub .sxOl .sxOlL{padding:4px 0}#usHub .sxOl .sxOlLi{margin:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--p2);overflow:hidden}#usHub .sxOl .sxOlLi+.sxOlLi{border-top:1px solid var(--line)}#usHub .sxOl .sxOlLi.s-cur{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue)}#usHub .sxOl .sxOlLes{padding:8px 10px 6px}#usHub .sxOl .sxOlLes .sxOlK{flex:0 0 100%;order:-1;margin:0 0 -2px calc(1em + 8px);font:700 10px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}#usHub .sxOl .sxOlLi.s-cur .sxOlLes .sxOlK{color:var(--blue)}#usHub .sxOl .sxOlLes .sxOlT{font-size:14px}#usHub .sxOl .sxOlCs{position:relative;margin:2px 8px 8px 20px;padding:2px 0;border-left:2px solid var(--line);background:transparent;border-radius:0 6px 6px 0}#usHub .sxOl .sxOlCs .sxOlC{position:relative;padding:6px 8px 6px 22px;border-left:0;font-size:12.5px;min-height:36px}#usHub .sxOl .sxOlCs .sxOlC::before{content:"";position:absolute;left:0;top:18px;width:14px;height:2px;background:var(--line)}#usHub .sxOl .sxOlCs .sxOlC.s-cur{background:var(--p2);border-radius:0 6px 6px 0}#usHub .sxOl .sxOlCs .sxOlC.s-cur::before{background:var(--blue);height:3px}#usHub .sxOl .sxOlCs .sxOlC.s-cur::after{content:"";position:absolute;left:-2px;top:0;bottom:0;width:2px;background:var(--blue)}#usHub .sxOl .sxOlCs .sxOlN{min-width:2.3em;font-size:11px}#usHub .sxOl .sxOlCs .sxOlBar{margin-left:calc(2.3em + 8px);flex-basis:calc(100% - 2.3em - 8px);height:4px}#usHub .sxClLes .sxClK,#usHub .sxClName .sxClK{display:inline-block;font:700 10px/1.6 Arial,Helvetica,sans-serif;letter-spacing:.06em;text-transform:uppercase;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:2px}#usHub .sxClLes .sxClK{background:var(--gold,#c9a84a);color:#1b1b2b}#usHub .sxClName .sxClK{background:var(--blue);color:#fff}#usHub .sxClName{padding-left:12px;border-left:3px solid var(--blue);margin-left:2px}',
     '#usHub .sxOl .sxOlCs .sxOlC{align-items:flex-start;row-gap:3px}#usHub .sxOl .sxOlCs .sxOlN{line-height:1.35;padding-top:1px}#usHub .sxOl .sxOlCs .sxOlT,#usHub .sxSbSide .sxOl .sxOlCs .sxOlT{flex:1 1 calc(100% - 2.3em - 8px);min-width:0;line-height:1.35;overflow-wrap:normal;word-break:normal;hyphens:none}#usHub .sxOl .sxOlCs .sxHyC{margin-left:calc(2.3em + 8px)}#usHub .sxOl .sxOlCs .sxOlP{margin-left:auto;align-self:center}#usHub .sxOl .sxOlCs .sxHyC+.sxOlP{margin-left:auto}#usHub .sxOl .sxOlCs .sxOlT+.sxOlP{margin-left:calc(2.3em + 8px)}',
     '#usHub .sxClDots{display:flex;flex-wrap:wrap;gap:5px;margin:9px 0}#usHub .sxClDots .usSq{width:34px;flex:0 0 34px}#usHub .sxClNav{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}#usHub .sxClSel{display:flex;flex-direction:column;gap:2px;flex:1 1 14rem;min-width:0;font-size:11px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}#usHub .sxClSel select{width:100%;min-width:0;max-width:100%;padding:7px;border:1px solid var(--line);border-radius:5px;background:var(--p);color:var(--ink);font:inherit;font-size:13px;font-weight:400;text-transform:none;letter-spacing:normal}#usHub .sxClBtns{display:flex;gap:6px;flex:1 1 100%}#usHub .sxClBtns .usBtn{flex:1 1 0}',
     '#usHub .usWorkspaceNav,#usHub .usBar,#usHub .usTabs,#usHub .usFiltBar,#usHub #usStudy,#usHub #usResourcePanel{display:none!important}#usHub .usHL p.usSubLine{margin:4px 0 0}',
-    /* Dec 27: "the lessons and concepts shouldnt follow me only the prev next panel should" and "it shoukd extend to the whole question":
-       the panel fills the column beside the question from top to bottom and stays put; its list scrolls inside it,
-       and only the Prev / Next bar at its foot is moved up by script (--sbNavDy) so it stays on screen. */
-    '#usHub .sxSbMain .usNav:not(.usNavSide)[data-dy]{position:relative;z-index:5;-webkit-transform:translateY(var(--sbNavDy,0px));transform:translateY(var(--sbNavDy,0px));background:var(--p);border:1px solid var(--line);border-radius:10px;padding:8px;box-shadow:0 6px 18px rgba(0,0,0,.35)}',
-    '@container (min-width:640px){#usHub .sxSbSide{position:relative;min-height:460px}#usHub .sxSbSide .sxOl{position:absolute!important;top:0!important;left:0!important;right:0!important;bottom:0!important;width:auto!important;height:auto!important;max-height:none!important;margin:0!important;transform:none!important}#usHub .sxSbSide .sxOl .sxOlL{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain}#usHub .sxSbSide .sxOl .usNav.usNavSide{position:relative!important;z-index:4;-webkit-transform:translateY(var(--sbNavDy,0px))!important;transform:translateY(var(--sbNavDy,0px))!important;will-change:transform;box-shadow:0 -6px 14px rgba(0,0,0,.28)}}',
+    /* Lessons and concepts occupy the side column; only the question footer follows the viewport. */
+    '@container (min-width:640px){#usHub .sxSbSide{position:relative;min-height:460px}#usHub .sxSbSide .sxOl{position:absolute!important;top:0!important;left:0!important;right:0!important;bottom:0!important;width:auto!important;height:auto!important;max-height:none!important;margin:0!important;transform:none!important}#usHub .sxSbSide .sxOl .sxOlL{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain}}',
     '#usHub .usCard{container-type:inline-size}#usHub .sxClDots .usSq{width:34px;height:32px;flex:0 0 34px;line-height:30px;padding:0}#usHub .sxCl .usBtn{flex:1 1 0}#usHub .sxClBtns{display:flex;gap:6px}#usHub .usNavSide .usCtr{font-size:12px}',
   ].join('\n');
   var style = document.createElement('style');
@@ -1696,68 +1694,48 @@
   function ucWrap(html) {
     var side = ucSide; ucSide = '';
     if (!side) return html;
-    var navs = html.match(/<div class="usNav">[\s\S]*?<\/button><\/div>/g);
-    if (navs && /<\/div>$/.test(side)) side = side.slice(0, -6) + navs[navs.length - 1].replace('class="usNav"', 'class="usNav usNavSide"') + '</div>';
+    // The only Prev/Next row stays in its original question column.
     return '<div class="sxSbWrap"><aside class="sxSbSide" aria-label="Lessons and concepts">' + side + '</aside><div class="sxSbMain">' + html + '</div></div>';
   }
-  /* A sticky box only sticks inside the nearest ancestor that clips or scrolls; boxes around the hub with
-     overflow hidden took the side list's pinning away. Like the Year 2 page, such boxes are switched to
-     overflow clip, which still cuts off anything wide but lets the list and its Prev / Next stay in view. */
-  var ucFreed = 0;
-  function ucFree() {
-    var box = $('#usCard .sxSbSide .sxOl'); if (!box) return;
-    var now = Date.now(); if (now - ucFreed < 4000) return; ucFreed = now;
-    for (var el = box.parentElement; el && el !== document.documentElement; el = el.parentElement) {
-      var cs = getComputedStyle(el), ox = cs.overflowX, oy = cs.overflowY;
-      if ((ox === 'visible' || ox === 'clip') && (oy === 'visible' || oy === 'clip')) continue;
-      if ((oy === 'auto' || oy === 'scroll') && el.scrollHeight > el.clientHeight + 2 && el.clientHeight < window.innerHeight * 0.95) continue;
-      if (el === document.body && document.scrollingElement === document.body) continue;
-      el.style.setProperty('overflow-x', ox === 'visible' ? 'visible' : 'clip', 'important');
-      el.style.setProperty('overflow-y', oy === 'hidden' || oy === 'clip' ? 'clip' : 'visible', 'important');
-    }
-  }
-  /* Dec 27, "the prev / next button should follow me" (only Prev / Next, not the panel): the Prev / Next bar at the foot of the side list is moved
-     down by script as the page scrolls, so it stays on screen beside the question and stops at the end of it.
-     CSS sticky alone failed on this page because boxes around the hub clip or scroll. */
+  /* Keep the real question footer at the bottom of the visible viewport while
+     its natural position is below the screen. Translating the in-flow row
+     avoids sticky/fixed containing-block bugs and preserves its original slot. */
   var sideRaf = 0;
   function sideFollowNow() {
     sideRaf = 0;
-    var box = document.querySelector('#usHub .sxSbSide .sxOl'); if (!box) return;
-    if (box.style.transform) box.style.transform = '';
-    var nav = box.querySelector('.usNavSide'); if (!nav) return;
-    var side = box.parentElement, wide = side && getComputedStyle(side).gridArea !== 'auto' && side.offsetWidth < side.parentElement.offsetWidth - 40;
-    var cur = +nav.getAttribute('data-dy') || 0;
-    if (!wide || !nav.offsetParent) { if (cur) { nav.style.removeProperty('--sbNavDy'); nav.removeAttribute('data-dy'); } mainNavFollow(wide); return; }
-    mainNavFollow(true);
-    var vh = window.innerHeight, vv = window.visualViewport;
-    if (vv && vv.height > 100) vh = Math.min(vh, vv.offsetTop + vv.height);
-    var n = nav.getBoundingClientRect(), b = box.getBoundingClientRect();
-    var top0 = n.top - cur, bot0 = n.bottom - cur;
-    var dy = Math.min(0, vh - 10 - bot0), lim = b.top + 80 - top0;
-    if (dy < lim) dy = Math.min(0, lim);
-    dy = Math.round(dy);
-    if (dy !== cur) { nav.style.setProperty('--sbNavDy', dy + 'px'); nav.setAttribute('data-dy', dy); }
-  }
-  /* Narrow cards (phone, iPad split view): the side list is a box above the question and Prev / Next sits under
-     the question, so that bar is the one moved up to stay on screen, never above the top of the question. */
-  function mainNavFollow(off) {
-    var nav = document.querySelector('#usHub .sxSbMain .usNav:not(.usNavSide)'); if (!nav) return;
-    var cur = +nav.getAttribute('data-dy') || 0, main = nav.closest('.sxSbMain');
-    if (off || !nav.offsetParent || !main) { if (cur) { nav.style.removeProperty('--sbNavDy'); nav.removeAttribute('data-dy'); } return; }
-    var vh = window.innerHeight, vv = window.visualViewport;
-    if (vv && vv.height > 100) vh = Math.min(vh, vv.offsetTop + vv.height);
-    var n = nav.getBoundingClientRect(), b = main.getBoundingClientRect();
-    var top0 = n.top - cur, bot0 = n.bottom - cur;
-    var dy = Math.min(0, vh - 10 - bot0), lim = b.top + 120 - top0;
-    if (dy < lim) dy = Math.min(0, lim);
-    dy = Math.round(dy);
-    if (dy !== cur) { if (dy) { nav.style.setProperty('--sbNavDy', dy + 'px'); nav.setAttribute('data-dy', dy); } else { nav.style.removeProperty('--sbNavDy'); nav.removeAttribute('data-dy'); } }
+    var nav = document.querySelector('#usCard .usNav');
+    if (!nav || !nav.getClientRects().length) return;
+    var main = nav.closest('.sxSbMain') || nav.parentElement;
+    if (!main) return;
+    var vv = window.visualViewport, edge = window.innerHeight;
+    if (vv && vv.height > 0) edge = Math.min(edge, vv.offsetTop + vv.height);
+    // Respect a real nested scrolling viewport instead of forcing the row outside it.
+    for (var el = main; el && el !== document.body && el !== document.documentElement; el = el.parentElement) {
+      var cs = getComputedStyle(el);
+      if (/^(auto|scroll|hidden)$/.test(cs.overflowY) && el.clientHeight > 0) {
+        edge = Math.min(edge, el.getBoundingClientRect().top + el.clientTop + el.clientHeight);
+      }
+    }
+    var cur = parseFloat(nav.style.getPropertyValue('--bm-nav-y')) || 0;
+    var rect = nav.getBoundingClientRect(), question = main.getBoundingClientRect();
+    var naturalTop = rect.top - cur, naturalBottom = rect.bottom - cur;
+    var dy = Math.round(Math.min(0, Math.max(question.top - naturalTop, edge - naturalBottom)));
+    if (dy !== cur) {
+      if (dy) nav.style.setProperty('--bm-nav-y', dy + 'px');
+      else nav.style.removeProperty('--bm-nav-y');
+    }
+    nav.toggleAttribute('data-bm-docked', dy < 0);
   }
   function sideFollow() { if (!sideRaf) sideRaf = requestAnimationFrame(sideFollowNow); }
   try {
     document.addEventListener('scroll', sideFollow, { passive: true, capture: true });
+    document.addEventListener('load', sideFollow, true);
     window.addEventListener('resize', sideFollow, { passive: true });
-    if (window.visualViewport) window.visualViewport.addEventListener('scroll', sideFollow, { passive: true });
+    if (window.visualViewport) {
+      window.visualViewport.addEventListener('scroll', sideFollow, { passive: true });
+      window.visualViewport.addEventListener('resize', sideFollow, { passive: true });
+    }
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(sideFollow);
   } catch (e) {}
   function ucScroll() {
     var list = $('#usCard .sxOlL'), cur = list && list.querySelector('.sxOlC.s-cur');
@@ -1863,7 +1841,8 @@
     }
     html += '<div class="usNav"><button class="usNb" id="usPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="usCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="usNb" id="usNext" ' + (idx < view.length - 1 ? '' : 'disabled') + '>Next →</button></div>';
     el.innerHTML = S.tab === 'sbr' ? ucWrap(html) : html;
-    if (S.tab === 'sbr') { ucScroll(); ucFree(); sideFollowNow(); }
+    if (S.tab === 'sbr') ucScroll();
+    sideFollowNow();
     var inp = $('#usIdIn'); if (inp && document.activeElement && document.activeElement.closest && document.activeElement.closest('#usHub')) inp.focus({ preventScroll: true });
   }
   /* When the current card was first shown, so an attempt can carry a response

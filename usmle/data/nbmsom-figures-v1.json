@@ -9985,6 +9985,206 @@
         "sourceForm": "22",
         "sourceItem": "NBME-22-P121"
       }
+    ],
+    "NBME-24-P007": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p007-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 7,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P007"
+      }
+    ],
+    "NBME-24-P021": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p021-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 21,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P021"
+      }
+    ],
+    "NBME-24-P032": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p032-1.jpg",
+        "phase": "question",
+        "caption": "Stratified study results",
+        "page": 32,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P032"
+      }
+    ],
+    "NBME-24-P040": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p040-1.jpg",
+        "phase": "question",
+        "caption": "Arterial blood gas values",
+        "page": 40,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P040"
+      }
+    ],
+    "NBME-24-P058": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p058-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 58,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P058"
+      }
+    ],
+    "NBME-24-P060": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p060-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 60,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P060"
+      }
+    ],
+    "NBME-24-P064": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p064-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 64,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P064"
+      }
+    ],
+    "NBME-24-P072": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p072-1.jpg",
+        "phase": "question",
+        "caption": "Cardiac catheterization findings",
+        "page": 72,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P072"
+      }
+    ],
+    "NBME-24-P082": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p082-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 82,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P082"
+      }
+    ],
+    "NBME-24-P094": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p094-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 94,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P094"
+      }
+    ],
+    "NBME-24-P096": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p096-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 96,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P096"
+      }
+    ],
+    "NBME-24-P114": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p114-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 114,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P114"
+      }
+    ],
+    "NBME-24-P133": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p133-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 133,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P133"
+      }
+    ],
+    "NBME-24-P159": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p159-1.jpg",
+        "phase": "question",
+        "caption": "Study results",
+        "page": 159,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P159"
+      }
+    ],
+    "NBME-24-P168": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p168-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 168,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P168"
+      }
+    ],
+    "NBME-24-P171": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p171-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 171,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P171"
+      }
+    ],
+    "NBME-24-P183": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p183-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 183,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P183"
+      }
+    ],
+    "NBME-24-P195": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p195-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 195,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P195"
+      }
+    ],
+    "NBME-24-P028": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p028-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 28,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P028"
+      }
+    ],
+    "NBME-24-P125": [
+      {
+        "src": "/usmle/figures/nbmsom/f24-p125-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 125,
+        "sourceForm": "24",
+        "sourceItem": "NBME-24-P125"
+      }
     ]
   },
   "displayCorrections": {
@@ -10853,6 +11053,120 @@
         "H": "↓ · ↓ · ↓"
       },
       "replaceChoices": true
+    },
+    "NBME-24-P007": {
+      "stem": "A 23-year-old woman is brought to the emergency department because of shortness of breath for 2 weeks. Her respirations are 28/min. Physical examination shows no other abnormalities. Laboratory study results are shown. Which of the following is the most likely diagnosis?"
+    },
+    "NBME-24-P021": {
+      "stem": "A 10-year-old girl is brought to the physician by her mother because of increased hair growth on her face and increased muscle mass during the past 3 months. Breast development is Tanner stage 1, and pubic hair development is Tanner stage 5. Physical examination shows clitorimegaly. Pelvic examination shows a normal-appearing vagina. Serum study results are shown. An unregulated increase in hormone production by which of the following types of cells is the most likely cause of this patient's hirsutism?"
+    },
+    "NBME-24-P032": {
+      "stem": "An investigator is studying an outbreak of Escherichia coli O157:H7 among university students who had eaten at the on-site cafeteria. The investigators administer a food questionnaire to 100 students with E. coli O157:H7 and 100 healthy control subjects. Two exposures emerge as possible concerns: cookies made from frozen commercial dough (odds ratio=6.0; p < 0.001) and milk from a local farm vendor (odds ratio=3.9; p < 0.001). The exposure data are stratified, as shown. Which of the following conclusions can be drawn from these data?"
+    },
+    "NBME-24-P040": {
+      "stem": "A 25-year-old woman is brought to the emergency department by her husband 30 minutes after losing consciousness at home. She had been home from work for the past 5 days because of fever. She has a history of recurrent upper urinary tract infections. Her temperature is 39.4°C (103°F), pulse is 135/min, and blood pressure is 82/48 mm Hg. Diffuse crackles are heard over both lung fields. Arterial blood gas results on room air are shown. A blood culture grows gram-negative rods. A chest x-ray shows diffuse bilateral infiltrates. Which of the following is the most likely cause of this patient's pulmonary symptoms?"
+    },
+    "NBME-24-P058": {
+      "stem": "A 70-year-old man is brought to the emergency department because of a 1-week history of progressive shortness of breath with mild exertion, cough, fatigue, and weakness. The shortness of breath frequently awakens him from sleep and is partly relieved by sitting or standing. He has a 20-year history of hypertension treated with diuretics and ACE inhibitors; however, he does not always take his medications. His pulse is 85/min, respirations are 20/min, and blood pressure is 180/110 mm Hg. Crackles are heard on auscultation. A chest x-ray shows cardiomegaly. Echocardiography shows decreased left ventricular systolic function. Which of the following patterns best characterizes this patient's cardiovascular variables at this time?",
+      "choices": {
+        "A": "Stroke volume: increased; Left ventricular end-diastolic volume: increased; Cardiac output: increased",
+        "B": "Stroke volume: increased; Left ventricular end-diastolic volume: increased; Cardiac output: decreased",
+        "C": "Stroke volume: increased; Left ventricular end-diastolic volume: decreased; Cardiac output: increased",
+        "D": "Stroke volume: increased; Left ventricular end-diastolic volume: decreased; Cardiac output: decreased",
+        "E": "Stroke volume: decreased; Left ventricular end-diastolic volume: increased; Cardiac output: increased",
+        "F": "Stroke volume: decreased; Left ventricular end-diastolic volume: increased; Cardiac output: decreased",
+        "G": "Stroke volume: decreased; Left ventricular end-diastolic volume: decreased; Cardiac output: increased",
+        "H": "Stroke volume: decreased; Left ventricular end-diastolic volume: decreased; Cardiac output: decreased"
+      },
+      "replaceChoices": true
+    },
+    "NBME-24-P060": {
+      "stem": "An 80-year-old woman with poorly controlled type 2 diabetes mellitus and hypertension comes to the physician for a follow-up examination. She also has a 5-year history of chronic kidney disease with increasing proteinuria and a recent creatinine clearance of 30 ml/min. Her blood pressure is 165/95 mm Hg. Physical examination shows edema over the lower extremities. Pulmonary and cardiac examinations show no abnormalities. Compared with a healthy individual, which of the following sets of laboratory findings is most likely in this patient?",
+      "choices": {
+        "A": "Hematocrit: increased; Parathyroid hormone: normal; Serum calcitriol: increased",
+        "B": "Hematocrit: increased; Parathyroid hormone: normal; Serum calcitriol: decreased",
+        "C": "Hematocrit: normal; Parathyroid hormone: increased; Serum calcitriol: decreased",
+        "D": "Hematocrit: normal; Parathyroid hormone: decreased; Serum calcitriol: normal",
+        "E": "Hematocrit: decreased; Parathyroid hormone: increased; Serum calcitriol: decreased",
+        "F": "Hematocrit: decreased; Parathyroid hormone: decreased; Serum calcitriol: decreased"
+      },
+      "replaceChoices": true
+    },
+    "NBME-24-P064": {
+      "stem": "A 4-year-old boy is brought to the emergency department by his mother 6 hours after she noticed that his urine was red. He is otherwise feeling well. Fifteen days ago, the patient had a sore throat, fever, and cough. His mother thought he had the flu and treated him symptomatically with rest and analgesics, and his status improved until now. His temperature is 38.5°C (101.3°F), pulse is 110/min, respirations are 22/min, and blood pressure is 100/50 mm Hg. Physical examination shows normal breath and cardiac sounds, no organomegaly, and 1+ lower extremity edema, bilaterally. Laboratory study results are shown. Which of the following is the most likely diagnosis?"
+    },
+    "NBME-24-P072": {
+      "stem": "A 10-year-old girl with a lifelong history of intermittent dyspnea is brought to the physician for a follow-up examination. During an episode of dyspnea, she turns blue. The episode resolves after she squats. A systolic murmur was heard at birth. Today, a grade 4/6 systolic murmur is heard at the pulmonic area, radiating widely to the back and left side. Cardiac catheterization findings are shown. Which of the following is most likely in this patient?"
+    },
+    "NBME-24-P082": {
+      "stem": "A 58-year-old man is brought to the emergency department 1 hour after being kicked in the side by a horse. Two years ago, he was diagnosed with chronic idiopathic myelofibrosis. He drinks two 12-ounce beers daily. His temperature is 37°C (98.6°F), pulse is 120/min, respirations are 18/min, and blood pressure is 90/50 mm Hg. Abdominal examination shows guarding and tenderness over the left upper quadrant. Laboratory study results are shown. Ultrasonography of the abdomen shows intraperitoneal fluid. Four hours later, his hematocrit is 24%. A laparotomy is most likely to show which of the following in this patient?"
+    },
+    "NBME-24-P094": {
+      "stem": "A 55-year-old man is brought to the emergency department because of a 1-hour history of severe chest pain, nausea, and vomiting. He is agitated, clammy, and sweating profusely. His temperature is 36.7°C (98°F), pulse is 130/min, respirations are 36/min, and blood pressure is 85/45 mm Hg. Jugular venous pressure is 12 cm H₂O and crackles are heard in the lung bases bilaterally. Which of the following hemodynamic changes is most likely in this patient?",
+      "choices": {
+        "A": "Pulmonary capillary wedge pressure: increased; Cardiac output: increased; Systemic vascular resistance: increased",
+        "B": "Pulmonary capillary wedge pressure: increased; Cardiac output: decreased; Systemic vascular resistance: increased",
+        "C": "Pulmonary capillary wedge pressure: decreased; Cardiac output: decreased; Systemic vascular resistance: decreased",
+        "D": "Pulmonary capillary wedge pressure: decreased; Cardiac output: decreased; Systemic vascular resistance: increased",
+        "E": "Pulmonary capillary wedge pressure: decreased; Cardiac output: increased; Systemic vascular resistance: decreased"
+      },
+      "replaceChoices": true
+    },
+    "NBME-24-P096": {
+      "stem": "A 34-year-old woman with a long history of rheumatoid arthritis refractory to treatment with corticosteroids and methotrexate comes to the physician because of a 2-week history of increasingly severe low back pain, decreased appetite, and malaise. She has never had low back pain in the past. She has not had fever, lower extremity weakness, constipation, bladder or bowel incontinence, weight loss, or sensory changes. Six weeks ago, she began treatment with infliximab because of bilateral wrist, hand, and knee pain. Her temperature is 37°C (98.6°F). Physical examination shows mild tenderness over the L1-2 vertebrae. Laboratory study results are shown. An MRI of the spine shows osteomyelitis of L1-2 with destruction of the intervertebral disc space and a 1.2-cm adjacent abscess. The abscess is debrided, and samples of the abscess and bone tissue are sent for analysis. A Gram stain is negative. Pathologic examination of the bone specimen shows acute and chronic inflammation with granuloma formation. Which of the following is the most likely cause of these findings?"
+    },
+    "NBME-24-P114": {
+      "stem": "A 65-year-old woman with well-controlled type 2 diabetes mellitus comes to the physician for a follow-up examination. At her last office visit 1 year ago, physical examination and laboratory studies showed no abnormalities. Her temperature is 37.2°C (99°F), pulse is 82/min, respirations are 18/min, and blood pressure is 135/80 mm Hg. Physical examination shows no other abnormalities. Laboratory study results are shown. Abdominal ultrasonography shows decreased size of both kidneys. MR aortography shows bilateral proximal renal artery stenoses. Which of the following is the most likely diagnosis?"
+    },
+    "NBME-24-P133": {
+      "stem": "A 3-month-old boy is brought to the physician because of yellow eyes and skin and weakness since birth. Physical examination shows jaundice, large fontanels, a flat midfacial area, hypotonia, and hepatomegaly. Serum study results are shown. A liver biopsy specimen shows foamy, lipid-filled hepatocytes, necrosis, and absence of a specific organelle. This organelle is most likely which of the following?"
+    },
+    "NBME-24-P159": {
+      "stem": "Serum cholesterol concentrations are measured as part of a community study. The means and standard deviations are given for women by age group. The results are shown. Assuming serum cholesterol concentrations follow a normal (gaussian) distribution, which of the following is the probability that a woman between the ages of 50 and 54 years has a serum cholesterol concentration greater than 296 mg/dL?"
+    },
+    "NBME-24-P168": {
+      "stem": "A 37-year-old woman with HIV infection is brought to the emergency department because of a 6-hour history of chest and abdominal pain and shortness of breath with exertion. She is currently receiving antiretroviral therapy. Her pulse is 100/min, respirations are 20/min, and blood pressure is 104/62 mm Hg. Physical examination shows no abnormalities. Laboratory study results are shown. A drug from which of the following classes is the most likely cause of the findings in this patient?"
+    },
+    "NBME-24-P171": {
+      "stem": "A 65-year-old man is brought to the emergency department 30 minutes after the sudden onset of shortness of breath and discomfort in his chest. He says he feels weak and apprehensive. His pulse is 110/min, respirations are 22/min, and blood pressure is 100/80 mm Hg. Physical examination shows diaphoresis. An ECG shows ST-segment elevation in the anterior leads. Compared with a healthy man of the same age, which of the following sets of cardiopulmonary changes is most likely in this patient?",
+      "choices": {
+        "A": "Systemic vascular resistance: increased; Pulmonary vascular resistance: increased; Pulmonary capillary wedge pressure: decreased",
+        "B": "Systemic vascular resistance: increased; Pulmonary vascular resistance: decreased; Pulmonary capillary wedge pressure: increased",
+        "C": "Systemic vascular resistance: increased; Pulmonary vascular resistance: decreased; Pulmonary capillary wedge pressure: decreased",
+        "D": "Systemic vascular resistance: decreased; Pulmonary vascular resistance: increased; Pulmonary capillary wedge pressure: increased",
+        "E": "Systemic vascular resistance: decreased; Pulmonary vascular resistance: increased; Pulmonary capillary wedge pressure: decreased",
+        "F": "Systemic vascular resistance: decreased; Pulmonary vascular resistance: decreased; Pulmonary capillary wedge pressure: increased"
+      },
+      "replaceChoices": true
+    },
+    "NBME-24-P183": {
+      "stem": "A 33-year-old woman comes to the physician because of a 2-month history of easy fatigability and dark urine in the mornings. She has not had fever or weight loss during this period. She has not traveled internationally. She takes no medications. Her temperature is 36.9°C (98.4 °F), pulse is 107/min, respirations are 20/min, and blood pressure is 121/73 mm Hg. Physical examination shows scleral icterus. Laboratory study results are shown. The result of a direct antiglobulin (Coombs) test is negative, and the result of an acidified serum test is positive. Which of the following best describes the underlying cellular cause of this patient's condition?"
+    },
+    "NBME-24-P195": {
+      "stem": "A 55-year-old man comes to the physician because of a 2-week history of palpitations and anxiety. He has primary hypothyroidism treated with levothyroxine. He says that he has been taking twice the prescribed dosage of his medication for the past 2 months. His pulse is 104/min, and blood pressure is 146/88 mm Hg. Physical examination shows a fine resting tremor. Which of the following sets of laboratory findings is most likely in this patient?",
+      "choices": {
+        "A": "Serum free thyroxine (FT₄): increased; Serum free triiodothyronine (FT₃): increased; Thyroidal iodine uptake: decreased",
+        "B": "Serum free thyroxine (FT₄): increased; Serum free triiodothyronine (FT₃): decreased; Thyroidal iodine uptake: increased",
+        "C": "Serum free thyroxine (FT₄): increased; Serum free triiodothyronine (FT₃): decreased; Thyroidal iodine uptake: decreased",
+        "D": "Serum free thyroxine (FT₄): decreased; Serum free triiodothyronine (FT₃): increased; Thyroidal iodine uptake: increased",
+        "E": "Serum free thyroxine (FT₄): decreased; Serum free triiodothyronine (FT₃): increased; Thyroidal iodine uptake: decreased",
+        "F": "Serum free thyroxine (FT₄): decreased; Serum free triiodothyronine (FT₃): decreased; Thyroidal iodine uptake: increased"
+      },
+      "replaceChoices": true
+    },
+    "NBME-24-P028": {
+      "stem": "A 24-year-old woman who has diffuse toxic goiter (Graves disease) undergoes a partial thyroidectomy. Several months later, she develops muscle cramps, tetany, and hypocalcemia. Which of the following sets of laboratory findings in serum is most consistent with these findings?",
+      "choices": {
+        "A": "Phosphate: increased; Parathyroid hormone: increased; 25-hydroxyvitamin D: decreased",
+        "B": "Phosphate: increased; Parathyroid hormone: decreased; 25-hydroxyvitamin D: normal",
+        "C": "Phosphate: increased; Parathyroid hormone: decreased; 25-hydroxyvitamin D: decreased",
+        "D": "Phosphate: decreased; Parathyroid hormone: increased; 25-hydroxyvitamin D: normal",
+        "E": "Phosphate: decreased; Parathyroid hormone: decreased; 25-hydroxyvitamin D: decreased"
+      },
+      "replaceChoices": true
+    },
+    "NBME-24-P125": {
+      "stem": "A 9-year-old boy who was adopted from an African country 2 weeks ago is brought to the physician because of difficulty walking and fatigue. Femoral, popliteal, posterior tibial, and dorsalis pedis pulses are equal and full. Neurologic examination shows weakness of plantar dorsiflexion and foot intrinsics. He has a broad-based, ataxic gait. Sensation to light touch is decreased over the lower extremities; vibration sense is absent. Laboratory study results are shown. This patient most likely has a deficiency of which of the following vitamins?"
     }
   }
 }

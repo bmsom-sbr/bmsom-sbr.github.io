@@ -3162,12 +3162,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Need prior sensitization",
-          "rationale": "Type IV is T-cell mediated and delayed.",
+          "rationale": "Classic antigen-specific type I and IV hypersensitivity both have a sensitization phase before the elicitation response. Type I uses allergen-specific IgE bound to mast cells; type IV uses antigen-responsive T cells and usually develops over hours to days. Prior sensitization can occur without a recognized prior reaction. Non-IgE direct mast-cell activation is distinct from classical type I. (PMIDs 2473644, 2396834, 2397615.)",
           "choiceRationales": {
-            "A": "Type IV is delayed.",
-            "B": "Type IV is cellular.",
-            "C": "",
-            "D": "Type III."
+            "A": "Immediate reactions can occur rapidly, but type IV is characteristically delayed.",
+            "B": "Type I uses IgE; type IV is predominantly T-cell mediated.",
+            "C": "Both classical antigen-specific reactions require immunologic sensitization before elicitation.",
+            "D": "Injurious immune complexes define type III, not the shared mechanism of I and IV."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3284,12 +3284,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Molecular mimicry",
-          "rationale": "Antibodies and T cells cross-react with cardiac tissue. Streptococcal antigens resemble heart proteins.",
+          "rationale": "Molecular mimicry describes streptococcal antigens resembling host structures. In rheumatic heart disease, human heart-infiltrating T cells can recognize both streptococcal M-protein and cardiac peptides; cross-reactive antibodies also recognize cardiac tissue. Cross-reactivity contributes to, but is not by itself sufficient for, disease. (PMIDs 16622036, 1717271.)",
           "choiceRationales": {
-            "A": "Not the trigger.",
-            "B": "Seen after eye injury.",
-            "C": "",
-            "D": "Seen with EBV."
+            "A": "Defective central tolerance can permit autoreactive cells but is not the characteristic poststreptococcal trigger.",
+            "B": "Exposure of previously sequestered host antigens is a different mechanism of autoimmunity.",
+            "C": "Shared microbial and host epitopes can trigger cross-reactive immune responses.",
+            "D": "Nonspecific activation of multiple B-cell clones does not explain the characteristic antigen cross-reactivity."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3464,12 +3464,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Anti-centromere",
-          "rationale": "Calcinosis, Raynaud, esophageal dysmotility, sclerodactyly, telangiectasia.",
+          "rationale": "Anticentromere antibodies are classically associated with limited cutaneous systemic sclerosis, including the CREST pattern. Antitopoisomerase I antibodies are more commonly associated with diffuse disease and interstitial lung disease, but neither association is exclusive. (PMIDs 21239752, 21779708.)",
           "choiceRationales": {
-            "A": "**<u>Anti-centromere</u>**: Anti-centromere is typical of limited systemic sclerosis (CREST).",
-            "B": "**<u>Anti-Jo-1</u>**: Anti-Jo-1 is seen in polymyositis and dermatomyositis.",
-            "C": "**<u>Anti-Scl-70</u>**: Anti-Scl-70 is seen in diffuse systemic sclerosis.",
-            "D": "**<u>Anti-U1 ribonucleoprotein</u>**: Anti-U1 RNP is seen in mixed connective tissue disease."
+            "A": "This is the classic antibody association with limited cutaneous systemic sclerosis.",
+            "B": "Anti-Jo-1 is an antisynthetase antibody associated with inflammatory myopathy and interstitial lung disease.",
+            "C": "Anti-Scl-70 is antitopoisomerase I; it is more characteristic of diffuse disease, but can occur in limited disease.",
+            "D": "Anti-U1 RNP is associated with mixed connective tissue disease and may also occur in systemic sclerosis; it is not the classic CREST association."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3642,12 +3642,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Selective IgA deficiency",
-          "rationale": "Many patients have no symptoms; anaphylaxis can follow blood transfusion.",
+          "rationale": "Selective IgA deficiency is the most common listed primary immunodeficiency in many screened populations; prevalence varies with ancestry and definition. It may be found incidentally or with respiratory/gastrointestinal infections or allergy. Profound IgA deficiency with anti-IgA antibodies can rarely be associated with serious transfusion reactions; most affected people do not have such reactions. (PMIDs 35106188, 17176323, 8081004.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Rare.",
-            "C": "Rare.",
-            "D": "Rare."
+            "A": "Isolated marked IgA deficiency is relatively common and can be asymptomatic.",
+            "B": "BTK deficiency arrests B-cell maturation and causes marked reduction of multiple immunoglobulin classes.",
+            "C": "Severe combined immunodeficiency involves profound T-cell dysfunction, often with additional B/NK defects.",
+            "D": "Wiskott-Aldrich syndrome involves immune dysfunction with characteristic small-platelet thrombocytopenia."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3673,12 +3673,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "gp120",
-          "rationale": "CCR5 or CXCR4 act as coreceptors; gp41 mediates fusion.",
+          "rationale": "HIV-1 gp120 binds CD4 on susceptible cells, then interacts with CCR5 or CXCR4. Receptor-mediated conformational changes permit gp41 to promote membrane fusion. The receptor-binding glycoprotein is therefore gp120. (PMIDs 2006155, 17526486.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Enzyme.",
-            "C": "Fusion.",
-            "D": "Capsid."
+            "A": "The external envelope glycoprotein gp120 binds CD4.",
+            "B": "Reverse transcriptase synthesizes viral DNA from RNA after entry.",
+            "C": "The transmembrane glycoprotein gp41 mediates membrane fusion following receptor engagement.",
+            "D": "p24 is a structural capsid protein, not the CD4-binding envelope glycoprotein."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3702,12 +3702,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Human herpesvirus 8",
-          "rationale": "Tumor cells are of endothelial origin.",
+          "rationale": "Kaposi sarcoma is caused by human herpesvirus 8 (KSHV/HHV-8), with immune dysfunction increasing risk. The vascular neoplasm features HHV-8-infected spindle cells; nuclear LANA immunostaining is useful for distinguishing it from mimics. HIV itself is not the direct oncogenic cause. (PMIDs 7997879, 7489408, 15023037.)",
           "choiceRationales": {
-            "A": "**<u>Human papillomavirus</u>**: HPV causes cervical and anogenital cancers.",
-            "B": "**<u>Human herpesvirus 8</u>**: HHV-8 infects endothelial cells and drives Kaposi sarcoma.",
-            "C": "**<u>Cytomegalovirus</u>**: CMV causes retinitis and colitis in AIDS.",
-            "D": "**<u>Epstein-Barr virus</u>**: EBV causes lymphomas in AIDS."
+            "A": "HPV causes squamous epithelial neoplasia, not Kaposi sarcoma.",
+            "B": "KSHV is present in the characteristic neoplastic spindle and vascular cells.",
+            "C": "CMV can cause opportunistic tissue-invasive disease in immunocompromised hosts but is not the cause of Kaposi sarcoma.",
+            "D": "EBV is associated with several lymphoid neoplasms, not Kaposi sarcoma."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

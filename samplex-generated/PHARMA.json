@@ -1151,12 +1151,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Glucuronidation",
-          "rationale": "Phase II reactions attach an endogenous group (glucuronic acid, sulfate, acetyl, glutathione) and usually give a polar product that is excreted easily.",
+          "rationale": "Glucuronidation is a phase II conjugation catalyzed by UDP-glucuronosyltransferases. Conjugation often promotes elimination, but does not invariably inactivate a drug: morphine-6-glucuronide is pharmacologically active. The listed hydroxylation, reduction and dealkylation reactions are phase I functionalization. (PMIDs 14746343, 2295214.)",
           "choiceRationales": {
-            "A": "**<u>Glucuronidation</u>**: Glucuronidation adds glucuronic acid, a phase II conjugation.",
-            "B": "**<u>Aromatic hydroxylation</u>**, **<u>Reduction</u>** and **<u>N-dealkylation</u>**: These are phase I (functionalization) reactions.",
-            "C": "**<u>Aromatic hydroxylation</u>**, **<u>Reduction</u>** and **<u>N-dealkylation</u>**: These are phase I (functionalization) reactions.",
-            "D": "**<u>Aromatic hydroxylation</u>**, **<u>Reduction</u>** and **<u>N-dealkylation</u>**: These are phase I (functionalization) reactions."
+            "A": "UGTs transfer glucuronic acid to a suitable substrate.",
+            "B": "Aromatic hydroxylation introduces a hydroxyl group through phase I oxidation.",
+            "C": "Reduction changes the substrate's oxidation state; it is phase I functionalization.",
+            "D": "N-dealkylation removes an alkyl group from nitrogen; it is commonly CYP-mediated phase I oxidation."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

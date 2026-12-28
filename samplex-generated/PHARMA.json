@@ -363,12 +363,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Active tubular secretion",
-          "rationale": "Renal clearance higher than GFR means the drug is added to the tubular fluid by active transport. Penicillin is secreted by the organic anion transporters of the proximal tubule, which probenecid blocks.",
+          "rationale": "With an intact glomerular barrier, filtration clearance is approximately fu × GFR. Renal clearance above that predicted filtration component indicates net tubular secretion. Penicillin G is cleared substantially by proximal tubular organic anion transport; probenecid inhibits its secretion. (DailyMed Penicillin G Potassium, Clinical Pharmacology.)",
           "choiceRationales": {
-            "A": "**<u>Reabsorption</u>** would make clearance lower than GFR.",
+            "A": "Reabsorption decreases renal clearance relative to the filtered load.",
             "B": "**<u>Penicillin</u>** is mainly eliminated by the kidney.",
-            "C": "**<u>Filtration</u>** alone cannot exceed GFR.",
-            "D": "**<u>Active tubular secretion</u>** through organic anion transporters adds penicillin to the urine."
+            "C": "Filtration alone yields renal clearance of roughly fu × GFR, not necessarily GFR itself.",
+            "D": "Organic anion transport adds penicillin to tubular fluid beyond glomerular filtration."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -798,12 +798,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Highly bound with a narrow margin",
-          "rationale": "When most of a drug is bound, a small loss of binding produces a large relative rise in free drug. A small Vd and narrow therapeutic index make that rise more likely to show up as toxicity, though clearance usually brings free levels back down.",
+          "rationale": "High binding and a narrow therapeutic margin make a transient rise in unbound drug more concerning, so A is the best listed choice. Displacement alone does not establish sustained toxicity: for many low-extraction drugs with unchanged intrinsic clearance, increased total clearance offsets the rise in free fraction. Concurrent inhibition of metabolism can produce sustained exposure changes, as shown in warfarin–phenylbutazone studies. (PMIDs 6661352, 7299692.)",
           "choiceRationales": {
-            "A": "**<u>Highly bound with a narrow margin</u>**: A small rise in free drug matters when binding is high and the margin is narrow.",
-            "B": "**<u>Half bound with a wide margin</u>**, **<u>Lightly bound with a large Vd</u>** and **<u>Unbound and excreted unchanged in urine</u>**: Little free drug is released or the margin is wide, so displacement barely matters.",
-            "C": "**<u>Half bound with a wide margin</u>**, **<u>Lightly bound with a large Vd</u>** and **<u>Unbound and excreted unchanged in urine</u>**: Little free drug is released or the margin is wide, so displacement barely matters.",
-            "D": "**<u>Half bound with a wide margin</u>**, **<u>Lightly bound with a large Vd</u>** and **<u>Unbound and excreted unchanged in urine</u>**: Little free drug is released or the margin is wide, so displacement barely matters."
+            "A": "The narrow margin makes a transient increase in unbound drug more concerning; the duration depends on clearance and distribution.",
+            "B": "A wide therapeutic margin makes a comparable transient change less concerning.",
+            "C": "With little albumin binding there is less bound drug available for displacement.",
+            "D": "An unbound drug has no albumin-bound reservoir to displace."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

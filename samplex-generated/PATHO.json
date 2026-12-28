@@ -229,12 +229,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Mitochondrial failure and membrane damage",
-          "rationale": "Once mitochondria fail and membranes break, the cell cannot recover.",
+          "rationale": "Persistent failure to restore mitochondrial energy production together with severe membrane injury are classic hallmarks of irreversible cell injury. Transient mitochondrial dysfunction, swelling or surface blebs can occur in reversible injury. Mitochondrial permeability transition contributes to some forms of necrosis, not every form of cell death. (PMIDs 15800626, 9598989.)",
           "choiceRationales": {
-            "A": "**<u>Glycogen loss and fatty change in the cytoplasm</u>**, **<u>Ribosome detachment and blebbing of the cell surface</u>** and **<u>Cell swelling and dilation of the endoplasmic reticulum</u>**: Glycogen loss, fatty change, ribosome detachment, blebbing, swelling and ER dilation are all reversible changes.",
-            "B": "**<u>Glycogen loss and fatty change in the cytoplasm</u>**, **<u>Ribosome detachment and blebbing of the cell surface</u>** and **<u>Cell swelling and dilation of the endoplasmic reticulum</u>**: Glycogen loss, fatty change, ribosome detachment, blebbing, swelling and ER dilation are all reversible changes.",
-            "C": "**<u>Mitochondrial failure and membrane damage</u>**: Once mitochondria fail and membranes break, the cell cannot recover.",
-            "D": "**<u>Glycogen loss and fatty change in the cytoplasm</u>**, **<u>Ribosome detachment and blebbing of the cell surface</u>** and **<u>Cell swelling and dilation of the endoplasmic reticulum</u>**: Glycogen loss, fatty change, ribosome detachment, blebbing, swelling and ER dilation are all reversible changes."
+            "A": "These metabolic and morphologic changes can accompany reversible injury; none by itself establishes irreversibility.",
+            "B": "These metabolic and morphologic changes can accompany reversible injury; none by itself establishes irreversibility.",
+            "C": "Severe, persistent mitochondrial and membrane failure are classic markers of irreversible injury.",
+            "D": "These metabolic and morphologic changes can accompany reversible injury; none by itself establishes irreversibility."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -469,12 +469,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Tuberculosis",
-          "rationale": "Some fungal infections can also cause it.",
+          "rationale": "Caseous necrosis is characteristic of tuberculosis but not diagnostic by itself; fungal infections such as histoplasmosis and other causes of granulomatous inflammation can also show caseation. Absence of caseation does not exclude TB. (PMID 40318803.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Liquefactive.",
-            "C": "Fat necrosis.",
-            "D": "Coagulative."
+            "A": "Classically produces caseating granulomas, but microbiologic confirmation is important.",
+            "B": "Pyogenic bacterial pneumonia may produce suppurative, liquefactive tissue injury.",
+            "C": "Pancreatic lipases can cause enzymatic fat necrosis.",
+            "D": "Ischemic myocardial infarction classically produces coagulative necrosis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -620,12 +620,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Apoptosis has no inflammatory reaction",
-          "rationale": "Apoptotic bodies are eaten quickly before their contents leak.",
+          "rationale": "Classical apoptosis usually causes little or no inflammatory response because the plasma membrane remains intact during early apoptosis and apoptotic cells are rapidly cleared by efferocytosis. This is the best listed distinction, not an absolute: defective clearance can permit secondary necrosis or inflammation. (PMIDs 19949068, 26341352.)",
           "choiceRationales": {
-            "A": "The membrane stays intact.",
+            "A": "Early apoptosis preserves membrane integrity; rupture may occur during secondary necrosis.",
             "B": "Apoptotic cells shrink.",
             "C": "It is often physiologic.",
-            "D": ""
+            "D": "Normally little or no inflammation follows timely clearance of apoptotic cells."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1221,12 +1221,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Microbial patterns such as LPS",
-          "rationale": "TLR4 with CD14 recognizes LPS.",
+          "rationale": "Toll-like receptors recognize conserved microbial patterns and some damage-associated signals. Gram-negative LPS is recognized by the TLR4–MD-2 receptor complex; CD14 facilitates delivery of LPS. Ligand recognition activates innate inflammatory signaling. (PMIDs 19252480, 12960171.)",
           "choiceRationales": {
             "A": "They detect microbes and damage signals.",
-            "B": "",
-            "C": "Not their role.",
-            "D": "That is Fc receptors."
+            "B": "MD-2 binds LPS and promotes activation of TLR4; CD14 facilitates ligand delivery.",
+            "C": "MHC presentation is recognized by T-cell receptors, not this innate pattern-recognition mechanism.",
+            "D": "Fc receptors recognize antibody Fc regions in immune complexes."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

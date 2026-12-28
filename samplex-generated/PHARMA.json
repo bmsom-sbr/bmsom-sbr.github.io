@@ -39951,10 +39951,10 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "5-fluorouracil",
-          "rationale": "Gut flora and fungal cytosine deaminase form 5-FU; levels must be monitored, especially in renal impairment.",
+          "rationale": "The best listed metabolite is 5-fluorouracil (5-FU). Gut microbial conversion of oral flucytosine to 5-FU may contribute to host marrow toxicity; fungal cytosine deaminase activation is a distinct antifungal mechanism. Conversion is not proven to be the sole or principal cause for all routes. Renal impairment increases flucytosine exposure; monitor counts, renal function, and drug levels. (PMIDs 12714804, 11903511; DailyMed flucytosine.)",
           "choiceRationales": {
             "A": "**<u>A β-glucan synthase inhibitor</u>**: Beta-glucan synthase is inhibited by echinocandins.",
-            "B": "**<u>5-fluorouracil</u>**: Flucytosine is converted to 5-fluorouracil, which inhibits thymidylate synthase.",
+            "B": "5-FU is a recognized metabolite, and microbial conversion may contribute to marrow toxicity; high flucytosine exposure also matters.",
             "C": "**<u>A CYP inhibitor</u>**: Flucytosine does not act as a CYP inhibitor.",
             "D": "**<u>An ergosterol binder</u>**: Ergosterol is bound by amphotericin B and nystatin."
           },
@@ -40186,12 +40186,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Voriconazole",
-          "rationale": "Voriconazole (or isavuconazole) is first-line for aspergillosis; mucormycosis needs amphotericin B or isavuconazole/posaconazole.",
+          "rationale": "Among the listed agents, voriconazole is recommended primary therapy for invasive pulmonary aspergillosis. Isavuconazole or liposomal amphotericin B are alternatives; susceptibility, interactions, organ function, and disease site matter. Mucormycosis is a distinct infection not reliably covered by voriconazole. (IDSA aspergillosis guideline.)",
           "choiceRationales": {
             "A": "**<u>Griseofulvin</u>**: Griseofulvin is used only for dermatophytes.",
-            "B": "**<u>Voriconazole</u>**: Voriconazole (or isavuconazole) is first-line for invasive aspergillosis.",
+            "B": "Voriconazole is recommended primary treatment for most invasive pulmonary aspergillosis; alternative regimens can be appropriate.",
             "C": "**<u>Fluconazole</u>**: Fluconazole does not cover Aspergillus.",
-            "D": "**<u>Flucytosine</u>**: Flucytosine is not used alone and does not treat aspergillosis."
+            "D": "Flucytosine is not a recommended primary treatment for invasive aspergillosis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -40979,9 +40979,9 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Renal tubular dysfunction",
-          "rationale": "Tenofovir disoproxil can cause proximal tubulopathy and reduced bone density; tenofovir alafenamide has less of these effects.",
+          "rationale": "Tenofovir disoproxil fumarate can cause proximal renal tubulopathy, including Fanconi syndrome, and reduced bone mineral density. Renal function and tubular markers require appropriate monitoring. Tenofovir alafenamide has smaller average renal/bone changes in many trials, but renal injury and Fanconi syndrome remain possible. (DailyMed TDF and TAF prescribing information.)",
           "choiceRationales": {
-            "A": "**<u>Renal tubular dysfunction</u>**: Tenofovir disoproxil can cause proximal tubulopathy and bone loss.",
+            "A": "Proximal tubular dysfunction is a recognized TDF toxicity; phosphate wasting and bone effects can accompany it.",
             "B": "**<u>Hypersensitivity with HLA-B*5701</u>**: HLA-B*5701 hypersensitivity is linked to abacavir.",
             "C": "**<u>Acute pancreatitis</u>**: Pancreatitis is linked to didanosine.",
             "D": "**<u>Macrocytic anemia</u>**: Anemia is linked to zidovudine."
@@ -43839,12 +43839,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Hemorrhagic cystitis",
-          "rationale": "Mesna binds acrolein in the bladder.",
+          "rationale": "Mesna is a uroprotective thiol that reacts with acrolein in urine, reducing bladder injury from oxazaphosphorine chemotherapy. US mesna labeling specifically covers ifosfamide-associated hemorrhagic cystitis; selected high-dose cyclophosphamide regimens also use it. Prophylaxis depends on the oncology protocol and does not eliminate cystitis risk. (PMID 1941060; FDA mesna label.)",
           "choiceRationales": {
-            "A": "**<u>Anthracycline</u>** cardiomyopathy is prevented with dexrazoxane, not mesna.",
-            "B": "**<u>Pulmonary fibrosis</u>** is linked to bleomycin and busulfan; mesna has no effect on the lung.",
-            "C": "Neuropathy comes from **<u>vincristine</u>**, taxanes and cisplatin; mesna does not prevent it.",
-            "D": "Mesna binds acrolein, the toxic metabolite of **<u>cyclophosphamide</u>**, in the bladder."
+            "A": "Dexrazoxane can reduce anthracycline cardiotoxicity in selected settings; mesna is not a cardioprotective agent.",
+            "B": "Mesna does not prevent pulmonary fibrosis, a complication of agents such as bleomycin.",
+            "C": "Mesna is not prophylaxis for chemotherapy-induced peripheral neuropathy.",
+            "D": "Mesna reacts with urinary acrolein to reduce hemorrhagic cystitis; selected cyclophosphamide protocols use it, but not universally."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -44242,12 +44242,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Xanthine oxidase normally breaks down 6-MP",
-          "rationale": "Blocking xanthine oxidase raises 6-MP levels and marrow toxicity.",
+          "rationale": "Xanthine oxidase participates in first-pass inactivation of mercaptopurine. Allopurinol inhibits this pathway, increasing exposure and risk of myelosuppression. The US mercaptopurine label requires a substantial dose reduction when coadministered and close clinician monitoring of blood counts and hepatic status. This is not a self-directed adjustment. (DailyMed mercaptopurine prescribing information.)",
           "choiceRationales": {
-            "A": "Allopurinol blocks **<u>xanthine oxidase</u>**, so 6-MP levels and marrow toxicity rise unless the dose is cut.",
-            "B": "6-MP is activated by HGPRT, not by **<u>allopurinol</u>**; the problem is blocked breakdown.",
-            "C": "The danger is marrow suppression from high 6-MP levels, not liver toxicity from **<u>allopurinol</u>**.",
-            "D": "Absorption is not the issue; the interaction happens in metabolism by **<u>xanthine oxidase</u>**."
+            "A": "Allopurinol blocks xanthine oxidase-mediated mercaptopurine metabolism, increasing toxicity unless adjusted.",
+            "B": "Mercaptopurine undergoes activation through HGPRT; the interaction is not direct activation by allopurinol.",
+            "C": "Hepatotoxicity can occur, but inhibition of mercaptopurine metabolism explains the dose reduction and increased marrow toxicity.",
+            "D": "This interaction is metabolic, not competition for intestinal absorption."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -45085,12 +45085,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Irinotecan",
-          "rationale": "Irinotecan's active metabolite SN-38 damages gut mucosa; UGT1A1 poor metabolizers are at higher risk. Etoposide inhibits topoisomerase II.",
+          "rationale": "Irinotecan is converted to SN-38, a topoisomerase I inhibitor. Delayed diarrhea, usually beginning more than 24 hours after administration, may be severe or life threatening; early cholinergic diarrhea is distinct. Neutropenia is another important dose-limiting toxicity. Reduced UGT1A1 activity increases severe neutropenia risk and may increase severe diarrhea risk. (CAMPTOSAR prescribing information.)",
           "choiceRationales": {
-            "A": "**<u>Irinotecan</u>** causes severe diarrhea.",
+            "A": "Irinotecan can cause dose-limiting delayed diarrhea and neutropenia; early cholinergic diarrhea differs mechanistically.",
             "B": "Vincristine causes **<u>neuropathy</u>** and constipation.",
             "C": "Etoposide is a **<u>topoisomerase II</u>** inhibitor.",
-            "D": "Doxorubicin is mainly **<u>cardiotoxic</u>**."
+            "D": "Doxorubicin is an anthracycline associated with cardiomyopathy and myelosuppression."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -49407,12 +49407,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Basal insulin at bedtime",
-          "rationale": "Basal insulin is added and titrated to fasting glucose; mealtime insulin is added later if post-meal glucose stays high.",
+          "rationale": "If insulin initiation is clinically indicated in type 2 diabetes, basal insulin is the usual initial insulin strategy for fasting hyperglycemia. Its timing depends on formulation and individual regimen, rather than always bedtime. In adults without severe hyperglycemia or crisis, GLP-1-based therapy is generally preferred before insulin where appropriate; individualize treatment. (ADA 2026 Standards §9.)",
           "choiceRationales": {
-            "A": "**<u>Basal insulin</u>** targets fasting hyperglycemia.",
-            "B": "IV insulin is for **<u>DKA and acute care</u>**.",
-            "C": "Inhaled insulin is **<u>prandial</u>**, not basal.",
-            "D": "Mealtime insulin is added **<u>later</u>**."
+            "A": "Basal insulin primarily targets fasting and between-meal glucose; dosing time is formulation-specific.",
+            "B": "IV insulin is used in selected monitored acute-care settings, not routine outpatient initiation.",
+            "C": "Inhaled insulin covers meals and does not substitute for basal insulin.",
+            "D": "Prandial insulin can be added when indicated; it is not usually the first insulin strategy for isolated fasting hyperglycemia."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

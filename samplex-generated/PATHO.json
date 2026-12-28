@@ -11804,12 +11804,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Anti-parietal cell antibodies",
-          "rationale": "It can lead to neuroendocrine hyperplasia. Pernicious anemia can follow.",
+          "rationale": "Antiparietal cell antibodies favor autoimmune gastritis in the appropriate setting, usually with corpus-predominant oxyntic gland loss. They are not perfectly specific and may occur with H. pylori infection; histology and anti-intrinsic factor testing help interpretation. Iron or vitamin B12 deficiency and hypergastrinemia-associated enterochromaffin-like cell hyperplasia may develop. (AGA 2021 Atrophic Gastritis Clinical Practice Update, PMC8740554.)",
           "choiceRationales": {
-            "A": "**<u>Lymphoid follicles in the mucosa</u>**, **<u>Urease activity in biopsies</u>** and **<u>Neutrophils in the antrum</u>**: Lymphoid follicles, urease activity and antral neutrophils are typical of H. pylori gastritis.",
-            "B": "**<u>Anti-parietal cell antibodies</u>**: Autoimmune gastritis has anti-parietal cell antibodies and can cause pernicious anemia.",
-            "C": "**<u>Lymphoid follicles in the mucosa</u>**, **<u>Urease activity in biopsies</u>** and **<u>Neutrophils in the antrum</u>**: Lymphoid follicles, urease activity and antral neutrophils are typical of H. pylori gastritis.",
-            "D": "**<u>Lymphoid follicles in the mucosa</u>**, **<u>Urease activity in biopsies</u>** and **<u>Neutrophils in the antrum</u>**: Lymphoid follicles, urease activity and antral neutrophils are typical of H. pylori gastritis."
+            "A": "Lymphoid follicles favor H. pylori-associated chronic gastritis but are not exclusive.",
+            "B": "Antiparietal cell antibodies support autoimmune gastritis; they do not establish it alone.",
+            "C": "Urease activity supports active H. pylori infection.",
+            "D": "Antral neutrophils are characteristic of active H. pylori gastritis, not the classic corpus-predominant autoimmune pattern."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -12118,10 +12118,10 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Squamous carcinoma in situ",
-          "rationale": "It can progress to invasive carcinoma. It is linked to high-risk HPV.",
+          "rationale": "Bowen disease is a historical clinical term for squamous carcinoma in situ. On the penis it is classified within penile intraepithelial neoplasia (PeIN), with no stromal invasion; both HPV-associated and HPV-independent pathways are recognized. Progression to invasive carcinoma can occur. (EAU penile cancer guideline, WHO 2022 classification.)",
           "choiceRationales": {
-            "A": "**<u>Squamous carcinoma in situ</u>**: Bowen disease is squamous carcinoma in situ linked to high-risk HPV.",
-            "B": "**<u>An invasive squamous carcinoma</u>**: It is in situ but can progress to invasion.",
+            "A": "In situ malignant squamous epithelium without stromal invasion; high-risk HPV may be involved but is not required.",
+            "B": "Invasive carcinoma has crossed the epithelial basement membrane; in situ lesions lack invasion.",
             "C": "**<u>A benign genital wart</u>**: A benign wart is condyloma acuminatum.",
             "D": "**<u>A fungal infection</u>**: Bowen disease is not an infection."
           },
@@ -12215,10 +12215,10 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Leydig cell tumor",
-          "rationale": "Leydig cell tumor: Reinke crystalloids.",
+          "rationale": "Reinke crystalloids are a characteristic finding of Leydig cells and may occur in Leydig cell tumors, but are absent from many routine sections. Their disappearance during formalin fixation contributes to underdetection. Diagnosis incorporates morphology and other appropriate markers. (PMID 25682153.)",
           "choiceRationales": {
             "A": "**<u>Seminoma</u>**: Seminoma has clear cells with lymphocytes.",
-            "B": "**<u>Leydig cell tumor</u>**: Leydig cell tumors have polygonal cells with eosinophilic cytoplasm, lipochrome and Reinke crystalloids.",
+            "B": "Leydig cell tumors often have polygonal eosinophilic cells; Reinke crystalloids support the diagnosis when present, but their absence does not exclude it.",
             "C": "**<u>Sertoli cell tumor</u>**: Sertoli cell tumors form tubules.",
             "D": "**<u>Yolk sac tumor</u>**: Yolk sac tumors show Schiller-Duval bodies."
           },
@@ -12595,12 +12595,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Meningococcal sepsis",
-          "rationale": "It causes sudden adrenal failure and shock.",
+          "rationale": "Waterhouse–Friderichsen syndrome describes massive adrenal hemorrhage during fulminant infection/sepsis, classically meningococcemia. Disseminated intravascular coagulation, hemorrhagic adrenal injury and acute adrenal insufficiency can contribute to shock. Other pathogens, including pneumococci or group A streptococci, can cause the same syndrome; the hemorrhage alone does not identify the organism. (PMIDs 14747454, 23458363.)",
           "choiceRationales": {
-            "A": "Rare cause.",
-            "B": "Chronic Addison.",
-            "C": "Chronic Addison.",
-            "D": ""
+            "A": "Adrenal metastases can damage adrenal tissue but are not the classic fulminant septic association.",
+            "B": "Autoimmune adrenalitis generally causes chronic primary adrenal insufficiency.",
+            "C": "Adrenal tuberculosis can cause chronic primary adrenal insufficiency, not the classic acute septic syndrome.",
+            "D": "Meningococcemia is the classic association with bilateral adrenal hemorrhage during severe sepsis; other pathogens also occur."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -13011,10 +13011,10 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "MDM2 on 12q13 to 15",
-          "rationale": "Well-differentiated liposarcoma: MDM2 amplification; myxoid: FUS–DDIT3; pleomorphic: complex karyotype.",
+          "rationale": "Atypical lipomatous tumor/well-differentiated liposarcoma shows characteristic MDM2 amplification at 12q15, typically within a larger 12q13–15 amplicon. Dedifferentiated liposarcoma also shares this finding, and some other high-grade sarcomas may show MDM2 amplification; molecular results must be interpreted with morphology and context. (PMIDs 18500263, 18214854.)",
           "choiceRationales": {
-            "A": "**<u>MDM2 on 12q13 to 15</u>**: Well-differentiated liposarcoma has amplified 12q13 to 15 with MDM2 as the key gene.",
-            "B": "**<u>The t(12;16) FUS–DDIT3 fusion</u>**: The FUS–DDIT3 fusion defines myxoid liposarcoma.",
+            "A": "MDM2 amplification at 12q15 within the larger amplicon is characteristic of ALT/WDLPS, and is also shared by dedifferentiated liposarcoma.",
+            "B": "FUS–DDIT3 is a characteristic fusion in myxoid liposarcoma, not an MDM2 amplification.",
             "C": "**<u>HER2 on 17q</u>**: HER2 amplification is a feature of some breast cancers.",
             "D": "**<u>MYC on chromosome 8</u>**: MYC is not the defining change."
           },

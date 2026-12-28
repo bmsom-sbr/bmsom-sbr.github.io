@@ -10623,6 +10623,434 @@
         "sourceForm": "26",
         "sourceItem": "NBME26-B04-I49"
       }
+    ],
+    "NBME31-B01-I18": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p018-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 18,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B01-I18"
+      }
+    ],
+    "NBME31-B02-I05": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p055-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 55,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B02-I05"
+      }
+    ],
+    "NBME31-B03-I30": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p130-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 130,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B03-I30"
+      }
+    ],
+    "NBME31-B03-I31": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p131-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 131,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B03-I31"
+      }
+    ],
+    "NBME31-B04-I14": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p164-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 164,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B04-I14"
+      }
+    ],
+    "NBME31-B04-I21": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p171-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 171,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B04-I21"
+      }
+    ],
+    "NBME31-B04-I22": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p172-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 172,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B04-I22"
+      }
+    ],
+    "NBME31-B04-I23": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p173-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 173,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B04-I23"
+      }
+    ],
+    "NBME31-B04-I31": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p181-1.jpg",
+        "phase": "question",
+        "caption": "Pulmonary function test results",
+        "page": 181,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B04-I31"
+      }
+    ],
+    "NBME31-B04-I34": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p184-1.jpg",
+        "phase": "question",
+        "caption": "Cardiac catheterization results",
+        "page": 184,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B04-I34"
+      }
+    ],
+    "NBME31-B04-I35": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p185-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 185,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B04-I35"
+      }
+    ],
+    "NBME31-B04-I36": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p186-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 186,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B04-I36"
+      }
+    ],
+    "NBME31-B04-I37": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p187-1.jpg",
+        "phase": "question",
+        "caption": "Study results",
+        "page": 187,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B04-I37"
+      }
+    ],
+    "NBME31-B04-I38": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p188-1.jpg",
+        "phase": "question",
+        "caption": "Study results",
+        "page": 188,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B04-I38"
+      }
+    ],
+    "NBME31-B04-I39": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p189-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 189,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B04-I39"
+      }
+    ],
+    "NBME31-B04-I40": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p190-1.jpg",
+        "phase": "question",
+        "caption": "Pleural fluid analysis",
+        "page": 190,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B04-I40"
+      }
+    ],
+    "NBME31-B04-I41": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p191-1.jpg",
+        "phase": "question",
+        "caption": "Study results",
+        "page": 191,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B04-I41"
+      }
+    ],
+    "NBME31-B04-I42": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p192-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 192,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B04-I42"
+      }
+    ],
+    "NBME31-B04-I43": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p193-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 193,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B04-I43"
+      }
+    ],
+    "NBME31-B04-I44": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p194-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 194,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B04-I44"
+      }
+    ],
+    "NBME31-B04-I45": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p195-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 195,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B04-I45"
+      }
+    ],
+    "NBME31-B04-I48": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p198-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 198,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B04-I48"
+      }
+    ],
+    "NBME31-B04-I49": [
+      {
+        "src": "/usmle/figures/nbmsom/f31-p199-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 199,
+        "sourceForm": "31",
+        "sourceItem": "NBME31-B04-I49"
+      }
+    ],
+    "NBME32-REPLICA-005": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p005-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 5,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-005"
+      }
+    ],
+    "NBME32-REPLICA-025": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p028-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results (1 of 2)",
+        "page": 28,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-025"
+      },
+      {
+        "src": "/usmle/figures/nbmsom/f32-p028-2.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results (2 of 2)",
+        "page": 29,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-025"
+      }
+    ],
+    "NBME32-REPLICA-030": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p036-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 36,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-030"
+      }
+    ],
+    "NBME32-REPLICA-072": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p079-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 79,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-072"
+      }
+    ],
+    "NBME32-REPLICA-088": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p098-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 98,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-088"
+      }
+    ],
+    "NBME32-REPLICA-092": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p103-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 103,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-092"
+      }
+    ],
+    "NBME32-REPLICA-094": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p105-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 105,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-094"
+      }
+    ],
+    "NBME32-REPLICA-108": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p120-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 120,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-108"
+      }
+    ],
+    "NBME32-REPLICA-112": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p124-1.jpg",
+        "phase": "question",
+        "caption": "Chemotaxis study results",
+        "page": 124,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-112"
+      }
+    ],
+    "NBME32-REPLICA-122": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p136-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 135,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-122"
+      }
+    ],
+    "NBME32-REPLICA-134": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p150-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 150,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-134"
+      }
+    ],
+    "NBME32-REPLICA-138": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p154-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 154,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-138"
+      }
+    ],
+    "NBME32-REPLICA-162": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p180-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 180,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-162"
+      }
+    ],
+    "NBME32-REPLICA-164": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p183-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 183,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-164"
+      }
+    ],
+    "NBME32-REPLICA-165": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p184-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 184,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-165"
+      }
+    ],
+    "NBME32-REPLICA-168": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p188-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 188,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-168"
+      }
+    ],
+    "NBME32-REPLICA-171": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p192-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 192,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-171"
+      }
+    ],
+    "NBME32-REPLICA-185": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p209-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory study results",
+        "page": 209,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-185"
+      }
+    ],
+    "NBME32-REPLICA-192": [
+      {
+        "src": "/usmle/figures/nbmsom/f32-p217-1.jpg",
+        "phase": "question",
+        "caption": "Cerebrospinal fluid examination",
+        "page": 217,
+        "sourceForm": "32",
+        "sourceItem": "NBME32-REPLICA-192"
+      }
     ]
   },
   "displayCorrections": {
@@ -11881,6 +12309,173 @@
     },
     "NBME26-B04-I49": {
       "stem": "A 62-year-old man with hypertension comes to the physician because of a 10-day history of fatigue and shortness of breath. His temperature is 37.4°C (99.4°F), pulse is 102/min, respirations are 18/min, and blood pressure is 110/70 mm Hg. Pulmonary examination shows diffusely decreased breath sounds and a prolonged expiratory phase. Cardiac examination shows distant heart sounds. There is 1+ pretibial edema of the lower extremities. Pulmonary function test results are shown. Which of the following is the most likely diagnosis?"
+    },
+    "NBME31-B01-I18": {
+      "stem": "A 76-year-old man comes to the emergency department because of a 3-day history of inability to urinate. History includes progressive difficulty urinating, especially initiating the stream, for the past year. Physical examination shows a markedly enlarged prostate and a large, tender suprapubic mass. Catheterization produces 2 L of urine. Ultrasonography shows large kidneys with dilated calyces. Serum studies show a urea nitrogen concentration of 40 mg/dL and a creatinine concentration of 3.6 mg/dL. Arterial PO₂ is 90 mm Hg. Which of the following sets of additional arterial blood gas findings is most likely in this patient?",
+      "choices": {
+        "A": "pH: 7.25; PCO₂ (mm Hg): 44; HCO₃⁻ (mEq/L): 18",
+        "B": "pH: 7.32; PCO₂ (mm Hg): 30; HCO₃⁻ (mEq/L): 15",
+        "C": "pH: 7.36; PCO₂ (mm Hg): 44; HCO₃⁻ (mEq/L): 24",
+        "D": "pH: 7.40; PCO₂ (mm Hg): 50; HCO₃⁻ (mEq/L): 30",
+        "E": "pH: 7.48; PCO₂ (mm Hg): 50; HCO₃⁻ (mEq/L): 36",
+        "F": "pH: 7.50; PCO₂ (mm Hg): 30; HCO₃⁻ (mEq/L): 22"
+      },
+      "replaceChoices": true
+    },
+    "NBME31-B02-I05": {
+      "stem": "A 30-year-old woman is brought to the physician because of a 2-day history of double vision and deviation of the eyes. Her symptoms began 24 hours after a motor vehicle collision. Physical examination shows left ptosis, and the left eye has developed a \"down and out\" location. Which of the following is most likely to occur in this patient when light is shined into the right eye?",
+      "choices": {
+        "A": "Right pupil: Constriction; Left pupil: constriction",
+        "B": "Right pupil: Constriction; Left pupil: no change",
+        "C": "Right pupil: Constriction; Left pupil: Marcus Gunn sign",
+        "D": "Right pupil: No change; Left pupil: no change",
+        "E": "Right pupil: Dilation; Left pupil: constriction",
+        "F": "Right pupil: Dilation; Left pupil: no change",
+        "G": "Right pupil: Dilation; Left pupil: Marcus Gunn sign"
+      },
+      "replaceChoices": true
+    },
+    "NBME31-B03-I30": {
+      "stem": "During an experiment, a drug that specifically dilates the efferent arterioles of the kidney is infused into an experimental animal. Which of the following sets of renal changes is most likely to occur in response to the drug?",
+      "choices": {
+        "A": "Absolute proximal tubule reabsorption: ↑; Renal O₂ consumption: ↑; Filtration fraction: ↑",
+        "B": "Absolute proximal tubule reabsorption: ↑; Renal O₂ consumption: ↑; Filtration fraction: ↔",
+        "C": "Absolute proximal tubule reabsorption: ↑; Renal O₂ consumption: ↔; Filtration fraction: ↓",
+        "D": "Absolute proximal tubule reabsorption: ↔; Renal O₂ consumption: ↔; Filtration fraction: ↓",
+        "E": "Absolute proximal tubule reabsorption: ↔; Renal O₂ consumption: ↓; Filtration fraction: ↔",
+        "F": "Absolute proximal tubule reabsorption: ↓; Renal O₂ consumption: ↑; Filtration fraction: ↑",
+        "G": "Absolute proximal tubule reabsorption: ↓; Renal O₂ consumption: ↔; Filtration fraction: ↔",
+        "H": "Absolute proximal tubule reabsorption: ↓; Renal O₂ consumption: ↓; Filtration fraction: ↓"
+      },
+      "replaceChoices": true
+    },
+    "NBME31-B03-I31": {
+      "stem": "An experimental animal receives a carbonic anhydrase inhibitor. One hour later, which of the following sets of changes in plasma is most likely in this animal?",
+      "choices": {
+        "A": "HCO₃⁻: ↑; PCO₂: ↑; pH: ↑",
+        "B": "HCO₃⁻: ↑; PCO₂: ↑; pH: ↓",
+        "C": "HCO₃⁻: ↑; PCO₂: ↓; pH: ↓",
+        "D": "HCO₃⁻: ↑; PCO₂: ↓; pH: ↑",
+        "E": "HCO₃⁻: ↓; PCO₂: ↓; pH: ↓",
+        "F": "HCO₃⁻: ↓; PCO₂: ↓; pH: ↑",
+        "G": "HCO₃⁻: ↓; PCO₂: ↑; pH: ↓",
+        "H": "HCO₃⁻: ↓; PCO₂: ↑; pH: ↑"
+      },
+      "replaceChoices": true
+    },
+    "NBME31-B04-I14": {
+      "stem": "A 58-year-old woman comes to the office because of a 1-month history of fatigue, fever, shortness of breath, and joint pain; she also has had a 3.2-kg (7-lb) weight loss during this period. Her temperature is 37.6°C (99.7°F), and respirations are 34/min. Physical examination shows tenderness to palpation over the maxillary sinus, nasal ulcerations, and a bulging, red left tympanic membrane. Laboratory study results are shown. Histologic examination of a biopsy specimen of affected lung tissue shows granulomata and vasculitis. An autoantibody is most likely directly binding which of the following cell types in this patient?"
+    },
+    "NBME31-B04-I21": {
+      "stem": "A 47-year-old woman comes to the physician because of a 1-week history of yellow-tinged eyes and itchy skin. Physical examination shows scleral icterus and multiple excoriations over the trunk. Serum study results are shown. This patient most likely has a deficiency of which of the following?"
+    },
+    "NBME31-B04-I22": {
+      "stem": "A 47-year-old woman comes to the physician because of a 1-week history of yellow eyes and itching skin. Physical examination shows scleral icterus and excoriations over the trunk. Serum study results are shown. This patient most likely has a deficiency of which of the following vitamins?"
+    },
+    "NBME31-B04-I23": {
+      "stem": "A 25-year-old woman comes to the physician because of progressive fatigue during the past 5 months. She says that she falls asleep several times daily. She takes no medications. She is 152 cm (5 ft) tall and weighs 154 kg (340 lb); BMI is 66 kg/m². Her blood pressure is 150/90 mm Hg. Physical examination shows no other abnormalities. Laboratory study results are shown. The results of a urine drug screen are negative. Which of the following is the most likely cause of the somnolence in this patient?"
+    },
+    "NBME31-B04-I31": {
+      "stem": "A male newborn is delivered at 26 weeks’ gestation to a healthy mother. Pulmonary function test results are shown. Echocardiography shows no congenital cardiac deformities. Which of the following is the most likely cause of this newborn's condition?"
+    },
+    "NBME31-B04-I34": {
+      "stem": "A 23-year-old woman has a grade 3/6 systolic murmur. Cardiac catheterization results are shown. Which of the following is the most likely diagnosis?"
+    },
+    "NBME31-B04-I35": {
+      "stem": "While being treated for urosepsis in the intensive care unit, a 69-year-old man develops bleeding from sites of intravenous catheterization. He is receiving cefepime, dopamine, and 0.9% saline. He is obtunded. His temperature is 38.2°C (100.8°F), pulse is 90/min, respirations are 30/min, and blood pressure is 90/60 mm Hg. Physical examination shows oral bleeding and oozing at intravenous catheter sites and previous puncture sites. Laboratory study results are shown. Which of the following is the most likely diagnosis?"
+    },
+    "NBME31-B04-I36": {
+      "stem": "A 46-year-old man comes to the emergency department because of an 18-hour history of fever, nausea, vomiting, and severe pain of his middle and left upper abdomen that radiates to his back. He recently returned from a 3-day fishing trip with some friends; he drank six to eight beers daily during this period. He says that he has had similar symptoms after binge drinking in the past. He has hyperlipidemia treated with simvastatin. He appears diaphoretic. His temperature is 39.3°C (102.8°F). Abdominal examination shows mild distention and tenderness over the epigastric region and left upper quadrant. Laboratory study results are shown. This patient most likely has which of the following underlying processes?"
+    },
+    "NBME31-B04-I37": {
+      "stem": "A study is conducted to assess the distribution of preoperative serum creatinine concentrations among a small group of patients who are scheduled to undergo operative procedures at a local hospital. Seven consecutive patients are enrolled. The results are shown. During documentation of these measurements, the fourth datum point (0.9) is inadvertently recorded as 9. Which of the following measures will be most impacted by this error?"
+    },
+    "NBME31-B04-I38": {
+      "stem": "A study is conducted to assess the efficacy of bisphosphonate treatment in preventing vertebral fractures in women with low bone density. A total of 257 women with low bone density and no history of fractures are randomly assigned to receive a bisphosphonate or placebo for 3 years. The results are shown. Based on these data, which of the following mathematical expressions should be used to calculate the number of women that must be treated with a bisphosphonate to prevent one fracture?"
+    },
+    "NBME31-B04-I39": {
+      "stem": "An 18-year-old woman comes to the physician because of a 3-week history of intermittent double vision and transient vision loss. She also has had a 9-kg (20-lb) weight loss during the past 5 months due to decreased appetite. She is 152 cm (5 ft) tall and now weighs 51 kg (112 lb); BMI is 22 kg/m². Her temperature is 38°C (100.5°F), and blood pressure is 146/88 mm Hg. Funduscopic examination shows a recent retinal hemorrhage of the left eye. Cardiac examination shows bilateral carotid bruits. Radial pulses are diminished on the right side and absent on the left side. Laboratory study results are shown. Histologic examination of a carotid artery in this patient will most likely show which of the following types of vasculitis?"
+    },
+    "NBME31-B04-I40": {
+      "stem": "A 56-year-old woman comes to the physician because of progressive shortness of breath and cough during the past 2 weeks. Her respirations are 20/min. Crackles are heard on auscultation. A chest x-ray shows bilateral pleural effusions. A thoracentesis is done. Pleural fluid analysis results are shown. Which of the following is the most likely underlying cause of the findings in this patient?"
+    },
+    "NBME31-B04-I41": {
+      "stem": "Two randomized, double-blind studies (Study X and Study Y) are conducted to assess the efficacy of a new chemotherapeutic agent. For each study, patients are randomized to receive either placebo or the new experimental chemotherapy; all subjects are then followed for a mean of 5 years. Follow-up rates are 92% in Study X and 91% in Study Y. The results are shown. The relative risk of dying of cancer is 0.7 in Study X (95% confidence interval of 0.2 to 2.4) and 0.6 in Study Y (95% confidence interval of 0.5 to 0.7). Which of the following best accounts for this difference in confidence intervals?"
+    },
+    "NBME31-B04-I42": {
+      "stem": "A previously healthy 4-year-old boy is brought to the physician because of a 1-week history of easy fatigability and swelling of his face and feet. His temperature is 37.1°C (98.8°F), pulse is 100/min, respirations are 20/min, and blood pressure is 85/67 mm Hg. Physical examination shows facial edema, abdominal distention, and a 3-cm umbilical hernia. There is 3+ pitting edema of the ankles and feet. Laboratory study results are shown. One week later, the patient develops a temperature of 39°C (102.2°F), severe abdominal pain, and chills. Abdominal paracentesis yields turbid peritoneal fluid that grows Streptococcus pneumoniae. Further studies will most likely show a decrease in which of the following in this patient?"
+    },
+    "NBME31-B04-I43": {
+      "stem": "A 24-year-old primigravid woman at 36 weeks’ gestation comes to the physician because of a 3-day history of ankle swelling. She has gained 2.7 kg (6 lb) during the past week. She has no history of major medical illness, and her pregnancy has been uncomplicated. Her temperature is 37°C (98.6°F), pulse is 85/min, and blood pressure is 160/100 mm Hg. Physical examination shows a uterus consistent in size with a 36-week gestation. There is mild facial edema and pitting edema of the lower extremities and ankles bilaterally. Laboratory study results are shown. Labor is induced, and the patient delivers a healthy male newborn. The placenta is removed and sent for analysis. Histologic examination of the placenta is most likely to show which of the following characteristics of this patient's gestational disorder?"
+    },
+    "NBME31-B04-I44": {
+      "stem": "A 48-year-old woman comes to the emergency department 2 hours after the sudden onset of severe flank pain. She also has a 2-month history of mild exacerbation of her baseline constipation. She has had no fever, chills, pain with urination, or increased urinary frequency. She has a history of infrequent urinary tract infections, with the most recent occurring more than 5 years ago. She has no personal or family history of renal calculi. Her pulse is 92/min, and blood pressure is 138/88 mm Hg. Physical examination shows no other abnormalities. Laboratory study results are shown. Which of the following is the most likely cause of these findings?"
+    },
+    "NBME31-B04-I45": {
+      "stem": "A 5-year-old girl with a history of recurrent infections since the age of 4 months is brought to the physician for a follow-up examination. She has had multiple episodes of pneumonia, sinusitis, otitis media, and diarrhea. She is at the 20th percentile for height and weight. Her temperature is 37.4°C (99.3°F). Mild crackles are heard bilaterally over the lower lung lobes. Laboratory study results are shown. This patient most likely has an abnormality of which of the following immune system components?"
+    },
+    "NBME31-B04-I48": {
+      "stem": "A 72-year-old woman with mild dementia is brought to the office because of a nosebleed for 2 hours. She has no history of previous bleeding problems. There is no family history of bleeding disorder. She lives in a dilapidated farmhouse infested by rodents and has extensive exposure to rat poisons. Her temperature is 37.1°C (98.7°F), pulse is 85/min, respirations are 14/min, and blood pressure is 142/92 mm Hg. Physical examination shows bleeding from the left nostril with no petechiae. Laboratory study results are shown. Treatment with an infusion of fresh frozen plasma controls the hemorrhage. Which of the following structural modifications in plasma coagulation proteins is most likely absent in this patient?"
+    },
+    "NBME31-B04-I49": {
+      "stem": "A 65-year-old woman comes to the office for a follow-up examination. She has chronic kidney disease, hypertension, and type 2 diabetes mellitus. Current medications are lisinopril, atorvastatin, and sitagliptin. She does not smoke or drink alcoholic beverages. Vital signs are within normal limits. Physical examination shows decreased sensation to monofilament over the distal lower extremities. Laboratory study results are shown. Which of the following is the most likely cause of the laboratory findings in this patient?"
+    },
+    "NBME32-REPLICA-005": {
+      "stem": "A 74-year-old man is admitted to the hospital because of a 6-week history of splenomegaly. The patient also has had fatigue for 15 weeks. Laboratory study results are shown. Cells were not obtained during an effort to aspirate the bone marrow. Flow cytometry of peripheral blood shows a population of cells to be CD20+ and CD103+. Which of the following is the most likely diagnosis?"
+    },
+    "NBME32-REPLICA-025": {
+      "stem": "An 83-year-old woman is brought to the emergency department because of an 8-hour history of severe abdominal pain. She has a history of atrial fibrillation, cerebral infarction, coronary artery disease, and type 2 diabetes mellitus. She is not currently receiving anticoagulant therapy because of several recent falls. Her temperature is 38.4°C (101.1°F), pulse is 130/min, respirations are 18/min, and blood pressure is 90/50 mm Hg. Palpation of the abdomen elicits severe pain with rebound tenderness. Laboratory study results are shown. An abdominal CT scan shows free air in the abdomen and a diffusely edematous colon. Which of the following is the most likely cause of the serum findings in this patient?"
+    },
+    "NBME32-REPLICA-030": {
+      "stem": "A 5-year-old boy is brought to the physician for evaluation of a possible immunodeficiency. He has a history of numerous episodes of otitis media and sinusitis, and two episodes of pneumonia. Today, his T-lymphocyte counts are within the reference ranges. Serologic study results are shown. Type IV (delayed) hypersensitivity responses to mumps and diphtheria toxoid antigens are normal. In vitro lymphocyte proliferation studies with phytohemagglutinin show normal findings. A deficiency of which of the following best explains the immunologic abnormality in this patient?"
+    },
+    "NBME32-REPLICA-072": {
+      "stem": "A 7-year-old boy with an 8-month history of splenomegaly is brought to the physician 1 day after the sudden onset of bruising on his arms and legs. There has been no trauma. Physical examination shows numerous ecchymoses over the upper and lower extremities, mild lymphadenopathy, and splenomegaly. Laboratory study results are shown. Flow cytometry shows an increased concentration of T lymphocytes expressing α- and β-antigen receptors but lacking either CD4 or CD8. Genetic testing shows a defect in the FAS gene. Which of the following cellular processes is most likely impaired in this patient's lymphocytes?"
+    },
+    "NBME32-REPLICA-088": {
+      "stem": "A 27-year-old man comes to the physician because of a 2-day history of persistent bleeding after a tooth extraction. He has a history of recurrent severe nosebleeds; his mother has a history of similar bleeding problems. Laboratory study results are shown. Which of the following is the most likely diagnosis?"
+    },
+    "NBME32-REPLICA-092": {
+      "stem": "A 20-year-old woman comes to the office because of a 2-month history of persistent fatigue. Her temperature is 37.2°C (99°F), pulse is 80/min, respirations are 25/min, and blood pressure is 140/86 mm Hg. Physical examination shows jaundice and splenomegaly. Laboratory study results are shown. If performed, DNA analysis would show that the sequence located between 32 and 26 base pairs 5' to the mRNA cap site of the β-globin gene is CGTAAAA. This sequence in a healthy individual is CATAAAA. Which of the following properties of β-globin gene expression is most likely abnormal in this patient?"
+    },
+    "NBME32-REPLICA-094": {
+      "stem": "A 59-year-old woman comes to the physician because of a 3-week history of intermittent facial pain, double vision, and transient vision loss. She also has a 6-month history of joint pain and stiffness and pain in her neck, shoulders, and back. She has had a 6.8-kg (15-lb) weight loss during the past 4 months due to decreased appetite. She is 152 cm (5 ft) tall and now weighs 51 kg (112 lb); BMI is 22 kg/m². Her temperature is 37.9°C (100.3°F), and blood pressure is 142/84 mm Hg. Laboratory study results are shown. Histologic examination of a biopsy specimen of the temporal artery in this patient will most likely show which of the following types of vasculitis?"
+    },
+    "NBME32-REPLICA-108": {
+      "stem": "A 32-year-old man comes to the physician because of a 6-month history of progressive fatigue and mild shortness of breath with exertion. He takes no medications. He started following a strict vegan diet 14 years ago, and he has eaten no animal or dairy products since then. He is 175 cm (5 ft 9 in) tall and weighs 68 kg (150 lb); BMI is 22 kg/m². His pulse is 92/min, and blood pressure is 100/60 mm Hg. Physical examination shows pale skin, conjunctivae, and nail beds. Laboratory study results are shown. A peripheral blood smear shows small, pale erythrocytes with normal-appearing leukocytes and platelets. A deficiency of which of the following nutrients best explains this patient's anemia?"
+    },
+    "NBME32-REPLICA-112": {
+      "stem": "A 6-year-old girl has cellulitis of the face. She has a history of recurrent bacterial infections. A study is done to evaluate chemotaxis. The results are shown. Which of the following deficiencies best explains these findings?"
+    },
+    "NBME32-REPLICA-122": {
+      "stem": "A 45-year-old woman comes to the physician because of fever and a generalized itchy rash during the past 2 days. She has been receiving trimethoprim-sulfamethoxazole therapy since she was diagnosed with a urinary tract infection 3 days ago. Her temperature is 38.2°C (100.8°F), pulse is 72/min, and blood pressure is 132/68 mm Hg. Physical examination shows a diffuse maculopapular rash over the trunk, extending to the proximal portions of the upper and lower extremities. Laboratory study results are shown. Which of the following is the most likely cause of these laboratory findings?"
+    },
+    "NBME32-REPLICA-134": {
+      "stem": "A 16-year-old girl comes to the physician for an examination prior to starting a new school. She is 168 cm (5 ft 6 in) tall and weighs 87 kg (192 lb); BMI is 31 kg/m². Her blood pressure is 140/88 mm Hg. Physical examination shows hyperpigmented, thickened areas on the back of the neck and in the axilla. Serum study results are shown. The result of a glucose tolerance test is abnormal. Which of the following is the most likely diagnosis?"
+    },
+    "NBME32-REPLICA-138": {
+      "stem": "A 58-year-old man is brought to the emergency department 2 hours after having a generalized tonic-clonic seizure. He has been treated numerous times in the past for seizures caused by alcohol withdrawal. On arrival, he is awake but confused and tremulous. His pulse is 110/min, and blood pressure is 160/90 mm Hg. Physical examination shows bilateral asterixis. Laboratory study results are shown. Which of the following is the most likely cause of this patient's anemia?"
+    },
+    "NBME32-REPLICA-162": {
+      "stem": "A 13-year-old girl is brought to the emergency department because of a 12-hour history of fever. On arrival, she is unresponsive. Her temperature is 39.1°C (102.4°F), pulse is 140/min, respirations are 34/min, and blood pressure is 90/60 mm Hg. Physical examination shows multiple small petechiae over the trunk and upper and lower extremities. Laboratory study results are shown. Blood cultures grow Neisseria meningitidis. A host response to which of the following bacterial components is the most likely cause of the findings in this patient?"
+    },
+    "NBME32-REPLICA-164": {
+      "stem": "A 60-year-old man comes to the physician because of a 2-week history of dizziness. He has a 25-year history of hypertension treated with enalapril. Triamterene-hydrochlorothiazide was added to his medication regimen 1 month ago. His blood pressure is 126/80 mm Hg. Neurologic examination shows no focal findings. An ECG shows a 2:1 second-degree atrioventricular block. His serum potassium concentration is 6.4 mEq/L, and serum creatinine concentration is 2 mg/dL. Which of the following best explains the mechanism of the findings in this patient?"
+    },
+    "NBME32-REPLICA-165": {
+      "stem": "A 2-year-old girl is brought to the emergency department by her father because of a 1-day history of fever, chills, nausea, vomiting, and increased urinary frequency. She had been treated for a lower urinary tract infection 6 months ago. Her temperature is 39.5°C (103.1°F), pulse is 104/min, and respirations are 20/min. Physical examination shows bilateral flank tenderness. Laboratory study results are shown. A clean-catch midstream specimen shows 2+ protein on a urine dipstick, WBCs with glitter cells too numerous to count, WBC casts, and numerous bacteria. Voiding cystourethrography shows bilateral postmicturition urinary reflux. There is no evidence of hydronephrosis. Which of the following is the most likely cause of this patient's disease process?"
+    },
+    "NBME32-REPLICA-168": {
+      "stem": "A 75-year-old woman comes to the office because of a 2-day history of fever, stiff neck, and severe headache. Her temperature is 39°C (102.2°F). Physical examination shows nuchal rigidity. A lumbar puncture is performed. Laboratory study results are shown. A Gram stain of CSF shows small, gram-positive bacilli. Which of the following is the most likely site of entry of the causal infectious agent in this patient?"
+    },
+    "NBME32-REPLICA-171": {
+      "stem": "A 48-year-old man is admitted to the hospital because of a bleeding duodenal ulcer. His hemoglobin concentration is 7 g/dL. Transfusion of two units of packed red blood cells is started. One hour later, the patient develops fever, shaking chills, nausea, and vomiting. His temperature is 38.3°C (101°F), pulse is 115/min, respirations are 22/min, and blood pressure is 90/60 mm Hg. The transfusion is stopped. Laboratory study results are shown. Which of the following is the most likely cause of the increased serum lactate dehydrogenase activity in this patient?"
+    },
+    "NBME32-REPLICA-185": {
+      "stem": "A 29-year-old man with celiac disease comes to the emergency department because of a 6-hour history of abdominal pain and nausea. He has a 3-day history of increased urinary frequency and thirst; he has been drinking five to six large glasses of water daily during this period. He does not take any medications. He appears ill. His temperature is 37.3°C (99.1°F), pulse is 120/min, respirations are 26/min, and blood pressure is 100/60 mm Hg. Physical examination shows mild abdominal tenderness. Laboratory study results are shown. Which of the following serum concentrations is most likely to be decreased in this patient?"
+    },
+    "NBME32-REPLICA-192": {
+      "stem": "A 37-year-old woman develops acute fever, a severe headache, photophobia, and a stiff neck. The results of cerebrospinal fluid examination are shown. Which of the following is the most likely causal virus?"
     }
   }
 }

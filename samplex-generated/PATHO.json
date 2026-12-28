@@ -1763,12 +1763,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Wound contraction",
-          "rationale": "Large wounds need myofibroblasts to pull the edges together.",
+          "rationale": "Healing by second intention occurs when wound edges are not approximated and a tissue defect must fill with granulation tissue, re-epithelialize and contract. Contraction is especially prominent compared with a clean, approximated incision healing by first intention. Myofibroblasts and other matrix-associated fibroblasts contribute; the timing and extent of contraction depend on the wound. (PMIDs 941801, 9655417, 8028334.)",
           "choiceRationales": {
-            "A": "**<u>Wound contraction</u>**: Large wounds form more granulation tissue and are pulled closed by myofibroblasts.",
-            "B": "**<u>Scarless healing</u>**: Second intention healing leaves a larger scar.",
-            "C": "**<u>Faster wound closure</u>**: Second intention healing is slower.",
-            "D": "**<u>Less inflammation</u>**: Second intention healing has more inflammation."
+            "A": "A larger tissue defect is narrowed by fibroblast-mediated matrix contraction while granulation tissue fills the wound.",
+            "B": "Second intention commonly produces a more extensive scar, not scarless healing.",
+            "C": "A larger open defect generally takes longer to close than a promptly approximated incision.",
+            "D": "Greater tissue loss and exposed surface generally require more inflammatory and granulation-tissue responses."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2005,12 +2005,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "From arteriolar dilation, red and warm",
-          "rationale": "Exercise and inflammation cause active hyperemia.",
+          "rationale": "Active hyperemia is increased blood inflow from local vasodilation, for example during skeletal-muscle exercise or inflammation; oxygenated arterial blood often makes the tissue red and warm. Passive congestion results from impaired venous drainage, with accumulation of blood that may be deoxygenated. Hyperemia may persist while its stimulus persists. (Human exercise vasodilation studies PMID 15155716 and 16356163.)",
           "choiceRationales": {
-            "A": "That is congestion.",
-            "B": "",
-            "C": "Congestion is cyanotic.",
-            "D": "It is usually brief."
+            "A": "Impaired venous outflow produces passive congestion.",
+            "B": "Increased inflow through dilated resistance vessels is the defining mechanism of active hyperemia.",
+            "C": "Deoxygenated blood accumulating during passive congestion may produce a bluish color.",
+            "D": "Hyperemia can be short-lived or sustained according to the stimulus."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2729,12 +2729,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Lactic acidosis",
-          "rationale": "Acidosis weakens vasomotor tone and worsens pooling.",
+          "rationale": "In the classical model of progressive shock, inadequate tissue perfusion and worsening metabolic dysfunction can cause lactate accumulation and acidosis. Lactate can also rise through accelerated glycolysis under adrenergic stress and diminished clearance, so it is not a specific marker of anaerobic metabolism or an obligatory stage boundary. Clinical shock is a continuum rather than three sharply separated phases. (PMIDs 16215376, 33544243.)",
           "choiceRationales": {
-            "A": "**<u>Irreversible organ damage</u>**: Irreversible damage marks the irreversible stage.",
-            "B": "**<u>Normal tissue perfusion</u>**: Perfusion is maintained by reflexes only in the nonprogressive stage.",
-            "C": "**<u>Lactic acidosis</u>**: Hypoperfusion forces anaerobic glycolysis, and lactic acidosis weakens vasomotor tone.",
-            "D": "**<u>Reflex bradycardia</u>**: Heart rate rises in shock."
+            "A": "The classical irreversible phase denotes severe organ injury despite correction of hemodynamics; the phases do not have a sharp physiologic boundary.",
+            "B": "Compensatory reflexes can preserve selected vital organ perfusion temporarily, but normal blood pressure does not guarantee normal tissue perfusion.",
+            "C": "Lactate-associated acidosis is characteristic of worsening shock; high lactate can reflect several mechanisms, not only tissue hypoxia.",
+            "D": "Tachycardia is common, but the heart-rate response varies; reflex bradycardia is not a defining feature of progressive shock."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3947,12 +3947,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Squamous cell carcinoma",
-          "rationale": "They show squamous differentiation.",
+          "rationale": "Keratin pearls and intercellular bridges demonstrate squamous differentiation, making squamous cell carcinoma the best listed answer in this generic histology question. These findings are not exclusive to pure squamous cell carcinoma; urothelial carcinoma with squamous differentiation may also display them. Histologic classification depends on the full tumor morphology and site. (PMID 34998698.)",
           "choiceRationales": {
             "A": "**<u>Small cell neuroendocrine carcinoma</u>**: Small cell carcinoma has small cells with nuclear molding.",
             "B": "**<u>Adenocarcinoma</u>**: Adenocarcinoma forms glands and mucin.",
-            "C": "**<u>Squamous cell carcinoma</u>**: Keratin pearls and intercellular bridges show squamous differentiation.",
-            "D": "**<u>Urothelial carcinoma</u>**: Urothelial carcinoma lacks keratin pearls."
+            "C": "Keratinization and intercellular bridges are characteristic evidence of squamous differentiation.",
+            "D": "Conventional urothelial carcinoma differs morphologically, but urothelial carcinoma with squamous differentiation may also contain keratinization or intercellular bridges."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3976,12 +3976,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Adenocarcinoma",
-          "rationale": "Gland formation shows glandular differentiation.",
+          "rationale": "Malignant gland-forming epithelial cells genuinely infiltrating stroma support invasive adenocarcinoma, making it the best listed answer. Gland crowding or an infiltrative-looking arrangement alone is insufficient to prove invasion; displaced benign or dysplastic glands can mimic it. Interpret architecture, cytology and stromal response in context. (PMIDs 25582254, 26975041, 29738362.)",
           "choiceRationales": {
-            "A": "Keratin.",
-            "B": "Spindle cells.",
-            "C": "",
-            "D": "Sheets of lymphoid cells."
+            "A": "Squamous cell carcinoma usually shows squamous rather than glandular differentiation.",
+            "B": "Sarcoma is a malignant mesenchymal neoplasm rather than the typical malignant gland-forming epithelial tumor.",
+            "C": "Infiltration of stroma by malignant gland-forming epithelium supports invasive adenocarcinoma.",
+            "D": "Lymphoma is a hematolymphoid malignancy without the usual gland-forming epithelial pattern."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

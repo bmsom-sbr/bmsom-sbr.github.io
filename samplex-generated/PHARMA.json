@@ -3475,12 +3475,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Falls to the partial agonist's maximum",
-          "rationale": "The partial agonist competes for the same receptors but activates them less well, so in the presence of a full agonist it acts like an antagonist.",
+          "rationale": "A competitive partial agonist occupying the same receptors generates less response per occupied receptor than a full agonist in the given assay. Adding sufficient partial agonist to displace the full agonist reduces the combined response toward the partial agonist's own maximum. The exact response depends on relative concentrations, affinities, efficacy and coupling; it need not immediately reach that maximum. (PMIDs 8220884, 6141562.)",
           "choiceRationales": {
-            "A": "Two agonists at one receptor population compete; their effects do not simply add.",
+            "A": "Competition at the same binding site means that individual maximal effects cannot simply be added.",
             "B": "A **<u>partial agonist</u>** has lower efficacy, so it cannot push the response above the full agonist's maximum.",
-            "C": "The two drugs compete for the **<u>same receptor</u>**, so the response must change.",
-            "D": "The **<u>partial agonist</u>** displaces the full agonist and pulls the response down toward its own lower maximum."
+            "C": "Little change is possible at low partial-agonist concentrations; this is not the intended result when it substantially replaces the full agonist.",
+            "D": "If the partial agonist sufficiently displaces the full agonist, response moves toward the lower maximal response of the partial agonist."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3880,12 +3880,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Physiologic antagonism",
-          "rationale": "Epinephrine acts on a different receptor and produces the opposite effect (bronchodilation, vasoconstriction), which is physiologic antagonism.",
+          "rationale": "Physiologic antagonism occurs when drugs act through different receptors to oppose each other's physiologic effects. Epinephrine activates beta-2 receptors on bronchial smooth muscle to relax airways; its separate alpha-1 effect counteracts vasodilation and hypotension in anaphylaxis. It does not compete with histamine for H1 receptors. (Adrenalin prescribing information, Clinical Pharmacology, DailyMed setid b293ad8e-7055-4a95-a130-9d7d74f19eab.)",
           "choiceRationales": {
             "A": "**<u>Competitive antagonism</u>** is at the same receptor, as with an H1 blocker.",
             "B": "**<u>Potentiation</u>** means one drug increasing another's effect.",
             "C": "Chemical **<u>antagonism</u>** means binding the drug itself, as protamine binds heparin.",
-            "D": "Different receptors, **<u>opposite</u>** effects."
+            "D": "Beta-2-mediated airway smooth muscle relaxation opposes histamine-induced bronchoconstriction; alpha-mediated vasoconstriction is a distinct action."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4232,12 +4232,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Bmax falls",
-          "rationale": "An irreversible antagonist permanently takes receptors out of use, so the total number of available binding sites (Bmax) falls. A competitive antagonist changes apparent Kd but not Bmax.",
+          "rationale": "In a binding assay where an irreversible orthosteric antagonist makes receptor sites inaccessible to a tracer or agonist, measured Bmax decreases because fewer sites remain available for that ligand. Phenoxybenzamine produces such a decrease. Intrinsic Kd of unaffected receptors need not change. Permanent chemical inactivation is not necessarily physical destruction or removal of receptor proteins, and an allosteric functional antagonist may leave ligand binding intact. (PMIDs 6317400, 6330087.)",
           "choiceRationales": {
-            "A": "**<u>Bmax</u>** stays the same with competitive antagonists.",
-            "B": "Fewer usable receptors means a lower **<u>Bmax</u>**.",
-            "C": "Receptors are removed, not added.",
-            "D": "A lower Kd would mean **<u>higher affinity</u>**."
+            "A": "Bmax can remain unchanged if binding sites remain accessible, as in reversible competition; the intended irreversible site-inactivation model reduces available sites.",
+            "B": "Measured Bmax is lower when a fraction of ligand-binding sites is irreversibly made unavailable.",
+            "C": "The intended site-inactivation model reduces available binding capacity; it does not add sites.",
+            "D": "Intrinsic binding affinity at unaffected receptors need not change."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4320,10 +4320,10 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Tachyphylaxis",
-          "rationale": "Tachyphylaxis is acute tolerance. With indirect sympathomimetics like ephedrine, stored noradrenaline runs out with repeated dosing.",
+          "rationale": "Tachyphylaxis is a rapid reduction in response after repeated administration. Ephedrine has direct adrenergic effects and can release norepinephrine; reduced release from available stores may contribute, but experiments also support direct receptor mechanisms. It is not necessary for all norepinephrine stores to be exhausted. (Ephedrine sulfate prescribing information, sections 5.2 and 12.1; PMIDs 13881854, 16002460.)",
           "choiceRationales": {
-            "A": "**<u>Tolerance</u>** develops more slowly over days to weeks.",
-            "B": "**<u>Tachyphylaxis</u>** develops quickly.",
+            "A": "Tolerance includes reductions in response with repeated use; tachyphylaxis is specifically the rapid form.",
+            "B": "A rapid loss of pressor responsiveness after sequential doses is tachyphylaxis.",
             "C": "**<u>Hypersensitivity</u>** is an immune reaction.",
             "D": "**<u>Idiosyncrasy</u>** is an unusual, often genetic, response."
           },
@@ -4646,9 +4646,9 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Valsartan",
-          "rationale": "ARBs such as valsartan block AT1 receptors without raising bradykinin, so they do not cause the dry cough seen with ACE inhibitors.",
+          "rationale": "Valsartan antagonizes angiotensin II at AT1 receptors without inhibiting ACE-mediated bradykinin degradation. It is a reasonable alternative for ACE-inhibitor cough; cough is less frequent, not impossible. A comparative trial in people with prior ACE-inhibitor cough reported cough in 20% on valsartan, 19% on hydrochlorothiazide, and 69% on lisinopril. (Diovan prescribing information, Adverse Reactions, DailyMed setid cfdd7a0a-f8e2-4ecb-8169-bc9a8425c0a8.)",
           "choiceRationales": {
-            "A": "**<u>Valsartan</u>** replaces an ACE inhibitor that causes cough.",
+            "A": "An ARB is an appropriate alternative for hypertension when an ACE inhibitor produces cough; recurrence of cough is possible, although less frequent.",
             "B": "**<u>Levocetirizine</u>** is an antihistamine.",
             "C": "Aspirin does not treat **<u>hypertension</u>**.",
             "D": "Etoricoxib can raise **<u>blood pressure</u>**."
@@ -7461,11 +7461,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Sedation and dry mouth",
-          "rationale": "Older H1 blockers cross the blood–brain barrier and also block muscarinic, alpha and serotonin receptors.",
+          "rationale": "Sedation and antimuscarinic effects such as dry mouth are typical of many first-generation H1 antihistamines. Central H1 blockade contributes to sleepiness, while muscarinic blockade contributes to dry mouth and urinary retention. These effects are generally less prominent with second-generation agents, but off-target receptor affinities and sedation vary with the drug and dose. (PMIDs 17180728, 15627436, 22130869.)",
           "choiceRationales": {
             "A": "Both generations reduce sneezing in allergic **<u>rhinitis</u>**.",
             "B": "Both generations suppress the **<u>histamine</u>** wheal-and-flare response in the skin.",
-            "C": "First-generation agents enter the brain (sedation) and block **<u>muscarinic receptors</u>** (dry mouth, urinary retention).",
+            "C": "Central H1 blockade and antimuscarinic activity explain these typical effects; the difference is not absolute for every agent.",
             "D": "Both generations relieve histamine-driven itch, so this does not tell them apart."
           },
           "questionBankCategory": "GENERATED",
@@ -7517,12 +7517,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "They cross the blood-brain barrier",
-          "rationale": "First-generation agents such as diphenhydramine are lipid-soluble and not P-glycoprotein substrates, so they enter the brain. Second-generation drugs are less lipophilic and pumped out.",
+          "rationale": "Most first-generation H1 antihistamines enter the brain and occupy central H1 receptors, impairing alertness. Limited brain penetration accounts for the lower sedation of many second-generation agents. Drug-specific permeability and transporter-mediated efflux contribute; P-glycoprotein substrate status is not a reliable binary distinction between the two generations. (PMIDs 17180728, 12467881.)",
           "choiceRationales": {
-            "A": "**<u>They cross the blood-brain barrier</u>**: First-generation agents are lipid-soluble and enter the brain.",
+            "A": "Central H1-receptor occupancy after blood–brain barrier penetration explains the typical sedative effect.",
             "B": "**<u>They block H2 receptors</u>**: H2 blockade does not cause sedation.",
-            "C": "**<u>They are more potent at H1 receptors</u>**: Sedation reflects brain entry, not H1 potency.",
-            "D": "**<u>They are renally cleared</u>**: Renal clearance does not determine sedation."
+            "C": "Central exposure and receptor occupancy are important; peripheral H1 potency alone cannot predict sedation.",
+            "D": "Clearance may affect exposure, but does not explain the characteristic central effects of first-generation agents."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -7546,12 +7546,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Fexofenadine",
-          "rationale": "Fexofenadine is a P-glycoprotein substrate that hardly enters the brain, so it is the least sedating H1 blocker.",
+          "rationale": "Among the listed agents, fexofenadine is the least likely to cause sedation at usual therapeutic doses. It has very low central H1-receptor occupancy in PET studies and a lower likelihood of cognitive or psychomotor impairment than the listed first-generation agents. Individual adverse effects remain possible, and limited brain entry is not explained by P-glycoprotein alone. (PMIDs 12467881, 17180728, 12602446, 14696020, 22130869.)",
           "choiceRationales": {
-            "A": "**<u>Fexofenadine</u>** is essentially nonsedating.",
-            "B": "**<u>Chlorpheniramine</u>** is sedating.",
-            "C": "**<u>Diphenhydramine</u>** is strongly sedating.",
-            "D": "**<u>Promethazine</u>** is strongly sedating."
+            "A": "Very low central H1 occupancy makes drowsiness much less likely, not categorically impossible.",
+            "B": "Chlorpheniramine is a first-generation agent with demonstrated sedation in psychomotor testing.",
+            "C": "Diphenhydramine can cause clinically meaningful psychomotor impairment.",
+            "D": "Promethazine is a sedating first-generation antihistamine."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

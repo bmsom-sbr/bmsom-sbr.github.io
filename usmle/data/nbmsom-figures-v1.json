@@ -9795,6 +9795,196 @@
         "sourceForm": "20",
         "sourceItem": "NBME-20-P197"
       }
+    ],
+    "NBME-22-P014": [
+      {
+        "src": "/usmle/figures/nbmsom/f22-p014-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 14,
+        "sourceForm": "22",
+        "sourceItem": "NBME-22-P014"
+      }
+    ],
+    "NBME-22-P016": [
+      {
+        "src": "/usmle/figures/nbmsom/f22-p016-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 16,
+        "sourceForm": "22",
+        "sourceItem": "NBME-22-P016"
+      }
+    ],
+    "NBME-22-P006": [
+      {
+        "src": "/usmle/figures/nbmsom/f22-p006-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 6,
+        "sourceForm": "22",
+        "sourceItem": "NBME-22-P006"
+      }
+    ],
+    "NBME-22-P013": [
+      {
+        "src": "/usmle/figures/nbmsom/f22-p013-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 13,
+        "sourceForm": "22",
+        "sourceItem": "NBME-22-P013"
+      }
+    ],
+    "NBME-22-P038": [
+      {
+        "src": "/usmle/figures/nbmsom/f22-p038-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 38,
+        "sourceForm": "22",
+        "sourceItem": "NBME-22-P038"
+      }
+    ],
+    "NBME-22-P058": [
+      {
+        "src": "/usmle/figures/nbmsom/f22-p058-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 58,
+        "sourceForm": "22",
+        "sourceItem": "NBME-22-P058"
+      }
+    ],
+    "NBME-22-P065": [
+      {
+        "src": "/usmle/figures/nbmsom/f22-p065-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 65,
+        "sourceForm": "22",
+        "sourceItem": "NBME-22-P065"
+      }
+    ],
+    "NBME-22-P076": [
+      {
+        "src": "/usmle/figures/nbmsom/f22-p076-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 76,
+        "sourceForm": "22",
+        "sourceItem": "NBME-22-P076"
+      }
+    ],
+    "NBME-22-P077": [
+      {
+        "src": "/usmle/figures/nbmsom/f22-p077-1.jpg",
+        "phase": "question",
+        "caption": "Laboratory findings",
+        "page": 77,
+        "sourceForm": "22",
+        "sourceItem": "NBME-22-P077"
+      }
+    ],
+    "NBME-22-P078": [
+      {
+        "src": "/usmle/figures/nbmsom/f22-p078-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 78,
+        "sourceForm": "22",
+        "sourceItem": "NBME-22-P078"
+      }
+    ],
+    "NBME-22-P080": [
+      {
+        "src": "/usmle/figures/nbmsom/f22-p080-1.jpg",
+        "phase": "question",
+        "caption": "Study results",
+        "page": 80,
+        "sourceForm": "22",
+        "sourceItem": "NBME-22-P080"
+      }
+    ],
+    "NBME-22-P081": [
+      {
+        "src": "/usmle/figures/nbmsom/f22-p081-1.jpg",
+        "phase": "question",
+        "caption": "Arterial blood gas values",
+        "page": 81,
+        "sourceForm": "22",
+        "sourceItem": "NBME-22-P081"
+      }
+    ],
+    "NBME-22-P086": [
+      {
+        "src": "/usmle/figures/nbmsom/f22-p086-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 86,
+        "sourceForm": "22",
+        "sourceItem": "NBME-22-P086"
+      }
+    ],
+    "NBME-22-P094": [
+      {
+        "src": "/usmle/figures/nbmsom/f22-p094-1.jpg",
+        "phase": "question",
+        "caption": "Study results",
+        "page": 94,
+        "sourceForm": "22",
+        "sourceItem": "NBME-22-P094"
+      }
+    ],
+    "NBME-22-P157": [
+      {
+        "src": "/usmle/figures/nbmsom/f22-p157-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 157,
+        "sourceForm": "22",
+        "sourceItem": "NBME-22-P157"
+      }
+    ],
+    "NBME-22-P159": [
+      {
+        "src": "/usmle/figures/nbmsom/f22-p159-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 159,
+        "sourceForm": "22",
+        "sourceItem": "NBME-22-P159"
+      }
+    ],
+    "NBME-22-P064": [
+      {
+        "src": "/usmle/figures/nbmsom/f22-p064-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 64,
+        "sourceForm": "22",
+        "sourceItem": "NBME-22-P064"
+      }
+    ],
+    "NBME-22-P103": [
+      {
+        "src": "/usmle/figures/nbmsom/f22-p103-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 103,
+        "sourceForm": "22",
+        "sourceItem": "NBME-22-P103"
+      }
+    ],
+    "NBME-22-P121": [
+      {
+        "src": "/usmle/figures/nbmsom/f22-p121-1.jpg",
+        "phase": "question",
+        "caption": "Answer-choice table",
+        "page": 121,
+        "sourceForm": "22",
+        "sourceItem": "NBME-22-P121"
+      }
     ]
   },
   "displayCorrections": {
@@ -10506,6 +10696,161 @@
         "C": "Liver — testosterone metabolism",
         "D": "Pituitary gland — prolactin secretion",
         "E": "Testicle — estradiol production"
+      },
+      "replaceChoices": true
+    },
+    "NBME-22-P014": {
+      "stem": "A study is conducted to assess the extent of cardiac valvular abnormalities in patients receiving ergot dopamine agonists. Group X consists of 40 patients who have been treated with an ergot dopamine agonist for at least 1 year. Group Y consists of 54 age- and gender-matched controls. It is found that patients in Group X have significantly greater composite regurgitation scores (5 ± 2.1 [mean ± SD]) than Group Y (3.3 ± 2 [mean ± SD]), p < 0.05. The investigators decide to double the number of patients in each group and keep the same criterion (p < 0.05) for statistical significance. This change will most likely have which of the following effects on the probabilities of type I and type II errors?",
+      "choices": {
+        "A": "Type I: Increased; Type II: increased",
+        "B": "Type I: Increased; Type II: no change",
+        "C": "Type I: Increased; Type II: decreased",
+        "D": "Type I: No change; Type II: increased",
+        "E": "Type I: No change; Type II: no change",
+        "F": "Type I: No change; Type II: decreased",
+        "G": "Type I: Decreased; Type II: increased",
+        "H": "Type I: Decreased; Type II: no change",
+        "I": "Type I: Decreased; Type II: decreased"
+      },
+      "replaceChoices": true
+    },
+    "NBME-22-P016": {
+      "stem": "A 50-year-old man is admitted to the hospital because of severe chest pain for 30 minutes. An ECG shows ST-segment elevation in the anterior chest leads. Serum studies show increased creatine kinase activity and troponin I concentration. Compared with the electrolyte content of normal myocardiocytes found in a healthy, asymptomatic 50-year-old man, which of the following best reflects the electrolyte content of the myocardiocytes that produced the increased enzymes in this patient?",
+      "choices": {
+        "A": "Intracellular Na⁺: Decreased; Intracellular K⁺: decreased; Intracellular Ca²⁺: decreased",
+        "B": "Intracellular Na⁺: Decreased; Intracellular K⁺: decreased; Intracellular Ca²⁺: increased",
+        "C": "Intracellular Na⁺: Decreased; Intracellular K⁺: increased; Intracellular Ca²⁺: increased",
+        "D": "Intracellular Na⁺: Increased; Intracellular K⁺: decreased; Intracellular Ca²⁺: decreased",
+        "E": "Intracellular Na⁺: Increased; Intracellular K⁺: decreased; Intracellular Ca²⁺: increased",
+        "F": "Intracellular Na⁺: Increased; Intracellular K⁺: increased; Intracellular Ca²⁺: increased"
+      },
+      "replaceChoices": true
+    },
+    "NBME-22-P006": {
+      "stem": "A 16-year-old girl is brought to the physician because of excessive dieting, constant studying, and social withdrawal during the past 3 weeks. She is 168 cm (5 ft 6 in) tall and weighs 48 kg (106 lb); BMI is 17 kg/m². Her blood pressure is 95/66 mm Hg. Physical examination shows dry skin and fine hair growth. Laboratory study results are shown. This patient has most likely been abusing which of the following substances?"
+    },
+    "NBME-22-P013": {
+      "stem": "A 49-year-old man has had the gradual onset of numbness and pain of the left index finger over the past 3 weeks. Pulses are full and equal bilaterally. The left index finger is mottled blue and pale. Laboratory study results are shown. Examination of bone marrow shows normal cellularity, normal iron stores, and megakaryocytic hyperplasia. Which of the following is the most likely diagnosis?"
+    },
+    "NBME-22-P038": {
+      "stem": "A 45-year-old man who is HIV positive comes to the physician because of a 1-week history of headaches and blurred vision. A lumbar puncture is done. Laboratory study results are shown. The most appropriate treatment for this patient is a drug with which of the following mechanisms of action?"
+    },
+    "NBME-22-P058": {
+      "stem": "A 42-year-old man comes to the physician because of a 1-month history of fatigue, excessive thirst, and frequent urination with large volume. He is 178 cm (5 ft 10 in) tall and weighs 61 kg (135 lb); BMI is 19 kg/m². His pulse is 96/min, and blood pressure is 104/60 mm Hg. Physical examination shows dehydration. Fasting laboratory study results are shown. In addition to a low-sodium diet, which of the following drugs is the most appropriate treatment for this patient?"
+    },
+    "NBME-22-P065": {
+      "stem": "A 25-year-old woman comes to the physician because of easy bruising and bleeding from her gums over the past 2 days. She has been otherwise healthy and has never had abnormal bleeding. Laboratory study results are shown. Which of the following is the most likely cause of these findings?"
+    },
+    "NBME-22-P076": {
+      "stem": "A 25-year-old woman comes to the physician because of a 6-month history of irregular menstrual periods and progressive acne. Menses have occurred at irregular 25- to 42-day intervals. She is 170 cm (5 ft 7 in) tall and weighs 100 kg (220 lb); BMI is 35 kg/m². Her voice is deep. Physical examination shows dark hair over the upper lip and chin, and open and closed comedones over the face, chest, and back. Serum studies are most likely to show which of the following in this patient?",
+      "choices": {
+        "A": "Fasting insulin: Increased; Testosterone: increased; Luteinizing hormone: increased",
+        "B": "Fasting insulin: Increased; Testosterone: increased; Luteinizing hormone: decreased",
+        "C": "Fasting insulin: Increased; Testosterone: decreased; Luteinizing hormone: increased",
+        "D": "Fasting insulin: Decreased; Testosterone: increased; Luteinizing hormone: increased",
+        "E": "Fasting insulin: Decreased; Testosterone: increased; Luteinizing hormone: decreased",
+        "F": "Fasting insulin: Decreased; Testosterone: decreased; Luteinizing hormone: decreased"
+      },
+      "replaceChoices": true
+    },
+    "NBME-22-P077": {
+      "stem": "A 56-year-old woman is brought to the emergency department by her husband because she has had headache, confusion, and difficulty speaking and walking for the past 2 days. Mental status shows confusion and memory loss. Her temperature is 38.9°C (102°F). Brudzinski and Kernig signs are absent. Results of cerebrospinal fluid analysis are shown. An EEG shows abnormalities in the right temporal lobe and periodic lateralized epileptiform discharges. Which of the following is the most likely diagnosis?"
+    },
+    "NBME-22-P078": {
+      "stem": "A 66-year-old man comes to the physician because of a 2-month history of the inability to maintain an erection. He also has had fatigue and difficulty sleeping and concentrating during this period. Three months ago, he had a cerebral infarction with right hemiparesis that has gradually resolved. Physical examination shows no abnormalities. Which of the following additional pairs of findings in this patient is most likely on history taking?",
+      "choices": {
+        "A": "Libido: Normal; Nocturnal erections: normal",
+        "B": "Libido: Normal; Nocturnal erections: decreased",
+        "C": "Libido: Decreased; Nocturnal erections: normal",
+        "D": "Libido: Decreased; Nocturnal erections: decreased"
+      },
+      "replaceChoices": true
+    },
+    "NBME-22-P080": {
+      "stem": "A randomized controlled trial is conducted to assess the effect of diuretic therapy on the risk for cerebral infarction in patients with systolic hypertension. A total of 4736 patients with systolic blood pressure measurements greater than 140 mm Hg and diastolic blood pressure measurements ranging from 50 mm Hg to 85 mm Hg are randomly assigned to receive diuretic therapy or placebo. Results after 5 years are shown. Which of the following best represents the absolute risk reduction for cerebral infarction in patients receiving diuretic therapy?"
+    },
+    "NBME-22-P081": {
+      "stem": "A newborn has cyanosis, tachypnea, and retractions of the muscles of the chest wall during inspiration. She weighs 2500 g (5 lb 8 oz). Arterial blood gas values while she breathes room air are shown. Which of the following best describes her acid-base balance?"
+    },
+    "NBME-22-P086": {
+      "stem": "A 29-year-old woman comes to the physician because of a 5-week history of fatigue and a 4-day history of heart palpitations and anxiety. She has primary hypothyroidism treated with triiodothyronine. She says that she has doubled the dose of the medication over the past week because of fatigue. Her pulse is 112/min, and blood pressure is 126/70 mm Hg. Physical examination shows a fine motor tremor of the hands. Deep tendon reflexes are brisk. Thyroid function testing is most likely to show which of the following sets of serum concentrations?",
+      "choices": {
+        "A": "Thyroid-stimulating hormone: Increased; Free thyroxine: increased; Free triiodothyronine: increased",
+        "B": "Thyroid-stimulating hormone: Increased; Free thyroxine: increased; Free triiodothyronine: decreased",
+        "C": "Thyroid-stimulating hormone: Increased; Free thyroxine: decreased; Free triiodothyronine: increased",
+        "D": "Thyroid-stimulating hormone: Decreased; Free thyroxine: increased; Free triiodothyronine: increased",
+        "E": "Thyroid-stimulating hormone: Decreased; Free thyroxine: increased; Free triiodothyronine: decreased",
+        "F": "Thyroid-stimulating hormone: Decreased; Free thyroxine: decreased; Free triiodothyronine: increased"
+      },
+      "replaceChoices": true
+    },
+    "NBME-22-P094": {
+      "stem": "A population of vegetarians is surveyed to investigate the association between garlic/onion consumption and serum cholesterol concentration. The results are shown. Which of the following tests should be used to determine whether the means are statistically different?"
+    },
+    "NBME-22-P157": {
+      "stem": "A 62-year-old man comes to the physician for a follow-up examination. He has hypertensive nephropathy and chronic renal insufficiency. Current medications include clonidine and calcium acetate. His blood pressure is 145/92 mm Hg. Laboratory studies show a serum creatinine concentration of 3.5 mg/dL and serum calcium concentration of 7.8 mg/dL. Which of the following additional sets of serum concentrations is most likely in this patient?",
+      "choices": {
+        "A": "Inorganic phosphorus: Increased; Parathyroid hormone: increased; Calcitriol: decreased",
+        "B": "Inorganic phosphorus: Increased; Parathyroid hormone: decreased; Calcitriol: increased",
+        "C": "Inorganic phosphorus: Increased; Parathyroid hormone: decreased; Calcitriol: decreased",
+        "D": "Inorganic phosphorus: Decreased; Parathyroid hormone: increased; Calcitriol: increased",
+        "E": "Inorganic phosphorus: Decreased; Parathyroid hormone: increased; Calcitriol: decreased"
+      },
+      "replaceChoices": true
+    },
+    "NBME-22-P159": {
+      "stem": "A 3-month-old girl is brought to the physician by her mother for a well-child examination. Her mother says that the infant can lift her head when lying prone. The patient is eating well and recently started sleeping about 6 uninterrupted hours through the night. The mother adds that the baby does not yet smile in response to human faces and has not started to coo or gurgle with attention. The patient is at the 25th percentile for length and weight and 10th percentile for head circumference. Physical examination shows no other abnormalities. Which of the following best describes this infant's development?",
+      "choices": {
+        "A": "Motor: Normal; Social: normal; Verbal and cognitive: normal",
+        "B": "Motor: Normal; Social: normal; Verbal and cognitive: delayed",
+        "C": "Motor: Normal; Social: delayed; Verbal and cognitive: normal",
+        "D": "Motor: Normal; Social: delayed; Verbal and cognitive: delayed",
+        "E": "Motor: Delayed; Social: normal; Verbal and cognitive: normal",
+        "F": "Motor: Delayed; Social: normal; Verbal and cognitive: delayed",
+        "G": "Motor: Delayed; Social: delayed; Verbal and cognitive: normal",
+        "H": "Motor: Delayed; Social: delayed; Verbal and cognitive: delayed"
+      },
+      "replaceChoices": true
+    },
+    "NBME-22-P064": {
+      "stem": "During an experiment, a 22-year-old man receives an infusion of histamine in his left brachial artery. Which of the following sets of microcirculatory changes will most likely occur in his left arm?",
+      "choices": {
+        "A": "↑ · ↑ · ↑",
+        "B": "↑ · ↑ · ↓",
+        "C": "↑ · ↓ · ↓",
+        "D": "↑ · ↓ · ↑",
+        "E": "↓ · ↑ · ↓",
+        "F": "↓ · ↑ · ↑",
+        "G": "↓ · ↓ · ↓",
+        "H": "↓ · ↓ · ↑"
+      },
+      "replaceChoices": true
+    },
+    "NBME-22-P103": {
+      "stem": "A 38-year-old man who lives at sea level flies to a mountain resort in Colorado for a skiing vacation. He takes a carbonic anhydrase inhibitor tablet after arriving at the resort to help adjust to the altitude. Two hours after drug ingestion, which of the following changes in urinary pH, bicarbonate, and volume are most likely in this patient?",
+      "choices": {
+        "A": "↑ · ↑ · ↑",
+        "B": "↑ · ↑ · ↓",
+        "C": "↑ · ↓ · ↑",
+        "D": "↑ · ↓ · ↓",
+        "E": "↓ · ↑ · ↑",
+        "F": "↓ · ↑ · ↓",
+        "G": "↓ · ↓ · ↑",
+        "H": "↓ · ↓ · ↓"
+      },
+      "replaceChoices": true
+    },
+    "NBME-22-P121": {
+      "stem": "A 12-year-old boy is swimming in a mountain stream. He is immersed up to his neck in 60°F water for 20 minutes. Which of the following sets of physiologic changes is most likely to occur in this boy?",
+      "choices": {
+        "A": "↑ · ↑ · ↑",
+        "B": "↑ · ↑ · ↓",
+        "C": "↑ · ↓ · ↑",
+        "D": "↑ · ↓ · ↓",
+        "E": "↓ · ↑ · ↑",
+        "F": "↓ · ↑ · ↓",
+        "G": "↓ · ↓ · ↑",
+        "H": "↓ · ↓ · ↓"
       },
       "replaceChoices": true
     }

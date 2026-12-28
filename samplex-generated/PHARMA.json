@@ -946,12 +946,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Lower warfarin levels and a lower INR",
-          "rationale": "Rifampin is a strong inducer of CYP enzymes, including CYP2C9 and CYP3A4. Warfarin is metabolized faster, so its effect drops and the INR falls.",
+          "rationale": "Rifampin induces drug-metabolizing enzymes, including CYP2C9 and CYP3A4, increasing warfarin clearance and generally lowering INR at a fixed dose. S-warfarin is especially dependent on CYP2C9. Induction develops and reverses over days to weeks, and dose needs vary substantially; close clinician-directed INR monitoring is important both during rifampin therapy and after it is stopped. (PMID33409685; DailyMed warfarin and rifampin labels.)",
           "choiceRationales": {
-            "A": "**<u>Rifampin</u>** is a potent hepatic enzyme inducer.",
-            "B": "Rising levels follow enzyme inhibition, such as with **<u>fluconazole</u>**.",
-            "C": "**<u>Induction</u>** speeds warfarin metabolism.",
-            "D": "Rifampin's main interaction is **<u>induction</u>**, not displacement."
+            "A": "Rifampin induces enzymes irrespective of its own elimination route.",
+            "B": "With an unchanged warfarin dose, induction tends to lower rather than raise exposure during rifampin therapy.",
+            "C": "Increased warfarin metabolism generally lowers systemic exposure and anticoagulant response at a fixed dose.",
+            "D": "The principal interaction is enzyme induction, not protein-binding displacement."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1761,12 +1761,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Its long half-life delays steady state",
-          "rationale": "Amiodarone's half-life is weeks long, so maintenance dosing alone would take months to reach a therapeutic level. A loading dose fills its very large Vd quickly.",
+          "rationale": "Amiodarone has multicompartmental kinetics, extensive tissue distribution, an active metabolite, and a very long terminal half-life averaging roughly 53 days after chronic oral therapy in labeling. Loading can establish antiarrhythmic effects sooner than maintenance dosing alone, but it does not instantaneously equilibrate every tissue or guarantee a rapid response. Regimens and monitoring depend on formulation, indication, and clinical setting. (DailyMed amiodarone hydrochloride tablets, Clinical Pharmacology.)",
           "choiceRationales": {
-            "A": "A short half-life reaches steady state quickly on its own, so no **<u>loading dose</u>** would be needed.",
-            "B": "**<u>Amiodarone</u>** has a very large Vd, which is exactly why so much drug is needed to load.",
-            "C": "With a half-life of weeks, reaching steady state would take months, so a **<u>loading dose</u>** fills the large Vd sooner.",
-            "D": "Amiodarone is not dialyzable; it is **<u>highly lipophilic</u>** and tissue bound."
+            "A": "Amiodarone has prolonged, not rapid, terminal elimination; a short half-life alone would not rule out loading in urgent settings.",
+            "B": "Its extensive tissue distribution contributes to a large apparent Vd, not a small one.",
+            "C": "A long elimination half-life makes accumulation slow; supervised loading can accelerate achievement of therapeutic effects.",
+            "D": "Amiodarone is primarily cleared by hepatic metabolism and biliary excretion, not hemodialysis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2674,12 +2674,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Prolong its duration of action",
-          "rationale": "A drug excreted in bile, deconjugated by gut bacteria and reabsorbed keeps returning to the circulation, so it lasts longer.",
+          "rationale": "Enterohepatic recycling returns drug or an active moiety from bile to the gut and then the circulation. Conjugated metabolites may be hydrolyzed in the intestine, although deconjugation is not required for every drug. The process can sustain exposure, prolong effect, or produce secondary concentration peaks; magnitude is drug-specific. Mycophenolic acid is a clinically relevant example. (DailyMed CellCept, Clinical Pharmacology; PMID862312.)",
           "choiceRationales": {
-            "A": "Recycling happens after absorption, not as extra **<u>first-pass</u>** loss.",
-            "B": "Reabsorbed drug is not **<u>excreted</u>** faster in urine.",
-            "C": "Recycling keeps the drug in the body longer.",
-            "D": "Recycling lengthens, not shortens, the **<u>half-life</u>**."
+            "A": "This is return of previously absorbed drug or metabolite into the circulation, not simply initial presystemic loss.",
+            "B": "Recycling does not inherently increase renal clearance.",
+            "C": "Reabsorption can maintain systemic exposure and extend drug action.",
+            "D": "Recycling can prolong apparent elimination rather than inherently shortening it."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

@@ -1072,12 +1072,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Selectins",
-          "rationale": "Selectins bind sialyl-Lewis X loosely; integrins then cause firm adhesion.",
+          "rationale": "Endothelial P- and E-selectin bind appropriately glycosylated leukocyte ligands, including sialyl-Lewis X-bearing proteins, permitting transient capture and rolling under shear. L-selectin participates in selected settings. Integrins can contribute to slower rolling and then firm arrest, but selectins are the best answer for initial rolling. (PMIDs 1710173, 7504018, 17543554.)",
           "choiceRationales": {
-            "A": "PECAM-1 helps transmigration.",
-            "B": "Chemokines activate integrins.",
-            "C": "Integrins cause firm adhesion.",
-            "D": ""
+            "A": "PECAM-1 is associated mainly with transendothelial migration rather than initial capture and rolling.",
+            "B": "Chemokine receptor signaling activates adhesion mechanisms but is not the principal physical rolling interaction.",
+            "C": "Integrins contribute especially to slow rolling and firm adhesion after selectin-mediated capture.",
+            "D": "Selectin-mediated transient ligand binding is the characteristic initial rolling mechanism."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1101,12 +1101,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Integrins binding ICAM-1",
-          "rationale": "Chemokines switch integrins to a high-affinity state.",
+          "rationale": "Activated neutrophil β2 integrins, particularly LFA-1 and Mac-1, bind endothelial ICAM family ligands such as ICAM-1 and support arrest and firm adherence. Chemokines and selectin-triggered signaling regulate integrin activation; selectins also mediate earlier rolling. (PMIDs 1710173, 10754335, 17543554.)",
           "choiceRationales": {
-            "A": "",
-            "B": "An opsonin.",
-            "C": "That is rolling.",
-            "D": "Not adhesion."
+            "A": "Activated β2 integrins on neutrophils bind ICAM-1 on the endothelium and stabilize adhesion.",
+            "B": "C3b is a complement-derived opsonin, not the principal firm adhesion receptor-ligand pair asked for.",
+            "C": "Selectin recognition of glycosylated ligands characterizes cell capture and rolling and can promote later integrin activation.",
+            "D": "Fc receptors bind antibody Fc regions and participate in immune effector functions, not the classic neutrophil-endothelial firm adhesion pair."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1310,12 +1310,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Bronchospasm and leaky vessels",
-          "rationale": "LTB4 is the chemotactic leukotriene.",
+          "rationale": "LTC4, LTD4 and LTE4 are cysteinyl leukotrienes derived from the 5-lipoxygenase pathway. As a class they promote airway smooth-muscle contraction and microvascular leakage; experimental potency and effects differ among the molecules and tissues. LTB4 is more strongly associated with neutrophil chemotaxis and adhesion. (PMIDs 6463929, 6302738, 6303078.)",
           "choiceRationales": {
-            "A": "**<u>Neutrophil chemotaxis and adhesion</u>**: LTB4 is the chemotactic leukotriene.",
-            "B": "**<u>Vasodilation and fever</u>**: Vasodilation and fever are mainly prostaglandin effects.",
-            "C": "**<u>Bronchospasm and leaky vessels</u>**: Leukotrienes C4, D4 and E4 cause bronchospasm and increased permeability.",
-            "D": "**<u>Platelet aggregation</u>**: Platelet aggregation is due to thromboxane A2."
+            "A": "Neutrophil recruitment and adhesion are characteristic effects of LTB4, rather than the primary distinction of the listed cysteinyl leukotrienes.",
+            "B": "Prostaglandins such as PGE2 are more classically associated with fever and vasodilation.",
+            "C": "Cysteinyl leukotrienes promote bronchoconstriction and increased vascular permeability.",
+            "D": "Thromboxane A2 is the classic eicosanoid promoting platelet aggregation."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2982,12 +2982,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Recruited eosinophils and leukocytes",
-          "rationale": "It appears 2 to 8 hours later and lasts for days.",
+          "rationale": "Immediate type I hypersensitivity follows allergen-induced IgE receptor cross-linking and release of mast-cell mediators. The late phase develops hours later through cytokine and chemokine signaling, continued mediator production, and recruitment of eosinophils, T cells and other leukocytes. Timing and cellular composition vary by tissue and individual. (PMIDs 2974055, 3281998.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Type II.",
-            "C": "Not the main driver.",
-            "D": "The immediate phase."
+            "A": "Infiltrating leukocytes, including eosinophils and T cells, contribute to sustained late-phase inflammation.",
+            "B": "Antibody recognition of fixed cellular or tissue antigens is characteristic of type II hypersensitivity.",
+            "C": "Complement can participate in inflammation but is not the principal mechanism distinguishing the late phase of an IgE-mediated reaction.",
+            "D": "Rapid release of preformed mast-cell histamine is most closely associated with the immediate phase; other mast-cell mediators can contribute later."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

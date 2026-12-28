@@ -21218,12 +21218,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "25 mg",
-          "rationale": "Hydrocortisone 20 mg ≈ prednisone 5 mg (prednisone is 4 times as potent), so 100 mg ≈ 25 mg.",
+          "rationale": "Approximate systemic glucocorticoid equivalence is hydrocortisone 20 mg to prednisone 5 mg. Therefore 100 mg hydrocortisone corresponds to 25 mg prednisone. These are anti-inflammatory potency equivalents, not exact biologic substitutions: mineralocorticoid effects and duration differ, and actual switching or tapering depends on the indication. (DailyMed prednisone label, set ID 463c7cd2-c973-5c6c-e063-6394a90a09a0.)",
           "choiceRationales": {
-            "A": "This ignores the potency difference.",
-            "B": "\\(100 \\div 4 = 25 \\ \\text{mg}\\).",
-            "C": "This is too low.",
-            "D": "This would be about the **<u>dexamethasone</u>** equivalent."
+            "A": "An equal mass of prednisone would deliver approximately four times the glucocorticoid potency of hydrocortisone.",
+            "B": "100 mg × (5 mg prednisone ÷ 20 mg hydrocortisone) = 25 mg prednisone.",
+            "C": "10 mg prednisone corresponds approximately to 40 mg hydrocortisone.",
+            "D": "4 mg prednisone corresponds approximately to 16 mg hydrocortisone; 100 mg hydrocortisone is closer to 3.75 mg dexamethasone, not prednisone."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -21578,12 +21578,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "They bind CBG weakly",
-          "rationale": "Cortisol is mostly bound to CBG. Dexamethasone binds mainly albumin, loosely, so more is free.",
+          "rationale": "Corticosteroid-binding globulin (CBG, transcortin) binds cortisol avidly. Dexamethasone binds serum albumin predominantly, with little CBG binding, leaving a greater unbound fraction under usual conditions. This does not mean all synthetic steroids have identical protein binding or that the absolute free concentration is necessarily greater: the dose, albumin, CBG and clearance also matter. (Equilibrium dialysis study, PMID 2316228; human cortisol transport, PMID 7883829.)",
           "choiceRationales": {
-            "A": "They are **<u>metabolized</u>** by the liver.",
-            "B": "They bind CBG less.",
-            "C": "Weak CBG **<u>binding</u>** leaves more free drug.",
-            "D": "They are well absorbed."
+            "A": "Metabolism and excretion affect systemic exposure but do not explain the lower affinity for the plasma binding protein.",
+            "B": "Stronger binding to CBG would reduce rather than increase the unbound fraction.",
+            "C": "Low or negligible CBG affinity leaves dexamethasone predominantly albumin-bound and comparatively more unbound than cortisol at usual concentrations.",
+            "D": "Dexamethasone is orally absorbed; failure of absorption would reduce systemic exposure."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -24381,12 +24381,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Falling urate levels can trigger flares",
-          "rationale": "Rapid urate shifts mobilize crystals, so prophylaxis is given while starting urate-lowering therapy.",
+          "rationale": "Initiating urate-lowering therapy changes the urate balance around pre-existing monosodium urate crystal deposits, which can provoke inflammatory flares before the deposits gradually resolve. Low-dose colchicine inhibits microtubule-dependent inflammatory responses and reduces flares while allopurinol lowers serum urate. Controlled trials support prophylaxis over the first several months; its duration and choice depend on ongoing flares, renal function and interactions. (PMIDs 15570646 and 37652661.)",
           "choiceRationales": {
-            "A": "It does not lower **<u>urate</u>**.",
-            "B": "That is not its purpose.",
-            "C": "It does not **<u>change</u>** absorption.",
-            "D": "It prevents mobilization flares."
+            "A": "Colchicine is anti-inflammatory; allopurinol inhibits xanthine oxidase to lower urate.",
+            "B": "Preventing uric acid stones depends on urinary uric acid and urine pH, not colchicine prophylaxis.",
+            "C": "Colchicine is used for its anti-inflammatory effect, not to increase allopurinol exposure.",
+            "D": "Changes in urate levels during therapy may trigger flares; colchicine blunts that inflammatory response."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -49262,11 +49262,11 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "1 > 2",
-          "rationale": "NPH peaks at 4–10 hours, which can fall during the night.",
+          "rationale": "NPH is a protamine-containing intermediate-acting insulin with a pronounced and variable peak that can occur overnight after an evening dose. Glargine provides a comparatively flatter basal profile. In a randomized type 2 diabetes treat-to-target trial, glargine achieved similar glycemic control with less nocturnal hypoglycemia. The difference is a population tendency, not a guarantee; both insulins can cause hypoglycemia. (PMID 14578243.)",
           "choiceRationales": {
-            "A": "NPH carries more risk.",
-            "B": "**<u>Glargine</u>** is peakless.",
-            "C": "They **<u>differ</u>**."
+            "A": "The variable NPH peak raises nocturnal hypoglycemia risk relative to a flatter basal analog.",
+            "B": "Glargine has no pronounced peak, but it still has a real risk of hypoglycemia.",
+            "C": "Similar overall glycemic efficacy does not imply identical nocturnal hypoglycemia risk."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -55381,12 +55381,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Hemodialysis",
-          "rationale": "Dialysis removes salicylate and corrects acidosis.",
+          "rationale": "Altered mental status and worsening toxicity despite standard treatment are indications for urgent extracorporeal salicylate removal, even without a specified serum concentration. Intermittent hemodialysis removes salicylate and corrects acid-base disturbances. Urinary alkalinization, when feasible, is an adjunct while urgent toxicology and dialysis care is arranged. Lower pH increases salicylate entry into tissues. (EXTRIP consensus recommendations, PMID 25986310.)",
           "choiceRationales": {
-            "A": "**<u>Hemodialysis</u>**.",
-            "B": "Would slow excretion.",
-            "C": "Not relevant.",
-            "D": "Not relevant."
+            "A": "Hemodialysis is the preferred extracorporeal treatment for severe salicylate poisoning with neurologic toxicity or failure of standard therapy.",
+            "B": "Urinary acidification would favor reabsorption of weakly acidic salicylate, whereas alkalinization enhances its urinary elimination.",
+            "C": "Flumazenil acts at the benzodiazepine receptor site; it does not remove salicylate.",
+            "D": "Naloxone antagonizes opioid receptors and is not a salicylate antidote."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

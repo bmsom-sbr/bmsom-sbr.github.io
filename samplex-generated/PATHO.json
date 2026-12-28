@@ -7817,12 +7817,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Abdominal aorta below the renal arteries",
-          "rationale": "Syphilis and Marfan affect the ascending aorta.",
+          "rationale": "Degenerative abdominal aortic aneurysms classically occur below the renal arteries and frequently coexist with atherosclerosis. Their pathogenesis also involves extracellular matrix breakdown, inflammation and weakening of the vessel wall; plaque disease is not necessarily the sole cause. Aortic-root aneurysmal disease may occur in Marfan syndrome and ascending thoracic aneurysm may occur in syphilitic aortitis. (Autopsy survey PMID 1627328; Tromsø population study PMID 20360536.)",
           "choiceRationales": {
-            "A": "Not the usual site.",
-            "B": "Berry aneurysms.",
-            "C": "Other causes.",
-            "D": ""
+            "A": "Coronary aneurysms can occur but are not the classic predominant location of degenerative aortic aneurysms.",
+            "B": "Intracranial saccular aneurysms usually involve arterial branch points rather than the characteristic infrarenal aortic site.",
+            "C": "Ascending and root aneurysms may reflect medial degeneration or inflammatory aortitis; this is not the usual location in the classic atherosclerosis-associated pattern.",
+            "D": "The infrarenal abdominal aorta is the classic location of the common degenerative aortic aneurysm."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -8906,12 +8906,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Recurrent small emboli",
-          "rationale": "Chronic hypoxia and left heart disease are other causes.",
+          "rationale": "Pulmonary emboli that fail to resolve can organize into fibrotic obstructions, reducing the pulmonary vascular cross-sectional area and increasing resistance; secondary small-vessel remodeling also contributes. This produces chronic thromboembolic pulmonary hypertension, which can occur after one or repeated embolic events. Thyroid dysfunction and iron deficiency can coexist with other pulmonary hypertension phenotypes, so neither should be dismissed as irrelevant, but B is the direct classic thromboembolic mechanism. (PMIDs 15163775, 19386333 and 21297151.)",
           "choiceRationales": {
-            "A": "Not a direct cause.",
-            "B": "",
-            "C": "Not a cause.",
-            "D": "Not a cause."
+            "A": "Systemic hypertension can indirectly cause pulmonary hypertension through left ventricular disease and elevated left atrial pressure, not simply by pressure transmission from systemic arteries.",
+            "B": "Unresolved pulmonary emboli may organize and obstruct pulmonary arteries, with vascular remodeling raising pulmonary vascular resistance.",
+            "C": "Thyroid dysfunction has an association with pulmonary hypertension, but recurrent thromboemboli provide the direct vascular mechanism described by the intended answer.",
+            "D": "Iron deficiency is frequent in pulmonary arterial hypertension and may influence severity; it is not the characteristic obstructive mechanism of thromboembolic pulmonary hypertension."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9597,12 +9597,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Arises centrally and can cavitate",
-          "rationale": "It can cause hypercalcemia via PTHrP.",
+          "rationale": "Squamous cell carcinoma classically arises near major bronchi and may cavitate from necrosis. It may be associated with PTH-related peptide-mediated hypercalcemia. Peripheral squamous carcinomas are also well documented, so site or cavitation alone cannot establish histology. Activating EGFR mutations are more typical of adenocarcinoma, although reported prevalence in squamous tumors varies by cohort and classification. (PMIDs 27987285, 27394062 and 31695493.)",
           "choiceRationales": {
-            "A": "Small cell.",
-            "B": "Adenocarcinoma.",
-            "C": "",
-            "D": "Adenocarcinoma."
+            "A": "Dense-core neurosecretory granules are characteristic of neuroendocrine tumors such as small cell carcinoma.",
+            "B": "Lepidic growth along pre-existing alveolar walls is characteristic of an adenocarcinoma growth pattern; peripheral location alone is not specific.",
+            "C": "Central bronchial origin and cavitation are classic associations with squamous carcinoma, though either can be absent.",
+            "D": "EGFR activating mutations are more characteristic of adenocarcinoma and can occur in a subset of tumors diagnosed as squamous carcinoma; they are not a defining feature."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9690,12 +9690,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Asbestos",
-          "rationale": "It encases the lung in a thick rind.",
+          "rationale": "Asbestos exposure is the leading established environmental risk factor for malignant mesothelioma. Diffuse pleural mesothelioma can form an encasing tumor rind, often after a latency of decades. Occupational, household and environmental exposures have all been documented, although some patients have no identified asbestos exposure. Smoking greatly increases lung carcinoma risk with asbestos, but is not an established mesothelioma cause. (British population case-control study, PMID 19259084; NCI Asbestos Exposure and Cancer Risk.)",
           "choiceRationales": {
-            "A": "Not linked.",
-            "B": "Not the main cause.",
-            "C": "Not linked.",
-            "D": ""
+            "A": "Coal mine dust is associated primarily with coal workers' pneumoconiosis.",
+            "B": "Smoking is a major lung carcinoma risk factor, not the characteristic exposure for mesothelioma.",
+            "C": "Silica is associated with silicosis and increased lung cancer risk, rather than being the classic major mesothelioma exposure.",
+            "D": "Inhaled asbestos fibers are the strongest established exposure association for pleural mesothelioma among these choices."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9992,12 +9992,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Palisading cells around stellate reticulum",
-          "rationale": "It is locally aggressive and often recurs.",
+          "rationale": "Conventional ameloblastoma is a benign but locally aggressive odontogenic epithelial neoplasm. Its classic follicular morphology has peripheral columnar or cuboidal cells with palisaded nuclei and often reversed nuclear polarity around loose stellate-reticulum-like cells. Histologic variants may modify or lack some of these features. (PMIDs 6932083 and 38033969.)",
           "choiceRationales": {
-            "A": "Papillary tumors.",
-            "B": "Mucoepidermoid.",
-            "C": "Squamous carcinoma.",
-            "D": ""
+            "A": "Psammoma bodies and papillary architecture suggest a papillary neoplasm, not the classic dental enamel organ-like pattern.",
+            "B": "A mixture of mucous, epidermoid and intermediate cells suggests mucoepidermoid carcinoma.",
+            "C": "Keratin pearls are typical of differentiated squamous cell carcinoma; keratinizing ameloblastoma variants exist but lack this as their defining feature.",
+            "D": "Peripheral palisading around stellate-reticulum-like cells reproduces the characteristic follicular ameloblastoma architecture."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

@@ -18813,12 +18813,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "It widens V/Q mismatch",
-          "rationale": "Increased blood flow to poorly ventilated lung lowers oxygenation, so oxygen is given with nebulizers.",
+          "rationale": "Beta-2 stimulation can dilate pulmonary vessels, increasing perfusion of poorly ventilated regions and widening ventilation/perfusion mismatch. This effect was particularly evident with intravenous salbutamol in a study of acute severe asthma; inhaled treatment produced substantially less disturbance, and oxygen tension need not fall in every patient. Oxygen is titrated for hypoxemia rather than automatically implying that all nebulized treatment worsens oxygenation. (PMID 2763227.)",
           "choiceRationales": {
-            "A": "**<u>Salbutamol</u>** dilates the airways; it does not constrict them.",
-            "B": "**<u>Salbutamol</u>** does not depress breathing.",
-            "C": "**<u>Salbutamol</u>** dilates pulmonary vessels in poorly ventilated areas, briefly worsening V/Q mismatch.",
-            "D": "**<u>Salbutamol</u>** does not change hemoglobin oxygen affinity."
+            "A": "Therapeutic beta-2 stimulation relaxes airway smooth muscle; rare paradoxical bronchospasm is a different phenomenon.",
+            "B": "The mechanism is redistribution of pulmonary blood flow, not suppression of respiratory drive.",
+            "C": "Pulmonary vasodilation may increase perfusion to low V/Q regions, most clearly demonstrated with systemic salbutamol.",
+            "D": "Salbutamol does not lower oxygenation through a direct rise in hemoglobin oxygen affinity."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -19199,12 +19199,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Reducing inflammatory gene expression",
-          "rationale": "Steroids recruit HDAC2 to switch off inflammatory genes, reducing airway inflammation and hyperresponsiveness over weeks.",
+          "rationale": "Inhaled glucocorticoids bind intracellular glucocorticoid receptors and change transcription of inflammatory genes. Recruitment of HDAC2 to activated inflammatory transcription complexes is one documented mechanism, alongside induction of anti-inflammatory pathways. They reduce airway inflammation and hyperresponsiveness over time, rather than directly relaxing bronchial smooth muscle within minutes. (PMIDs 10958685 and 15826950.)",
           "choiceRationales": {
             "A": "Blocking **<u>adenosine receptors</u>** is a theophylline effect.",
             "B": "They do not relax airway smooth **<u>muscle</u>** quickly; they are controllers, not relievers.",
             "C": "They do not block H1 receptors; **<u>antihistamines</u>** do.",
-            "D": "ICS switch off inflammatory genes and cytokines in the airway, reducing **<u>inflammation</u>** over time."
+            "D": "Glucocorticoid receptor-mediated suppression of inflammatory gene transcription, including histone deacetylase recruitment, helps control airway inflammation."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -19320,9 +19320,9 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Binding free IgE in the blood",
-          "rationale": "Omalizumab lowers free IgE and FcεRI expression, reducing allergic triggering of mast cells.",
+          "rationale": "Omalizumab binds circulating free IgE, preventing engagement of high-affinity FcεRI receptors and ultimately lowering receptor expression on mast cells and basophils. Free IgE falls, but standard total IgE assays may rise because they also measure slowly cleared omalizumab-IgE complexes. It is not emergency therapy for an acute attack or anaphylaxis. (DailyMed Xolair prescribing information, sections 5.8, 5.9 and 12, set ID 7f6a2191-adfb-48b9-9bfa-0d9920479f0d.)",
           "choiceRationales": {
-            "A": "**<u>Omalizumab</u>** binds free IgE so it cannot attach to mast cell receptors.",
+            "A": "Omalizumab binds free IgE and reduces FcεRI engagement; total measured IgE may increase because drug-bound IgE is included.",
             "B": "**<u>Omalizumab</u>** is an antibody, not a beta agonist.",
             "C": "Blocking IL-5 is how **<u>mepolizumab</u>** and reslizumab work.",
             "D": "Blocking leukotriene receptors is how **<u>montelukast</u>** works."
@@ -24441,9 +24441,9 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Blocking URAT1 urate reabsorption",
-          "rationale": "Less urate is reabsorbed, so more is excreted. Fluids are needed to avoid stones.",
+          "rationale": "Probenecid inhibits renal tubular urate reuptake, including apical proximal tubular URAT1, increasing urinary urate and decreasing serum urate. It is not transporter-selective: inhibition of organic anion secretion also causes interactions such as increased penicillin exposure. (PMIDs 21272127 and 35490380; DailyMed set ID f2375d90-4132-4fb6-aee7-c4f9d11e98d5.)",
           "choiceRationales": {
-            "A": "**<u>Probenecid</u>** inhibits URAT1 in the proximal tubule, so less urate is reabsorbed and more is excreted.",
+            "A": "Inhibition of proximal tubular urate reabsorption increases urinary excretion; probenecid also affects other organic anion transporters.",
             "B": "**<u>Xanthine oxidase</u>** inhibition is how allopurinol and febuxostat lower urate production.",
             "C": "Converting urate to allantoin is how **<u>pegloticase</u>** works.",
             "D": "Blocking neutrophil migration is how colchicine reduces gout **<u>inflammation</u>**."
@@ -24470,12 +24470,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Has urate kidney stones",
-          "rationale": "Raising urate in the urine increases stone risk, and probenecid works poorly with low GFR.",
+          "rationale": "Probenecid raises urinary urate by reducing renal urate reabsorption, increasing the risk of uric acid crystallization. Prescribing information advises against use in known uric acid kidney stones and notes reduced efficacy in substantial renal insufficiency. Lack of prior stones is not by itself sufficient to establish suitability. (DailyMed probenecid set ID f2375d90-4132-4fb6-aee7-c4f9d11e98d5.)",
           "choiceRationales": {
-            "A": "**<u>Has never had a kidney stone</u>**: No stone history makes probenecid acceptable.",
-            "B": "**<u>Has normal kidney function and gout</u>**: Normal kidney function is needed for probenecid to work.",
-            "C": "**<u>Is a known underexcreter of urate</u>**: Underexcreters are the classic candidates for probenecid.",
-            "D": "**<u>Has urate kidney stones</u>**: Raising urinary urate increases stone risk, and probenecid works poorly with low GFR."
+            "A": "Absence of a stone history removes this particular concern, but other contraindications and interactions still matter.",
+            "B": "Normal kidney function is favorable for uricosuric efficacy but is not the only consideration.",
+            "C": "Reduced renal urate excretion explains why a uricosuric drug can be effective, but does not alone establish treatment suitability.",
+            "D": "Increasing urinary urate can worsen uric acid stone risk; the drug is not recommended in patients with known uric acid stones."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

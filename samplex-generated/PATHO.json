@@ -8448,12 +8448,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Age-related degeneration",
-          "rationale": "Bicuspid valves calcify earlier.",
+          "rationale": "Calcific aortic stenosis in older adults typically results from age-associated fibrocalcific remodeling of the aortic cusps, an active process involving fibrosis, inflammation and mineralization rather than simple mechanical wear. Congenitally bicuspid valves also calcify and often present earlier. (Histopathology series, PMID 27866029.)",
           "choiceRationales": {
-            "A": "**<u>Rheumatic fever in youth</u>**: Rheumatic disease mainly affects the mitral valve.",
-            "B": "**<u>Age-related degeneration</u>**: Years of wear lead to calcification of the aortic cusps.",
-            "C": "**<u>Tertiary syphilis</u>**: Syphilis causes aortic root dilation and regurgitation.",
-            "D": "**<u>Infective endocarditis</u>**: Endocarditis destroys valves rather than calcifying them."
+            "A": "Rheumatic disease can affect aortic valves, often with commissural fusion and accompanying mitral disease, but is not the typical age-related calcific mechanism.",
+            "B": "Age-associated fibrocalcific remodeling stiffens the cusps and narrows the orifice; it is not just passive wear.",
+            "C": "Syphilitic aortitis classically dilates the aortic root and causes regurgitation.",
+            "D": "Infective endocarditis principally causes vegetations and valve destruction rather than primary age-related fibrocalcification."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -8508,12 +8508,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Staphylococcus aureus",
-          "rationale": "The tricuspid valve is often affected.",
+          "rationale": "Staphylococcus aureus is the leading organism in infective endocarditis associated with injection drug use, reflecting bacteremia from skin flora and the organism's virulence. Tricuspid involvement is common, but left-sided infection also occurs. In one population-based cohort, S. aureus accounted for 74.2% of injection-associated episodes. (PMIDs 32913877 and 32289560.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Prosthetic valves.",
-            "C": "Subacute disease.",
-            "D": "Less common."
+            "A": "S. aureus is the characteristic leading cause of acute injection-associated endocarditis.",
+            "B": "Coagulase-negative staphylococci are important in prosthetic-valve and device infection but do not predominate in typical injection-associated native-valve disease.",
+            "C": "Viridans streptococci commonly cause endocarditis associated with oral flora, often with a more subacute course.",
+            "D": "Enterococci cause endocarditis, particularly in some healthcare-associated or genitourinary contexts, but are less typical than S. aureus here."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9386,12 +9386,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Interstitial lymphocytes",
-          "rationale": "Hyaline membranes may form in severe cases.",
+          "rationale": "A classic viral pneumonia pattern is interstitial inflammation, with mononuclear inflammatory cells widening alveolar septa. Histology varies with the virus and severity: severe viral infection can cause diffuse alveolar damage with hyaline membranes, and bacterial coinfection can produce neutrophilic exudates. The pattern is suggestive, not pathogen-specific. (Autopsy series, PMID 27753645; influenza autopsy, PMID 20093768.)",
           "choiceRationales": {
-            "A": "**<u>Interstitial lymphocytes</u>**: Viral pneumonia widens the septa with lymphocytes and macrophages.",
-            "B": "**<u>Granulomas</u>**: Granulomas suggest TB or fungi.",
-            "C": "**<u>Alveolar neutrophil exudate</u>** and **<u>Lung abscesses</u>**: Neutrophil exudate and abscesses are typical of bacterial pneumonia.",
-            "D": "**<u>Alveolar neutrophil exudate</u>** and **<u>Lung abscesses</u>**: Neutrophil exudate and abscesses are typical of bacterial pneumonia."
+            "A": "Interstitial mononuclear inflammation is a common histologic pattern of viral pneumonia.",
+            "B": "Granulomatous inflammation more strongly suggests certain mycobacterial or fungal infections, although exceptions exist.",
+            "C": "Neutrophil-rich intra-alveolar exudate is typical of bacterial bronchopneumonia and can occur with bacterial superinfection.",
+            "D": "A lung abscess is a localized necrotizing process, usually bacterial, rather than the typical viral pattern."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9659,12 +9659,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "A benign coin lesion",
-          "rationale": "It may show popcorn calcification. It contains cartilage and fat.",
+          "rationale": "Pulmonary hamartoma is a benign mesenchymal neoplasm often presenting as a well-circumscribed peripheral nodule. Mature cartilage, fat and entrapped respiratory epithelium can coexist. Intralesional fat or popcorn-like calcification supports the diagnosis, but neither is universally present; a 55-patient histology-confirmed series found popcorn calcification in approximately 22%. (PMIDs 26447871 and 3726106.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Infection.",
-            "C": "Benign.",
-            "D": "Not typical."
+            "A": "A well-defined benign pulmonary nodule containing mature mesenchymal components is typical of hamartoma.",
+            "B": "A caseating granuloma suggests infectious granulomatous inflammation rather than hamartoma.",
+            "C": "Hamartoma is benign; an indeterminate nodule still requires appropriate assessment to exclude malignancy.",
+            "D": "A metastatic deposit represents spread from a malignancy and is not a hamartoma."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -10143,12 +10143,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Inward into the stroma",
-          "rationale": "Some carry EGFR mutations. It can recur or become malignant.",
+          "rationale": "Inverted sinonasal (Schneiderian) papilloma shows endophytic growth: epithelial ribbons and lobules extend into the underlying stroma, usually bounded by a basement membrane. This architecture is distinct from destructive carcinoma invasion. The lesion may be locally aggressive and recur; associated squamous carcinoma can occur, and EGFR alterations have been documented in a subset. (PMIDs 16428203, 6891141 and 33048186.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Adults.",
-            "C": "Exophytic papilloma.",
-            "D": "Not true."
+            "A": "The inversion refers to downward epithelial expansion into underlying stroma, not necessarily malignant invasion.",
+            "B": "Sinonasal inverted papilloma occurs predominantly in adults, not exclusively children.",
+            "C": "Outward papillary growth is more characteristic of the exophytic subtype.",
+            "D": "This is an epithelial neoplasm; epithelial lobules form its defining architecture."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

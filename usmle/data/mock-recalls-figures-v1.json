@@ -1192,6 +1192,51 @@
         "page": 265,
         "sourceItem": "Unnamed recall set Q54"
       }
+    ],
+    "MOCK-RECON-UNNAMED-P266-Q64-ROC-CURVE-AUC": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60266-0.jpg",
+        "phase": "question",
+        "caption": "Receiver operating characteristic curves of the four tests.",
+        "page": 266,
+        "sourceItem": "Unnamed recall set Q64"
+      }
+    ],
+    "MOCK-RECON-UNNAMED-P266-Q72-CF-VITAMIN-D-OSTEOMALACIA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60267-0.jpg",
+        "phase": "rationale",
+        "caption": "Source PTH–calcium relationship chart with secondary hyperparathyroidism highlighted.",
+        "page": 267,
+        "sourceItem": "Unnamed recall set Q72"
+      }
+    ],
+    "MOCK-RECON-UNNAMED-P267-Q75-ACROCHORDON-IMAGE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60267-1.jpg",
+        "phase": "question",
+        "caption": "Cutaneous lesions.",
+        "page": 267,
+        "sourceItem": "Unnamed recall set Q75"
+      }
+    ],
+    "MOCK-RECON-UNNAMED-P267-Q79-CLASS-IA-DISOPYRAMIDE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60267-2.jpg",
+        "phase": "rationale",
+        "caption": "Source ventricular action-potential comparison labeled class IA.",
+        "page": 267,
+        "sourceItem": "Unnamed recall set Q79"
+      }
+    ],
+    "MOCK-RECON-RM-Q094": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60268-0.jpg",
+        "phase": "rationale",
+        "caption": "Source saltatory conduction diagram of myelinated axon and sodium influx at nodes.",
+        "page": 268,
+        "sourceItem": "Unnamed recall set Q80"
+      }
     ]
   },
   "displayCorrections": {

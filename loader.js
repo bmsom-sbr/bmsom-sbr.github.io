@@ -56,7 +56,7 @@
       '<script src="/practice-bank.js?v=2" defer><\/script>' +
       '<script src="/notes-reader.js?v=7" defer><\/script>' +
       '<script src="/speed.js?v=9" defer><\/script>' +
-      '<script src="/ui-fixes.js?v=9" defer><\/script>' +
+      '<script src="/ui-fixes.js?v=10" defer><\/script>' +
       '<script src="/stem-format.js?v=1" defer><\/script>' +
       '<script src="/owner-lock.js?v=1" defer><\/script>' +
       '<script src="/christmas.js?v=5" defer><\/script>' +
@@ -66,7 +66,7 @@
     if (checkForUpdate) {
       inject += '<script>addEventListener("load",function(){setTimeout(function(){' +
         'window.__bmsomCheckForUpdate&&window.__bmsomCheckForUpdate();},5000);});<\/script>' +
-        '<script src="loader.js?v=recall-wording-76" data-role="updater"><\/script>';
+        '<script src="loader.js?v=recall-wording-77" data-role="updater"><\/script>';
     }
     var out = /<head[^>]*>/i.test(html)
       ? html.replace(/<head[^>]*>/i, function (m) { return m + inject; })

@@ -578,6 +578,13 @@
         "caption": "Flow cytometry plot (illustrative chart from the source archive).",
         "page": 182,
         "sourceItem": "Aleppo 2014 Q1"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60273-1.jpg",
+        "phase": "rationale",
+        "caption": "Source example of FoxP3 versus CD25 flow plot; double-positive upper-right population.",
+        "page": 273,
+        "sourceItem": "Step 1 notes (First Aid 2018 reference edition) Q10"
       }
     ],
     "MOCK-RECON-ALEP14-P191-OR": [
@@ -1236,6 +1243,33 @@
         "caption": "Source saltatory conduction diagram of myelinated axon and sodium influx at nodes.",
         "page": 268,
         "sourceItem": "Unnamed recall set Q80"
+      }
+    ],
+    "MOCK-RECON-FA2018REF-P272-Q04-BEDBUG-SECONDARY-INFECTION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60272-0.jpg",
+        "phase": "question",
+        "caption": "Insects found in bedding.",
+        "page": 272,
+        "sourceItem": "Step 1 notes (First Aid 2018 reference edition) Q4"
+      }
+    ],
+    "MOCK-RECON-V1-Q525": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60273-0.jpg",
+        "phase": "rationale",
+        "caption": "Source example of a larval helminth on stool microscopy.",
+        "page": 273,
+        "sourceItem": "Step 1 notes (First Aid 2018 reference edition) Q9"
+      }
+    ],
+    "MOCK-RECON-FA2018REF-P273-Q12-MYELOMA-STERNAL-LESION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60273-2.jpg",
+        "phase": "question",
+        "caption": "Microscopic tissue specimen.",
+        "page": 273,
+        "sourceItem": "Step 1 notes (First Aid 2018 reference edition) Q12"
       }
     ]
   },

@@ -1512,19 +1512,19 @@
           "questionType": "MCQ",
           "stem": "Which tissue defect distinguishes a peptic ulcer from a superficial gastric erosion?",
           "choices": {
-            "A": "Fluid collecting within a body cavity",
-            "B": "Mucosal defect extending through muscularis mucosae",
-            "C": "A collection of pus within tissue",
-            "D": "A fibrous scar after healing"
+            "A": "Loss limited to the surface epithelium",
+            "B": "Mucosal loss extending into submucosa",
+            "C": "Tissue loss confined to lamina propria",
+            "D": "Intact mucosa with underlying fibrosis"
           },
           "correctAnswer": "B",
-          "correctAnswerText": "Mucosal defect extending through muscularis mucosae",
-          "rationale": "A peptic ulcer extends through the muscularis mucosae into deeper tissue. A superficial erosion does not penetrate that boundary. Source: Semmelweis University pathology teaching materials, gastrointestinal ulceration.",
+          "correctAnswerText": "Mucosal loss extending into submucosa",
+          "rationale": "A peptic ulcer breaches the muscularis mucosae and extends into deeper tissue. An erosion is restricted to the mucosa. Histologic depth, not simply the presence of inflammation or fibrosis, defines the distinction. (PMIDs 22095009, 8463611, 6697975.)",
           "choiceRationales": {
-            "A": "Fluid accumulation is an effusion, not a mucosal defect.",
-            "B": "Extension through the muscularis mucosae distinguishes an ulcer from superficial erosion.",
-            "C": "A pus-filled collection is an abscess.",
-            "D": "A fibrous scar is a possible consequence of healing, not the defining active defect."
+            "A": "An epithelial defect alone is superficial erosion.",
+            "B": "Extension into submucosa necessarily crosses muscularis mucosae, establishing an ulcer.",
+            "C": "Lamina propria lies within the mucosa, so this depth does not establish an ulcer.",
+            "D": "Fibrosis beneath intact mucosa may reflect prior injury, not an active mucosal defect."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -6347,19 +6347,19 @@
           "questionType": "MCQ",
           "stem": "A full-thickness burn extends:",
           "choices": {
-            "A": "Only to the basement membrane",
-            "B": "Only through the epidermis",
+            "A": "Into, but not through, the deep dermis",
+            "B": "Confined to the epidermal layers",
             "C": "Through epidermis and entire dermis",
-            "D": "Into the superficial dermis"
+            "D": "Through epidermis into papillary dermis"
           },
           "correctAnswer": "C",
           "correctAnswerText": "Through epidermis and entire dermis",
-          "rationale": "A full-thickness burn destroys the epidermis and entire dermis. It may extend farther but subcutaneous involvement is not required. The center may lose pinprick sensation; mixed-depth edges may be painful. Source: American Burn Association Burn Patient Referral Guidelines and AHA/Red Cross 2024 burn-depth guidance.",
+          "rationale": "A full-thickness burn destroys the epidermis and entire dermis. It may extend farther but subcutaneous involvement is not required. The center may lose pinprick sensation; mixed-depth edges may be painful. Source: American Burn Association Burn Patient Referral Guidelines; PMIDs 15475143, 17614206.",
           "choiceRationales": {
-            "A": "A defect limited to the epidermal–dermal boundary is not full thickness.",
+            "A": "Deep dermal injury with viable deeper dermis is deep partial thickness.",
             "B": "An epidermal burn is superficial.",
             "C": "The entire dermis is destroyed, with possible further extension.",
-            "D": "A burn extending into superficial dermis is partial thickness."
+            "D": "Injury limited to the upper papillary dermis is superficial partial thickness."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9712,19 +9712,19 @@
           "questionType": "MCQ",
           "stem": "Which listed result by itself meets Light's criteria for an exudative pleural effusion?",
           "choices": {
-            "A": "Pleural-fluid/serum protein ratio > 0.5",
-            "B": "No nucleated cells on microscopy",
-            "C": "Low pleural-fluid specific gravity",
-            "D": "Low pleural-fluid protein alone"
+            "A": "Pleural fluid-to-serum protein ratio of 0.7",
+            "B": "Pleural fluid-to-serum LDH ratio of 0.5",
+            "C": "Pleural LDH at 50% of serum upper limit",
+            "D": "Pleural fluid-to-serum protein ratio of 0.4"
           },
           "correctAnswer": "A",
-          "correctAnswerText": "Pleural-fluid/serum protein ratio > 0.5",
-          "rationale": "An exudate meets any one of three criteria: pleural-fluid/serum protein ratio > 0.5, pleural-fluid/serum LDH ratio > 0.6, or pleural-fluid LDH > two-thirds of the serum laboratory upper limit. Both protein and LDH need not be elevated. Diuretic treatment can cause some transudates to meet exudative criteria; interpret with clinical context.",
+          "correctAnswerText": "Pleural fluid-to-serum protein ratio of 0.7",
+          "rationale": "An effusion meets Light’s exudative criteria if any one threshold is exceeded: pleural fluid-to-serum protein ratio 0.5, pleural fluid-to-serum LDH ratio 0.6, or pleural LDH at two-thirds of the serum laboratory upper limit. Both protein and LDH need not be elevated. Diuresis may cause some transudates to meet these criteria; interpret in clinical context. (PMIDs 4642731, 8339626, 11732649.)",
           "choiceRationales": {
-            "A": "A pleural-fluid/serum protein ratio > 0.5 is sufficient to meet one of Light's criteria.",
-            "B": "Cell count is not one of Light's criteria.",
-            "C": "Specific gravity is not one of Light's criteria.",
-            "D": "Low pleural-fluid protein alone does not establish an exudate."
+            "A": "A protein ratio of 0.7 exceeds the 0.5 threshold and meets one criterion.",
+            "B": "An LDH ratio of 0.5 is below the 0.6 threshold.",
+            "C": "An LDH level at 50% of the serum upper limit is below the two-thirds threshold.",
+            "D": "A protein ratio of 0.4 is below 0.5 and does not meet this criterion."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

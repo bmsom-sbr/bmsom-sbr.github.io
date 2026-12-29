@@ -3014,7 +3014,30 @@
   /* Mistake flags: marked per question, synced with the account like stars,
      and mirrored on this device across subjects so they can be copied out. */
   var FLAG_KEY = 'bmsom-sx-flags-v1', flagEdit = '';
-  function flagOn(id) { var f = S && S.fl && S.fl[id]; return !!(f && f.t && !f.d); }
+  function flagOn(id) { var f = S && S.fl && S.fl[id]; return !!(f && f.t && !f.d && !coteFixed(id, f.t)); }
+  /* Dec 29: "it should disappear once fixed". cote-fixed.json lists each question whose COTE report was
+     fixed, with the time of the fix. A report made before that time is closed here (on this device and,
+     through the usual sync, in the account); a new report made after the fix still shows. */
+  var COTE_FIXED = {}, coteSweptS = null;
+  function coteFixed(id, t) { var x = COTE_FIXED[id]; return !!(x && (t || 0) < x); }
+  function coteSweep() {
+    if (!Object.keys(COTE_FIXED).length) return;
+    var all = flagStore(), dev = false;
+    Object.keys(all).forEach(function (sj) { Object.keys(all[sj] || {}).forEach(function (id) { if (coteFixed(id, all[sj][id].t)) { delete all[sj][id]; dev = true; } }); if (all[sj] && !Object.keys(all[sj]).length) delete all[sj]; });
+    if (dev) try { localStorage.setItem(FLAG_KEY, JSON.stringify(all)); } catch (e) {}
+    if (!S || !S.fl) return;
+    var ch = false, now = Date.now();
+    Object.keys(S.fl).forEach(function (id) { var f = S.fl[id]; if (f && f.t && !f.d && coteFixed(id, f.t)) { S.fl[id] = { t: now, n: f.n || '', d: 1 }; ch = true; } });
+    if (ch) { try { flagMirror(); } catch (e) {} touch(); }
+  }
+  try {
+    fetch('/cote-fixed.json?t=' + Math.floor(Date.now() / 60000), { cache: 'no-cache', credentials: 'omit' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      var m = {}; Object.keys((d && d.fixed) || {}).forEach(function (id) { var t = Date.parse(d.fixed[id]); if (t) m[id] = t; });
+      COTE_FIXED = m; coteSweptS = null; coteSweep(); coteSweptS = S;
+      try { if (mounted && S) soft(); } catch (e) {}
+    }).catch(function () {});
+  } catch (e) {}
+
   function flagStore() { try { var o = JSON.parse(localStorage.getItem(FLAG_KEY) || '{}'); return o && typeof o === 'object' ? o : {}; } catch (e) { return {}; } }
   function flagMirror() {
     if (!SUBJ || !S) return;
@@ -5020,7 +5043,7 @@ function comparisonBoxes(parts, neutralFace) {
     sxElimDecorate();
   }
   var sxRenderCard0 = renderCard;
-  renderCard = function () { var out = sxRenderCard0.apply(this, arguments); try { sxElimDecorate(); } catch (e) {} return out; };
+  renderCard = function () { try { if (S && S !== coteSweptS) { coteSweptS = S; coteSweep(); } } catch (e) {} var out = sxRenderCard0.apply(this, arguments); try { sxElimDecorate(); } catch (e) {} return out; };
   /* Dec 24: keeping your place. iPad Safari has no scroll anchoring, so whenever something above what you
      are reading changes height (the card redrawn after an answer, a notes excerpt or picture arriving late,
      a sync note), the page slid. We remember one thing on screen (the button you tapped, or whatever sits a

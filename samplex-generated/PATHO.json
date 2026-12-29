@@ -5702,12 +5702,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Reach the alveoli",
-          "rationale": "Particles under 2.5 microns are the most dangerous.",
+          "rationale": "Fine particulate matter (PM₂.₅, aerodynamic diameter ≤2.5 μm) can deposit in distal airways and alveoli. Particle properties influence deposition and toxicity; oxidative stress and local inflammatory signaling can damage pulmonary tissue and contribute to systemic cardiovascular effects. Some ultrafine particles may cross the alveolar barrier, but this is not necessary for systemic effects and the extent varies. (EPA Particulate Matter Basics and Particle Pollution and Cardiovascular Effects; PMIDs 17932382, 34969348.)",
           "choiceRationales": {
-            "A": "**<u>Stay trapped in the nose</u>**: Large particles, not fine ones, are trapped in the nose.",
-            "B": "**<u>Are always biologically inert</u>**: Fine particles provoke inflammation.",
-            "C": "**<u>Reach the alveoli</u>**: Particles under 2.5 microns reach the alveoli and cause inflammation.",
-            "D": "**<u>Affect only the skin surface</u>**: Fine particles are inhaled and affect lungs and heart."
+            "A": "The upper airway filters many larger particles, but fine particles can penetrate into the distal lung.",
+            "B": "Even when poorly soluble, particles can provoke oxidative stress and inflammation; toxicity varies by composition.",
+            "C": "Small aerodynamic diameter permits distal airway and alveolar deposition, with pulmonary and sometimes systemic effects.",
+            "D": "Inhalation exposes the respiratory tract and can also contribute to cardiovascular injury."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -5871,7 +5871,7 @@
           "topic": "Environmental Pathology",
           "lectureLabel": "Environmental Pathology",
           "questionType": "MCQ",
-          "stem": "Lead causes a hypochromic, microcytic anemia mainly by inhibiting:",
+          "stem": "Lead-induced anemia can be hypochromic and microcytic because lead interferes with heme synthesis by inhibiting which enzymes?",
           "choices": {
             "A": "ALA dehydratase and ferrochelatase",
             "B": "Pyruvate kinase and G6PD in red cells",
@@ -5880,12 +5880,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "ALA dehydratase and ferrochelatase",
-          "rationale": "Lead blocks heme synthesis (ALA dehydratase, ferrochelatase) and causes basophilic stippling.",
+          "rationale": "Lead inhibits δ-aminolevulinate dehydratase and ferrochelatase, impairing heme formation. Lead-related anemia can also reflect shortened erythrocyte survival. Basophilic stippling can occur through impaired degradation of erythrocyte RNA but is neither specific nor invariably present; microcytosis is not universal. (ATSDR Toxicological Profile for Lead, 2020, hematological effects; PMID 1261156.)",
           "choiceRationales": {
-            "A": "**<u>ALA dehydratase and ferrochelatase</u>**: Lead binds sulfhydryl groups and blocks ALA dehydratase and ferrochelatase in heme synthesis.",
-            "B": "**<u>Pyruvate kinase and G6PD in red cells</u>**: Red cell enzyme defects cause hemolysis, not the lead mechanism.",
-            "C": "**<u>Transferrin and ferritin synthesis in the liver</u>**: Lead does not act by blocking transferrin or ferritin synthesis.",
-            "D": "**<u>Intrinsic factor and vitamin B12 absorption</u>**: Intrinsic factor and B12 problems cause a macrocytic anemia."
+            "A": "These are the classic heme-synthesis targets: inhibition of ALAD impairs porphobilinogen formation, and impaired ferrochelatase reduces iron incorporation into protoporphyrin IX.",
+            "B": "These enzymes are involved in erythrocyte metabolism and antioxidant defense, not the direct heme-synthesis steps asked about. Lead exposure can also affect erythrocyte energy metabolism.",
+            "C": "Iron storage and transport proteins are not the enzymes targeted in the heme biosynthesis pathway.",
+            "D": "Impaired vitamin B12 absorption causes megaloblastic anemia through defective DNA synthesis, a separate mechanism."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -6282,7 +6282,7 @@
           "topic": "Environmental Pathology",
           "lectureLabel": "Environmental Pathology",
           "questionType": "MCQ",
-          "stem": "Cocaine causes myocardial ischemia mainly by:",
+          "stem": "Which of the following directly reduces myocardial oxygen supply during acute cocaine-associated ischemia?",
           "choices": {
             "A": "Acting as an opioid on receptors",
             "B": "Coronary vasospasm",
@@ -6291,12 +6291,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Coronary vasospasm",
-          "rationale": "Young users can have heart attacks. It blocks norepinephrine reuptake, which also causes arrhythmias.",
+          "rationale": "Cocaine can constrict epicardial coronary arteries and the coronary microcirculation, impairing coronary perfusion. Its sympathomimetic effects may simultaneously increase heart rate and blood pressure, raising myocardial oxygen demand; coronary thrombosis can also contribute. Ischemia is therefore a multifactorial supply-demand mismatch, not invariably isolated vasospasm. (PMIDs 2573838, 23812179, 2358608.)",
           "choiceRationales": {
-            "A": "**<u>Acting as an opioid on receptors</u>**: Cocaine is not an opioid.",
-            "B": "**<u>Coronary vasospasm</u>**: Cocaine blocks norepinephrine reuptake, causing coronary spasm and arrhythmias.",
-            "C": "**<u>Lowering systemic blood pressure</u>**: Cocaine raises blood pressure.",
-            "D": "**<u>Causing severe anemia</u>**: Cocaine does not cause anemia."
+            "A": "Opioid receptor agonism is not the mechanism of cocaine-induced coronary hypoperfusion.",
+            "B": "Coronary vasoconstriction reduces local blood flow and oxygen delivery while cardiac workload may rise.",
+            "C": "Cocaine acutely tends to increase arterial pressure and heart rate; hypotension may occur in severe toxicity but is not the characteristic ischemic mechanism tested.",
+            "D": "Anemia can reduce oxygen-carrying capacity, but it is not the characteristic direct coronary effect of cocaine."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -7717,7 +7717,7 @@
           "topic": "Infectious Diseases",
           "lectureLabel": "Infectious Diseases",
           "questionType": "MCQ",
-          "stem": "The most common route by which microbes spread through the body is:",
+          "stem": "An adult with a localized skin abscess develops separate infectious foci in the kidneys and bones, without contiguous extension. Which route best explains this metastatic infection pattern?",
           "choices": {
             "A": "Direct extension",
             "B": "Lymphatics",
@@ -7726,12 +7726,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Bloodstream",
-          "rationale": "Some viruses travel along nerves, like rabies.",
+          "rationale": "Organisms entering the circulation can be transported to distant organs and produce noncontiguous secondary infections. For instance, adults with Staphylococcus aureus bacteremia may develop hematogenous osteoarticular infection or other metastatic foci. Routes of dissemination vary by organism and site; no route is universally the most common across all infections. (PMIDs 26163106, 10694564, 22391470.)",
           "choiceRationales": {
-            "A": "**<u>Direct extension</u>**, **<u>Lymphatics</u>** and **<u>Nerves</u>**: Direct extension, lymphatics and nerves (as in rabies) are less common routes.",
-            "B": "**<u>Direct extension</u>**, **<u>Lymphatics</u>** and **<u>Nerves</u>**: Direct extension, lymphatics and nerves (as in rabies) are less common routes.",
-            "C": "**<u>Direct extension</u>**, **<u>Lymphatics</u>** and **<u>Nerves</u>**: Direct extension, lymphatics and nerves (as in rabies) are less common routes.",
-            "D": "**<u>Bloodstream</u>**: Microbes most often disseminate through the blood."
+            "A": "Direct extension spreads through neighboring tissues; widely separated foci are not explained by contiguous spread alone.",
+            "B": "Lymphatic drainage can disseminate infection to regional nodes and eventually the circulation, but the final direct delivery to distant organs in this pattern is hematogenous.",
+            "C": "Neural transport is a specialized route for some pathogens, not a typical mechanism of disseminated suppurative infection.",
+            "D": "Bloodborne dissemination permits a localized infection to seed multiple noncontiguous organs."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

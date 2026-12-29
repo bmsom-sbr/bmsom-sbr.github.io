@@ -1251,7 +1251,11 @@
     /* Reuse a finished grouping only for the very same question objects. The quick copy shown
        from this device and the fresh download can have the same count but are different objects,
        and only the objects that were grouped carry their concept. */
-    if (SBC[key] && SBC[key].list === list) { SBC[key].job = ++SB.job; SB = SBC[key]; return; }
+    if (SBC[key] && SBC[key].list === list) {
+      SBC[key].job = ++SB.job; SB = SBC[key];
+      if (SB.genDone) sbGeneratedSettled(subj, SB);
+      return;
+    }
     var job = ++SB.job;
     SB = { subj: subj, key: key, ready: false, clusters: [], job: job, none: false, gen: [], list: list };
     sbLoad(subj, function (data) {
@@ -1304,7 +1308,7 @@
       var mySB = SB;
       genLoad(subj, function (g) {
         mySB.genDone = true;
-        if (!g || !g.lessons) { if (mounted && mounted.subj === subj && SUBJ === subj && S.tab === 'sbr') all(); return; }
+        if (!g || !g.lessons) { sbGeneratedSettled(subj, mySB); return; }
         var byName = {}; clusters.forEach(function (c) { byName[c.lesson + '\u0001' + c.label] = c; });
         var gen = [], n = 0;
         Object.keys(g.lessons).forEach(function (lesson) {
@@ -1323,13 +1327,17 @@
           });
         });
         mySB.gen = gen;
-        /* fold in saved answers to generated questions from this device and the account */
-        if (mounted && mounted.subj === subj && SUBJ === subj && S) {
-          try { var sl = RS[stateOwner + '|' + subj]; if (sl && sl.doc) roundApply(sl); else hydrateHistory(); } catch (e) {}
-        }
-        if (mounted && mounted.subj === subj && SUBJ === subj && S.tab === 'sbr') all();
+        sbGeneratedSettled(subj, mySB);
       });
     });
+  }
+  /* Retry account session adoption after the generated source settles, even
+     when the request failed or returned no questions. An obsolete grouping
+     must not adopt a session against another subject or an older bank copy. */
+  function sbGeneratedSettled(subj, sb) {
+    if (SB !== sb || sb.list !== D || !mounted || mounted.subj !== subj || SUBJ !== subj || !S) return;
+    try { var sl = RS[stateOwner + '|' + subj]; if (sl && sl.doc) roundApply(sl); else hydrateHistory(); } catch (e) {}
+    if (S.tab === 'sbr') all();
   }
   /* The bar above a card in SBR mode: which concept, its questions as
      squares, and a way to move between concepts. */
@@ -2943,9 +2951,15 @@
     var x = doc.sess;
     if (x && sbrOpen && x.tab !== 'sbr') x = null; /* the hub opened in SBR; keep it there */
     if (x && doc.touch > touchOf(st) && ['year', 'type', 'exam', 'case', 'rep', 'sbr', 'trend', 'stats'].indexOf(x.tab) >= 0) {
-      var mi = null;
-      if (x.mode && MODE_NAME[x.mode]) { mi = {}; hashes(x.mi).forEach(function (k) { if (id[k]) mi[id[k]] = 1; }); if (!Object.keys(mi).length) mi = null; }
-      if (!x.pos || id[x.pos] || !loading) {   /* wait for the part of the bank that holds the saved question */
+      var mi = null, mh = x.mode && MODE_NAME[x.mode] ? hashes(x.mi) : [];
+      if (mh.length) { mi = {}; mh.forEach(function (k) { if (id[k]) mi[id[k]] = 1; }); if (!Object.keys(mi).length) mi = null; }
+      /* Native and generated SBR cards arrive separately. Don't consume the
+         account touch while its saved question or round members may still
+         resolve. Answers/stars above merge independently, and a newer local
+         touch still wins. Generated visibility is a local preference. */
+      var genWait = x.tab === 'sbr' && !(SB && SB.subj === slot.subj && SB.list === D && SB.genDone) &&
+        ((x.pos && !id[x.pos]) || mh.some(function (k) { return !id[k]; }));
+      if (!genWait && (!x.pos || id[x.pos] || !loading)) {   /* wait for the part of the bank that holds the saved question */
         st.tab = x.tab; st.f = Object.assign(blankState().f, x.f || {}); st.qx = String(x.qx || ''); st.shuffle = Number(x.sh) || 0;
         st.mode = mi ? x.mode : ''; st.modeIds = mi;
         if (id[x.pos]) st.pos[posKey()] = id[x.pos];

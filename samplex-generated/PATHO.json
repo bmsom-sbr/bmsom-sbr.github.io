@@ -2608,12 +2608,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Consumptive microthrombosis",
-          "rationale": "Sepsis, obstetric complications and cancer are common causes. Consumption of platelets and factors leads to bleeding.",
+          "rationale": "DIC is an acquired systemic process in which excessive coagulation, endothelial damage and abnormal fibrinolysis produce microvascular thrombosis. Depletion of platelets and coagulation factors can then contribute to hemorrhage; ischemic organ dysfunction may occur even without overt bleeding. Sepsis, major trauma and malignancy are important settings. (2025 ISTH SSC updated definition, PMID 40216223.)",
           "choiceRationales": {
-            "A": "**<u>An inherited factor deficiency</u>**: DIC is acquired, often from sepsis, obstetric problems or cancer.",
-            "B": "**<u>Consumptive microthrombosis</u>**: Widespread microthrombi consume platelets and factors, causing bleeding.",
-            "C": "**<u>A local thrombus in one vessel</u>**: DIC is diffuse, not one local thrombus.",
-            "D": "**<u>Isolated platelet destruction</u>**: DIC consumes clotting factors as well as platelets."
+            "A": "Inherited isolated factor deficiencies do not cause the widespread acquired coagulation activation characteristic of DIC.",
+            "B": "Systemic activation of coagulation can generate small-vessel fibrin thrombi while consuming platelets and clotting factors.",
+            "C": "A thrombus confined to one vessel does not establish a systemic coagulopathy.",
+            "D": "Isolated immune platelet destruction lacks the generalized coagulation activation and microvascular fibrin formation of DIC."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3793,12 +3793,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Seminoma",
-          "rationale": "Not every -oma is benign: lymphoma, melanoma, mesothelioma and seminoma are malignant.",
+          "rationale": "A seminoma is a malignant germ-cell neoplasm, commonly testicular, that can metastasize. Tumor nomenclature has exceptions: the suffix -oma does not guarantee benign behavior. Adenomas are benign epithelial tumors, lipomas are benign adipocytic tumors, and leiomyomas are benign smooth-muscle tumors. An adenoma may nevertheless have malignant potential depending on its type. (NCI Dictionary of Cancer Terms.)",
           "choiceRationales": {
-            "A": "**<u>Lipoma</u>**, **<u>Adenoma</u>** and **<u>Leiomyoma</u>**: Lipoma, adenoma and leiomyoma are benign tumors named with the usual -oma suffix.",
-            "C": "**<u>Lipoma</u>**, **<u>Adenoma</u>** and **<u>Leiomyoma</u>**: Lipoma, adenoma and leiomyoma are benign tumors named with the usual -oma suffix.",
-            "D": "**<u>Lipoma</u>**, **<u>Adenoma</u>** and **<u>Leiomyoma</u>**: Lipoma, adenoma and leiomyoma are benign tumors named with the usual -oma suffix.",
-            "B": "**<u>Seminoma</u>**: Seminoma is a malignant germ cell tumor of the testis, one of the -oma exceptions with lymphoma, melanoma and mesothelioma."
+            "A": "A lipoma is a benign adipocytic neoplasm; its malignant counterpart is liposarcoma.",
+            "B": "Seminoma is a malignant germ-cell tumor despite its name ending in -oma.",
+            "C": "An adenoma is a benign epithelial neoplasm with glandular differentiation or glandular origin; some types are precursors of carcinoma.",
+            "D": "A leiomyoma is a benign smooth-muscle tumor; leiomyosarcoma is malignant."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -5822,12 +5822,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "ALA dehydratase and ferrochelatase",
-          "rationale": "Basophilic stippling appears in red cells.",
+          "rationale": "Lead impairs heme synthesis by inhibiting delta-aminolevulinate dehydratase (ALAD) and ferrochelatase, the latter responsible for inserting iron into protoporphyrin IX. Zinc protoporphyrin may accumulate; anemia can also reflect shortened red-cell survival. Basophilic stippling can occur from altered erythrocyte RNA degradation but is neither obligatory nor specific for lead poisoning. (ATSDR Toxicological Profile for Lead, 2020; adult worker study PMID 11886093.)",
           "choiceRationales": {
-            "A": "**<u>Erythropoietin</u>**: Lead anemia is not from low erythropoietin.",
-            "B": "**<u>Red cell glucose-6-phosphate dehydrogenase</u>**: G6PD deficiency causes hemolysis.",
-            "C": "**<u>ALA dehydratase and ferrochelatase</u>**: Lead blocks ALA dehydratase and ferrochelatase, impairing heme synthesis.",
-            "D": "**<u>Vitamin B12 absorption</u>**: B12 malabsorption causes megaloblastic anemia."
+            "A": "Reduced erythropoiesis may contribute in some settings, but low erythropoietin is not the defining direct heme-synthesis mechanism tested.",
+            "B": "Deficiency of G6PD impairs antioxidant protection of erythrocytes and predisposes to oxidative hemolysis; this is distinct from the classic heme enzyme blockade.",
+            "C": "ALAD inhibition causes accumulation of its substrate, while ferrochelatase inhibition impairs final incorporation of iron into heme.",
+            "D": "Vitamin B12 malabsorption produces defective DNA synthesis with megaloblastic anemia, not the characteristic lead-related heme block."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -7517,12 +7517,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Eosinophil-rich granulomas",
-          "rationale": "Granulomas around eggs heal by fibrosis, causing pipestem fibrosis of the liver.",
+          "rationale": "Entrapped schistosome eggs elicit granulomatous inflammation containing eosinophils, recruited macrophages and lymphocytes. The inflammatory response and subsequent fibrosis account for much of chronic tissue injury. In intestinal or hepatic S. mansoni and S. japonicum infection, sustained periportal egg deposition may produce characteristic pipe-stem fibrosis and portal hypertension; urinary schistosomiasis has a different organ distribution. (Human biopsy studies PMIDs 2110700, 6340541; CDC clinical overview.)",
           "choiceRationales": {
-            "A": "**<u>Caseous necrosis</u>**: Caseous necrosis is typical of tuberculosis.",
-            "B": "**<u>Neutrophilic microabscesses</u>**: Neutrophilic abscesses suggest pyogenic bacteria.",
-            "C": "**<u>Eosinophil-rich granulomas</u>**: Eggs provoke eosinophil-rich granulomas that heal by fibrosis.",
-            "D": "**<u>No inflammatory reaction</u>**: Schistosome eggs provoke a strong reaction."
+            "A": "Caseation is classically associated with tuberculous granulomas, not the typical schistosome egg reaction.",
+            "B": "A predominantly neutrophilic microabscess suggests suppurative inflammation. Neutrophils may be present but are not the defining schistosome granuloma pattern.",
+            "C": "Egg-centered granulomas commonly include prominent eosinophils with macrophages and lymphocytes.",
+            "D": "Lodged eggs can elicit a substantial host inflammatory response, with fibrosis during chronic infection."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

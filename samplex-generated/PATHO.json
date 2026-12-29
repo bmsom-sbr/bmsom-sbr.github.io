@@ -1041,12 +1041,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Venular endothelial contraction",
-          "rationale": "Histamine and similar mediators cause a rapid, short-lived leak.",
+          "rationale": "The classic immediate transient permeability response involves reversible opening of intercellular junctions in postcapillary venules after mediators such as histamine. Increased local blood flow and endothelial barrier signaling contribute; direct cell necrosis is not required. Direct endothelial injury and inflammatory-cell injury are separate leakage mechanisms whose timing depends on the insult. (PMIDs 14468626, 1566906, 26158531.)",
           "choiceRationales": {
-            "A": "**<u>Venular endothelial contraction</u>**: Histamine and similar mediators contract venular endothelium for a rapid, short-lived leak.",
-            "B": "**<u>New vessel formation</u>**: New vessels leak in repair, not as the main early mechanism.",
-            "C": "**<u>Direct endothelial injury and necrosis</u>**: Direct endothelial injury occurs only with severe injury such as burns.",
-            "D": "**<u>Leukocyte-mediated injury</u>**: Leukocyte-mediated injury is a later, less common mechanism."
+            "A": "Histamine rapidly disrupts venular junctions, allowing protein-rich fluid to escape without requiring endothelial death.",
+            "B": "New vessels formed during repair can be permeable, but angiogenesis is not required for the immediate response.",
+            "C": "Direct endothelial damage can cause sustained leakage, especially with major insults; it is distinct from reversible junctional opening.",
+            "D": "Adherent activated leukocytes can damage endothelium; this is a different mechanism from the early histamine-linked response."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2216,12 +2216,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Endothelial injury, stasis, hypercoagulability",
-          "rationale": "Endothelial injury dominates in arteries and the heart.",
+          "rationale": "Virchow's triad groups thrombotic mechanisms into endothelial injury or dysfunction, disturbed blood flow (including stasis), and a procoagulant blood state. Their relative contribution varies: plaque disruption commonly triggers arterial thrombosis, whereas stasis and hypercoagulability are important in venous thrombosis. Ventricular thrombi can reflect all three mechanisms. (AHA 2022 scientific statement; PMID33205630.)",
           "choiceRationales": {
-            "A": "**<u>Hypertension, diabetes mellitus and smoking</u>**, **<u>Fever, anemia and abnormal bleeding tendency</u>** and **<u>Hypoxia, metabolic acidosis and circulatory shock</u>**: These are risk factors or effects of other conditions, not the triad of thrombosis.",
-            "B": "**<u>Hypertension, diabetes mellitus and smoking</u>**, **<u>Fever, anemia and abnormal bleeding tendency</u>** and **<u>Hypoxia, metabolic acidosis and circulatory shock</u>**: These are risk factors or effects of other conditions, not the triad of thrombosis.",
-            "C": "**<u>Hypertension, diabetes mellitus and smoking</u>**, **<u>Fever, anemia and abnormal bleeding tendency</u>** and **<u>Hypoxia, metabolic acidosis and circulatory shock</u>**: These are risk factors or effects of other conditions, not the triad of thrombosis.",
-            "D": "**<u>Endothelial injury, stasis, hypercoagulability</u>**: Virchow's triad is endothelial injury, abnormal flow and hypercoagulability."
+            "A": "These vascular risk factors may contribute to endothelial dysfunction but are not the three mechanistic categories.",
+            "B": "These findings may accompany inflammatory, hematologic or bleeding disorders; they do not define thrombogenesis.",
+            "C": "These are possible consequences of impaired oxygen delivery and perfusion, not the three categories of thrombotic risk.",
+            "D": "The classic triad comprises vascular-wall injury or dysfunction, abnormal flow and increased clotting tendency."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2545,12 +2545,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "End-arterial supply",
-          "rationale": "Little blood flows back into the dead area.",
+          "rationale": "After arterial occlusion, dense organs supplied by end arteries, such as the kidney or spleen, tend to develop pale ischemic necrosis because little collateral blood enters the injured tissue. Venous obstruction, residual collateral perfusion and reperfusion can instead produce hemorrhagic infarction. A pale infarct can therefore become hemorrhagic after reperfusion. (Harvard–MIT HST.035, Ischemia and Infarction.)",
           "choiceRationales": {
-            "A": "**<u>End-arterial supply</u>**: In end-artery organs like the kidney, little blood flows back into the dead area.",
-            "B": "**<u>A dual blood supply</u>**, **<u>Loose, spongy tissue</u>** and **<u>Venous outflow occlusion</u>**: A dual supply, loose tissue and venous occlusion produce red infarcts.",
-            "C": "**<u>A dual blood supply</u>**, **<u>Loose, spongy tissue</u>** and **<u>Venous outflow occlusion</u>**: A dual supply, loose tissue and venous occlusion produce red infarcts.",
-            "D": "**<u>A dual blood supply</u>**, **<u>Loose, spongy tissue</u>** and **<u>Venous outflow occlusion</u>**: A dual supply, loose tissue and venous occlusion produce red infarcts."
+            "A": "An end-arterial supply limits residual perfusion after arterial occlusion, favoring a pale infarct.",
+            "B": "Collateral or dual perfusion may supply blood to damaged tissue, favoring hemorrhagic morphology when infarction occurs.",
+            "C": "Loose tissue permits extravasated blood to accumulate; this favors a red infarct rather than the classic dense-organ pattern.",
+            "D": "Obstructed venous drainage causes congestion and bleeding into ischemically injured tissue, favoring a hemorrhagic infarct."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4523,12 +4523,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Double-strand break repair",
-          "rationale": "Carriers have high risks of breast and ovarian cancer. They act by homologous recombination.",
+          "rationale": "BRCA1 and BRCA2 participate in high-fidelity homologous recombination repair of DNA double-strand breaks, particularly when a sister chromatid is available. BRCA1 supports processing of damage and repair-pathway choice; BRCA2 promotes RAD51 assembly on exposed single-stranded DNA. Not all double-strand breaks use homologous recombination; nonhomologous end joining is a distinct pathway. (NCI BRCA1/2 PDQ; PMC2952063.)",
           "choiceRationales": {
-            "A": "**<u>Telomere maintenance</u>**: Telomeres are maintained by telomerase.",
-            "B": "**<u>Nucleotide excision repair</u>**: Nucleotide excision repair is defective in xeroderma pigmentosum.",
-            "C": "**<u>DNA mismatch repair</u>**: Mismatch repair is defective in Lynch syndrome.",
-            "D": "**<u>Double-strand break repair</u>**: BRCA1 and BRCA2 repair double-strand breaks by homologous recombination."
+            "A": "Telomerase maintains telomeres in many cells; alternative lengthening also exists. This is not the central BRCA1/2 pathway asked here.",
+            "B": "Nucleotide excision repair removes bulky DNA lesions such as UV-induced photoproducts.",
+            "C": "Mismatch repair corrects replication mismatches and small insertion/deletion loops; its loss is linked to microsatellite instability.",
+            "D": "BRCA1 and BRCA2 support homologous recombination, with BRCA2 mediating formation of the RAD51 nucleoprotein filament."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

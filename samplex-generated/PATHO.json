@@ -8388,12 +8388,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Mitral valve",
-          "rationale": "Fish-mouth stenosis results from fused commissures. It may also involve the aortic valve.",
+          "rationale": "The mitral valve is most frequently involved in chronic rheumatic heart disease. Commissural fusion, leaflet thickening and shortening or fusion of the chordae can produce a fish-mouth stenotic orifice; regurgitation or mixed disease also occurs. Aortic involvement is common, usually alongside mitral disease; isolated right-sided valve disease is unusual. (PMIDs 24973838, 29221289, 38595828.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Rare.",
-            "C": "Rare alone.",
-            "D": "Less common alone."
+            "A": "Most common rheumatic valve involvement; chronic scarring may cause stenosis, regurgitation or both.",
+            "B": "Pulmonary valve involvement is uncommon in rheumatic disease.",
+            "C": "Tricuspid disease may accompany mitral or aortic lesions, but isolated rheumatic tricuspid disease is uncommon.",
+            "D": "The aortic valve may be affected, often alongside the mitral valve; it is less often the only affected valve."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -8419,12 +8419,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Mitral prolapse",
-          "rationale": "The spongiosa layer thickens with mucoid material. A midsystolic click is typical.",
+          "rationale": "Myxomatous mitral valve degeneration features accumulation of glycosaminoglycans in the spongiosa with disruption or attenuation of the fibrosa. Redundant leaflets or elongated chordae can prolapse into the left atrium during systole, sometimes causing mitral regurgitation. A midsystolic click can occur but is not obligatory. (PMIDs 8164136, 1428293.)",
           "choiceRationales": {
-            "A": "Rheumatic.",
-            "B": "",
-            "C": "Congenital.",
-            "D": "Calcific."
+            "A": "Rheumatic commissural fusion and chronic scarring cause classic mitral stenosis, not myxomatous leaflet redundancy.",
+            "B": "Myxomatous leaflet degeneration predisposes to systolic prolapse and sometimes regurgitation.",
+            "C": "Tricuspid atresia is an anatomically distinct absence of a patent tricuspid orifice.",
+            "D": "Aortic stenosis concerns obstruction at the aortic valve, rather than the myxomatous mitral leaflet."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9628,12 +9628,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Face and arm swelling",
-          "rationale": "Central tumors compress the SVC. Neck and chest veins are dilated.",
+          "rationale": "Malignant SVC obstruction impedes venous drainage from the upper body, producing facial, neck and arm edema, and sometimes dilated superficial chest veins and dyspnea. Central lung tumors can externally compress or invade the vessel; associated thrombosis may also contribute. The syndrome has nonmalignant causes as well. (PMIDs 16523051, 12628882.)",
           "choiceRationales": {
-            "A": "**<u>Hypercalcemia</u>**: Hypercalcemia is a paraneoplastic effect.",
-            "B": "**<u>Face and arm swelling</u>**: SVC compression causes face and arm swelling with dilated neck and chest veins.",
-            "C": "**<u>Ptosis, miosis and anhidrosis</u>**: Ptosis and miosis are Horner syndrome from a Pancoast tumor.",
-            "D": "**<u>Digital clubbing</u>**: Clubbing is not due to SVC obstruction."
+            "A": "Hypercalcemia may be a paraneoplastic manifestation, but it does not reflect upper-body venous congestion.",
+            "B": "Blocked SVC drainage raises venous pressure upstream, causing facial, neck and upper-extremity swelling.",
+            "C": "Ptosis, miosis and anhidrosis describe Horner syndrome, another possible manifestation of an apical lung tumor.",
+            "D": "Clubbing may accompany lung cancer but does not explain obstruction-related venous edema."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -10263,12 +10263,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "A keratin-filled middle ear cyst",
-          "rationale": "It is linked to chronic otitis media and can erode bone. It is lined by keratinizing squamous epithelium.",
+          "rationale": "A cholesteatoma consists of keratinizing stratified squamous epithelium with accumulated keratin debris in the middle ear or mastoid. Acquired lesions often develop from tympanic membrane retraction and chronic otitis media. Inflammatory and bone-resorptive processes may erode the ossicles or adjacent bone. It is a locally destructive nonneoplastic lesion, not primarily a cholesterol deposit. (PMIDs 15906508, 36883320, 985197.)",
           "choiceRationales": {
-            "A": "**<u>A benign neoplasm of the middle ear</u>** and **<u>A tumor of the inner ear</u>**: Cholesteatoma is not a true neoplasm.",
-            "B": "**<u>A benign neoplasm of the middle ear</u>** and **<u>A tumor of the inner ear</u>**: Cholesteatoma is not a true neoplasm.",
-            "C": "**<u>A keratin-filled middle ear cyst</u>**: Cholesteatoma is a cyst lined by keratinizing squamous epithelium that can erode bone.",
-            "D": "**<u>A deposit of cholesterol crystals</u>**: Despite its name, it is filled with keratin, not cholesterol."
+            "A": "Cholesteatoma is a nonneoplastic keratinizing lesion that may be locally destructive.",
+            "B": "It is not a true inner-ear tumor; the characteristic lesion occurs in the middle ear or mastoid.",
+            "C": "The best description is accumulated keratin surrounded by keratinizing squamous epithelium.",
+            "D": "Despite its name, keratin debris rather than cholesterol crystals defines this lesion."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

@@ -1780,6 +1780,15 @@
       s = lines.slice(0, -2).join(' ').replace(QC_LEAD, '') + ' (1) ' + lines[lines.length - 2].replace(/^1\s*[.)]\s*/, '') + ' (2) ' + lines[lines.length - 1].replace(/^2\s*[.)]\s*/, '');
     }
     var mm;
+    /* "Quantitative comparison of (1) X versus (2) Y for: Z" and
+       "Compare first- versus second-generation H1 antagonists for: Z" */
+    if ((mm = /^\s*(?:(?:quantitative(?:ly)?\s+compar(?:e|ison)\s+)?of\s+|compare\s+)(?:\(\s*1\s*\)\s*)?(.+?)\s+(?:versus|vs\.?)\s+(?:\(\s*2\s*\)\s*)?(.+?)(?:\s+(?:for|regarding|in terms of|according to)\s*|\s*\([^()]*\)\s*):\s*(.+)$/i.exec(s))) {
+      var c1 = mm[1], c2 = mm[2];
+      if (/-$/.test(c1)) c1 = c1 + c2.replace(/^[^-\s]+-/, '');
+      return qcDone(mm[3], c1, c2, kind);
+    }
+    /* "Compare 1st generation vs 2nd generation H1 antagonists BLOCKADE OF AUTONOMIC RECEPTORS" (key already stripped) */
+    if ((mm = /^\s*[Cc]ompare\s+(.+?)\s+(?:vs\.?|versus)\s+(.+?)\s+([A-Z][A-Z0-9 ,\/-]{4,})$/.exec(s))) return qcDone(mm[3].charAt(0) + mm[3].slice(1).toLowerCase(), mm[1], mm[2], kind);
     /* "Item 1: X. Item 2: Y. If item 1 increases …" */
     if ((mm = /item\s*1\s*:\s*(.+?)\.\s*item\s*2\s*:\s*(.+?)\.\s*(.*)$/i.exec(s))) return qcDone(mm[3], mm[1], mm[2], kind);
     /* "if X increases, what happens to Y" with no markers */
@@ -1803,10 +1812,10 @@
     }
     else if (/\(\s*1\s*\)\s*(?:vs\.?|versus|and|or)\b/i.test(s) && (m = /^(.*?)\s*\(\s*1\s*\)\s*(?:vs\.?|versus|and|or)\s+(.+?)\s*\(\s*2\s*\)\s*(.*)$/i.exec(s))) {
       var head = m[1], cut = -1, sepLen = 0;
-      [':', ' — ', ' – ', ' for ', ' to ', ' between ', ' at '].forEach(function (sep) { var at2 = head.toLowerCase().lastIndexOf(sep); if (at2 > cut) { cut = at2; sepLen = sep.length; } });
-      prompt = cut >= 0 ? head.slice(0, cut) : ''; item1 = cut >= 0 ? head.slice(cut + sepLen) : head; item2 = m[2].replace(/^with\s+/i, function (w) { return /\bwith\b/i.test(item1) ? '' : w; });
+      [':', ' — ', ' – ', ' for ', ' to ', ' between ', ' at ', ' of '].forEach(function (sep) { var at2 = head.toLowerCase().lastIndexOf(sep); if (at2 > cut) { cut = at2; sepLen = sep.length; } });
+      prompt = (cut >= 0 ? head.slice(0, cut) : '').replace(/^\s*(?:quantitatively\s+)?compare\s+/i, ''); item1 = cut >= 0 ? head.slice(cut + sepLen) : head; item2 = m[2].replace(/^with\s+/i, function (w) { return /\bwith\b/i.test(item1) ? '' : w; });
     }
-    else if ((m = /^(.*?)\(\s*(?:1|i)\s*\)\s*(.+?)\s*(?:;|,)?\s*(?:vs\.?|versus|and)?\s*\(\s*(?:2|ii)\s*\)\s*(.+)$/i.exec(s))) { prompt = m[1]; item1 = m[2]; item2 = m[3]; }
+    else if ((m = /^(.*?)\(\s*(?:1|i)\s*\)\s*(.+?)\s*(?:;|,)?\s*(?:vs\.?|versus|and|with|to|compared with)?\s*\(\s*(?:2|ii)\s*\)\s*(.+?)\.?$/i.exec(s))) { prompt = m[1].replace(/,?\s*(?:quantitatively\s+)?compare\s*$/i, ''); item1 = m[2]; item2 = m[3]; }
     else if ((m = /^(.*?)(?:^|[\s:])1\s*[.)]\s+(.+?)\s+2\s*[.)]\s+(.+)$/i.exec(s))) { prompt = m[1]; item1 = m[2]; item2 = m[3]; }
     else if ((m = /^(.*?)\b([^:;]+?)\s*\(\s*1\s*\)\s*(?:vs\.?|versus|and|compared with)\s*([^:;]+?)\s*\(\s*2\s*\)\s*(.*)$/i.exec(s))) { prompt = m[1] + ' ' + m[4]; item1 = m[2]; item2 = m[3]; }
     else return null;
@@ -2097,6 +2106,8 @@
       if (ans) choiceCut[key] = ans.fileId;
     }
     if (q.imageFileId) figure.unshift(q.imageFileId);
+    /* figures the bank lists but the download leaves out */
+    if (!figure.length && typeof SX_ADD_QFIG === 'object' && SX_ADD_QFIG[String(q.id)]) figure.push(SX_ADD_QFIG[String(q.id)]);
     return {
       id: String(q.id), raw: q, o: i, ty: ty, open: open, letters: letters, key: key,
       yr: yearOf(q), sh: shiftOf(q, subj), tp: lessonName(q, subj),
@@ -4067,7 +4078,12 @@
     var a = idx, b = idx;
     while (a > 0 && b - a + 1 < SXG_MAX && sxgBank(view[a - 1]) === key) a--;
     while (b < view.length - 1 && b - a + 1 < SXG_MAX && sxgBank(view[b + 1]) === key) b++;
-    var rows = view.slice(a, b + 1);
+    var rows = sxgOrder(view.slice(a, b + 1));
+    if (rows.some(function (v, k) { return v !== view[a + k]; })) {
+      var cur = view[idx];
+      Array.prototype.splice.apply(view, [a, rows.length].concat(rows));
+      idx = view.indexOf(cur);
+    }
     if (b > a) return { a: a, b: b, rows: rows, ls: rows[0].letters, parts: sxgParts(rows) };
     /* A lone item (Repeats only, SBR mode, shuffle, or a filter that splits the
        set) keeps the same layout: the instruction comes from its set mates. */
@@ -4076,6 +4092,14 @@
     var from = Math.max(0, Math.min(at - 7, mates.length - SXG_MAX)), part = sxgParts(mates.slice(from, from + SXG_MAX));
     return { a: a, b: b, rows: rows, ls: rows[0].letters, solo: true, parts: { prompt: part.prompt, items: [part.items[at - from]], exactInstruction: part.exactInstruction } };
   }
+  /* Dec 29: a set split across two imports (P0500-38/41 and N39/N40) shows
+     its items in printed order, read from each id's item number. */
+  function sxgOrder(rows) {
+    var num = rows.map(function (q) { var m = /(?:-|N|Q)(\d{1,3})(?:-[0-9a-f]{6})?(?:-[A-Z]+)*$/.exec(String(q.id)); return m ? +m[1] : NaN; });
+    if (num.some(isNaN) || new Set(num).size !== num.length) return rows;
+    return rows.map(function (q, i) { return [num[i], q]; }).sort(function (x, y) { return x[0] - y[0]; }).map(function (x) { return x[1]; });
+  }
+  var SX_ADD_QFIG = { 'SF26-P0500-N39-e0f923': '1i_voiLWE4a3rpNLALOMLRSqGdOLo-tb3', 'SF26-P0500-N40-36d93c': '1i_voiLWE4a3rpNLALOMLRSqGdOLo-tb3', 'PHA-SCSS-DIU-P0500-38': '1i_voiLWE4a3rpNLALOMLRSqGdOLo-tb3', 'PHA-SCSS-DIU-P0500-41': '1i_voiLWE4a3rpNLALOMLRSqGdOLo-tb3' };
   var sxgMateIx = null;
   function sxgMates(key) {
     if (!sxgMateIx || sxgMateIx.d !== D || sxgMateIx.n !== D.length) {

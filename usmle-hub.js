@@ -2171,7 +2171,7 @@
     }).map(prep);
   }
   // Keep the prior complete-bank local progress namespace; no login is required.
-  var NBPC={},NBPC_V='1';
+  var NBPC={},NBPC_V='2';
   // Existing NBMSOM source display only: explicit labelled explanations may
   // be moved under the named choices. Never infer an unlabelled distractor.
   function nbSourceChoiceBlocks(value,opts,why,authored) {

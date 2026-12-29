@@ -599,6 +599,33 @@
         "page": 194,
         "sourceItem": "Aleppo 2014 Q83"
       }
+    ],
+    "MOCK-RECON-ALEP14-P197-EBV-FIG": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60197-1.jpg",
+        "phase": "question",
+        "caption": "Peripheral blood smear (source photomicrograph).",
+        "page": 197,
+        "sourceItem": "Aleppo 2014 Q114"
+      }
+    ],
+    "MOCK-RECON-ALEP14-P201-INCIDENCE-FIG": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60202-1.jpg",
+        "phase": "question",
+        "caption": "Study follow-up diagram (approximate chart recreated by the source author).",
+        "page": 202,
+        "sourceItem": "Aleppo 2014 Q142"
+      }
+    ],
+    "MOCK-RECON-ALEP14-P204-HAND-EXTENSOR-FIG": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60204-1.jpg",
+        "phase": "question",
+        "caption": "Hand radiograph showing the indicated distal phalanx (source-supplied analogue).",
+        "page": 204,
+        "sourceItem": "Aleppo 2014 Q158"
+      }
     ]
   },
   "displayCorrections": {

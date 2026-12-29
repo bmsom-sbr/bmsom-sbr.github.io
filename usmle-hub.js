@@ -1799,7 +1799,7 @@
     if (!S || !S.fl) return;
     var ch = false, now = Date.now();
     Object.keys(S.fl).forEach(function (id) { var f = S.fl[id]; if (f && f.t && !f.d && coteFixed(id, f.t)) { S.fl[id] = { t: now, n: f.n || '', d: 1 }; ch = true; } });
-    if (ch) { try { flagMirror(); } catch (e) {} save(); }
+    if (ch) { try { flagMirror(); } catch (e) {} save(); coteAcct(true); }
   }
   try {
     fetch('/cote-fixed.json?t=' + Math.floor(Date.now() / 60000), { cache: 'no-cache', credentials: 'omit' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
@@ -1827,7 +1827,28 @@
     S.fl = S.fl || {};
     var o = S.fl[q.id] || {};
     S.fl[q.id] = { t: Date.now(), n: note == null ? (o.n || '') : String(note).trim().slice(0, 300), d: on ? 0 : 1 };
-    flagMirror(); save();
+    flagMirror(); save(); coteAcct(true);
+  }
+  /* Dec 29: COTE reports also go to the signed-in account (key cote.<bank>), so they can be read and
+     fixed without copying them out of the device. Read, merge (newer wins), then write. */
+  var coteAcctAt = {}, coteAcctBusy = false;
+  function coteAcct(push) {
+    var run = bridge(), subj = SUBJ, st = S; if (!run || !token() || !subj || !st) return;
+    if (!push && coteAcctAt[subj]) return;
+    if (coteAcctBusy) { setTimeout(function () { coteAcct(push); }, 3000); return; }
+    coteAcctBusy = true; coteAcctAt[subj] = Date.now();
+    var done = function () { coteAcctBusy = false; };
+    run.withSuccessHandler(function (res) {
+      var acc = (res && res.data && res.data.fl) || {}, ch = false;
+      st.fl = st.fl || {};
+      Object.keys(acc).forEach(function (id) { var n = acc[id], o = st.fl[id];
+        if (Array.isArray(n) && (!o || n[0] > (o.t || 0))) { st.fl[id] = { t: n[0], n: n[1] || '', d: n[2] ? 1 : 0 }; ch = true; } });
+      if (ch && S === st) { try { flagMirror(); save(); soft(); } catch (e) {} }
+      var mine = {}, diff = !push ? false : true;
+      Object.keys(st.fl).forEach(function (id) { var f = st.fl[id]; if (f && f.t) { mine[id] = [f.t, String(f.n || '').slice(0, 300), f.d ? 1 : 0]; var a = acc[id]; if (!a || a[0] !== f.t || a[2] !== (f.d ? 1 : 0)) diff = true; } });
+      if (!diff) { done(); return; }
+      run.withSuccessHandler(done).withFailureHandler(done).saveMyStudyProgress({ authToken: token(), key: 'cote.' + subj, data: { v: 1, fl: mine }, clientUpdatedAt: new Date().toISOString() });
+    }).withFailureHandler(done).getMyStudyProgress(token(), 'cote.' + subj);
   }
   function flagCount() { var all = flagStore(), n = 0; Object.keys(all).forEach(function (k) { n += Object.keys(all[k] || {}).length; }); return n; }
   function flagText() {
@@ -1845,7 +1866,7 @@
     if (!open) { pn.hidden = true; pn.innerHTML = ''; return; }
     var n = flagCount();
     pn.hidden = false;
-    pn.innerHTML = '<p><strong>' + n + ' COTE question' + (n === 1 ? '' : 's') + '</strong> on this device, every bank. Copy them and paste them in your chat so they get fixed.</p>' +
+    pn.innerHTML = '<p><strong>' + n + ' COTE question' + (n === 1 ? '' : 's') + '</strong> on this device, every bank. When you are signed in they are saved to your account and get fixed from there, and each one clears once its question is fixed.</p>' +
       '<textarea id="usFlagsText" readonly aria-label="COTE questions">' + esc(flagText()) + '</textarea>' +
       '<div class="usFlagAct"><button class="usBtn" id="usFlagsCopy">Copy</button><button class="usBtn" id="usFlagsClose">Close</button></div>';
   }
@@ -2058,6 +2079,7 @@
     el.innerHTML = S.tab === 'sbr' ? ucWrap(html) : html;
     try { padMount(); usElimDecorate(); } catch (e) {}
     try { if (S && S !== coteSweptS) { coteSweptS = S; coteSweep(); } } catch (e) {}
+    try { coteAcct(false); } catch (e) {}
     if (S.tab === 'sbr') ucScroll();
     sideFollowNow();
     var inp = $('#usIdIn'); if (inp && document.activeElement && document.activeElement.closest && document.activeElement.closest('#usHub')) inp.focus({ preventScroll: true });

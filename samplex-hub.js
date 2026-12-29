@@ -3073,7 +3073,7 @@
     if (!open) { pn.hidden = true; pn.innerHTML = ''; return; }
     var n = flagCount();
     pn.hidden = false;
-    pn.innerHTML = '<p><strong>' + n + ' COTE question' + (n === 1 ? '' : 's') + '</strong> on this device, every subject. Copy them and paste them in your chat so they get fixed.</p>' +
+    pn.innerHTML = '<p><strong>' + n + ' COTE question' + (n === 1 ? '' : 's') + '</strong> on this device, every subject. When you are signed in they are saved to your account and get fixed from there, and each one clears once its question is fixed.</p>' +
       '<textarea id="sxFlagsText" readonly aria-label="COTE questions">' + esc(flagText()) + '</textarea>' +
       '<div class="sxFlagAct" style="display:flex;gap:6px;margin-top:8px"><button class="sxBtn" id="sxFlagsCopy">Copy</button><button class="sxBtn" id="sxFlagsClose">Close</button></div>';
   }

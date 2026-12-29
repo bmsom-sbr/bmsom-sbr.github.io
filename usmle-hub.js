@@ -142,6 +142,7 @@
     '#usHub .usGh{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mute);font-weight:700;margin-bottom:8px}',
     '#usHub .usGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(36px,1fr));gap:5px;max-height:240px;overflow-y:auto;overflow-x:hidden;padding:2px;scrollbar-color:var(--line2) var(--p);scrollbar-width:thin}',
     '#usHub .usSq{width:100%;padding:0;line-height:30px;text-align:center;border:1px solid var(--line);background:var(--p2);border-radius:3px;height:32px;font-size:11.5px;font-weight:700;color:var(--mute)}',
+    /* Dec 29: answered squares are green or red in every set, as in Year 2; ungraded study items still stay out of scores */
     '#usHub .usSq.s-ok{background:#2f855a;border-color:#2f855a;color:#fff} #usHub .usSq.s-bad{background:#c2414b;border-color:#c2414b;color:#fff}#usHub .usSq.s-seen{background:var(--lbg);border-color:var(--blue);color:var(--lfg)}',
     '#usHub .usSq.s-st{box-shadow:inset 0 -3px 0 #e0a92a}',
     '#usHub .usSq.s-cur{outline:2px solid var(--blue);outline-offset:1px;color:var(--blue)}',
@@ -1428,7 +1429,7 @@
     var from = gridPage * GRID_PAGE, to = Math.min(view.length, from + GRID_PAGE);
     g.innerHTML = view.slice(from, to).map(function (q, k) {
       var i = from + k, x = S.ans[q.id];
-      return '<button class="usSq ' + (x ? (!isGraded(q) ? 's-seen' : x.ok ? 's-ok' : 's-bad') : '') + (S.star[q.id] ? ' s-st' : '') + (i === idx ? ' s-cur' : '') + '" data-i="' + i + '" title="' + esc(q.yr + ' · ' + q.tp + (!isGraded(q) ? ' · Ungraded practice' : '')) + '">' + (i + 1) + '</button>';
+      return '<button class="usSq ' + (x ? (x.ok ? 's-ok' : 's-bad') : '') + (S.star[q.id] ? ' s-st' : '') + (i === idx ? ' s-cur' : '') + '" data-i="' + i + '" title="' + esc(q.yr + ' · ' + q.tp + (!isGraded(q) ? ' · Ungraded practice' : '')) + '">' + (i + 1) + '</button>';
     }).join('');
     var gp = $('#usGpage');
     if (gp) gp.innerHTML = pages > 1
@@ -1686,7 +1687,7 @@
     var dots = '';
     for (var j = from; j <= to; j++) {
       var r = ucRec(view[j]);
-      dots += '<button type="button" class="usSq' + (r ? (!isGraded(view[j]) ? ' s-seen' : r.ok ? ' s-ok' : ' s-bad') : '') + (S.star[view[j].id] ? ' s-st' : '') + (j === idx ? ' s-cur' : '') + '" data-i="' + j + '" aria-label="Question ' + (j - from + 1) + ' of this concept' + (!isGraded(view[j]) ? ', ungraded practice' : '') + '">' + (j - from + 1) + '</button>';
+      dots += '<button type="button" class="usSq' + (r ? (r.ok ? ' s-ok' : ' s-bad') : '') + (S.star[view[j].id] ? ' s-st' : '') + (j === idx ? ' s-cur' : '') + '" data-i="' + j + '" aria-label="Question ' + (j - from + 1) + ' of this concept' + (!isGraded(view[j]) ? ', ungraded practice' : '') + '">' + (j - from + 1) + '</button>';
     }
     ucSide = ucOutlineHtml(lessons, L, c);
     var pct = L.total ? Math.round(100 * L.done / L.total) : 0;

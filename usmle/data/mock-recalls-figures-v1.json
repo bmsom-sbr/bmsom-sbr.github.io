@@ -707,6 +707,83 @@
         "page": 236,
         "sourceItem": "Siddhi Q123 (repeated copy)"
       }
+    ],
+    "MOCK-RECON-A2014-Q409": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60238-1.jpg",
+        "phase": "rationale",
+        "caption": "Source teaching schematic of downstream RAS activation and anti-EGFR resistance.",
+        "page": 238,
+        "sourceItem": "Unlabeled review notes Q3"
+      }
+    ],
+    "MOCK-RECON-NOTES-P238-Q05-XANTHOMAS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60238-2.jpg",
+        "phase": "question",
+        "caption": "Photographs of three skin lesion patterns.",
+        "page": 238,
+        "sourceItem": "Unlabeled review notes Q5"
+      }
+    ],
+    "MOCK-RECON-NOTES-P239-Q09-NUCLEAR-ENVELOPE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60239-1.jpg",
+        "phase": "rationale",
+        "caption": "Source diagram of nuclear envelope breakdown and reassembly during mitosis.",
+        "page": 239,
+        "sourceItem": "Unlabeled review notes Q9"
+      }
+    ],
+    "MOCK-RECON-NOTES-P239-Q11-HESSELBACH-BORDER": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60239-2.jpg",
+        "phase": "rationale",
+        "caption": "Source table of inguinal hernia landmarks.",
+        "page": 239,
+        "sourceItem": "Unlabeled review notes Q11"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60239-3.jpg",
+        "phase": "rationale",
+        "caption": "Source diagram of Hesselbach's triangle and inguinal anatomy.",
+        "page": 239,
+        "sourceItem": "Unlabeled review notes Q11"
+      }
+    ],
+    "MOCK-RECON-NOTES-P240-Q17-MEDULLARY-PYRAMID": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60240-1.jpg",
+        "phase": "rationale",
+        "caption": "Labeled medullary cross-section schematic.",
+        "page": 240,
+        "sourceItem": "Unlabeled review notes Q17"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60240-2.jpg",
+        "phase": "rationale",
+        "caption": "Labeled medullary cross-section specimen.",
+        "page": 240,
+        "sourceItem": "Unlabeled review notes Q17"
+      }
+    ],
+    "MOCK-RECON-NOTES-P240-Q20-BICEPS-TENDON": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60240-3.jpg",
+        "phase": "rationale",
+        "caption": "Source schematic of the long head of the biceps tendon and tenosynovitis.",
+        "page": 240,
+        "sourceItem": "Unlabeled review notes Q20"
+      }
+    ],
+    "MOCK-RECON-NOTES-P241-Q25-SCALENE-PLEXUS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60241-1.jpg",
+        "phase": "rationale",
+        "caption": "Source diagram of the brachial plexus and scalene muscles.",
+        "page": 241,
+        "sourceItem": "Unlabeled review notes Q25"
+      }
     ]
   },
   "displayCorrections": {

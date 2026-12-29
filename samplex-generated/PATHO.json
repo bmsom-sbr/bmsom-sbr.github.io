@@ -949,12 +949,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Lymphocytes, macrophages and repair",
-          "rationale": "Fibrosis and new vessels are common in chronic inflammation.",
+          "rationale": "Chronic inflammation features persistence of predominantly mononuclear inflammatory cells (macrophages, lymphocytes and often plasma cells), tissue damage and concurrent repair. Repair may involve angiogenesis and collagen deposition; the degree of fibrosis varies. Acute and chronic inflammatory features can overlap. (Duke Pathology, Inflammation I; Northeast College Visual Integrated Pathology Laboratory.)",
           "choiceRationales": {
-            "A": "**<u>Neutrophils with edema and fibrin exudation</u>** and **<u>Sudden onset and short duration</u>**: Neutrophils, edema, fibrin, sudden onset and short duration describe acute inflammation.",
-            "B": "**<u>Absence of any fibrosis</u>**: Fibrosis is common in chronic inflammation.",
-            "C": "**<u>Neutrophils with edema and fibrin exudation</u>** and **<u>Sudden onset and short duration</u>**: Neutrophils, edema, fibrin, sudden onset and short duration describe acute inflammation.",
-            "D": "**<u>Lymphocytes, macrophages and repair</u>**: Chronic inflammation has lymphocytes, macrophages and ongoing repair with fibrosis."
+            "A": "Neutrophil-rich edema and fibrinous exudate favor an acute inflammatory component.",
+            "B": "Fibrosis may develop as persistent injury triggers repair, but not every chronic lesion is fibrotic.",
+            "C": "Rapid onset and relatively short duration are characteristic of acute inflammation.",
+            "D": "Mononuclear inflammation with ongoing damage and repair is characteristic of chronic inflammation."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4796,12 +4796,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Same mutation, varied severity",
-          "rationale": "Incomplete penetrance is when some carriers have no disease.",
+          "rationale": "Variable expressivity is variation in the manifestations or severity among affected individuals who share a genetic condition, including carriers of the same pathogenic variant. Reduced penetrance instead means some carriers never manifest the phenotype. The two phenomena can occur together. (MedlinePlus Genetics, Reduced penetrance and variable expressivity.)",
           "choiceRationales": {
-            "A": "**<u>Same mutation, varied severity</u>**: Variable expressivity means the same mutation gives different severity in carriers.",
-            "B": "**<u>Some mutation carriers are unaffected</u>**: Unaffected carriers reflect incomplete penetrance.",
-            "C": "**<u>Only males are affected</u>**: Only males affected suggests X-linked inheritance.",
-            "D": "**<u>Both alleles must be mutated</u>**: Needing both alleles mutated is recessive inheritance."
+            "A": "Affected carriers may have different features or severity even with the same variant.",
+            "B": "Unaffected carriers illustrate reduced penetrance rather than variable expressivity.",
+            "C": "Sex-limited presentation or sex-linked inheritance is a separate issue; variable expressivity is not restricted to males.",
+            "D": "Autosomal dominant conditions generally require one pathogenic allele, whereas autosomal recessive conditions generally require pathogenic variants on both alleles."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4827,12 +4827,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Fibrillin-1",
-          "rationale": "Fibrillin-1 loss raises TGF-beta activity. Aortic root dilation and lens dislocation are typical.",
+          "rationale": "Pathogenic variants in FBN1 cause Marfan syndrome by disrupting fibrillin-1-rich extracellular microfibrils and their mechanical and signaling functions. Altered regulation of TGF-β signaling can contribute to disease; aortic root enlargement and ectopia lentis are characteristic findings. (PMIDs 16905551, 12598898.)",
           "choiceRationales": {
-            "A": "Osteogenesis imperfecta.",
-            "B": "Classic Ehlers-Danlos.",
-            "C": "Williams syndrome.",
-            "D": ""
+            "A": "Type I collagen is a different structural protein; COL1A1 and COL1A2 variants cause many forms of osteogenesis imperfecta.",
+            "B": "Type V collagen defects are associated with classical Ehlers-Danlos syndrome.",
+            "C": "ELN variants affect elastin and cause a different group of elastic tissue disorders.",
+            "D": "FBN1 encodes fibrillin-1, a component of extracellular microfibrils altered in Marfan syndrome."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4856,12 +4856,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Aortic dissection",
-          "rationale": "Cystic medial degeneration weakens the aorta.",
+          "rationale": "Aortic dissection is the classic potentially fatal complication among the choices. Fibrillin-associated disruption of aortic wall integrity predisposes to progressive root enlargement and dissection or rupture. Aortic disease is a major cause of mortality, although modern monitoring and treatment reduce risk and other cardiac or respiratory causes of death occur. (PMIDs 30393980, 32130918.)",
           "choiceRationales": {
-            "A": "Not fatal.",
-            "B": "Not fatal.",
-            "C": "",
-            "D": "Not the usual cause."
+            "A": "Ectopia lentis can impair vision but does not explain the classic aortic mortality risk.",
+            "B": "Joint instability is a connective tissue feature, not the usual lethal complication.",
+            "C": "Dissection can disrupt blood flow or lead to rupture, making it the characteristic life-threatening aortic event.",
+            "D": "Spontaneous pneumothorax can occur and may be serious, but aortic dissection is the best listed answer."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

@@ -698,6 +698,15 @@
         "page": 217,
         "sourceItem": "Anusha Q55"
       }
+    ],
+    "MOCK-RECON-SIDDHI-P236-BRUGADA-FIG": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60236-brugada.jpg",
+        "phase": "question",
+        "caption": "Right precordial ECG leads (source-supplied schematic).",
+        "page": 236,
+        "sourceItem": "Siddhi Q123 (repeated copy)"
+      }
     ]
   },
   "displayCorrections": {

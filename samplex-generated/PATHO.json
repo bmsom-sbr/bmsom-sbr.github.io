@@ -1674,12 +1674,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "IFN-γ from Th1 cells",
-          "rationale": "IFN-gamma activates macrophages, which may fuse into giant cells.",
+          "rationale": "Th1-derived interferon-γ is a major signal for classical macrophage activation in tuberculosis. Activated macrophages acquire epithelioid morphology and may form multinucleated giant cells in granulomas. TNF and other signals also help organize and maintain granulomas. IFN-γ alone does not guarantee microbial clearance. (PMIDs 8143065, 9574555, 9788810.)",
           "choiceRationales": {
-            "A": "**<u>IFN-γ from Th1 cells</u>**: IFN-γ from Th1 cells activates macrophages into epithelioid cells and giant cells.",
-            "B": "**<u>IgE from plasma cells</u>**: IgE mediates allergy, not granulomas.",
-            "C": "**<u>IL-4 from Th2 cells</u>**: IL-4 promotes alternative macrophage activation and allergy.",
-            "D": "**<u>IL-10 from regulatory T cells</u>**: IL-10 suppresses macrophage activation."
+            "A": "IFN-γ from Th1 cells activates macrophages in the antimycobacterial cellular response; this is the best listed cytokine.",
+            "B": "IgE is an antibody most closely associated with immediate hypersensitivity and antihelminth immunity, not the classic macrophage activation signal in tuberculous granulomas.",
+            "C": "IL-4 promotes type 2 immunity and alternative macrophage activation rather than the classical Th1 response to tuberculosis.",
+            "D": "IL-10 generally limits inflammatory macrophage responses; it is not the main activating signal sought here."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4305,12 +4305,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "G1 to S checkpoint",
-          "rationale": "G1 to S checkpoint defects (RB, p53) are the more important ones in cancer.",
+          "rationale": "The G1/S restriction and DNA damage response pathways are major sites of oncogenic disruption. RB normally restrains E2F-dependent S-phase entry; p53 can induce p21 after DNA damage and thereby inhibit cyclin-dependent kinases. Abnormalities of these pathways are common in cancer, but no checkpoint is universally the most important in every tumor. (PMIDs 29625050, 27196769.)",
           "choiceRationales": {
-            "A": "**<u>G1 to S checkpoint</u>**: Most cancers carry defects in the G1 to S checkpoint, usually through RB or p53 pathway changes.",
-            "B": "**<u>G2 to M checkpoint</u>** and **<u>Spindle assembly (metaphase to anaphase) checkpoint</u>**: The G2 to M and spindle checkpoints matter, but the lecture stressed G1 to S as the more important one.",
-            "C": "**<u>G2 to M checkpoint</u>** and **<u>Spindle assembly (metaphase to anaphase) checkpoint</u>**: The G2 to M and spindle checkpoints matter, but the lecture stressed G1 to S as the more important one.",
-            "D": "**<u>G0 to G1 transition</u>**: G0 to G1 is entry into the cycle, not the key checkpoint lost in cancer."
+            "A": "The G1/S checkpoint is the classic best answer because RB/E2F and p53/p21 regulation helps prevent inappropriate entry into DNA replication.",
+            "B": "The G2/M checkpoint also protects genome integrity by delaying mitosis when replication is incomplete or DNA is damaged.",
+            "C": "The spindle checkpoint helps prevent chromosome missegregation; its disruption can contribute to aneuploidy, although it is not the classic RB/p53-associated checkpoint.",
+            "D": "G0-to-G1 describes exit from quiescence and entry into the cycle; growth signals matter, but this is not the classic G1/S checkpoint."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -6041,12 +6041,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Are often multiple and appear on the palms and soles",
-          "rationale": "Chronic arsenic: cancers of lung, bladder and skin; skin tumors multiple, on palms and soles.",
+          "rationale": "Chronic inorganic arsenic exposure is associated with multiple nonmelanoma skin cancers, including squamous cell carcinoma in situ (Bowen disease), invasive squamous carcinoma and basal cell carcinoma. Unlike the usual ultraviolet-associated distribution, arsenic-related lesions can occur on protected trunk and extremity skin, including palms and soles. Palmoplantar hyperkeratosis is characteristic but is not itself proof of cancer. (ATSDR Arsenic Toxicity, Physiologic Effects; PMID 1687057.)",
           "choiceRationales": {
-            "A": "**<u>Are often multiple and appear on the palms and soles</u>**: Arsenic-related skin tumors are often multiple and usually on the palms and soles.",
-            "B": "**<u>Arise singly on sun-exposed skin of the face and the back of the neck</u>**: Single lesions on sun-exposed face and neck are the sunlight pattern.",
-            "C": "**<u>Are always melanomas</u>**: Arsenic causes mainly squamous and basal cell carcinomas, not only melanomas.",
-            "D": "**<u>Never become malignant</u>**: Cancer is the most serious consequence of chronic arsenic exposure."
+            "A": "Multiple lesions involving palms, soles or other non-sun-exposed sites are a recognized arsenic-associated pattern, making this the best listed choice; distribution is not exclusive.",
+            "B": "Sun-associated carcinomas tend to occur on ultraviolet-exposed sites, but they may also be multiple; this does not characterize the arsenic-associated distribution.",
+            "C": "Arsenic-associated cancers include basal and squamous cell carcinoma, not exclusively melanoma.",
+            "D": "Arsenic can cause malignant neoplasms; keratotic lesions may precede nonmelanoma skin cancer."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -6412,12 +6412,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Ventricular fibrillation",
-          "rationale": "Electrical injury: burns, or ventricular fibrillation and cardiac or respiratory center failure; severity depends on amperage, duration and path.",
+          "rationale": "Electrical injury may cause fatal ventricular fibrillation by interfering directly with myocardial electrical activity. Cardiac arrest may occur even when skin burns are not prominent. Other complications vary with the exposure and tissue injured, and ventricular fibrillation is not inevitable. An adult emergency-department series documented ventricular fibrillation and other rhythms after electrical accidents. (PMID 30771067.)",
           "choiceRationales": {
-            "A": "**<u>Fat embolism</u>**: Fat embolism follows long bone fractures.",
-            "B": "**<u>Ventricular fibrillation</u>**: Current disrupts nerve impulse conduction, causing ventricular fibrillation or cardiac and respiratory center failure.",
-            "C": "**<u>Air embolism</u>**: Air embolism follows decompression or entry of air into veins.",
-            "D": "**<u>Disseminated intravascular coagulation</u>**: DIC is not the classic way electrical current kills."
+            "A": "Fat embolism is most characteristically associated with major skeletal trauma rather than the immediate cardiac electrical effect.",
+            "B": "Ventricular fibrillation disrupts coordinated ventricular contraction and can cause immediate cardiac arrest after electrical injury.",
+            "C": "Air embolism involves gas entering the circulation or forming during decompression; it does not explain the typical cardiac effect of electrical injury.",
+            "D": "Severe tissue injury can trigger systemic coagulation abnormalities, but this is not the classic immediate lethal rhythm mechanism."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

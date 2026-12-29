@@ -1369,7 +1369,8 @@
     h += '<div class="sxOlKey" aria-hidden="true"><span><b class="s-29">29</b>2029</span><span><b class="s-28">28</b>2028</span><span><b class="s-emp">📌</b>Lec</span></div>';
     /* Lessons sit under their shifting (the lesson's own shift from the
        subject's lesson list, the 2028 samplex split), shown as headings. */
-    var shOf = function (x) { var best = '', n = 0; Object.keys(x.shc || {}).forEach(function (t) { if (x.shc[t] > n) { n = x.shc[t]; best = t; } }); return best || 'Other'; };
+    var y3o = !!year3Subject(SUBJ);
+    var shOf = function (x) { if (y3o) return 'Other'; var best = '', n = 0; Object.keys(x.shc || {}).forEach(function (t) { if (x.shc[t] > n) { n = x.shc[t]; best = t; } }); return best || 'Other'; };
     var order = lessons.map(function (x, k) { return { x: x, k: k, s: shOf(x) }; });
     order.sort(function (a, b) { return (a.s === 'Other') - (b.s === 'Other') || (parseInt(a.s, 10) || 9) - (parseInt(b.s, 10) || 9) || a.k - b.k; });
     var multiSh = order.some(function (o) { return o.s !== order[0].s; }), lastSh = null;

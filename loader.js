@@ -48,7 +48,7 @@
       '<script src="/microbiology-reviewer-link.js?v=samplex" defer><\/script>' +
       '<script src="/samplex-repeat-evidence.js?v=2" defer><\/script>' +
       '<script src="/samplex-hub.js?v=218-cote-fix" defer><\/script>' +
-      '<script src="/lesson-notes.js?v=111" defer><\/script>' +
+      '<script src="/lesson-notes.js?v=112" defer><\/script>' +
       '<script src="/year3-hub.js?v=13" defer><\/script>' +
       '<script src="/bmsom-study-tips.js?v=3" defer><\/script>' +
       '<script src="/usmle-hub.js?v=71-cote-acct" defer><\/script>' +
@@ -66,7 +66,7 @@
     if (checkForUpdate) {
       inject += '<script>addEventListener("load",function(){setTimeout(function(){' +
         'window.__bmsomCheckForUpdate&&window.__bmsomCheckForUpdate();},5000);});<\/script>' +
-        '<script src="loader.js?v=recall-wording-72" data-role="updater"><\/script>';
+        '<script src="loader.js?v=recall-wording-73" data-role="updater"><\/script>';
     }
     var out = /<head[^>]*>/i.test(html)
       ? html.replace(/<head[^>]*>/i, function (m) { return m + inject; })

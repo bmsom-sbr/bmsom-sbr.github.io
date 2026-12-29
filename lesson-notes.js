@@ -2214,15 +2214,27 @@
     ut.forEach(function (w) { if (seen[w]) return; seen[w] = 1; n++; if (have[w]) k++; });
     return k / n >= 0.6;
   }
+  /* Dec 29: words that say nothing about which drug or idea a choice is about.
+     A choice's notes part must name one of the choice's own telling words, so
+     "High risk of neonatal hyperbilirubinemia" no longer pulls in a paracetamol
+     table just because both say "high" and "risk". */
+  var WEAK = {}; ('true false high higher highest low lower lowest risk risks increase increased increases increasing decrease decreased decreases decreasing effect effects level levels dose doses dosing used use uses using cause causes caused causing patient patients normal long short acute chronic severe mild rate rates time times action actions induce induced reduce reduced reduces produce produces blood serum plasma both only none above below given good poor better worse greater lesser common rare usually always never often first second third large small major minor body total type types form forms change changes role main lead leads result results response symptom symptoms sign signs ' +
+    'therapy treatment treat treated effective response activity active inhibit inhibits inhibition block blocks agonist antagonist receptor receptors').split(' ').forEach(function (w) { WEAK[w] = 1; });
+  function strongOwn(own) { return (own || []).filter(function (w) { return !WEAK[w] && !TITLE_GEN[w]; }); }
+  function namesChoice(u, own) {
+    var st = strongOwn(own); if (!st.length) return false;
+    var ut = toks(u.text + ' ' + u.sec.t);
+    return st.some(function (w) { return ut.indexOf(w) >= 0; });
+  }
   function choiceExcerpt(j, card, S, info) {
     var t = j.t; if (!t.isConnected || t.querySelector('.lnEx')) return false;
+    if (!j.hit || !namesChoice(j.hit.u, j.own)) return false;
     var top = j.hit.sc, sec = j.hit.u.sec;
     var inSec = S.units.filter(function (u) { return u.sec === sec; });
     var secLen = inSec.reduce(function (n, u) { return n + u.text.length; }, 0);
     var picks = secLen <= 900 ? inSec : S.rank(j.q).filter(function (h) {
       if (h.u.sec !== sec || h.sc < top * 0.6) return false;
-      var ut = toks(h.u.text + ' ' + h.u.sec.t);
-      return j.own.some(function (w) { return ut.indexOf(w) >= 0; });
+      return namesChoice(h.u, j.own);
     }).slice(0, 2).map(function (h) { return h.u; }).sort(function (a, b) { return a.i - b.i; });
     if (!picks.length) picks = [j.hit.u];
     var cuts = t.querySelectorAll('.sxCut');
@@ -2333,6 +2345,9 @@
     /* Dec 24: the old "Original explanation" dropdown repeated the notes excerpt, so the original text is
        dropped once an excerpt is shown. Pictures (the book page image, figures) are kept. */
     /* a matching item's one explanation keeps its text; the notes part goes under it */
+    /* Dec 29: a True/False question keeps its own short explanation, with the notes under it. */
+    var opts = Array.prototype.map.call(card.querySelectorAll('.sxOpt span:not(.s-L)'), function (o) { return o.textContent.trim().toLowerCase(); });
+    if (opts.length === 2 && opts[0] === 'true' && opts[1] === 'false') t.classList.add('sxKeep');
     if (t.classList.contains('sxKeep')) { Array.prototype.forEach.call(t.querySelectorAll('.lnLinkRow'), function (r) { r.parentNode.removeChild(r); }); t.appendChild(ex); t.classList.add('lnHasEx'); return true; }
     Array.prototype.slice.call(t.childNodes).forEach(function (n) { if (!keepNode(n)) t.removeChild(n); });
     var ans = t.querySelector('.sxVrAns');

@@ -969,7 +969,7 @@
           "topic": "Inflammation & Repair",
           "lectureLabel": "Inflammation & Repair",
           "questionType": "MCQ",
-          "stem": "Which shows the correct order of the five steps (5 Rs) of the inflammatory response?",
+          "stem": "In the conventional five-R teaching model of inflammation, which is the conceptual order?",
           "choices": {
             "A": "Recruitment, recognition, removal, repair, regulation",
             "B": "Recognition, recruitment, removal, regulation, repair",
@@ -978,12 +978,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Recognition, recruitment, removal, regulation, repair",
-          "rationale": "The 5 Rs: recognition, recruitment, removal, regulation, repair.",
+          "rationale": "The conventional five-R sequence is recognition, recruitment, removal, regulation and repair. This is a conceptual framework, rather than a rigid sequence of nonoverlapping events. Resident phagocytes can remove material before additional leukocytes arrive; recruited cells also produce signals that promote resolution and repair while inflammation is ongoing. (Experimental studies PMIDs 30842418, 22573321, 30542342.)",
           "choiceRationales": {
-            "A": "**<u>Recruitment, recognition, removal, repair, regulation</u>**: Recognition by sentinel cells must come before leukocytes can be recruited.",
-            "B": "**<u>Recognition, recruitment, removal, regulation, repair</u>**: Sentinel cells first recognize the agent, leukocytes are recruited, the agent is removed, the response is regulated, then tissue is repaired.",
-            "C": "**<u>Recognition, removal, recruitment, regulation, repair</u>**: The agent cannot be removed before leukocytes are recruited to the site.",
-            "D": "**<u>Removal, recognition, recruitment, repair, regulation</u>**: Removal needs recognition and recruitment to happen first."
+            "A": "In the teaching framework, recognition precedes recruitment; regulation and repair occur later conceptually.",
+            "B": "This is the conventional five-R order, although inflammatory stages overlap in living tissue.",
+            "C": "This reverses recruitment and removal in the conceptual sequence; resident cells may nevertheless remove some material before recruitment.",
+            "D": "This puts removal ahead of recognition and repair ahead of regulation, contrary to the conventional model."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2456,12 +2456,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "1–3 days after long bone fracture",
-          "rationale": "Microemboli of fat and marrow block small vessels. It brings breathing trouble, confusion and petechiae.",
+          "rationale": "Clinical fat embolism syndrome is distinct from asymptomatic fat microembolization. It classically develops about 24–72 hours after major long-bone or pelvic injury, although earlier or later onset occurs. Mechanical fat embolization and inflammatory injury associated with free fatty acids contribute to pulmonary microvascular dysfunction and hypoxemia; petechiae and altered mental state may occur but the complete triad is not obligatory. (Clinical studies PMIDs 23423626, 621762, 14960980.)",
           "choiceRationales": {
-            "A": "**<u>Within minutes of soft tissue bruising</u>**: Minor bruising does not release enough fat.",
-            "B": "**<u>1–3 days after long bone fracture</u>**: Marrow fat microemboli cause dyspnea, confusion and petechiae 1–3 days after fracture.",
-            "C": "**<u>After prolonged air travel</u>**: Long air travel predisposes to venous thromboembolism.",
-            "D": "**<u>During normal childbirth</u>**: Childbirth is linked to amniotic fluid embolism."
+            "A": "The symptomatic syndrome generally develops after a latent interval following significant injury, not immediately after minor bruising; exceptionally early presentations are possible.",
+            "B": "The classic interval is about 24–72 hours following major long-bone fracture; microvascular embolization and inflammation contribute to respiratory compromise.",
+            "C": "Prolonged travel classically predisposes to venous thromboembolism, not traumatic fat embolism syndrome.",
+            "D": "This is not the characteristic traumatic setting or timing of fat embolism syndrome."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -5731,12 +5731,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Sunlight acting on NOx and VOCs",
-          "rationale": "Automobile exhaust is the main source.",
+          "rationale": "Tropospheric ozone is a secondary pollutant produced by sunlight-driven reactions involving nitrogen oxides and volatile organic compounds. Its precursors may come from motor vehicles, industrial plants, power generation, solvents and natural sources. Their relative contribution depends on local conditions; ozone itself is not directly emitted as exhaust. Inhaled ground-level ozone can irritate and inflame respiratory tissue. (US EPA, Ground-level Ozone Basics; What is Ozone?)",
           "choiceRationales": {
-            "A": "**<u>Direct emission from coal burning</u>**: Ozone is a secondary pollutant, not directly emitted.",
-            "B": "**<u>Sunlight acting on NOx and VOCs</u>**: Ozone forms when sunlight acts on nitrogen oxides and volatile organic compounds, mainly from car exhaust.",
-            "C": "**<u>Bacterial fermentation of waste</u>**: Fermentation produces methane.",
-            "D": "**<u>Decay of radon in the soil</u>**: Radon decay produces radioactive daughters, not ozone."
+            "A": "Fuel combustion may emit ozone precursors; ground-level ozone is generally formed by atmospheric reactions, rather than direct emission.",
+            "B": "Sunlight-driven chemistry involving NOx and VOCs produces tropospheric ozone from multiple precursor sources.",
+            "C": "Anaerobic decomposition can generate methane, but is not the direct photochemical source of ozone.",
+            "D": "Radon decay produces radioactive progeny, not tropospheric ozone."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -13036,7 +13036,7 @@
           "topic": "Bone, Endocrine and Skin",
           "lectureLabel": "Bone, Endocrine and Skin",
           "questionType": "MCQ",
-          "stem": "The most common cause of hyperpituitarism is:",
+          "stem": "Which listed lesion most commonly causes pituitary hormone hypersecretion?",
           "choices": {
             "A": "Pituitary adenoma",
             "B": "Hypothalamic hamartoma",
@@ -13045,12 +13045,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Pituitary adenoma",
-          "rationale": "Pituitary adenoma: most common cause of hyperpituitarism; microadenoma under 1 cm, macroadenoma 1 cm or more.",
+          "rationale": "Functioning pituitary adenomas (also termed pituitary neuroendocrine tumors) secrete excess trophic hormones, such as prolactin, growth hormone, ACTH or TSH. Not every pituitary adenoma is functioning: a nonfunctioning tumor may be incidental or cause mass effects and hormonal deficiencies. Microadenomas measure under 10 mm; macroadenomas are 10 mm or larger. (Population studies PMIDs 26522017, 35753823.)",
           "choiceRationales": {
-            "A": "**<u>Pituitary adenoma</u>**: Pituitary adenomas (pituitary neuroendocrine tumors) are the most common cause of hyperpituitarism.",
-            "B": "**<u>Hypothalamic hamartoma</u>** and **<u>Pituitary carcinoma</u>**: Hypothalamic hamartoma and pituitary carcinoma are rare.",
-            "C": "**<u>Hypothalamic hamartoma</u>** and **<u>Pituitary carcinoma</u>**: Hypothalamic hamartoma and pituitary carcinoma are rare.",
-            "D": "**<u>Sheehan syndrome</u>**: Sheehan syndrome causes hypopituitarism."
+            "A": "Functioning pituitary adenomas are the characteristic common cause of pituitary hormone excess among these choices; many adenomas are nonfunctioning.",
+            "B": "A hypothalamic hamartoma is not a common autonomous pituitary hormone-secreting lesion.",
+            "C": "Pituitary carcinoma is exceptionally uncommon compared with pituitary adenoma.",
+            "D": "This condition involves pituitary hormone deficiency rather than hormone hypersecretion."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

@@ -3764,12 +3764,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Melanoma",
-          "rationale": "Lymphoma, mesothelioma and seminoma are other exceptions.",
+          "rationale": "Melanoma is a malignant tumor derived from melanocytes. The suffix -oma identifies many benign tumors, but it does not establish benign behavior: melanoma, lymphoma, seminoma and mesothelioma are familiar malignant names. (NCI Dictionary, melanoma; SEER tumor nomenclature.)",
           "choiceRationales": {
-            "A": "Benign.",
-            "B": "Benign.",
-            "C": "",
-            "D": "Benign."
+            "A": "Hemangioma is a benign vascular neoplasm; angiosarcoma is a malignant vascular tumor.",
+            "B": "Leiomyoma is a benign smooth muscle tumor; leiomyosarcoma is malignant.",
+            "C": "Melanoma is malignant even though its name ends with -oma.",
+            "D": "Adenoma denotes a benign epithelial neoplasm with glandular differentiation; adenocarcinoma is malignant."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4707,12 +4707,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Nonsense mutation",
-          "rationale": "The protein is cut short.",
+          "rationale": "A nonsense substitution converts an amino-acid codon into a premature termination signal. Translation may therefore produce a truncated protein, or the mutant transcript may be degraded through nonsense-mediated decay. (NHGRI, Nonsense Mutation; Mutations and Their Effects on Protein Coding Sequences.)",
           "choiceRationales": {
-            "A": "Insertion or deletion not in multiples of three.",
-            "B": "",
-            "C": "Changes one amino acid.",
-            "D": "No amino acid change."
+            "A": "Frameshift mutations change the coding reading frame, usually through an insertion or deletion not divisible by three.",
+            "B": "A nonsense substitution introduces an early termination codon rather than specifying an amino acid.",
+            "C": "A missense substitution changes the amino acid specified by a codon rather than creating a stop signal.",
+            "D": "A synonymous substitution does not alter the encoded amino acid, although it may still affect gene expression."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4736,12 +4736,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "A frameshift mutation",
-          "rationale": "Deletions in multiples of three keep the reading frame.",
+          "rationale": "In the coding portion of an exon, bases are grouped into triplet codons. Removing two bases changes the grouping of downstream codons, often creating a premature stop. In-frame deletions remove a multiple of three bases; an exon can also contain untranslated sequence. (NHGRI, Frameshift Mutation.)",
           "choiceRationales": {
-            "A": "**<u>Loss of one amino acid only</u>** and **<u>A single amino acid change</u>**: Single amino acid changes come from in-frame deletions of three or from point mutations.",
-            "B": "**<u>A frameshift mutation</u>**: Losing two nucleotides shifts the reading frame of all later codons.",
-            "C": "**<u>Loss of one amino acid only</u>** and **<u>A single amino acid change</u>**: Single amino acid changes come from in-frame deletions of three or from point mutations.",
-            "D": "**<u>No change in the protein</u>**: A frameshift alters the protein."
+            "A": "Deletion of three coding nucleotides may remove one amino acid without disrupting the downstream frame; deletion of two generally does not.",
+            "B": "Two is not divisible by three, so deleting two coding nucleotides changes the downstream reading frame.",
+            "C": "A single amino acid substitution usually reflects a missense change; a frameshift affects downstream codon interpretation.",
+            "D": "A coding frameshift generally alters the protein or triggers transcript degradation; noncoding exon sequence is an exception."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -5098,12 +5098,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "A 9;22 translocation",
-          "rationale": "It creates the BCR-ABL fusion gene.",
+          "rationale": "The reciprocal translocation t(9;22)(q34;q11.2) joins BCR on chromosome 22 with ABL1 from chromosome 9. The resulting derivative chromosome 22 is the Philadelphia chromosome; its BCR::ABL1 fusion drives constitutive tyrosine kinase signaling in CML. (NCI, Chronic Myeloid Leukemia Treatment PDQ and Philadelphia chromosome.)",
           "choiceRationales": {
-            "A": "Not an inversion.",
-            "B": "Not the defect.",
-            "C": "",
-            "D": "Not a deletion."
+            "A": "An inversion reverses a segment within one chromosome; the defining Philadelphia rearrangement exchanges segments between chromosomes 9 and 22.",
+            "B": "An extra chromosome 8 may occur as an additional abnormality in CML but does not create the Philadelphia chromosome.",
+            "C": "The reciprocal 9;22 translocation forms BCR::ABL1 on derivative chromosome 22.",
+            "D": "A simple chromosome 22 deletion cannot create the characteristic BCR::ABL1 fusion."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

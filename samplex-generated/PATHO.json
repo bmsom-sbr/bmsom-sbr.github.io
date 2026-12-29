@@ -820,14 +820,14 @@
           "questionType": "MCQ",
           "stem": "Metastatic calcification is expected in a patient with:",
           "choices": {
-            "A": "An old tuberculous lesion",
-            "B": "A psammomatous ovarian tumor",
+            "A": "Healed calcified tuberculous granuloma",
+            "B": "Papillary tumor with psammoma bodies",
             "C": "Hyperparathyroidism with hypercalcemia",
-            "D": "Calcific aortic stenosis"
+            "D": "Degenerative calcific aortic valve disease"
           },
           "correctAnswer": "C",
           "correctAnswerText": "Hyperparathyroidism with hypercalcemia",
-          "rationale": "Metastatic calcification is calcium-phosphate deposition in otherwise viable tissue due to disturbed calcium or phosphate metabolism, classically hypercalcemia from hyperparathyroidism. Hyperphosphatemia and CKD-related mineral disorders can also contribute; serum calcium need not always be elevated. Lung and kidney are common sites.",
+          "rationale": "Metastatic calcification is calcium-phosphate deposition in otherwise viable tissue due to disturbed calcium or phosphate metabolism, classically hypercalcemia from hyperparathyroidism. Hyperphosphatemia and CKD-related mineral disorders can also contribute; serum calcium need not always be elevated. Lung and kidney are common sites. (PMIDs 8140993, 18385568, 1244310.)",
           "choiceRationales": {
             "A": "An old damaged tuberculous lesion is a typical location for dystrophic calcification.",
             "B": "Psammoma bodies represent local calcification, not systemic mineral imbalance.",
@@ -3366,14 +3366,14 @@
           "questionType": "MCQ",
           "stem": "Libman-Sacks endocarditis in lupus consists of:",
           "choices": {
-            "A": "Sterile vegetations that may involve either valve surface",
-            "B": "Small beady vegetations on closure lines only",
-            "C": "Large friable vegetations that are infected",
-            "D": "Calcified nodules on the aortic cusps"
+            "A": "Sterile vegetations on either valve surface",
+            "B": "Small vegetations limited to lines of closure",
+            "C": "Friable vegetations containing microorganisms",
+            "D": "Calcified nodules at the bases of aortic cusps"
           },
           "correctAnswer": "A",
-          "correctAnswerText": "Sterile vegetations that may involve either valve surface",
-          "rationale": "Libman-Sacks endocarditis in SLE or APS produces sterile, sessile vegetations, particularly on mitral and aortic valves. Lesions may occur on either or both surfaces, including beyond closure lines; size varies. Leaflet thickening and dysfunction may occur.",
+          "correctAnswerText": "Sterile vegetations on either valve surface",
+          "rationale": "Libman-Sacks endocarditis in SLE or APS produces sterile, usually sessile vegetations, particularly on mitral and aortic valves. Lesions may occur on one or both surfaces of a leaflet, including beyond closure lines; size varies. Leaflet thickening and dysfunction may occur. (PMIDs 25807885, 19763069.)",
           "choiceRationales": {
             "A": "Sterile vegetations are not restricted to one valve surface or closure line.",
             "B": "Rheumatic verrucae classically lie along closure lines; Libman-Sacks lesions are not confined there.",
@@ -4180,19 +4180,19 @@
           "questionType": "MCQ",
           "stem": "KRAS mutations drive cancer because the mutant protein:",
           "choices": {
-            "A": "Loses its kinase activity",
-            "B": "Blocks apoptosis directly",
+            "A": "Favors the inactive GDP-bound state",
+            "B": "Directly degrades the p53 protein",
             "C": "Favors the active GTP-bound state",
-            "D": "Repairs DNA poorly"
+            "D": "Increases double-strand DNA repair"
           },
           "correctAnswer": "C",
           "correctAnswerText": "Favors the active GTP-bound state",
           "rationale": "Oncogenic KRAS variants can increase GTP-bound signaling by impairing GTP hydrolysis or changing nucleotide cycling. Some mutants such as G12C cycle between GDP and GTP states rather than remaining permanently GTP-bound. Source: PMID 26739882.",
           "choiceRationales": {
-            "A": "RAS is a GTPase, not a kinase.",
-            "B": "Oncogenic KRAS drives proliferation and survival signaling rather than directly blocking apoptosis.",
-            "C": "The active GTP-bound state is favored, not necessarily permanent.",
-            "D": "KRAS is not a DNA repair enzyme."
+            "A": "GDP-bound RAS is typically inactive; increasing GTP-bound signaling favors oncogenesis.",
+            "B": "Direct p53 degradation is not the canonical activity of oncogenic KRAS.",
+            "C": "Oncogenic KRAS favors GTP-bound signaling, without necessarily remaining GTP-bound permanently.",
+            "D": "KRAS is a small GTPase involved in signaling, not a DNA repair enzyme."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

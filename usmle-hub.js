@@ -142,7 +142,7 @@
     '#usHub .usGh{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mute);font-weight:700;margin-bottom:8px}',
     '#usHub .usGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(36px,1fr));gap:5px;max-height:240px;overflow-y:auto;overflow-x:hidden;padding:2px;scrollbar-color:var(--line2) var(--p);scrollbar-width:thin}',
     '#usHub .usSq{width:100%;padding:0;line-height:30px;text-align:center;border:1px solid var(--line);background:var(--p2);border-radius:3px;height:32px;font-size:11.5px;font-weight:700;color:var(--mute)}',
-    '#usHub .usSq.s-ok{background:#2f855a;border-color:#2f855a;color:#fff}#usHub .usSq.s-bad{background:#c2414b;border-color:#c2414b;color:#fff}',
+    '#usHub .usSq.s-ok{background:#2f855a;border-color:#2f855a;color:#fff} #usHub .usSq.s-bad{background:#c2414b;border-color:#c2414b;color:#fff}#usHub .usSq.s-seen{background:var(--lbg);border-color:var(--blue);color:var(--lfg)}',
     '#usHub .usSq.s-st{box-shadow:inset 0 -3px 0 #e0a92a}',
     '#usHub .usSq.s-cur{outline:2px solid var(--blue);outline-offset:1px;color:var(--blue)}',
     '#usHub .usLegend{margin:12px 0 4px;background:var(--p);border:1px solid var(--line);border-radius:6px;padding:11px 13px;font-size:12.5px;color:var(--mute);display:grid;gap:5px}',
@@ -963,9 +963,13 @@
     setTimeout(function () { flushSoon(0); }, 2000);
   } catch (e) {}
 
+  /* Keep imported ungraded study-key attempts available for coverage and feedback,
+     but never treat them as scored performance. Historical attempts remain intact. */
+  function isGraded(q) { return !(q && q.raw && q.raw.completeBank && q.raw.ungraded); }
   function pass(q, skip) {
     var f = S.f;
     if (S.mode && S.modeIds && !S.modeIds[q.id]) return false;
+    if (/^(mistakes|dues|studyReview)$/.test(S.mode) && !isGraded(q)) return false;
     if (S.tab === 'case' && !q.isCase) return false;
     if (skip !== 'as' && f.as.length && f.as.indexOf(q.as) < 0) return false;
     if (skip !== 'yr' && f.yr.length && f.yr.indexOf(q.yr) < 0) return false;
@@ -985,8 +989,8 @@
            S.h carries the shared record, so a question done from a lesson
            samplex button is not offered again here as unanswered. */
         if (m === 'Unanswered' && (a || (S.h[q.id] && S.h[q.id].n))) return false;
-        if (m === 'Wrong' && !(a ? !a.ok : (S.h[q.id] && S.h[q.id].n && !S.h[q.id].l))) return false;
-        if (m === 'Missed 2+' && !(S.h[q.id] && S.h[q.id].w >= 2)) return false;
+        if (m === 'Wrong' && (!isGraded(q) || !(a ? !a.ok : (S.h[q.id] && S.h[q.id].n && !S.h[q.id].l)))) return false;
+        if (m === 'Missed 2+' && (!isGraded(q) || !(S.h[q.id] && S.h[q.id].w >= 2))) return false;
       }
     }
     if (S.qx && q.search.indexOf(S.qx.toLowerCase()) < 0) return false;
@@ -1070,8 +1074,8 @@
       if (S.star[q.id]) counts.Starred++;
       if (flagOn(q.id)) counts.COTE++;
       if (!a && !(h && h.n)) counts.Unanswered++;
-      if (a ? !a.ok : (h && h.n && !h.l)) counts.Wrong++;
-      if (h && h.w >= 2) counts['Missed 2+']++;
+      if (isGraded(q) && (a ? !a.ok : (h && h.n && !h.l))) counts.Wrong++;
+      if (isGraded(q) && h && h.w >= 2) counts['Missed 2+']++;
     });
     return '<div class="usRow"><span class="usLab">Focus</span><div class="usChips">' + opts.map(function (v) {
       var on = S.f.more.indexOf(v) >= 0;
@@ -1149,21 +1153,24 @@
   /* ---------- progress ---------- */
   function closeRound() {
     var n = 0, c = 0;
-    view.forEach(function (q) { var a = S.ans[q.id]; if (a) { n++; if (a.ok) c++; } });
+    view.forEach(function (q) { var a = S.ans[q.id]; if (a && isGraded(q)) { n++; if (a.ok) c++; } });
     if (!n) return;
-    S.rounds = (S.rounds || []).concat([{ t: Date.now(), n: n, c: c }]).slice(-24);
+    S.rounds = (S.rounds || []).concat([{ t: Date.now(), n: n, c: c, gradedOnly: true }]).slice(-24);
     flush();
   }
   function masteryOf(list) {
-    var mastered = 0, seen = 0, firstOk = 0, firstN = 0, stuck = 0;
+    var mastered = 0, seen = 0, firstOk = 0, firstN = 0, stuck = 0, gradedTotal = 0, ungradedSeen = 0;
     list.forEach(function (q) {
-      var h = S.h[q.id];
+      var graded = isGraded(q), h = S.h[q.id];
+      if (graded) gradedTotal++;
       if (!h || !h.n) return;
-      seen++; firstN++; if (h.f) firstOk++;
+      seen++;
+      if (!graded) { ungradedSeen++; return; }
+      firstN++; if (h.f) firstOk++;
       if (h.l) mastered++;
       if (h.w >= 2) stuck++;
     });
-    return { total: list.length, seen: seen, mastered: mastered, firstOk: firstOk, firstN: firstN, stuck: stuck };
+    return { total: list.length, gradedTotal: gradedTotal, seen: seen, ungradedSeen: ungradedSeen, mastered: mastered, firstOk: firstOk, firstN: firstN, stuck: stuck };
   }
   function ring(pct, label, sub) {
     var r = 34, circ = 2 * Math.PI * r, off = circ * (1 - Math.max(0, Math.min(100, pct)) / 100);
@@ -1180,7 +1187,7 @@
     /* weak lessons: fewest mastered as a share of what has been attempted */
     var byLesson = {};
     inView.forEach(function (q) {
-      var h = S.h[q.id]; if (!h || !h.n) return;
+      var h = S.h[q.id]; if (!isGraded(q) || !h || !h.n) return;
       var b = byLesson[q.tp] || (byLesson[q.tp] = { n: 0, ok: 0 });
       b.n++; if (h.l) b.ok++;
     });
@@ -1190,13 +1197,14 @@
 
     var h = '<div class="usStats">';
     h += '<div class="usRings">' +
-      ring(m.total ? 100 * m.mastered / m.total : 0, 'mastered', m.mastered + ' of ' + m.total + ' in view') +
+      ring(m.gradedTotal ? 100 * m.mastered / m.gradedTotal : 0, 'latest correct', m.mastered + ' of ' + m.gradedTotal + ' graded in view') +
       ring(m.firstN ? 100 * m.firstOk / m.firstN : 0, 'first try', m.firstOk + ' of ' + m.firstN + ' attempted') +
       ring(m.total ? 100 * m.seen / m.total : 0, 'covered', m.seen + ' seen, ' + (m.total - m.seen) + ' untouched') +
       '</div>';
 
+    if (m.total !== m.gradedTotal) h += '<p class="usNote">' + (m.total - m.gradedTotal) + ' ungraded practice items in this view (' + m.ungradedSeen + ' seen). They count toward coverage, not scores or scored retests.</p>';
     if (!m.seen) {
-      h += '<p class="usNote">Answer some questions and this fills in: what you have mastered, what you got right first time, and which lessons are still costing you marks.</p>';
+      h += '<p class="usNote">Answer some questions and this fills in: what you got right on your latest attempt, what you got right first time, and which lessons are still costing you marks.</p>';
       return h + '</div>';
     }
 
@@ -1206,7 +1214,7 @@
           var pct = r.n ? Math.round(100 * r.c / r.n) : 0;
           return '<tr><td>Round ' + (rounds.length - i) + '</td><td>' + r.c + ' / ' + r.n + '</td><td><b>' + pct + '%</b></td>' +
             '<td class="usDim">' + new Date(r.t).toLocaleDateString() + '</td></tr>';
-        }).join('') + '</tbody></table>'
+        }).join('') + '</tbody></table>' + (D.some(function(q){return !isGraded(q);}) && rounds.some(function(r){return !r.gradedOnly;}) ? '<p class="usNote">Older round totals are retained as recorded and may include ungraded practice items.</p>' : '')
       : '<p class="usNote">Finish a pass, then press “Reset answers in view” to close the round and start a fresh one. Each round is listed here.</p>') + '</div>';
 
     h += '<div class="usStatBox"><h4>Weak systems</h4>' + (weak.length
@@ -1215,14 +1223,14 @@
             '<span class="usMeter"><i style="width:' + Math.round(100 * x.pct) + '%"></i></span>' +
             '<span class="usBarN">' + x.ok + '/' + x.n + '</span></li>';
         }).join('') + '</ul>'
-      : '<p class="usNote">Nothing is lagging — every lesson you have touched is fully mastered.</p>') + '</div>';
+      : '<p class="usNote">' + (m.firstN ? 'No scored system is lagging on its latest attempts.' : 'No graded attempts yet.') + '</p>') + '</div>';
     h += '</div>';
 
     h += '<div class="usStatBox"><h4>Persistent mistakes</h4>' +
       (m.stuck
         ? '<p class="usNote">' + m.stuck + ' question' + (m.stuck === 1 ? ' has' : 's have') + ' been missed twice or more. These are the ones worth retesting.</p>' +
           '<button class="usBtn s-go" id="usDrill">Retest these ' + m.stuck + '</button>'
-        : '<p class="usNote">No question has been missed twice. ' + (m.mastered < m.total ? 'Keep going — ' + (m.total - m.mastered) + ' still to master.' : 'Everything in view is mastered.') + '</p>') +
+        : '<p class="usNote">No question has been missed twice. ' + (!m.gradedTotal ? 'No graded items in this view.' : m.mastered < m.gradedTotal ? 'Keep going — ' + (m.gradedTotal - m.mastered) + ' graded items not yet correct on the latest attempt.' : 'All graded items in view are currently correct.') + '</p>') +
       '</div>';
     return h + '</div>';
   }
@@ -1289,7 +1297,7 @@
   }
   function scoreView() {
     var c = 0, a = 0, gradeN=0, ungradedN=0;
-    view.forEach(function (q) { var x = S.ans[q.id]; if (x) { a++; if(q.raw.completeBank&&q.raw.ungraded){ungradedN++;return;}gradeN++;if (x.ok) c++; } });
+    view.forEach(function (q) { var x = S.ans[q.id]; if (x) { a++; if(!isGraded(q)){ungradedN++;return;}gradeN++;if (x.ok) c++; } });
     /* Dec 27, like the Year 2 page: the score sits as text after the bank's counts */
     var st = $('#usSubStat'); if (st) st.textContent = view.length ? ' · ' + c + '/' + gradeN + ' correct · ' + a + ' of ' + view.length.toLocaleString() + ' answered' : '';
     $('#usScore').innerHTML = c + ' / ' + gradeN + (SUBJ==='NBMSOM_PRIVATE'?' source-key practice correct':' correct')+'<small>' + a + ' of ' + view.length + ' answered'+(ungradedN?' · '+ungradedN+' ungraded study items':'')+'</small>';
@@ -1311,15 +1319,15 @@
     var days = h.l ? Math.pow(2, Math.min(5, Math.max(1, h.n - h.w))) : 1;
     return Date.now() >= (h.at || 0) + days * 86400000;
   }
-  function dueCount() { var n = 0; D.forEach(function (q) { if (isDue(S.h[q.id])) n++; }); return n; }
+  function dueCount() { var n = 0; D.forEach(function (q) { if (isGraded(q) && isDue(S.h[q.id])) n++; }); return n; }
   function modeIds(m) {
     var ids = {}, n = 0, keep = S.mode; S.mode = '';
     D.forEach(function (q) {
       if (!pass(q)) return;
       var h = S.h[q.id];
-      var hit = m === 'mistakes' ? !!(S.ans[q.id] ? !S.ans[q.id].ok : (h && h.n && !h.l))
+      var hit = m === 'mistakes' ? isGraded(q) && !!(S.ans[q.id] ? !S.ans[q.id].ok : (h && h.n && !h.l))
         : m === 'unfinished' ? !S.ans[q.id]
-        : isDue(h);
+        : isGraded(q) && isDue(h);
       if (hit) { ids[q.id] = 1; n++; }
     });
     S.mode = keep;
@@ -1368,7 +1376,7 @@
       if (!usStudyEligible(q)) return;
       var a = ans[q.id], h = hist[q.id];
       if (!a && !(h && h.n)) coverage.push(q.id);
-      else if (a ? a.ok === false : (h && h.n && (h.l === 0 || h.l === false))) retest.push(q.id);
+      else if (isGraded(q) && (a ? a.ok === false : (h && h.n && (h.l === 0 || h.l === false)))) retest.push(q.id);
     });
     if (coverage.length) return { mode: 'studyCoverage', ids: coverage };
     if (retest.length) return { mode: 'studyReview', ids: retest };
@@ -1420,7 +1428,7 @@
     var from = gridPage * GRID_PAGE, to = Math.min(view.length, from + GRID_PAGE);
     g.innerHTML = view.slice(from, to).map(function (q, k) {
       var i = from + k, x = S.ans[q.id];
-      return '<button class="usSq ' + (x ? (x.ok ? 's-ok' : 's-bad') : '') + (S.star[q.id] ? ' s-st' : '') + (i === idx ? ' s-cur' : '') + '" data-i="' + i + '" title="' + esc(q.yr + ' · ' + q.tp) + '">' + (i + 1) + '</button>';
+      return '<button class="usSq ' + (x ? (!isGraded(q) ? 's-seen' : x.ok ? 's-ok' : 's-bad') : '') + (S.star[q.id] ? ' s-st' : '') + (i === idx ? ' s-cur' : '') + '" data-i="' + i + '" title="' + esc(q.yr + ' · ' + q.tp + (!isGraded(q) ? ' · Ungraded practice' : '')) + '">' + (i + 1) + '</button>';
     }).join('');
     var gp = $('#usGpage');
     if (gp) gp.innerHTML = pages > 1
@@ -1652,8 +1660,8 @@
     if (moved) { var od = (UC && UC.order) || []; YRO = Object.keys(yc).sort(function (a, b) { var x = od.indexOf(a), y = od.indexOf(b); return (x < 0 ? 999 : x) - (y < 0 ? 999 : y) || (a < b ? -1 : 1); }); }
   }
   function ucRec(q) { var a = S.ans[q.id]; return a ? a : null; }
-  function ucMBar(done, n, bad) {
-    var st = !done ? 'none' : done < n ? 'prog' : bad ? 'fix' : 'ok', pct = n ? Math.max(done ? 4 : 0, Math.round(100 * done / n)) : 0;
+  function ucMBar(done, n, bad, practice) {
+    var st = !done ? 'none' : done < n ? 'prog' : bad ? 'fix' : practice ? 'prog' : 'ok', pct = n ? Math.max(done ? 4 : 0, Math.round(100 * done / n)) : 0;
     return '<i class="sxOlBar s-' + st + '"><b style="width:' + pct + '%"></b></i>';
   }
   function ucBar(q) {
@@ -1665,11 +1673,11 @@
     view.forEach(function (x, j) {
       var k = x.cl; if (!k) return;
       var L = byL[k.lesson];
-      if (!L) { L = byL[k.lesson] = { name: k.lesson, short: k.short, at: j, list: [], done: 0, total: 0, bad: 0 }; lessons.push(L); }
+      if (!L) { L = byL[k.lesson] = { name: k.lesson, short: k.short, at: j, list: [], done: 0, total: 0, bad: 0, practice: 0 }; lessons.push(L); }
       var rx = ucRec(x);
-      L.total++; if (rx) { L.done++; if (!rx.ok) L.bad++; }
-      if (!seen[k.id]) { seen[k.id] = { c: k, at: j, n: 0, done: 0, bad: 0 }; L.list.push(seen[k.id]); }
-      var E = seen[k.id]; E.n++; if (rx) { E.done++; if (!rx.ok) E.bad++; }
+      L.total++; if (rx) { L.done++; if (!isGraded(x)) L.practice++; else if (!rx.ok) L.bad++; }
+      if (!seen[k.id]) { seen[k.id] = { c: k, at: j, n: 0, done: 0, bad: 0, practice: 0 }; L.list.push(seen[k.id]); }
+      var E = seen[k.id]; E.n++; if (rx) { E.done++; if (!isGraded(x)) E.practice++; else if (!rx.ok) E.bad++; }
     });
     var allC = []; lessons.forEach(function (L) { L.list.forEach(function (e) { allC.push(e); }); });
     var at = 0; allC.forEach(function (e, k) { if (e.c === c) at = k; });
@@ -1678,7 +1686,7 @@
     var dots = '';
     for (var j = from; j <= to; j++) {
       var r = ucRec(view[j]);
-      dots += '<button type="button" class="usSq' + (r ? (r.ok ? ' s-ok' : ' s-bad') : '') + (S.star[view[j].id] ? ' s-st' : '') + (j === idx ? ' s-cur' : '') + '" data-i="' + j + '" aria-label="Question ' + (j - from + 1) + ' of this concept">' + (j - from + 1) + '</button>';
+      dots += '<button type="button" class="usSq' + (r ? (!isGraded(view[j]) ? ' s-seen' : r.ok ? ' s-ok' : ' s-bad') : '') + (S.star[view[j].id] ? ' s-st' : '') + (j === idx ? ' s-cur' : '') + '" data-i="' + j + '" aria-label="Question ' + (j - from + 1) + ' of this concept' + (!isGraded(view[j]) ? ', ungraded practice' : '') + '">' + (j - from + 1) + '</button>';
     }
     ucSide = ucOutlineHtml(lessons, L, c);
     var pct = L.total ? Math.round(100 * L.done / L.total) : 0;
@@ -1694,11 +1702,11 @@
     var h = '<div class="sxOl' + (ucOutline ? '' : ' s-shut') + '"><button type="button" class="sxOlTog" data-sbol="1" aria-expanded="' + ucOutline + '"><span><span class="sxOlCaret">' + (ucOutline ? '▾' : '▸') + ' </span>Lessons and concepts</span><span class="sxOlP">' + lessons.length + (lessons.length === 1 ? ' lesson' : ' lessons') + '</span></button>';
     h += '<ol class="sxOlL">' + lessons.map(function (x, k) {
       var open = ucOpen[x.name] != null ? ucOpen[x.name] : x === L;
-      var row = '<li class="sxOlLi' + (x === L ? ' s-cur' : '') + '"><button type="button" class="sxOlLes" data-sbles="' + esc(x.name) + '" aria-expanded="' + open + '"><span class="sxOlK">Lesson ' + (k + 1) + ' · ' + x.list.length + (x.list.length === 1 ? ' concept' : ' concepts') + '</span><span class="sxOlCar">' + (open ? '▾' : '▸') + '</span><span class="sxOlN">' + (k + 1) + '.</span><span class="sxOlT">' + esc(x.short) + '</span><span class="sxOlP">' + x.done + '/' + x.total + '</span>' + ucMBar(x.done, x.total, x.bad) + '</button>';
+      var row = '<li class="sxOlLi' + (x === L ? ' s-cur' : '') + '"><button type="button" class="sxOlLes" data-sbles="' + esc(x.name) + '" aria-expanded="' + open + '"><span class="sxOlK">Lesson ' + (k + 1) + ' · ' + x.list.length + (x.list.length === 1 ? ' concept' : ' concepts') + '</span><span class="sxOlCar">' + (open ? '▾' : '▸') + '</span><span class="sxOlN">' + (k + 1) + '.</span><span class="sxOlT">' + esc(x.short) + '</span><span class="sxOlP">' + x.done + '/' + x.total + '</span>' + ucMBar(x.done, x.total, x.bad, x.practice) + '</button>';
       if (open) {
         row += '<ol class="sxOlCs">' + x.list.map(function (e, j) {
           var cur = e.c === c, full = e.done >= e.n;
-          return '<li><button type="button" class="sxOlC' + (cur ? ' s-cur' : '') + (full && !e.bad ? ' s-done' : full ? ' s-fixme' : e.done ? ' s-part' : '') + '" data-clgo="' + e.at + '"' + (cur ? ' aria-current="true"' : '') + '><span class="sxOlN">' + (k + 1) + '.' + (j + 1) + '</span><span class="sxOlT">' + esc(e.c.label) + '</span><span class="sxOlP">' + (full && !e.bad ? '✔ ' : '') + e.done + '/' + e.n + '</span>' + ucMBar(e.done, e.n, e.bad) + '</button></li>';
+          return '<li><button type="button" class="sxOlC' + (cur ? ' s-cur' : '') + (full && !e.bad && !e.practice ? ' s-done' : full && e.bad ? ' s-fixme' : e.done ? ' s-part' : '') + '" data-clgo="' + e.at + '"' + (cur ? ' aria-current="true"' : '') + '><span class="sxOlN">' + (k + 1) + '.' + (j + 1) + '</span><span class="sxOlT">' + esc(e.c.label) + '</span><span class="sxOlP">' + (full && !e.bad && !e.practice ? '✔ ' : '') + e.done + '/' + e.n + '</span>' + ucMBar(e.done, e.n, e.bad, e.practice) + '</button></li>';
         }).join('') + '</ol>';
       }
       return row + '</li>';
@@ -2609,8 +2617,8 @@
         S.tab = 'sbr';
         S.f = { as: [], yr: [], sh: [], tp: S.f.tp.slice(), ty: [], src: [], sf: [], more: ['Missed 2+'] };
         S.qx = '';
-        view.forEach(function (q) { delete S.ans[q.id]; delete S.hint[q.id]; });
-        D.forEach(function (q) { if (S.h[q.id] && S.h[q.id].w >= 2) { delete S.ans[q.id]; delete S.hint[q.id]; } });
+        view.forEach(function (q) { if (isGraded(q)) { delete S.ans[q.id]; delete S.hint[q.id]; } });
+        D.forEach(function (q) { if (isGraded(q) && S.h[q.id] && S.h[q.id].w >= 2) { delete S.ans[q.id]; delete S.hint[q.id]; } });
         idx = 0; all();
         $('#usCard').scrollIntoView({ block: 'start' });
         break;

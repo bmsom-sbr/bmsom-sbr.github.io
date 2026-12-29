@@ -1323,6 +1323,10 @@
           });
         });
         mySB.gen = gen;
+        /* fold in saved answers to generated questions from this device and the account */
+        if (mounted && mounted.subj === subj && SUBJ === subj && S) {
+          try { var sl = RS[stateOwner + '|' + subj]; if (sl && sl.doc) roundApply(sl); else hydrateHistory(); } catch (e) {}
+        }
         if (mounted && mounted.subj === subj && SUBJ === subj && S.tab === 'sbr') all();
       });
     });
@@ -2664,8 +2668,12 @@
       histStatus[key]='ready';if(D.length)all(delayedTopicResume());syncLabel();
     }).withFailureHandler(failed).getSamplexHubHistory({subject:subj,authToken:token()});
   }
+  /* Dec 29: generated questions live beside the bank (SB.gen), not in D, so
+     answers to them were saved to the account but never read back on another
+     device. Every place that reads saved answers now walks both. */
+  function syncQs(){var g=(SB&&SB.subj===SUBJ&&SB.gen)||[];return g.length?D.concat(g):D;}
   function hydrateHistory(){
-    D.forEach(function(q){
+    syncQs().forEach(function(q){
       var h=S.h[q.id],a=S.ans[q.id],reopen=Number(S.reopened[q.id]||0);if(!h||!h.n||(reopen&&h.at<=reopen))return;
       if(reopen&&h.at>reopen)delete S.reopened[q.id];
       var p=answerPick(q,h.p);if(p===undefined)return;
@@ -2918,7 +2926,7 @@
     var doc = slot.doc, st = S;
     if (!doc || !D.length || !mounted || mounted.subj !== slot.subj || stateOwner !== slot.who) return;
     var id = {}, rec = {}, adopted = false;
-    D.forEach(function (q) {
+    syncQs().forEach(function (q) {
       var k = qh(q.id), a = doc.a[k], r = doc.r[k] || 0, s = doc.s[k]; id[k] = q.id;
       if (a) rec[q.id] = { n: a[0], w: a[1], f: a[2], l: a[3], at: a[4], p: a[5] == null ? undefined : a[5] };
       if (r && r > Number(st.reopened[q.id] || 0) && r >= Number(st.h[q.id] && st.h[q.id].at || 0)) st.reopened[q.id] = r;

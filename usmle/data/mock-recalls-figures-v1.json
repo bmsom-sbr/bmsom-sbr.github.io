@@ -1423,6 +1423,24 @@
         "page": 283,
         "sourceItem": "Unnamed review set beginning PDF p. 282 Q30"
       }
+    ],
+    "MOCK-RECON-A2014-Q187": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60284-0.jpg",
+        "phase": "rationale",
+        "caption": "Labeled comparison of gametocyte appearances in four Plasmodium species.",
+        "page": 284,
+        "sourceItem": "Unnamed review set beginning PDF p. 282 Q54"
+      }
+    ],
+    "MOCK-RECON-UNNAMED3-P285-Q73-REM-EEG-SAWTOOTH": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60285-0.jpg",
+        "phase": "rationale",
+        "caption": "Labeled comparative EEG patterns during wakefulness, NREM stages, and REM sleep.",
+        "page": 285,
+        "sourceItem": "Unnamed review set beginning PDF p. 282 Q73"
+      }
     ]
   },
   "displayCorrections": {

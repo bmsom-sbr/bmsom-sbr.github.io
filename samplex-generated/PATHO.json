@@ -1399,12 +1399,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "C1q binds antigen-bound IgM or clustered IgG",
-          "rationale": "C1q recognition of antigen-bound antibody activates associated C1r/C1s and leads to C4/C2 cleavage. Classical pathway activation can also occur through antibody-independent ligands, such as surface-bound CRP. The alternative and lectin pathways have distinct initiation mechanisms.",
+          "rationale": "C1q recognizes antigen-associated IgM or appropriately clustered IgG Fc regions. This reorganizes and activates C1-associated proteases C1r and C1s, leading to cleavage of C4 and C2 and formation of the classical C3 convertase. Antibody-independent ligands can also initiate the classical pathway; the stem specifically asks about antibody-dependent initiation. (Structural studies PMIDs 27320199, 29449492, 31147461.)",
           "choiceRationales": {
-            "A": "Spontaneous C3 hydrolysis is a model of alternative-pathway initiation.",
-            "B": "C5a recruits and activates leukocytes downstream.",
-            "C": "C1q recognizes appropriately arranged antibody Fc regions, activating C1r/C1s.",
-            "D": "Lectin pathway recognition."
+            "A": "Spontaneous hydrolysis of C3 supports initiation of the alternative pathway, not antibody-mediated classical initiation.",
+            "B": "C5a is a downstream inflammatory mediator that activates and attracts leukocytes.",
+            "C": "C1q recognizes the Fc arrangements exposed on antigen-bound IgM or clustered IgG; associated C1 proteases then activate.",
+            "D": "Mannose-binding lectin recognizes microbial carbohydrate patterns and starts the lectin pathway through associated proteases."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3013,12 +3013,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Stimulate the TSH receptor",
-          "rationale": "Stimulating IgG autoantibodies in Graves disease bind the TSH receptor and activate downstream signaling, increasing thyroid hormone production. This is receptor-directed functional type II hypersensitivity, rather than a requirement for cell destruction. (PMIDs 10098493, 19066298.)",
+          "rationale": "Stimulating IgG autoantibodies in Graves disease activate the TSH receptor on thyroid follicular cells, increasing cAMP signaling and thyroid hormone synthesis and secretion. This is receptor-directed, functional type II hypersensitivity rather than a requirement for cell destruction. Not all TSH-receptor antibodies are stimulating; blocking antibodies can also occur. (PMIDs 14510905, 32257955, 16584516.)",
           "choiceRationales": {
-            "A": "TSH-receptor stimulation increases cAMP signaling and thyroid hormone production.",
-            "B": "Autoimmune hemolytic anemia.",
-            "C": "Myasthenia gravis.",
-            "D": "Immune-complex deposition is the mechanism of type III hypersensitivity, not Graves thyroid overstimulation."
+            "A": "Stimulation of TSH receptors drives thyroid hormone production even when pituitary TSH is suppressed.",
+            "B": "Antibody-mediated destruction of red cells is another type II mechanism, but it does not explain thyroid overactivity.",
+            "C": "Blocking receptor function is a different receptor-directed antibody effect; Graves disease is characterized by stimulation of TSH receptors.",
+            "D": "Deposition of circulating immune complexes is a type III mechanism rather than the receptor stimulation in Graves disease."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -6881,12 +6881,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Make compounds more water-soluble",
-          "rationale": "Biotransformation commonly converts lipophilic xenobiotics into more polar metabolites to facilitate elimination in urine or bile. Phase I reactions can also generate reactive toxic intermediates, so metabolism is not invariably detoxification.",
+          "rationale": "Biotransformation often increases xenobiotic polarity, facilitating elimination through urine or bile rather than accumulation in lipid-rich tissues. For example, acetaminophen forms glucuronide and sulfate conjugates, while oxidative metabolism can form a reactive intermediate requiring glutathione detoxification. Metabolism is therefore not invariably detoxification; reaction products vary in polarity and toxicity. (PMID 12442640; FDA COMBOGESIC IV prescribing information, section 12.3.)",
           "choiceRationales": {
-            "A": "Not the aim.",
-            "B": "The opposite.",
-            "C": "Not the aim.",
-            "D": "Oxidation and other phase I reactions may increase polarity, while phase II conjugation often makes metabolites easier to excrete."
+            "A": "Biotransformation commonly facilitates elimination instead of preventing excretion.",
+            "B": "Greater lipid solubility can impair renal elimination; many metabolites are more polar than their parent compounds.",
+            "C": "Some lipophilic chemicals accumulate in fat, but metabolism is not a universal storage mechanism.",
+            "D": "Many phase I and conjugation reactions increase polarity, which generally facilitates excretion."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -10403,7 +10403,7 @@
           "topic": "Head and Neck",
           "lectureLabel": "Head and Neck",
           "questionType": "MCQ",
-          "stem": "The most common cause of viral sialadenitis is:",
+          "stem": "In an adult with acute viral sialadenitis, which virus is classically associated with painful parotid swelling?",
           "choices": {
             "A": "HIV",
             "B": "Human papillomavirus",
@@ -10412,12 +10412,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Mumps virus",
-          "rationale": "It causes painful parotid swelling.",
+          "rationale": "Mumps virus is classically associated with acute painful enlargement of one or both parotid glands. Vaccination changes the frequency of mumps, so it should not be assumed to be the universal leading cause of viral sialadenitis. EBV, HIV, influenza and other viruses can cause salivary-gland inflammation. Clinical presentation alone does not establish mumps. (CDC Clinical Features of Mumps; CDC Pink Book, chapter 15.)",
           "choiceRationales": {
-            "A": "Not typical.",
-            "B": "Not typical.",
-            "C": "",
-            "D": "Not typical."
+            "A": "HIV may cause salivary-gland disease, including chronic parotid enlargement, but is not the classic cause of acute mumps-like parotitis.",
+            "B": "HPV primarily establishes infection of squamous epithelium and is not a usual cause of acute parotitis.",
+            "C": "Mumps virus is the classic viral cause of painful swelling involving one or both parotid glands.",
+            "D": "EBV can cause parotitis, but acute painful parotid swelling is classically associated with mumps."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

@@ -4978,12 +4978,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Chloride channel",
-          "rationale": "Thick secretions block airways and pancreatic ducts.",
+          "rationale": "CFTR (ABCC7) is a regulated epithelial anion channel that conducts chloride and bicarbonate. ATP regulates channel gating rather than directly pumping chloride against its gradient. Impaired ion secretion alters fluid and mucus properties in airways and pancreatic ducts. (PMIDs 1712984, 19019741, 22711878.)",
           "choiceRationales": {
-            "A": "Not CFTR.",
-            "B": "Not CFTR.",
-            "C": "Not CFTR.",
-            "D": ""
+            "A": "Aquaporins conduct water; CFTR influences epithelial fluid movement through ion conductance.",
+            "B": "Potassium channels conduct K⁺, whereas CFTR conducts anions.",
+            "C": "The Na⁺/K⁺-ATPase actively transports sodium and potassium; ATP controls CFTR gating, not sodium pumping.",
+            "D": "CFTR conducts Cl⁻ and also HCO₃⁻, supporting epithelial secretion and mucus hydration."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -11857,7 +11857,7 @@
           "topic": "GI, Liver and Pancreas",
           "lectureLabel": "GI, Liver and Pancreas",
           "questionType": "MCQ",
-          "stem": "By the rule of 2s, a Meckel diverticulum is usually found within about:",
+          "stem": "In adults, the traditional rule of 2s places a Meckel diverticulum approximately how far proximal to the ileocecal valve?",
           "choices": {
             "A": "2 inches (5 cm) of the ileocecal valve",
             "B": "2 feet (60 cm) of the ileocecal valve",
@@ -11866,12 +11866,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "2 feet (60 cm) of the ileocecal valve",
-          "rationale": "Rule of 2s: 2% of people, within 2 feet of the ileocecal valve, 2 inches long, male to female 2:1, symptoms by age 2.",
+          "rationale": "The traditional rule gives about two feet (60 cm) proximal to the ileocecal valve. This is a mnemonic, not an anatomical cutoff. An adult surgical series of 27 patients reported a mean distance of 63.4 cm; another adult case documented a location 90 cm away. Diverticulum length varies, and symptomatic disease can occur in adulthood. (PMIDs 38179318, 27452941, 15729078.)",
           "choiceRationales": {
-            "A": "**<u>2 inches (5 cm) of the ileocecal valve</u>**: 2 inches is its usual length, not its distance from the valve.",
-            "B": "**<u>2 feet (60 cm) of the ileocecal valve</u>**: Meckel diverticulum lies within about 2 feet of the ileocecal valve; it is about 2 inches long.",
-            "C": "**<u>6 feet (180 cm) of the pylorus</u>** and **<u>1 foot (30 cm) of the duodenojejunal flexure</u>**: Meckel diverticulum is measured from the ileocecal valve.",
-            "D": "**<u>6 feet (180 cm) of the pylorus</u>** and **<u>1 foot (30 cm) of the duodenojejunal flexure</u>**: Meckel diverticulum is measured from the ileocecal valve."
+            "A": "Two inches is the traditional estimate of diverticulum length, not its distance from the valve. Actual length varies.",
+            "B": "About two feet proximal to the ileocecal valve is the conventional estimate; actual distance varies.",
+            "C": "The landmark is the ileocecal valve, not the pylorus.",
+            "D": "Meckel diverticulum lies in the distal ileum, not typically near the duodenojejunal flexure."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -12394,7 +12394,7 @@
           "topic": "Female Genital Tract and Breast",
           "lectureLabel": "Female Genital Tract and Breast",
           "questionType": "MCQ",
-          "stem": "According to lecture, the most important cause of gynecomastia is:",
+          "stem": "A 57-year-old man develops bilateral glandular breast enlargement. Examination shows ascites, splenomegaly and abdominal wall collaterals. Which underlying condition best explains this presentation?",
           "choices": {
             "A": "Klinefelter syndrome",
             "B": "Liver cirrhosis",
@@ -12403,12 +12403,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Liver cirrhosis",
-          "rationale": "Cirrhosis is the most important cause of gynecomastia because the liver metabolizes estrogen.",
+          "rationale": "The findings suggest portal hypertension associated with cirrhosis. Altered hepatic hormone metabolism, increased sex hormone-binding globulin, reduced free testosterone, and changes in the estrogen-to-androgen balance can contribute to gynecomastia; the mechanism is multifactorial. Drugs such as spironolactone can also contribute. Cirrhosis is not universally the most common cause of gynecomastia. (PMIDs 2310274, 1173487, 42258023.)",
           "choiceRationales": {
-            "A": "**<u>Klinefelter syndrome</u>**, **<u>Testicular tumor</u>** and **<u>Puberty</u>**: Klinefelter syndrome, testicular tumors and puberty can cause it, but cirrhosis was named the most important cause.",
-            "C": "**<u>Klinefelter syndrome</u>**, **<u>Testicular tumor</u>** and **<u>Puberty</u>**: Klinefelter syndrome, testicular tumors and puberty can cause it, but cirrhosis was named the most important cause.",
-            "D": "**<u>Klinefelter syndrome</u>**, **<u>Testicular tumor</u>** and **<u>Puberty</u>**: Klinefelter syndrome, testicular tumors and puberty can cause it, but cirrhosis was named the most important cause.",
-            "B": "**<u>Liver cirrhosis</u>**: The liver metabolizes estrogen, so cirrhosis leaves estrogen high and causes gynecomastia."
+            "A": "Klinefelter syndrome causes primary hypogonadism and can cause gynecomastia, but does not explain the portal-hypertension findings.",
+            "B": "Cirrhosis can produce portal hypertension and an altered estrogen-to-androgen balance that promotes breast glandular growth.",
+            "C": "Hormone-producing testicular tumors can cause gynecomastia; they do not characteristically explain ascites with splenomegaly and abdominal collaterals.",
+            "D": "Physiologic pubertal gynecomastia does not explain this older adult's findings."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

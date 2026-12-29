@@ -529,12 +529,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Trauma",
-          "rationale": "It can form a firm mass that mimics cancer.",
+          "rationale": "Traumatic injury to adipose tissue can cause breast fat necrosis, with inflammation, lipid-laden macrophages and fibrosis. Prior breast surgery is another common setting. The resulting lump can resemble carcinoma clinically or on imaging; many patients do not recall a specific injury. Trauma is the best listed answer. (PMIDs 14965612, 15569206.)",
           "choiceRationales": {
-            "A": "Not the usual cause.",
-            "B": "",
-            "C": "Pancreatitis affects peripancreatic fat.",
-            "D": "Not the usual cause."
+            "A": "Mycobacterial infection may cause granulomatous inflammation, but is not the usual explanation for this pattern of breast fat necrosis.",
+            "B": "Local trauma damages adipocytes, producing fat necrosis; surgery may cause similar injury.",
+            "C": "Pancreatic enzyme release classically causes enzymatic fat necrosis in peripancreatic tissue.",
+            "D": "Local ischemic injury can contribute, but systemic atherosclerosis is not the characteristic antecedent in this question."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -5489,12 +5489,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Deletions and translocations",
-          "rationale": "It uses fluorescent DNA probes on cells.",
+          "rationale": "FISH uses fluorescent probes that bind complementary DNA sequences within cells or chromosomes. Targeted probes can show loss of a locus (deletion), extra copies, or rearrangement of chromosomal segments (such as a translocation). Its sensitivity depends on the probe design; it is not a general screen for all nucleotide substitutions. (NHGRI FISH fact sheet.)",
           "choiceRationales": {
-            "A": "Serology.",
-            "B": "Sequencing.",
-            "C": "",
-            "D": "Immunohistochemistry."
+            "A": "Antibody concentrations are assessed by immunoassays.",
+            "B": "Sequence analysis, rather than routine FISH, is generally used to identify single-base substitutions.",
+            "C": "Loss or abnormal relocation of probe signals can identify targeted deletions or translocations.",
+            "D": "Immunohistochemistry commonly detects tissue protein expression."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -7755,12 +7755,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Bacteria",
-          "rationale": "Mycobacteria need acid-fast stains.",
+          "rationale": "Gram staining is primarily a differential stain used to characterize bacteria. Organisms with a thick peptidoglycan wall usually retain the crystal violet complex and appear purple; Gram-negative bacteria generally counterstain pink. The result guides preliminary identification, rather than definitively identifying species. Mycobacteria are better characterized with acid-fast staining. (CDC Division of Laboratory Systems; ASM Gram Stain Protocols.)",
           "choiceRationales": {
-            "A": "PAS or silver stains.",
-            "B": "Too small.",
-            "C": "Acid-fast stain.",
-            "D": ""
+            "A": "Fungal elements may sometimes be visible on Gram stain, but PAS or silver stains are often helpful for tissue fungi.",
+            "B": "Routine light-microscopic Gram staining is not used to identify viruses.",
+            "C": "Mycobacteria are bacteria with lipid-rich walls and stain poorly with routine Gram methods; acid-fast stains are preferred.",
+            "D": "Routine Gram staining differentiates bacterial organisms by staining characteristics and morphology."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -12684,12 +12684,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Spine",
-          "rationale": "It causes vertebral collapse and kyphosis.",
+          "rationale": "Pott disease is tuberculous infection of the spine, a form of vertebral osteomyelitis. Destruction of vertebral bodies and adjacent structures may lead to collapse, kyphotic deformity or paravertebral abscess. Other joints can also be infected by tuberculosis, but the eponym refers specifically to spinal involvement. (PMIDs 26232534, 34398396.)",
           "choiceRationales": {
-            "A": "Not Pott.",
-            "B": "Not Pott.",
-            "C": "",
-            "D": "Not Pott."
+            "A": "Tuberculosis may affect the hip, but Pott disease denotes spinal involvement.",
+            "B": "Cranial bone tuberculosis is not referred to as Pott disease.",
+            "C": "Vertebral tuberculosis can damage the spine and produce characteristic kyphotic deformity.",
+            "D": "Tuberculous arthritis may affect the knee, but it is not Pott disease."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

@@ -626,6 +626,33 @@
         "page": 204,
         "sourceItem": "Aleppo 2014 Q158"
       }
+    ],
+    "MOCK-RECON-ALEP14-P205-VALVE-FIG": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60205-1.jpg",
+        "phase": "question",
+        "caption": "Lateral chest radiograph (source-supplied analogue).",
+        "page": 205,
+        "sourceItem": "Aleppo 2014 Q162"
+      }
+    ],
+    "MOCK-RECON-SIDDHI-P208-ORBIT-FIG": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60208-1.jpg",
+        "phase": "question",
+        "caption": "Coronal facial CT (source-supplied analogue).",
+        "page": 208,
+        "sourceItem": "Siddhi Q35"
+      }
+    ],
+    "MOCK-RECON-SIDDHI-P210-PHYLLODES-FIG": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60210-1.jpg",
+        "phase": "question",
+        "caption": "Breast lesion histology (source-supplied analogue).",
+        "page": 210,
+        "sourceItem": "Siddhi Q68"
+      }
     ]
   },
   "displayCorrections": {

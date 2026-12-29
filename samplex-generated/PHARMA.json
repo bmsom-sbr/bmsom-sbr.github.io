@@ -7476,33 +7476,6 @@
           "bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
         },
         {
-          "id": "GEN-PHARMA-AUT-005",
-          "subject": "PHARMA",
-          "topic": "Autacoids",
-          "lectureLabel": "Autacoids",
-          "questionType": "MCQ",
-          "stem": "QUANTITATIVE COMPARISON: Increase in EEG spectral power (6.5–14.5 Hz) in the 1996 placebo-controlled crossover study in healthy adult men: (1) cetirizine 10 mg (2) chlorpheniramine 4 mg",
-          "choices": {
-            "A": "1 > 2",
-            "B": "1 < 2",
-            "C": "1 = 2"
-          },
-          "correctAnswer": "B",
-          "correctAnswerText": "1 < 2",
-          "rationale": "The study measured a change in EEG power with chlorpheniramine and cetirizine 20 mg, but not cetirizine 10 mg or placebo. The EEG endpoint is not a guarantee about subjective or behavioral sedation; the study did not detect neuropsychological sedation differences. Source: PMID 8741162.",
-          "choiceRationales": {
-            "A": "Cetirizine 10 mg did not produce the reported EEG change.",
-            "B": "Chlorpheniramine 4 mg produced the EEG effect in this study.",
-            "C": "The reported results for these doses differed."
-          },
-          "questionBankCategory": "GENERATED",
-          "origin": "GENERATED",
-          "generationSource": "Written by Claude, patterned on this concept's samplex questions",
-          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
-          "bookEdition": "16e",
-          "bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
-        },
-        {
           "id": "GEN-PHARMA-AUT-D001",
           "subject": "PHARMA",
           "topic": "Autacoids",
@@ -32263,16 +32236,16 @@
           "choices": {
             "A": "Increase inotropy without vasodilation",
             "B": "Lower long-term HFrEF mortality",
-            "C": "Stimulate production of cardiac cAMP",
+            "C": "Activate adenylyl cyclase directly",
             "D": "Provide brief monitored IV support"
           },
           "correctAnswer": "D",
           "correctAnswerText": "Provide brief monitored IV support",
-          "rationale": "Milrinone inhibits PDE3-mediated cAMP breakdown, increasing contractility and producing vasodilation. It is used for selected short-term monitored support; routine long-term use is avoided, with specialist bridge or palliative infusion exceptions in advanced heart failure.",
+          "rationale": "Milrinone inhibits **<u>PDE3</u>**, so cAMP is broken down more slowly and **<u>cAMP rises</u>** in heart and vascular smooth muscle. That increases contractility and causes vasodilation. It is used for short-term monitored support in selected patients; routine long-term use is avoided because it has not improved survival.",
           "choiceRationales": {
-            "A": "It also causes vasodilation.",
+            "A": "It also causes **<u>vasodilation</u>** (an inodilator), because cAMP rises in vascular smooth muscle too.",
             "B": "Routine prolonged inotrope use has not established a mortality benefit and may cause harm.",
-            "C": "It decreases cAMP degradation rather than stimulating its synthesis.",
+            "C": "Milrinone does **<u>raise cAMP</u>**, but by blocking its breakdown through **<u>PDE3</u>**, not by activating adenylyl cyclase.",
             "D": "Selected patients with compromised perfusion may receive monitored intravenous support."
           },
           "questionBankCategory": "GENERATED",
@@ -57674,6 +57647,7 @@
     "GEN-PHARMA-TOX-D001",
     "GEN-PHARMA-TOX-D002",
     "GEN-PHARMA-TOX-D003",
-    "GEN-PHARMA-TOX-D005"
+    "GEN-PHARMA-TOX-D005",
+    "GEN-PHARMA-AUT-005"
   ]
 }

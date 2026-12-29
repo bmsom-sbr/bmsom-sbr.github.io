@@ -1186,7 +1186,7 @@
      questions, live in samplex-generated/<SUBJECT>.json, apart from the
      question banks. They appear only in SBR mode, only when the student turns
      them on, and after that concept's samplex questions. */
-  var GEN_FILE_VER = '10', GENF = {};
+  var GEN_FILE_VER = '11', GENF = {};
   function genLoad(subj, done) {
     var f = GENF[subj];
     if (f && f.data !== undefined) return done(f.data);
@@ -1674,10 +1674,10 @@
      in a dozen wordings ("Shade A: 1>2…", "If an increase in item #1 is
      followed by…"). Each choice is read into one relation, the stem into a
      short prompt and two items, and the card shows the two items in their own
-     boxes with fixed buttons. On a new round the item changes: QC swaps (1)
-     and (2), VR asks about a decrease instead of an increase, so the right
-     button moves and the answer has to come from understanding. The stored
-     answer is always the original letter, so the key never changes. */
+     boxes with fixed buttons. On a new round (1) and (2) may trade places
+     with no note. A QC answer follows the swap; a VR answer never moves,
+     because a direct, inverse or absent relationship reads the same either
+     way. The stored answer is always the original letter. */
   function qcPlain(s) { return String(s == null ? '' : s).replace(/<\/?[a-z][a-z0-9]*(?:\s[^<>]*)?\/?>/gi, ' ').replace(/\*\*|__/g, '').replace(/&gt;/g, '>').replace(/&lt;/g, '<').replace(/&amp;/g, '&').replace(/[＞]/g, '>').replace(/[＜]/g, '<').replace(/[＝≈]/g, '=').replace(/\s+/g, ' ').trim(); }
   function qcRelation(choice) {
     var t = qcPlain(choice).toLowerCase().replace(/^[a-e]\s*(?:[:.)]|—|–|-)\s+/, '').replace(/\bitems?\b|\bquantit(?:y|ies)\b|#|\bthe\b/g, ' ').replace(/\bno\.\s*(?=\d)/g, '').replace(/(\d)\s*\)/g, '$1').replace(/\(\s*(\d)/g, '$1').replace(/^\s*if\s+/, '').replace(/\bis\s*([<>=])\s*(?:than|to)\b/g, '$1').replace(/\s+/g, ' ').trim();
@@ -1889,22 +1889,22 @@
     if (QC_CACHE) QC_CACHE.set(q, out);
     return out;
   }
-  /* Which way the item is asked this time: the first attempt as printed, then
-     every other round swapped (QC) or as a decrease (VR). */
+  /* Which way the item is shown this time: the first attempt as printed, then
+     every other round with (1) and (2) traded. */
   function qcFlipped(q, x) { var h = S.h[q.id], n = (h && h.n || 0) - (x ? 1 : 0); return n > 0 && n % 2 === 1; }
-  var QC_SHOW = { '>': '(1) > (2)', '<': '(1) < (2)', '=': '(1) = (2)', '?': 'Can’t tell', up: '↑ Increases', down: '↓ Decreases', none: '→ No change' };
+  var QC_SHOW = { '>': '(1) > (2)', '<': '(1) < (2)', '=': '(1) = (2)', '?': 'No relation', up: '↑ Increases', down: '↓ Decreases', none: '→ No change' };
   var QC_ORDER = { qc: ['>', '<', '=', '?'], vr: ['up', 'down', 'none'] };
-  function qcSwap(kind, rel, flip) { return !flip ? rel : kind === 'qc' ? ({ '>': '<', '<': '>' }[rel] || rel) : ({ up: 'down', down: 'up' }[rel] || rel); }
+  function qcSwap(kind, rel, flip) { return !flip || kind !== 'qc' ? rel : ({ '>': '<', '<': '>' }[rel] || rel); }
   function qcButtonsList(q, spec, x) {
     var flip = qcFlipped(q, x);
     return QC_ORDER[spec.kind].filter(function (rel) { return spec.by[qcSwap(spec.kind, rel, flip)]; })
       .map(function (rel) { return { shown: rel, letter: spec.by[qcSwap(spec.kind, rel, flip)] }; });
   }
-  function qcItems(q, spec, x) { var f = spec.kind === 'qc' && qcFlipped(q, x); return f ? [spec.item2, spec.item1] : [spec.item1, spec.item2]; }
+  function qcItems(q, spec, x) { var f = qcFlipped(q, x); return f ? [spec.item2, spec.item1] : [spec.item1, spec.item2]; }
   function qcLegend(q, spec, x) {
     var flip = qcFlipped(q, x), list = qcButtonsList(q, spec, x);
-    var words = spec.kind === 'qc' ? { '>': '(1) > (2)', '<': '(1) < (2)', '=': '(1) = (2)', '?': 'can’t tell' } : { up: '(2) increases', down: '(2) decreases', none: 'no change' };
-    return (spec.kind === 'vr' ? 'If (1) ' + (flip ? 'decreases' : 'increases') + ': ' : '') +
+    var words = spec.kind === 'qc' ? { '>': '(1) > (2)', '<': '(1) < (2)', '=': '(1) = (2)', '?': 'no relation' } : { up: '(2) increases', down: '(2) decreases', none: 'no change' };
+    return (spec.kind === 'vr' ? 'If (1) increases: ' : '') +
       list.map(function (b, k) { return '<b>' + String.fromCharCode(65 + k) + '</b> ' + esc(words[b.shown]); }).join('<span class="sxQcDot">·</span>');
   }
   function qcHead(q, spec, x) {
@@ -1914,13 +1914,12 @@
     h += '<div class="sxQcBoxes"><div class="sxQcBox"><span class="sxQcN">(1)</span><span>' + rich(it[0]) + '</span></div>' +
       '<div class="sxQcBox"><span class="sxQcN">(2)</span><span>' + rich(it[1]) + '</span></div></div>';
     h += '<p class="sxQcLeg">' + qcLegend(q, spec, x) + '</p>';
-    if (flip) h += '<p class="sxNote">' + (spec.kind === 'qc' ? '(1) and (2) are swapped this round.' : 'Asked as a decrease this round.') + '</p>';
     return h;
   }
   function qcAnswerText(q, spec, x) {
     var flip = qcFlipped(q, x), it = qcItems(q, spec, x), rel = qcSwap(spec.kind, spec.rel[q.key], flip);
-    if (spec.kind === 'qc') return rel === '?' ? 'The relationship can’t be determined' : rich(it[0]) + ' <b>' + rel + '</b> ' + rich(it[1]);
-    return 'If ' + rich(it[0]) + ' ' + (flip ? 'decreases' : 'increases') + ', ' + rich(it[1]) + ' <b>' + ({ up: 'increases', down: 'decreases', none: 'does not change' }[rel]) + '</b>';
+    if (spec.kind === 'qc') return rel === '?' ? 'No relationship between ' + rich(it[0]) + ' and ' + rich(it[1]) : rich(it[0]) + ' <b>' + rel + '</b> ' + rich(it[1]);
+    return 'If ' + rich(it[0]) + ' increases, ' + rich(it[1]) + ' <b>' + ({ up: 'increases', down: 'decreases', none: 'does not change' }[rel]) + '</b>';
   }
   function sxDisplayedChoiceLetters(q, x) {
     return [q.key].concat(x && !x.ok && x.p !== q.key ? [x.p] : []).filter(function(l) { return q.letters.indexOf(l) >= 0; });
@@ -4733,21 +4732,10 @@ function comparisonBoxes(parts, neutralFace) {
     }
     return hit;
   }
-  var sxModifiedErgotaminePick = '';
-  function sxModifiedErgotamine(q) { return !!q && String(q.id)==='YL2DOC-PHARMA-B2029-C-E8AEE2B04B'; }
-  function sxRenderModifiedErgotamine(el) {
-    var picked=sxModifiedErgotaminePick;
-    var html='<div class="sxTags"><span class="sxTag">Modified study version</span><span class="sxTag">Autacoids</span></div><div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>Ergotamine is a 5‑HT1B/1D receptor agonist used for migraine.</div><div class="sxOpts">';
-    ['True','False'].forEach(function(c,i){
-      var ok=i===0, cl=picked?(ok?'s-ok':(picked===c?'s-bad':'s-dim')):'';
-      html+='<div class="sxBlock"><button type="button" class="sxOpt '+cl+'" data-sx-modified-tf="'+c+'" '+(picked?'disabled':'')+'><span class="s-L">'+(i===0?'A':'B')+'</span><span>'+c+'</span></button></div>';
-    });
-    html+='</div>';
-    if(picked)html+='<section class="sxXp rBlocks" aria-label="Explanation"><p><strong>Answer: True.</strong> Ergotamine activates 5‑HT1B/1D receptors; it does not block them. The wording was changed for this study version. Your earlier attempt is unchanged.</p><p><a href="https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=149&amp;tab=biology" rel="noreferrer" target="_blank">IUPHAR/BPS Guide to Pharmacology</a></p></section>';
-    html+='<div class="sxNav"><button class="sxNb" id="sxPrev" '+(idx?'':'disabled')+'>← Prev</button><span class="sxCtr"></span><button class="sxNb" id="sxNext" '+(idx<view.length-1?'':'disabled')+'>Next →</button></div>';
-    el.innerHTML=html; sideFollowNow();
-    Array.prototype.forEach.call(el.querySelectorAll('[data-sx-modified-tf]'),function(b){b.addEventListener('click',function(e){e.stopPropagation();sxModifiedErgotaminePick=b.getAttribute('data-sx-modified-tf');sxRenderModifiedErgotamine(el);});});
-  }
+  /* Dec 29: the Year 2 ergotamine item (YL2DOC-PHARMA-B2029-C-E8AEE2B04B) used to
+     be drawn by its own card that left the concept view and never saved an
+     answer. It now renders like every other question, as printed, with its key. */
+  function sxModifiedErgotamine() { return false; }
   // Display-only prior-item boxes for individually verified source rows. A
   // matching prefix alone isn't evidence that an annotation is a prior premise.
   var sxPriorContextRows = new Set([
@@ -4808,7 +4796,6 @@ function comparisonBoxes(parts, neutralFace) {
     var q = view[idx], r = q.raw, x = S.ans[q.id], h = S.hint[q.id] || 0;
     S.pos[posKey()] = q.id;
     try{el.setAttribute('data-lid',String((r&&r.lessonId)||''));el.setAttribute('data-subj',String((r&&r.subject)||''));el.setAttribute('data-tp',String(q.tp||''));el.setAttribute('data-qid',String(q.id||''));}catch(e){}
-    if(sxModifiedErgotamine(q)){sxRenderModifiedErgotamine(el);return;}
     var mg=sxmActive();if(mg&&mg.rows){sxmRender(el,mg);return;}
     var gg=sxgActive();if(gg){sxgRender(el,gg);return;}
     var qcs=sxQC(q), caseBox=qcs?null:sxCaseContext(q), comparison=caseBox||qcs?null:sxComparisonActive(q);

@@ -998,6 +998,123 @@
         "page": 251,
         "sourceItem": "Unlabeled review notes Q105"
       }
+    ],
+    "MOCK-RECON-V1-Q180": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60252-1.jpg",
+        "phase": "rationale",
+        "caption": "Source composite of pleural plaques, thoracic CT, and asbestos bodies.",
+        "page": 252,
+        "sourceItem": "Unlabeled review notes Q109"
+      }
+    ],
+    "MOCK-RECON-NOTES-P252-Q110-PARTIAL-AGONIST": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60252-2.jpg",
+        "phase": "rationale",
+        "caption": "Source dose-response curves comparing efficacy.",
+        "page": 252,
+        "sourceItem": "Unlabeled review notes Q110"
+      }
+    ],
+    "MOCK-RECON-V1-Q014": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60253-1.jpg",
+        "phase": "rationale",
+        "caption": "Source Hardy-Weinberg genotype probability diagram.",
+        "page": 253,
+        "sourceItem": "Unlabeled review notes Q119"
+      }
+    ],
+    "MOCK-RECON-NOTES-P253-Q122-BURN-RULE-NINES": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60253-2.jpg",
+        "phase": "rationale",
+        "caption": "Source adult rule-of-nines reference diagram.",
+        "page": 253,
+        "sourceItem": "Unlabeled review notes Q122"
+      }
+    ],
+    "MOCK-RECON-NOTES-P253-Q123-CORONARY-CALCIFICATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60254-1.jpg",
+        "phase": "question",
+        "caption": "Axial noncontrast thoracic CT.",
+        "page": 254,
+        "sourceItem": "Unlabeled review notes Q123"
+      }
+    ],
+    "MOCK-RECON-NOTES-P254-Q124-ADENOVIRAL-VECTOR": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60254-2.jpg",
+        "phase": "rationale",
+        "caption": "Source diagram of viral gene delivery.",
+        "page": 254,
+        "sourceItem": "Unlabeled review notes Q124"
+      }
+    ],
+    "MOCK-RECON-NOTES-P239-Q10-ULNAR-LESION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60254-3.jpg",
+        "phase": "rationale",
+        "caption": "Source drawing of interphalangeal posture in an ulnar claw.",
+        "page": 254,
+        "sourceItem": "Unlabeled review notes Q130"
+      }
+    ],
+    "MOCK-RECON-A2014-Q176": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60255-1.jpg",
+        "phase": "rationale",
+        "caption": "Source diagram of primary and reactivation tuberculosis.",
+        "page": 255,
+        "sourceItem": "Unlabeled review notes Q131"
+      }
+    ],
+    "MOCK-RECON-NOTES-P255-Q132-PITYRIASIS-ROSEA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60255-2.jpg",
+        "phase": "rationale",
+        "caption": "Source clinical photographs showing initial and subsequent phases.",
+        "page": 255,
+        "sourceItem": "Unlabeled review notes Q132"
+      }
+    ],
+    "MOCK-RECON-V1-Q222": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60256-1.jpg",
+        "phase": "rationale",
+        "caption": "Source diagram of cobalamin-dependent pathways.",
+        "page": 256,
+        "sourceItem": "Unlabeled review notes Q134"
+      }
+    ],
+    "MOCK-RECON-ANUSHA-P223-B12-CORD": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60256-2.jpg",
+        "phase": "rationale",
+        "caption": "Source diagram of affected spinal cord tracts.",
+        "page": 256,
+        "sourceItem": "Unlabeled review notes Q134"
+      }
+    ],
+    "MOCK-RECON-NOTES-P256-Q138-GH-INSULIN-RESISTANCE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60256-3.jpg",
+        "phase": "rationale",
+        "caption": "Source growth hormone regulation and metabolic actions schematic.",
+        "page": 256,
+        "sourceItem": "Unlabeled review notes Q138"
+      }
+    ],
+    "MOCK-RECON-NOTES-P257-Q146-AIRWAY-GOBLET": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60257-1.jpg",
+        "phase": "rationale",
+        "caption": "Source diagram of respiratory tract histology.",
+        "page": 257,
+        "sourceItem": "Unlabeled review notes Q146"
+      }
     ]
   },
   "displayCorrections": {

@@ -920,10 +920,10 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Recognition, recruitment, removal, regulation, repair",
-          "rationale": "The five Rs of inflammation run in this order.",
+          "rationale": "Recognition of injury or infection initiates mediator release and leukocyte recruitment. Removal of the stimulus and debris is followed by active resolution and tissue repair; these stages may overlap rather than occur as discrete steps.",
           "choiceRationales": {
             "A": "Recognition comes first.",
-            "B": "",
+            "B": "This is the conventional five-R framework: recognize the stimulus, recruit inflammatory cells, remove the insult, regulate the response, and restore tissue integrity.",
             "C": "Repair comes last.",
             "D": "Recognition comes first."
           },
@@ -6881,12 +6881,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Make compounds more water-soluble",
-          "rationale": "Phase I can sometimes create toxic metabolites.",
+          "rationale": "Biotransformation commonly converts lipophilic xenobiotics into more polar metabolites to facilitate elimination in urine or bile. Phase I reactions can also generate reactive toxic intermediates, so metabolism is not invariably detoxification.",
           "choiceRationales": {
             "A": "Not the aim.",
             "B": "The opposite.",
             "C": "Not the aim.",
-            "D": ""
+            "D": "Oxidation and other phase I reactions may increase polarity, while phase II conjugation often makes metabolites easier to excrete."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -8693,9 +8693,9 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "The aorta and its branches",
-          "rationale": "Weak upper limb pulses are typical. Patients are usually under 50.",
+          "rationale": "Takayasu arteritis is a granulomatous large-vessel vasculitis, primarily involving the aorta and major branches. Stenosis may cause upper-limb claudication, diminished pulses and unequal arm blood pressures. It commonly presents in younger adults.",
           "choiceRationales": {
-            "A": "",
+            "A": "Inflammation and subsequent arterial remodeling can narrow major branches such as the subclavian artery, reducing distal pulses.",
             "B": "Kawasaki.",
             "C": "Not typical.",
             "D": "Giant cell arteritis."
@@ -9752,12 +9752,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Oral candidiasis",
-          "rationale": "It is common in infants, diabetics and immunocompromised people. Thrush is caused by Candida.",
+          "rationale": "Pseudomembranous oral candidiasis produces superficial white plaques that can be wiped away to expose inflamed red mucosa. Risk factors include immunosuppression, diabetes and local corticosteroid exposure. Candida species cause the infection.",
           "choiceRationales": {
             "A": "Does not scrape off.",
             "B": "Does not scrape off.",
             "C": "Does not scrape off.",
-            "D": ""
+            "D": "The removable pseudomembrane distinguishes typical thrush from adherent keratotic plaques such as leukoplakia."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

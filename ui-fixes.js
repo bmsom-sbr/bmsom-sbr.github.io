@@ -137,8 +137,27 @@
     if (el.parentNode !== slot) slot.appendChild(el);
     ['position:relative','left:auto','right:auto','top:auto','bottom:auto','transform:none','translate:none'].forEach(function (d) { var kv = d.split(':'); if (el.style.getPropertyValue(kv[0]) !== kv[1] || el.style.getPropertyPriority(kv[0]) !== 'important') el.style.setProperty(kv[0], kv[1], 'important'); });
   }
+  /* Dec 29: walking friends are off until someone turns them on. Each device
+     keeps its own choice here; the menu's "Show walking friends" box sets it. */
+  var FRIENDS_KEY = 'bmsom-friends-show-v1';
+  function friendsOn() { try { return localStorage.getItem(FRIENDS_KEY) === '1'; } catch (e) { return false; } }
+  function friendsApply() { document.documentElement.classList.toggle('bmFriendsOff', !friendsOn()); }
+  (function () { var st = document.createElement('style'); st.textContent = 'html.bmFriendsOff .mmWalker{display:none!important}'; (document.head || document.documentElement).appendChild(st); friendsApply(); })();
+  function bindFriendsBox() {
+    var boxes = document.querySelectorAll('input[type=checkbox]');
+    for (var i = 0; i < boxes.length; i++) {
+      var cb = boxes[i], lab = cb.closest('label') || cb.parentNode;
+      if (!lab || !/show walking friends/i.test(lab.textContent || '') || cb.getAttribute('data-bmf')) continue;
+      cb.setAttribute('data-bmf', '1');
+      cb.checked = friendsOn();
+      cb.addEventListener('change', function (e) {
+        try { localStorage.setItem(FRIENDS_KEY, e.target.checked ? '1' : '0'); } catch (x) {}
+        friendsApply();
+      });
+    }
+  }
   var friendsTimer = null;
-  function scheduleFriends() { if (friendsTimer) return; friendsTimer = setTimeout(function () { friendsTimer = null; placeFriends(); }, 80); }
+  function scheduleFriends() { if (friendsTimer) return; friendsTimer = setTimeout(function () { friendsTimer = null; placeFriends(); bindFriendsBox(); }, 80); }
   if (typeof MutationObserver === 'function') new MutationObserver(scheduleFriends).observe(document.documentElement, { childList: true, subtree: true });
   scheduleFriends();
   document.addEventListener('click', scheduleFriends, true);

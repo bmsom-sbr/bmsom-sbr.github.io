@@ -1305,6 +1305,74 @@
         "page": 277,
         "sourceItem": "Unnamed review set following Step 1 notes Q11"
       }
+    ],
+    "MOCK-RECON-UNNAMED2-P278-Q17-UPPER-ANAL-CANAL-ARTERY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60278-0.jpg",
+        "phase": "rationale",
+        "caption": "Labeled anal-canal anatomy showing the pectinate line and anal verge.",
+        "page": 278,
+        "sourceItem": "Unnamed review set following Step 1 notes Q17"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60278-1.jpg",
+        "phase": "rationale",
+        "caption": "Source cross-sectional anorectal diagram showing approximate distances; anatomic variability limits exact distance-based localization.",
+        "page": 278,
+        "sourceItem": "Unnamed review set following Step 1 notes Q17"
+      }
+    ],
+    "MOCK-RECON-UNNAMED2-P278-Q19-PCOS-ANOVULATION-PROGESTERONE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60278-2.jpg",
+        "phase": "rationale",
+        "caption": "Source PCOS pathway diagram emphasizing anovulation and reduced progesterone; individual hormone concentrations can vary.",
+        "page": 278,
+        "sourceItem": "Unnamed review set following Step 1 notes Q19"
+      }
+    ],
+    "MOCK-RECON-UNNAMED2-P278-Q21-BILIARY-ATRESIA-NEONATAL-CHOLESTASIS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60279-0.jpg",
+        "phase": "rationale",
+        "caption": "Source review slide describing features of biliary atresia.",
+        "page": 279,
+        "sourceItem": "Unnamed review set Q21 (answer continued from p. 278)"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60279-1.jpg",
+        "phase": "rationale",
+        "caption": "Source gross hepatic specimen associated with the neonatal cholestasis discussion; appearance alone is not diagnostic.",
+        "page": 279,
+        "sourceItem": "Unnamed review set Q21 (answer continued from p. 278)"
+      }
+    ],
+    "MOCK-RECON-UNNAMED2-P279-Q27-CACHEXIA-CYTOKINES": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60280-0.jpg",
+        "phase": "rationale",
+        "caption": "Source schematic of inflammatory signaling and metabolic changes in cancer cachexia.",
+        "page": 280,
+        "sourceItem": "Unnamed review set Q27 (exhibit continued from p. 279)"
+      }
+    ],
+    "MOCK-RECON-UNNAMED2-P280-Q32-EXTENSOR-DIGITI-MINIMI": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60280-1.jpg",
+        "phase": "rationale",
+        "caption": "Source comparison of finger and thumb flexion and extension by joint; long extensors and intrinsic muscles make different contributions.",
+        "page": 280,
+        "sourceItem": "Unnamed review set following Step 1 notes Q32"
+      }
+    ],
+    "MOCK-RECON-UNNAMED2-P280-Q35-STEROID-HORMONE-MEMBRANE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60281-0.jpg",
+        "phase": "rationale",
+        "caption": "Source illustration of a lipid-soluble hormone entering a target cell and regulating transcription via its intracellular receptor.",
+        "page": 281,
+        "sourceItem": "Unnamed review set Q35 (exhibit continued from p. 280)"
+      }
     ]
   },
   "displayCorrections": {

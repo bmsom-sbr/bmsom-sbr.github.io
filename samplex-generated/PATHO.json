@@ -6222,7 +6222,7 @@
           "topic": "Environmental Pathology",
           "lectureLabel": "Environmental Pathology",
           "questionType": "MCQ",
-          "stem": "Exogenous estrogen and oral contraceptive use is associated with:",
+          "stem": "Which of the following is classically associated with prolonged estrogen-containing oral contraceptive exposure?",
           "choices": {
             "A": "Hepatocellular carcinoma in all users",
             "B": "Hepatic adenoma",
@@ -6231,12 +6231,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Hepatic adenoma",
-          "rationale": "Adenomas may rupture and bleed.",
+          "rationale": "Hepatocellular adenoma is a benign hepatocyte proliferation associated with estrogen-containing oral contraceptive exposure. Important complications include intratumoral hemorrhage or rupture; malignant transformation is uncommon and varies by molecular subtype. Regression can occur after stopping estrogen exposure. (Evidence: PMID 221698, 30773766.)",
           "choiceRationales": {
-            "A": "Not typical.",
-            "B": "",
-            "C": "Not linked.",
-            "D": "Not linked."
+            "A": "Some adenomas carry a risk of malignant transformation, but hepatocellular carcinoma is not universal or the characteristic benign lesion.",
+            "B": "Estrogen-containing oral contraceptive exposure is an established risk factor for hepatocellular adenoma.",
+            "C": "This is not the characteristic hormone-associated hepatocellular lesion.",
+            "D": "Aplastic anemia is a bone marrow failure disorder, not a liver neoplasm."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -8290,7 +8290,7 @@
           "topic": "Cardiovascular Pathology",
           "lectureLabel": "Cardiovascular Pathology",
           "questionType": "MCQ",
-          "stem": "Eisenmenger syndrome is the result of:",
+          "stem": "In an adult with a previously uncorrected systemic-to-pulmonary shunt, Eisenmenger physiology results from:",
           "choices": {
             "A": "Coarctation of the aorta",
             "B": "Stenosis of a heart valve",
@@ -8299,12 +8299,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Pulmonary hypertension reversing a shunt",
-          "rationale": "Late cyanosis appears.",
+          "rationale": "Chronic excess pulmonary blood flow and pressure cause pulmonary arteriolar remodeling and rising pulmonary vascular resistance. Eventually the original left-to-right shunt becomes bidirectional or right-to-left, producing systemic hypoxemia and cyanosis. Pulmonary hypertension without this shunt physiology is not Eisenmenger syndrome. (2025 ACC/AHA adult congenital heart disease guideline, doi:10.1016/j.jacc.2025.09.006.)",
           "choiceRationales": {
-            "A": "Not related.",
-            "B": "Not related.",
-            "C": "Not the cause.",
-            "D": ""
+            "A": "Coarctation is an aortic obstruction; it does not itself create this shunt reversal.",
+            "B": "Valvular stenosis can cause pressure overload but does not itself define Eisenmenger physiology.",
+            "C": "An initially right-to-left shunt is not reversal of a pre-existing systemic-to-pulmonary shunt.",
+            "D": "Progressively elevated pulmonary vascular resistance reverses or makes the original shunt bidirectional."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -12371,12 +12371,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Invasive carcinoma",
-          "rationale": "Radial sclerosing lesion: irregular shape that closely mimics invasive carcinoma.",
+          "rationale": "A radial scar creates a stellate architectural distortion: ducts are drawn into a dense central fibroelastic zone, with additional ducts and lobules arranged outward from it. This configuration can resemble invasive carcinoma radiologically and microscopically. Preserved myoepithelial cells around entrapped ducts support a benign lesion, although atypia or carcinoma can coexist and require assessment. (Evidence: PMID 20388392, 4045598.)",
           "choiceRationales": {
-            "A": "**<u>Fibroadenoma</u>**, **<u>Fat necrosis</u>** and **<u>Intraductal papilloma</u>**: Fibroadenoma, fat necrosis and papilloma are not what a radial scar is classically confused with.",
-            "C": "**<u>Fibroadenoma</u>**, **<u>Fat necrosis</u>** and **<u>Intraductal papilloma</u>**: Fibroadenoma, fat necrosis and papilloma are not what a radial scar is classically confused with.",
-            "D": "**<u>Fibroadenoma</u>**, **<u>Fat necrosis</u>** and **<u>Intraductal papilloma</u>**: Fibroadenoma, fat necrosis and papilloma are not what a radial scar is classically confused with.",
-            "B": "**<u>Invasive carcinoma</u>**: Its irregular, stellate shape closely mimics an invasive carcinoma on imaging and gross exam."
+            "A": "Fibroadenoma generally forms an expansile, circumscribed biphasic lesion rather than the characteristic malignant-appearing stellate distortion.",
+            "C": "Fat necrosis may also simulate malignancy, but necrotic fat and inflammatory or reparative changes are its defining pathology.",
+            "D": "Papilloma has papillary fronds with fibrovascular cores rather than the central scar and radiating architecture.",
+            "B": "The stellate pattern can resemble an infiltrating carcinoma; myoepithelial preservation helps distinguish benign entrapped ducts."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

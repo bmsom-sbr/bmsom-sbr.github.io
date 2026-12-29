@@ -850,18 +850,18 @@
           "stem": "In a low-extraction drug with linear kinetics, fixed dosing and unchanged intrinsic clearance, why is displacement from plasma albumin alone often of little clinical consequence at steady state?",
           "choices": {
             "A": "Increased total-drug clearance offsets the rise in free fraction",
-            "B": "Displaced drug is inactive",
-            "C": "Bound drug acts on receptors",
-            "D": "Albumin levels always rise"
+            "B": "Reduced total-drug clearance offsets the fall in protein binding",
+            "C": "Albumin-bound drug replaces unbound drug at receptor sites",
+            "D": "Increased albumin synthesis restores the original free fraction"
           },
           "correctAnswer": "A",
           "correctAnswerText": "Increased total-drug clearance offsets the rise in free fraction",
-          "rationale": "If binding decreases while unbound elimination capacity and dosing remain unchanged, apparent total-drug clearance rises and steady-state unbound exposure may remain similar, despite a lower total concentration. Transient changes, high-extraction drugs and simultaneous metabolism or clearance changes are important caveats. (PMID11907485; Japanese NIHS drug-interaction guidance.)",
+          "rationale": "If binding decreases while unbound elimination capacity and dosing remain unchanged, apparent total-drug clearance rises and steady-state unbound exposure may remain similar, despite a lower total concentration. Transient changes, high-extraction drugs and simultaneous metabolism or clearance changes are important caveats. (PMID11907485; Japanese NIHS drug-interaction guidance.) A pharmacokinetic simulation also found unchanged unbound exposure in low-clearance compounds despite decreased binding (PMID 28497260).",
           "choiceRationales": {
             "A": "More unbound drug is available for elimination; under this model the rise in total-drug clearance compensates for the higher free fraction.",
-            "B": "Unbound drug is pharmacologically available.",
-            "C": "Receptor effects often depend on unbound drug.",
-            "D": "Displacement does not itself raise albumin concentration."
+            "B": "Under the stated low-extraction model, clearance of total drug rises rather than falls when the free fraction increases.",
+            "C": "Unbound drug is the form available for receptor interaction; binding displacement does not substitute bound drug for free drug at receptors.",
+            "D": "Displacement increases the free fraction without requiring a compensatory rise in albumin production."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -39426,12 +39426,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Blocking beta-1,3-glucan synthesis",
-          "rationale": "They are used for invasive candidiasis.",
+          "rationale": "Caspofungin inhibits fungal β-(1,3)-D-glucan synthesis, weakening the cell wall. Mammalian cells lack this glucan. FKS mutations affecting glucan synthase can reduce susceptibility. This mechanism underlies use against susceptible invasive Candida species; caspofungin also has selected uses against Aspergillus. (DailyMed CANCIDAS, sections 1 and 12.4.)",
           "choiceRationales": {
-            "A": "**<u>Echinocandins</u>** block glucan synthase, weakening the fungal cell wall.",
-            "B": "Blocking ergosterol **<u>synthesis</u>** (lanosterol demethylase) is how the azoles work.",
-            "C": "**<u>Flucytosine</u>** is converted to 5-FU inside fungi and blocks DNA and RNA synthesis.",
-            "D": "Binding ergosterol to form pores is how **<u>amphotericin B</u>** and nystatin work."
+            "A": "Glucan synthase inhibition compromises fungal cell-wall integrity.",
+            "B": "Azoles inhibit fungal sterol 14α-demethylase rather than glucan synthesis.",
+            "C": "Flucytosine is converted within susceptible fungi to metabolites that disrupt nucleic-acid synthesis.",
+            "D": "Polyenes interact with membrane ergosterol rather than inhibiting β-glucan synthesis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -39543,12 +39543,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Saline loading before infusion",
-          "rationale": "Saline loading, avoiding other nephrotoxins and using lipid formulations reduce renal injury; amphotericin also causes hypokalemia and hypomagnesemia.",
+          "rationale": "With conventional amphotericin B deoxycholate, appropriate hydration and sodium repletion before infusion can reduce renal injury in some patients, but cannot guarantee protection. A small randomized trial found saline reduced the rise in creatinine compared with dextrose. Volume status, cardiac and renal function must guide hydration; renal function and magnesium and potassium require monitoring. Lipid formulations offer another strategy for reducing nephrotoxicity. (PMID 1942779; DailyMed amphotericin B injection.)",
           "choiceRationales": {
-            "A": "**<u>Rapid</u>** infusion worsens reactions.",
-            "B": "Fluid restriction worsens kidney injury.",
-            "C": "**<u>Aminoglycosides</u>** add nephrotoxicity.",
-            "D": "**<u>Saline loading</u>** reduces nephrotoxicity."
+            "A": "Rapid administration increases infusion-related risk and is not a renal-protective strategy.",
+            "B": "Unnecessary fluid restriction may worsen volume depletion; fluid management must account for the patient's volume status.",
+            "C": "Aminoglycosides may increase the renal toxicity of amphotericin B.",
+            "D": "Appropriate sodium and volume repletion may limit renal injury with conventional amphotericin B."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -39633,12 +39633,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Inhibits steroid synthesis",
-          "rationale": "It inhibits CYP enzymes in adrenal and gonadal steroidogenesis.",
+          "rationale": "Systemic ketoconazole inhibits enzymes involved in adrenal and gonadal steroid synthesis; decreased testosterone can produce gynecomastia. This effect is associated with oral exposure, not an expected effect of standard topical use. Oral ketoconazole has important hepatotoxicity and interaction warnings and is not a routine choice for superficial fungal infections. (DailyMed ketoconazole tablets, warnings and precautions.)",
           "choiceRationales": {
-            "A": "**<u>Ketoconazole</u>** blocks several steroidogenic enzymes, not aromatase alone.",
-            "B": "Ketoconazole blocks human CYP enzymes for steroid synthesis, lowering **<u>testosterone</u>**.",
-            "C": "**<u>Ketoconazole</u>** does not raise prolactin; drugs such as dopamine antagonists do.",
-            "D": "**<u>Ketoconazole</u>** does not block estrogen receptors; that is how tamoxifen works."
+            "A": "Ketoconazole affects several steroidogenic enzymes; isolated aromatase inhibition does not explain this adverse effect.",
+            "B": "Decreased androgen production can alter the androgen–estrogen balance and promote breast tissue enlargement.",
+            "C": "Prolactin elevation is not the principal mechanism of ketoconazole-associated gynecomastia.",
+            "D": "The drug-associated endocrine effect is due primarily to impaired steroidogenesis, not estrogen receptor blockade."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -40473,12 +40473,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Viral thymidine kinase",
-          "rationale": "Only infected cells activate it well; TK-deficient strains are resistant.",
+          "rationale": "In HSV or VZV infection, viral thymidine kinase converts acyclovir to its monophosphate; cellular kinases then create the triphosphate that inhibits viral DNA polymerase and terminates DNA elongation. Resistance may involve absent, reduced or altered viral thymidine kinase activity or mutations in viral DNA polymerase. (DailyMed VALTREX, section 12.4.)",
           "choiceRationales": {
-            "A": "Human **<u>thymidine kinase</u>** phosphorylates acyclovir poorly, which is why uninfected cells are spared.",
-            "B": "Herpes **<u>thymidine kinase</u>** adds the first phosphate, so acyclovir is activated mainly in infected cells.",
-            "C": "Reverse transcriptase is an HIV enzyme; herpesviruses copy their DNA with a **<u>DNA polymerase</u>**.",
-            "D": "Viral protease cleaves polyproteins in HIV and HCV; it plays no part in activating **<u>acyclovir</u>**."
+            "A": "Cellular kinases participate after the initial virus-dependent phosphorylation step.",
+            "B": "The viral enzyme preferentially starts activation of acyclovir in infected cells.",
+            "C": "Reverse transcriptase synthesizes DNA from RNA in retroviruses; it is not the initial acyclovir-activating enzyme.",
+            "D": "Viral proteases process proteins rather than phosphorylating nucleoside analogues."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -41456,12 +41456,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "NS5B polymerase",
-          "rationale": "It is a nucleotide analog combined with NS5A inhibitors such as velpatasvir.",
+          "rationale": "Sofosbuvir is a nucleotide prodrug converted intracellularly to an active uridine analogue triphosphate. HCV NS5B RNA-dependent RNA polymerase incorporates this metabolite, terminating viral RNA elongation. Sofosbuvir is used as part of combination regimens rather than alone; its target differs from NS5A inhibitors and NS3/4A protease inhibitors. (DailyMed SOVALDI and VOSEVI, section 12.4.)",
           "choiceRationales": {
-            "A": "**<u>NS5B polymerase</u>**: Sofosbuvir is a nucleotide analog that inhibits the HCV NS5B polymerase.",
-            "B": "**<u>NS3/4A protease</u>**: NS3/4A protease is inhibited by glecaprevir and grazoprevir.",
-            "C": "**<u>Neuraminidase</u>**: Neuraminidase is an influenza target.",
-            "D": "**<u>Reverse transcriptase</u>**: Reverse transcriptase is an HIV and HBV target."
+            "A": "The active metabolite interferes with RNA chain elongation by the HCV NS5B polymerase.",
+            "B": "NS3/4A protease inhibitors such as voxilaprevir interfere with viral polyprotein processing.",
+            "C": "Neuraminidase inhibitors target influenza virus, not HCV NS5B.",
+            "D": "Reverse transcriptase produces DNA from RNA; HCV replication relies on RNA-dependent RNA polymerase."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

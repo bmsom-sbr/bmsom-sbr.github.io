@@ -8755,12 +8755,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Complete airway obstruction",
-          "rationale": "The mediastinum shifts toward the collapsed lung. The trapped air is absorbed.",
+          "rationale": "When ventilation beyond an obstructed airway is lost, gas remaining in the distal alveoli is absorbed into the blood, reducing regional lung volume and producing resorption atelectasis. Significant unilateral volume loss can shift mediastinal structures toward the affected side, but small regions may produce no visible shift. Airway closure and high inspired oxygen may promote this process. (Human experimental study PMID 12503004.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Contraction atelectasis.",
-            "C": "Compression atelectasis.",
-            "D": "Neonatal RDS."
+            "A": "Gas distal to an occluded airway is absorbed faster than it can be replenished, causing collapse.",
+            "B": "Fibrotic scarring can reduce lung volume by contraction rather than by resorption of trapped gas.",
+            "C": "External pressure from a pleural collection produces compression atelectasis.",
+            "D": "Surfactant loss increases surface tension, which can cause collapse by a different mechanism."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9297,12 +9297,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Red cells, neutrophils, fibrin",
-          "rationale": "The lung looks red and liver-like.",
+          "rationale": "In the classical red hepatization pattern, the alveoli contain erythrocytes mixed with fibrin and neutrophils, producing a firm, red, liver-like lobe. With gray hepatization, the fibrinopurulent exudate persists but erythrocytes become less conspicuous. Autopsy studies show overlapping inflammatory patterns, so these phases should not be treated as rigid timelines. (PMC8409273; PMC5037258.)",
           "choiceRationales": {
-            "A": "**<u>Organizing granulation tissue</u>**: Granulation tissue appears in organization.",
-            "B": "**<u>Clear serous fluid</u>**: Serous fluid is seen in the congestion stage.",
-            "C": "**<u>Red cells, neutrophils, fibrin</u>**: Red hepatization fills alveoli with red cells, neutrophils and fibrin.",
-            "D": "**<u>Fibrin with disintegrating red cells</u>**: Fibrin with disintegrating red cells is gray hepatization."
+            "A": "Organization involves repair with ingrowth of fibroblasts and granulation tissue into persistent exudate.",
+            "B": "A watery, relatively cell-poor exudate is more characteristic of the early congestion pattern.",
+            "C": "Fibrin, neutrophils and extravasated erythrocytes characterize the classical red consolidation pattern.",
+            "D": "Loss or breakdown of erythrocytes with persistent fibrinopurulent exudate characterizes gray hepatization."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

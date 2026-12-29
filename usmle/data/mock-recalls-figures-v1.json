@@ -784,6 +784,114 @@
         "page": 241,
         "sourceItem": "Unlabeled review notes Q25"
       }
+    ],
+    "MOCK-RECON-A2014-Q421": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60242-1.jpg",
+        "phase": "rationale",
+        "caption": "Source ECG and adenosine teaching exhibit.",
+        "page": 242,
+        "sourceItem": "Unlabeled review notes Q31"
+      }
+    ],
+    "MOCK-RECON-HARSH-P224-MS-OLIGOCLONAL": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60242-2.jpg",
+        "phase": "rationale",
+        "caption": "Source gel demonstrating oligoclonal immunoglobulin bands.",
+        "page": 242,
+        "sourceItem": "Unlabeled review notes Q34"
+      }
+    ],
+    "MOCK-RECON-NOTES-P243-Q40-DERMATOMYOSITIS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60243-1.jpg",
+        "phase": "rationale",
+        "caption": "Source comparison of inflammatory myopathies.",
+        "page": 243,
+        "sourceItem": "Unlabeled review notes Q40"
+      }
+    ],
+    "MOCK-RECON-NOTES-P243-Q41-GOUT-IMAGE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60243-2.jpg",
+        "phase": "question",
+        "caption": "Polarized-light microscopy and clinical photograph.",
+        "page": 243,
+        "sourceItem": "Unlabeled review notes Q41"
+      }
+    ],
+    "MOCK-RECON-NOTES-P244-Q49-VUR-ANATOMY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60244-1.jpg",
+        "phase": "rationale",
+        "caption": "Source depiction of normal and refluxing ureterovesical anatomy.",
+        "page": 244,
+        "sourceItem": "Unlabeled review notes Q49"
+      }
+    ],
+    "MOCK-RECON-NOTES-P244-Q50-STRUVITE-IMAGE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60244-2.jpg",
+        "phase": "question",
+        "caption": "Urine microscopy and renal imaging.",
+        "page": 244,
+        "sourceItem": "Unlabeled review notes Q50"
+      }
+    ],
+    "MOCK-RECON-NOTES-P244-Q51-FIBROADENOMA-IMAGE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60244-3.jpg",
+        "phase": "question",
+        "caption": "Breast biopsy.",
+        "page": 244,
+        "sourceItem": "Unlabeled review notes Q51"
+      }
+    ],
+    "MOCK-RECON-HARSH-P224-LEWY-DEMENTIA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60245-1.jpg",
+        "phase": "rationale",
+        "caption": "Source histology of a neuronal inclusion.",
+        "page": 245,
+        "sourceItem": "Unlabeled review notes Q55"
+      }
+    ],
+    "MOCK-RECON-NOTES-P245-Q56-HYPOSPADIAS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60245-4.jpg",
+        "phase": "rationale",
+        "caption": "Source schematic of urethral meatal position.",
+        "page": 245,
+        "sourceItem": "Unlabeled review notes Q56"
+      }
+    ],
+    "MOCK-RECON-V1-Q446": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60245-3.jpg",
+        "phase": "rationale",
+        "caption": "Source diagram of duplicated collecting systems.",
+        "page": 245,
+        "sourceItem": "Unlabeled review notes Q57"
+      }
+    ],
+    "MOCK-RECON-NOTES-P246-Q60-CTLA4-FUNCTION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60246-1.jpg",
+        "phase": "rationale",
+        "caption": "Source diagram of inhibitory immune checkpoints.",
+        "page": 246,
+        "sourceItem": "Unlabeled review notes Q60"
+      }
+    ],
+    "MOCK-RECON-NOTES-P246-Q62-AML-MYELOID-LINEAGE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60246-2.jpg",
+        "phase": "rationale",
+        "caption": "Source myeloid blast morphology exhibit.",
+        "page": 246,
+        "sourceItem": "Unlabeled review notes Q62"
+      }
     ]
   },
   "displayCorrections": {

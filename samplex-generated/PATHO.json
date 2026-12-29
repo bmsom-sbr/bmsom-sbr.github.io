@@ -10083,12 +10083,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Linked to EBV infection",
-          "rationale": "It is common in southern China and Southeast Asia.",
+          "rationale": "Undifferentiated nasopharyngeal carcinoma is a nonkeratinizing carcinoma strongly associated with latent Epstein–Barr virus infection. EBER in situ hybridization can demonstrate viral RNA within tumor cells. The association is particularly prominent in endemic populations; not every nasopharyngeal carcinoma is EBV-positive. Radiation is central to treatment, with chemotherapy added for selected stages. (PMID 9046821, 36233023, 28662313.)",
           "choiceRationales": {
-            "A": "**<u>Linked to EBV infection</u>**: Undifferentiated nasopharyngeal carcinoma is EBV-linked and radiosensitive.",
-            "B": "**<u>Linked to HPV infection</u>**: HPV is linked to oropharyngeal carcinoma.",
-            "C": "**<u>Common only in the elderly</u>**: It also affects younger patients, especially in southern China.",
-            "D": "**<u>Resistant to radiation</u>**: It is highly radiosensitive."
+            "A": "Strongly associated with latent EBV; EBER is the characteristic tissue marker.",
+            "B": "HPV is especially associated with oropharyngeal squamous carcinoma; EBV is the classic association here.",
+            "C": "Age of onset varies; it is not restricted to the elderly.",
+            "D": "Radiotherapy is a central treatment modality; advanced tumors may also require chemotherapy."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -10203,12 +10203,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "A reactive lesion",
-          "rationale": "Nodules are usually bilateral.",
+          "rationale": "Singer's nodules are benign reactive vocal fold lesions caused by repetitive phonotrauma, typically paired at the site of maximum vocal fold contact. Repeated mechanical stress damages the epithelial basement membrane and produces remodeling of the superficial lamina propria. (PMID 7661518, 7917477.)",
           "choiceRationales": {
-            "A": "**<u>A papilloma from HPV</u>**, **<u>A squamous carcinoma</u>** and **<u>A granuloma from TB</u>**: Nodules are not neoplastic or infectious.",
-            "B": "**<u>A papilloma from HPV</u>**, **<u>A squamous carcinoma</u>** and **<u>A granuloma from TB</u>**: Nodules are not neoplastic or infectious.",
-            "C": "**<u>A papilloma from HPV</u>**, **<u>A squamous carcinoma</u>** and **<u>A granuloma from TB</u>**: Nodules are not neoplastic or infectious.",
-            "D": "**<u>A reactive lesion</u>**: Singer's nodules are reactive lesions from voice strain, usually bilateral."
+            "A": "HPV-associated papilloma is a distinct papillary epithelial lesion.",
+            "B": "Squamous carcinoma is a malignant epithelial lesion, not the usual singer's nodule.",
+            "C": "Tuberculosis may involve the larynx but causes an infectious inflammatory lesion.",
+            "D": "Phonotrauma produces reactive nodules, usually bilateral."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -10352,12 +10352,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Paraganglioma",
-          "rationale": "Nests of chief cells are surrounded by sustentacular cells.",
+          "rationale": "A carotid body tumor is a paraganglioma arising from the paraganglia at the carotid bifurcation. Its characteristic architecture consists of nests (zellballen) of neuroendocrine chief cells separated by delicate vascular stroma, with sustentacular cells at the nest periphery. Chief cells express chromogranin and synaptophysin; sustentacular cells typically express S100. (PMID 19936639, 3131955, 16834909.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Not a tumor.",
-            "C": "Not typical.",
-            "D": "Different pattern."
+            "A": "Neuroendocrine chief-cell nests with peripheral sustentacular cells are characteristic of paraganglioma.",
+            "B": "Branchial cleft cyst is an epithelial-lined developmental cyst, not a neuroendocrine tumor.",
+            "C": "Lymphoma is composed of lymphoid cells, not the classic chief-cell and sustentacular pattern.",
+            "D": "Schwannoma characteristically exhibits Antoni A/B areas rather than neuroendocrine zellballen."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -10383,12 +10383,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Lower lip",
-          "rationale": "Mucin spills into the tissue without an epithelial lining. It follows damage to a minor salivary gland duct.",
+          "rationale": "The lower lip is the commonest site of oral mucoceles. Local trauma may rupture a minor salivary duct, spilling mucus into connective tissue; the resulting extravasation pseudocyst lacks an epithelial lining and is surrounded by granulation tissue. A retention cyst, in contrast, results from obstruction and has a ductal epithelial lining. (PMID 36287502, 1054452.)",
           "choiceRationales": {
-            "A": "Not typical.",
-            "B": "",
-            "C": "Not typical.",
-            "D": "Not typical."
+            "A": "Major salivary glands can develop ductal cysts, but typical oral mucoceles arise in minor glands.",
+            "B": "The lower lip contains minor salivary glands susceptible to local trauma and mucus extravasation.",
+            "C": "Ventral tongue glands can form mucoceles, but this location is less frequent.",
+            "D": "Palatal mucoceles can occur; the lower lip is substantially more common."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

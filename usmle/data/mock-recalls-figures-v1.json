@@ -459,6 +459,13 @@
         "page": 6,
         "sourceItem": "Standalone recall Q21",
         "sourceForm": "Standalone recall PDF"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60262-0.jpg",
+        "phase": "rationale",
+        "caption": "Source ECG explicitly labels a premature ventricular contraction and pause, not ventricular preexcitation.",
+        "page": 262,
+        "sourceItem": "Unnamed recall set Q15"
       }
     ],
     "MOCK-RECON-RM-Q022": [
@@ -1114,6 +1121,58 @@
         "caption": "Source diagram of respiratory tract histology.",
         "page": 257,
         "sourceItem": "Unlabeled review notes Q146"
+      }
+    ],
+    "MOCK-RECON-NOTES-P257-Q147-MEDIASTINAL-LYMPHADENOPATHY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60258-0.jpg",
+        "phase": "rationale",
+        "caption": "Source chest radiograph with mediastinal nodal regions indicated.",
+        "page": 258,
+        "sourceItem": "Unlabeled review notes Q147 continuation"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60258-1.jpg",
+        "phase": "rationale",
+        "caption": "Source diagram of mediastinal lymph node stations.",
+        "page": 258,
+        "sourceItem": "Unlabeled review notes Q147 continuation"
+      }
+    ],
+    "MOCK-RECON-NOTES-P258-Q150-URACHAL-CYST": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60258-2.jpg",
+        "phase": "rationale",
+        "caption": "Source diagram compares patent urachus, urachal sinus and urachal cyst.",
+        "page": 258,
+        "sourceItem": "Unlabeled review notes Q150"
+      }
+    ],
+    "MOCK-RECON-NOTES-P258-Q153-OROPHARYNGEAL-SENSATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60259-0.jpg",
+        "phase": "rationale",
+        "caption": "Source map of taste and general sensation on the tongue; labels provide the answer.",
+        "page": 259,
+        "sourceItem": "Unlabeled review notes Q153"
+      }
+    ],
+    "MOCK-RECON-NOTES-P259-Q158-BRACHIALIS-LOCATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60260-0.jpg",
+        "phase": "rationale",
+        "caption": "Labeled source illustration of the anterior upper arm and brachialis.",
+        "page": 260,
+        "sourceItem": "Unlabeled review notes Q158 continuation"
+      }
+    ],
+    "MOCK-RECON-UNNAMED-P261-Q07-AGONIST-INTRINSIC-ACTIVITY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60261-0.jpg",
+        "phase": "rationale",
+        "caption": "Original dose-response graph contrasting positive intrinsic activity and zero intrinsic activity.",
+        "page": 261,
+        "sourceItem": "Unnamed recall set Q7"
       }
     ]
   },

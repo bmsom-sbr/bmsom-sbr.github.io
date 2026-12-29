@@ -1271,6 +1271,40 @@
         "page": 273,
         "sourceItem": "Step 1 notes (First Aid 2018 reference edition) Q12"
       }
+    ],
+    "MOCK-RECON-UNNAMED-P262-Q18-NEUROGENIC-SHOCK-PRELOAD": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60276-0.jpg",
+        "phase": "rationale",
+        "caption": "Source study table comparing major types of shock; hemodynamic patterns may vary by clinical phase.",
+        "page": 276,
+        "sourceItem": "Unnamed review set following Step 1 notes Q1"
+      }
+    ],
+    "MOCK-RECON-ANUSHA-P223-TRIAGE-ETHICS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60277-0.jpg",
+        "phase": "rationale",
+        "caption": "Source review table of ethical principles, including beneficence and veracity; not a definitive key to the incomplete bereavement scenario.",
+        "page": 277,
+        "sourceItem": "Unnamed review set Q8 (continued from p. 276)"
+      }
+    ],
+    "MOCK-RECON-UNNAMED2-P277-Q11-URETEROVESICAL-JUNCTION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60277-1.jpg",
+        "phase": "rationale",
+        "caption": "Labeled bladder anatomy showing the ureteric orifices and trigone.",
+        "page": 277,
+        "sourceItem": "Unnamed review set following Step 1 notes Q11"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60277-2.jpg",
+        "phase": "rationale",
+        "caption": "Labeled urinary tract depicting the ureterovesical junction and other normal ureteral narrowings.",
+        "page": 277,
+        "sourceItem": "Unnamed review set following Step 1 notes Q11"
+      }
     ]
   },
   "displayCorrections": {

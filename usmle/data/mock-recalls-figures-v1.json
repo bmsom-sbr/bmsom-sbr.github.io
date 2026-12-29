@@ -892,6 +892,112 @@
         "page": 246,
         "sourceItem": "Unlabeled review notes Q62"
       }
+    ],
+    "MOCK-RECON-V1-Q347": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60247-1.jpg",
+        "phase": "rationale",
+        "caption": "Source schematic of reassortment.",
+        "page": 247,
+        "sourceItem": "Unlabeled review notes Q66"
+      }
+    ],
+    "MOCK-RECON-NOTES-P247-Q67-CONJUGATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60247-2.jpg",
+        "phase": "rationale",
+        "caption": "Source diagram of F-plasmid conjugation.",
+        "page": 247,
+        "sourceItem": "Unlabeled review notes Q67"
+      }
+    ],
+    "MOCK-RECON-NOTES-P247-Q70-PEARSON-CORRELATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60247-3.jpg",
+        "phase": "rationale",
+        "caption": "Source scatterplot examples of correlation.",
+        "page": 247,
+        "sourceItem": "Unlabeled review notes Q70"
+      }
+    ],
+    "MOCK-RECON-NOTES-P248-Q74-TYPE-II-ERROR": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60248-1.jpg",
+        "phase": "rationale",
+        "caption": "Source illustrations of false-positive and false-negative classifications.",
+        "page": 248,
+        "sourceItem": "Unlabeled review notes Q74"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60248-2.jpg",
+        "phase": "rationale",
+        "caption": "Source decision error matrix.",
+        "page": 248,
+        "sourceItem": "Unlabeled review notes Q74"
+      }
+    ],
+    "MOCK-RECON-NOTES-P248-Q76-HBH-THALASSEMIA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60248-3.jpg",
+        "phase": "rationale",
+        "caption": "Source diagram of alpha-globin genotypes and clinical severity.",
+        "page": 248,
+        "sourceItem": "Unlabeled review notes Q76"
+      }
+    ],
+    "MOCK-RECON-NOTES-P249-Q84-HEPATIC-HEMANGIOMA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60249-1.jpg",
+        "phase": "question",
+        "caption": "Histologic section of the lesion.",
+        "page": 249,
+        "sourceItem": "Unlabeled review notes Q84"
+      }
+    ],
+    "MOCK-RECON-NOTES-P249-Q86-VARICOCELE-PLEXUS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60249-2.jpg",
+        "phase": "question",
+        "caption": "Scrotal ultrasonography.",
+        "page": 249,
+        "sourceItem": "Unlabeled review notes Q86"
+      }
+    ],
+    "MOCK-RECON-NOTES-P250-Q95-PAH-ENDOTHELIN": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60250-1.jpg",
+        "phase": "rationale",
+        "caption": "Source diagram of therapeutic pathways in pulmonary arterial hypertension.",
+        "page": 250,
+        "sourceItem": "Unlabeled review notes Q95"
+      }
+    ],
+    "MOCK-RECON-HARSH-P225-ACID-MALTASE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60250-2.jpg",
+        "phase": "rationale",
+        "caption": "Source skeletal muscle histology with vacuolar changes.",
+        "page": 250,
+        "sourceItem": "Unlabeled review notes Q97"
+      }
+    ],
+    "MOCK-RECON-V1-Q024": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60251-1.jpg",
+        "phase": "rationale",
+        "caption": "Source diagram of endotoxin-mediated inflammatory pathways.",
+        "page": 251,
+        "sourceItem": "Unlabeled review notes Q101"
+      }
+    ],
+    "MOCK-RECON-A2014-Q614": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60251-2.jpg",
+        "phase": "rationale",
+        "caption": "Source histologic illustration of papillary urothelial tumor.",
+        "page": 251,
+        "sourceItem": "Unlabeled review notes Q105"
+      }
     ]
   },
   "displayCorrections": {

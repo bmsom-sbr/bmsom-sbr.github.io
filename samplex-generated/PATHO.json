@@ -9781,12 +9781,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "HSV-1",
-          "rationale": "The virus stays latent in the trigeminal ganglion.",
+          "rationale": "HSV-1 is the predominant cause of orofacial herpes, including recurrent herpes labialis. HSV-2 can cause oral infection, but recurrent disease at this site is less common; clinical appearance alone does not establish viral type. Adults with recurrent herpes labialis can shed HSV-1 even without visible lesions. (PMIDs 17958848, 3033506, 16968235.)",
           "choiceRationales": {
-            "A": "Shingles.",
-            "B": "Herpangina.",
-            "C": "Mostly genital.",
-            "D": ""
+            "A": "Varicella-zoster virus can cause oral zoster, often in a unilateral dermatomal distribution.",
+            "B": "Enteroviruses, including coxsackieviruses, cause herpangina; they are not herpes simplex viruses.",
+            "C": "HSV-2 can infect oral mucosa, but is less typically associated with recurrent orofacial lesions.",
+            "D": "HSV-1 is the predominant cause of orofacial herpes."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9901,12 +9901,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Phenytoin",
-          "rationale": "Cyclosporine and calcium channel blockers can also cause it.",
+          "rationale": "Phenytoin can cause gingival overgrowth, with accumulation of extracellular matrix in the gingival connective tissue. Human gingival explant studies demonstrate increased collagen content and profibrotic signaling, rather than necessarily increased cell proliferation. Cyclosporine and some calcium channel blockers, particularly nifedipine, can also cause enlargement. (DailyMed phenytoin sodium capsule; PMIDs 26296421, 11495141.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Not typical.",
-            "C": "Not typical.",
-            "D": "Not typical."
+            "A": "Phenytoin is a recognized cause of drug-associated gingival enlargement.",
+            "B": "Aspirin may increase bleeding through platelet inhibition, not characteristic fibrotic overgrowth.",
+            "C": "Metformin is not a classic cause of drug-associated gingival enlargement.",
+            "D": "Penicillin is not a classic cause of drug-associated gingival enlargement."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -10172,12 +10172,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Olfactory neuroblastoma",
-          "rationale": "It arises from neuroendocrine cells of the olfactory mucosa.",
+          "rationale": "Olfactory neuroblastoma is a malignant sinonasal neoplasm usually arising in the superior nasal cavity. Typical histology includes nests of primitive round cells in a neurofibrillary matrix, with neuroendocrine marker expression including synaptophysin and variably chromogranin. Chromogranin alone is not specific; diagnosis integrates architecture, anatomical site and a panel of immunostains. (PMIDs 9580174, 1700595, 7686684.)",
           "choiceRationales": {
-            "A": "**<u>Pleomorphic adenoma</u>**: Pleomorphic adenoma is a salivary tumor.",
-            "B": "**<u>Nasopharyngeal angiofibroma</u>**: Angiofibroma is a vascular tumor of adolescent males.",
-            "C": "**<u>Inverted papilloma</u>**: Inverted papilloma is a squamous epithelial tumor.",
-            "D": "**<u>Olfactory neuroblastoma</u>**: Olfactory neuroblastoma arises from neuroendocrine cells of the olfactory mucosa."
+            "A": "Pleomorphic adenoma contains epithelial and myoepithelial elements in variable stromal matrix.",
+            "B": "Nasopharyngeal angiofibroma is a fibrovascular lesion, not a neuroendocrine small round cell tumor.",
+            "C": "Inverted papilloma has endophytic squamous or transitional-type epithelial growth.",
+            "D": "Superior nasal location, primitive round cells and neuroendocrine differentiation favor this diagnosis among the options."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -10323,12 +10323,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "A midline neck mass",
-          "rationale": "Its wall may contain thyroid tissue.",
+          "rationale": "A thyroglossal duct remnant cyst usually appears as a mobile midline neck swelling, commonly below the hyoid. The tract follows the embryologic descent of the thyroid and is often tethered to the hyoid region, which explains movement with swallowing or tongue protrusion. The cyst may be lined by respiratory or squamous epithelium; thyroid tissue may be found in the wall or adjacent soft tissue. A large clinicopathologic series included substantial adult disease. (PMID 27161104.)",
           "choiceRationales": {
-            "A": "**<u>A mass within the parotid gland</u>**: A parotid mass is a salivary lesion.",
-            "B": "**<u>A midline neck mass</u>**: It lies in the midline and moves on swallowing or tongue protrusion.",
-            "C": "**<u>A mass along the carotid artery</u>**: A mass along the carotid suggests a carotid body tumor.",
-            "D": "**<u>A mass in the lateral neck</u>**: A lateral neck mass suggests a branchial cleft cyst."
+            "A": "An intraparotid mass suggests an intrinsic salivary gland lesion rather than the typical tract location.",
+            "B": "A mobile midline mass near the hyoid is characteristic, although some cysts are off-midline.",
+            "C": "A lesion at the carotid bifurcation raises a different differential, including paraganglioma.",
+            "D": "A lateral neck mass has a broad differential, including branchial anomalies and nodal disease."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

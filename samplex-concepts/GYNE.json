@@ -1,0 +1,55 @@
+{
+ "v": 1,
+ "subject": "GYNE",
+ "hashed": true,
+ "note": "Year 3 lessons and concepts. Question ids are hashed with the hub id hash so no source ids are published.",
+ "lessons": {
+  "Gynecology": [
+   {
+    "n": "Pelvic organ prolapse exam",
+    "ids": [
+     "sF_kVg",
+     "VFVVVs"
+    ]
+   },
+   {
+    "n": "Androgen excess",
+    "ids": [
+     "PrvdLW",
+     "-OATEb"
+    ]
+   },
+   {
+    "n": "Stress urinary incontinence",
+    "ids": [
+     "2ccuVH"
+    ]
+   },
+   {
+    "n": "Endometrial polyps",
+    "ids": [
+     "stWgEb"
+    ]
+   },
+   {
+    "n": "Saline infusion sonography",
+    "ids": [
+     "7c0uEQ"
+    ]
+   },
+   {
+    "n": "Hirsutism differential",
+    "ids": [
+     "wGRaEf"
+    ]
+   },
+   {
+    "n": "PCOS and endometrial cancer",
+    "ids": [
+     "elh1PK"
+    ]
+   }
+  ]
+ },
+ "short": {}
+}

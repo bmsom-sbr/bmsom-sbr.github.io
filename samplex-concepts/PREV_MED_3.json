@@ -1,0 +1,75 @@
+{
+ "v": 1,
+ "subject": "PREV_MED_3",
+ "hashed": true,
+ "note": "Year 3 lessons and concepts. Question ids are hashed with the hub id hash so no source ids are published.",
+ "lessons": {
+  "Preventive Medicine 3": [
+   {
+    "n": "Family Health",
+    "ids": [
+     "hzfMNR",
+     "80RZNq",
+     "PxwtNi",
+     "yjA7LP",
+     "72Fw-C",
+     "UyDk-R",
+     "Bt_5SW",
+     "R_J-Ni",
+     "XkFfTJ",
+     "s5_5UQ",
+     "-KiY5y",
+     "p7gL56",
+     "KYpP4i",
+     "sks2_9",
+     "R90AjN",
+     "3yXYkM",
+     "95rocD",
+     "nKuRcg",
+     "RBYDA0",
+     "GtWDA2",
+     "7-0QA_",
+     "Zb1BtQ",
+     "qOXRsf"
+    ]
+   },
+   {
+    "n": "Health care need and demand",
+    "ids": [
+     "zthAhC"
+    ]
+   },
+   {
+    "n": "Insurance and utilization",
+    "ids": [
+     "HofS-q"
+    ]
+   },
+   {
+    "n": "Economic evaluation",
+    "ids": [
+     "pb_q25"
+    ]
+   },
+   {
+    "n": "Health administration",
+    "ids": [
+     "26Jix5"
+    ]
+   },
+   {
+    "n": "Disaster planning",
+    "ids": [
+     "FKL2zr"
+    ]
+   },
+   {
+    "n": "Public health interventions",
+    "ids": [
+     "-Sd_Vl"
+    ]
+   }
+  ]
+ },
+ "short": {}
+}

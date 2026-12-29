@@ -1,0 +1,505 @@
+{
+ "v": 1,
+ "subject": "MED_NUTRITION",
+ "hashed": true,
+ "note": "Year 3 lessons and concepts. Question ids are hashed with the hub id hash so no source ids are published.",
+ "lessons": {
+  "Diet generalities and calculation": [
+   {
+    "n": "Sweetener chemistry and acceptable daily intake arithmetic",
+    "ids": [
+     "grklXK",
+     "K3srwO"
+    ]
+   },
+   {
+    "n": "Dietary calculations and clinically safe nutrition prescription",
+    "ids": [
+     "SjzoFO",
+     "v4XVK9"
+    ]
+   },
+   {
+    "n": "Historical pediatric nephrotic syndrome energy allowance",
+    "ids": [
+     "ailF6V"
+    ]
+   },
+   {
+    "n": "Nutrition anthropometry: BMI limitation",
+    "ids": [
+     "4SCoRX"
+    ]
+   }
+  ],
+  "Cardiovascular and metabolic nutrition": [
+   {
+    "n": "Cardiovascular nutrition for coronary disease, hypertension and heart failure",
+    "ids": [
+     "XN4wlc",
+     "EhEuqk",
+     "fRlTz6",
+     "zLyQMb",
+     "ECr63l",
+     "VXVbLu",
+     "Icw_Kt",
+     "t8OMFV",
+     "hs3_E-"
+    ]
+   },
+   {
+    "n": "Established diabetes",
+    "ids": [
+     "PoCSrZ",
+     "kZ056d",
+     "bsFBov",
+     "6T3dQO",
+     "OppjQN",
+     "nJrwLH"
+    ]
+   },
+   {
+    "n": "Hospital diet prescription and safe oral texture modification",
+    "ids": [
+     "X3GyPo",
+     "2WPZTA",
+     "scweoi",
+     "qzLzo4"
+    ]
+   },
+   {
+    "n": "Omega-3 therapeutics",
+    "ids": [
+     "x5egHO",
+     "cRaUbY",
+     "6RMIrD",
+     "F0QZQk"
+    ]
+   },
+   {
+    "n": "Diabetes meal planning",
+    "ids": [
+     "YH9IFc",
+     "vH8k1Q",
+     "yj_cYc"
+    ]
+   },
+   {
+    "n": "Lipoprotein cargo and the limitations of antioxidant mechanism claims",
+    "ids": [
+     "OAHHId",
+     "uh3j3G"
+    ]
+   },
+   {
+    "n": "Desirable body weight calculation",
+    "ids": [
+     "YtKuTX"
+    ]
+   },
+   {
+    "n": "Beverage trials",
+    "ids": [
+     "sZMaVM"
+    ]
+   },
+   {
+    "n": "Resveratrol in grapes",
+    "ids": [
+     "_ZSLVU"
+    ]
+   },
+   {
+    "n": "Hypertension medical nutrition — adequate dietary magnesium",
+    "ids": [
+     "hyMb4r"
+    ]
+   }
+  ],
+  "Gastrointestinal and liver nutrition": [
+   {
+    "n": "Therapeutic high-fiber diets",
+    "ids": [
+     "lK9CtO",
+     "3CAghc",
+     "oOOGJB",
+     "uwJrp9",
+     "sSdMEh"
+    ]
+   },
+   {
+    "n": "Mechanisms behind diet-choice questions",
+    "ids": [
+     "Blcplp",
+     "ksGhhQ",
+     "UL-uLm",
+     "qagnGW"
+    ]
+   },
+   {
+    "n": "HIV nutrition: dietary modification during diarrhea",
+    "ids": [
+     "zMDkHI",
+     "8qXjr7"
+    ]
+   },
+   {
+    "n": "Nutritional therapy of adult gastrointestinal disease",
+    "ids": [
+     "Qf2DmB"
+    ]
+   },
+   {
+    "n": "Chronic pancreatitis — pancreatic enzyme replacement",
+    "ids": [
+     "oV9Rge"
+    ]
+   },
+   {
+    "n": "Biliary nutrition — high-fat food triggers in symptomatic gallstones",
+    "ids": [
+     "XLjTGB"
+    ]
+   },
+   {
+    "n": "Dumping syndrome — separating fluids from meals",
+    "ids": [
+     "s96oBA"
+    ]
+   },
+   {
+    "n": "Gastroesophageal reflux — postprandial positioning",
+    "ids": [
+     "5GIoBO"
+    ]
+   },
+   {
+    "n": "Hepatic encephalopathy — vegetable and dairy protein sources",
+    "ids": [
+     "brmyN9"
+    ]
+   },
+   {
+    "n": "Unclassified",
+    "ids": [
+     "1dcHYr"
+    ]
+   }
+  ],
+  "Renal nutrition": [
+   {
+    "n": "Renal disease nutrition",
+    "ids": [
+     "zlrbVo",
+     "Pm7Q6Z",
+     "bafRJZ"
+    ]
+   },
+   {
+    "n": "Sports energetics",
+    "ids": [
+     "k9FFPl",
+     "AUq9ld"
+    ]
+   },
+   {
+    "n": "Renal nutrition arithmetic",
+    "ids": [
+     "SNic1d",
+     "QPPdrv"
+    ]
+   },
+   {
+    "n": "Acute glomerulonephritis",
+    "ids": [
+     "pq6uqt",
+     "uD4fxG"
+    ]
+   }
+  ],
+  "Cancer and HIV nutrition": [
+   {
+    "n": "HIV-associated inadequate intake, malabsorption and unintended weight loss",
+    "ids": [
+     "XK95HY",
+     "qMrnHY",
+     "LxyYGR",
+     "deYOVJ",
+     "q4gaEZ"
+    ]
+   },
+   {
+    "n": "Therapeutic diet decisions",
+    "ids": [
+     "_nIeFu",
+     "ROVtYw",
+     "-yeK2o",
+     "TEo_EQ",
+     "49quBo"
+    ]
+   },
+   {
+    "n": "Cancer metabolism",
+    "ids": [
+     "uhV9SN",
+     "5iFBHW",
+     "yKgmk7",
+     "dqe_px"
+    ]
+   },
+   {
+    "n": "Nutritional support during cancer treatment and cachexia",
+    "ids": [
+     "WnDHjl",
+     "s-aCGX",
+     "leQ7xG",
+     "nqosRx"
+    ]
+   },
+   {
+    "n": "Thoracic radiation late effects and eating adaptations for cancer fatigue",
+    "ids": [
+     "Di5-rW",
+     "l2e4rW",
+     "S3PBEw",
+     "03Wn2P"
+    ]
+   },
+   {
+    "n": "HIV-associated lipodystrophy",
+    "ids": [
+     "aXN8kQ",
+     "YcIXcq",
+     "voEVB6"
+    ]
+   },
+   {
+    "n": "HIV-associated painful mouth and esophageal symptoms",
+    "ids": [
+     "uozxYI",
+     "54Gy8W"
+    ]
+   },
+   {
+    "n": "Low-microbial cancer diets",
+    "ids": [
+     "gA1HVg"
+    ]
+   }
+  ],
+  "Sports nutrition": [
+   {
+    "n": "Exercise and sports nutrition",
+    "ids": [
+     "C6YgFd",
+     "a7LGq2",
+     "Bb9dUA",
+     "f26RXN",
+     "FnA38O",
+     "IxQoYI",
+     "m3pIyq",
+     "DMUgG7",
+     "Y79q2P"
+    ]
+   },
+   {
+    "n": "Assessment",
+    "ids": [
+     "XEKcFG",
+     "zXemoq",
+     "VEWebh",
+     "tt9niI",
+     "EGfixL",
+     "4aGaK3",
+     "LJrzcr",
+     "VDdfAM",
+     "Qnqndp"
+    ]
+   },
+   {
+    "n": "Exercise and sports nutrition: predominant energy pathway",
+    "ids": [
+     "fpdnGy",
+     "BSIj65",
+     "2M-j5w",
+     "XTIeK3",
+     "1hKkOI",
+     "EA_D0N",
+     "vQ1YQA",
+     "QSmq5n"
+    ]
+   },
+   {
+    "n": "Athlete fueling, recovery, relative energy deficiency and exercise-associated hyponatremia",
+    "ids": [
+     "Ir5-R_",
+     "qEqHEd",
+     "YZ_z_m",
+     "Au8dO8"
+    ]
+   },
+   {
+    "n": "Exercise nutrition — electrolyte losses in sweat",
+    "ids": [
+     "U0kSY4"
+    ]
+   }
+  ],
+  "Food allergy and food safety": [
+   {
+    "n": "Food reactions",
+    "ids": [
+     "aAa0Kd",
+     "8fqM6V",
+     "Z4U8ro",
+     "PQZGq-",
+     "Flw_4G",
+     "vcd24P",
+     "kiknXH",
+     "AYtyaL",
+     "hS6mjQ"
+    ]
+   },
+   {
+    "n": "Egg allergy versus adverse food color additive reactions",
+    "ids": [
+     "KqQaVe",
+     "VH2rVn",
+     "xltOoO",
+     "x5Gjoi"
+    ]
+   },
+   {
+    "n": "Cow's-milk protein allergy",
+    "ids": [
+     "x-7CIl",
+     "l6H60C"
+    ]
+   },
+   {
+    "n": "Wheat-related food reactions",
+    "ids": [
+     "OPHwHZ",
+     "S1xU4j"
+    ]
+   },
+   {
+    "n": "Food allergy",
+    "ids": [
+     "s6HjhP",
+     "tmC7PY"
+    ]
+   },
+   {
+    "n": "Food preparation",
+    "ids": [
+     "BDv3Lr"
+    ]
+   },
+   {
+    "n": "Supervised oral food challenge preparation",
+    "ids": [
+     "yRKWrM"
+    ]
+   }
+  ],
+  "Enteral and parenteral feeding": [
+   {
+    "n": "Dietary calculations — Krause method TER",
+    "ids": [
+     "BIXE7g"
+    ]
+   }
+  ],
+  "Other topics": [
+   {
+    "n": "Historical ATP III therapeutic lifestyle-change figures",
+    "ids": [
+     "se6CFX",
+     "ztd30L",
+     "2CnrQH"
+    ]
+   },
+   {
+    "n": "Chemical carcinogenesis",
+    "ids": [
+     "G4lxbV",
+     "T1wUHZ",
+     "LGQ_KE"
+    ]
+   },
+   {
+    "n": "Dietary calculations — Cooper method TER",
+    "ids": [
+     "sA7gwe",
+     "eMr977",
+     "_8XzyE"
+    ]
+   },
+   {
+    "n": "Clinical food-portion calculations",
+    "ids": [
+     "EEwtS7",
+     "ML6lOQ"
+    ]
+   },
+   {
+    "n": "Cardiac cachexia",
+    "ids": [
+     "z6XASM",
+     "wtaKEB"
+    ]
+   },
+   {
+    "n": "Historical percentage distribution of dietary fat",
+    "ids": [
+     "6AADPv",
+     "qNizEK"
+    ]
+   },
+   {
+    "n": "Ketogenic diet arithmetic",
+    "ids": [
+     "3x2Q6c"
+    ]
+   },
+   {
+    "n": "Tumor microenvironment",
+    "ids": [
+     "ICAP01"
+    ]
+   },
+   {
+    "n": "Fatty acid structural classes and clinical terminology",
+    "ids": [
+     "PwoQYS"
+    ]
+   },
+   {
+    "n": "Regular hospital diet — nutrient adequacy",
+    "ids": [
+     "4RQebY"
+    ]
+   },
+   {
+    "n": "Dietary patterns — vegan",
+    "ids": [
+     "38xeHf"
+    ]
+   },
+   {
+    "n": "Cirrhosis nutrition: protein-dense meals",
+    "ids": [
+     "z5G9TG"
+    ]
+   },
+   {
+    "n": "Diet therapy: prolonged minimal-residue diet micronutrient risk",
+    "ids": [
+     "5wPpnI"
+    ]
+   }
+  ]
+ },
+ "short": {}
+}

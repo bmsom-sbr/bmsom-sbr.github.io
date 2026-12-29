@@ -1,0 +1,844 @@
+{
+ "v": 1,
+ "subject": "SURG_SUBSPECIALTIES",
+ "hashed": true,
+ "note": "Year 3 lessons and concepts. Question ids are hashed with the hub id hash so no source ids are published.",
+ "lessons": {
+  "Urology": [
+   {
+    "n": "Bladder squamous cell carcinoma risk",
+    "ids": [
+     "jHHunm",
+     "LzZwtn",
+     "kbB8vM"
+    ]
+   },
+   {
+    "n": "Stress urinary incontinence mechanism",
+    "ids": [
+     "QVWxM0",
+     "1ngkyK",
+     "dFBFZY"
+    ]
+   },
+   {
+    "n": "Clinical varicocele diagnosis",
+    "ids": [
+     "7CN1zA",
+     "booFuH",
+     "WxPAtr"
+    ]
+   },
+   {
+    "n": "Prostate cancer histology",
+    "ids": [
+     "JjbNnC",
+     "SURajv"
+    ]
+   },
+   {
+    "n": "Testicular cancer lymphatic spread",
+    "ids": [
+     "vg-_nG",
+     "qfC6hu"
+    ]
+   },
+   {
+    "n": "Large renal stone treatment",
+    "ids": [
+     "3qNys6",
+     "GvDq-k"
+    ]
+   },
+   {
+    "n": "Distal RTA stone composition",
+    "ids": [
+     "ki7SPL",
+     "tbdxHZ"
+    ]
+   },
+   {
+    "n": "Uric acid stone dissolution",
+    "ids": [
+     "ko27DE",
+     "7aIpxu"
+    ]
+   },
+   {
+    "n": "Refractory BPH urinary retention",
+    "ids": [
+     "xpluvO",
+     "k5Dhzo"
+    ]
+   },
+   {
+    "n": "Ureteral trauma imaging",
+    "ids": [
+     "3WRGxN",
+     "hGIkM8"
+    ]
+   },
+   {
+    "n": "Hydronephrosis terminology",
+    "ids": [
+     "T4Bv6k",
+     "xDF65e"
+    ]
+   },
+   {
+    "n": "Prostate malignancy DRE finding",
+    "ids": [
+     "5eE16E",
+     "XnhEvi"
+    ]
+   },
+   {
+    "n": "Acute urinary retention — symptom severity risk",
+    "ids": [
+     "TgmzPb",
+     "N83RNf"
+    ]
+   },
+   {
+    "n": "Xanthogranulomatous pyelonephritis",
+    "ids": [
+     "QMJ6l0"
+    ]
+   },
+   {
+    "n": "AAST renal injury grading",
+    "ids": [
+     "NUKLsp"
+    ]
+   },
+   {
+    "n": "Bladder injury diagnosis",
+    "ids": [
+     "Ry1qPF"
+    ]
+   },
+   {
+    "n": "Intraperitoneal bladder rupture",
+    "ids": [
+     "oTvoCt"
+    ]
+   },
+   {
+    "n": "Struvite stone mechanism",
+    "ids": [
+     "aYJfnn"
+    ]
+   },
+   {
+    "n": "Fournier gangrene",
+    "ids": [
+     "JV77ng"
+    ]
+   },
+   {
+    "n": "Urethral injury evaluation",
+    "ids": [
+     "1uxrmw"
+    ]
+   },
+   {
+    "n": "KUB radiograph limitations",
+    "ids": [
+     "8XKjnq"
+    ]
+   },
+   {
+    "n": "Muscle-invasive bladder cancer treatment planning",
+    "ids": [
+     "cJJinO"
+    ]
+   },
+   {
+    "n": "Acute urethritis signs",
+    "ids": [
+     "nJY0l8"
+    ]
+   },
+   {
+    "n": "Acute scrotal pain differential",
+    "ids": [
+     "GPTCjz"
+    ]
+   },
+   {
+    "n": "Renal cell carcinoma molecular genetics",
+    "ids": [
+     "VGtXj8"
+    ]
+   },
+   {
+    "n": "CT density of calculi",
+    "ids": [
+     "r6QlM8"
+    ]
+   },
+   {
+    "n": "Calcium oxalate stone prevention",
+    "ids": [
+     "toy8yf"
+    ]
+   },
+   {
+    "n": "Stable low-grade renal trauma",
+    "ids": [
+     "Nift6N"
+    ]
+   },
+   {
+    "n": "Infection staghorn calculus management",
+    "ids": [
+     "aeMDHZ"
+    ]
+   },
+   {
+    "n": "Renal oncocytoma imaging mimic",
+    "ids": [
+     "3-HwvO"
+    ]
+   },
+   {
+    "n": "Small renal mass nephron-sparing surgery",
+    "ids": [
+     "YwEt1I"
+    ]
+   },
+   {
+    "n": "Renal cortical abscess infection route",
+    "ids": [
+     "QRG-ho"
+    ]
+   },
+   {
+    "n": "Initial male infertility evaluation",
+    "ids": [
+     "ikETnw"
+    ]
+   },
+   {
+    "n": "Postinfectious obstructive male infertility",
+    "ids": [
+     "X-Q23B"
+    ]
+   },
+   {
+    "n": "Localized cystitis versus systemic UTI",
+    "ids": [
+     "ZW3FKk"
+    ]
+   },
+   {
+    "n": "Dynamic BPH obstruction pharmacotherapy",
+    "ids": [
+     "egsHuk"
+    ]
+   },
+   {
+    "n": "Initial management of visible bladder tumor",
+    "ids": [
+     "KGV_tH"
+    ]
+   },
+   {
+    "n": "Enhancing renal mass on contrast CT",
+    "ids": [
+     "t46Gu3"
+    ]
+   },
+   {
+    "n": "Penile fracture: Buck’s fascia disruption",
+    "ids": [
+     "KRCOfW"
+    ]
+   },
+   {
+    "n": "Lower urinary tract symptoms — voiding vs dysuria",
+    "ids": [
+     "nyqoeo"
+    ]
+   },
+   {
+    "n": "Postvoid residual: decompensated bladder",
+    "ids": [
+     "sgSbs2"
+    ]
+   },
+   {
+    "n": "Seminoma: serum markers",
+    "ids": [
+     "Z5DNvs"
+    ]
+   },
+   {
+    "n": "Testicular torsion: urgency of surgical intervention",
+    "ids": [
+     "bnjyj6"
+    ]
+   },
+   {
+    "n": "Testicular sex cord–stromal tumors: adult Leydig cell tumor",
+    "ids": [
+     "RfBd1B"
+    ]
+   }
+  ],
+  "Neurosurgery": [
+   {
+    "n": "Anterior cord syndrome",
+    "ids": [
+     "TzbCAo",
+     "c_0zBm",
+     "6I4hsD"
+    ]
+   },
+   {
+    "n": "Uncal herniation",
+    "ids": [
+     "LJJsAg",
+     "02Lusr"
+    ]
+   },
+   {
+    "n": "Cushing triad",
+    "ids": [
+     "ua591K"
+    ]
+   },
+   {
+    "n": "Spina bifida aperta",
+    "ids": [
+     "zqrc1_"
+    ]
+   },
+   {
+    "n": "Burst fracture",
+    "ids": [
+     "C7OMrn"
+    ]
+   },
+   {
+    "n": "CSF production",
+    "ids": [
+     "9TcFr_"
+    ]
+   },
+   {
+    "n": "Shunt infection",
+    "ids": [
+     "niqcpy"
+    ]
+   },
+   {
+    "n": "Primary versus secondary brain injury",
+    "ids": [
+     "rGlnot"
+    ]
+   },
+   {
+    "n": "Intracranial compliance",
+    "ids": [
+     "Meq6r3"
+    ]
+   },
+   {
+    "n": "Vasogenic cerebral edema",
+    "ids": [
+     "f-86rt"
+    ]
+   },
+   {
+    "n": "Hangman fracture",
+    "ids": [
+     "vYVkAz"
+    ]
+   },
+   {
+    "n": "Split cord malformations",
+    "ids": [
+     "yRTHAp"
+    ]
+   },
+   {
+    "n": "Chiari II malformation",
+    "ids": [
+     "Fsx7Ap"
+    ]
+   },
+   {
+    "n": "Epidural hematoma",
+    "ids": [
+     "4nboAu"
+    ]
+   },
+   {
+    "n": "Congenital hydrocephalus",
+    "ids": [
+     "VFwltp"
+    ]
+   }
+  ],
+  "Plastic and reconstructive surgery": [
+   {
+    "n": "Traumatic exposed bone: vascularized flap coverage",
+    "ids": [
+     "7qsSsQ",
+     "bkNQqG",
+     "X2YrmK"
+    ]
+   },
+   {
+    "n": "Melanoma metastatic pathways",
+    "ids": [
+     "klKrbD",
+     "yNEzZ8",
+     "VQPzZI"
+    ]
+   },
+   {
+    "n": "Deep hand burn contracture prevention",
+    "ids": [
+     "mg96ZL",
+     "1gJ2qi",
+     "bTc_oE"
+    ]
+   },
+   {
+    "n": "Orbital floor fracture: indications for repair",
+    "ids": [
+     "VHLXy2",
+     "bU9uXS",
+     "IeO_oP"
+    ]
+   },
+   {
+    "n": "Keratoacanthoma presentation",
+    "ids": [
+     "VwoTsq",
+     "HcRArF"
+    ]
+   },
+   {
+    "n": "Morpheaform basal cell carcinoma",
+    "ids": [
+     "H7Fubv",
+     "nXlgrU"
+    ]
+   },
+   {
+    "n": "Aesthetic surgery: upper lip elevator muscles",
+    "ids": [
+     "7yOHyF",
+     "vH2eUF"
+    ]
+   },
+   {
+    "n": "Maxillofacial injuries: traumatic occlusal change",
+    "ids": [
+     "P2ifd1",
+     "5m9fek"
+    ]
+   },
+   {
+    "n": "Thermal burns: full-thickness sensation",
+    "ids": [
+     "DoZDe2",
+     "Ogf5ov"
+    ]
+   },
+   {
+    "n": "Z-plasty theoretical lengthening",
+    "ids": [
+     "Di2YLr"
+    ]
+   },
+   {
+    "n": "Open tibial fracture soft tissue reconstruction",
+    "ids": [
+     "6RcmLk"
+    ]
+   },
+   {
+    "n": "Negative-pressure wound therapy",
+    "ids": [
+     "ptK6L_"
+    ]
+   },
+   {
+    "n": "Silicone foreign-body granulomas",
+    "ids": [
+     "uOz5HU"
+    ]
+   },
+   {
+    "n": "Skin cancer nodal metastatic risk",
+    "ids": [
+     "OxOtbj"
+    ]
+   },
+   {
+    "n": "Flexor digitorum profundus tendon injury",
+    "ids": [
+     "EMeZGB"
+    ]
+   },
+   {
+    "n": "Amputated digit preservation",
+    "ids": [
+     "IQX4Gm"
+    ]
+   },
+   {
+    "n": "Digital anesthesia for finger wound closure",
+    "ids": [
+     "NPrJGK"
+    ]
+   },
+   {
+    "n": "Eruptive seborrheic keratoses: possible Leser–Trélat sign",
+    "ids": [
+     "flhGCm"
+    ]
+   },
+   {
+    "n": "Primary wound healing: early re-epithelialization",
+    "ids": [
+     "skzjXA"
+    ]
+   },
+   {
+    "n": "Burn wound coverage — autograft as definitive closure",
+    "ids": [
+     "Nmbdqq"
+    ]
+   },
+   {
+    "n": "Superficial partial-thickness burn — visible features",
+    "ids": [
+     "BbSOqG"
+    ]
+   },
+   {
+    "n": "Chemical burn — early decontamination by irrigation",
+    "ids": [
+     "4qWMmJ"
+    ]
+   },
+   {
+    "n": "Small thermal scald — initial cooling and wound cleansing",
+    "ids": [
+     "XWZjKG"
+    ]
+   },
+   {
+    "n": "Wound dressing selection — hydrogel for dry or low-exudate wounds",
+    "ids": [
+     "EPKJux"
+    ]
+   },
+   {
+    "n": "Aesthetic surgery: breast implant capsular contracture",
+    "ids": [
+     "oBaxVb"
+    ]
+   },
+   {
+    "n": "Face lacerations: Stensen duct injury",
+    "ids": [
+     "qXfc8z"
+    ]
+   },
+   {
+    "n": "Mandibular fracture: occlusal symptoms",
+    "ids": [
+     "Aji580"
+    ]
+   },
+   {
+    "n": "Facial trauma: imaging a suspected frontal fracture",
+    "ids": [
+     "g8wYow"
+    ]
+   },
+   {
+    "n": "Major adult burns: initial resuscitation fluid",
+    "ids": [
+     "cpJrox"
+    ]
+   },
+   {
+    "n": "Benign pigmented lesions: Becker melanosis",
+    "ids": [
+     "6pV-oG"
+    ]
+   },
+   {
+    "n": "Benign skin lesions: systematized epidermal nevus",
+    "ids": [
+     "vvXMoE"
+    ]
+   },
+   {
+    "n": "Flap viability: closure tension",
+    "ids": [
+     "GlnHiA"
+    ]
+   },
+   {
+    "n": "Split-thickness graft donor site: healing mechanism",
+    "ids": [
+     "981gJR"
+    ]
+   },
+   {
+    "n": "Wound dressings: moisture and exudate balance",
+    "ids": [
+     "oDzaJq"
+    ]
+   },
+   {
+    "n": "Revision rhinoplasty: graft material",
+    "ids": [
+     "6G0iUe"
+    ]
+   },
+   {
+    "n": "Facial aesthetics: procerus",
+    "ids": [
+     "15ZlXu"
+    ]
+   },
+   {
+    "n": "Flap venous congestion: urgent response",
+    "ids": [
+     "4FVIqi"
+    ]
+   },
+   {
+    "n": "Wound closure — tissue handling and suture removal",
+    "ids": [
+     "_QfjIE"
+    ]
+   }
+  ],
+  "Thoracic and cardiovascular surgery": [
+   {
+    "n": "Aortic aneurysm anatomy",
+    "ids": [
+     "-YBpfa",
+     "FGse-O",
+     "LTs59O",
+     "O5jui8",
+     "d68hs0",
+     "larmXO"
+    ]
+   },
+   {
+    "n": "Acute limb ischemia severity",
+    "ids": [
+     "f2STJJ",
+     "y005JH",
+     "dTKM5V",
+     "_USOl5",
+     "kUuPDG"
+    ]
+   },
+   {
+    "n": "Pulmonary nodule clinical malignancy predictors",
+    "ids": [
+     "5SEyfi",
+     "9xSo3n",
+     "GTwUx5",
+     "1iOAx7"
+    ]
+   },
+   {
+    "n": "Rheumatic mitral stenosis intervention",
+    "ids": [
+     "FQBJQ9",
+     "QTDJQy",
+     "817xG3"
+    ]
+   },
+   {
+    "n": "Lung abscess",
+    "ids": [
+     "VAA4PO",
+     "Kg-4Ln"
+    ]
+   },
+   {
+    "n": "Anterior mediastinal surgical exposure",
+    "ids": [
+     "vvMsNO",
+     "XBfxjS"
+    ]
+   },
+   {
+    "n": "Venous thromboembolism — first unprovoked proximal DVT treatment duration",
+    "ids": [
+     "2huf8D",
+     "qY1k0K"
+    ]
+   },
+   {
+    "n": "Fontaine PAD classification",
+    "ids": [
+     "7Xkmao",
+     "FF1SJF"
+    ]
+   },
+   {
+    "n": "ABI interpretation",
+    "ids": [
+     "TupGdK",
+     "Y6XhJq"
+    ]
+   },
+   {
+    "n": "Thromboangiitis obliterans: essential treatment",
+    "ids": [
+     "3UOt5T",
+     "kdAp5T"
+    ]
+   },
+   {
+    "n": "Thoracic oncology: peripheral lung mass",
+    "ids": [
+     "fOLFx3",
+     "k8KTIc"
+    ]
+   },
+   {
+    "n": "Superior vena cava syndrome",
+    "ids": [
+     "E2GhfZ"
+    ]
+   },
+   {
+    "n": "Marfan-associated aortopathy",
+    "ids": [
+     "3iZ7VQ"
+    ]
+   },
+   {
+    "n": "Revascularization complications",
+    "ids": [
+     "rrZfJt"
+    ]
+   },
+   {
+    "n": "CABG conduit selection",
+    "ids": [
+     "mHIbQ3"
+    ]
+   },
+   {
+    "n": "Cardiopulmonary bypass components",
+    "ids": [
+     "jEMkQC"
+    ]
+   },
+   {
+    "n": "Prosthetic cardiac valve selection",
+    "ids": [
+     "HQwzQ2"
+    ]
+   },
+   {
+    "n": "Surgical ablation of atrial fibrillation",
+    "ids": [
+     "1bcgI_"
+    ]
+   },
+   {
+    "n": "STEMI coronary imaging",
+    "ids": [
+     "cBE4Qq"
+    ]
+   },
+   {
+    "n": "Adult ASD and pulmonary hypertension assessment",
+    "ids": [
+     "zVJT5F"
+    ]
+   },
+   {
+    "n": "Initial thoracoabdominal trauma imaging",
+    "ids": [
+     "89Tdx7"
+    ]
+   },
+   {
+    "n": "Chronic leg ulcer biopsy indications",
+    "ids": [
+     "hp20t3"
+    ]
+   },
+   {
+    "n": "Historical Trendelenburg venous reflux test",
+    "ids": [
+     "xIl-eK"
+    ]
+   },
+   {
+    "n": "Peripheral artery disease staging systems",
+    "ids": [
+     "_sO11T"
+    ]
+   },
+   {
+    "n": "Clinical aortic stenosis murmur",
+    "ids": [
+     "AXdt9M"
+    ]
+   },
+   {
+    "n": "Primary survey thoracic injuries",
+    "ids": [
+     "ACFTZ3"
+    ]
+   },
+   {
+    "n": "Extremity venous valve distribution",
+    "ids": [
+     "bEl36k"
+    ]
+   },
+   {
+    "n": "Venous anatomy: ordinarily valveless veins",
+    "ids": [
+     "6WAH3E"
+    ]
+   },
+   {
+    "n": "Unprovoked deep vein thrombosis: relative hypercoagulability",
+    "ids": [
+     "Y7FOrx"
+    ]
+   },
+   {
+    "n": "Chronic venous insufficiency: mechanisms",
+    "ids": [
+     "d6vG7v"
+    ]
+   },
+   {
+    "n": "Thoracic surgery: acute mediastinitis",
+    "ids": [
+     "7hZ46w"
+    ]
+   },
+   {
+    "n": "Pleural disease: transudative effusion",
+    "ids": [
+     "axAGId"
+    ]
+   }
+  ]
+ },
+ "short": {}
+}

@@ -1,0 +1,3079 @@
+{
+ "v": 1,
+ "subject": "MED_2",
+ "hashed": true,
+ "note": "Year 3 lessons and concepts. Question ids are hashed with the hub id hash so no source ids are published.",
+ "lessons": {
+  "Hematology and oncology": [
+   {
+    "n": "Hematology and oncology decision map",
+    "ids": [
+     "IAw3Qc",
+     "PH7BIj",
+     "wM3-f8",
+     "p0aIcg",
+     "83oLc4",
+     "QhV-1D",
+     "83pBJh",
+     "y0BsWJ",
+     "_PG0Qk",
+     "RjlIQ5",
+     "VY0_rm",
+     "iLkkQx"
+    ]
+   },
+   {
+    "n": "Leukemia clinical decisions",
+    "ids": [
+     "59CDNb",
+     "w3fVWu",
+     "WYiaX-",
+     "RbounC",
+     "gT16L6",
+     "TiWfL0",
+     "6VLjoS",
+     "jqA3oa",
+     "QvProQ",
+     "Gw-uct",
+     "VyLpoa"
+    ]
+   },
+   {
+    "n": "Hypoproliferative anemia",
+    "ids": [
+     "pUoJrg",
+     "P3vpry",
+     "w8nJqu",
+     "m1uYpN",
+     "SAtXvd",
+     "aKbVMP",
+     "rhVxyy",
+     "RsJyy7",
+     "_qMH2F",
+     "oLrVgu"
+    ]
+   },
+   {
+    "n": "Febrile neutropenia with hemorrhagic necrotic skin lesions",
+    "ids": [
+     "Eg5nTc",
+     "z9DE4P",
+     "waH5HG",
+     "8QQFpH",
+     "PIRzpc",
+     "mTKd3v",
+     "ECXX7s",
+     "AdmYsp",
+     "3q_vj7",
+     "6aDFQT"
+    ]
+   },
+   {
+    "n": "Cancer-treatment categories and head/neck squamous cell carcinoma checkpoint sequencing",
+    "ids": [
+     "URKDQR",
+     "Qz9ljn",
+     "bFOlLe",
+     "wxYBs6",
+     "uFYyie",
+     "us5O_o",
+     "wLwT6j",
+     "2Wweb7",
+     "DeEQQN"
+    ]
+   },
+   {
+    "n": "Hemolysis mechanisms",
+    "ids": [
+     "DJkIqo",
+     "67JY1Q",
+     "rey5pe",
+     "G9SI1o",
+     "E4mPKi",
+     "E5H7Wy",
+     "uuN66S",
+     "cuX3aJ"
+    ]
+   },
+   {
+    "n": "Lung cancer systemic decisions",
+    "ids": [
+     "DFLAiQ",
+     "yJwM8J",
+     "gS688C",
+     "1M4nDC",
+     "HiyrnR",
+     "ZrOhqK",
+     "HlRb6r"
+    ]
+   },
+   {
+    "n": "Persistent cytopenias",
+    "ids": [
+     "p37L1B",
+     "dDBE1B",
+     "AGyUpX",
+     "Lg9Uu3",
+     "0I6BV6",
+     "sL38iL"
+    ]
+   },
+   {
+    "n": "Testicular germ-cell cancer",
+    "ids": [
+     "rhKzh4",
+     "KzCMh4",
+     "ywDMCM",
+     "g0VTtO",
+     "pIgAXi"
+    ]
+   },
+   {
+    "n": "Soft-tissue sarcoma and GIST",
+    "ids": [
+     "juBCQd",
+     "QaOAQN",
+     "PZsa31",
+     "13zuqT"
+    ]
+   },
+   {
+    "n": "Hemophilia A — acute bleeding, desmopressin and factor replacement",
+    "ids": [
+     "sxYBU8",
+     "pIlmov",
+     "ffUSzB",
+     "N-Q1U8"
+    ]
+   },
+   {
+    "n": "Prostate cancer",
+    "ids": [
+     "n2zTi4",
+     "X47zdZ",
+     "EJn031",
+     "SRT5eH"
+    ]
+   },
+   {
+    "n": "Multiple myeloma",
+    "ids": [
+     "LWUMNe",
+     "Z1JYGe",
+     "TToPcL"
+    ]
+   },
+   {
+    "n": "Soft-tissue and bone sarcomas",
+    "ids": [
+     "N3Orh8",
+     "q1gYbn",
+     "vjtohK"
+    ]
+   },
+   {
+    "n": "Classical myeloproliferative neoplasms",
+    "ids": [
+     "ie5unC",
+     "jmcV3J",
+     "fGhud8"
+    ]
+   },
+   {
+    "n": "Inherited bleeding phenotypes and acquired consumptive coagulopathy",
+    "ids": [
+     "yl1Pg9",
+     "d0IeOg",
+     "2PAMRk"
+    ]
+   },
+   {
+    "n": "Polycythemia vera",
+    "ids": [
+     "tecerT",
+     "f4pdtG"
+    ]
+   },
+   {
+    "n": "Iron deficiency",
+    "ids": [
+     "mJlDcH",
+     "rliEd8"
+    ]
+   },
+   {
+    "n": "CML",
+    "ids": [
+     "Pd3Wnd",
+     "mq88S6"
+    ]
+   },
+   {
+    "n": "Cold agglutinin disease",
+    "ids": [
+     "58V6W-",
+     "50_K6a"
+    ]
+   },
+   {
+    "n": "Immune thrombocytopenia — when to observe, when to treat, and 2026 initial-treatment update",
+    "ids": [
+     "49TxUG",
+     "Ifoybp"
+    ]
+   },
+   {
+    "n": "Febrile neutropenia",
+    "ids": [
+     "yWMqJT",
+     "VBE1lq"
+    ]
+   },
+   {
+    "n": "Acute blood loss",
+    "ids": [
+     "8n-cr-"
+    ]
+   },
+   {
+    "n": "Neutrophil migration",
+    "ids": [
+     "8lmTX_"
+    ]
+   },
+   {
+    "n": "Eosinophil biology",
+    "ids": [
+     "1c7OWJ"
+    ]
+   },
+   {
+    "n": "Reactive leukocytosis",
+    "ids": [
+     "plkqXx"
+    ]
+   },
+   {
+    "n": "Invasive helminth disease with eosinophilic inflammation",
+    "ids": [
+     "UTzYZI"
+    ]
+   },
+   {
+    "n": "HFrEF missing SGLT2 inhibitor",
+    "ids": [
+     "rxdWCF"
+    ]
+   },
+   {
+    "n": "Oncology — palliation",
+    "ids": [
+     "RcIKeH"
+    ]
+   },
+   {
+    "n": "Chemotherapy toxicity — anthracycline cardiomyopathy",
+    "ids": [
+     "i6TDyB"
+    ]
+   },
+   {
+    "n": "Radiotherapy complications — late lung fibrosis",
+    "ids": [
+     "E83iz6"
+    ]
+   },
+   {
+    "n": "Ifosfamide toxicity — acrolein",
+    "ids": [
+     "2VqHyl"
+    ]
+   },
+   {
+    "n": "Cancer treatment adverse effects — bleomycin pneumonitis",
+    "ids": [
+     "1VPcyg"
+    ]
+   },
+   {
+    "n": "Capecitabine — hand-foot syndrome",
+    "ids": [
+     "jvC1MI"
+    ]
+   },
+   {
+    "n": "Hodgkin lymphoma — historical ABVD regimen",
+    "ids": [
+     "1BPgRM"
+    ]
+   },
+   {
+    "n": "Adult medical inpatient VTE: when anticoagulant prophylaxis is contraindicated",
+    "ids": [
+     "6UK_v3"
+    ]
+   },
+   {
+    "n": "Tranexamic acid — hematuria contraindication",
+    "ids": [
+     "fNKFUx"
+    ]
+   },
+   {
+    "n": "Malignant superior vena cava syndrome — lung cancer",
+    "ids": [
+     "8cBssN"
+    ]
+   },
+   {
+    "n": "Heparin overdose — protamine sulfate",
+    "ids": [
+     "1dEVg4"
+    ]
+   },
+   {
+    "n": "Warfarin enzyme target — VKORC1",
+    "ids": [
+     "u7BRgy"
+    ]
+   },
+   {
+    "n": "International Prognostic Index — performance status",
+    "ids": [
+     "N7BhiQ"
+    ]
+   },
+   {
+    "n": "Therapeutic index — oncology drug safety",
+    "ids": [
+     "n84lUX"
+    ]
+   },
+   {
+    "n": "Antineoplastic drugs — megaloblastic changes are agent-specific",
+    "ids": [
+     "dEtsr4"
+    ]
+   }
+  ],
+  "Cardiology": [
+   {
+    "n": "Heart failure staging, cardiomyopathy phenotype and HCM sudden-death risk",
+    "ids": [
+     "R965wh",
+     "X0c3zV",
+     "HFSdbW",
+     "wySkPs",
+     "IhT0qV",
+     "OGggrq",
+     "qRPOMF",
+     "qF0e8w",
+     "kD8ilt",
+     "9DjaCh",
+     "4ZvnCW",
+     "ncmgDs",
+     "wMpY_Q",
+     "mipttc",
+     "KspYaI",
+     "Limr0G",
+     "iQupgX",
+     "-vLXNx"
+    ]
+   },
+   {
+    "n": "Coronary reperfusion after cardiac arrest and assessment after fibrinolysis",
+    "ids": [
+     "leGW_R",
+     "4m8XNV",
+     "edZeOH",
+     "gAqrtr",
+     "-DOsmi",
+     "jA0f1L",
+     "8ORrYY",
+     "e4sLHL",
+     "zONX-Q",
+     "pR6DJF",
+     "fGXJL8",
+     "dROfnx",
+     "AKcbnv",
+     "0OI7ZV"
+    ]
+   },
+   {
+    "n": "Narrow-complex tachycardia and atrial fibrillation",
+    "ids": [
+     "V_Af2U",
+     "f3jqDc",
+     "LQni0O",
+     "Q4MYqU",
+     "Je8qcD",
+     "hD2w2y",
+     "6Xh-bN",
+     "UZ5FTe",
+     "oATG_i",
+     "mUD72r",
+     "eTMQZQ"
+    ]
+   },
+   {
+    "n": "Known aortic stenosis",
+    "ids": [
+     "hEnBTu",
+     "0dy8X3",
+     "7oooTU",
+     "xAgITb",
+     "KMVJiE",
+     "nBe2N3",
+     "4t-Yvg",
+     "SIRWWF",
+     "yBlvTh",
+     "8CcK9V",
+     "E9LPjE"
+    ]
+   },
+   {
+    "n": "Atrial septal defect",
+    "ids": [
+     "SNwbxb",
+     "8NOak1",
+     "mYXWgU",
+     "i1yQMo",
+     "dTr62p",
+     "X65AV_",
+     "waDf_G",
+     "8iJ2hz"
+    ]
+   },
+   {
+    "n": "Acute and chronic limb ischemia",
+    "ids": [
+     "f14sqI",
+     "VGL4lc",
+     "Ay9bpl",
+     "CY-d14",
+     "6DsV3S",
+     "d42-1i",
+     "-p4RR8",
+     "hH8_Ye"
+    ]
+   },
+   {
+    "n": "Acute anterior MI, imaging concordance and the Fifth Universal Definition (2026)",
+    "ids": [
+     "nF7GH0",
+     "EaDMG6",
+     "J8H7Ww",
+     "9hQ-Oj",
+     "kM1TOT",
+     "Sv-mtm",
+     "IX1OKy",
+     "mRRYJu"
+    ]
+   },
+   {
+    "n": "Coronary syndromes",
+    "ids": [
+     "EqQoR-",
+     "RlSpR4",
+     "DhkNWm",
+     "0js0mo",
+     "KrSqOd",
+     "FQudNb",
+     "SOgyNc"
+    ]
+   },
+   {
+    "n": "Atrial fibrillation",
+    "ids": [
+     "NRHYqV",
+     "iIHy2e",
+     "8uzKpa",
+     "Amt_Ev",
+     "k5XB0R",
+     "57qo45"
+    ]
+   },
+   {
+    "n": "Cardiac pharmacology",
+    "ids": [
+     "-rDtNe",
+     "QdsRKe",
+     "AdAQTb",
+     "BOTsRy",
+     "vgU9Pd"
+    ]
+   },
+   {
+    "n": "Exercise ECG stress testing",
+    "ids": [
+     "5aqhF3",
+     "YbHNNT",
+     "60g_eR",
+     "oylGQG",
+     "b7Erlm"
+    ]
+   },
+   {
+    "n": "Thoracic/abdominal aortic aneurysm and acute dissection",
+    "ids": [
+     "1ztEzi",
+     "b5Ci2V",
+     "E77lsB",
+     "ZZRw_v",
+     "XWwzLR"
+    ]
+   },
+   {
+    "n": "Valvular dyspnea and bedside discriminators",
+    "ids": [
+     "uYj1y6",
+     "mxNc8F",
+     "8Mmo4x",
+     "oL3--1"
+    ]
+   },
+   {
+    "n": "Chronic angina and HFrEF drug-target distinctions",
+    "ids": [
+     "eHsEDv",
+     "BnUjvy",
+     "MNLOWq",
+     "IoZePC"
+    ]
+   },
+   {
+    "n": "Hypertensive remodeling and ECG voltage clues to left ventricular hypertrophy",
+    "ids": [
+     "q6Mu9L",
+     "B0OfYU",
+     "O0qKfQ"
+    ]
+   },
+   {
+    "n": "Aortic narrowing and proximal-wall degeneration",
+    "ids": [
+     "rzOGLD",
+     "Ga6Ezi",
+     "VijdEO"
+    ]
+   },
+   {
+    "n": "Resistant and secondary hypertension",
+    "ids": [
+     "nQGBkR",
+     "MWHgWu",
+     "FD-MUo"
+    ]
+   },
+   {
+    "n": "Inferior STEMI with right ventricular involvement",
+    "ids": [
+     "LNCO_d",
+     "eKke0x",
+     "lRZUWP"
+    ]
+   },
+   {
+    "n": "Aortic stenosis — rheumatic etiology",
+    "ids": [
+     "Xpgt1k",
+     "AJY5c2",
+     "ZUOv9d"
+    ]
+   },
+   {
+    "n": "Acute coronary syndromes",
+    "ids": [
+     "wSwZHN",
+     "_Dtsrm"
+    ]
+   },
+   {
+    "n": "Femoral access complications after coronary catheterization",
+    "ids": [
+     "Dydonp",
+     "lwDEKF"
+    ]
+   },
+   {
+    "n": "Smoking as an atherosclerotic risk factor",
+    "ids": [
+     "kmfZoK"
+    ]
+   },
+   {
+    "n": "Cancer therapy-related LV dysfunction",
+    "ids": [
+     "zObj8x"
+    ]
+   },
+   {
+    "n": "Nonmodifiable coronary risk family history",
+    "ids": [
+     "eH15Sw"
+    ]
+   },
+   {
+    "n": "Modifiable coronary disease risk",
+    "ids": [
+     "rsqmNb"
+    ]
+   },
+   {
+    "n": "Counseling after uncomplicated MI",
+    "ids": [
+     "0Hg_rO"
+    ]
+   },
+   {
+    "n": "Modifiable hypertension dietary risk",
+    "ids": [
+     "X-9sWt"
+    ]
+   },
+   {
+    "n": "Acute heart failure — relief of congestion",
+    "ids": [
+     "PGTHDd"
+    ]
+   },
+   {
+    "n": "Sinus node dysfunction — sinus pauses",
+    "ids": [
+     "DV2_hv"
+    ]
+   },
+   {
+    "n": "Restrictive cardiomyopathy — often prominent systemic venous congestion",
+    "ids": [
+     "JvPKdc"
+    ]
+   },
+   {
+    "n": "Acute coronary syndrome — thrombotic plaque disruption",
+    "ids": [
+     "4HR7Zt"
+    ]
+   },
+   {
+    "n": "Hypertensive emergency — catecholamine excess",
+    "ids": [
+     "ppha7m"
+    ]
+   },
+   {
+    "n": "Intravenous nitrates — preload reduction in acute decompensated heart failure",
+    "ids": [
+     "fQYRzt"
+    ]
+   },
+   {
+    "n": "Lupus: suspected cardiac tamponade and urgent bedside echocardiography",
+    "ids": [
+     "fXWpfh"
+    ]
+   },
+   {
+    "n": "Hypertensive emergency with acute pulmonary edema",
+    "ids": [
+     "5AtMj7"
+    ]
+   },
+   {
+    "n": "Myocardial oxygen demand: determinants",
+    "ids": [
+     "8Ks-J-"
+    ]
+   },
+   {
+    "n": "Cardiac examination — apical-radial pulse deficit",
+    "ids": [
+     "LjFj_J"
+    ]
+   },
+   {
+    "n": "Myocarditis — antecedent illness as an etiological clue",
+    "ids": [
+     "QQefaM"
+    ]
+   },
+   {
+    "n": "Hypertension with suspected gout — ARB plus CCB",
+    "ids": [
+     "orRHr7"
+    ]
+   },
+   {
+    "n": "Hypertension on ACE inhibitor — add-on dihydropyridine CCB",
+    "ids": [
+     "kFq9r1"
+    ]
+   }
+  ],
+  "Pulmonology": [
+   {
+    "n": "Asthma and bronchiectasis",
+    "ids": [
+     "rwl0Sq",
+     "U-c_Nf",
+     "10J-kE",
+     "bMEkYN",
+     "6SYZ3r",
+     "Kk12bk",
+     "_BWLak",
+     "EgfiZe",
+     "4EbIPo",
+     "7BGxc-",
+     "crj_7u"
+    ]
+   },
+   {
+    "n": "COPD",
+    "ids": [
+     "52UlLa",
+     "s_qsyE",
+     "pjKMYG",
+     "_LmCkw",
+     "gRWgYR",
+     "5b9UfH",
+     "hdq_bl",
+     "s_LP8e",
+     "fBfLzW",
+     "MFS6ae",
+     "1-ePbe"
+    ]
+   },
+   {
+    "n": "Pulmonary tuberculosis",
+    "ids": [
+     "uwyJKf",
+     "Do6NQ0",
+     "yU5k5Y",
+     "eTdX-K",
+     "Xl8RCf",
+     "iyOjCd",
+     "ImyVzg",
+     "p1Qo2e",
+     "kzFTqk",
+     "xfvzBp"
+    ]
+   },
+   {
+    "n": "Hemoptysis",
+    "ids": [
+     "kEK-RO",
+     "JxaiQM",
+     "oajLRk",
+     "sFJ_iI",
+     "RcoQW1",
+     "sIALCt",
+     "Gfpk6j",
+     "fiYn8Z",
+     "YYLgCq"
+    ]
+   },
+   {
+    "n": "Acute pulmonary embolism and proximal DVT",
+    "ids": [
+     "OnC0Yl",
+     "0TVoD9",
+     "ej5SDt",
+     "M8Hxc2",
+     "7gwYQf",
+     "_NC1Cq",
+     "mzSeQl",
+     "4dsT7F"
+    ]
+   },
+   {
+    "n": "Spirometry interpretation, peak-flow limitations and pMDI spacer technique",
+    "ids": [
+     "ttyuxe",
+     "HpNEYu",
+     "628iYA",
+     "1REvqX",
+     "tK8jlC",
+     "5qiN6J",
+     "pfOwkg"
+    ]
+   },
+   {
+    "n": "Bronchogenic malignancy",
+    "ids": [
+     "qBC25P",
+     "Sbcgl9",
+     "uP_vra",
+     "aTFlNB",
+     "U9m45Z",
+     "dfrraY",
+     "f9Q-aV"
+    ]
+   },
+   {
+    "n": "Pneumonia, acute hypoxemia and pleural infection",
+    "ids": [
+     "VfZa60",
+     "zYB4qO",
+     "K1g-KY",
+     "vMPLc2",
+     "5c-F5g",
+     "Ssbnx5",
+     "Tp0ZP9"
+    ]
+   },
+   {
+    "n": "Asthma — daytime symptoms in symptom-control assessment",
+    "ids": [
+     "J6R7_7",
+     "M6ii10",
+     "qD5IUa",
+     "DM2LIq",
+     "gOGcRE",
+     "Q8fcYk",
+     "nG-sm4"
+    ]
+   },
+   {
+    "n": "Immunomodulatory drug targets",
+    "ids": [
+     "YDX_0H",
+     "eYCT6a",
+     "O1i81O",
+     "XLkYXw",
+     "eV66uL",
+     "guZgvH"
+    ]
+   },
+   {
+    "n": "Respiratory failure",
+    "ids": [
+     "bapGCe",
+     "CUXfR7",
+     "EXdkF8",
+     "jfeV8c",
+     "h5AYto"
+    ]
+   },
+   {
+    "n": "Lung tumors and incidental pulmonary nodule imaging",
+    "ids": [
+     "PE6UNv",
+     "tiCKA5",
+     "qwbNGo",
+     "9h_jKa"
+    ]
+   },
+   {
+    "n": "Pulmonary drug-resistant TB",
+    "ids": [
+     "3iO60u",
+     "amHG_q",
+     "dvh86R",
+     "ERqds9"
+    ]
+   },
+   {
+    "n": "Suspected lung malignancy",
+    "ids": [
+     "DFS6yk",
+     "UMdMqd",
+     "oyIgfU",
+     "YQxNgC"
+    ]
+   },
+   {
+    "n": "Obstructive sleep apnea",
+    "ids": [
+     "xVYLYO",
+     "E3IQKV",
+     "TSagKU",
+     "AKaHdo"
+    ]
+   },
+   {
+    "n": "Granulomatosis with polyangiitis",
+    "ids": [
+     "IHkEJO",
+     "A-ZRTi",
+     "ja6tQ-",
+     "ULM6Lv"
+    ]
+   },
+   {
+    "n": "Left-to-right shunts",
+    "ids": [
+     "2PFgeW",
+     "8RwUgV",
+     "m0voT-"
+    ]
+   },
+   {
+    "n": "Invasive pulmonary aspergillosis",
+    "ids": [
+     "I8YCFV",
+     "4V2S_6",
+     "yO8eAQ"
+    ]
+   },
+   {
+    "n": "Sore throat assessment and obstructive sleep apnea",
+    "ids": [
+     "ZVi6VS",
+     "mf1bP1",
+     "m6CzkF"
+    ]
+   },
+   {
+    "n": "Chest image positioning, unilateral opacity and pleural ultrasound decisions",
+    "ids": [
+     "ZA6Rk8",
+     "-dclks",
+     "J7ol0M"
+    ]
+   },
+   {
+    "n": "Pulmonary TB after previous therapy",
+    "ids": [
+     "fJby5D",
+     "7lWHrQ",
+     "1_EO8Q"
+    ]
+   },
+   {
+    "n": "Pleural effusion — lateral decubitus radiography",
+    "ids": [
+     "TuhPrf",
+     "UnAjkM",
+     "aK8ljY"
+    ]
+   },
+   {
+    "n": "Asthma — air trapping increases residual volume",
+    "ids": [
+     "97ZtmM",
+     "aQg4Rw",
+     "gW7zk6"
+    ]
+   },
+   {
+    "n": "Hypoxemia",
+    "ids": [
+     "QB9o21",
+     "Ktg25j"
+    ]
+   },
+   {
+    "n": "Frontal and lateral chest images",
+    "ids": [
+     "uCZmaY",
+     "H-eJgj"
+    ]
+   },
+   {
+    "n": "Respiratory mechanics during REM sleep",
+    "ids": [
+     "ytgm1L",
+     "ERa78j"
+    ]
+   },
+   {
+    "n": "Tuberculosis-drug arthralgia",
+    "ids": [
+     "NK4VrO",
+     "TA9i-U"
+    ]
+   },
+   {
+    "n": "Acute asthma — increased respiratory effort and severity",
+    "ids": [
+     "_hoRio",
+     "IBGJki"
+    ]
+   },
+   {
+    "n": "Clostridioides difficile infection",
+    "ids": [
+     "s9r1iz"
+    ]
+   },
+   {
+    "n": "Severe pneumonia in immunocompromised patient with recent broad antibiotic exposure",
+    "ids": [
+     "ijZx0W"
+    ]
+   },
+   {
+    "n": "Pulmonary Aspergillus fungal ball imaging clue",
+    "ids": [
+     "SzSeWm"
+    ]
+   },
+   {
+    "n": "Severe community-acquired pneumonia — high-acuity disposition",
+    "ids": [
+     "s8l-6t"
+    ]
+   },
+   {
+    "n": "Claudication — structured exercise versus revascularization",
+    "ids": [
+     "FNKL5A"
+    ]
+   },
+   {
+    "n": "Pneumothorax — barcode ultrasound sign",
+    "ids": [
+     "m02bTa"
+    ]
+   },
+   {
+    "n": "Asthma — preferred adult Track 1 reliever",
+    "ids": [
+     "8JQdKt"
+    ]
+   },
+   {
+    "n": "Pneumonia — air bronchograms",
+    "ids": [
+     "vkyJKv"
+    ]
+   },
+   {
+    "n": "Bronchiectasis — lack of bronchial tapering on HRCT",
+    "ids": [
+     "KO8f9V"
+    ]
+   },
+   {
+    "n": "Community-acquired pneumonia — initial chest imaging",
+    "ids": [
+     "5T9TW2"
+    ]
+   },
+   {
+    "n": "Pulmonology: spontaneous pneumothorax radiographic sign",
+    "ids": [
+     "rJAsR3"
+    ]
+   },
+   {
+    "n": "Pseudomonas pneumonia — antipseudomonal beta-lactam",
+    "ids": [
+     "l1rpEt"
+    ]
+   },
+   {
+    "n": "Asthma — written action plan before travel",
+    "ids": [
+     "Mb-dik"
+    ]
+   },
+   {
+    "n": "Suspected tension pneumothorax — emergency decompression",
+    "ids": [
+     "nstjlr"
+    ]
+   }
+  ],
+  "Nephrology": [
+   {
+    "n": "Acute kidney injury",
+    "ids": [
+     "0wgOwN",
+     "W4m2Op",
+     "VvtML8",
+     "Ayz5LK",
+     "SJJRU1",
+     "fzvEOI",
+     "8qWkPb",
+     "aczmOj",
+     "kza-Bf",
+     "eUmvAA",
+     "f28aSl",
+     "btPoOx",
+     "JtVKO5",
+     "U7_ImK"
+    ]
+   },
+   {
+    "n": "Nephritic versus nephrotic disease, IgA risk, lupus RPGN and infection-related GN",
+    "ids": [
+     "sICABK",
+     "PDoAM5",
+     "Sq_Vr7",
+     "nmtqrq",
+     "1O6vLT",
+     "-aZcTV",
+     "sK1kMd",
+     "NwnzxK",
+     "lzxHTC",
+     "3n5xMH",
+     "8DSFs6",
+     "iuIWTB"
+    ]
+   },
+   {
+    "n": "Metabolic acidosis and alkalosis",
+    "ids": [
+     "frLRPw",
+     "x9GzNh",
+     "k63FMH",
+     "5mhv1v",
+     "eaw7Gg",
+     "APFwrn",
+     "qO-DO3",
+     "fOw6O8",
+     "Yw9gTT",
+     "KWKCMi",
+     "M1Msgr"
+    ]
+   },
+   {
+    "n": "Hypokalemia",
+    "ids": [
+     "MImFCt",
+     "Zx1tb1",
+     "3Cqj3Z",
+     "9bHCSf",
+     "BJ_AOt",
+     "DW9IXg",
+     "b4qgnd",
+     "MD5OM4",
+     "vhqoM9"
+    ]
+   },
+   {
+    "n": "Endocrine and kidney-related skeletal disease, mineral patterns and granulomatous hypercalcemia",
+    "ids": [
+     "tf3fo9",
+     "MBXJqx",
+     "GGoUSn",
+     "VLU72R",
+     "g_OAMu",
+     "DONBNO",
+     "TEtZ2d",
+     "L54l_Y",
+     "QZ4NK7"
+    ]
+   },
+   {
+    "n": "Chronic kidney replacement",
+    "ids": [
+     "9OJuFs",
+     "_xQJyZ",
+     "w6z1TY",
+     "okhXNN",
+     "ILy3pM",
+     "W1xYKY",
+     "gNRzT6",
+     "LrZLxy",
+     "oH8b9f"
+    ]
+   },
+   {
+    "n": "Hyponatremia — safe correction and monitoring",
+    "ids": [
+     "1_uLel",
+     "Y4ha2P",
+     "E5HaGR",
+     "IMgmr9",
+     "04WrON",
+     "nUyGJo",
+     "RT85ys"
+    ]
+   },
+   {
+    "n": "Hyperkalemia",
+    "ids": [
+     "MPueHc",
+     "P5XmRw",
+     "sPMIjl",
+     "HKcSpu",
+     "5ck3MV",
+     "9sbHAd",
+     "iWFWSU"
+    ]
+   },
+   {
+    "n": "Volume-depletion AKI",
+    "ids": [
+     "0cKrsn",
+     "Qilt71",
+     "P92-ea",
+     "AyZreU",
+     "RpuRK8",
+     "_rrP7y",
+     "a14see"
+    ]
+   },
+   {
+    "n": "Leptospirosis-associated AKI",
+    "ids": [
+     "Ww6kPZ",
+     "NUBa1C",
+     "uT9Mfx",
+     "V_uzyO",
+     "QEX3OG",
+     "cEJ5Ko",
+     "xp9g69"
+    ]
+   },
+   {
+    "n": "RAAS blockade and filtration",
+    "ids": [
+     "XnB9HE",
+     "2zmP71",
+     "F5o1Pb",
+     "rxUxsD",
+     "9jLLO-",
+     "INZKJM"
+    ]
+   },
+   {
+    "n": "Water-sodium physiology",
+    "ids": [
+     "N7mgwX",
+     "Apu7pD",
+     "O5ilMr",
+     "SnxRVs",
+     "0cWcya"
+    ]
+   },
+   {
+    "n": "Infection-associated renal calculi",
+    "ids": [
+     "dqrE0M",
+     "8UUOeO",
+     "BQzK_O",
+     "Ra24M4"
+    ]
+   },
+   {
+    "n": "Thiazide-associated hyponatremia",
+    "ids": [
+     "3ioRMH",
+     "RTamty",
+     "hgIHmF",
+     "bZk7SP"
+    ]
+   },
+   {
+    "n": "Water homeostasis",
+    "ids": [
+     "zggKpL",
+     "LvAlGa",
+     "yFgkO0"
+    ]
+   },
+   {
+    "n": "Urinary syndromes",
+    "ids": [
+     "RUTJem",
+     "MmsGDh",
+     "uKYu7s"
+    ]
+   },
+   {
+    "n": "Advanced CKD with acute volume overload",
+    "ids": [
+     "lj89GS",
+     "tW97xx",
+     "TAy0jw"
+    ]
+   },
+   {
+    "n": "Hypernatremia",
+    "ids": [
+     "7KjmNk",
+     "Bdriqn"
+    ]
+   },
+   {
+    "n": "Vancomycin clinical safety",
+    "ids": [
+     "_hLN0b",
+     "xnrt5W"
+    ]
+   },
+   {
+    "n": "Sodium interpretation",
+    "ids": [
+     "IxTOyL"
+    ]
+   },
+   {
+    "n": "Secondary sarcopenia suspicion in dialysis patient",
+    "ids": [
+     "WD0ZzH"
+    ]
+   },
+   {
+    "n": "Acute chest pain — initial 12-lead ECG in triage",
+    "ids": [
+     "K2HZ-h"
+    ]
+   },
+   {
+    "n": "Hyperkalemia — conditional bicarbonate-mediated redistribution",
+    "ids": [
+     "kPYn2Q"
+    ]
+   },
+   {
+    "n": "Geriatric assessment — five-times chair stand",
+    "ids": [
+     "AT6QT6"
+    ]
+   }
+  ],
+  "Endocrinology": [
+   {
+    "n": "Thyroid dysfunction and thyroid emergencies",
+    "ids": [
+     "_o7YWO",
+     "z_yH2D",
+     "A5QK2G",
+     "BgB7kV",
+     "L5eGfX",
+     "_rZxdX",
+     "x7B8LJ",
+     "Kd8_Kt",
+     "DS0JyU",
+     "SVjTxY",
+     "_CLhtN",
+     "VqPctt",
+     "JqEa-Q",
+     "l6TRN9",
+     "W6PHql",
+     "O73B45",
+     "heA17D",
+     "Sj-x7N",
+     "HusfbT",
+     "bPMrJr",
+     "lETCRG"
+    ]
+   },
+   {
+    "n": "Type 2 diabetes",
+    "ids": [
+     "KKjzX7",
+     "lyIJDU",
+     "DwUvDJ",
+     "FCTxlC",
+     "GksICt",
+     "yclEDt",
+     "wLC3ar",
+     "5PszO0",
+     "yu3Zaf",
+     "8XiIXp",
+     "9warwB",
+     "Vq9Dvo",
+     "hRtq-m",
+     "iBj-SF",
+     "Ldqp4y",
+     "MRVJBv",
+     "pX-81p",
+     "ZncsCC"
+    ]
+   },
+   {
+    "n": "Osteoporosis",
+    "ids": [
+     "74pZrC",
+     "5S4n0F",
+     "UDY3i0",
+     "Rabl-v",
+     "aySiJF",
+     "N1s1Kw",
+     "JbZL3x",
+     "-OIrFI",
+     "mA-qZh",
+     "9CIW5k",
+     "q99NwH",
+     "SAJDdz",
+     "Igd9S7",
+     "6H7nAH",
+     "LVZvFD",
+     "OJOEt1"
+    ]
+   },
+   {
+    "n": "Diabetes diagnosis, endogenous insulin physiology and kidney complication markers (ADA 2027)",
+    "ids": [
+     "VLh0Nz",
+     "1yTBrJ",
+     "4q3Ohg",
+     "fUGzZ1",
+     "sxz-Cb",
+     "3FeQFZ",
+     "lmokp8",
+     "hpH5lY",
+     "PMnIDh",
+     "5RKooE",
+     "neX4jW",
+     "j7juVo",
+     "mQzqD8"
+    ]
+   },
+   {
+    "n": "Primary aldosteronism",
+    "ids": [
+     "Vc6kF-",
+     "w3Jc65",
+     "HmQT-4",
+     "UHSI-x",
+     "bKkfz6",
+     "QNIXC9",
+     "f_Lxwk",
+     "lO62xG",
+     "t4a3Fz",
+     "WKThrw",
+     "cmnda3",
+     "dFWPpH",
+     "27_8B9"
+    ]
+   },
+   {
+    "n": "Adrenal insufficiency",
+    "ids": [
+     "k2AqyX",
+     "DrTLHS",
+     "oVowFm",
+     "E0VAaL",
+     "2HJHyI",
+     "SPP1wd",
+     "GI9CIn",
+     "WVvH4o",
+     "0wYKIy",
+     "RHdxZ4",
+     "abAtcf",
+     "Zph447"
+    ]
+   },
+   {
+    "n": "Primary hyperparathyroidism and hypercalcemia",
+    "ids": [
+     "M4-drG",
+     "Ky9rj9",
+     "1GTwiK",
+     "T3_Jkq",
+     "tMBdwg",
+     "95Y5S4",
+     "kb4vyB",
+     "5yjkyo",
+     "DS9vcn",
+     "w3_org",
+     "3hT1JH",
+     "GWmM4N"
+    ]
+   },
+   {
+    "n": "Pituitary adenomas",
+    "ids": [
+     "aUcBr_",
+     "rbeYhj",
+     "neuVnd",
+     "YmzWkT",
+     "UqzjCn",
+     "-Lfcvy",
+     "D_ys9A",
+     "MLzD-u",
+     "JwfE9P"
+    ]
+   },
+   {
+    "n": "Thyroid physiology, iodide autoregulation, hormone binding and treatment distinctions",
+    "ids": [
+     "8jSSyn",
+     "lwO_Jl",
+     "598Ntu",
+     "Xj_NzU",
+     "ncKBq4",
+     "RkAsq_",
+     "H8M87u",
+     "I5-lJs"
+    ]
+   },
+   {
+    "n": "Cushing syndrome and disease",
+    "ids": [
+     "Jvhkau",
+     "Gyk5Fw",
+     "b1rYbC",
+     "gew7pI",
+     "NxYB69",
+     "6yvn3j",
+     "M9ZjwS",
+     "tB1Gdd"
+    ]
+   },
+   {
+    "n": "Hypocalcemia after thyroid/parathyroid surgery",
+    "ids": [
+     "rgGq99",
+     "50Kvi1",
+     "D6G3i3",
+     "JW9HCj",
+     "S9vmRx",
+     "p8eJco",
+     "wYZYxX"
+    ]
+   },
+   {
+    "n": "Endocrine and paraneoplastic musculoskeletal syndromes",
+    "ids": [
+     "t23ora",
+     "2F0vF5",
+     "llvRSm",
+     "nxvO-f",
+     "q99QU7",
+     "PbW2ug",
+     "Q4s63_"
+    ]
+   },
+   {
+    "n": "Post-thyroidectomy care",
+    "ids": [
+     "hgUPCP",
+     "vgJTgp",
+     "FL6aIx",
+     "1CZhSF",
+     "0LMOcp"
+    ]
+   },
+   {
+    "n": "Urolithiasis",
+    "ids": [
+     "dl2qsa",
+     "ycH4e3",
+     "b2SDBk",
+     "hC_wnC"
+    ]
+   },
+   {
+    "n": "Renal potassium physiology",
+    "ids": [
+     "xNN5Hk",
+     "dJ358n",
+     "LCy8GM",
+     "N-UgqO"
+    ]
+   },
+   {
+    "n": "Prolactinoma",
+    "ids": [
+     "rq-v13",
+     "fcYivy",
+     "yUWdv7",
+     "L2RNvM"
+    ]
+   },
+   {
+    "n": "Multiple endocrine neoplasia",
+    "ids": [
+     "RGKI7g",
+     "vpZeCv",
+     "hA0Kvo",
+     "Rg7Ccc"
+    ]
+   },
+   {
+    "n": "Orbital disease localization, orbital infection and thyroid eye disease activity-directed care",
+    "ids": [
+     "kxK99p",
+     "RHqASi",
+     "wmVrHV",
+     "feHt3s"
+    ]
+   },
+   {
+    "n": "Hypotonic polyuria",
+    "ids": [
+     "dwWXRT",
+     "7qBmFV",
+     "63IU2T",
+     "1uQJBs"
+    ]
+   },
+   {
+    "n": "Diabetic and hypertensive CKD",
+    "ids": [
+     "QUnB0B",
+     "D2MhSP",
+     "7Vcrmg",
+     "jJ7PpE"
+    ]
+   },
+   {
+    "n": "Levothyroxine interactions",
+    "ids": [
+     "ccgjfS",
+     "9qo0ce",
+     "DdLeJm",
+     "P6S-uM"
+    ]
+   },
+   {
+    "n": "Insulin timing",
+    "ids": [
+     "TXP9ea",
+     "P0DkQ-",
+     "Kv28p1",
+     "CGwE4l"
+    ]
+   },
+   {
+    "n": "Glomerular disease",
+    "ids": [
+     "pr2_2R",
+     "mrV_Dx",
+     "nu5agN"
+    ]
+   },
+   {
+    "n": "CKD-related secondary hyperparathyroidism and high-turnover bone disease",
+    "ids": [
+     "Li5wFx",
+     "HJj2n-",
+     "DZTR-p"
+    ]
+   },
+   {
+    "n": "Adrenal incidentaloma and functioning pheochromocytoma",
+    "ids": [
+     "WrxFHc",
+     "pedPpv",
+     "Npukxo"
+    ]
+   },
+   {
+    "n": "Suspected pheochromocytoma",
+    "ids": [
+     "HaEemZ",
+     "5vCk6-",
+     "MGFt3u"
+    ]
+   },
+   {
+    "n": "Acromegaly",
+    "ids": [
+     "9Kbgkq",
+     "kwIRbd",
+     "oOW7FY"
+    ]
+   },
+   {
+    "n": "Systemic hormone secretion",
+    "ids": [
+     "U64AnM",
+     "HSRkdc",
+     "egWBdU"
+    ]
+   },
+   {
+    "n": "Benign prostatic enlargement and lower urinary tract symptoms",
+    "ids": [
+     "BTfMuM",
+     "g-dOyV",
+     "G-xlfT"
+    ]
+   },
+   {
+    "n": "Stone metabolic distinction",
+    "ids": [
+     "PrrSze",
+     "yHhPnK",
+     "hr-gur"
+    ]
+   },
+   {
+    "n": "Thyroid nodules and thyroid malignancy",
+    "ids": [
+     "QuMd2l",
+     "HCxmCn"
+    ]
+   },
+   {
+    "n": "Nephritic disease",
+    "ids": [
+     "79lSCv",
+     "GPwnjy"
+    ]
+   },
+   {
+    "n": "Clinical acid-base interpretation",
+    "ids": [
+     "Evz0Sh",
+     "5lh8Xu"
+    ]
+   },
+   {
+    "n": "Cardiorenal decisions",
+    "ids": [
+     "DOE2Qv",
+     "3ytOoB"
+    ]
+   },
+   {
+    "n": "Autoimmune polyglandular disease",
+    "ids": [
+     "uk6FjA",
+     "ATK76T"
+    ]
+   },
+   {
+    "n": "Diabetes",
+    "ids": [
+     "ytcYkT",
+     "ey_po4"
+    ]
+   },
+   {
+    "n": "Chronic leg ulcers",
+    "ids": [
+     "wLzCYU",
+     "mAiL1H"
+    ]
+   },
+   {
+    "n": "Nonthyroidal illness syndrome",
+    "ids": [
+     "ROmhWm",
+     "d1pcGi"
+    ]
+   },
+   {
+    "n": "Calciphylaxis",
+    "ids": [
+     "D0C1Ph"
+    ]
+   },
+   {
+    "n": "Jansen metaphyseal chondrodysplasia",
+    "ids": [
+     "Ysxcoh"
+    ]
+   },
+   {
+    "n": "Rathke cleft cyst",
+    "ids": [
+     "Ms2jqB"
+    ]
+   },
+   {
+    "n": "Pyelonephritis",
+    "ids": [
+     "6BCCQ5"
+    ]
+   },
+   {
+    "n": "Exertional muscle injury",
+    "ids": [
+     "G94nQm"
+    ]
+   },
+   {
+    "n": "Metabolic acidosis",
+    "ids": [
+     "PyJHBo"
+    ]
+   },
+   {
+    "n": "Diabetic ketoacidosis",
+    "ids": [
+     "DYlBHH"
+    ]
+   },
+   {
+    "n": "IgA nephropathy",
+    "ids": [
+     "jdcBXE"
+    ]
+   },
+   {
+    "n": "UTI antibiotic selection: collateral intestinal microbiome effects",
+    "ids": [
+     "etlw_J"
+    ]
+   },
+   {
+    "n": "Hyperglycemic crisis: initial fluid resuscitation despite hypernatremia",
+    "ids": [
+     "_n3dpO"
+    ]
+   },
+   {
+    "n": "Acute purulent septic arthritis: urgent drainage and systemic therapy",
+    "ids": [
+     "FRUeWe"
+    ]
+   },
+   {
+    "n": "DCIS after breast-conserving surgery — recurrence prognostic factors",
+    "ids": [
+     "Dx7j6u"
+    ]
+   },
+   {
+    "n": "Diabetes, hypertension and proteinuria — ARB treatment selection",
+    "ids": [
+     "T_-QCF"
+    ]
+   },
+   {
+    "n": "Nephrolithiasis — analgesia-refractory renal colic requires urgent urology",
+    "ids": [
+     "BKlKxZ"
+    ]
+   },
+   {
+    "n": "Statin-associated muscle injury — red-flag medication review",
+    "ids": [
+     "e6oakb"
+    ]
+   },
+   {
+    "n": "Osteoporosis clinical risk assessment — advancing age",
+    "ids": [
+     "m_Egf_"
+    ]
+   },
+   {
+    "n": "NAFLD/MASLD — insulin resistance and steatosis",
+    "ids": [
+     "rHSv-M"
+    ]
+   },
+   {
+    "n": "NAFLD/MASLD — weight loss",
+    "ids": [
+     "Nt2G5s"
+    ]
+   },
+   {
+    "n": "Peripheral artery disease — dependent rubor and elevation pallor",
+    "ids": [
+     "GHqrIp"
+    ]
+   },
+   {
+    "n": "Diabetes: cardiovascular risk-directed lipid therapy",
+    "ids": [
+     "MHn44g"
+    ]
+   },
+   {
+    "n": "Peripheral arterial disease: borderline resting ABI",
+    "ids": [
+     "Fj0Pgr"
+    ]
+   },
+   {
+    "n": "Antithyroid drugs: carbimazole versus PTU",
+    "ids": [
+     "cJBxJn"
+    ]
+   },
+   {
+    "n": "Diabetic mixed dyslipidemia — statin-first treatment",
+    "ids": [
+     "b4v0B9"
+    ]
+   },
+   {
+    "n": "Severe hypertriglyceridemia — pancreatitis prevention",
+    "ids": [
+     "kRbHnv"
+    ]
+   },
+   {
+    "n": "Kidney transplantation preparation — avoid unnecessary transfusions",
+    "ids": [
+     "_q5QVr"
+    ]
+   },
+   {
+    "n": "Unclassified",
+    "ids": [
+     "5SuX-S"
+    ]
+   }
+  ],
+  "Gastroenterology and hepatology": [
+   {
+    "n": "Esophageal symptoms",
+    "ids": [
+     "8MC5j-",
+     "TuEujC",
+     "akB9j0",
+     "pgAEjv",
+     "NxXQh1",
+     "QmkiMe",
+     "5mMWaR",
+     "jj2l_N",
+     "oOJRL5",
+     "8-JtwA",
+     "OUOwL2",
+     "TL7QwR",
+     "3MI4DN",
+     "1YfjB5",
+     "30cgEk",
+     "kuoEbT",
+     "J-AJM8",
+     "oNefDC"
+    ]
+   },
+   {
+    "n": "Gastroenterology",
+    "ids": [
+     "GsBefg",
+     "3DvndH",
+     "X8KOIs",
+     "zKAf6B",
+     "kOGH6L",
+     "FEed6t",
+     "2ZMd60",
+     "Q3Iz6n",
+     "GmzrvE",
+     "gNX_sU",
+     "EYApsk",
+     "9id1dA",
+     "eQF3TK",
+     "QWdZfx",
+     "xRuw_x",
+     "M59z1A",
+     "-10Tcl",
+     "Af4M-c"
+    ]
+   },
+   {
+    "n": "Gallstone disease, biliary obstruction and gallstone pancreatitis",
+    "ids": [
+     "rm7k8Z",
+     "8yKcTG",
+     "WU2VS-",
+     "YV-RRm",
+     "tc4zpk",
+     "ufbcdO",
+     "RrKode",
+     "7TEEUE",
+     "LsEiJV",
+     "49GzJe",
+     "apPFT6",
+     "3RHTqs",
+     "xZsnXk",
+     "OLw-6p",
+     "CAyztJ",
+     "9nVc6b",
+     "TWCfTu"
+    ]
+   },
+   {
+    "n": "Jaundice clues, viral hepatitis treatment safety and drug-associated steatosis evidence",
+    "ids": [
+     "5kHZdG",
+     "EvMdKI",
+     "iRAq9h",
+     "EDOeBz",
+     "pZYxB7",
+     "S7K92t",
+     "_18orQ",
+     "jQHufn",
+     "5UEofc",
+     "lFen41"
+    ]
+   },
+   {
+    "n": "Dyspepsia",
+    "ids": [
+     "kBga_5",
+     "bb1X6l",
+     "G51Dwf",
+     "A9bDgp",
+     "7l2hjF",
+     "OUsKbQ",
+     "Hu63xi",
+     "ourlxj",
+     "1DZ8jK",
+     "L2Q5aX"
+    ]
+   },
+   {
+    "n": "Chronic diarrhea, inflammatory bowel disease and malabsorption",
+    "ids": [
+     "wghowz",
+     "Vqc1Tt",
+     "Hwq8RZ",
+     "AFeZxK",
+     "K2P9RD",
+     "akMOwS",
+     "mAhp1w",
+     "HHqp0g",
+     "c0BXyM",
+     "Lkx-Qi"
+    ]
+   },
+   {
+    "n": "Invasive amebiasis",
+    "ids": [
+     "9U31sZ",
+     "qBiIk1",
+     "fQXz5J",
+     "zcwp-A",
+     "r3e6dm",
+     "mIWviN",
+     "RBSh-g",
+     "LceeC7",
+     "Ltptjt",
+     "Uzbqjl"
+    ]
+   },
+   {
+    "n": "Transaminitis, chronic HBV, MASLD and drug-induced liver disease",
+    "ids": [
+     "TODTfE",
+     "uhPbKK",
+     "lueZUa",
+     "Zm_DSm",
+     "p6x2pn",
+     "2oIP42",
+     "gBlk8M",
+     "6J4noK"
+    ]
+   },
+   {
+    "n": "Chronic constipation, IBS-C and evacuation disorders (GI L2)",
+    "ids": [
+     "6bilxm",
+     "-RrDPD",
+     "tr1zPL",
+     "CLWS4P",
+     "ujTob5",
+     "YRiYEb"
+    ]
+   },
+   {
+    "n": "Decompensated cirrhotic ascites",
+    "ids": [
+     "mIcVCl",
+     "wec7rA",
+     "y6s2LD",
+     "gx7CJ-",
+     "stKofG",
+     "iMRbHE"
+    ]
+   },
+   {
+    "n": "Gastric retention",
+    "ids": [
+     "AROGTF",
+     "4pc5S-",
+     "nAIKaf",
+     "hBTpgx",
+     "y3tpgJ"
+    ]
+   },
+   {
+    "n": "Cirrhosis, portal hypertension and decompensation",
+    "ids": [
+     "VMNYCh",
+     "FuOkrk",
+     "cBlQ0j",
+     "5dxgoA",
+     "ZcULS9"
+    ]
+   },
+   {
+    "n": "Acute severe abdominal pain",
+    "ids": [
+     "oWNgE5",
+     "LoMRRu",
+     "OPdO4s",
+     "I6bD6r",
+     "GRFmU6"
+    ]
+   },
+   {
+    "n": "Male genital ulcer syndromes",
+    "ids": [
+     "hZz8Qy",
+     "2cA3R7",
+     "9Pkw1G",
+     "5kah0U",
+     "Iaw1SG"
+    ]
+   },
+   {
+    "n": "Focal liver lesions and hepatocellular carcinoma",
+    "ids": [
+     "kd-e-G",
+     "IMGD5c",
+     "dZpWhn",
+     "clKVKZ",
+     "8TiXir"
+    ]
+   },
+   {
+    "n": "Acute pancreatitis",
+    "ids": [
+     "15k6Et",
+     "KNTNdV",
+     "igBxUK",
+     "Xq0itY",
+     "G_6pEo"
+    ]
+   },
+   {
+    "n": "Celiac disease",
+    "ids": [
+     "VRgkxu",
+     "zjvEyG",
+     "NMbWbx",
+     "IQDQhs"
+    ]
+   },
+   {
+    "n": "Biliary surgical complications",
+    "ids": [
+     "A4fdzL",
+     "vXYTTG",
+     "hHpGyR",
+     "uri2Rf"
+    ]
+   },
+   {
+    "n": "Colorectal cancer",
+    "ids": [
+     "kXo9Oj",
+     "ynvZEP",
+     "BySmby",
+     "nUoU6X"
+    ]
+   },
+   {
+    "n": "Overt lower GI bleeding, terminal ileal ulcers and intestinal tuberculosis",
+    "ids": [
+     "5XkGxJ",
+     "zPtm3d",
+     "txq6wT"
+    ]
+   },
+   {
+    "n": "Malabsorption",
+    "ids": [
+     "Z5ZHR2",
+     "-Y4ewZ",
+     "c33nQf"
+    ]
+   },
+   {
+    "n": "Pancreatic cancer and cystic neoplasms",
+    "ids": [
+     "gE_S3p",
+     "i7mpmY",
+     "ECmgQn"
+    ]
+   },
+   {
+    "n": "Jaundice — first-line imaging of obstruction",
+    "ids": [
+     "kzl9oF",
+     "NlL8Dl",
+     "QSpUTg"
+    ]
+   },
+   {
+    "n": "Obstructive jaundice — first-line imaging",
+    "ids": [
+     "qINDDB",
+     "TV9zbY",
+     "vh5Q9h"
+    ]
+   },
+   {
+    "n": "Acute watery gastroenteritis",
+    "ids": [
+     "ILBtfu",
+     "k7xIj1"
+    ]
+   },
+   {
+    "n": "Male lymphogranuloma venereum",
+    "ids": [
+     "ds2B3Y",
+     "MS9ZLa"
+    ]
+   },
+   {
+    "n": "GI anatomy",
+    "ids": [
+     "-86_ho",
+     "n_Cdwq"
+    ]
+   },
+   {
+    "n": "Stomach cancer — primary lesion confirmation",
+    "ids": [
+     "Oiphjc",
+     "srAY6N"
+    ]
+   },
+   {
+    "n": "Ménétrier disease",
+    "ids": [
+     "jajGxF"
+    ]
+   },
+   {
+    "n": "Anorectal physiology",
+    "ids": [
+     "-Q-u_t"
+    ]
+   },
+   {
+    "n": "Suspected cholangiocarcinoma",
+    "ids": [
+     "YLEk9Y"
+    ]
+   },
+   {
+    "n": "Peptic-ulcer bleeding",
+    "ids": [
+     "tTYsgh"
+    ]
+   },
+   {
+    "n": "Hepatic schistosomiasis japonica: reticular ultrasound pattern",
+    "ids": [
+     "r3PqzW"
+    ]
+   },
+   {
+    "n": "Targeted cancer therapy: PARP inhibitor identification",
+    "ids": [
+     "YsHHCy"
+    ]
+   },
+   {
+    "n": "Adult non-Hodgkin lymphoma — common clinical subtype",
+    "ids": [
+     "QX4UHo"
+    ]
+   },
+   {
+    "n": "Shiga toxin-producing E. coli — hemorrhagic colitis and HUS",
+    "ids": [
+     "FpLpS6"
+    ]
+   },
+   {
+    "n": "Upper GI oncology — HER2 targeted therapy",
+    "ids": [
+     "XrZWaY"
+    ]
+   },
+   {
+    "n": "Liver mass — diagnostic characterization",
+    "ids": [
+     "Qvbgoa"
+    ]
+   },
+   {
+    "n": "Periampullary malignancy — clinical presentation and prognosis",
+    "ids": [
+     "LatJyj"
+    ]
+   },
+   {
+    "n": "Gallstones — suitability for oral bile acid dissolution",
+    "ids": [
+     "thQCtb"
+    ]
+   },
+   {
+    "n": "Oncologic emergencies — tumor lysis prophylaxis",
+    "ids": [
+     "x9Wq15"
+    ]
+   },
+   {
+    "n": "Cancer pharmacotherapy — ifosfamide cystitis prophylaxis",
+    "ids": [
+     "kBIJ19"
+    ]
+   },
+   {
+    "n": "Metastatic prostate cancer — systemic treatment backbone",
+    "ids": [
+     "q-nf3x"
+    ]
+   },
+   {
+    "n": "Breast oncology — postmastectomy adjuvant multimodal treatment",
+    "ids": [
+     "7CGVZ1"
+    ]
+   },
+   {
+    "n": "Lymphoma — Ann Arbor nodal staging",
+    "ids": [
+     "3f_iZx"
+    ]
+   },
+   {
+    "n": "Choledocholithiasis: clinical presentation",
+    "ids": [
+     "j4-TTW"
+    ]
+   },
+   {
+    "n": "Defecation physiology: puborectalis relaxation",
+    "ids": [
+     "ciLp47"
+    ]
+   },
+   {
+    "n": "Pyogenic liver abscess after appendicitis: enteric bacterial coverage",
+    "ids": [
+     "hO5Yoa"
+    ]
+   }
+  ],
+  "Rheumatology": [
+   {
+    "n": "Rheumatoid arthritis",
+    "ids": [
+     "uTdCbO",
+     "QTk8lC",
+     "WxGV0J",
+     "nmkHi7",
+     "4miEjo",
+     "dDHFLj",
+     "KPgE8K",
+     "1-kWTC",
+     "5ZZkkY",
+     "Mmd6gq",
+     "afnMCu",
+     "7QXQav",
+     "gSD-ni",
+     "54gjIr",
+     "WDeLBH",
+     "a7sZ92",
+     "RZurki"
+    ]
+   },
+   {
+    "n": "Systemic lupus erythematosus",
+    "ids": [
+     "dvcSb5",
+     "9r_4ty",
+     "ODES0B",
+     "gJszLU",
+     "uxanBe",
+     "CtKDiq",
+     "n6BzQQ",
+     "_VWIEV",
+     "wozr7X",
+     "ZedDlD",
+     "kdmlOz",
+     "ziEtLn",
+     "j5Rn7f",
+     "eGRuF_",
+     "MlQNEH",
+     "kleTsV",
+     "FjIeIA"
+    ]
+   },
+   {
+    "n": "Axial spondyloarthritis and reactive arthritis",
+    "ids": [
+     "LMP8Tw",
+     "mQbRWG",
+     "pDoJGw",
+     "v6PCW4",
+     "Vahl0x",
+     "jkuWgD",
+     "FNqygg",
+     "244zgo",
+     "nrH6_n",
+     "j3wt5E",
+     "oW8bWM",
+     "hXF7yE",
+     "w-6yaL",
+     "8WCyQk",
+     "mx7RS9"
+    ]
+   },
+   {
+    "n": "Osteoarthritis",
+    "ids": [
+     "eguZSm",
+     "Wo-ATi",
+     "YvHm1K",
+     "zlu0b2",
+     "e0xsbj",
+     "tJzsbo",
+     "4nVUax",
+     "CR61e9",
+     "Kehny_",
+     "KK9--X",
+     "Ql_vSn",
+     "FdMdQq",
+     "saSm1N"
+    ]
+   },
+   {
+    "n": "Systemic sclerosis",
+    "ids": [
+     "ByMQfw",
+     "rlJC0J",
+     "XWxaT4",
+     "01tHOX",
+     "KH3SQG",
+     "jQkClQ",
+     "Oxu6c8",
+     "gkgo2t",
+     "yfqrCI",
+     "_6yTvg",
+     "d70CLY",
+     "RJ2z_0",
+     "LaxOis"
+    ]
+   },
+   {
+    "n": "Gout",
+    "ids": [
+     "jhvHxO",
+     "IOb_8Y",
+     "DiY3OB",
+     "J_Kv7m",
+     "kAr9MU",
+     "o9S-DQ",
+     "VSpyPQ",
+     "AE9nxM",
+     "URfd3E",
+     "ahyPux",
+     "ghhfjn",
+     "6CO78Y"
+    ]
+   },
+   {
+    "n": "Psoriatic arthritis",
+    "ids": [
+     "n-ue6w",
+     "FTvBmk",
+     "Mu2HS6",
+     "yMq2QM",
+     "FhUT5b",
+     "tpgzWk",
+     "PnszG3",
+     "EFEs17",
+     "SBhsJS",
+     "aVeJyT",
+     "bLmQJf"
+    ]
+   },
+   {
+    "n": "Inflammatory arthritis and myositis",
+    "ids": [
+     "yuyR03",
+     "p6MhQP",
+     "PLSnm1",
+     "aT7LTL",
+     "YwJyj8",
+     "hPoH8z",
+     "Qw5y8u",
+     "p74e9l",
+     "kuFb6f"
+    ]
+   },
+   {
+    "n": "Dermatomyositis",
+    "ids": [
+     "IW5Qas",
+     "uHqCjd",
+     "rzVgHQ",
+     "29J40Z",
+     "SMUrR6",
+     "Xa1izN",
+     "eDk-L5",
+     "H-UI7s"
+    ]
+   },
+   {
+    "n": "Focal soft-tissue pain and fibromyalgia",
+    "ids": [
+     "sdl157",
+     "HifnOn",
+     "RGHt0e",
+     "1wXfr5",
+     "RmCVj8",
+     "Tsmb_b",
+     "wzodQ2"
+    ]
+   },
+   {
+    "n": "Polymyalgia rheumatica and giant cell arteritis",
+    "ids": [
+     "MJA5fj",
+     "oeAS0B",
+     "5OP-hJ",
+     "TMHUTT",
+     "dztLvG",
+     "hR-pEj",
+     "7E3ESU"
+    ]
+   },
+   {
+    "n": "Calcium pyrophosphate deposition disease",
+    "ids": [
+     "mjr1up",
+     "VLSvST",
+     "0XoR7C",
+     "PNAJyn",
+     "pOAq8D"
+    ]
+   },
+   {
+    "n": "Hepatitis-associated vasculitis",
+    "ids": [
+     "h184vQ",
+     "YZ9U_1",
+     "ldniWy",
+     "93PaS9",
+     "7shZv2"
+    ]
+   },
+   {
+    "n": "Rheumatology and musculoskeletal infection",
+    "ids": [
+     "7lriaZ",
+     "Nuym6n",
+     "Yn8G6w",
+     "FcVC0B"
+    ]
+   },
+   {
+    "n": "Thrombotic and catastrophic antiphospholipid syndrome",
+    "ids": [
+     "i_QvSH",
+     "bJLnQU",
+     "QvAkQY",
+     "Yrn9KF"
+    ]
+   },
+   {
+    "n": "Infection–autoimmunity overlap",
+    "ids": [
+     "bUcdt8",
+     "zA-9HS",
+     "YyXAim",
+     "wDHF2-"
+    ]
+   },
+   {
+    "n": "Persistent polyarticular psoriatic arthritis",
+    "ids": [
+     "qhB5Lt",
+     "hs4OQG",
+     "ypfCBz",
+     "YYxFl1"
+    ]
+   },
+   {
+    "n": "Chronic febrile monoarthritis",
+    "ids": [
+     "TXisDi",
+     "AxgvDs",
+     "lqE_sb",
+     "otVBSc"
+    ]
+   },
+   {
+    "n": "Axial spondyloarthritis mobility measurement",
+    "ids": [
+     "WSHLyL",
+     "Aa4TVa",
+     "7gb72X",
+     "991tzZ"
+    ]
+   },
+   {
+    "n": "IgA vasculitis",
+    "ids": [
+     "0VKWK8",
+     "WUZFS1",
+     "JIMKZ0"
+    ]
+   },
+   {
+    "n": "Bone, native-joint and implant infection",
+    "ids": [
+     "7fQq1G",
+     "d5zu76"
+    ]
+   },
+   {
+    "n": "Periarticular lower-limb pain",
+    "ids": [
+     "39Sr2d",
+     "qnTFS2"
+    ]
+   },
+   {
+    "n": "Sjögren disease",
+    "ids": [
+     "2i3iJm",
+     "TfnH9B"
+    ]
+   },
+   {
+    "n": "Chikungunya",
+    "ids": [
+     "rxXQsy",
+     "HR9AR4"
+    ]
+   },
+   {
+    "n": "Inclusion body myositis",
+    "ids": [
+     "vtmqut"
+    ]
+   },
+   {
+    "n": "Secondary rheumatic fever prevention",
+    "ids": [
+     "aRhh7x"
+    ]
+   },
+   {
+    "n": "SLE treatment safety: hydroxychloroquine retinopathy",
+    "ids": [
+     "6OSGIt"
+    ]
+   },
+   {
+    "n": "Hip osteoarthritis — groin pain with limited internal rotation",
+    "ids": [
+     "OxxnZ3"
+    ]
+   },
+   {
+    "n": "Exogenous Cushing features — avoid abrupt withdrawal of chronic glucocorticoids",
+    "ids": [
+     "RUHM6U"
+    ]
+   },
+   {
+    "n": "Osteoarthritis: genetic predisposition by joint",
+    "ids": [
+     "lAda5n"
+    ]
+   },
+   {
+    "n": "Adult rheumatic heart disease: oral secondary prophylaxis alternative",
+    "ids": [
+     "hclrZt"
+    ]
+   }
+  ],
+  "Infectious diseases": [
+   {
+    "n": "Cholera",
+    "ids": [
+     "pdMphy",
+     "F5pyg4",
+     "OvkhT5",
+     "Pbt8z3",
+     "-EHJgh",
+     "DOBH5L",
+     "t-VigI"
+    ]
+   },
+   {
+    "n": "Enteric fever",
+    "ids": [
+     "wKNoDT",
+     "okOAbn",
+     "_Nrglr",
+     "-qUgjx",
+     "RESMj0",
+     "SQaEFq",
+     "2w7Ky8"
+    ]
+   },
+   {
+    "n": "Severe dengue",
+    "ids": [
+     "UVtErn",
+     "ltRFB3",
+     "GUTzSe",
+     "VMS7k_",
+     "k1STjD",
+     "XrTUjN"
+    ]
+   },
+   {
+    "n": "Febrile illness",
+    "ids": [
+     "cOUn0g",
+     "vv3P30",
+     "2oLKSU",
+     "3Iuo2h",
+     "PAlwC6",
+     "XUWfdv"
+    ]
+   },
+   {
+    "n": "Suspected infective endocarditis",
+    "ids": [
+     "Gj5tlV",
+     "nNuiAt",
+     "jwOh3E",
+     "dnHwpR",
+     "NZjHj-",
+     "1MvRjW"
+    ]
+   },
+   {
+    "n": "Orthopedic infection",
+    "ids": [
+     "yAYz6P",
+     "QLd_ls",
+     "TinBHy",
+     "IevB0i",
+     "jZ3CRw"
+    ]
+   },
+   {
+    "n": "Resistant bacterial infections",
+    "ids": [
+     "kfmjlL",
+     "8JfSTP",
+     "am8ZTC",
+     "LgNnEt",
+     "XYE31g"
+    ]
+   },
+   {
+    "n": "Leptospirosis",
+    "ids": [
+     "l2gd0S",
+     "CV0r3T",
+     "MJqNiJ",
+     "xCzbSJ",
+     "LGa_TM"
+    ]
+   },
+   {
+    "n": "HIV-associated oral and intestinal opportunistic infections and ART regimen safety",
+    "ids": [
+     "FheMR6",
+     "FW2LzH",
+     "CHxOIT",
+     "vVwEIa",
+     "TG3xVt"
+    ]
+   },
+   {
+    "n": "Antibiotic selection",
+    "ids": [
+     "BMspGO",
+     "Fiqurv",
+     "ET6G5e",
+     "SD7VLM",
+     "9IzEUi"
+    ]
+   },
+   {
+    "n": "Secondary syphilis",
+    "ids": [
+     "v3SueF",
+     "ABVbIg",
+     "9UOIQS",
+     "YhQreJ"
+    ]
+   },
+   {
+    "n": "Infections masquerading as inflammatory rheumatic disease",
+    "ids": [
+     "ZdumlP",
+     "fR6PkZ",
+     "75-r7W",
+     "70GV07"
+    ]
+   },
+   {
+    "n": "Severe falciparum malaria",
+    "ids": [
+     "kr3BbD",
+     "Xvd1kx",
+     "hG-EtB",
+     "ZCNhSb"
+    ]
+   },
+   {
+    "n": "Sepsis and infection in the immunocompromised host",
+    "ids": [
+     "O_SRbz",
+     "asrHyj",
+     "WazlUc",
+     "I_WooQ"
+    ]
+   },
+   {
+    "n": "HIV presenting with fever and dyspnea",
+    "ids": [
+     "6KenLR",
+     "2NJ17C",
+     "Jsc9HX",
+     "DFefNw"
+    ]
+   },
+   {
+    "n": "MRSA",
+    "ids": [
+     "jUITS_",
+     "hANrIZ",
+     "N4ha-f",
+     "_Pzbzu"
+    ]
+   },
+   {
+    "n": "Foodborne syndromes",
+    "ids": [
+     "yVbOGM",
+     "1xwPlD",
+     "wcVHR6",
+     "wrPT5L"
+    ]
+   },
+   {
+    "n": "Disseminated gonococcal infection presenting as inflammatory arthritis",
+    "ids": [
+     "5S2OQG",
+     "L4dJJ4",
+     "BVay76",
+     "-APJJP"
+    ]
+   },
+   {
+    "n": "HIV therapeutic mechanisms and CMV retinitis",
+    "ids": [
+     "rh0W_i",
+     "xqNUBS",
+     "_EIwXY"
+    ]
+   },
+   {
+    "n": "Hepatosplenic and systemic schistosomiasis",
+    "ids": [
+     "i2QQO5",
+     "j8is-H",
+     "waci-3"
+    ]
+   },
+   {
+    "n": "Malaria therapy decisions",
+    "ids": [
+     "uQVmJZ",
+     "aQjaHO",
+     "7gbZGm"
+    ]
+   },
+   {
+    "n": "Invasive candidiasis and candidemia",
+    "ids": [
+     "baqlGZ",
+     "BjqrAf"
+    ]
+   },
+   {
+    "n": "Meningococcal bloodstream disease and complement vulnerability",
+    "ids": [
+     "JWT2P3",
+     "mG046T"
+    ]
+   },
+   {
+    "n": "Latent syphilis",
+    "ids": [
+     "LcEu6X",
+     "EbF60X"
+    ]
+   },
+   {
+    "n": "Early latent syphilis and guideline-dependent chronology",
+    "ids": [
+     "QrGDSE",
+     "Pid5TV"
+    ]
+   },
+   {
+    "n": "Fever of unknown origin",
+    "ids": [
+     "zwoZso",
+     "pMhC3K"
+    ]
+   },
+   {
+    "n": "HIV clinical staging",
+    "ids": [
+     "9JRgAY",
+     "DlKApi"
+    ]
+   },
+   {
+    "n": "HIV immune reconstitution inflammatory syndrome",
+    "ids": [
+     "ni3wGV",
+     "T5x3r3"
+    ]
+   },
+   {
+    "n": "Malaria therapy safety",
+    "ids": [
+     "Ys2Vrm",
+     "A2CPlL"
+    ]
+   },
+   {
+    "n": "Schistosomiasis",
+    "ids": [
+     "ZIlDFg",
+     "gKwbl3"
+    ]
+   },
+   {
+    "n": "Recognizing adult hyperinflammatory emergencies and the mechanics of sepsis hypotension",
+    "ids": [
+     "WReKK7",
+     "hYRuTU"
+    ]
+   },
+   {
+    "n": "Necrotizing soft tissue infection",
+    "ids": [
+     "B2DA_E",
+     "II8K0V"
+    ]
+   },
+   {
+    "n": "Dexamethasone mortality benefit in oxygen-requiring COVID-19",
+    "ids": [
+     "bxaste"
+    ]
+   },
+   {
+    "n": "Ureterolithiasis — acute colicky flank pain radiating to groin",
+    "ids": [
+     "d3uD3g"
+    ]
+   },
+   {
+    "n": "Biliary ascariasis — association with duct stones",
+    "ids": [
+     "e93VT3"
+    ]
+   },
+   {
+    "n": "Prosthetic joint infection — perioperative introduction",
+    "ids": [
+     "IrfidO"
+    ]
+   },
+   {
+    "n": "Adult tetanus — clinical diagnosis",
+    "ids": [
+     "aUm-Wo"
+    ]
+   }
+  ],
+  "Other topics": [
+   {
+    "n": "Male gonococcal and nongonococcal urethritis",
+    "ids": [
+     "uhOEnL",
+     "6C7yYz",
+     "KiLg0a",
+     "hs6CJh",
+     "gcrd4C"
+    ]
+   },
+   {
+    "n": "Symptomatic genital herpes",
+    "ids": [
+     "oRp-3W",
+     "XLXXIe",
+     "qF3Bng"
+    ]
+   },
+   {
+    "n": "Rotator cuff tendinopathy",
+    "ids": [
+     "qDpyim",
+     "Wm8qZt",
+     "s3Zq1l"
+    ]
+   },
+   {
+    "n": "Functional decline, comprehensive assessment and current sarcopenia definition",
+    "ids": [
+     "RkdKe1",
+     "fm5bMG",
+     "Mkv7ni"
+    ]
+   },
+   {
+    "n": "Male urethritis",
+    "ids": [
+     "1KxveJ",
+     "dGmX0f"
+    ]
+   },
+   {
+    "n": "Takayasu arteritis",
+    "ids": [
+     "AQkpuk"
+    ]
+   },
+   {
+    "n": "Milwaukee shoulder",
+    "ids": [
+     "Sosx0z"
+    ]
+   },
+   {
+    "n": "Peripheral arterial disease — segmental pressure gradients",
+    "ids": [
+     "i14uNV"
+    ]
+   },
+   {
+    "n": "Nitrates — venodilation and preload",
+    "ids": [
+     "u1uKEi"
+    ]
+   },
+   {
+    "n": "Peripheral artery disease — asymmetric pedal pulse deficits",
+    "ids": [
+     "AkzxWQ"
+    ]
+   },
+   {
+    "n": "Low-flow nasal cannula — approximate FiO₂",
+    "ids": [
+     "8YWcdG"
+    ]
+   },
+   {
+    "n": "Inflammatory myopathy — steroid-sparing immunosuppression",
+    "ids": [
+     "dFlTj9"
+    ]
+   }
+  ]
+ },
+ "short": {}
+}

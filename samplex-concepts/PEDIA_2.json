@@ -1,0 +1,261 @@
+{
+ "v": 1,
+ "subject": "PEDIA_2",
+ "hashed": true,
+ "note": "Year 3 lessons and concepts. Question ids are hashed with the hub id hash so no source ids are published.",
+ "lessons": {
+  "Pediatrics 2": [
+   {
+    "n": "Pediatric liver examination",
+    "ids": [
+     "1UPAa4",
+     "TNv7yh"
+    ]
+   },
+   {
+    "n": "Guillain–Barré syndrome",
+    "ids": [
+     "ULUMzh",
+     "t7TOI5"
+    ]
+   },
+   {
+    "n": "Pleural effusion on imaging",
+    "ids": [
+     "mQf9vC",
+     "ls1KWE"
+    ]
+   },
+   {
+    "n": "G6PD deficiency",
+    "ids": [
+     "9Z0Hv3",
+     "oiCNU7"
+    ]
+   },
+   {
+    "n": "Adolescent history",
+    "ids": [
+     "TdpL6l"
+    ]
+   },
+   {
+    "n": "Informant reliability",
+    "ids": [
+     "cIk_7I"
+    ]
+   },
+   {
+    "n": "HEADSS substance-use screen",
+    "ids": [
+     "Fvfq68"
+    ]
+   },
+   {
+    "n": "Otoscopy",
+    "ids": [
+     "WH0BbC"
+    ]
+   },
+   {
+    "n": "Abdominal examination",
+    "ids": [
+     "yyLCe6"
+    ]
+   },
+   {
+    "n": "Choledochal cyst",
+    "ids": [
+     "qN2eW4"
+    ]
+   },
+   {
+    "n": "Newborn metabolic disorders",
+    "ids": [
+     "JYpqrA"
+    ]
+   },
+   {
+    "n": "Hemophilia",
+    "ids": [
+     "eDbKqw"
+    ]
+   },
+   {
+    "n": "Systemic sclerosis",
+    "ids": [
+     "0qFyqr"
+    ]
+   },
+   {
+    "n": "Neonatal cholestasis",
+    "ids": [
+     "KBKrq9"
+    ]
+   },
+   {
+    "n": "Chiari malformation",
+    "ids": [
+     "4_8b1P"
+    ]
+   },
+   {
+    "n": "Rubella",
+    "ids": [
+     "XhOK2x"
+    ]
+   },
+   {
+    "n": "Bacillary dysentery",
+    "ids": [
+     "98DtVU"
+    ]
+   },
+   {
+    "n": "Influenza complications",
+    "ids": [
+     "X-AtVs"
+    ]
+   },
+   {
+    "n": "Kawasaki disease",
+    "ids": [
+     "_jYIqA"
+    ]
+   },
+   {
+    "n": "Anterior horn cell localization",
+    "ids": [
+     "xJEXXQ"
+    ]
+   },
+   {
+    "n": "Dyskinetic cerebral palsy",
+    "ids": [
+     "eJblXH"
+    ]
+   },
+   {
+    "n": "Aspiration-related lung disease",
+    "ids": [
+     "4G_9XG"
+    ]
+   },
+   {
+    "n": "Diabetes insipidus",
+    "ids": [
+     "mBPSzB"
+    ]
+   },
+   {
+    "n": "Congenital rubella",
+    "ids": [
+     "Rz4TyE"
+    ]
+   },
+   {
+    "n": "X-linked agammaglobulinemia",
+    "ids": [
+     "gDeoxm"
+    ]
+   },
+   {
+    "n": "Croup",
+    "ids": [
+     "J-tlux"
+    ]
+   },
+   {
+    "n": "Hereditary angioedema",
+    "ids": [
+     "qdWXv0"
+    ]
+   },
+   {
+    "n": "Endobronchial tuberculosis",
+    "ids": [
+     "3f8my0"
+    ]
+   },
+   {
+    "n": "Acute rheumatic fever",
+    "ids": [
+     "POQIWi"
+    ]
+   },
+   {
+    "n": "Pediatric gastroenteritis",
+    "ids": [
+     "8uS1W7"
+    ]
+   },
+   {
+    "n": "Postrenal acute kidney injury",
+    "ids": [
+     "al2fWG"
+    ]
+   },
+   {
+    "n": "Hypoxic-ischemic encephalopathy",
+    "ids": [
+     "_9X93N"
+    ]
+   },
+   {
+    "n": "Obstructive hydrocephalus",
+    "ids": [
+     "znehpN"
+    ]
+   },
+   {
+    "n": "Constitutional growth and puberty delay",
+    "ids": [
+     "4nqKaw"
+    ]
+   },
+   {
+    "n": "Postinfectious lactase deficiency",
+    "ids": [
+     "XCsNXG"
+    ]
+   },
+   {
+    "n": "Chronic hemolysis and gallstones",
+    "ids": [
+     "tMI3bR"
+    ]
+   },
+   {
+    "n": "Parvovirus B19 and erythroid precursors",
+    "ids": [
+     "CpFQUp"
+    ]
+   },
+   {
+    "n": "Emicizumab",
+    "ids": [
+     "oHEMMD"
+    ]
+   },
+   {
+    "n": "Immune thrombocytopenia",
+    "ids": [
+     "R5KoMk"
+    ]
+   },
+   {
+    "n": "Atrial septal defect",
+    "ids": [
+     "k54nFb"
+    ]
+   },
+   {
+    "n": "Patent ductus arteriosus",
+    "ids": [
+     "wGxmEk"
+    ]
+   }
+  ]
+ },
+ "short": {}
+}

@@ -1,0 +1,397 @@
+{
+ "v": 1,
+ "subject": "ENT",
+ "hashed": true,
+ "note": "Year 3 lessons and concepts. Question ids are hashed with the hub id hash so no source ids are published.",
+ "lessons": {
+  "Ear and hearing": [
+   {
+    "n": "Hearing loss",
+    "ids": [
+     "oqzRLT",
+     "hbUjIP",
+     "ODflIj",
+     "AUiX_w",
+     "BsOyqf",
+     "Pc0jYy",
+     "foVTWc",
+     "f5CYIg",
+     "iVezN1",
+     "pRkeDU"
+    ]
+   },
+   {
+    "n": "Otology and vestibular disorders",
+    "ids": [
+     "AEMUIj",
+     "48byiu",
+     "hYOBiN",
+     "bqDDik",
+     "DOqPWT",
+     "r5yJpt",
+     "2SwJpm",
+     "ItmVWK",
+     "lCXsZw"
+    ]
+   },
+   {
+    "n": "Otalgia and otorrhea",
+    "ids": [
+     "2Uqcd8",
+     "jVYKak",
+     "K5gpZ7",
+     "jUUDzw",
+     "S_6BCc",
+     "SHc_9w",
+     "Qz4bWS"
+    ]
+   },
+   {
+    "n": "Mixed ENT topics",
+    "ids": [
+     "if6pl5",
+     "WIVnzm",
+     "0CeUBM",
+     "pSNqAh",
+     "psiX_J"
+    ]
+   },
+   {
+    "n": "Chronic discharging ear",
+    "ids": [
+     "eNoj-u",
+     "Qzu3aq"
+    ]
+   },
+   {
+    "n": "Adult otitis media with effusion: obstructing mass",
+    "ids": [
+     "rd03qv"
+    ]
+   },
+   {
+    "n": "Chronic noise-induced hearing loss: permanence",
+    "ids": [
+     "buMj53"
+    ]
+   }
+  ],
+  "Nose and sinuses": [
+   {
+    "n": "Rhinology and sinonasal disorders",
+    "ids": [
+     "6uSc_G",
+     "jT5t_4",
+     "vMw7-w",
+     "uZkxbD",
+     "Mf-bHj",
+     "_Zv2Hr",
+     "q1d-HD",
+     "zT26Gr",
+     "-A-_5X",
+     "alyMjk",
+     "fSObtc",
+     "5hNBtM",
+     "mJ7QiX",
+     "7H6GiR",
+     "JFZHad",
+     "_Ru8CB"
+    ]
+   },
+   {
+    "n": "Rhinology",
+    "ids": [
+     "6QiUDb",
+     "cUnvDk",
+     "lvtsCX",
+     "2LbtCT",
+     "Ip8qCT",
+     "iuQRCb",
+     "ZtFMbz",
+     "PZP6bm",
+     "06Vody",
+     "bYWNd3",
+     "5cutZ6"
+    ]
+   },
+   {
+    "n": "Structural and mass-related nasal obstruction, chronic rhinosinusitis with polyps and definitive management",
+    "ids": [
+     "WSYfut",
+     "1IXt9o",
+     "yQak5-",
+     "VKM-by",
+     "ZP9RtI",
+     "1zPiN2",
+     "DvpIDb",
+     "NRF4OB",
+     "D276_X",
+     "TgJvjb"
+    ]
+   },
+   {
+    "n": "Rhinitis",
+    "ids": [
+     "zvT9WE",
+     "zGBKb_",
+     "QPbRLS",
+     "JMP1Bb",
+     "xYmLbM",
+     "uHSNwP",
+     "_GRme0",
+     "hcomHr",
+     "P1AZAe"
+    ]
+   },
+   {
+    "n": "Mixed ENT topics",
+    "ids": [
+     "bpQpmq",
+     "JU3jz8",
+     "o8HHDX",
+     "7oUu82",
+     "hPOB9w"
+    ]
+   },
+   {
+    "n": "Sinonasal disorders",
+    "ids": [
+     "uBFrim",
+     "B6Gfum",
+     "Ba6KNk",
+     "7zeSKl"
+    ]
+   },
+   {
+    "n": "Upper airway and rhinology",
+    "ids": [
+     "Y2HTs1",
+     "spA_sJ",
+     "QcOpAf"
+    ]
+   },
+   {
+    "n": "Throat, neck masses, and ENT emergencies",
+    "ids": [
+     "uaTk5w"
+    ]
+   },
+   {
+    "n": "Nasal septum: vomer",
+    "ids": [
+     "BHfQuU"
+    ]
+   },
+   {
+    "n": "Nasal valve anatomy: limen nasi",
+    "ids": [
+     "KwLEb9"
+    ]
+   },
+   {
+    "n": "Nasal obstruction: decongestant-assisted turbinate versus polyp examination",
+    "ids": [
+     "roMOnA"
+    ]
+   },
+   {
+    "n": "Acute rhinosinusitis — eustachian tube dysfunction and tympanic retraction",
+    "ids": [
+     "dpthLc"
+    ]
+   }
+  ],
+  "Throat, oral cavity and sleep": [
+   {
+    "n": "Throat, neck masses, and ENT emergencies",
+    "ids": [
+     "Wpjzxk",
+     "k3Omhh",
+     "SW_mug",
+     "UwRQue",
+     "rywxuW",
+     "INoSva"
+    ]
+   },
+   {
+    "n": "Oral mucosal lesions",
+    "ids": [
+     "VL0zWQ",
+     "YoJPQ6",
+     "7bBTWU",
+     "yTErKT",
+     "hZCKKl",
+     "LpfHKY"
+    ]
+   },
+   {
+    "n": "Dysphonia and stridor",
+    "ids": [
+     "PWNbvL",
+     "2EvBXM",
+     "lVc3AH",
+     "fs6nvV",
+     "tfYaQ7"
+    ]
+   },
+   {
+    "n": "Mixed ENT topics",
+    "ids": [
+     "Ayqfs6",
+     "nHITBd",
+     "bHb-A_",
+     "Ng5V8J"
+    ]
+   },
+   {
+    "n": "Head and neck",
+    "ids": [
+     "rtFvaW",
+     "5b1cJf",
+     "kiDrQF"
+    ]
+   },
+   {
+    "n": "Upper airway and rhinology",
+    "ids": [
+     "yfaZsB",
+     "NaJTsI",
+     "pKDgAf"
+    ]
+   },
+   {
+    "n": "SARS-CoV-2 diagnostic testing",
+    "ids": [
+     "IqRJKq"
+    ]
+   },
+   {
+    "n": "Pharyngeal boundaries and clinically useful subsite localization",
+    "ids": [
+     "LAirJz"
+    ]
+   },
+   {
+    "n": "Whispered voice test: passing threshold",
+    "ids": [
+     "8VxBzm"
+    ]
+   },
+   {
+    "n": "Whispered voice test: non-test ear masking",
+    "ids": [
+     "lhpMWD"
+    ]
+   }
+  ],
+  "Neck masses and salivary glands": [
+   {
+    "n": "Throat, neck masses, and ENT emergencies",
+    "ids": [
+     "lTgf2U",
+     "3WqRyM",
+     "gT8SyE",
+     "aYYwyb",
+     "7MTfyj",
+     "UOyVzc",
+     "9zxR52",
+     "nAM35w",
+     "BVIc5P",
+     "wT3lha",
+     "vf1RhJ",
+     "8Fbfvt",
+     "-Jyxuf",
+     "j28Z-_"
+    ]
+   },
+   {
+    "n": "Neck masses and salivary gland disease",
+    "ids": [
+     "WpbchJ",
+     "le_R34",
+     "WYui3w",
+     "8aqIRj",
+     "C-vKRT",
+     "oZT0Rb",
+     "bQyVWZ",
+     "Iu_s5B",
+     "ceGg58"
+    ]
+   },
+   {
+    "n": "Head and neck",
+    "ids": [
+     "Ajy6We",
+     "YRtXKY",
+     "X2yaAf",
+     "hgfKQy"
+    ]
+   },
+   {
+    "n": "Thyroid nodules and thyroid malignancy",
+    "ids": [
+     "1jRVRV",
+     "rvH079",
+     "nQvnHP"
+    ]
+   },
+   {
+    "n": "Acute bacterial sialadenitis — clinical presentation and antibiotics",
+    "ids": [
+     "FApkhJ"
+    ]
+   }
+  ],
+  "ENT emergencies and trauma": [
+   {
+    "n": "Maxillofacial trauma",
+    "ids": [
+     "B-qlHZ",
+     "zO0iGV",
+     "gSjOGa",
+     "phpwxq",
+     "Sb8kHT",
+     "-2GOQ4"
+    ]
+   },
+   {
+    "n": "Upper airway and rhinology",
+    "ids": [
+     "nqMes1",
+     "sn3aHW",
+     "bq5FHX"
+    ]
+   }
+  ],
+  "Other topics": [
+   {
+    "n": "Mixed ENT topics",
+    "ids": [
+     "aTjQIa",
+     "kh55nW",
+     "6zDCAn",
+     "4BQqAL"
+    ]
+   },
+   {
+    "n": "Angular cheilitis: Candida association",
+    "ids": [
+     "kRShLY"
+    ]
+   },
+   {
+    "n": "Ototoxic medication: streptomycin",
+    "ids": [
+     "_GgW_4"
+    ]
+   },
+   {
+    "n": "Atrophic glossitis: hematinic deficiency",
+    "ids": [
+     "FhA8lM"
+    ]
+   }
+  ]
+ },
+ "short": {}
+}

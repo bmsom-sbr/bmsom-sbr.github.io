@@ -1,0 +1,492 @@
+{
+ "v": 1,
+ "subject": "RADIO",
+ "hashed": true,
+ "note": "Year 3 lessons and concepts. Question ids are hashed with the hub id hash so no source ids are published.",
+ "lessons": {
+  "Chest and cardiac imaging": [
+   {
+    "n": "Chest and cardiac radiology",
+    "ids": [
+     "TymlVc",
+     "NIQAdM",
+     "RXP4fk",
+     "M071UC",
+     "WhmpU0",
+     "J8f4UO",
+     "Ui1EU3",
+     "wqexwL",
+     "bv6lHs"
+    ]
+   },
+   {
+    "n": "Cardiac imaging",
+    "ids": [
+     "5YrmxZ",
+     "ym3l8M",
+     "huXDHQ",
+     "VMfCfn",
+     "-s8I4g",
+     "XN_LDx",
+     "Z036y8"
+    ]
+   },
+   {
+    "n": "Chest infection imaging",
+    "ids": [
+     "bYQy5Y",
+     "FALpN6",
+     "OQ1ntx",
+     "RvyNXl",
+     "o_sy4i",
+     "-XtQX1",
+     "SFqOca"
+    ]
+   },
+   {
+    "n": "Chest appearances",
+    "ids": [
+     "021SHj",
+     "iXz0MG",
+     "nkrK5k",
+     "-rbDyN",
+     "3pEkyB",
+     "mJ5WPb",
+     "aS64dL"
+    ]
+   },
+   {
+    "n": "FAST/eFAST",
+    "ids": [
+     "zOnm-H",
+     "IdvuPw",
+     "OKbB_8",
+     "lIRYmP",
+     "hOZNFv",
+     "WfHzF7"
+    ]
+   },
+   {
+    "n": "Chest image positioning, unilateral opacity and pleural ultrasound decisions",
+    "ids": [
+     "b4R-Py",
+     "vbIgN6",
+     "x914M-",
+     "bmei5h",
+     "IWlucI"
+    ]
+   },
+   {
+    "n": "Pneumoperitoneum",
+    "ids": [
+     "d64NJe",
+     "So3aUT",
+     "-tKptA"
+    ]
+   },
+   {
+    "n": "Lung tumors and incidental pulmonary nodule imaging",
+    "ids": [
+     "W7AjwS",
+     "Cjzh4f"
+    ]
+   },
+   {
+    "n": "Cardiac radiography: left ventricular enlargement",
+    "ids": [
+     "qQWNlV"
+    ]
+   },
+   {
+    "n": "COPD chest imaging: diaphragmatic flattening",
+    "ids": [
+     "Xjbx7Z"
+    ]
+   },
+   {
+    "n": "Post-tuberculosis lung damage: cicatricial volume loss",
+    "ids": [
+     "52vaPv"
+    ]
+   },
+   {
+    "n": "Chest radiograph: interstitial opacities",
+    "ids": [
+     "Nn7hPl"
+    ]
+   }
+  ],
+  "Neuroradiology": [
+   {
+    "n": "Osseous vertebral imaging",
+    "ids": [
+     "6KH7A9",
+     "g0ETA_",
+     "71O7jy"
+    ]
+   },
+   {
+    "n": "Ischemic penumbra",
+    "ids": [
+     "nWOK6_"
+    ]
+   },
+   {
+    "n": "Extra-axial masses",
+    "ids": [
+     "SR8M7J"
+    ]
+   },
+   {
+    "n": "CT and ionizing radiation",
+    "ids": [
+     "boHJ68"
+    ]
+   },
+   {
+    "n": "Intra-axial masses",
+    "ids": [
+     "MjtE5p"
+    ]
+   },
+   {
+    "n": "Axial spondyloarthritis mobility measurement",
+    "ids": [
+     "_mG_95"
+    ]
+   }
+  ],
+  "Abdominal and gastrointestinal imaging": [
+   {
+    "n": "Abdominal radiology",
+    "ids": [
+     "f79mWk",
+     "I5reWQ",
+     "IpEMfD",
+     "71lyUC",
+     "Bj5i8E",
+     "50dFUA",
+     "J3Aea4",
+     "Y0O6Ev"
+    ]
+   },
+   {
+    "n": "Abnormal genitourinary imaging",
+    "ids": [
+     "s10CcX",
+     "pzDdSl",
+     "YQDY4W",
+     "T0R7Xg",
+     "2GQ2rm",
+     "QgUGT7",
+     "S-Tz6c"
+    ]
+   },
+   {
+    "n": "Normal adult GU imaging",
+    "ids": [
+     "GdTNcX",
+     "PHsSdd",
+     "9J8SXQ",
+     "KsWxrZ",
+     "e9cYX7",
+     "tHTlL0"
+    ]
+   },
+   {
+    "n": "Abdominal and renal anatomy on imaging",
+    "ids": [
+     "5q25cR",
+     "PrzhEL",
+     "dEXt4p",
+     "DtyFT1",
+     "od9g-3"
+    ]
+   },
+   {
+    "n": "Abdominal imaging anatomy",
+    "ids": [
+     "Nw8U7F",
+     "mPgXRL",
+     "ukaRKa",
+     "hpnOdW"
+    ]
+   },
+   {
+    "n": "Contrast gastrointestinal imaging",
+    "ids": [
+     "lzik9w"
+    ]
+   },
+   {
+    "n": "Plain abdominal radiograph — renal margins",
+    "ids": [
+     "2I_Z6h"
+    ]
+   },
+   {
+    "n": "Renal angiomyolipoma — common benign solid renal neoplasm",
+    "ids": [
+     "tem01x"
+    ]
+   }
+  ],
+  "Musculoskeletal imaging": [
+   {
+    "n": "Fracture morphology and pathologic fracture through diseased bone",
+    "ids": [
+     "Y2u8Mk",
+     "pMBMA1",
+     "9OcY1n",
+     "vMifqD",
+     "cFx7_1",
+     "vORboM",
+     "CrPcq_",
+     "Wd0ff5"
+    ]
+   },
+   {
+    "n": "Suspected acute meniscal tear",
+    "ids": [
+     "uI-Q_y",
+     "gKjkTI",
+     "LS4Vs6"
+    ]
+   },
+   {
+    "n": "Musculoskeletal imaging",
+    "ids": [
+     "COlfqP",
+     "W_AEaZ",
+     "BB4KCA"
+    ]
+   },
+   {
+    "n": "Classical Colles fracture — extra-articular dorsally angulated distal radius",
+    "ids": [
+     "WCjI9r"
+    ]
+   },
+   {
+    "n": "Gout: relative preservation of joint space",
+    "ids": [
+     "35myeM"
+    ]
+   }
+  ],
+  "Women's imaging": [
+   {
+    "n": "Breast imaging",
+    "ids": [
+     "PPfb65"
+    ]
+   }
+  ],
+  "Nuclear medicine and interventional radiology": [
+   {
+    "n": "Nuclear medicine and projection imaging",
+    "ids": [
+     "ReRjmK",
+     "IZWim-",
+     "voXbj1",
+     "YfdVGP",
+     "AVasOn"
+    ]
+   },
+   {
+    "n": "Radionuclide clinical decisions",
+    "ids": [
+     "_3iPFU",
+     "Z1HJz9",
+     "D8kY6i",
+     "DYOI6X"
+    ]
+   },
+   {
+    "n": "Nonvascular interventional radiology",
+    "ids": [
+     "pBhwYX"
+    ]
+   },
+   {
+    "n": "Interventional biliary imaging: diagnostic cholangiography before drainage",
+    "ids": [
+     "PG-ueK"
+    ]
+   },
+   {
+    "n": "Interventional oncology: radiofrequency ablation tissue preservation",
+    "ids": [
+     "T1ojd3"
+    ]
+   }
+  ],
+  "Imaging physics and modalities": [
+   {
+    "n": "Accessory-organ imaging",
+    "ids": [
+     "9IDQ6w",
+     "x0Eg6u",
+     "ZCzH4F",
+     "A3PQHK",
+     "bLAJR_",
+     "SgH8R-"
+    ]
+   },
+   {
+    "n": "Abdominal radiology",
+    "ids": [
+     "8Ik1VQ",
+     "0nhtbk",
+     "A32dwO",
+     "sK1_4s",
+     "RWxbnJ"
+    ]
+   },
+   {
+    "n": "Radiation oncology",
+    "ids": [
+     "s01yfp",
+     "9WosZX",
+     "FN1q0A",
+     "aFJEaS"
+    ]
+   },
+   {
+    "n": "Arachnoid cyst",
+    "ids": [
+     "orBU6p"
+    ]
+   },
+   {
+    "n": "Vasogenic edema on MRI",
+    "ids": [
+     "GhFa6m"
+    ]
+   },
+   {
+    "n": "Meningioma",
+    "ids": [
+     "_58P5n"
+    ]
+   },
+   {
+    "n": "Early cerebral infarct signs",
+    "ids": [
+     "TiyIBy"
+    ]
+   },
+   {
+    "n": "Extremity imaging decisions",
+    "ids": [
+     "z65ucJ"
+    ]
+   },
+   {
+    "n": "Radiography: relative radiolucency of normal lungs",
+    "ids": [
+     "A0f6Q9"
+    ]
+   },
+   {
+    "n": "Chest radiography: pulmonary venous cephalization",
+    "ids": [
+     "P7Fxwe"
+    ]
+   },
+   {
+    "n": "Cardiac radiography: right ventricular enlargement",
+    "ids": [
+     "rr-2xQ"
+    ]
+   },
+   {
+    "n": "Imaging modality: projection versus cross-sectional imaging",
+    "ids": [
+     "erYOnV"
+    ]
+   },
+   {
+    "n": "Nuclear cardiology: fixed perfusion defect",
+    "ids": [
+     "4hL5XS"
+    ]
+   },
+   {
+    "n": "CT urography: noncontrast baseline",
+    "ids": [
+     "odcknR"
+    ]
+   },
+   {
+    "n": "Lung ultrasound: intact sliding",
+    "ids": [
+     "FLp17m"
+    ]
+   },
+   {
+    "n": "Chest radiograph: left atrial enlargement",
+    "ids": [
+     "xWH2fa"
+    ]
+   },
+   {
+    "n": "Cardiac MRI: coronary artery anatomy",
+    "ids": [
+     "McEkcu"
+    ]
+   },
+   {
+    "n": "Normal chest radiograph: clavicular companion shadow",
+    "ids": [
+     "0Svyfi"
+    ]
+   },
+   {
+    "n": "Normal abdominal/chest radiograph: gastric bubble",
+    "ids": [
+     "CtDlv6"
+    ]
+   },
+   {
+    "n": "Thoracic MRI: suspected chest wall invasion",
+    "ids": [
+     "tm0rwW"
+    ]
+   },
+   {
+    "n": "Upper GI contrast study — prone air distribution",
+    "ids": [
+     "ofu9Ux"
+    ]
+   }
+  ],
+  "Other topics": [
+   {
+    "n": "Hydronephrosis — early calyceal changes on urography",
+    "ids": [
+     "zAAn95"
+    ]
+   },
+   {
+    "n": "Golden S sign: displaced fissure in obstructive lobar collapse",
+    "ids": [
+     "_4QUlf"
+    ]
+   },
+   {
+    "n": "Staghorn calculus — classic struvite composition",
+    "ids": [
+     "_TwE0N"
+    ]
+   },
+   {
+    "n": "Radiation oncology — palliative radiotherapy intent",
+    "ids": [
+     "TlhFMk"
+    ]
+   }
+  ]
+ },
+ "short": {}
+}

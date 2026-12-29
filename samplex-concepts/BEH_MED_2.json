@@ -1,0 +1,159 @@
+{
+ "v": 1,
+ "subject": "BEH_MED_2",
+ "hashed": true,
+ "note": "Year 3 lessons and concepts. Question ids are hashed with the hub id hash so no source ids are published.",
+ "lessons": {
+  "Behavioral Medicine 2": [
+   {
+    "n": "Personality disorder features",
+    "ids": [
+     "dOe4lD",
+     "U8wDZs",
+     "-yt_Zj"
+    ]
+   },
+   {
+    "n": "Stimulant-related psychosis",
+    "ids": [
+     "Pl6aiy",
+     "E0uA6y"
+    ]
+   },
+   {
+    "n": "Antipsychotic extrapyramidal effects",
+    "ids": [
+     "6z23G7",
+     "Q7F7TV"
+    ]
+   },
+   {
+    "n": "GABAergic substances",
+    "ids": [
+     "m7Fqll"
+    ]
+   },
+   {
+    "n": "Schizophrenia onset",
+    "ids": [
+     "8OGxla"
+    ]
+   },
+   {
+    "n": "Negative symptoms",
+    "ids": [
+     "OI7BrI"
+    ]
+   },
+   {
+    "n": "Nicotine pharmacology",
+    "ids": [
+     "6mQLe3"
+    ]
+   },
+   {
+    "n": "Substance tolerance",
+    "ids": [
+     "FXege0"
+    ]
+   },
+   {
+    "n": "Thiamine deficiency",
+    "ids": [
+     "cpIoi-"
+    ]
+   },
+   {
+    "n": "Psychological dependence",
+    "ids": [
+     "eArS7O"
+    ]
+   },
+   {
+    "n": "Korsakoff syndrome",
+    "ids": [
+     "RRgd6y"
+    ]
+   },
+   {
+    "n": "Nicotinic receptors",
+    "ids": [
+     "_skH6y"
+    ]
+   },
+   {
+    "n": "Cocaine mechanism",
+    "ids": [
+     "Ialy98"
+    ]
+   },
+   {
+    "n": "Duration of psychotic disorders",
+    "ids": [
+     "twbSZM"
+    ]
+   },
+   {
+    "n": "Psychoanalytic time boundaries",
+    "ids": [
+     "gxRtBM"
+    ]
+   },
+   {
+    "n": "Antipsychotics and QTc",
+    "ids": [
+     "0e4Ddj"
+    ]
+   },
+   {
+    "n": "Psychiatric emergency evaluation",
+    "ids": [
+     "7ovZcF"
+    ]
+   },
+   {
+    "n": "Universalization in groups",
+    "ids": [
+     "hxqQdE"
+    ]
+   },
+   {
+    "n": "Psychological mindedness",
+    "ids": [
+     "v0UpcM"
+    ]
+   },
+   {
+    "n": "Emotional contagion",
+    "ids": [
+     "qu0YAn"
+    ]
+   },
+   {
+    "n": "Psychoanalysis stages",
+    "ids": [
+     "jubdAv"
+    ]
+   },
+   {
+    "n": "Couples therapy goals",
+    "ids": [
+     "QXIBAm"
+    ]
+   },
+   {
+    "n": "Free association",
+    "ids": [
+     "fAVhAR"
+    ]
+   },
+   {
+    "n": "Transference neurosis",
+    "ids": [
+     "CACjAZ"
+    ]
+   }
+  ]
+ },
+ "short": {}
+}

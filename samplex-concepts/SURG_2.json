@@ -1,0 +1,991 @@
+{
+ "v": 1,
+ "subject": "SURG_2",
+ "hashed": true,
+ "note": "Year 3 lessons and concepts. Question ids are hashed with the hub id hash so no source ids are published.",
+ "lessons": {
+  "Trauma and surgical nutrition": [
+   {
+    "n": "Trauma assessment",
+    "ids": [
+     "In-pJh",
+     "ZL3Fyq",
+     "jbYZPo",
+     "NFucaO",
+     "MiSlHW",
+     "9_lrb3",
+     "nDaaa2",
+     "nHzeau",
+     "0dVVag",
+     "Sswya3",
+     "rUqXZ8",
+     "cKee9K",
+     "rvcvtM"
+    ]
+   },
+   {
+    "n": "Trauma and surgical nutrition",
+    "ids": [
+     "u22ebw",
+     "4ucQaE",
+     "2ME7a4",
+     "4eWi9x",
+     "O9o27u",
+     "S-r3b-",
+     "cVgvOO",
+     "QqvsPn",
+     "GIiBa5",
+     "m0kEOo",
+     "eNspa9"
+    ]
+   },
+   {
+    "n": "ICU nutrition measurement and formula choices",
+    "ids": [
+     "ZKyd6Q",
+     "4m0FzQ",
+     "ntDuyW",
+     "zY2XVg",
+     "6kjJPS",
+     "uaQJyh",
+     "4vm52e",
+     "3ktIE8",
+     "P2qdUS"
+    ]
+   },
+   {
+    "n": "FAST/eFAST",
+    "ids": [
+     "cenqKe",
+     "_Buk3L",
+     "kjtX88",
+     "qq8d3v",
+     "z5nF2t"
+    ]
+   },
+   {
+    "n": "Surgical nutrition",
+    "ids": [
+     "gpKtWu"
+    ]
+   },
+   {
+    "n": "Trauma: abbreviated initial damage-control surgery",
+    "ids": [
+     "0Lova9"
+    ]
+   },
+   {
+    "n": "Traditional catheter angiography bleeding detection threshold",
+    "ids": [
+     "IcG9yf"
+    ]
+   },
+   {
+    "n": "Enteral nutrition — aspiration and refeeding risk",
+    "ids": [
+     "qK8-8K"
+    ]
+   },
+   {
+    "n": "Open abdomen — additional protein loss",
+    "ids": [
+     "oQnvb8"
+    ]
+   },
+   {
+    "n": "Enteral feeding intolerance — gastric residual volume",
+    "ids": [
+     "BuesyG"
+    ]
+   }
+  ],
+  "Head and neck": [
+   {
+    "n": "Oral and lip squamous carcinoma",
+    "ids": [
+     "8uatPh",
+     "qoXQ9Q",
+     "O10_mR",
+     "6R-Bli",
+     "snoFiC",
+     "_B4Rkd",
+     "syeAbQ",
+     "G674bX",
+     "6eXG8q",
+     "TcPRbp"
+    ]
+   },
+   {
+    "n": "Salivary gland malignancy",
+    "ids": [
+     "zQST9a",
+     "T4eeBw",
+     "WU_blD",
+     "YDfHJ-",
+     "jdSQ80",
+     "w2seq3",
+     "-6Dupw"
+    ]
+   },
+   {
+    "n": "Parotid surgery eye safety, mucous pseudocyst anatomy and lip carcinoma risk",
+    "ids": [
+     "_BVq9T",
+     "R33x51",
+     "XrrVlH",
+     "lubqjd",
+     "G9ZsC1"
+    ]
+   },
+   {
+    "n": "Mucosal and salivary carcinoma",
+    "ids": [
+     "diT8mv",
+     "27up-T",
+     "E0opBp",
+     "Bxj2vs"
+    ]
+   },
+   {
+    "n": "Neck masses and salivary gland disease",
+    "ids": [
+     "lI-g-K",
+     "HoJ0yR",
+     "m3u3fH",
+     "dd7ElI"
+    ]
+   },
+   {
+    "n": "Radioiodine-related salivary gland toxicity",
+    "ids": [
+     "S-I8yQ",
+     "XeYU6s"
+    ]
+   },
+   {
+    "n": "Deep-lobe parotid pleomorphic adenoma surgery",
+    "ids": [
+     "ysroml"
+    ]
+   }
+  ],
+  "Thyroid and endocrine glands": [
+   {
+    "n": "Thyroid nodules and thyroid malignancy",
+    "ids": [
+     "tdV5yk",
+     "30Avme",
+     "nDt461",
+     "778Enj",
+     "vElVmL",
+     "l1NciL",
+     "fmlzaW",
+     "to2kFF",
+     "Uiucnj",
+     "BQYcmv",
+     "ecve68",
+     "sH3LJi",
+     "ZwzW5T"
+    ]
+   },
+   {
+    "n": "Primary hyperparathyroidism and hypercalcemia",
+    "ids": [
+     "Ubjy6v",
+     "LpfW_k",
+     "yenRDN",
+     "crLvtT",
+     "pkS3jZ",
+     "sQOKlU",
+     "g3W0nr",
+     "o-yitX",
+     "1tMpbf",
+     "Z5xI9b"
+    ]
+   },
+   {
+    "n": "Thyroglossal tract disease and post-thyroidectomy voice/airway complications",
+    "ids": [
+     "y18ytb",
+     "7dpWue",
+     "uNEoKG",
+     "nO5A-b",
+     "WQgjaH",
+     "89dUq1",
+     "VOtjjJ",
+     "HdvY_k"
+    ]
+   },
+   {
+    "n": "Painful subacute thyroiditis versus invasive fibrosing Riedel thyroiditis",
+    "ids": [
+     "4A3lzf",
+     "PFMqKM",
+     "EGMTe9",
+     "pcL_Kz"
+    ]
+   },
+   {
+    "n": "Adrenal incidentaloma and functioning pheochromocytoma",
+    "ids": [
+     "lz4M-c",
+     "Vsni8v",
+     "4Sv_UP",
+     "98idCh"
+    ]
+   },
+   {
+    "n": "Radionuclide clinical decisions",
+    "ids": [
+     "UcYcue",
+     "rqU46F"
+    ]
+   },
+   {
+    "n": "Thyroid dysfunction and thyroid emergencies",
+    "ids": [
+     "_73--o"
+    ]
+   },
+   {
+    "n": "Differentiated thyroid carcinoma — AJCC stage under 55",
+    "ids": [
+     "MvuBrW"
+    ]
+   },
+   {
+    "n": "Anaplastic thyroid carcinoma: AJCC stage",
+    "ids": [
+     "gtScuW"
+    ]
+   },
+   {
+    "n": "Anaplastic thyroid carcinoma: poor prognosis",
+    "ids": [
+     "30QUue"
+    ]
+   },
+   {
+    "n": "Follicular thyroid carcinoma: hematogenous spread",
+    "ids": [
+     "GdTCKg"
+    ]
+   }
+  ],
+  "Breast": [
+   {
+    "n": "Breast surgical disease",
+    "ids": [
+     "xyPDXS",
+     "XgKDVi",
+     "u7ExVI",
+     "gqAfVO",
+     "cOqddl",
+     "9vGFVe",
+     "aqOAVl",
+     "EKb4xA",
+     "lPqz8i",
+     "SYY-8E",
+     "sIkwXk",
+     "9u5WWj",
+     "LGNj0G",
+     "iph954",
+     "Hqck6N",
+     "5zvihL",
+     "Fom1gj",
+     "CEjIgK",
+     "Yri9tW"
+    ]
+   },
+   {
+    "n": "Gallstone mechanisms",
+    "ids": [
+     "CW9j2t",
+     "EO--5A",
+     "99cPpj",
+     "dCabZh",
+     "bErqpJ"
+    ]
+   },
+   {
+    "n": "Breast-conserving surgery — adjuvant irradiation",
+    "ids": [
+     "pypmxx"
+    ]
+   },
+   {
+    "n": "Breast cancer — etiologic categories",
+    "ids": [
+     "iOxr2F"
+    ]
+   },
+   {
+    "n": "Hereditary breast cancer — risk-reducing mastectomy",
+    "ids": [
+     "CVNyd8"
+    ]
+   }
+  ],
+  "Abdominal wall and hernia": [
+   {
+    "n": "Abdominal wall and groin hernias",
+    "ids": [
+     "SOCHbE",
+     "INYWVo",
+     "Wxx5wF",
+     "u4-awI",
+     "95gdwB",
+     "Vzb__w",
+     "zEKXbu",
+     "GTjezG",
+     "DA52xD",
+     "0EywVx",
+     "2oCxd4",
+     "P_2vxh",
+     "0QI3ga"
+    ]
+   },
+   {
+    "n": "Groin hernia",
+    "ids": [
+     "TutNwM",
+     "JHXpga",
+     "MgBi6F",
+     "pWlvzO",
+     "PdcPVI",
+     "jWENdj"
+    ]
+   },
+   {
+    "n": "Anterior abdominal wall and groin hernia recognition, anatomy and observation decisions",
+    "ids": [
+     "DoFjVB",
+     "kJcFb1",
+     "AfylgW",
+     "pEwtV0"
+    ]
+   },
+   {
+    "n": "Paraesophageal hiatal hernia",
+    "ids": [
+     "DVDCDi",
+     "hr0THw"
+    ]
+   },
+   {
+    "n": "Inguinal surgical anatomy",
+    "ids": [
+     "w_Uqx3"
+    ]
+   },
+   {
+    "n": "Acutely irreducible inguinal hernia: supervised manual reduction",
+    "ids": [
+     "i2ld1o"
+    ]
+   },
+   {
+    "n": "Parastomal hernia after colostomy",
+    "ids": [
+     "uuyEhr"
+    ]
+   },
+   {
+    "n": "Strangulated hernia — duration versus signs of compromised contents",
+    "ids": [
+     "ubagJA"
+    ]
+   }
+  ],
+  "Esophagus, stomach, small bowel and appendix": [
+   {
+    "n": "Intestinal obstruction",
+    "ids": [
+     "WwVXyQ",
+     "1jbSHg",
+     "8YmKY2",
+     "2VEJ06",
+     "c2czBq",
+     "DUWC8-",
+     "EZNO88",
+     "fXygg_",
+     "imgHxX",
+     "Z144Cg"
+    ]
+   },
+   {
+    "n": "Acute appendicitis",
+    "ids": [
+     "DTRswT",
+     "Tz-6HA",
+     "C43U9D",
+     "A3xj3-",
+     "7Xj5nU",
+     "6pvjc4"
+    ]
+   },
+   {
+    "n": "Complicated peptic ulcer disease",
+    "ids": [
+     "3lmF2r",
+     "j3C2Q_",
+     "0GiO8r",
+     "fbfocf",
+     "Y3HdmC",
+     "v0LqQA"
+    ]
+   },
+   {
+    "n": "Esophageal diagnostic testing",
+    "ids": [
+     "2l1W83",
+     "bxRRB8",
+     "_JUiBy",
+     "XX_T3p",
+     "LJUWcG"
+    ]
+   },
+   {
+    "n": "Esophagogastric anatomy and malignant dysphagia",
+    "ids": [
+     "CytIgf",
+     "ck0NA8",
+     "axlpYu",
+     "d4zImm",
+     "GWXlBt"
+    ]
+   },
+   {
+    "n": "Esophageal symptoms",
+    "ids": [
+     "aGhmjC",
+     "AQRVct",
+     "498t1-",
+     "Q_9eDs"
+    ]
+   },
+   {
+    "n": "Gastrinoma and Zollinger–Ellison syndrome",
+    "ids": [
+     "WskFnV",
+     "ojrO9T",
+     "BArkyZ"
+    ]
+   },
+   {
+    "n": "Gastric cancer — preoperative staging",
+    "ids": [
+     "GI3-j3"
+    ]
+   }
+  ],
+  "Liver, gallbladder and biliary tree": [
+   {
+    "n": "Primary duct calculi, hepatic duct confluence and sphincter function",
+    "ids": [
+     "otY6uI",
+     "MKAhNf",
+     "sJ2c9l",
+     "FQgxpa",
+     "QZEh6h",
+     "05mlxT",
+     "Eh61Cu",
+     "_nGaai",
+     "UhIgRy",
+     "1BQYWJ",
+     "Zkq15w"
+    ]
+   },
+   {
+    "n": "Biliary surgical complications",
+    "ids": [
+     "uPBt__",
+     "4rZixZ",
+     "TH9GVt",
+     "pqwpSw",
+     "8t-nSE",
+     "3Ipytj",
+     "nbywQu",
+     "pPm0tB",
+     "eO6rxQ",
+     "WRUgct",
+     "cPf73o"
+    ]
+   },
+   {
+    "n": "Focal liver lesions and hepatocellular carcinoma",
+    "ids": [
+     "hnCTcG",
+     "cSf4W1",
+     "izO9pY",
+     "5TZFKQ",
+     "g6hth0",
+     "0-pNtb",
+     "jGTA1i",
+     "8tkltO"
+    ]
+   },
+   {
+    "n": "Liver surgery",
+    "ids": [
+     "sGP9Km",
+     "sb0X5L",
+     "6vavqZ",
+     "oJBjTB",
+     "Q3G7Ww",
+     "CK8C0L",
+     "9UWd1B"
+    ]
+   },
+   {
+    "n": "Focal liver lesions",
+    "ids": [
+     "GVU8qb",
+     "JqJuqR",
+     "Gp93h5",
+     "Pqg3mn",
+     "0VWO2d",
+     "V1SpqR"
+    ]
+   },
+   {
+    "n": "Gallbladder carcinoma",
+    "ids": [
+     "8eGLR6",
+     "zve-1e",
+     "nXMPqR",
+     "eYzF2r",
+     "nmE4Wx",
+     "CvAkRt"
+    ]
+   },
+   {
+    "n": "Perihilar cholangiocarcinoma",
+    "ids": [
+     "YRWVWD",
+     "hPamRF",
+     "a8SlTM",
+     "Po0FWA"
+    ]
+   },
+   {
+    "n": "Jaundice clues, viral hepatitis treatment safety and drug-associated steatosis evidence",
+    "ids": [
+     "EmKfpZ",
+     "JORkup",
+     "MwFeuf"
+    ]
+   },
+   {
+    "n": "Choledochal malformation",
+    "ids": [
+     "zgc_63",
+     "z4joon"
+    ]
+   },
+   {
+    "n": "Hepatocystic triangle: usual cystic arterial anatomy",
+    "ids": [
+     "G-87W4"
+    ]
+   },
+   {
+    "n": "Acalculous cholecystitis — initial ultrasonography",
+    "ids": [
+     "2zTd9q"
+    ]
+   },
+   {
+    "n": "Hepatectomy planning — minimum future remnant in healthy liver",
+    "ids": [
+     "jgk2xB"
+    ]
+   },
+   {
+    "n": "Post-gastrectomy — altered biliary motility and gallstone risk",
+    "ids": [
+     "IUpz60"
+    ]
+   },
+   {
+    "n": "Incidental liver lesion — initial clinical assessment",
+    "ids": [
+     "qFDA6-"
+    ]
+   },
+   {
+    "n": "Selected cholesterol gallstones — ursodeoxycholic acid dissolution",
+    "ids": [
+     "Q_Vs1t"
+    ]
+   },
+   {
+    "n": "Cystic lymph node — surgical eponym synonyms",
+    "ids": [
+     "LimqyQ"
+    ]
+   },
+   {
+    "n": "Extrahepatic bile duct arterial blood supply — portal vein exclusion",
+    "ids": [
+     "HxMV4y"
+    ]
+   },
+   {
+    "n": "Prolonged jaundice and weight loss — initial abdominal ultrasound",
+    "ids": [
+     "Ui1uYp"
+    ]
+   },
+   {
+    "n": "Cantlie line — functional right and left hemiliver division",
+    "ids": [
+     "L-Bi3o"
+    ]
+   },
+   {
+    "n": "Pyogenic liver abscess — gas-containing hypoattenuating lesion",
+    "ids": [
+     "EUN-1r"
+    ]
+   },
+   {
+    "n": "Pigment gallstones — low cholesterol content",
+    "ids": [
+     "pKkMmz"
+    ]
+   },
+   {
+    "n": "Cholesterol gallstone formation — supersaturation",
+    "ids": [
+     "FK3S2Q"
+    ]
+   },
+   {
+    "n": "Acute cholangitis — Reynolds pentad",
+    "ids": [
+     "elZUCe"
+    ]
+   },
+   {
+    "n": "Extrahepatic biliary obstruction — direct hyperbilirubinemia",
+    "ids": [
+     "NFX1CW"
+    ]
+   },
+   {
+    "n": "Choledocholithiasis — jaundice in a patient with gallstones",
+    "ids": [
+     "dZtws_"
+    ]
+   },
+   {
+    "n": "Suspected biliary disease — initial imaging",
+    "ids": [
+     "q4JduG"
+    ]
+   },
+   {
+    "n": "Liver biopsy — usual tissue acquisition method",
+    "ids": [
+     "5BUe9O"
+    ]
+   }
+  ],
+  "Pancreas and spleen": [
+   {
+    "n": "Acute pancreatitis",
+    "ids": [
+     "Qi-iW1",
+     "jnCxPW",
+     "4XJnPS",
+     "7n2te9",
+     "ClSue8",
+     "3d_SC7",
+     "gat43Y",
+     "BueHCa",
+     "VPCUa8",
+     "ournZE"
+    ]
+   },
+   {
+    "n": "Post-splenectomy sepsis",
+    "ids": [
+     "zeps6n",
+     "I2Tfpq",
+     "GeYV6C",
+     "e3Pkug",
+     "i8wK4M",
+     "gB5Q6G",
+     "MtPi6-"
+    ]
+   },
+   {
+    "n": "Pancreatic cancer and cystic neoplasms",
+    "ids": [
+     "Nrocxe",
+     "TjtVSM",
+     "ZVLDW3",
+     "WShsst"
+    ]
+   },
+   {
+    "n": "Spleen physiology",
+    "ids": [
+     "BmVpd5",
+     "yYT9d1"
+    ]
+   },
+   {
+    "n": "Asplenia immunology",
+    "ids": [
+     "DUwY9s"
+    ]
+   },
+   {
+    "n": "Hereditary pancreatitis — premature trypsinogen activation",
+    "ids": [
+     "QEmg56"
+    ]
+   },
+   {
+    "n": "Acute pancreatitis — selective CT for diagnostic or severity concerns",
+    "ids": [
+     "36_rfx"
+    ]
+   },
+   {
+    "n": "Acute pancreatitis — preferred serum diagnostic enzyme",
+    "ids": [
+     "VhYZuF"
+    ]
+   }
+  ],
+  "Colon, rectum and anus": [
+   {
+    "n": "Benign anorectal disease",
+    "ids": [
+     "aDqHyS",
+     "hu92ED",
+     "L7zQV-",
+     "fm4BU1",
+     "EMv-Xy",
+     "5xP7SS",
+     "DhdNJz",
+     "iikPK9",
+     "-A7J5r",
+     "qkZuLP",
+     "oihunX",
+     "hCihc3",
+     "HO1Cb9",
+     "1ww3dL",
+     "LHR4Lk",
+     "xkiOcB",
+     "QwrJdh"
+    ]
+   },
+   {
+    "n": "Colorectal cancer",
+    "ids": [
+     "ickvTW",
+     "pi1oxs",
+     "kcq_gM",
+     "Q5GS4E",
+     "063TNt",
+     "fhLNSi",
+     "wbudOC",
+     "yCakyQ",
+     "xCbhPd",
+     "bLvhKj",
+     "ldXpUh",
+     "PwhAcE",
+     "5xcDU4"
+    ]
+   },
+   {
+    "n": "Complicated diverticular disease, bowel fistulas and intestinal failure",
+    "ids": [
+     "Jq8jfN",
+     "SC4noQ",
+     "vqOT9j",
+     "kh2THf",
+     "mWlDFW",
+     "rMN_4E",
+     "BH20oY",
+     "5D7Lcv"
+    ]
+   },
+   {
+    "n": "Colorectal adenoma progression and pancreatic ductal precursor lesions",
+    "ids": [
+     "1Lshdw",
+     "Pr4Cye",
+     "EZvvzd",
+     "dXEdyQ"
+    ]
+   },
+   {
+    "n": "Fistula-in-ano",
+    "ids": [
+     "HPHSoA",
+     "2LH8c8"
+    ]
+   },
+   {
+    "n": "Acute uncomplicated left-sided diverticulitis: clinical and CT findings",
+    "ids": [
+     "98lbza"
+    ]
+   },
+   {
+    "n": "Acute colonic pseudo-obstruction: neostigmine",
+    "ids": [
+     "RYDcyc"
+    ]
+   },
+   {
+    "n": "Perianal condyloma — electrosurgical treatment",
+    "ids": [
+     "PzmRJq"
+    ]
+   },
+   {
+    "n": "Whitehead deformity after hemorrhoidectomy",
+    "ids": [
+     "Q3pY8z"
+    ]
+   },
+   {
+    "n": "Colon cancer — staging and spread",
+    "ids": [
+     "TzRqf5"
+    ]
+   },
+   {
+    "n": "Colonic endoscopy: flexible sigmoidoscope",
+    "ids": [
+     "f0WqLn"
+    ]
+   },
+   {
+    "n": "Colorectal tumor localization: sigmoid approximation",
+    "ids": [
+     "Am0nLA"
+    ]
+   },
+   {
+    "n": "Persistent hematochezia despite apparent hemorrhoids: colon evaluation",
+    "ids": [
+     "pXcuyZ"
+    ]
+   },
+   {
+    "n": "External hemorrhoids: inspection versus anoscopy",
+    "ids": [
+     "5lLaLI"
+    ]
+   },
+   {
+    "n": "Anal margin carcinoma: histologic confirmation",
+    "ids": [
+     "EvgxcJ"
+    ]
+   },
+   {
+    "n": "Anal margin carcinoma and condyloma: excision not universal",
+    "ids": [
+     "bt-WcM"
+    ]
+   }
+  ],
+  "Other topics": [
+   {
+    "n": "Cirrhosis operative risk",
+    "ids": [
+     "ZLxyf6",
+     "_I7Z3l"
+    ]
+   },
+   {
+    "n": "Graves eyelid signs",
+    "ids": [
+     "hxapyH"
+    ]
+   },
+   {
+    "n": "Cancer-treatment categories and head/neck squamous cell carcinoma checkpoint sequencing",
+    "ids": [
+     "eiI9yU"
+    ]
+   },
+   {
+    "n": "IPMN fish-eye papilla on endoscopy",
+    "ids": [
+     "cQoPGW"
+    ]
+   },
+   {
+    "n": "Incidentally detected asymptomatic gallstones — natural history",
+    "ids": [
+     "xoTPey"
+    ]
+   },
+   {
+    "n": "Pigment gallstones — calcium bilirubinate and calcium salts",
+    "ids": [
+     "aMi3m0"
+    ]
+   },
+   {
+    "n": "Abdominal compartment syndrome — decompressive laparotomy",
+    "ids": [
+     "237B2L"
+    ]
+   },
+   {
+    "n": "Feeding jejunostomy — distal bowel obstruction",
+    "ids": [
+     "QoYh3K"
+    ]
+   },
+   {
+    "n": "Primary versus secondary abdominal compartment syndrome",
+    "ids": [
+     "x6s3a-"
+    ]
+   },
+   {
+    "n": "Branchial cleft cyst — indication for excision",
+    "ids": [
+     "zeA_ui"
+    ]
+   },
+   {
+    "n": "Follicular carcinoma: limitation of fine needle cytology",
+    "ids": [
+     "d318uR"
+    ]
+   },
+   {
+    "n": "Postprandial abdominal pain — differential diagnosis",
+    "ids": [
+     "2JZbW0"
+    ]
+   },
+   {
+    "n": "Ampullary adenocarcinoma — presentation and histologic subtypes",
+    "ids": [
+     "AWKduD"
+    ]
+   },
+   {
+    "n": "Symptomatic gallstones — ultrasound and definitive treatment",
+    "ids": [
+     "L64QtJ"
+    ]
+   }
+  ]
+ },
+ "short": {}
+}

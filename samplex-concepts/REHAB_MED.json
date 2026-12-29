@@ -1,0 +1,369 @@
+{
+ "v": 1,
+ "subject": "REHAB_MED",
+ "hashed": true,
+ "note": "Year 3 lessons and concepts. Question ids are hashed with the hub id hash so no source ids are published.",
+ "lessons": {
+  "Introduction to rehabilitation and functional assessment": [
+   {
+    "n": "Functional assessment, therapeutic modalities and assistive devices",
+    "ids": [
+     "PAQUCL",
+     "9SruBj",
+     "ugZzCT",
+     "8UYrv2",
+     "KXN8sI",
+     "KTMGCX",
+     "tFIsJ-",
+     "m5ZWic",
+     "lhgT8T",
+     "x3-TRd",
+     "wGi9Z3",
+     "XyFGsI",
+     "QoTzAA",
+     "5Nggsv",
+     "7XTDsL",
+     "rbgnZw",
+     "iNpMLG",
+     "y2fly5",
+     "O9UUyu",
+     "WYCyy2",
+     "hPtlyw"
+    ]
+   },
+   {
+    "n": "Functional history, modality physiology and staged musculoskeletal recovery",
+    "ids": [
+     "4B3eDD",
+     "PI1umJ",
+     "e4G_st",
+     "CeDqJ6",
+     "HTP4PK",
+     "QJ5sIG",
+     "8QVkLw",
+     "EGNewR",
+     "Lh4SY4",
+     "5HaMI2",
+     "_suv0w",
+     "brvT2g",
+     "21ATcc",
+     "bmHuAA",
+     "1jZwwR",
+     "8r3pDd",
+     "8yORyI"
+    ]
+   },
+   {
+    "n": "Interdisciplinary team roles",
+    "ids": [
+     "tmMYsJ",
+     "FBQUDN",
+     "aEJuyp",
+     "3D79z9",
+     "AL0Azk",
+     "FNAhyP",
+     "twmkLt",
+     "V8bYV5",
+     "DCisKf",
+     "gnMEVB",
+     "c421Vh",
+     "MO_PDT",
+     "2zTlDD"
+    ]
+   },
+   {
+    "n": "Unclassified",
+    "ids": [
+     "h681Bf",
+     "jf8uyA",
+     "8L-byp",
+     "qVIJ2v",
+     "0jpDFy",
+     "JU_uF6"
+    ]
+   }
+  ],
+  "Exercise is medicine": [
+   {
+    "n": "Therapeutic exercise dose and symptom-guided progression",
+    "ids": [
+     "booYoB",
+     "iyPwwX",
+     "yXz1GE",
+     "R0NG8e",
+     "v47hIB",
+     "lD3Wvn",
+     "3E7jLY",
+     "yl-eaP",
+     "PyqxK3",
+     "0QRVcd",
+     "q4RFQL",
+     "etSC-E",
+     "N0Uq-H",
+     "iyb2K9"
+    ]
+   },
+   {
+    "n": "Unclassified",
+    "ids": [
+     "JMKnOQ",
+     "Brb8-n",
+     "sUM7-d",
+     "77kngk",
+     "dIHq2m",
+     "zHDOyn",
+     "AIFLyB"
+    ]
+   },
+   {
+    "n": "Therapeutic exercise choices for joint loading, flexibility and functional strength",
+    "ids": [
+     "c57lmC",
+     "syJUs-",
+     "3UDIMX",
+     "ODlrT2",
+     "BPUQV1",
+     "XS7qFl"
+    ]
+   },
+   {
+    "n": "Exercise during acute illness",
+    "ids": [
+     "poOgf-",
+     "by-M-q",
+     "oAI5yt",
+     "wBtOL6",
+     "8skfKy"
+    ]
+   },
+   {
+    "n": "Exercise preparticipation screening",
+    "ids": [
+     "tUxkXE",
+     "4_1__Z",
+     "6DMgO0"
+    ]
+   },
+   {
+    "n": "Exercise benefits independent of body weight",
+    "ids": [
+     "gmFuCE"
+    ]
+   }
+  ],
+  "Children with disability": [
+   {
+    "n": "Childhood movement disorders",
+    "ids": [
+     "CQPSNc",
+     "73G1yd",
+     "r0A_MK",
+     "62haU2"
+    ]
+   },
+   {
+    "n": "Unclassified",
+    "ids": [
+     "UL80Km",
+     "GGf0ez",
+     "ait8F2"
+    ]
+   }
+  ],
+  "Orthoses, prostheses and devices": [
+   {
+    "n": "Rehabilitation devices: prosthesis indication",
+    "ids": [
+     "qTLZLz"
+    ]
+   }
+  ],
+  "Musculoskeletal disorders and ultrasound": [
+   {
+    "n": "Extremity imaging decisions",
+    "ids": [
+     "xCxD9s",
+     "VpKRiM",
+     "mWu8Jr",
+     "bZ1uxe",
+     "YK2PYL",
+     "MNNd6k",
+     "opCIey",
+     "7mf1e_",
+     "xKt2Tx",
+     "kT_6Tm",
+     "98qXUP",
+     "VLeCiV",
+     "ZZXVuN",
+     "ikemjC",
+     "9lsRjN",
+     "GvPX3o",
+     "v76_io",
+     "zwzDhF",
+     "sC_S9i",
+     "jocb6V",
+     "D7D82j",
+     "w9C22c"
+    ]
+   },
+   {
+    "n": "Anterior shoulder pain",
+    "ids": [
+     "uCNtiH",
+     "eFJm_0",
+     "XkUq9M",
+     "492n-C",
+     "CCSS90",
+     "597C9K",
+     "a4APCW",
+     "WHoODu",
+     "yASz3h",
+     "OVbiTP",
+     "H_mtUO",
+     "gZtHhF",
+     "mzHv9m",
+     "TdHHDR",
+     "ZP_Y6H",
+     "AVUV6L",
+     "3cTJ6L",
+     "WjK-6r",
+     "Ey4t1j"
+    ]
+   },
+   {
+    "n": "Musculoskeletal ultrasound",
+    "ids": [
+     "VzFO_0",
+     "4GPoQJ",
+     "ir4qB7",
+     "MNjgsj",
+     "Ygaw8c",
+     "DuAAs6",
+     "VkuBFb",
+     "aaURet",
+     "OwxNhN",
+     "b7ti9t",
+     "mZ9ZDZ"
+    ]
+   },
+   {
+    "n": "Upper- and lower-limb musculoskeletal injury rehabilitation",
+    "ids": [
+     "UOSqwE",
+     "wDRjv3",
+     "OJBBAV",
+     "ICbjA7",
+     "vdxUpe",
+     "TbJbe4",
+     "JaKVe7",
+     "cyr-ii"
+    ]
+   },
+   {
+    "n": "Anterior knee pain versus ligament instability",
+    "ids": [
+     "zJGc5o",
+     "FTIm5I",
+     "YRdwhh",
+     "wMCFs0",
+     "N3LLbq",
+     "LAa5Cp",
+     "jQSlf5"
+    ]
+   },
+   {
+    "n": "Lateral ankle tendon anatomy, regenerative intervention intent and mechanical-back-pain triage",
+    "ids": [
+     "M-5pUK",
+     "2dvrvL",
+     "91TK5v",
+     "4rVtkw",
+     "vVMLyn",
+     "18MEeE"
+    ]
+   },
+   {
+    "n": "Acute lateral ankle sprain",
+    "ids": [
+     "1A67I1",
+     "sZ8y0x",
+     "KsRS07",
+     "aLpQIO",
+     "dEzP9n"
+    ]
+   },
+   {
+    "n": "Hip pain localization",
+    "ids": [
+     "FBtgpJ",
+     "EfuVd1",
+     "Qhk2U_",
+     "DEjCLw"
+    ]
+   },
+   {
+    "n": "Load-related lateral elbow and radial wrist pain",
+    "ids": [
+     "RSKz8Z",
+     "oHlSQV",
+     "GwY6Yu"
+    ]
+   },
+   {
+    "n": "Dermatomes",
+    "ids": [
+     "GOLQCT"
+    ]
+   },
+   {
+    "n": "Physical examination tests",
+    "ids": [
+     "s5IaCs"
+    ]
+   },
+   {
+    "n": "Myotomes",
+    "ids": [
+     "92L3Gc"
+    ]
+   },
+   {
+    "n": "Unclassified",
+    "ids": [
+     "CdS-Tk"
+    ]
+   }
+  ],
+  "Other topics": [
+   {
+    "n": "Primitive reflexes",
+    "ids": [
+     "lHWYmr",
+     "mYBVyP",
+     "xHSEyf",
+     "pojeVP"
+    ]
+   },
+   {
+    "n": "Upper brachial plexus",
+    "ids": [
+     "Yh31sz",
+     "WchUK6"
+    ]
+   },
+   {
+    "n": "Skeletal alignment",
+    "ids": [
+     "yRu_S2"
+    ]
+   },
+   {
+    "n": "Unclassified",
+    "ids": [
+     "SAuwBn"
+    ]
+   }
+  ]
+ },
+ "short": {}
+}

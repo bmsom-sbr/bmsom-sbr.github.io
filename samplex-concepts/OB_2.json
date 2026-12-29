@@ -1,0 +1,160 @@
+{
+ "v": 1,
+ "subject": "OB_2",
+ "hashed": true,
+ "note": "Year 3 lessons and concepts. Question ids are hashed with the hub id hash so no source ids are published.",
+ "lessons": {
+  "Obstetrics 2": [
+   {
+    "n": "Bleeding in first half of pregnancy",
+    "ids": [
+     "4JqJuD",
+     "O2Yxx4",
+     "sRT-vs",
+     "SFvHu5",
+     "gmYsvB",
+     "BrP5qh",
+     "rxLEqj",
+     "NXWvq-",
+     "-GZYqx",
+     "wkRRug",
+     "b15hbb",
+     "DDL7Zt"
+    ]
+   },
+   {
+    "n": "Bleeding in second half of pregnancy",
+    "ids": [
+     "qg3eHG",
+     "UqSwGJ",
+     "oV54ib",
+     "hWs5jF",
+     "cS-Yjg",
+     "cvn2XH"
+    ]
+   },
+   {
+    "n": "Postpartum hemorrhage and coagulopathy",
+    "ids": [
+     "KaMP32",
+     "fhaz3-",
+     "Qprx6x",
+     "pvmPWh",
+     "QAgmWq"
+    ]
+   },
+   {
+    "n": "Hypertensive disorders in pregnancy",
+    "ids": [
+     "3yeRhI",
+     "-czche",
+     "7Lnjil",
+     "iJoKip",
+     "UO_AaE"
+    ]
+   },
+   {
+    "n": "Maternal infections and vaccination",
+    "ids": [
+     "P3wpoj",
+     "HoP5-o",
+     "OYYo-m",
+     "oI3Y9C"
+    ]
+   },
+   {
+    "n": "Operative vaginal delivery",
+    "ids": [
+     "5Q_Xmu",
+     "AkKemO",
+     "al3bnW"
+    ]
+   },
+   {
+    "n": "Respiratory disorders in pregnancy",
+    "ids": [
+     "Tq35WZ",
+     "aoY3Wa",
+     "bQTjdg"
+    ]
+   },
+   {
+    "n": "Fetal presentation and obstetric maneuvers",
+    "ids": [
+     "zd2XSe",
+     "GHXkSS"
+    ]
+   },
+   {
+    "n": "Maternal connective tissue disorders",
+    "ids": [
+     "jPF9-I",
+     "5SCR-c"
+    ]
+   },
+   {
+    "n": "Renal and urinary disorders in pregnancy",
+    "ids": [
+     "dOAnbI",
+     "R-bTbi"
+    ]
+   },
+   {
+    "n": "Cardiovascular physiology in pregnancy",
+    "ids": [
+     "yEzUav",
+     "rZWUaf"
+    ]
+   },
+   {
+    "n": "Tubal ectopic pregnancy",
+    "ids": [
+     "hy7CHq"
+    ]
+   },
+   {
+    "n": "Ectopic pregnancy risk",
+    "ids": [
+     "0pF2Hl"
+    ]
+   },
+   {
+    "n": "Tubal rupture",
+    "ids": [
+     "tgCXHy"
+    ]
+   },
+   {
+    "n": "Antepartum surveillance",
+    "ids": [
+     "IJFW2M"
+    ]
+   },
+   {
+    "n": "Diabetes in pregnancy",
+    "ids": [
+     "ZD_Nyx"
+    ]
+   },
+   {
+    "n": "Multifetal pregnancy",
+    "ids": [
+     "8Q6Xuk"
+    ]
+   },
+   {
+    "n": "Hematology in pregnancy",
+    "ids": [
+     "Eg0AuQ"
+    ]
+   },
+   {
+    "n": "Family planning",
+    "ids": [
+     "l_pgFA"
+    ]
+   }
+  ]
+ },
+ "short": {}
+}

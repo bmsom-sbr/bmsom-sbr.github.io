@@ -1,0 +1,86 @@
+{
+ "v": 1,
+ "subject": "CLIN_EP_3",
+ "hashed": true,
+ "note": "Year 3 lessons and concepts. Question ids are hashed with the hub id hash so no source ids are published.",
+ "lessons": {
+  "Clinical Epidemiology 3": [
+   {
+    "n": "Clinical question types and search methodology",
+    "ids": [
+     "UepZNB",
+     "5W4GNp",
+     "OGq4Nl",
+     "tfzGMJ",
+     "y1t6M-",
+     "vUiuMg",
+     "85crMg",
+     "xTirxr",
+     "misexk",
+     "bufruE",
+     "I1p_u7",
+     "9h7puz",
+     "HqUjuj",
+     "0rWouh",
+     "pkwFvL",
+     "eFzwvF",
+     "gDs2ua",
+     "qU-pe0",
+     "HeIEel",
+     "UGaaen",
+     "Ji2ldM",
+     "mPxZdF",
+     "cyy05u",
+     "DBrio6",
+     "c9lVo2",
+     "CK6A47",
+     "Rj0j4z",
+     "lYBf4w",
+     "dUGfIm"
+    ]
+   },
+   {
+    "n": "Diagnostic test appraisal and likelihood ratios",
+    "ids": [
+     "iAdXqO",
+     "jj1nCO",
+     "FhYpCZ",
+     "64OaCA",
+     "x3DdCa",
+     "miBBCS",
+     "k-r6iS"
+    ]
+   },
+   {
+    "n": "Therapy and prevention trials",
+    "ids": [
+     "3pRATA",
+     "ov3oSy",
+     "gRY7N6",
+     "dC1dS4",
+     "xa9A5J"
+    ]
+   },
+   {
+    "n": "Prognosis studies and time-to-event results",
+    "ids": [
+     "sZjHN6",
+     "5qhGpC",
+     "Dwltpf",
+     "1u-0us",
+     "G3pUur"
+    ]
+   },
+   {
+    "n": "Studies of harm and adverse outcomes",
+    "ids": [
+     "5G-f4s",
+     "uHMI49",
+     "Dzdc4O",
+     "weDx4P"
+    ]
+   }
+  ]
+ },
+ "short": {}
+}

@@ -1181,7 +1181,7 @@
   /* SBR concepts are assigned question by question (read by hand, lesson by
      lesson) and published as samplex-concepts/<SUBJECT>.json. Lessons not
      done yet simply don't appear in SBR mode. */
-  var SB_FILE_VER = '18', SBF = {};
+  var SB_FILE_VER = '19', SBF = {};
   /* Generated practice questions, written to match each concept's samplex
      questions, live in samplex-generated/<SUBJECT>.json, apart from the
      question banks. They appear only in SBR mode, only when the student turns
@@ -1262,7 +1262,9 @@
       if (SB.job !== job) return;
       if (!data || !data.lessons || !Object.keys(data.lessons).length) data = sbFallback(list);
       var byId = {};
-      list.forEach(function (q) { q.cl = null; byId[q.id] = q; });
+      /* Year 3 concept files list hashed ids, so no source ids are published. */
+      var hashed = !!(data && data.hashed);
+      list.forEach(function (q) { q.cl = null; byId[hashed ? qh(String(q.id)) : q.id] = q; });
       var clusters = [];
       Object.keys((data && data.lessons) || {}).forEach(function (lesson) {
         data.lessons[lesson].forEach(function (c) {

@@ -1,0 +1,720 @@
+{
+ "v": 1,
+ "subject": "DERMA",
+ "hashed": true,
+ "note": "Year 3 lessons and concepts. Question ids are hashed with the hub id hash so no source ids are published.",
+ "lessons": {
+  "Papulosquamous diseases": [
+   {
+    "n": "Chronic pruritic dermatoses",
+    "ids": [
+     "XCNI6w",
+     "W-yZ7u",
+     "3Yqc0S",
+     "bEefNN",
+     "5yDugH",
+     "ajF4h3",
+     "c5XCY0",
+     "l9PU24",
+     "336Y4u",
+     "bt27W7"
+    ]
+   },
+   {
+    "n": "Plaque psoriasis, severity assessment and treatment escalation",
+    "ids": [
+     "78Du2v",
+     "GnX8-m",
+     "PL8s-Z",
+     "2eQxNj",
+     "nQVLAi",
+     "CYkj1r",
+     "6mXdNB",
+     "zn8EQW",
+     "LHCEH2"
+    ]
+   },
+   {
+    "n": "Generalized pustular psoriasis flare versus localized scalp plaque",
+    "ids": [
+     "omdn0A",
+     "ozNBMl",
+     "N9k6nq"
+    ]
+   },
+   {
+    "n": "Seborrheic dermatitis: dandruff as mild scalp manifestation",
+    "ids": [
+     "7n5e07",
+     "dt8xEd"
+    ]
+   },
+   {
+    "n": "Papulosquamous disease — pityriasis rosea vs guttate psoriasis",
+    "ids": [
+     "LHYCOm",
+     "_bQgy5"
+    ]
+   },
+   {
+    "n": "HLA association in psoriatic arthritis",
+    "ids": [
+     "f7znSC"
+    ]
+   }
+  ],
+  "Eczematous and oozing eruptions": [
+   {
+    "n": "Erythematous lesions with moist and oozing eczematous dermatitis",
+    "ids": [
+     "lhXkO4",
+     "8uwjPu",
+     "LuyCP4",
+     "qbqHO2",
+     "5KcAO1",
+     "wZpwOP",
+     "fj77O4",
+     "-sjfRO",
+     "NVlLRE",
+     "XxY8cV",
+     "E4q_cc",
+     "pB0lcE",
+     "ev15cD",
+     "buhLfU",
+     "ICj7fP",
+     "9G95fp",
+     "pa_t_8",
+     "2_-xjb"
+    ]
+   },
+   {
+    "n": "Atopic dermatitis",
+    "ids": [
+     "-Ivp5V",
+     "oFlW9j",
+     "VemX9o",
+     "OPhy8H",
+     "7Fjo1K",
+     "aSyA37",
+     "9OXmcH",
+     "31vodc"
+    ]
+   },
+   {
+    "n": "Allergic versus irritant contact dermatitis — patch testing",
+    "ids": [
+     "w8Nidm",
+     "MVYa6E",
+     "CrLCEW",
+     "V9m_05"
+    ]
+   },
+   {
+    "n": "Ichthyosis vulgaris and atopic skin",
+    "ids": [
+     "PdPdNs",
+     "R8nq4R",
+     "aR7Z0K"
+    ]
+   },
+   {
+    "n": "Hair dye exposure — allergic contact dermatitis",
+    "ids": [
+     "dH5wzi",
+     "VDIFNE",
+     "ounq07"
+    ]
+   },
+   {
+    "n": "Superficial bacterial blistering",
+    "ids": [
+     "SDUq73",
+     "_aw-q0"
+    ]
+   }
+  ],
+  "Vesiculobullous diseases": [
+   {
+    "n": "Skin-colored papules, vesicular/bullous and pustular diseases",
+    "ids": [
+     "woqyjS",
+     "iTYecd",
+     "VGupcU",
+     "fcywkc",
+     "MhQhkS",
+     "5iRqkc",
+     "Wo31jS",
+     "roLskc",
+     "YhZVkc",
+     "y_gPj_",
+     "lfePj0",
+     "IKtuiD",
+     "787si1",
+     "u0pXi4",
+     "R5Yzly",
+     "Szy-yL",
+     "mY7hzn",
+     "xn0bTi",
+     "Mu7c9t",
+     "rTXsyD",
+     "IKfZyo",
+     "VFt5zv",
+     "jFeSQO",
+     "QsM9QI",
+     "FX69QI",
+     "vsZAQv",
+     "6FLeQE"
+    ]
+   },
+   {
+    "n": "Vesicular/bullous and pustular diseases",
+    "ids": [
+     "cRG6O2",
+     "p5EOO-",
+     "6kKbO0",
+     "_BOsO1",
+     "Ijf5OJ",
+     "VLNDO5",
+     "m7DyO1",
+     "k8w_Ow",
+     "nq79o3",
+     "Qo0Mo5",
+     "Jhfpph",
+     "6cJNpg",
+     "z78LpB",
+     "cFNOp4",
+     "VQAcpM"
+    ]
+   },
+   {
+    "n": "Cutaneous herpes zoster and vesiculobullous differential",
+    "ids": [
+     "R2OqyP",
+     "cq9JNH",
+     "FdVYLs",
+     "SJSCYR",
+     "bv4eSc",
+     "oI9JoB",
+     "2laDfK",
+     "bibit1",
+     "99s9o9"
+    ]
+   },
+   {
+    "n": "Recurrent herpes labialis",
+    "ids": [
+     "I458Cf",
+     "tb1ZMI",
+     "ZgaHmV",
+     "BhG-hq"
+    ]
+   },
+   {
+    "n": "Herpes zoster — common complication in older adults",
+    "ids": [
+     "4ULfL0",
+     "h8RKLv",
+     "b1_07_",
+     "mpPVP_"
+    ]
+   },
+   {
+    "n": "Genital herpes and pubic lice",
+    "ids": [
+     "LnhNXy",
+     "34HU2j"
+    ]
+   },
+   {
+    "n": "Miliaria crystallina — febrile adult vesicular eruption",
+    "ids": [
+     "qPEgdZ",
+     "9Lfryi"
+    ]
+   },
+   {
+    "n": "Herpes zoster: painful unilateral grouped vesicles",
+    "ids": [
+     "ZJSxNz",
+     "zBEBLz"
+    ]
+   },
+   {
+    "n": "Miliaria rubra: eccrine sweat duct blockage",
+    "ids": [
+     "rtuc50"
+    ]
+   }
+  ],
+  "Urticaria and reactive erythemas": [
+   {
+    "n": "Urticaria and angioedema",
+    "ids": [
+     "voKyyx",
+     "dvH82j",
+     "Z6ROp1",
+     "5LQyfD",
+     "VE3Mzo",
+     "bPZlwO",
+     "ZcrC1g",
+     "_q7OU6",
+     "OoomCM",
+     "8gkydD",
+     "vXwIww"
+    ]
+   },
+   {
+    "n": "Photosensitive eruptions and epidermal necrolysis",
+    "ids": [
+     "CW4X9x",
+     "0huv3_",
+     "IzpDt6",
+     "ja2AKz",
+     "MLw3K9",
+     "H42243"
+    ]
+   },
+   {
+    "n": "Fixed drug eruption: medication exposure chronology",
+    "ids": [
+     "ON4RxA",
+     "vQTTwx",
+     "6BRIwo"
+    ]
+   },
+   {
+    "n": "Erythema multiforme: associated infection",
+    "ids": [
+     "tNqX4w",
+     "EnMrHH",
+     "fX8IcU"
+    ]
+   }
+  ],
+  "Skin infections": [
+   {
+    "n": "Superficial fungal disease",
+    "ids": [
+     "O-Fr2j",
+     "G6XJpm",
+     "Havb0C",
+     "gXrU-O",
+     "j2m7Q1",
+     "XFxx7I",
+     "pasLdb",
+     "XlvDrN",
+     "cEyowg",
+     "oGOREX",
+     "V4fKRh",
+     "35RwBs",
+     "0osh7V",
+     "IYW1Rn",
+     "7fjp7T"
+    ]
+   },
+   {
+    "n": "Erysipelas and nonpurulent cellulitis",
+    "ids": [
+     "CjcKyM",
+     "kRBwyn",
+     "_y9Apu",
+     "syzBp_",
+     "Qcg7Q5",
+     "ILt1A4",
+     "4Tbr8u",
+     "7tMl2G",
+     "Ilrxx4",
+     "V9i1yJ",
+     "JY66U5",
+     "7JcXAP"
+    ]
+   },
+   {
+    "n": "Hansen disease",
+    "ids": [
+     "dQ-GCN",
+     "0032Hg",
+     "4D_h2P",
+     "OjUYcA",
+     "RPDUYw",
+     "dFqgcb",
+     "KJZJyj",
+     "XXETVB"
+    ]
+   },
+   {
+    "n": "Indeterminate Hansen disease — possible spontaneous regression",
+    "ids": [
+     "cbTMPj",
+     "NwKOvK",
+     "X1f-yP",
+     "AMtiyH",
+     "_-n7yZ",
+     "Niqq61"
+    ]
+   },
+   {
+    "n": "Superficial and cutaneous mycoses",
+    "ids": [
+     "OaMdNe",
+     "t35L55",
+     "pdgn-E",
+     "bUUSR1",
+     "_sD0RN"
+    ]
+   },
+   {
+    "n": "Scabies — crusted scabies combination therapy",
+    "ids": [
+     "fyvUVP",
+     "-iYY6i",
+     "DIhOBI"
+    ]
+   },
+   {
+    "n": "Bacterial folliculitis: common pathogen",
+    "ids": [
+     "zBCfHP",
+     "WCn8df",
+     "IjNynE"
+    ]
+   },
+   {
+    "n": "Interdigital tinea pedis — erythema and scaling",
+    "ids": [
+     "sLIJ-h",
+     "hVoj0C"
+    ]
+   },
+   {
+    "n": "Chronic wet-work paronychia: historical candidal terminology",
+    "ids": [
+     "GSarq-"
+    ]
+   }
+  ],
+  "Acne and hair, nail and pigment disorders": [
+   {
+    "n": "Acne, miliaria and ectoparasite eruptions",
+    "ids": [
+     "4iaDdh",
+     "MVzoOl",
+     "f3VFOt",
+     "j_RN7S",
+     "AqoM5P",
+     "TCl9CB"
+    ]
+   },
+   {
+    "n": "Nail-fold inflammation and pyogenic skin disease",
+    "ids": [
+     "b2416T",
+     "gFngr4",
+     "l1RM2T",
+     "s2cQmA",
+     "mxFS3j"
+    ]
+   },
+   {
+    "n": "Onychomycosis — differences in nail growth and treatment duration",
+    "ids": [
+     "Is-BwN",
+     "z9Kgww"
+    ]
+   },
+   {
+    "n": "Severe recalcitrant nodular acne — isotretinoin",
+    "ids": [
+     "ElXt7b"
+    ]
+   },
+   {
+    "n": "Dermatophytosis: endothrix hair invasion",
+    "ids": [
+     "OOxHcj"
+    ]
+   }
+  ],
+  "Skin structure, lesions and treatment": [
+   {
+    "n": "Erythematous lesions: non-scaly papules and nodules",
+    "ids": [
+     "gIGvZw",
+     "NQEoZ6",
+     "-1FfZ1",
+     "rILuZ-",
+     "U15-Y0",
+     "B6Psbi",
+     "yKcsb0",
+     "Pv3sH6",
+     "4GUIHw",
+     "82KcXE",
+     "Dhc9X9",
+     "ayH8R1",
+     "pb4cQy",
+     "IaxuXn",
+     "fzT6Xt",
+     "WNOvX1",
+     "RcL72T",
+     "xd346M"
+    ]
+   },
+   {
+    "n": "Non-scaly papules and nodules; dry/chronic eczema",
+    "ids": [
+     "eRCvX4",
+     "n5JNXP",
+     "0o_IXO",
+     "9gKrXC",
+     "ShbvXE",
+     "oQ0WWr",
+     "x7TbRr",
+     "GiQ4Rt",
+     "_KNKKm",
+     "sLftKs",
+     "V0BqKY",
+     "CCDbKQ",
+     "sTKX2K",
+     "ffVb2Q"
+    ]
+   },
+   {
+    "n": "Pityriasis rosea: self-limited clinical course",
+    "ids": [
+     "h2ecTG",
+     "uHzwUx",
+     "BO0qyL",
+     "BULOT0",
+     "qDfExC"
+    ]
+   },
+   {
+    "n": "Candidal intertrigo — antifungal selection",
+    "ids": [
+     "IBOU5E",
+     "O1yhEU",
+     "YBsq4Z"
+    ]
+   },
+   {
+    "n": "Cutaneous mast-cell lesions",
+    "ids": [
+     "aXLXg8",
+     "-hGjd4"
+    ]
+   },
+   {
+    "n": "Fixed drug eruption — recurrent same-site lesion",
+    "ids": [
+     "CceVQ9",
+     "6JZevD"
+    ]
+   },
+   {
+    "n": "Scabies — circle of Hebra",
+    "ids": [
+     "h2yJNh",
+     "4zco6O"
+    ]
+   },
+   {
+    "n": "Lichenification — repetitive scratching trauma",
+    "ids": [
+     "-MnuFr",
+     "kqVZ6i"
+    ]
+   },
+   {
+    "n": "Adult genital molluscum contagiosum — likely contact transmission",
+    "ids": [
+     "5LC4dT",
+     "chXsQg"
+    ]
+   },
+   {
+    "n": "Pityriasis versicolor: Wood lamp fluorescence",
+    "ids": [
+     "AmWeVr",
+     "0uVcyD"
+    ]
+   },
+   {
+    "n": "Vesicular/bullous and pustular diseases",
+    "ids": [
+     "bpykO5"
+    ]
+   },
+   {
+    "n": "Methotrexate",
+    "ids": [
+     "ANII3W"
+    ]
+   },
+   {
+    "n": "Trauma-associated skin lesions",
+    "ids": [
+     "1ZZX-q"
+    ]
+   },
+   {
+    "n": "Bacterial folliculitis barbae: historical sycosis vulgaris term",
+    "ids": [
+     "T59zU5"
+    ]
+   },
+   {
+    "n": "Occupational hand dermatitis — irritant avoidance",
+    "ids": [
+     "HOMh3B"
+    ]
+   },
+   {
+    "n": "Triamcinolone — systemic corticosteroid effects",
+    "ids": [
+     "c-E2hh"
+    ]
+   },
+   {
+    "n": "Verruca plana — viral etiology",
+    "ids": [
+     "Up_-59"
+    ]
+   },
+   {
+    "n": "Miliaria rubra — hospitalized adult nonfollicular papules",
+    "ids": [
+     "jsfQVo"
+    ]
+   },
+   {
+    "n": "Keratosis pilaris — upper-arm follicular papules",
+    "ids": [
+     "RbA4RF"
+    ]
+   },
+   {
+    "n": "Verruca plana — shaving-related autoinoculation",
+    "ids": [
+     "nqRu-a"
+    ]
+   },
+   {
+    "n": "Local allergic contact dermatitis from wristwatch — topical corticosteroid",
+    "ids": [
+     "DgbBdn"
+    ]
+   },
+   {
+    "n": "Topical salicylic acid — irritant contact dermatitis",
+    "ids": [
+     "oWbPfm"
+    ]
+   },
+   {
+    "n": "Psoriasis biologics: IL-17A blockade",
+    "ids": [
+     "0Ousc2"
+    ]
+   },
+   {
+    "n": "Skin lesion morphology: pustule",
+    "ids": [
+     "Kz2vuk"
+    ]
+   },
+   {
+    "n": "Skin lesion morphology: erosion",
+    "ids": [
+     "fQUNvX"
+    ]
+   },
+   {
+    "n": "Ecthyma: healing with scar",
+    "ids": [
+     "ewbP5_"
+    ]
+   },
+   {
+    "n": "Primary lesion morphology: evanescent wheal",
+    "ids": [
+     "7H2ucb"
+    ]
+   },
+   {
+    "n": "Groin rash — rapid mycologic confirmation",
+    "ids": [
+     "Yz4Oea"
+    ]
+   },
+   {
+    "n": "Unclassified",
+    "ids": [
+     "IEm9-9"
+    ]
+   }
+  ],
+  "Other topics": [
+   {
+    "n": "Lindane in dermatology — neurotoxicity risk",
+    "ids": [
+     "HwH7Ng",
+     "BrI4Fv",
+     "EGRHfU",
+     "gkfKw8",
+     "5LKWw8",
+     "y3AShk",
+     "bjUb6k"
+    ]
+   },
+   {
+    "n": "Cimicosis — bedbug bite terminology",
+    "ids": [
+     "nxmaEH",
+     "yK6FT4",
+     "va-Vwt"
+    ]
+   },
+   {
+    "n": "SJS/TEN spectrum — extent of detached epidermis",
+    "ids": [
+     "K9jEfl",
+     "hyTV7x",
+     "VHoom2"
+    ]
+   },
+   {
+    "n": "Head lice examination",
+    "ids": [
+     "ToqyPN",
+     "Ojqhlu"
+    ]
+   },
+   {
+    "n": "Rifampicin — expected orange body-fluid discoloration",
+    "ids": [
+     "IC05cR",
+     "E0Z32r"
+    ]
+   },
+   {
+    "n": "Streptococcal intertrigo: adult clinical differentiation",
+    "ids": [
+     "CVp04Y"
+    ]
+   },
+   {
+    "n": "Miliaria crystallina — conservative management",
+    "ids": [
+     "YAb4nb"
+    ]
+   },
+   {
+    "n": "Unclassified",
+    "ids": [
+     "IFex2d"
+    ]
+   }
+  ]
+ },
+ "short": {}
+}

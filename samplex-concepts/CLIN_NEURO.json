@@ -1,0 +1,90 @@
+{
+ "v": 1,
+ "subject": "CLIN_NEURO",
+ "hashed": true,
+ "note": "Year 3 lessons and concepts. Question ids are hashed with the hub id hash so no source ids are published.",
+ "lessons": {
+  "Clinical Neurology": [
+   {
+    "n": "Rasmussen syndrome",
+    "ids": [
+     "Aq-X35",
+     "y14fg0"
+    ]
+   },
+   {
+    "n": "Cardioembolic stroke",
+    "ids": [
+     "7NdONG"
+    ]
+   },
+   {
+    "n": "Craniopharyngioma",
+    "ids": [
+     "JVd17v"
+    ]
+   },
+   {
+    "n": "Hemangioblastoma",
+    "ids": [
+     "cFrr7b"
+    ]
+   },
+   {
+    "n": "Pituitary macroadenoma visual fields",
+    "ids": [
+     "P1ynEn"
+    ]
+   },
+   {
+    "n": "Self-limited epilepsy with centrotemporal spikes",
+    "ids": [
+     "dRJrh-"
+    ]
+   },
+   {
+    "n": "Oligodendroglioma",
+    "ids": [
+     "g0ulnK"
+    ]
+   },
+   {
+    "n": "Intracranial pressure differential",
+    "ids": [
+     "7Ncu33"
+    ]
+   },
+   {
+    "n": "Oculocephalic reflex",
+    "ids": [
+     "dK5U00"
+    ]
+   },
+   {
+    "n": "Cerebellar dysfunction",
+    "ids": [
+     "UaEE18"
+    ]
+   },
+   {
+    "n": "Migraine pattern",
+    "ids": [
+     "TQ_TRF"
+    ]
+   },
+   {
+    "n": "Trigeminal sensation",
+    "ids": [
+     "F3FQTX"
+    ]
+   },
+   {
+    "n": "Kernig sign",
+    "ids": [
+     "y7HDTH"
+    ]
+   }
+  ]
+ },
+ "short": {}
+}

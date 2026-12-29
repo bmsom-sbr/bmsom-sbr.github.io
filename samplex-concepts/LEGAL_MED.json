@@ -1,0 +1,224 @@
+{
+ "v": 1,
+ "subject": "LEGAL_MED",
+ "hashed": true,
+ "note": "Year 3 lessons and concepts. Question ids are hashed with the hub id hash so no source ids are published.",
+ "lessons": {
+  "Forensic Medicine": [
+   {
+    "n": "Evidence and Identification",
+    "ids": [
+     "M_9P_E",
+     "F8K0_M",
+     "q8YE_I",
+     "j21R8s",
+     "wW7c8k",
+     "JJRR9s",
+     "e8XV9i",
+     "HGZw9v"
+    ]
+   },
+   {
+    "n": "Postmortem Changes",
+    "ids": [
+     "GW5zDr",
+     "rerWDn",
+     "cPaTCn",
+     "KtgBC7",
+     "g0cACH",
+     "98dTCP"
+    ]
+   },
+   {
+    "n": "Intro, Injuries and Postmortem Findings",
+    "ids": [
+     "oRU9XN",
+     "G-z-UZ",
+     "TURgVR",
+     "8-f9Vp"
+    ]
+   },
+   {
+    "n": "Thermal Injury and Anoxia",
+    "ids": [
+     "dKe_rb",
+     "rWrCou",
+     "i90Frl"
+    ]
+   },
+   {
+    "n": "Specimen Collection and Testing",
+    "ids": [
+     "wOzx3W",
+     "WEuh3R"
+    ]
+   }
+  ],
+  "Legal Medicine": [
+   {
+    "n": "Medical jurisprudence",
+    "ids": [
+     "ONAeeI",
+     "Uv6AyX",
+     "-soOnd",
+     "Gl6qlY",
+     "DVEm67",
+     "XeFLuu",
+     "MOwlKr",
+     "wJ5yJz",
+     "5kA3tj",
+     "EG01uG",
+     "MMrOSg",
+     "vIz9RO",
+     "vUh235"
+    ]
+   },
+   {
+    "n": "Philippine medical records, subpoenas and hospital responsibility",
+    "ids": [
+     "jr0_yG",
+     "UGlQS5",
+     "LiMLux",
+     "nOHoCx"
+    ]
+   },
+   {
+    "n": "Thermal injuries — scalds",
+    "ids": [
+     "z39PuS"
+    ]
+   },
+   {
+    "n": "Thermal injuries — burn depth",
+    "ids": [
+     "ZtepuU"
+    ]
+   },
+   {
+    "n": "Deception and detection — hypnosis",
+    "ids": [
+     "Mvobve"
+    ]
+   },
+   {
+    "n": "Forensic identification — historical Bertillon system",
+    "ids": [
+     "AyOCaT"
+    ]
+   },
+   {
+    "n": "Forensic pathology — patterned abrasion",
+    "ids": [
+     "d931FR"
+    ]
+   },
+   {
+    "n": "Death certification",
+    "ids": [
+     "epfuC3"
+    ]
+   },
+   {
+    "n": "Forensic terminology",
+    "ids": [
+     "4EgAB-"
+    ]
+   },
+   {
+    "n": "Definition of legal medicine",
+    "ids": [
+     "XEoEC9"
+    ]
+   },
+   {
+    "n": "Postmortem petechiae",
+    "ids": [
+     "_FiRCP"
+    ]
+   },
+   {
+    "n": "Postmortem decomposition terminology",
+    "ids": [
+     "u6PXC3"
+    ]
+   },
+   {
+    "n": "Medical school admission standards",
+    "ids": [
+     "7mMTmQ"
+    ]
+   },
+   {
+    "n": "Minimum Doctor of Medicine program duration",
+    "ids": [
+     "QQGy6i"
+    ]
+   },
+   {
+    "n": "Qualification of medical board examiners",
+    "ids": [
+     "FBLqJ9"
+    ]
+   },
+   {
+    "n": "Government hospital classification",
+    "ids": [
+     "ts4DL6"
+    ]
+   },
+   {
+    "n": "Emergency clinical coordination and physician in charge",
+    "ids": [
+     "cC__6z"
+    ]
+   },
+   {
+    "n": "Medical school eligibility certification",
+    "ids": [
+     "2ZU9Cx"
+    ]
+   },
+   {
+    "n": "Medical jurisprudence — evidentiary physician-patient privilege",
+    "ids": [
+     "XCP9es"
+    ]
+   },
+   {
+    "n": "Medical jurisprudence — rights upon arrest",
+    "ids": [
+     "YtrMnc"
+    ]
+   },
+   {
+    "n": "Extrajudicial confession",
+    "ids": [
+     "AKzPuT"
+    ]
+   },
+   {
+    "n": "Expert opinion",
+    "ids": [
+     "UePE9s"
+    ]
+   }
+  ],
+  "Forensic medicine": [
+   {
+    "n": "vital reaction",
+    "ids": [
+     "Leh0B2"
+    ]
+   }
+  ],
+  "Medical admission": [
+   {
+    "n": "prior undergraduate degree",
+    "ids": [
+     "vMPyJ9"
+    ]
+   }
+  ]
+ },
+ "short": {}
+}

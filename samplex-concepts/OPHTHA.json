@@ -1,0 +1,599 @@
+{
+ "v": 1,
+ "subject": "OPHTHA",
+ "hashed": true,
+ "note": "Year 3 lessons and concepts. Question ids are hashed with the hub id hash so no source ids are published.",
+ "lessons": {
+  "Glaucoma and eye pressure": [
+   {
+    "n": "Glaucoma diagnosis, angle mechanisms and definitive management",
+    "ids": [
+     "ciY_vU",
+     "-jbzV9",
+     "dofo7B",
+     "ER0yNJ",
+     "qbQuMG",
+     "deTyMP",
+     "wO708X",
+     "gxVmP4",
+     "s9g4ot",
+     "bSky0e",
+     "HMKXrE",
+     "GCyBDH",
+     "PUf8DR",
+     "k-Ueff",
+     "T_ya6N",
+     "Nj48Cm",
+     "lx6W6r",
+     "2MI66t",
+     "Gdw0KQ"
+    ]
+   },
+   {
+    "n": "Retina, Glaucoma, and Cataract",
+    "ids": [
+     "4jqBNb",
+     "7pR36K",
+     "YlaE6C",
+     "vz4xUs"
+    ]
+   },
+   {
+    "n": "Acute ocular hypertension",
+    "ids": [
+     "pm9n6m",
+     "gIXiDV"
+    ]
+   },
+   {
+    "n": "Circumferential peripheral anterior synechiae: secondary angle-closure glaucoma",
+    "ids": [
+     "f-MCHZ"
+    ]
+   }
+  ],
+  "Retina and vitreous": [
+   {
+    "n": "Blurred vision",
+    "ids": [
+     "8ArL6N",
+     "shT06c",
+     "mh3zMJ",
+     "8M-PBW",
+     "wtFTet",
+     "RSB6dT",
+     "YcEkdD",
+     "3kFAdC",
+     "-dIedT",
+     "NmGpdn",
+     "UFN4fn",
+     "jY6hel",
+     "b21WTk",
+     "oWyrTv",
+     "FIqv0Y",
+     "fpQjAs",
+     "QDDqRE",
+     "V8Uu2z",
+     "mvmo9M"
+    ]
+   },
+   {
+    "n": "Retina, Glaucoma, and Cataract",
+    "ids": [
+     "nEzUOT",
+     "KkxkOf",
+     "99W8Oe",
+     "rW4VNS",
+     "BgcUOS",
+     "PKNVOT",
+     "37oH6L",
+     "Nfs-7r",
+     "-G9K7j",
+     "jMvV7v",
+     "sFIYTJ",
+     "RW136K"
+    ]
+   },
+   {
+    "n": "Retinal vasculopathy",
+    "ids": [
+     "_Auuos",
+     "eu9FrK",
+     "Cn2Qsq",
+     "2Poftj",
+     "lPF1KR",
+     "_v18pU",
+     "Ta2fMG",
+     "6JSj21",
+     "1KcD_l"
+    ]
+   },
+   {
+    "n": "Macular disorders and retinal detachment",
+    "ids": [
+     "emuYNa",
+     "qA2-xc",
+     "6mHxYh",
+     "0Z1Alx",
+     "GANK2w",
+     "xY1RLe",
+     "-bb8Mp",
+     "HRuhYp"
+    ]
+   },
+   {
+    "n": "Basic Eye Examination and Clinical Anatomy",
+    "ids": [
+     "3b8zAM",
+     "Au8zAg",
+     "bR779-"
+    ]
+   },
+   {
+    "n": "Visual-loss tempo and diabetic retinal disease treatment priorities",
+    "ids": [
+     "jaf4c5",
+     "bus5mR",
+     "GMiLBd"
+    ]
+   },
+   {
+    "n": "Retinal dystrophy",
+    "ids": [
+     "c1thDY"
+    ]
+   },
+   {
+    "n": "Optic neuritis",
+    "ids": [
+     "Aw2v0o"
+    ]
+   },
+   {
+    "n": "Intravitreal injection: anatomic access site",
+    "ids": [
+     "0h9wX-"
+    ]
+   }
+  ],
+  "Lens and refraction": [
+   {
+    "n": "Lens disease, cataract surgery and scleral inflammation",
+    "ids": [
+     "wktzrt",
+     "RiqjNQ",
+     "_do30i",
+     "TJQEDU",
+     "BkOZBV",
+     "2RACYJ",
+     "2jMZHN",
+     "z53trJ",
+     "p38yDW",
+     "nzs6uP",
+     "coqdSO",
+     "rTcdBa",
+     "tru-Mk",
+     "iNLsDa",
+     "Rzmv7R"
+    ]
+   },
+   {
+    "n": "Eye examination and optical diagnostic instruments",
+    "ids": [
+     "NWpf_n",
+     "o4dZYN",
+     "IfRbnh",
+     "t3SyQ6",
+     "ocGyQ6",
+     "rJ5_SE",
+     "KnUUBS",
+     "_yg4p0"
+    ]
+   },
+   {
+    "n": "Refractive errors and individualized refractive correction/surgery",
+    "ids": [
+     "9AkQl1",
+     "zMuJYn",
+     "YsJG9X",
+     "2dxokf",
+     "0VZfrG",
+     "kB8bYt",
+     "CmCj6H",
+     "8yJn2E"
+    ]
+   },
+   {
+    "n": "Refraction, Cornea, and Orbit",
+    "ids": [
+     "Zeb1Cy",
+     "hPtdDL",
+     "Sll4l2",
+     "nv76l4",
+     "x9tSk4",
+     "bwguk4"
+    ]
+   },
+   {
+    "n": "Retina, Glaucoma, and Cataract",
+    "ids": [
+     "cnfBOT",
+     "Cr3n6A",
+     "UphF7v"
+    ]
+   },
+   {
+    "n": "Refractive laser procedures",
+    "ids": [
+     "hGYvbH",
+     "sdBd89"
+    ]
+   },
+   {
+    "n": "Optic neuritis",
+    "ids": [
+     "Wqcp1Q"
+    ]
+   },
+   {
+    "n": "Soft-contact-lens Pseudomonas adhesion and infectious keratitis",
+    "ids": [
+     "7hUkPA"
+    ]
+   },
+   {
+    "n": "Contact lens overwear",
+    "ids": [
+     "xD6PTZ"
+    ]
+   },
+   {
+    "n": "Cataract surgery: tamsulosin-related intraoperative floppy iris syndrome",
+    "ids": [
+     "6Kya3k"
+    ]
+   }
+  ],
+  "Cornea, conjunctiva and red eye": [
+   {
+    "n": "Red-eye localization and sight-threatening differential",
+    "ids": [
+     "dVRobE",
+     "A-UiME",
+     "vjMSMk",
+     "zFB_tQ",
+     "Ueqh6a",
+     "oDho7f",
+     "MG8jEd",
+     "0tlEoD",
+     "gEcbLc",
+     "mS4s0W",
+     "EC2E7m",
+     "dLVp1f",
+     "mkGJbq",
+     "wfJpny",
+     "gg-0p6"
+    ]
+   },
+   {
+    "n": "Conjunctival and lacrimal disease",
+    "ids": [
+     "0For13",
+     "O9G6to",
+     "Vp_C6a",
+     "uZ0pxZ",
+     "Pn8Eyn",
+     "7b--8T",
+     "wqLZfX",
+     "2HveSh",
+     "J2XyU8",
+     "hexMPU"
+    ]
+   },
+   {
+    "n": "Corneal disease and layer-directed keratoplasty",
+    "ids": [
+     "e_pQ78",
+     "19jfGX",
+     "HtdpYh",
+     "WbgC8m",
+     "3Q5N7e",
+     "2qdu29",
+     "zm3vHu"
+    ]
+   },
+   {
+    "n": "Refraction, Cornea, and Orbit",
+    "ids": [
+     "WbwIFv",
+     "0Hpel0",
+     "Gwi_ky",
+     "qIXO7w",
+     "LrVLIY",
+     "vK13Gz"
+    ]
+   },
+   {
+    "n": "Severe membranous conjunctivitis",
+    "ids": [
+     "hjgp4G",
+     "AHAUZO",
+     "FgIkUl",
+     "TMg-BG"
+    ]
+   },
+   {
+    "n": "Postoperative corneal edema",
+    "ids": [
+     "HxV-mR",
+     "T6i77X"
+    ]
+   },
+   {
+    "n": "Non-necrotizing anterior scleritis — first-line NSAID",
+    "ids": [
+     "DfnFo3"
+    ]
+   },
+   {
+    "n": "Anterior uveitis: inflammatory corneal endothelial deposits",
+    "ids": [
+     "ZJtSYH"
+    ]
+   }
+  ],
+  "Uvea and systemic disease": [
+   {
+    "n": "Uvea and systemic diseases",
+    "ids": [
+     "XUFu2_",
+     "TOQqxc",
+     "m_fxFi",
+     "d1mhPX",
+     "oI0sD-",
+     "CaQ6Ez",
+     "dupWBx",
+     "kmyaA7",
+     "fDr7Us",
+     "o94_3r",
+     "dfTfGA",
+     "snKkrX",
+     "80ZsNd",
+     "JN9W2K",
+     "JDJFV5"
+    ]
+   }
+  ],
+  "Lids, orbit and lacrimal system": [
+   {
+    "n": "Orbital disease localization, orbital infection and thyroid eye disease activity-directed care",
+    "ids": [
+     "Btik62",
+     "fwXaJa",
+     "VKVPHT",
+     "iSrK7W",
+     "ZdZrtU",
+     "4Ikg7-",
+     "I-I3e5",
+     "XnAW6H",
+     "8n3GmE",
+     "n8_9qe",
+     "ALSmxd",
+     "QKTsSw",
+     "onJxW5",
+     "ffnJGm"
+    ]
+   },
+   {
+    "n": "Basic Eye Examination and Clinical Anatomy",
+    "ids": [
+     "O7K2De",
+     "d-Y-DQ",
+     "v-y9Ao",
+     "FFeN8v",
+     "S3g88o",
+     "x9YA8B",
+     "4CVXbH"
+    ]
+   },
+   {
+    "n": "Eyelid disorders and oculoplastic tumor recognition",
+    "ids": [
+     "KCH4zU",
+     "oqlr7t",
+     "ZhsKAW",
+     "V9rmrl",
+     "I-v-8d",
+     "OZ-h8l",
+     "9rEW6s"
+    ]
+   },
+   {
+    "n": "Globe compartments, orbital bony anatomy and foveolar specialization",
+    "ids": [
+     "EHkn7W",
+     "APXV5N",
+     "Jtz5kV",
+     "B2eOHM",
+     "6kNLyV",
+     "bQFwyZ",
+     "VZ7BMU"
+    ]
+   },
+   {
+    "n": "Refraction, Cornea, and Orbit",
+    "ids": [
+     "MVtgF6",
+     "jR-3Fi",
+     "4ITJG9",
+     "ylbbD1",
+     "o9mek_",
+     "VMRR7g"
+    ]
+   },
+   {
+    "n": "Orbital floor trauma",
+    "ids": [
+     "VMFJQz",
+     "n1mm7_",
+     "k36Dfg",
+     "ESARn7"
+    ]
+   },
+   {
+    "n": "Lacrimal assessment",
+    "ids": [
+     "OTWhPT"
+    ]
+   },
+   {
+    "n": "Orbital septum: anatomical barrier",
+    "ids": [
+     "zi2IxD"
+    ]
+   },
+   {
+    "n": "Anterior blepharitis: local antibiotic role",
+    "ids": [
+     "oYHJyJ"
+    ]
+   }
+  ],
+  "Neuro-ophthalmology and strabismus": [
+   {
+    "n": "Visual field measurement: automated perimetry",
+    "ids": [
+     "ded28N",
+     "C5D0Q7"
+    ]
+   },
+   {
+    "n": "Basic Eye Examination and Clinical Anatomy",
+    "ids": [
+     "kBW-88"
+    ]
+   },
+   {
+    "n": "Papilledema",
+    "ids": [
+     "4VS_rs"
+    ]
+   }
+  ],
+  "Eye trauma and emergencies": [
+   {
+    "n": "Mechanical ocular trauma",
+    "ids": [
+     "zqXwwA",
+     "X-DjwI",
+     "mciWmb",
+     "VUlXTL",
+     "LnzSrg",
+     "lRhsGR",
+     "CkHT26",
+     "idI6mn",
+     "FSaEqF"
+    ]
+   },
+   {
+    "n": "Ocular trauma",
+    "ids": [
+     "e27wZe",
+     "3Texn8"
+    ]
+   },
+   {
+    "n": "Ultraviolet corneal injury",
+    "ids": [
+     "iRzxLU"
+    ]
+   },
+   {
+    "n": "Foreign body sensation: slit-lamp evaluation",
+    "ids": [
+     "ctOFyZ"
+    ]
+   }
+  ],
+  "Ocular drugs": [
+   {
+    "n": "Drugs and the eye",
+    "ids": [
+     "jGXtny",
+     "ezW2rF",
+     "K3wjTP",
+     "wyQq7N",
+     "tFVHWH",
+     "lnIVh1",
+     "paHHCA"
+    ]
+   },
+   {
+    "n": "Refraction, Cornea, and Orbit",
+    "ids": [
+     "FjSZG_"
+    ]
+   },
+   {
+    "n": "Optic neuritis",
+    "ids": [
+     "jRtp1Q"
+    ]
+   }
+  ],
+  "Other topics": [
+   {
+    "n": "Basic Eye Examination and Clinical Anatomy",
+    "ids": [
+     "CJDBBg",
+     "R8BsBv",
+     "UG1vDh",
+     "jG71Dg",
+     "oUt890",
+     "Osp89O",
+     "Xk0u8-",
+     "disI__",
+     "qAed_J"
+    ]
+   },
+   {
+    "n": "Optic neuritis",
+    "ids": [
+     "MI_j1S",
+     "ZBx-1Q",
+     "qISO1e",
+     "3eU_1c",
+     "9dcj0Y",
+     "OMuD3W",
+     "fidysW"
+    ]
+   },
+   {
+    "n": "Low vision",
+    "ids": [
+     "x9gind",
+     "zAEgbx"
+    ]
+   },
+   {
+    "n": "Esotropia",
+    "ids": [
+     "5jxt8X"
+    ]
+   },
+   {
+    "n": "Leukocoria",
+    "ids": [
+     "hzPurE"
+    ]
+   },
+   {
+    "n": "Digital eye strain",
+    "ids": [
+     "VeQyrt"
+    ]
+   }
+  ]
+ },
+ "short": {}
+}

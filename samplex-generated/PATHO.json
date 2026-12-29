@@ -560,12 +560,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Superimposed bacterial infection",
-          "rationale": "Dry gangrene is mainly coagulative necrosis from ischemia.",
+          "rationale": "Dry gangrene classically reflects ischemic coagulative necrosis. Wet gangrene is infected necrotic tissue in which microbial and inflammatory enzymes contribute to liquefaction; infection itself can also compromise local perfusion. Wet gangrene requires urgent evaluation. (University of Utah WebPath, CINJ032; Northwell Health, Gangrene.)",
           "choiceRationales": {
-            "A": "**<u>Caseous necrosis of the whole limb</u>**: Caseous necrosis is seen in granulomas, not gangrene.",
-            "B": "**<u>Pure coagulative necrosis</u>**: Pure coagulative necrosis describes dry gangrene.",
-            "C": "**<u>No loss of arterial blood supply</u>**: Both types of gangrene start with loss of blood supply.",
-            "D": "**<u>Superimposed bacterial infection</u>**: Wet gangrene is ischemic necrosis with bacterial infection that adds liquefaction."
+            "A": "Caseous necrosis is a distinct pattern classically associated with tuberculous granulomas.",
+            "B": "Coagulative necrosis predominates in classic dry ischemic gangrene, rather than wet gangrene.",
+            "C": "Reduced tissue perfusion commonly predisposes to gangrene, and infection may itself impair perfusion.",
+            "D": "Superimposed bacterial infection distinguishes wet gangrene from dry ischemic gangrene and can contribute to tissue liquefaction."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1012,12 +1012,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Serous fluid",
-          "rationale": "Mild injury causes serous inflammation with few cells.",
+          "rationale": "A typical uncomplicated burn blister contains thin, clear or pale yellow fluid derived from plasma leaking across injured superficial vessels into separated skin layers. This is serous inflammation, with relatively few inflammatory cells compared with a purulent exudate. (Northeast College Visual Integrated Pathology Laboratory, Inflammation.)",
           "choiceRationales": {
-            "A": "**<u>Pure blood</u>**: Blood is not the fluid of a burn blister.",
-            "B": "**<u>Serous fluid</u>**: Mild injury causes serous inflammation with few cells.",
-            "C": "**<u>Fibrinous exudate</u>**: Fibrinous exudate follows more severe injury and coats serosal surfaces.",
-            "D": "**<u>Purulent exudate</u>**: Purulent exudate is from pyogenic infection."
+            "A": "A hemorrhagic blister can occur with deeper injury, but pure blood is not the typical content of a mild burn blister.",
+            "B": "Serous fluid accumulates when increased vascular permeability allows fluid and proteins into the skin blister cavity.",
+            "C": "Fibrin-rich exudates arise when fibrinogen escapes and polymerizes; this is not the usual mild burn blister fluid.",
+            "D": "Pus contains numerous neutrophils, necrotic debris and inflammatory fluid, typically from infection; an uncomplicated burn blister is not purulent."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -1490,12 +1490,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Fibrinous inflammation",
-          "rationale": "Large leaks let fibrinogen escape and form fibrin on serosal surfaces.",
+          "rationale": "Increased vascular permeability allows fibrinogen into the pericardial space, where fibrin forms rough, shaggy deposits on opposing surfaces. Their motion can generate a friction rub; the deposits can resolve or organize into fibrous adhesions. (University of Utah WebPath CV047, INFL014; UAB PEIR, Fibrinous Pericarditis.)",
           "choiceRationales": {
-            "A": "Thin fluid only.",
-            "B": "Needs pus.",
-            "C": "",
-            "D": "Needs granulomas."
+            "A": "Serous inflammation is characterized by relatively clear fluid rather than prominent surface fibrin.",
+            "B": "Purulent inflammation features a neutrophil-rich exudate with cellular debris.",
+            "C": "Fibrinous inflammation produces the rough, strand-like surface deposits associated with the bread-and-butter gross appearance.",
+            "D": "Granulomatous inflammation is characterized by organized macrophage aggregates, not this gross pattern."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3916,12 +3916,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Lack of differentiation",
-          "rationale": "Pleomorphism, hyperchromasia and atypical mitoses are features.",
+          "rationale": "Anaplasia is marked loss of resemblance to normal differentiated cells and tissue organization. Common morphological features include cellular and nuclear pleomorphism, hyperchromasia and abnormal mitoses; these are associated findings rather than independent definitions. (NCI Dictionary of Cancer Terms, Anaplastic; SEER Informational Guidebook, Histology.)",
           "choiceRationales": {
-            "A": "**<u>Lack of differentiation</u>**: Anaplasia is lack of differentiation with pleomorphism and atypical mitoses.",
-            "B": "**<u>Change of one cell type to another</u>**: Change of cell type is metaplasia.",
-            "C": "**<u>Shrinkage of cells</u>**: Cell shrinkage is atrophy.",
-            "D": "**<u>Increase in cell number</u>**: More cells is hyperplasia."
+            "A": "Anaplastic cells lack recognizable normal differentiation and specialized organization.",
+            "B": "Metaplasia denotes replacement of one differentiated cell type by another.",
+            "C": "Atrophy is a reduction in cell size, often accompanied by reduced tissue mass.",
+            "D": "Hyperplasia is an increase in the number of cells."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

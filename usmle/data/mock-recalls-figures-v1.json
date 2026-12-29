@@ -653,6 +653,15 @@
         "page": 210,
         "sourceItem": "Siddhi Q68"
       }
+    ],
+    "MOCK-RECON-SIDDHI-P212-TOF-DIAGRAM": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60212-1.jpg",
+        "phase": "question",
+        "caption": "Cardiac anatomy diagram (source-supplied analogue).",
+        "page": 212,
+        "sourceItem": "Siddhi Q121"
+      }
     ]
   },
   "displayCorrections": {

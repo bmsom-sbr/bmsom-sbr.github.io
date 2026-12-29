@@ -289,12 +289,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Cell swelling from water entry",
-          "rationale": "Sodium and water accumulate inside the cell.",
+          "rationale": "ATP depletion reduces Na⁺/K⁺-ATPase activity, allowing intracellular sodium to rise and water to enter osmotically. Hydropic swelling is an early, potentially reversible sign of cell injury; persistent hypoxia may progress to irreversible membrane damage and cell death. (PMID1047640, PMID1613511.)",
           "choiceRationales": {
-            "A": "Not the first effect.",
-            "B": "A late change.",
-            "C": "A later sign of death.",
-            "D": ""
+            "A": "Programmed cell death is not the immediate osmotic consequence of sodium-pump failure.",
+            "B": "Calcium salt deposition in damaged tissue is dystrophic calcification, not the initial response to pump failure.",
+            "C": "Pyknosis and karyorrhexis are nuclear changes associated with cell death rather than early reversible injury.",
+            "D": "Impaired sodium extrusion promotes sodium and water accumulation, increasing cell volume."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -349,12 +349,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Lytic enzymes are denatured",
-          "rationale": "Denatured enzymes cannot break down the dead cells.",
+          "rationale": "Protein denaturation, including impairment of intracellular lytic enzymes, delays proteolysis after cell death. Thus tissue architecture and ghost-like cell contours can persist despite loss of nuclei and viability. Inflammatory cells ultimately digest the remnants; duration depends on tissue and injury. (Duke Pathology 750, Cellular Adaptation, Injury & Death; Ohio State Atlas, Necrosis.)",
           "choiceRationales": {
-            "A": "**<u>The cells are still alive</u>**: The cells in coagulative necrosis are dead.",
-            "B": "**<u>Lytic enzymes are denatured</u>**: Denatured enzymes cannot digest the dead cells, so outlines persist.",
-            "C": "**<u>Calcium is deposited in the cells</u>**: Calcification is a late change and does not preserve outlines.",
-            "D": "**<u>Neutrophils never reach the area</u>**: Neutrophils do arrive and eventually clear the dead cells."
+            "A": "Remaining outlines do not indicate viability; necrotic cells lose nuclei and function.",
+            "B": "Denaturation slows enzymatic digestion of the nonviable tissue and permits temporary preservation of its architecture.",
+            "C": "Dystrophic calcification may develop in some damaged tissues but is not required to preserve the outlines.",
+            "D": "Inflammatory cells can infiltrate the lesion and eventually remove necrotic debris."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -409,12 +409,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Neutrophil enzymes digest the tissue",
-          "rationale": "Pus is liquefied tissue plus neutrophils.",
+          "rationale": "Bacterial abscesses recruit abundant neutrophils. Hydrolytic enzymes released by inflammatory cells, and sometimes by microbes, digest dead tissue into a fluid collection containing inflammatory cells, necrotic debris and exudate. This is liquefactive necrosis. (Duke Pathology, Cell Injury I; UAB PEIR Lung Abscess.)",
           "choiceRationales": {
-            "A": "**<u>Tissue proteins are denatured in place</u>**: Protein denaturation in place is coagulative necrosis.",
-            "B": "**<u>Neutrophil enzymes digest the tissue</u>**: Pus is tissue liquefied by neutrophil enzymes, plus neutrophils.",
-            "C": "**<u>Fat is saponified by released lipase</u>**: Lipase saponification is fat necrosis.",
-            "D": "**<u>Caseous material forms in a granuloma</u>**: Caseous material in granulomas is caseous necrosis."
+            "A": "Denaturation that delays digestion favors coagulative rather than liquefactive necrosis.",
+            "B": "Neutrophil-derived hydrolytic enzymes help liquefy tissue in a suppurative infection.",
+            "C": "Lipase-mediated breakdown of adipose tissue and calcium soap formation characterize enzymatic fat necrosis.",
+            "D": "Caseating granulomas exhibit granular, amorphous necrotic debris rather than the typical fluid purulent center of a bacterial abscess."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -5611,12 +5611,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Elastase from leukocytes",
-          "rationale": "Protease-antiprotease imbalance destroys alveolar walls. Oxidants in smoke also block antiprotease.",
+          "rationale": "Cigarette smoke promotes inflammatory cell recruitment and oxidative stress. Neutrophil and macrophage proteases degrade extracellular matrix, while oxidation can reduce alpha-1 antitrypsin's protective activity. This protease–antiprotease imbalance contributes to irreversible alveolar wall loss; it is not the sole mechanism of smoking-related lung damage. (PMIDs 316188, 316187, 3536550, 17003475.)",
           "choiceRationales": {
-            "A": "**<u>Fibrosis of the alveolar walls</u>**: Emphysema destroys alveolar walls without significant fibrosis.",
-            "B": "**<u>Direct dissolution of collagen</u>**: Smoke does not directly dissolve collagen.",
-            "C": "**<u>Elastase from leukocytes</u>**: Recruited neutrophils and macrophages release elastase, and oxidants block antiprotease.",
-            "D": "**<u>Blocking of surfactant production</u>**: Surfactant loss is not the mechanism of emphysema."
+            "A": "Fibrotic airway remodeling may coexist with COPD, but alveolar wall destruction and enlarged airspaces define emphysema.",
+            "B": "Matrix degradation is mediated through inflammatory and proteolytic pathways rather than direct chemical dissolution of collagen.",
+            "C": "Leukocyte proteases contribute to elastin damage, particularly when antiprotease protection is impaired.",
+            "D": "Surfactant impairment is not the characteristic mechanism explaining emphysematous destruction of alveolar septa."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

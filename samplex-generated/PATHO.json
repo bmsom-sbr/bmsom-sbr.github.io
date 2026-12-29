@@ -2036,12 +2036,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "About 3 mm to 1 cm",
-          "rationale": "Petechiae are smaller; ecchymoses are larger.",
+          "rationale": "Purpura in the narrower size-based terminology are nonblanching hemorrhagic spots approximately 3–10 mm across. Smaller pinpoint lesions are petechiae and larger bruises are ecchymoses. The word purpura can also broadly refer to cutaneous bleeding of any size; the precise size cutoffs vary between references. (NHLBI A-TREAT protocol, bleeding sign definitions.)",
           "choiceRationales": {
-            "A": "Ecchymoses.",
-            "B": "Skin and mucosa too.",
-            "C": "Petechiae.",
-            "D": ""
+            "A": "Lesions exceeding 2 cm are generally ecchymoses.",
+            "B": "Extravasated blood may be visible in skin or mucosa; purpura is not limited to internal organs.",
+            "C": "These pinpoint spots are petechiae.",
+            "D": "The conventional intermediate size category is approximately 3–10 mm."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -3827,12 +3827,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Tissues from several germ layers",
-          "rationale": "It arises from totipotent germ cells. Skin, hair and teeth are typical.",
+          "rationale": "A mature cystic teratoma is a germ cell neoplasm containing differentiated tissue types derived from multiple embryonic germ layers. Typical components include squamous epithelium with hair follicles and sebaceous glands as well as fat, cartilage or bone; endoderm-derived tissue can also occur. Mature tissue distinguishes this pattern from immature teratoma, which contains embryonal elements. (PMIDs 28394114, 25665999.)",
           "choiceRationales": {
-            "A": "Not a teratoma.",
-            "B": "Not a teratoma.",
-            "C": "That is a choristoma.",
-            "D": ""
+            "A": "Glandular epithelium may be present but a mature cystic teratoma is not defined by an exclusively glandular composition.",
+            "B": "Smooth muscle can occur as a differentiated component, but a tumor exclusively of smooth muscle would not establish the diagnosis.",
+            "C": "Histologically normal tissue misplaced at another site is classically called a choristoma; that finding alone does not establish this germ cell neoplasm.",
+            "D": "Differentiated derivatives of multiple germ layers are characteristic of a mature teratoma."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -4429,12 +4429,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Initiating mutation",
-          "rationale": "Driver mutations confer cancer hallmarks; the first one is the initiating mutation.",
+          "rationale": "An initiating mutation is the first relevant driver alteration in the modeled sequence of tumor development. A driver contributes to the neoplastic phenotype; additional alterations may be needed for malignant progression. A synonymous mutation is not inherently neutral because it can affect splicing or gene expression; an inherited variant may confer predisposition. The term that specifically denotes the initiating event is B. (NCI Dictionary of Cancer Terms, driver mutation; PMID 24630730.)",
           "choiceRationales": {
-            "A": "**<u>Passenger mutation</u>**: Passenger mutations are neutral changes that do not give a growth advantage.",
-            "B": "**<u>Initiating mutation</u>**: The initiating mutation is the first driver mutation; cells carrying it can be found years before cancer is diagnosed.",
-            "C": "**<u>Germline polymorphism</u>**: A germline polymorphism is a normal inherited variant, not a cancer-starting driver.",
-            "D": "**<u>Silent mutation</u>**: A silent mutation does not change the protein."
+            "A": "A passenger is carried along during tumor evolution without itself conferring a selective advantage in that context.",
+            "B": "Initiating mutation denotes the initial driver event in the model of tumor formation.",
+            "C": "A germline variant is inherited; certain inherited variants predispose to cancer, but the term does not specify the initiating driver event.",
+            "D": "A synonymous change preserves the encoded amino acid, yet may affect splice regulation or expression. It is not the specific term for the first driver."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -5642,12 +5642,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Alcohol dehydrogenase in hepatocytes",
-          "rationale": "CYP2E1 becomes important with heavy drinking.",
+          "rationale": "The major route of ethanol clearance is hepatic oxidation: cytosolic alcohol dehydrogenase converts ethanol into acetaldehyde, and aldehyde dehydrogenase subsequently converts acetaldehyde into acetate. The microsomal CYP2E1 pathway contributes more at high ethanol concentrations and after chronic exposure; catalase is generally a smaller route. (PMIDs 32338108, 562604.)",
           "choiceRationales": {
-            "A": "Not the main step.",
-            "B": "",
-            "C": "Minor pathway.",
-            "D": "Induced with chronic drinking."
+            "A": "Aldehyde dehydrogenase metabolizes the intermediate acetaldehyde, not most of the initial ethanol.",
+            "B": "Cytosolic alcohol dehydrogenase in liver cells catalyzes the principal oxidation of ethanol.",
+            "C": "Catalase can oxidize ethanol using hydrogen peroxide, but is usually a minor hepatic pathway.",
+            "D": "The inducible microsomal pathway contributes, particularly at high concentrations, but is not the only or usual principal route."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

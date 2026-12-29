@@ -6064,7 +6064,7 @@
           "topic": "Environmental Pathology",
           "lectureLabel": "Environmental Pathology",
           "questionType": "MCQ",
-          "stem": "For the general population, the most important source of cadmium exposure is:",
+          "stem": "Among nonsmokers without occupational exposure, the usual major source of cadmium exposure is:",
           "choices": {
             "A": "Drinking water",
             "B": "Food",
@@ -6073,12 +6073,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Food",
-          "rationale": "Food is the most important source of cadmium for most people.",
+          "rationale": "Cadmium enters the food chain from soil and water and accumulates in some crops and animal tissues. Diet is ordinarily the largest exposure route for nonsmokers without occupational contact. Tobacco smoke or contaminated workplace dust can dominate in other groups. (ATSDR Toxicological Profile for Cadmium, 2012, section 6.5; FDA Dental Amalgam Fillings.)",
           "choiceRationales": {
-            "A": "**<u>Drinking water</u>** and **<u>Indoor air</u>**: Water and indoor air contribute less than food.",
-            "C": "**<u>Drinking water</u>** and **<u>Indoor air</u>**: Water and indoor air contribute less than food.",
-            "B": "**<u>Food</u>**: Food is the most important source of cadmium for the general population.",
-            "D": "**<u>Dental amalgam</u>**: Dental amalgam contains mercury, not cadmium."
+            "A": "Water may contribute, especially with local contamination, but diet usually dominates in this group.",
+            "B": "Food is usually the principal cadmium source when smoking and occupational exposure are absent.",
+            "C": "Inhaled cadmium can be important near contamination or in tobacco smoke; typical nonsmoker dietary exposure predominates.",
+            "D": "Standard dental amalgam uses mercury with a metal alloy; it is not the usual cadmium source."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -6188,7 +6188,7 @@
           "topic": "Environmental Pathology",
           "lectureLabel": "Environmental Pathology",
           "questionType": "MCQ",
-          "stem": "Organochlorines such as DDT, PCBs and dioxin cause disease mainly by:",
+          "stem": "Which listed mechanism can contribute to endocrine disruption by some persistent organochlorines, such as DDT metabolites, PCBs and dioxin?",
           "choices": {
             "A": "Anti-estrogen or anti-androgen effects",
             "B": "Irreversibly inhibiting acetylcholinesterase",
@@ -6197,12 +6197,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Anti-estrogen or anti-androgen effects",
-          "rationale": "Organochlorines (DDT, PCBs, dioxin) act as endocrine disruptors.",
+          "rationale": "Endocrine effects depend on the chemical and congener. The persistent DDT metabolite p,p′-DDE antagonizes the androgen receptor; some PCBs modulate steroid receptors, and dioxin-like compounds activate the aryl hydrocarbon receptor (AhR), potentially disrupting estrogen signaling. These mechanisms are not shared by every organochlorine and do not account for all their toxic effects. (PMIDs 7791873, 11275356, 28501025, 10022276.)",
           "choiceRationales": {
-            "A": "**<u>Anti-estrogen or anti-androgen effects</u>**: Most organochlorines disrupt hormone balance through anti-estrogenic or anti-androgenic activity.",
-            "B": "**<u>Irreversibly inhibiting acetylcholinesterase</u>**: Acetylcholinesterase inhibition is the action of organophosphates.",
-            "C": "**<u>Blocking oxygen binding to hemoglobin</u>**: Blocking oxygen binding is the action of carbon monoxide.",
-            "D": "**<u>Cross-linking DNA strands</u>**: DNA cross-linking is not their main action."
+            "A": "Some compounds interfere with androgen or estrogen signaling by direct receptor antagonism or receptor cross-talk; the mechanism varies by compound.",
+            "B": "Acetylcholinesterase inhibition is characteristic of organophosphate poisoning, not the shared endocrine mechanism here.",
+            "C": "Carbon monoxide competes with oxygen for hemoglobin binding; that is not endocrine disruption.",
+            "D": "DNA cross-linking is typical of some alkylating agents and is not the described hormonal mechanism."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -6446,12 +6446,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Bone marrow and gonads",
-          "rationale": "Rapidly dividing cells are hit hardest.",
+          "rationale": "Marrow precursors and many gonadal germ cells are particularly radiosensitive. DNA damage can cause cell death or loss of reproductive capacity; proliferating cells commonly show greater vulnerability, but this is not a universal rule (mature lymphocytes are also highly sensitive). Mature muscle and mineralized bone are relatively resistant to acute cell killing, yet all tissues may be injured depending on dose, fractionation and tissue response. (IAEA Radiation Protection, Module 2; PMID30179733.)",
           "choiceRationales": {
-            "A": "**<u>Bone marrow and gonads</u>**: Rapidly dividing cells such as marrow, lymphoid tissue and gonads are hit hardest.",
-            "B": "**<u>Skeletal muscle fibers</u>**, **<u>Mature cortical bone</u>** and **<u>Neurons of the brain</u>**: Muscle, mature bone and neurons divide rarely and are radioresistant.",
-            "C": "**<u>Skeletal muscle fibers</u>**, **<u>Mature cortical bone</u>** and **<u>Neurons of the brain</u>**: Muscle, mature bone and neurons divide rarely and are radioresistant.",
-            "D": "**<u>Skeletal muscle fibers</u>**, **<u>Mature cortical bone</u>** and **<u>Neurons of the brain</u>**: Muscle, mature bone and neurons divide rarely and are radioresistant."
+            "A": "Marrow progenitors and differentiating germ cells are especially vulnerable to radiation-induced cell loss.",
+            "B": "Mature muscle fibers are comparatively resistant to acute cell killing, not immune to radiation injury.",
+            "C": "Mature mineralized bone is less acutely sensitive than marrow precursors; bone can still be injured.",
+            "D": "Many mature neurons are relatively resistant to immediate direct cell killing; high-dose radiation may damage neural and vascular tissues."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -6495,7 +6495,7 @@
           "topic": "Environmental Pathology",
           "lectureLabel": "Environmental Pathology",
           "questionType": "MCQ",
-          "stem": "The first organ system affected by ionizing radiation is the:",
+          "stem": "Among the listed organ systems, which has a characteristic acute whole-body radiation syndrome at the lowest absorbed doses?",
           "choices": {
             "A": "Central nervous system",
             "B": "Hematopoietic system",
@@ -6504,12 +6504,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Hematopoietic system",
-          "rationale": "Rapidly dividing hematopoietic cells are the first to suffer radiation injury.",
+          "rationale": "After short-duration penetrating irradiation of most or all of the body, injury to hematopoietic precursors produces the marrow syndrome at lower absorbed doses than the gastrointestinal or cardiovascular/CNS syndromes. CDC describes the full marrow syndrome typically around 0.7–10 Gy, with mild effects possible at lower doses; syndrome boundaries overlap. This is a dose relationship, not a universal chronological order of all radiation injuries. (CDC, Acute Radiation Syndrome: Information for Clinicians.)",
           "choiceRationales": {
-            "A": "**<u>Central nervous system</u>**: The CNS is affected only by very high doses.",
-            "B": "**<u>Hematopoietic system</u>**: The hematopoietic system is affected first; leukemia is a later example.",
-            "C": "**<u>Skeletal system</u>** and **<u>Respiratory system</u>**: Bone and lung are less radiosensitive than marrow.",
-            "D": "**<u>Skeletal system</u>** and **<u>Respiratory system</u>**: Bone and lung are less radiosensitive than marrow."
+            "A": "Cardiovascular/CNS syndrome occurs with very high whole-body doses; other CNS injury patterns can occur under different exposure conditions.",
+            "B": "Loss of marrow progenitors may produce cytopenias, infection and bleeding at lower whole-body doses than the other classic acute syndromes.",
+            "C": "Mature bone is comparatively less susceptible to acute cell loss; skeletal injury can follow other dose patterns.",
+            "D": "Lung tissue can develop radiation pneumonitis or fibrosis after thoracic exposure, but this is not the lowest-dose classic acute whole-body syndrome."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

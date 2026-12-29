@@ -1306,6 +1306,10 @@
       clusters.sort(function (u, v) { return lo(u) - lo(v) || (u.lesson < v.lesson ? -1 : u.lesson > v.lesson ? 1 : 0) || (u.uncl ? 2 : u.rx ? 1 : 0) - (v.uncl ? 2 : v.rx ? 1 : 0) || v.n - u.n || (u.label < v.label ? -1 : 1); });
       clusters.forEach(function (c, k) { c.id = 'cl' + k; c.k = k; });
       SB.clusters = clusters; SB.ready = true; SB.none = !clusters.length; SBC[key] = SB;
+      if (year3Subject(subj)) try {
+        var nL = Object.keys(clusters.reduce(function (o, c) { o[c.lesson] = 1; return o; }, {})).length, hd = document.getElementById('sxSub'), tn = hd && hd.firstChild;
+        if (tn && tn.nodeType === 3) tn.nodeValue = tn.nodeValue.replace(/[\d,]+ lessons/, nL + ' lessons');
+      } catch (e) {}
       if (mounted && mounted.subj === subj && SUBJ === subj && S.tab === 'sbr') all();
       var mySB = SB;
       genLoad(subj, function (g) {

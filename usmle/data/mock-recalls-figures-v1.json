@@ -662,6 +662,42 @@
         "page": 212,
         "sourceItem": "Siddhi Q121"
       }
+    ],
+    "MOCK-RECON-ANUSHA-P214-OVULATION-TEMP": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60215-1.jpg",
+        "phase": "question",
+        "caption": "Basal body temperature over the cycle (source-supplied analogue).",
+        "page": 215,
+        "sourceItem": "Anusha Q10"
+      }
+    ],
+    "MOCK-RECON-ANUSHA-P215-BCC-PHOTO": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60215-2.jpg",
+        "phase": "question",
+        "caption": "Nasal skin lesion (source-supplied analogue).",
+        "page": 215,
+        "sourceItem": "Anusha Q19"
+      }
+    ],
+    "MOCK-RECON-ANUSHA-P216-ASCARIS-IMAGE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60217-1.jpg",
+        "phase": "question",
+        "caption": "Adult nematode specimens (source-supplied analogue).",
+        "page": 217,
+        "sourceItem": "Anusha Q46"
+      }
+    ],
+    "MOCK-RECON-ANUSHA-P217-MEDIAL-MEDULLA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60217-2.jpg",
+        "phase": "rationale",
+        "caption": "Medullary vascular lesion territories (source-supplied analogue).",
+        "page": 217,
+        "sourceItem": "Anusha Q55"
+      }
     ]
   },
   "displayCorrections": {

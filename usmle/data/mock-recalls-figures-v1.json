@@ -392,6 +392,13 @@
         "caption": "Rhythm strip",
         "page": 40,
         "sourceItem": "2014 Q469"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60282-0.jpg",
+        "phase": "rationale",
+        "caption": "Annotated comparison of irregular and normal rhythm strips.",
+        "page": 282,
+        "sourceItem": "Unnamed review set beginning PDF p. 282 Q3"
       }
     ],
     "MOCK-RECON-A2014-Q494": [
@@ -1372,6 +1379,49 @@
         "caption": "Source illustration of a lipid-soluble hormone entering a target cell and regulating transcription via its intracellular receptor.",
         "page": 281,
         "sourceItem": "Unnamed review set Q35 (exhibit continued from p. 280)"
+      }
+    ],
+    "MOCK-RECON-A2014-Q037": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60282-1.jpg",
+        "phase": "rationale",
+        "caption": "Pelvic floor anatomy and puborectalis.",
+        "page": 282,
+        "sourceItem": "Unnamed review set beginning PDF p. 282 Q8"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60282-2.jpg",
+        "phase": "rationale",
+        "caption": "Anorectal angle and sling mechanism.",
+        "page": 282,
+        "sourceItem": "Unnamed review set beginning PDF p. 282 Q8"
+      }
+    ],
+    "MOCK-RECON-UNNAMED3-P282-Q18-MECKEL-VITELLINE-DUCT": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60283-0.jpg",
+        "phase": "question",
+        "caption": "Gross intestinal specimen.",
+        "page": 283,
+        "sourceItem": "Unnamed review set beginning PDF p. 282 Q18"
+      }
+    ],
+    "MOCK-RECON-UNNAMED3-P283-Q20-DIVERTICULITIS-CT": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60283-1.jpg",
+        "phase": "question",
+        "caption": "Axial abdominal CT with arrows from the source exhibit.",
+        "page": 283,
+        "sourceItem": "Unnamed review set beginning PDF p. 282 Q20"
+      }
+    ],
+    "MOCK-RECON-UNNAMED3-P283-Q30-TINEA-CORPORIS-KOH": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60283-2.jpg",
+        "phase": "rationale",
+        "caption": "Source Wood-lamp example; not a definitive diagnostic image for tinea corporis.",
+        "page": 283,
+        "sourceItem": "Unnamed review set beginning PDF p. 282 Q30"
       }
     ]
   },

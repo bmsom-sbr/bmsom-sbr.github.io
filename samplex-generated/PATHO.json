@@ -8537,12 +8537,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Friable, bulky vegetations containing organisms",
-          "rationale": "Vegetations on heart valves are the classic hallmark of infective endocarditis.",
+          "rationale": "Infective endocarditis classically produces infected valvular vegetations containing fibrin, platelets, microorganisms and varying inflammation, sometimes with tissue destruction. Noninfectious diseases can also produce vegetations, and absence of a visible vegetation does not exclude early infection. Clinical diagnosis integrates microbiologic findings, imaging and other criteria. (2023 ESC endocarditis guideline.)",
           "choiceRationales": {
-            "A": "**<u>Friable, bulky vegetations containing organisms</u>**: Infective endocarditis forms friable, bulky, destructive vegetations of fibrin, inflammatory cells and organisms.",
-            "B": "**<u>Small, warty, sterile vegetations along the lines of closure</u>**: Small warty sterile vegetations along closure lines are seen in rheumatic fever.",
-            "C": "**<u>Small sterile vegetations on both surfaces of the valve</u>**: Small sterile vegetations on both valve surfaces are Libman-Sacks endocarditis of lupus.",
-            "D": "**<u>Sterile fibrin deposits in a patient with cancer</u>**: Sterile fibrin deposits in debilitated or cancer patients are nonbacterial thrombotic endocarditis."
+            "A": "Friable infected vegetations, sometimes with abscess or valve destruction, are the characteristic morphologic pattern.",
+            "B": "Small sterile verrucae along valve closure lines are associated with rheumatic valvulitis.",
+            "C": "Sterile vegetations on either or both valve surfaces can occur in Libman–Sacks endocarditis.",
+            "D": "Sterile platelet–fibrin deposits associated with malignancy suggest nonbacterial thrombotic endocarditis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -11715,12 +11715,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Entamoeba histolytica",
-          "rationale": "Trophozoites may contain ingested red cells.",
+          "rationale": "Invasive Entamoeba histolytica can extend beneath the mucosal surface, creating a narrow ulcer opening with wider submucosal involvement. Trophozoites may be found at the ulcer margin and may contain erythrocytes. This morphology is suggestive, not definitive; species-specific testing can help distinguish pathogenic E. histolytica from similar-looking organisms. (PMIDs 18691843, 26549061; CDC DPDx Amebiasis.)",
           "choiceRationales": {
-            "A": "**<u>Shigella dysenteriae</u>**: Shigella causes superficial ulcers.",
-            "B": "**<u>Salmonella enterica Typhi</u>**: Typhoid causes oval ulcers over Peyer patches.",
-            "C": "**<u>Entamoeba histolytica</u>**: Amebae undermine the mucosa to form flask-shaped ulcers.",
-            "D": "**<u>Vibrio cholerae</u>**: Cholera does not cause ulcers."
+            "A": "Shigella may cause inflammatory and ulcerative colitis but does not characteristically produce the classic flask-shaped amebic lesion.",
+            "B": "Enteric fever classically causes ulceration over lymphoid tissue, particularly ileal Peyer patches.",
+            "C": "Submucosal spread of invasive trophozoites can produce the classic flask-shaped ulcer.",
+            "D": "Cholera causes mainly toxin-driven secretory diarrhea rather than invasive ulcerative colitis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -11744,12 +11744,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Raises enterocyte cAMP",
-          "rationale": "The bowel looks almost normal. Chloride secretion follows.",
+          "rationale": "Cholera toxin ADP-ribosylates Gs alpha, promoting persistent adenylyl cyclase activity and increasing enterocyte cAMP. PKA-mediated CFTR activation drives chloride secretion; water follows osmotically. Profuse watery diarrhea can occur without major mucosal destruction. (PMIDs 2112955, 30624615.)",
           "choiceRationales": {
-            "A": "**<u>Destroys the villi</u>**, **<u>Invades the colonic mucosa</u>** and **<u>Causes deep ulcers</u>**: The bowel looks almost normal, with no villous loss, invasion or ulcers.",
-            "B": "**<u>Destroys the villi</u>**, **<u>Invades the colonic mucosa</u>** and **<u>Causes deep ulcers</u>**: The bowel looks almost normal, with no villous loss, invasion or ulcers.",
-            "C": "**<u>Raises enterocyte cAMP</u>**: Cholera toxin raises cAMP, driving chloride and water secretion.",
-            "D": "**<u>Destroys the villi</u>**, **<u>Invades the colonic mucosa</u>** and **<u>Causes deep ulcers</u>**: The bowel looks almost normal, with no villous loss, invasion or ulcers."
+            "A": "Villous destruction is not necessary for toxin-mediated secretion.",
+            "B": "The classic secretory mechanism is not invasive colitis.",
+            "C": "Increased cAMP stimulates electrolyte secretion through CFTR, with osmotic fluid loss.",
+            "D": "Deep mucosal ulcers are not the characteristic cause of cholera's watery diarrhea."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -12879,12 +12879,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Epiphysis near the knee",
-          "rationale": "Giant cell tumor: epiphysis, around the knee.",
+          "rationale": "In skeletally mature patients, giant cell tumor of bone typically involves the epiphysiometaphyseal region of a long bone, reaching the subchondral bone near the articular surface. Distal femur and proximal tibia are frequent locations. The classic epiphyseal location is not exclusive, and the exact initial origin may be metaphyseal. (PMIDs 16951117, 27073530, 7327070.)",
           "choiceRationales": {
-            "A": "**<u>Epiphysis near the knee</u>**: Giant cell tumor arises in the epiphysis, mostly around the knee (distal femur, proximal tibia).",
-            "B": "**<u>Diaphysis of the tibia</u>**: The diaphysis is the usual site of Ewing sarcoma.",
-            "C": "**<u>Metaphysis of the humerus</u>**: The metaphysis is the usual site of osteosarcoma.",
-            "D": "**<u>Medullary cavity of the ribs</u>**: Ribs are not the usual site."
+            "A": "An eccentric subarticular lesion around the knee in a mature skeleton is the classic location.",
+            "B": "An isolated diaphyseal lesion is atypical for conventional giant cell tumor of bone.",
+            "C": "Pure metaphyseal lesions can occur but are less typical than epiphysiometaphyseal involvement.",
+            "D": "Rib lesions are possible but not the typical location."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

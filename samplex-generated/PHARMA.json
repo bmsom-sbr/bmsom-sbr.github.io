@@ -34673,11 +34673,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "An altered PBP (PBP2a)",
-          "rationale": "PBP2a binds beta-lactams poorly, so cell wall synthesis continues.",
+          "rationale": "Methicillin resistance in S. aureus is usually mediated by mecA-encoded PBP2a, a penicillin-binding protein that continues peptidoglycan cross-linking despite exposure to most beta-lactams. Ceftaroline is an important exception because it binds PBP2a. (PMID 17481872; DailyMed Teflaro, section 12.4.)",
           "choiceRationales": {
             "A": "**<u>Loss of outer membrane porins</u>**: Porin loss is a gram-negative mechanism; staphylococci have no outer membrane.",
-            "B": "**<u>A new beta-lactamase enzyme</u>**: Methicillin resists β-lactamase, so a new enzyme is not the cause.",
-            "C": "**<u>An altered PBP (PBP2a)</u>**: mecA encodes PBP2a, which binds β-lactams poorly, so cell wall synthesis continues.",
+            "B": "Penicillinase can inactivate susceptible penicillins, but methicillin was designed to resist staphylococcal penicillinase; PBP2a accounts for classical MRSA resistance.",
+            "C": "The mecA gene encodes a low-affinity penicillin-binding protein, allowing continued cell-wall formation despite most beta-lactams.",
             "D": "**<u>An efflux pump for methicillin</u>**: Efflux is not the mechanism of methicillin resistance."
           },
           "questionBankCategory": "GENERATED",
@@ -34791,12 +34791,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Synergistic",
-          "rationale": "The cell wall agent increases aminoglycoside entry into the bacterium, giving bactericidal synergy against enterococci.",
+          "rationale": "The combination produces bactericidal synergy against susceptible enterococci: cell-wall inhibition facilitates energy-dependent uptake of gentamicin. High-level aminoglycoside resistance can abolish synergy. Ampicillin plus ceftriaxone is an alternative for E. faecalis endocarditis, particularly when aminoglycoside resistance or nephrotoxicity is a concern. (PMIDs 2112537, 6430629, 23392394.)",
           "choiceRationales": {
-            "A": "The effect is greater than either drug alone.",
-            "B": "The effect is more than additive.",
-            "C": "The combination is **<u>synergistic</u>**.",
-            "D": "Antagonism occurs with some **<u>bacteriostatic</u>** plus bactericidal pairs."
+            "A": "Indifference would mean that the combination adds no meaningful antimicrobial activity.",
+            "B": "An additive effect is limited to the combined activity expected from the individual drugs; susceptible enterococci can show a greater-than-additive bactericidal effect.",
+            "C": "Cell-wall inhibition permits increased gentamicin uptake and enhances bacterial killing, provided high-level resistance is absent.",
+            "D": "Antagonism means that one drug reduces the activity of the other, which is not the expected interaction in susceptible enterococci."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -34967,12 +34967,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Ciprofloxacin",
-          "rationale": "Fluoroquinolones and tetracyclines chelate divalent and trivalent cations, greatly reducing absorption.",
+          "rationale": "Ciprofloxacin forms poorly absorbed complexes with polyvalent metal ions in antacids and mineral supplements. Its tablets should be taken at least 2 hours before or 6 hours after products containing magnesium, aluminum, calcium, iron or zinc. This is a timing interaction, not an absolute prohibition on using supplements. (DailyMed ciprofloxacin label, section 2.)",
           "choiceRationales": {
-            "A": "**<u>Linezolid</u>** is not chelated.",
-            "B": "**<u>Amoxicillin</u>** is not chelated.",
-            "C": "**<u>Metronidazole</u>** is not chelated.",
-            "D": "**<u>Ciprofloxacin</u>** chelates cations."
+            "A": "Linezolid does not have this characteristic fluoroquinolone chelation interaction.",
+            "B": "Amoxicillin is a beta-lactam and does not have this characteristic chelation interaction.",
+            "C": "Metronidazole is a nitroimidazole, not a fluoroquinolone with this cation-chelation interaction.",
+            "D": "Metal ions bind oral ciprofloxacin and reduce its absorption; separate the doses rather than taking them together."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -35602,12 +35602,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Ceftaroline",
-          "rationale": "Ceftaroline binds PBP2a; it is called a fifth-generation agent.",
+          "rationale": "Ceftaroline inhibits bacterial cell-wall synthesis through high affinity for essential PBPs, including MRSA's PBP2a. It is labeled for susceptible MRSA-associated acute bacterial skin and skin structure infections; it should not be assumed active against every MRSA isolate or for every infection site. (DailyMed Teflaro, sections 1 and 12.4.)",
           "choiceRationales": {
-            "A": "**<u>Ceftaroline</u>** covers MRSA.",
-            "B": "**<u>Cefepime</u>** does not.",
-            "C": "**<u>Ceftriaxone</u>** does not.",
-            "D": "**<u>Cefazolin</u>** does not."
+            "A": "Ceftaroline binds low-affinity PBP2a and is active against susceptible MRSA.",
+            "B": "Cefepime covers many gram-negative organisms, including Pseudomonas, but does not provide reliable MRSA coverage.",
+            "C": "Ceftriaxone has useful activity against susceptible gram-positive and gram-negative organisms but not MRSA.",
+            "D": "Cefazolin is useful against methicillin-susceptible S. aureus, not MRSA."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -35692,11 +35692,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Piperacillin–tazobactam",
-          "rationale": "Antipseudomonal beta-lactams include piperacillin, ceftazidime, cefepime, aztreonam and carbapenems except ertapenem.",
+          "rationale": "Piperacillin is an extended-spectrum penicillin active against susceptible P. aeruginosa. Tazobactam inhibits some beta-lactamases, but not all resistance mechanisms; treatment depends on infection site, isolate susceptibility and dosing. Ceftazidime, cefepime and selected carbapenems are other antipseudomonal beta-lactams. (DailyMed piperacillin–tazobactam label, microbiology.)",
           "choiceRationales": {
             "A": "**<u>Ampicillin</u>**–sulbactam has no useful activity against Pseudomonas.",
             "B": "**<u>Ceftriaxone</u>** does not cover Pseudomonas; ceftazidime or cefepime does.",
-            "C": "Piperacillin is an antipseudomonal penicillin, and tazobactam protects it from **<u>beta-lactamase</u>**.",
+            "C": "Piperacillin provides the antipseudomonal activity; tazobactam inhibits certain beta-lactamases but does not guarantee susceptibility.",
             "D": "Cefazolin is a first-generation **<u>cephalosporin</u>** without Pseudomonas cover."
           },
           "questionBankCategory": "GENERATED",

@@ -6977,12 +6977,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "A subpleural lesion plus hilar nodes",
-          "rationale": "The lesion usually lies near the fissure between upper and lower lobes.",
+          "rationale": "The Ghon focus is the primary peripheral lung lesion, commonly a caseating granuloma. Lymphatic spread produces granulomatous involvement of the draining hilar nodes; together these form the Ghon complex. The peripheral focus alone is not the complex. (PMC7158196; PMC4448708.)",
           "choiceRationales": {
-            "A": "Miliary spread.",
-            "B": "",
-            "C": "Not the complex.",
-            "D": "Secondary TB."
+            "A": "Miliary nodules represent hematogenous dissemination, not the defining primary focus and draining node combination.",
+            "B": "A peripheral lung focus combined with involved hilar lymph nodes constitutes the Ghon complex.",
+            "C": "Pleural effusion may accompany pulmonary tuberculosis but does not define the complex.",
+            "D": "Apical cavitation is a classic pattern of postprimary pulmonary tuberculosis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -7037,12 +7037,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "IFN-γ from Th1 cells",
-          "rationale": "TNF also helps form granulomas; anti-TNF drugs can reactivate TB.",
+          "rationale": "Th1-derived IFN-γ activates macrophage antimicrobial responses and supports granulomatous containment of M. tuberculosis. This response may control rather than eradicate viable bacilli. TNF supports granuloma formation and maintenance; inhibition of TNF increases the risk of TB reactivation. (PMC7151779; PMID 2647299.)",
           "choiceRationales": {
-            "A": "**<u>IFN-γ from Th1 cells</u>**: IFN-γ from Th1 cells activates macrophages to kill and wall off the bacilli.",
-            "B": "**<u>IL-4 from Th2 cells</u>**: IL-4 from Th2 cells does not activate macrophages to kill TB.",
-            "C": "**<u>Complement C5a</u>**: C5a is a chemotactic factor, not the macrophage activator.",
-            "D": "**<u>IgE from plasma cells</u>**: IgE plays no role in TB control."
+            "A": "Th1-derived IFN-γ activates macrophages and enhances their ability to control intracellular mycobacteria.",
+            "B": "IL-4 promotes type 2 immune responses and is not the principal cytokine for classical macrophage activation in TB.",
+            "C": "C5a recruits and activates inflammatory leukocytes but is not the characteristic Th1 signal for mycobacterial control.",
+            "D": "IgE participates primarily in mast-cell-mediated hypersensitivity and antihelminth immunity rather than classical macrophage activation."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -7426,12 +7426,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Foamy alveolar exudate",
-          "rationale": "Risk rises when CD4 falls below 200. The cysts are cup-shaped.",
+          "rationale": "A characteristic lesion in Pneumocystis jirovecii pneumonia is frothy eosinophilic material filling the alveoli. Gomori methenamine silver highlights organism cyst walls, often showing rounded or cup-shaped forms. In adults with HIV, susceptibility increases substantially at CD4 counts below 200 cells/µL, although the count is not a diagnostic cutoff. (PMC7431457; NIH Adult and Adolescent OI Guidelines: Pneumocystis pneumonia.)",
           "choiceRationales": {
-            "A": "**<u>Foamy alveolar exudate</u>**: Pneumocystis fills alveoli with foamy exudate containing silver-stained cup-shaped cysts.",
-            "B": "**<u>Caseating granulomas in the lung</u>**: Caseating granulomas suggest tuberculosis.",
-            "C": "**<u>Lobar consolidation with neutrophils</u>**: Lobar consolidation suggests pneumococcal pneumonia.",
-            "D": "**<u>Ferruginous bodies in the alveoli</u>**: Ferruginous bodies indicate asbestos exposure."
+            "A": "The foamy intra-alveolar material contains Pneumocystis organisms; silver staining helps identify their cyst walls.",
+            "B": "Necrotizing granulomas favor tuberculosis or certain other infections; granulomatous Pneumocystis is unusual.",
+            "C": "Neutrophil-rich lobar consolidation is characteristic of acute bacterial pneumonia, rather than the typical Pneumocystis lesion.",
+            "D": "Ferruginous bodies are iron-coated inhaled fibers, classically asbestos bodies when an asbestos core is identified."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -7606,12 +7606,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Clostridium perfringens",
-          "rationale": "Its alpha toxin destroys cell membranes.",
+          "rationale": "Clostridium perfringens is the classic and most frequent cause of clostridial myonecrosis (gas gangrene). Its major alpha toxin is a phospholipase that damages membranes and contributes to vascular injury and muscle necrosis; other clostridial species can also cause this syndrome. (PMIDs 15019495, 31350831.)",
           "choiceRationales": {
-            "A": "**<u>Clostridioides difficile</u>**: C. difficile causes pseudomembranous colitis.",
-            "B": "**<u>Bacteroides fragilis</u>**: Bacteroides causes anaerobic abscesses.",
-            "C": "**<u>Clostridium perfringens</u>**: C. perfringens alpha toxin destroys cell membranes and causes myonecrosis.",
-            "D": "**<u>Staphylococcus aureus</u>**: S. aureus causes abscesses, not gas gangrene."
+            "A": "C. difficile classically causes antibiotic-associated colitis, sometimes with pseudomembranes.",
+            "B": "B. fragilis is associated with anaerobic polymicrobial infection and abscess formation, not classical clostridial myonecrosis.",
+            "C": "C. perfringens is the classic cause of rapid clostridial myonecrosis.",
+            "D": "S. aureus commonly causes purulent abscesses and other invasive infections, but it is not the classic agent of clostridial myonecrosis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

@@ -7477,7 +7477,7 @@
           "topic": "Infectious Diseases",
           "lectureLabel": "Infectious Diseases",
           "questionType": "MCQ",
-          "stem": "Cryptococcus neoformans is best seen with:",
+          "stem": "Which listed methods characteristically demonstrate the polysaccharide capsule of Cryptococcus neoformans?",
           "choices": {
             "A": "India ink or mucicarmine",
             "B": "Giemsa stain for spores",
@@ -7486,12 +7486,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "India ink or mucicarmine",
-          "rationale": "It causes meningitis in immunocompromised people. Both show its thick capsule.",
+          "rationale": "India ink produces a dark background surrounding the unstained capsule; mucicarmine stains capsular mucopolysaccharides red in tissue sections. GMS and PAS highlight the yeast wall. No single stain detects all cases: organisms with poorly developed capsules can be missed. These are morphology methods, not a claim of superior sensitivity compared with antigen assays or culture. (Pulmonary tissue studies PMIDs 21214404, 3541845; antigen assay validation PMID 24378231.)",
           "choiceRationales": {
-            "A": "**<u>India ink or mucicarmine</u>**: India ink and mucicarmine highlight the thick capsule of Cryptococcus.",
-            "B": "**<u>Giemsa stain for spores</u>**: Giemsa does not show the capsule well.",
-            "C": "**<u>Ziehl-Neelsen acid-fast stain</u>**: Ziehl-Neelsen is for acid-fast bacilli.",
-            "D": "**<u>Gram stain</u>**: Gram stain does not show the capsule well."
+            "A": "Negative staining outlines the capsule, while mucicarmine selectively colors the capsular polysaccharides.",
+            "B": "Giemsa may help visualize organisms, but is not the characteristic capsule method for this encapsulated budding yeast.",
+            "C": "Acid-fast staining targets organisms with acid-fast cell walls, classically mycobacteria; it does not demonstrate the cryptococcal capsule.",
+            "D": "Yeast can be visible on Gram stain, but this does not characteristically highlight its capsule."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -11927,7 +11927,7 @@
           "topic": "Renal and Genitourinary",
           "lectureLabel": "Renal and Genitourinary",
           "questionType": "MCQ",
-          "stem": "Post-streptococcal glomerulonephritis shows on electron microscopy:",
+          "stem": "Which characteristic ultrastructural lesion is found in classic post-streptococcal glomerulonephritis?",
           "choices": {
             "A": "Linear IgG along the GBM",
             "B": "Subendothelial wire loops",
@@ -11936,12 +11936,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Subepithelial humps",
-          "rationale": "Serum C3 is low and recovery is usual in children.",
+          "rationale": "Electron microscopy classically demonstrates dome-shaped immune deposits on the epithelial side of the glomerular basement membrane (subepithelial humps). Endocapillary proliferation and neutrophils are often seen on light microscopy, with granular complement and immunoglobulin deposits on immunofluorescence. This pattern supports infection-related GN but is not unique to streptococcal disease; adults may have persistent renal dysfunction. (PMIDs 2191808, 18204367, 21545311.)",
           "choiceRationales": {
-            "A": "Anti-GBM disease.",
-            "B": "Lupus.",
-            "C": "Minimal change.",
-            "D": ""
+            "A": "Linear IgG on immunofluorescence is the classic anti-GBM antibody pattern, not the characteristic electron microscopic deposit of post-streptococcal nephritis.",
+            "B": "Large subendothelial immune deposits can produce wire-loop lesions, classically in proliferative lupus nephritis.",
+            "C": "Diffuse foot-process effacement without immune deposits is characteristic of minimal change disease; effacement may accompany other lesions too.",
+            "D": "Subepithelial hump-shaped electron-dense immune deposits are a classic ultrastructural feature of infection-related glomerulonephritis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

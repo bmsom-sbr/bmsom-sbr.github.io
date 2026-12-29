@@ -3735,12 +3735,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Liposarcoma",
-          "rationale": "Malignant mesenchymal tumors end in -sarcoma.",
+          "rationale": "Liposarcoma is a malignant adipocytic mesenchymal neoplasm. Lipoma and lipoblastoma are benign adipocytic neoplasms; liposarcoma has distinct histologic and molecular subtypes. (NCI Dictionary, liposarcoma and lipoma; PMID 40879377.)",
           "choiceRationales": {
-            "A": "A benign childhood tumor.",
-            "B": "Benign.",
-            "C": "Not a term.",
-            "D": ""
+            "A": "Lipoblastoma is a benign tumor with immature adipocytic differentiation.",
+            "B": "Lipoma is a benign tumor composed of mature adipocytes.",
+            "C": "Liposarcoma is the standard name, not lipocarcinoma; carcinoma denotes an epithelial malignancy.",
+            "D": "Liposarcoma is a malignant neoplasm showing adipocytic differentiation."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -5127,12 +5127,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Loss of both ends and fusion",
-          "rationale": "Ring chromosomes may be lost in cell division.",
+          "rationale": "The classic ring chromosome results when terminal chromosomal segments are lost and the remaining ends join. Some rings instead arise by telomeric or subtelomeric fusion without substantial loss of DNA. Ring instability can produce additional rearrangements or ring loss during cell division. (NHGRI Chromosome Abnormalities; PMID 8454286; PMC3309960.)",
           "choiceRationales": {
-            "A": "**<u>Duplication of one chromosome arm</u>**: Duplication of an arm does not form a ring.",
-            "B": "**<u>A single break and an inversion</u>**: An inversion needs two breaks and does not form a ring.",
-            "C": "**<u>Exchange between two chromosomes</u>**: Exchange between chromosomes is a translocation.",
-            "D": "**<u>Loss of both ends and fusion</u>**: Both ends break off and the sticky ends fuse into a ring."
+            "A": "Duplication alone produces an extra copy of a segment, not a circular chromosome.",
+            "B": "An inversion reverses the orientation of a chromosome segment and does not itself establish a ring.",
+            "C": "Exchange between chromosomes describes a translocation, not the classic mechanism of circularization.",
+            "D": "Two terminal breaks followed by fusion of the remaining ends form the classic ring chromosome."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -5458,12 +5458,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "TP53",
-          "rationale": "Patients develop many cancer types at young ages.",
+          "rationale": "Li-Fraumeni syndrome is an inherited cancer-predisposition syndrome caused by germline pathogenic variants in TP53, a tumor suppressor that regulates cellular responses to DNA damage and other stresses. Risk spans multiple malignancies, including sarcomas and breast cancer, often with unusually early onset. (NCI Dictionary, Li-Fraumeni syndrome; NCI hereditary hematologic malignancies PDQ.)",
           "choiceRationales": {
-            "A": "FAP.",
-            "B": "Breast and ovary.",
-            "C": "Retinoblastoma.",
-            "D": ""
+            "A": "Pathogenic germline APC variants cause familial adenomatous polyposis.",
+            "B": "Pathogenic germline BRCA1 variants confer hereditary cancer susceptibility, especially breast cancer, but do not define Li-Fraumeni syndrome.",
+            "C": "Germline RB1 variants confer hereditary retinoblastoma predisposition, not Li-Fraumeni syndrome.",
+            "D": "TP53 encodes p53; germline pathogenic variants cause Li-Fraumeni syndrome."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -6260,12 +6260,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "NAPQI after glutathione runs out",
-          "rationale": "N-acetylcysteine restores glutathione.",
+          "rationale": "Excess acetaminophen increases the burden of the reactive metabolite NAPQI beyond the liver's glutathione-dependent detoxification capacity, causing cellular protein injury and hepatocellular necrosis. Acetylcysteine helps restore glutathione detoxification. (FDA Acetadote prescribing information 2025; FDA Cetylev clinical review.)",
           "choiceRationales": {
-            "A": "Not the mechanism.",
-            "B": "Not the mechanism.",
-            "C": "Not the mechanism.",
-            "D": ""
+            "A": "Typical acetaminophen toxicity results from reactive metabolite injury rather than primary immune-mediated hepatitis.",
+            "B": "Hepatocellular necrosis, not isolated steatosis, is the characteristic injury.",
+            "C": "The main injury is hepatocellular rather than primary bile duct cholestasis.",
+            "D": "Glutathione depletion allows NAPQI-mediated cellular injury."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

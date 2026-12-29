@@ -5038,12 +5038,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Valine replacing glutamate in beta-globin",
-          "rationale": "HbS polymerizes when deoxygenated.",
+          "rationale": "HbS arises from a missense variant that substitutes valine for glutamate at residue 6 of mature beta-globin. The resulting hydrophobic interaction promotes deoxygenated HbS polymerization and red-cell sickling. (NIH MedlinePlus Genetics, HBB gene.)",
           "choiceRationales": {
-            "A": "Not the mutation.",
-            "B": "Alpha-thalassemia.",
-            "C": "",
-            "D": "That is HbC."
+            "A": "The HbS variant is a single amino-acid substitution, not a frameshift.",
+            "B": "Alpha-globin gene deletions can cause alpha-thalassemia, not HbS formation.",
+            "C": "Glutamate-to-valine substitution at mature beta-globin residue 6 permits deoxygenated HbS to polymerize.",
+            "D": "Glutamate-to-lysine at mature beta-globin residue 6 produces hemoglobin C rather than HbS."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -5582,12 +5582,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Aromatic amines",
-          "rationale": "They are excreted in urine and act on the urothelium. 2-naphthylamine is one example.",
+          "rationale": "Tobacco smoke contains carcinogenic aromatic amines, including 4-aminobiphenyl. Hepatic activation produces metabolites delivered by urine to the urothelium, where they can form mutagenic DNA adducts. (PMID 2052611, 7889842.)",
           "choiceRationales": {
-            "A": "An irritant.",
-            "B": "Addictive, not a main carcinogen.",
-            "C": "Not a carcinogen.",
-            "D": ""
+            "A": "Formaldehyde is a reactive carcinogen, but it is not the characteristic tobacco-associated bladder carcinogen listed.",
+            "B": "Nicotine drives dependence; aromatic amine metabolites are the classic urothelial DNA-damaging agents here.",
+            "C": "Carbon monoxide binds hemoglobin and impairs oxygen delivery; it is not the characteristic bladder carcinogen.",
+            "D": "Activated aromatic amines can form DNA adducts in urothelial cells after urinary excretion."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -5791,12 +5791,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Lung cancer",
-          "rationale": "It seeps from the soil into homes. The risk is highest in smokers.",
+          "rationale": "Inhaled radon decay products deposit in the respiratory tract and emit alpha radiation, damaging epithelial DNA and increasing lung cancer risk. Other cancer associations have not been established conclusively. (NCI, Radon and Cancer.)",
           "choiceRationales": {
-            "A": "Aromatic amines.",
-            "B": "Benzene.",
-            "C": "",
-            "D": "Vinyl chloride."
+            "A": "Urinary exposure to aromatic amine metabolites is a classic etiologic association; inhaled radon is linked principally to lung cancer.",
+            "B": "An association of radon with leukemia has been investigated, but evidence is inconclusive.",
+            "C": "Alpha-emitting radon decay products irradiate respiratory epithelium; lung cancer is the established cancer association.",
+            "D": "Hepatic angiosarcoma is classically associated with vinyl chloride, not inhaled radon."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -7457,12 +7457,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Diabetic ketoacidosis",
-          "rationale": "It invades vessels and spreads from the nose to the brain.",
+          "rationale": "Diabetic ketoacidosis predisposes to invasive mucormycosis. Hyperglycemia, acidic conditions and increased available iron favor fungal growth and endothelial invasion, producing thrombosis and tissue necrosis. (PMID 27159390.)",
           "choiceRationales": {
-            "A": "Not linked.",
-            "B": "Not linked.",
-            "C": "Not linked.",
-            "D": ""
+            "A": "Essential hypertension alone is not a characteristic risk factor for mucormycosis.",
+            "B": "Allergic asthma itself is not a classic predisposition; associated immunosuppressive treatment may alter risk.",
+            "C": "Iron deficiency alone is not the classic risk condition; greater bioavailable iron favors Mucorales growth.",
+            "D": "Ketoacidosis increases available iron and facilitates fungal endothelial invasion, making this the classic risk factor among the choices."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

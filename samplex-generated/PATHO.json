@@ -5903,7 +5903,7 @@
           "topic": "Environmental Pathology",
           "lectureLabel": "Environmental Pathology",
           "questionType": "MCQ",
-          "stem": "Mercury vapor released from metallic mercury in amalgams is an occupational hazard mainly for:",
+          "stem": "Which group is occupationally exposed to elemental mercury vapor specifically while handling dental amalgam?",
           "choices": {
             "A": "Coal miners",
             "B": "Dental workers",
@@ -5912,12 +5912,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Dental workers",
-          "rationale": "Metallic mercury vapors from dental amalgams are a hazard for dental workers.",
+          "rationale": "Dental personnel may inhale elemental mercury vapor during amalgam preparation, placement or removal. Exposure depends on handling practices and environmental conditions; occupational exposure does not itself prove mercury toxicity. (FDA, Dental Amalgam Fillings; occupational studies PMIDs 2255875, 20929387.)",
           "choiceRationales": {
-            "A": "**<u>Coal miners</u>**: Coal miners face coal dust (pneumoconiosis).",
-            "B": "**<u>Dental workers</u>**: Elemental mercury in dental amalgams releases vapor, a possible hazard for dental workers.",
-            "C": "**<u>Shipyard workers</u>**: Shipyard workers are classically exposed to asbestos.",
-            "D": "**<u>Battery factory workers</u>**: Battery factory workers are classically exposed to cadmium and lead."
+            "A": "Coal dust is a characteristic mining exposure, not mercury vapor released during dental procedures.",
+            "B": "Dental personnel handle amalgam restorations and may inhale vapor released from elemental mercury during that work.",
+            "C": "Asbestos was historically a notable shipyard exposure; handling dental amalgam is not inherent to shipyard work.",
+            "D": "Battery production may involve lead, cadmium or other chemicals depending on the battery type; the mechanism specified is dental amalgam handling."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -5944,12 +5944,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Methylmercury",
-          "rationale": "Inorganic mercury is converted to methylmercury by bacteria; about 90% of ingested methylmercury is absorbed.",
+          "rationale": "Minamata disease resulted from consumption of seafood containing methylmercury. In the historical Minamata outbreak, methylmercury formed as an industrial by-product of acetaldehyde production and was discharged in wastewater, then accumulated through the aquatic food chain. Although microbial methylation of inorganic mercury also occurs in the environment, it should not replace the documented industrial source in this outbreak. (Japan Ministry of the Environment, Minamata Disease The History and Measures, chapter 2; National Institute for Minamata Disease, Mercury and Minamata Bay.)",
           "choiceRationales": {
-            "A": "**<u>Cadmium</u>**: Cadmium caused itai-itai disease, not Minamata disease.",
-            "B": "**<u>Methylmercury</u>**: Industrial mercury released into Minamata Bay was converted by bacteria to methylmercury, which built up in fish.",
-            "C": "**<u>Arsenic</u>**: Arsenic is linked to contaminated well water and skin cancers.",
-            "D": "**<u>Inorganic lead</u>**: Lead exposure comes from paint, fuel and pipes, not this outbreak."
+            "A": "Cadmium contamination was responsible for the distinct itai-itai poisoning outbreak in Japan.",
+            "B": "The contaminated seafood contained methylmercury from factory effluent that accumulated through the food chain.",
+            "C": "Chronic arsenic toxicity is a different toxic exposure, not the cause of Minamata disease.",
+            "D": "Inorganic lead causes a separate poisoning syndrome and was not the implicated contaminant."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9137,7 +9137,7 @@
           "topic": "Pulmonary Pathology",
           "lectureLabel": "Pulmonary Pathology",
           "questionType": "MCQ",
-          "stem": "Kartagener syndrome is the triad of bronchiectasis, sinusitis and:",
+          "stem": "An adult has chronic bronchiectasis and sinusitis due to primary ciliary dyskinesia. Which finding completes the classic Kartagener triad?",
           "choices": {
             "A": "Immunodeficiency",
             "B": "Infertility only",
@@ -9146,12 +9146,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Situs inversus",
-          "rationale": "Dynein arm defects stop cilia from beating.",
+          "rationale": "The Kartagener phenotype combines bronchiectasis, chronic sinusitis and situs inversus. Abnormal motile cilia impair mucociliary clearance and may disrupt establishment of left-right organ asymmetry. Primary ciliary dyskinesia has several genetic causes, not solely dynein-arm defects; some affected individuals have normal situs or normal ciliary ultrastructure. (Primary studies PMIDs 19840971, 38602513, 1879076.)",
           "choiceRationales": {
-            "A": "Not part.",
-            "B": "Also common, but not the triad.",
-            "C": "Not part.",
-            "D": ""
+            "A": "Immunodeficiency can also lead to recurrent respiratory infections, but is not part of the Kartagener triad.",
+            "B": "Infertility can accompany defective motile cilia or sperm flagella, but does not complete the classic triad.",
+            "C": "Cystic kidneys are associated with other ciliopathies, not the defining manifestations of Kartagener syndrome.",
+            "D": "Reversal of visceral laterality completes the triad when bronchiectasis and chronic sinusitis are present."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -10223,7 +10223,7 @@
           "topic": "Head and Neck",
           "lectureLabel": "Head and Neck",
           "questionType": "MCQ",
-          "stem": "Diphtheria produces in the pharynx:",
+          "stem": "Which pharyngeal finding is characteristic of respiratory diphtheria caused by a toxin-producing strain in an adult?",
           "choices": {
             "A": "Deep punched-out ulcers",
             "B": "Small vesicles on the palate",
@@ -10232,12 +10232,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "A gray, tough pseudomembrane",
-          "rationale": "The toxin can damage heart and nerves.",
+          "rationale": "Diphtheria toxin causes local epithelial injury and necrosis; necrotic cells, fibrin and inflammatory material form an adherent gray-white pseudomembrane. Attempted forcible removal can cause bleeding, and the membrane may obstruct the airway. Systemically absorbed toxin can injure the myocardium and other organs. (CDC, Clinical Features of Diphtheria and Diphtheria Infection Control.)",
           "choiceRationales": {
-            "A": "Not typical.",
-            "B": "Herpangina.",
-            "C": "",
-            "D": "Candida."
+            "A": "Deep discrete ulcers are not the characteristic adherent membrane of respiratory diphtheria.",
+            "B": "Vesicular lesions on the palate suggest viral vesiculoulcerative disease rather than the typical diphtheria lesion.",
+            "C": "Toxin-mediated mucosal necrosis leads to an adherent fibrin-rich membrane.",
+            "D": "A removable curd-like coating is more typical of pseudomembranous candidiasis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

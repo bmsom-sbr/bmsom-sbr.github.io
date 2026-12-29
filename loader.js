@@ -66,7 +66,7 @@
     if (checkForUpdate) {
       inject += '<script>addEventListener("load",function(){setTimeout(function(){' +
         'window.__bmsomCheckForUpdate&&window.__bmsomCheckForUpdate();},5000);});<\/script>' +
-        '<script src="loader.js?v=recall-wording-67" data-role="updater"><\/script>';
+        '<script src="loader.js?v=recall-wording-68" data-role="updater"><\/script>';
     }
     var out = /<head[^>]*>/i.test(html)
       ? html.replace(/<head[^>]*>/i, function (m) { return m + inject; })

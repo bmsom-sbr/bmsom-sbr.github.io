@@ -611,21 +611,21 @@
           "topic": "Cellular Adaptation, Injury and Death",
           "lectureLabel": "Cellular Adaptation, Injury and Death",
           "questionType": "MCQ",
-          "stem": "A key feature that distinguishes apoptosis from necrosis is:",
+          "stem": "Which finding is characteristic of classical apoptosis with timely clearance, compared with primary necrosis?",
           "choices": {
-            "A": "Apoptosis ruptures the plasma membrane",
-            "B": "Apoptosis causes cell swelling",
-            "C": "Apoptosis always follows ischemia",
-            "D": "Apoptosis has no inflammatory reaction"
+            "A": "Early loss of plasma membrane integrity",
+            "B": "Prominent swelling of cells and organelles",
+            "C": "Diffuse enzymatic digestion of nearby tissue",
+            "D": "Minimal surrounding inflammatory response"
           },
           "correctAnswer": "D",
-          "correctAnswerText": "Apoptosis has no inflammatory reaction",
-          "rationale": "Classical apoptosis usually causes little or no inflammatory response because the plasma membrane remains intact during early apoptosis and apoptotic cells are rapidly cleared by efferocytosis. This is the best listed distinction, not an absolute: defective clearance can permit secondary necrosis or inflammation. (PMIDs 19949068, 26341352.)",
+          "correctAnswerText": "Minimal surrounding inflammatory response",
+          "rationale": "Early apoptosis preserves plasma membrane integrity, and rapid removal of apoptotic cells limits release of intracellular contents. Uptake by macrophages can also dampen proinflammatory cytokine production. Poor clearance may lead to secondary necrosis and inflammation, so the distinction is typical rather than absolute. (PMIDs 9466984, 17170754.)",
           "choiceRationales": {
-            "A": "Early apoptosis preserves membrane integrity; rupture may occur during secondary necrosis.",
-            "B": "Apoptotic cells shrink.",
-            "C": "It is often physiologic.",
-            "D": "Normally little or no inflammation follows timely clearance of apoptotic cells."
+            "A": "Early apoptosis generally maintains membrane integrity; early rupture is more characteristic of primary necrosis.",
+            "B": "Apoptotic cells typically shrink instead of developing the marked swelling of necrotic injury.",
+            "C": "Enzymatic digestion and adjacent tissue injury are not characteristic of efficiently cleared apoptotic cells.",
+            "D": "Timely efferocytosis usually limits local inflammation and may actively suppress inflammatory mediator release."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -2356,21 +2356,21 @@
           "topic": "Fluid and Hemodynamics",
           "lectureLabel": "Fluid and Hemodynamics",
           "questionType": "MCQ",
-          "stem": "An adult with a large pulmonary embolus has abrupt severe dyspnea, hypotension and acute right ventricular strain. Which major complication can follow?",
+          "stem": "An adult with a large pulmonary embolus has abrupt severe dyspnea, hypotension and acute right ventricular strain. Which mechanism most immediately threatens survival?",
           "choices": {
-            "A": "Small asymptomatic infarcts",
-            "B": "Sudden death or acute right heart failure",
-            "C": "Chronic pulmonary hypertension only",
-            "D": "Lung abscess"
+            "A": "Loss of gas exchange from peripheral infarcts",
+            "B": "Acute RV failure with impaired LV filling",
+            "C": "Gradual development of pulmonary hypertension",
+            "D": "Systemic sepsis from infected lung tissue"
           },
           "correctAnswer": "B",
-          "correctAnswerText": "Sudden death or acute right heart failure",
-          "rationale": "Acute pulmonary vascular obstruction may cause severe RV pressure overload, obstructive shock, and death. A saddle clot's location alone does not determine clinical risk; hemodynamic instability and RV dysfunction are important. A universal percentage-obstruction fatality threshold is not established. (PMIDs 28890217, 37406578.)",
+          "correctAnswerText": "Acute RV failure with impaired LV filling",
+          "rationale": "Acute pulmonary vascular obstruction raises right ventricular afterload. Right ventricular failure and impaired left ventricular filling can precipitate obstructive shock and death. Hemodynamic instability and RV dysfunction identify higher-risk pulmonary embolism; clot location alone does not establish clinical risk. (PMIDs 30025658, 10859287, 37639161.)",
           "choiceRationales": {
-            "A": "This does not explain the severe hemodynamic presentation.",
-            "B": "Acute RV failure and circulatory collapse are major threats in hemodynamically significant PE.",
-            "C": "Chronic thromboembolic pulmonary hypertension may develop later, but is not the only consequence.",
-            "D": "Abscess is not the characteristic consequence of acute thromboembolic obstruction."
+            "A": "Peripheral infarction can impair gas exchange, but it does not best explain acute right ventricular strain and hypotension.",
+            "B": "An abrupt increase in pulmonary vascular resistance can overwhelm the RV, reduce LV filling and cause circulatory collapse.",
+            "C": "Chronic thromboembolic pulmonary hypertension is a delayed sequela, not the immediate mechanism of collapse.",
+            "D": "Sepsis is not the characteristic mechanism of acute nonseptic pulmonary thromboembolism."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9108,21 +9108,21 @@
           "topic": "Pulmonary Pathology",
           "lectureLabel": "Pulmonary Pathology",
           "questionType": "MCQ",
-          "stem": "Which process can perpetuate bronchial wall injury leading to or worsening bronchiectasis?",
+          "stem": "Which pair of processes is central to self-perpetuating airway injury in bronchiectasis?",
           "choices": {
-            "A": "Left heart failure",
-            "B": "Infection and impaired clearance",
-            "C": "Pulmonary embolism",
-            "D": "Isolated allergic inflammation"
+            "A": "Hydrostatic edema and venous congestion",
+            "B": "Airway infection and impaired clearance",
+            "C": "Vascular thrombosis and lung infarction",
+            "D": "Bronchospasm and increased airway reactivity"
           },
           "correctAnswer": "B",
-          "correctAnswerText": "Infection and impaired clearance",
-          "rationale": "Bronchiectasis is permanent structural bronchial dilation; impaired mucociliary clearance, inflammation, airway infection and airway damage can form a reinforcing cycle. Focal obstruction is one potential cause, not a universal requirement; not every patient has active infection. Source: ERS 2025 adult bronchiectasis guideline, doi:10.1183/13993003.01126-2025.",
+          "correctAnswerText": "Airway infection and impaired clearance",
+          "rationale": "Bronchiectasis is permanent structural bronchial dilation. Poor mucociliary clearance, infection, inflammation and structural damage can reinforce one another. Not every patient has active infection at a given time; the mechanism describes a common cycle rather than a mandatory presentation. Source: ERS 2025 adult bronchiectasis guideline, doi:10.1183/13993003.01126-2025.",
           "choiceRationales": {
-            "A": "Left heart failure causes hydrostatic pulmonary edema rather than the usual structural airway injury mechanism.",
-            "B": "Impaired clearance and recurrent infection can perpetuate inflammation and bronchial wall injury.",
-            "C": "Pulmonary embolism is vascular occlusion, not a typical chronic airway injury mechanism.",
-            "D": "Allergic bronchopulmonary aspergillosis is a specific cause, but isolated allergic inflammation is not the general reinforcing mechanism."
+            "A": "Hydrostatic edema and congestion are characteristic of elevated pulmonary venous pressure rather than the bronchiectasis feedback cycle.",
+            "B": "Mucus retention facilitates infection, which promotes inflammation and further mucociliary and bronchial damage.",
+            "C": "Vascular thrombosis or infarction primarily affects pulmonary vessels and perfusion, not the typical bronchial injury cycle.",
+            "D": "Reversible bronchoconstriction and hyperreactivity are characteristic of asthma; they can coexist with bronchiectasis but do not define its reinforcing injury cycle."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

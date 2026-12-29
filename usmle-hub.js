@@ -1553,7 +1553,7 @@
   // Supplementary archive exhibits are deliberately separated by reveal phase.
   function isAllowedRecallVisual(v, phase) {
     return v && v.phase === phase && typeof v.src === 'string' &&
-        (/^\/usmle\/figures\/mock-recalls\/p\d{3,5}-\d+\.jpg$/.test(v.src) || /^\/usmle\/figures\/nbmsom\/f\d{1,2}-(?:b0[1-4]-)?p\d{3,5}-\d+\.jpg$/.test(v.src) || /^\/usmle\/figures\/nbmsom\/sample20\d{2}-q\d{3}-\d+\.jpg$/.test(v.src));
+        (v.src === '/usmle/figures/nbmsom/f23-q-p105-1.jpg' || /^\/usmle\/figures\/mock-recalls\/p\d{3,5}-\d+\.jpg$/.test(v.src) || /^\/usmle\/figures\/nbmsom\/f\d{1,2}-(?:b0[1-4]-)?p\d{3,5}-\d+\.jpg$/.test(v.src) || /^\/usmle\/figures\/nbmsom\/sample20\d{2}-q\d{3}-\d+\.jpg$/.test(v.src));
   }
   function renderRecallVisuals(q, phase) {
     var refs = q.raw.recallVisuals || [];

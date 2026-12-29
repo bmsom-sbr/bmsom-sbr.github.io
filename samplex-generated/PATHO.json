@@ -6587,7 +6587,7 @@
           "topic": "Environmental Pathology",
           "lectureLabel": "Environmental Pathology",
           "questionType": "MCQ",
-          "stem": "The most light-sensitive vitamin A pigment, used in dim light, is:",
+          "stem": "Which rod photopigment mediates highly sensitive, dim-light image-forming vision?",
           "choices": {
             "A": "Iodopsin",
             "B": "Rhodopsin",
@@ -6596,12 +6596,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Rhodopsin",
-          "rationale": "Vision uses four vitamin A pigments: one rhodopsin and three iodopsins.",
+          "rationale": "Rhodopsin is the rod visual pigment, comprising rod opsin and vitamin A-derived 11-cis-retinal. Rod phototransduction is highly sensitive and can respond to single photons in experimental preparations. Cones mediate daylight color vision. Melanopsin is also a retinaldehyde-dependent photopigment, mainly associated with irradiance sensing rather than the rod mechanism of scotopic image-forming vision. (PMIDs 112243, 15674243, 22670683.)",
           "choiceRationales": {
-            "A": "**<u>Iodopsin</u>**: Iodopsins in the cones respond to specific colors in bright light.",
-            "B": "**<u>Rhodopsin</u>**: Rhodopsin in the rods is the most light-sensitive vitamin A pigment.",
-            "C": "**<u>Melanopsin</u>**: Melanopsin is not one of the four vitamin A visual pigments taught.",
-            "D": "**<u>Lipofuscin</u>**: Lipofuscin is a wear-and-tear pigment, not a visual pigment."
+            "A": "Cone visual pigments mediate photopic and color vision.",
+            "B": "Rhodopsin in rods supports scotopic vision and high sensitivity to dim light.",
+            "C": "Melanopsin is a retinal-dependent pigment in intrinsically photosensitive retinal ganglion cells, not the rod photopigment.",
+            "D": "Lipofuscin is an intracellular accumulation pigment, not a phototransducing opsin."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -6910,12 +6910,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Whether a substance harms depends on its dose",
-          "rationale": "All substances are poisons; the right dosage separates a poison from a remedy.",
+          "rationale": "The dose–response principle means the likelihood or severity of a toxic effect depends on exposure amount and conditions. Toxicity also depends on the agent, route, exposure duration, outcome and individual susceptibility. Not all effects have a demonstrable threshold, and a low dose is not proof of safety. (US EPA Conducting a Human Health Risk Assessment, dose–response assessment.)",
           "choiceRationales": {
-            "A": "**<u>Any substance that is harmful at every dose, however small</u>**: Many substances are safe at low doses and toxic only at high doses.",
-            "B": "**<u>Whether a substance harms depends on its dose</u>**: Poison is a quantitative idea: the dose decides whether something is a remedy or a poison, as with paracetamol.",
-            "C": "**<u>A man-made chemical that never occurs in nature</u>**: Natural substances can be poisons too.",
-            "D": "**<u>A substance absorbed only through the skin</u>**: Xenobiotics enter by inhalation, ingestion and skin contact."
+            "A": "The assertion is too absolute; dose–response patterns differ by substance and outcome.",
+            "B": "Dose and exposure conditions influence the likelihood and severity of adverse effects.",
+            "C": "Naturally occurring substances as well as synthetic chemicals can cause toxicity.",
+            "D": "Potential exposures include ingestion, inhalation and skin contact; their effects may differ."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -8684,7 +8684,7 @@
           "topic": "Cardiovascular Pathology",
           "lectureLabel": "Cardiovascular Pathology",
           "questionType": "MCQ",
-          "stem": "Takayasu arteritis affects:",
+          "stem": "Which vascular distribution is most characteristic of Takayasu arteritis in a young adult?",
           "choices": {
             "A": "The aorta and its branches",
             "B": "Coronary arteries in children",
@@ -8693,12 +8693,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "The aorta and its branches",
-          "rationale": "Takayasu arteritis is a granulomatous large-vessel vasculitis, primarily involving the aorta and major branches. Stenosis may cause upper-limb claudication, diminished pulses and unequal arm blood pressures. It commonly presents in younger adults.",
+          "rationale": "Takayasu arteritis is a granulomatous large-vessel vasculitis principally affecting the aorta and its major branches. Stenosis can cause limb claudication, reduced pulses and interarm blood pressure differences. Other large arteries, including coronary arteries (often ostial or proximal segments), can be involved; the aorta and branches remain the characteristic distribution. (2022 ACR/EULAR classification study, PMID 36351705; coronary cohort PMID 38971661.)",
           "choiceRationales": {
-            "A": "Inflammation and subsequent arterial remodeling can narrow major branches such as the subclavian artery, reducing distal pulses.",
-            "B": "Kawasaki.",
-            "C": "Not typical.",
-            "D": "Giant cell arteritis."
+            "A": "Aortic and major branch inflammation and subsequent arterial remodeling characterize this large-vessel vasculitis.",
+            "B": "Coronary involvement can occur but this isolated distribution is not characteristic of Takayasu arteritis.",
+            "C": "Isolated cutaneous small-vessel vasculitis has a different typical distribution.",
+            "D": "Cranial temporal arteritis in older adults is classically associated with giant cell arteritis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -9752,12 +9752,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Oral candidiasis",
-          "rationale": "Pseudomembranous oral candidiasis produces superficial white plaques that can be wiped away to expose inflamed red mucosa. Risk factors include immunosuppression, diabetes and local corticosteroid exposure. Candida species cause the infection.",
+          "rationale": "The white superficial pseudomembrane of oral thrush can generally be wiped away, exposing erythematous mucosa. This favors pseudomembranous candidiasis over oral hairy leukoplakia or adherent keratotic lesions. Other candidal presentations can be erythematous or non-removable, so this finding is not universal or definitive. Persistent atypical lesions merit evaluation. (NIH Adult OI guideline, Mucocutaneous Candidiasis; PMID 1847236.)",
           "choiceRationales": {
-            "A": "Does not scrape off.",
-            "B": "Does not scrape off.",
-            "C": "Does not scrape off.",
-            "D": "The removable pseudomembrane distinguishes typical thrush from adherent keratotic plaques such as leukoplakia."
+            "A": "Oral hairy leukoplakia classically gives a non-removable corrugated lateral tongue plaque associated with EBV.",
+            "B": "Oral lichen planus often has reticular white striae or erosive lesions; these are not the typical removable pseudomembrane of thrush.",
+            "C": "Leukoplakia is an adherent white plaque not otherwise clinically classified; a persistent lesion warrants assessment.",
+            "D": "Removable superficial plaques with an inflamed base are characteristic of pseudomembranous candidiasis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

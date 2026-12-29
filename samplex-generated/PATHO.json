@@ -320,12 +320,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Kidney, heart and spleen",
-          "rationale": "Ischemia in solid organs denatures proteins and preserves cell outlines; the brain is the exception.",
+          "rationale": "Ischemic infarction in the kidney, myocardium and spleen typically produces coagulative necrosis: denaturation of proteins delays proteolysis, preserving the basic tissue architecture temporarily. Cellular nuclei disappear and the cytoplasm becomes eosinophilic. Suppurative abscesses and CNS infarcts instead generally undergo liquefactive necrosis. (PMCID PMC7171462.)",
           "choiceRationales": {
-            "A": "Abscesses liquefy.",
-            "B": "Pancreatitis gives fat necrosis.",
-            "C": "The brain liquefies.",
-            "D": ""
+            "A": "An abscess is dominated by liquefactive necrosis from inflammatory enzymes.",
+            "B": "Pancreatic lipase-mediated adipocyte injury is enzymatic fat necrosis.",
+            "C": "CNS ischemia typically produces liquefactive rather than coagulative necrosis.",
+            "D": "Ischemia in these solid organs typically leaves temporarily preserved outlines of dead cells, the hallmark of coagulative necrosis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -6139,12 +6139,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Liver angiosarcoma",
-          "rationale": "It is used to make PVC plastics.",
+          "rationale": "Occupational exposure to vinyl chloride monomer, used in PVC manufacture, has a strong and characteristic association with hepatic angiosarcoma, a malignant neoplasm of vascular endothelial cells. A worker cohort showed a cumulative exposure-response association specifically for angiosarcoma. Other cancers have also been reported, so this is the classic signature association rather than an exclusive cancer risk. (PMID 2732815; NCI Vinyl Chloride.)",
           "choiceRationales": {
-            "A": "Aromatic amines.",
-            "B": "",
-            "C": "Benzene.",
-            "D": "Asbestos."
+            "A": "Occupational aromatic amines are the characteristic environmental association with urothelial carcinoma.",
+            "B": "Hepatic angiosarcoma is the signature malignancy associated with vinyl chloride monomer exposure.",
+            "C": "Benzene is the classic occupational association with acute myeloid leukemia; other cancer associations of vinyl chloride do not displace its hallmark hepatic angiosarcoma association.",
+            "D": "Pleural mesothelioma is characteristically associated with asbestos exposure."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -6475,12 +6475,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Ultraviolet light",
-          "rationale": "UV-B causes pyrimidine dimers in DNA.",
+          "rationale": "Ultraviolet radiation, particularly UVB-mediated direct DNA photodamage and UVA-related oxidative damage, is the strongest environmental risk factor for basal cell carcinoma. Alterations in Hedgehog pathway signaling, commonly involving PTCH1 or SMO, drive most sporadic tumors. Ionizing radiation, inherited susceptibility and other factors can also contribute. (NCI Genetics of Skin Cancer PDQ.)",
           "choiceRationales": {
-            "A": "Possible but not main.",
-            "B": "Not linked.",
-            "C": "",
-            "D": "Not linked."
+            "A": "Ionizing radiation can increase BCC risk but is not the principal environmental association.",
+            "B": "Benzene exposure is classically linked to hematologic malignancy rather than BCC.",
+            "C": "UV exposure damages DNA and is the environmental exposure most strongly associated with basal cell carcinoma.",
+            "D": "Asbestos has a characteristic association with mesothelioma and lung carcinoma, not BCC."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -7788,12 +7788,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Fatty streak",
-          "rationale": "Fatty streaks contain lipid-filled foam cells and can appear in childhood.",
+          "rationale": "The fatty streak is classically the earliest grossly visible atherosclerotic lesion. It consists of lipid-loaded foam cells within the arterial intima; extracellular lipid accumulation and intimal thickening can precede this visible lesion. Not every fatty streak progresses to an advanced plaque. (PMIDs 21239245, 17303781.)",
           "choiceRationales": {
-            "A": "Late.",
-            "B": "Complicated.",
-            "C": "",
-            "D": "Later."
+            "A": "Calcification is a feature of more advanced plaques.",
+            "B": "Surface ulceration is a complication of established atherosclerotic plaques.",
+            "C": "Intimal collections of lipid-laden foam cells form the yellow fatty streak, the earliest classically visible lesion.",
+            "D": "A fibrous cap overlies an established plaque and is not the earliest visible lesion."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

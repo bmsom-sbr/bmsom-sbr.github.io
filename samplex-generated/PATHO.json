@@ -7006,12 +7006,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "The upper lobe apices",
-          "rationale": "High oxygen tension favors the bacilli.",
+          "rationale": "Postprimary pulmonary tuberculosis classically predominates in the apical and posterior segments of the upper lobes, sometimes cavitating. An elevated regional oxygen tension is a traditional explanatory factor, not a diagnostic criterion. Basal disease and adenopathy can occur, and primary infection is not confined to the bases. (Radiographic studies PMIDs 3484866, 7644726, 23019057.)",
           "choiceRationales": {
-            "A": "**<u>The pleural lining</u>**: Pleural involvement is secondary.",
-            "B": "**<u>The upper lobe apices</u>**: High oxygen tension at the apices favors the bacilli.",
-            "C": "**<u>The bases of the lungs</u>**: The lower lobes are where the primary Ghon focus forms.",
-            "D": "**<u>The hilar lymph nodes</u>**: Hilar nodes are part of primary tuberculosis."
+            "A": "Pleural tuberculosis and effusion can occur, but the classic parenchymal site of postprimary disease is apicoposterior lung.",
+            "B": "Apical and posterior upper-lobe involvement is characteristic of postprimary tuberculosis.",
+            "C": "Basal disease is possible in both primary and postprimary tuberculosis; it is not the classic postprimary distribution.",
+            "D": "Hilar adenopathy can accompany tuberculosis, including adult primary disease, but is not the classic site asked for."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -7277,12 +7277,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "A painless chancre",
-          "rationale": "Chancroid causes painful ulcers.",
+          "rationale": "The classic primary syphilitic lesion is an indurated ulcer (chancre) at the site where Treponema pallidum entered. It is often painless, but painful, atypical or multiple lesions can occur. Clinical appearance alone is insufficient to establish the cause of an ulcer. (CDC STI Treatment Guidelines, Syphilis.)",
           "choiceRationales": {
-            "A": "Chancroid.",
-            "B": "Secondary.",
-            "C": "",
-            "D": "Tertiary."
+            "A": "Painful ulcers suggest alternatives such as chancroid or genital herpes, although a syphilitic chancre can also be painful.",
+            "B": "A diffuse maculopapular eruption is a characteristic feature of secondary syphilis.",
+            "C": "A classically painless chancre is the typical primary lesion; atypical lesions occur.",
+            "D": "A gumma is a destructive inflammatory lesion of tertiary syphilis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -7635,12 +7635,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Run lengthwise over Peyer patches",
-          "rationale": "Salmonella Typhi causes Peyer patch hyperplasia. They are in the ileum.",
+          "rationale": "Salmonella Typhi targets intestinal lymphoid tissue, especially in the distal ileum. Peyer patch enlargement and necrosis can lead to elongated ulcers oriented parallel to the bowel axis, with bleeding or perforation in severe disease. Ulcers can also be round or punched out, so shape alone does not determine etiology. (Autopsy series PMID 9180595; surgical pathology PMC2932920; endoscopy PMID 15002823.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Not typical.",
-            "C": "Tuberculous ulcers.",
-            "D": "Amoebic ulcers."
+            "A": "Necrosis of ileal lymphoid patches can produce ulcers extending along the intestinal axis.",
+            "B": "Typical enteric involvement is concentrated in the distal ileum and sometimes proximal colon, rather than the stomach.",
+            "C": "Transverse ulcers are a traditional clue to intestinal tuberculosis, not the classic typhoid pattern. (PMID 9576456.)",
+            "D": "Amoebic colitis can have flask-shaped ulcers extending into the submucosa. (PMID 18691843.)"
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -8784,12 +8784,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Wider and more vertical",
-          "rationale": "Foreign material goes down it more easily.",
+          "rationale": "The adult right main bronchus is generally wider, shorter and more steeply aligned with the trachea than the left. These features are the traditional teaching explanation for right-sided foreign-body lodging, which is reported in adult series. A recent imaging study found that these geometric differences alone did not distinguish which side a foreign body entered; aspiration can affect either bronchial tree. (PMIDs 20210893, 42194877.)",
           "choiceRationales": {
-            "A": "",
-            "B": "The opposite.",
-            "C": "It is shorter.",
-            "D": "Not the reason."
+            "A": "The right bronchus is usually wider and more vertical than the left; this is the classic anatomic explanation, not a reliable predictor in individual patients.",
+            "B": "These features more typically describe the left main bronchus.",
+            "C": "The right main bronchus generally has a shorter length.",
+            "D": "Normal main bronchi are lined by ciliated pseudostratified columnar epithelium; their orientation, not squamous lining, is the intended distinction."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

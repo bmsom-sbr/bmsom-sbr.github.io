@@ -4998,7 +4998,7 @@
           "topic": "Genetic Diseases and Molecular Pathology",
           "lectureLabel": "Genetic Diseases and Molecular Pathology",
           "questionType": "MCQ",
-          "stem": "Fat malabsorption in cystic fibrosis is due to:",
+          "stem": "In an adult with cystic fibrosis and steatorrhea, which common mechanism explains fat malabsorption?",
           "choices": {
             "A": "Liver failure",
             "B": "Pancreatic insufficiency",
@@ -5007,12 +5007,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Pancreatic insufficiency",
-          "rationale": "Steatorrhea and fat-soluble vitamin deficiency follow.",
+          "rationale": "Obstruction of pancreatic ducts by dehydrated secretions causes exocrine pancreatic injury and reduces delivery of digestive enzymes to the intestine. Reduced lipase activity leads to fat maldigestion, oily stools and deficiency of fat-soluble vitamins. Some people with cystic fibrosis retain pancreatic function, and other causes of malabsorption can coexist. (Cystic Fibrosis Foundation, Pancreatic Enzymes Clinical Care Guidelines.)",
           "choiceRationales": {
-            "A": "**<u>Liver failure</u>**: Liver disease in cystic fibrosis is not the main cause of steatorrhea.",
-            "B": "**<u>Pancreatic insufficiency</u>**: Thick mucus blocks pancreatic ducts so lipase does not reach the gut.",
-            "C": "**<u>Small bowel villous atrophy</u>**: Villous atrophy is typical of celiac disease.",
-            "D": "**<u>Gastric achlorhydria</u>**: Achlorhydria does not cause fat malabsorption in cystic fibrosis."
+            "A": "Advanced hepatobiliary disease can reduce intestinal bile salts and worsen fat absorption, but pancreatic enzyme deficiency is the classic common mechanism in cystic fibrosis.",
+            "B": "Reduced delivery of pancreatic lipase impairs triglyceride digestion, producing steatorrhea.",
+            "C": "Loss of absorptive villi is a feature of celiac disease rather than the characteristic pancreatic mechanism of cystic fibrosis.",
+            "D": "Reduced gastric acid does not account for the typical loss of pancreatic digestive enzyme delivery in cystic fibrosis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -7088,7 +7088,7 @@
           "topic": "Infectious Diseases",
           "lectureLabel": "Infectious Diseases",
           "questionType": "MCQ",
-          "stem": "A positive tuberculin skin test shows:",
+          "stem": "A properly performed and interpreted positive tuberculin skin test most directly indicates:",
           "choices": {
             "A": "Prior sensitization",
             "B": "HIV infection",
@@ -7097,12 +7097,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Prior sensitization",
-          "rationale": "BCG and other mycobacteria can also cause positive tests. It does not prove active disease.",
+          "rationale": "Induration after intradermal purified protein derivative reflects a delayed, cell-mediated hypersensitivity response from sensitized T cells. Infection with M. tuberculosis is one cause; BCG vaccination and other mycobacterial exposures may also produce a reaction. A positive test requires evaluation for active disease and does not establish protective immunity. (CDC, Clinical Testing Guidance for Tuberculosis: Tuberculin Skin Test.)",
           "choiceRationales": {
-            "A": "**<u>Prior sensitization</u>**: A positive test shows past exposure or BCG, not active disease.",
-            "B": "**<u>HIV infection</u>**: HIV can make the test falsely negative.",
-            "C": "**<u>Active tuberculosis</u>**: A positive test does not prove active disease.",
-            "D": "**<u>Protective immunity</u>**: A positive test does not mean protection."
+            "A": "Memory T cells respond to tuberculin antigens. Prior mycobacterial exposure or BCG vaccination can cause this response.",
+            "B": "HIV is not diagnosed by the skin test; immunosuppression can instead blunt delayed hypersensitivity.",
+            "C": "The response does not distinguish latent infection from active disease; clinical and microbiologic evaluation is needed.",
+            "D": "Antigen recognition does not measure the extent of protection against subsequent infection or active disease."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -7688,19 +7688,19 @@
           "questionType": "MCQ",
           "stem": "Antigenic drift in influenza refers to:",
           "choices": {
-            "A": "Reassortment of gene segments",
-            "B": "Change of the host species",
-            "C": "Accumulating small mutations altering HA or NA",
-            "D": "Loss of the viral envelope"
+            "A": "Reassortment of viral gene segments",
+            "B": "Adaptation to a different host species",
+            "C": "Stepwise mutations in HA or NA genes",
+            "D": "Loss of the viral membrane envelope"
           },
           "correctAnswer": "C",
-          "correctAnswerText": "Accumulating small mutations altering HA or NA",
+          "correctAnswerText": "Stepwise mutations in HA or NA genes",
           "rationale": "Drift is gradual accumulation of mutations that alter influenza surface antigens and contribute to seasonal epidemics. Shift is an abrupt major antigenic change in influenza A; a pandemic requires efficient spread among people. Reassortment can drive shift but does not always do so. (CDC influenza virus changes.)",
           "choiceRationales": {
-            "A": "Reassortment may produce antigenic shift rather than the gradual changes called drift.",
-            "B": "Host-species change does not define drift.",
-            "C": "Accumulated mutations can change antigen recognition.",
-            "D": "Envelope loss is not antigenic drift."
+            "A": "Exchange of gene segments can drive an abrupt antigenic shift in influenza A rather than gradual antigenic drift.",
+            "B": "A host species switch may enable emergence of a novel virus, but is not the definition of drift.",
+            "C": "Accumulated mutations affecting hemagglutinin or neuraminidase can alter recognition by existing antibodies.",
+            "D": "Changes in antigenicity can occur without loss of the envelope, which is part of the virion structure."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

@@ -440,12 +440,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Amorphous pink debris in a granuloma",
-          "rationale": "Tissue architecture is lost; the cheesy material sits within epithelioid cells and giant cells.",
+          "rationale": "Caseous necrosis appears as an amorphous, granular, eosinophilic area of acellular debris, with the original tissue architecture obliterated. A rim of epithelioid macrophages and sometimes giant cells often surrounds it. This pattern favors tuberculosis in clinical context but is not specific; fungal and other causes are documented. (PMIDs 40318803, 39093154.)",
           "choiceRationales": {
-            "A": "**<u>Fat cells with chalky calcium deposits</u>**: Chalky deposits in fat cells describe fat necrosis.",
-            "B": "**<u>Ghost outlines of dead cells</u>**: Ghost outlines describe coagulative necrosis.",
-            "C": "**<u>Amorphous pink debris in a granuloma</u>**: Caseous necrosis is amorphous granular debris with lost architecture, ringed by a granuloma.",
-            "D": "**<u>A cavity filled with neutrophils</u>**: A neutrophil-filled cavity describes liquefactive necrosis."
+            "A": "Chalky calcium soaps in damaged adipose tissue characterize enzymatic fat necrosis.",
+            "B": "Retention of ghost cell outlines is characteristic of coagulative necrosis.",
+            "C": "A central granular, eosinophilic necrotic zone with loss of architecture is the characteristic caseous pattern.",
+            "D": "A neutrophil-rich cavity typically indicates suppuration and liquefactive necrosis."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -767,12 +767,12 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Hemosiderin",
-          "rationale": "Macrophages engulf red cells leaking from congested capillaries.",
+          "rationale": "Pulmonary venous congestion from left-sided cardiac dysfunction can allow erythrocytes to leak into alveoli. Alveolar macrophages engulf them and store iron as hemosiderin, which stains with Perls Prussian blue. These siderophages are termed heart failure cells in that setting, but also occur after hemorrhage from other causes or diffuse alveolar damage, so they are not diagnostic of heart failure by themselves. (PMIDs 15860168, 19129275.)",
           "choiceRationales": {
-            "A": "**<u>Lipofuscin</u>**, **<u>Anthracotic carbon</u>** and **<u>Melanin</u>**: Lipofuscin, carbon and melanin are not the pigment of heart failure cells.",
-            "B": "**<u>Lipofuscin</u>**, **<u>Anthracotic carbon</u>** and **<u>Melanin</u>**: Lipofuscin, carbon and melanin are not the pigment of heart failure cells.",
-            "C": "**<u>Hemosiderin</u>**: Macrophages engulf red cells from congested capillaries and store hemosiderin.",
-            "D": "**<u>Lipofuscin</u>**, **<u>Anthracotic carbon</u>** and **<u>Melanin</u>**: Lipofuscin, carbon and melanin are not the pigment of heart failure cells."
+            "A": "Lipofuscin is a yellow-brown intracellular residual pigment associated with aging and oxidative injury.",
+            "B": "Anthracotic carbon is inhaled particulate pigment that can accumulate in pulmonary macrophages.",
+            "C": "Hemosiderin is an iron-storage pigment derived from ingested erythrocytes.",
+            "D": "Melanin is a pigment produced by melanocytes, not the iron deposited after alveolar bleeding."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -12715,12 +12715,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "HPV",
-          "rationale": "Converging hyperplastic rete ridges and koilocytes are typical.",
+          "rationale": "Verruca vulgaris is a common cutaneous wart caused by human papillomavirus infection of epidermal keratinocytes. Histology often shows papillomatosis, hyperkeratosis, hypergranulosis and koilocytes in the superficial epidermis; viral cytopathic changes can be less conspicuous in older lesions. (DermNet: Verruca vulgaris pathology; Molluscum contagiosum pathology; Herpes virus infection pathology.)",
           "choiceRationales": {
-            "A": "",
-            "B": "Different lesion.",
-            "C": "Not typical.",
-            "D": "Different lesion."
+            "A": "Cutaneous human papillomaviruses induce benign epidermal proliferation and can cause common warts.",
+            "B": "Molluscum contagiosum is a poxvirus infection with characteristic cytoplasmic inclusion bodies and umbilicated papules.",
+            "C": "Herpes simplex produces vesicular lesions with characteristic multinucleation and nuclear molding rather than ordinary warts.",
+            "D": "Varicella-zoster virus causes varicella and herpes zoster, not verruca vulgaris."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -12813,12 +12813,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "A mosaic pattern of lamellar bone",
-          "rationale": "Paget disease hallmark: mosaic (jigsaw) lamellar bone from prominent cement lines.",
+          "rationale": "Paget disease of bone is a focal high-turnover remodeling disorder. Repeated irregular resorption and deposition yield disorganized lamellar and woven bone, with prominent cement lines forming a mosaic or jigsaw pattern. The enlarged sclerotic bone can remain mechanically weak despite its increased density. (Human biopsy study PMID 25112610; series PMID 35088813.)",
           "choiceRationales": {
-            "A": "**<u>A mosaic pattern of lamellar bone</u>**: Prominent cement lines join haphazard units of lamellar bone into a jigsaw or mosaic pattern.",
-            "B": "**<u>Brown tumors from intense osteoclast activity</u>**: Brown tumors are a feature of hyperparathyroidism.",
-            "C": "**<u>Thin trabeculae without any osteoid seams at all</u>**: Thin trabeculae fit osteoporosis.",
-            "D": "**<u>Codfish vertebrae</u>**: Codfish vertebrae are seen in osteoporosis and osteomalacia."
+            "A": "Irregular cement lines separate haphazard units of newly remodeled bone, producing the characteristic mosaic appearance.",
+            "B": "Brown tumors are focal giant-cell-rich lesions associated with hyperparathyroidism, not the hallmark of Paget disease.",
+            "C": "Reduced trabecular bone volume and thickness favor osteoporosis; absence of osteoid is not required for that diagnosis.",
+            "D": "Biconcave vertebral bodies may occur with low bone strength from osteoporosis or osteomalacia rather than specifically indicating Paget disease."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

@@ -1601,13 +1601,13 @@
           "questionType": "MCQ",
           "stem": "In the simplified classical macrophage activation model, which response follows exposure to microbial products and interferon gamma?",
           "choices": {
-            "A": "Release growth factors that end inflammation and start tissue repair",
-            "B": "Increase microbicidal and inflammatory activity",
-            "C": "Lay down collagen directly in the wound",
-            "D": "Secrete IgE that coats mast cells"
+            "A": "Produce mediators that promote tissue repair",
+            "B": "Increase microbial killing and inflammation",
+            "C": "Deposit collagen directly within wounded tissue",
+            "D": "Secrete IgE that sensitizes tissue mast cells"
           },
           "correctAnswer": "B",
-          "correctAnswerText": "Increase microbicidal and inflammatory activity",
+          "correctAnswerText": "Increase microbial killing and inflammation",
           "rationale": "Classical activation promotes microbicidal activity and inflammatory mediator production. Nitric oxide plays an important role in murine models, while human macrophage NOS responses vary. The M1/M2 framework is useful shorthand for a continuum of activation states. Sources: PMID 24530056, 23774601, 7678412.",
           "choiceRationales": {
             "A": "Repair and regulatory mediators are associated with alternative activation, but states overlap.",
@@ -12806,19 +12806,19 @@
           "questionType": "MCQ",
           "stem": "The hallmark finding in the sclerotic phase of Paget disease of bone is:",
           "choices": {
-            "A": "A mosaic pattern of lamellar bone",
-            "B": "Brown tumors from intense osteoclast activity",
-            "C": "Thin trabeculae without any osteoid seams at all",
-            "D": "Codfish vertebrae"
+            "A": "Mosaic lamellar bone with thick cement lines",
+            "B": "Giant-cell-rich lesions with focal hemorrhage",
+            "C": "Thin trabeculae with reduced bone volume",
+            "D": "Biconcave vertebrae with low mineral density"
           },
           "correctAnswer": "A",
-          "correctAnswerText": "A mosaic pattern of lamellar bone",
+          "correctAnswerText": "Mosaic lamellar bone with thick cement lines",
           "rationale": "Paget disease of bone is a focal high-turnover remodeling disorder. Repeated irregular resorption and deposition yield disorganized lamellar and woven bone, with prominent cement lines forming a mosaic or jigsaw pattern. The enlarged sclerotic bone can remain mechanically weak despite its increased density. (Human biopsy study PMID 25112610; series PMID 35088813.)",
           "choiceRationales": {
             "A": "Irregular cement lines separate haphazard units of newly remodeled bone, producing the characteristic mosaic appearance.",
             "B": "Brown tumors are focal giant-cell-rich lesions associated with hyperparathyroidism, not the hallmark of Paget disease.",
-            "C": "Reduced trabecular bone volume and thickness favor osteoporosis; absence of osteoid is not required for that diagnosis.",
-            "D": "Biconcave vertebral bodies may occur with low bone strength from osteoporosis or osteomalacia rather than specifically indicating Paget disease."
+            "C": "Reduced trabecular thickness and bone volume favor osteoporosis.",
+            "D": "Biconcave vertebral bodies with low mineral density may occur with osteoporosis or osteomalacia rather than specifically indicating Paget disease."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -12970,19 +12970,19 @@
           "questionType": "MCQ",
           "stem": "In an adult with rheumatoid arthritis, which material predominates in intra-articular rice bodies?",
           "choices": {
-            "A": "Fibrin-rich material with variable collagen and cells",
-            "B": "Crystals of monosodium urate",
-            "C": "Fragments of degenerated articular cartilage shed into the joint space",
-            "D": "Detached osteophytes"
+            "A": "Fibrin deposits with collagen and cells",
+            "B": "Aggregates of monosodium urate crystals",
+            "C": "Fragments of degenerated articular cartilage",
+            "D": "Bony fragments from a fractured osteophyte"
           },
           "correctAnswer": "A",
-          "correctAnswerText": "Fibrin-rich material with variable collagen and cells",
+          "correctAnswerText": "Fibrin deposits with collagen and cells",
           "rationale": "Rice bodies are small fibrin-rich structures in chronic synovitis, including rheumatoid arthritis and other inflammatory or infectious conditions. Some may arise from detached or infarcted synovial villi; others may form by fibrin deposition. They do not arise exclusively from synovial proliferation. (PMID 334184, 1338213.)",
           "choiceRationales": {
             "A": "Fibrin-rich material with variable collagen or cells characterizes rice bodies.",
             "B": "Urate crystals are characteristic of gout.",
             "C": "Cartilage may form degenerative loose bodies but is not the typical rice-body composition.",
-            "D": "Osteophytes are bony loose bodies."
+            "D": "Osteophytes are bony spurs; a fractured osteophyte can form a loose bony fragment, not a typical fibrinous rice body (PMID 12627142)."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

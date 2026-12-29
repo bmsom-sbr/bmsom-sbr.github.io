@@ -26947,12 +26947,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "It is poorly absorbed from the gut",
-          "rationale": "Mannitol must reach plasma and be filtered to act; orally it stays in the gut. It is contraindicated in anuria and heart failure.",
+          "rationale": "Poor absorption through the gastrointestinal tract limits oral mannitol reaching the circulation. IV mannitol is filtered by the kidney, increases tubular osmotic pressure and reduces water reabsorption. Established anuria and preexisting severe pulmonary congestion or edema are important contraindications; volume expansion can also worsen heart failure, so monitoring and assessment of cardiopulmonary and renal status are essential. (DailyMed Osmitrol prescribing information, sections 4, 5 and 12.)",
           "choiceRationales": {
-            "A": "**<u>It undergoes complete first-pass metabolism</u>**: Mannitol is not metabolized; it is excreted unchanged.",
-            "B": "**<u>It is poorly absorbed from the gut</u>**: Oral mannitol stays in the gut and causes osmotic diarrhea instead of diuresis.",
-            "C": "**<u>It is too lipid-soluble</u>**: Mannitol is water-soluble, not lipid-soluble.",
-            "D": "**<u>It is destroyed by stomach acid</u>**: Mannitol is stable in stomach acid."
+            "A": "Low oral absorption, rather than complete first-pass metabolism, explains the route difference; renal excretion predominates after IV administration.",
+            "B": "Mannitol is poorly absorbed orally and retains water within the intestinal lumen instead of reliably reaching the filtered renal compartment.",
+            "C": "Mannitol is a hydrophilic sugar alcohol.",
+            "D": "Gastric acid degradation is not the basis of its limited oral systemic availability."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -43232,12 +43232,12 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Raising calcium entry, causing paralysis",
-          "rationale": "It is the drug of choice for schistosomiasis.",
+          "rationale": "Praziquantel activates a schistosome calcium-permeable TRPM channel (SmTRPMPZQ), disrupting calcium homeostasis, promoting sustained contraction and damaging the tegument. The channel mechanism is supported by functional expression and electrophysiologic experiments. (PMIDs 31653697, 36610556.)",
           "choiceRationales": {
-            "A": "**<u>Praziquantel</u>** lets calcium flood into the worm, causing spastic paralysis and tegument damage.",
-            "B": "Helminths are not treated by **<u>DHFR inhibition</u>**; that targets protozoa such as Plasmodium and Toxoplasma.",
-            "C": "Beta-tubulin binding is how albendazole and **<u>mebendazole</u>** work.",
-            "D": "Opening glutamate-gated chloride channels is how **<u>ivermectin</u>** works."
+            "A": "Increased calcium entry produces sustained contraction and contributes to tegumental injury.",
+            "B": "Dihydrofolate reductase inhibition is not praziquantel's established schistosome target.",
+            "C": "Benzimidazole anthelmintics disrupt microtubule formation through beta-tubulin binding.",
+            "D": "Ivermectin acts at parasite glutamate-gated chloride channels rather than the praziquantel-sensitive TRPM channel."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -57295,12 +57295,12 @@
           },
           "correctAnswer": "D",
           "correctAnswerText": "Type A reaction",
-          "rationale": "Type B reactions are unpredictable and not dose-related, such as allergy.",
+          "rationale": "Type A (augmented) reactions are predictable extensions of a drug's pharmacologic effects and usually vary with dose. Type B reactions are not readily predicted from the usual pharmacology, whereas types C and D describe continuing and delayed reactions. (PMID 27507394.)",
           "choiceRationales": {
-            "A": "**<u>Delayed</u>**.",
-            "B": "Chronic.",
-            "C": "Bizarre, not dose-related.",
-            "D": "**<u>Type A reaction</u>**."
+            "A": "Type D effects are delayed, not simply predictable acute pharmacologic effects.",
+            "B": "Type C effects are associated with continuing treatment over time.",
+            "C": "Type B reactions are idiosyncratic or otherwise not readily predicted from usual pharmacology.",
+            "D": "A dose-related extension of known pharmacology is the defining pattern of a type A reaction."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -57353,12 +57353,12 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Motilin receptor agonism",
-          "rationale": "Type A (augmented) reactions are dose-related and predictable; type B (bizarre) are immune or idiosyncratic, such as Stevens-Johnson syndrome.",
+          "rationale": "Erythromycin, a classic example, directly activates the motilin receptor and stimulates upper gastrointestinal contractions; abdominal cramping is a predictable pharmacologic adverse effect. Not every macrolide has the same prokinetic potency. (PMIDs 10381885, 1955115, 36921049.)",
           "choiceRationales": {
-            "A": "**<u>An immune-mediated allergy</u>** and **<u>A genetic idiosyncrasy</u>**: Immune allergy and genetic idiosyncrasy are unpredictable type B reactions.",
-            "B": "**<u>Motilin receptor agonism</u>**: Macrolides stimulate motilin receptors, a predictable dose-related (type A) effect.",
-            "C": "**<u>An immune-mediated allergy</u>** and **<u>A genetic idiosyncrasy</u>**: Immune allergy and genetic idiosyncrasy are unpredictable type B reactions.",
-            "D": "**<u>Long-term cumulative toxicity</u>**: Cumulative toxicity is a type C reaction, not acute GI cramps."
+            "A": "Allergic reactions are not explained by the usual motilin receptor effect.",
+            "B": "Motilin receptor activation increases gastrointestinal contractility and can cause cramping.",
+            "C": "A genetic susceptibility can influence adverse reactions, but it is not required for the typical dose-related cramping here.",
+            "D": "An acute predictable pharmacologic effect does not require prolonged cumulative exposure."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",
@@ -57490,11 +57490,11 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Insulin glargine 100 units/mL, 1 vial (10 mL); inject 10 units subcutaneously once a day at bedtime",
-          "rationale": "**<u>Insulin glargine 100 units/mL, 1 vial (10 mL); inject 10 units subcutaneously once a day at bedtime</u>**. Safe prescribing avoids \"U\" for units and trailing zeros. 10 units a day uses 300 units in a month, within one 10-mL vial (1,000 units).",
+          "rationale": "C is the safest dose notation among the choices: spell out units and omit unnecessary trailing zeros. One 10 mL vial at 100 units/mL contains 1,000 units, but capacity does not determine usable duration. For example, Lantus U-100 vials must be discarded 28 days after first use even with insulin remaining; follow the selected product's label and dispensing instructions. (ISMP adult insulin safety guidance; DailyMed Lantus prescribing information.)",
           "choiceRationales": {
-            "A": "A trailing zero (10.0) can be misread as 100 if the decimal point is missed.",
-            "B": "\"U\" can be misread as 0 or 4, turning 10 units into 100 or 104.",
-            "C": "Writes the word units in full and uses a whole number without a trailing zero."
+            "A": "An unnecessary trailing zero makes 10.0 units vulnerable to a tenfold misreading.",
+            "B": "U can be mistaken for a zero or four; write units in full.",
+            "C": "The intended dose, concentration, route and schedule are clear; actual in-use expiry and refill planning depend on the product label."
           },
           "questionBankCategory": "GENERATED",
           "origin": "GENERATED",

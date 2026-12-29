@@ -1174,6 +1174,24 @@
         "page": 261,
         "sourceItem": "Unnamed recall set Q7"
       }
+    ],
+    "MOCK-RECON-UNNAMED-P263-Q27-CARDIAC-CONDUCTION-VELOCITY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60263-0.jpg",
+        "phase": "rationale",
+        "caption": "Labeled source cardiac conduction velocity chart; fastest to slowest.",
+        "page": 263,
+        "sourceItem": "Unnamed recall set Q27"
+      }
+    ],
+    "MOCK-RECON-UNNAMED-P265-Q54-RENAL-TUBERCULOSIS-FIG": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60265-0.jpg",
+        "phase": "question",
+        "caption": "Gross renal specimen.",
+        "page": 265,
+        "sourceItem": "Unnamed recall set Q54"
+      }
     ]
   },
   "displayCorrections": {

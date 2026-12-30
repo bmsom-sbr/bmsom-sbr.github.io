@@ -226,6 +226,7 @@
     '#usHub .sxOlLes,#usHub .sxOlC{flex-wrap:wrap;row-gap:4px}#usHub .sxOlLes .sxOlBar,#usHub .sxOlC .sxOlBar{order:9;flex:0 0 calc(100% - 1.7em - 8px);width:auto;height:5px;margin:0 0 2px calc(1.7em + 8px)}#usHub .sxOlLes .sxOlBar{flex-basis:calc(100% - 2.7em - 16px);margin-left:calc(2.7em + 16px);height:7px}#usHub .sxOlBar.s-prog b{background:var(--blue)}#usHub .sxOlBar.s-fix b{background:#e0a030}#usHub .sxOlBar.s-ok b{background:#2fb36f}#usHub .sxOlC.s-fixme .sxOlP{color:#d08a14;font-weight:700}#usHub .sxOlC.s-done .sxOlP{color:#2fb36f}',
     '#usHub .sxOlKey{display:flex;flex-wrap:wrap;gap:4px 12px;padding:0 12px 8px;font:600 11px Arial,Helvetica,sans-serif;color:var(--mute)}#usHub .sxOlKey span{display:inline-flex;align-items:center;gap:5px}#usHub .sxOlKey i{display:inline-block;width:14px;height:6px;border-radius:3px}#usHub .sxOlKey .s-prog{background:var(--blue)}#usHub .sxOlKey .s-fix{background:#e0a030}#usHub .sxOlKey .s-ok{background:#2fb36f}#usHub .sxOl.s-shut .sxOlKey{display:none}',
     '#usHub .sxHyC{display:inline-flex;gap:3px;flex:none;align-items:center}#usHub .sxHyC b,#usHub .sxOlKey b{display:inline-block;min-width:1.9em;text-align:center;font:700 10px/16px Arial,Helvetica,sans-serif;border-radius:8px;color:#fff;padding:0 4px}#usHub .sxHyC b.s-29,#usHub .sxOlKey b.s-29{background:#e8590c}#usHub .sxHyC b.s-28,#usHub .sxOlKey b.s-28{background:#1098ad}#usHub .sxHyC b.s-emp,#usHub .sxOlKey b.s-emp{background:none;min-width:0;padding:0;font-size:12px}#usHub .sxClName .sxHyC{margin-left:8px;vertical-align:2px}#usHub .sxClKey{display:flex;flex-wrap:wrap;gap:4px 12px;margin:-3px 0 9px;font:600 11px Arial,Helvetica,sans-serif;color:var(--mute)}#usHub .sxClKey i{display:inline-block;width:14px;height:4px;border-radius:2px;margin-right:5px;vertical-align:middle}',
+    '#usHub .sxHyC b.s-qb,#usHub .sxOlKey b.s-qb{background:#2f6fd6}#usHub .sxHyC b.s-nb,#usHub .sxOlKey b.s-nb{background:#8a4fd0}#usHub .sxHyC b.s-mr,#usHub .sxOlKey b.s-mr{background:#23905a}#usHub .usTag.usBkTag{display:inline-flex;gap:6px;align-items:center;font-weight:700}#usHub .sxOl .sxOlKey.usBkKey{padding-top:2px}#usHub .usSq.usSqBk{border-top-width:3px}#usHub .usSq.usSqBk.s-bqb{border-top-color:#2f6fd6}#usHub .usSq.usSqBk.s-bnb{border-top-color:#8a4fd0}#usHub .usSq.usSqBk.s-bmr{border-top-color:#23905a}',
     '#usHub .usCard{container-type:inline-size}#usHub .sxSbWrap{display:flex;flex-direction:column}#usHub .sxSbMain{min-width:0}#usHub .sxSbSide .sxOl{margin:0 0 12px}#usHub .sxOl.s-shut .sxOlL{display:none}#usHub .sxSbSide .sxOlLes .sxOlT{white-space:normal}@container (min-width:640px){#usHub .sxSbWrap{display:grid;grid-template-columns:clamp(230px,32%,340px) minmax(0,1fr);grid-template-areas:"side main";gap:16px;align-items:stretch}#usHub .sxSbMain{grid-area:main}#usHub .sxSbSide{grid-area:side;min-width:0}#usHub .sxSbSide .sxOl{position:sticky;top:10px;margin:0;display:flex;flex-direction:column;max-height:calc(100vh - 20px);max-height:calc(100dvh - 20px)}#usHub .sxSbSide .sxOl.s-shut .sxOlL,#usHub .sxSbSide .sxOlL{display:block;max-height:none;flex:1 1 auto;min-height:0}#usHub .sxSbSide .sxOlTog{pointer-events:none;cursor:default}#usHub .sxSbSide .sxOlCaret{display:none}#usHub .sxSbSide .sxOlLes{font-size:13px;padding:7px 10px}#usHub .sxSbSide .sxOlC{padding:5px 10px 5px 26px;font-size:12.5px}#usHub .sxSbSide .sxOl.s-shut .sxOlKey{display:flex}#usHub .sxSbSide .sxOlKey{padding:0 10px 8px}#usHub .sxSbSide .sxOlT{overflow-wrap:anywhere}#usHub .sxSbSide .sxOlGrp{padding-left:26px}}',
     '#usHub .sxCl{border:1px solid var(--line);background:var(--p2);border-radius:8px;padding:12px 14px;margin:0 0 12px}#usHub .sxClTop{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;justify-content:space-between}#usHub .sxClLes{font-weight:700;color:var(--gold,#c9a84a);font-size:14px}#usHub .sxClMeta,#usHub .sxClSub{font-size:12px;color:var(--mute)}#usHub .sxClName{font-weight:700;font-size:16px;line-height:1.35;color:var(--ink);margin:4px 0 8px}#usHub .sxClProg{height:5px;border-radius:3px;background:var(--line);overflow:hidden;margin:0 0 5px}#usHub .sxClProg i{display:block;height:100%;background:var(--okln,#45c97a)}',
     '#usHub .sxOl .sxOlL{padding:4px 0}#usHub .sxOl .sxOlLi{margin:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--p2);overflow:hidden}#usHub .sxOl .sxOlLi+.sxOlLi{border-top:1px solid var(--line)}#usHub .sxOl .sxOlLi.s-cur{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue)}#usHub .sxOl .sxOlLes{padding:8px 10px 6px}#usHub .sxOl .sxOlLes .sxOlK{flex:0 0 100%;order:-1;margin:0 0 -2px calc(1em + 8px);font:700 10px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}#usHub .sxOl .sxOlLi.s-cur .sxOlLes .sxOlK{color:var(--blue)}#usHub .sxOl .sxOlLes .sxOlT{font-size:14px}#usHub .sxOl .sxOlCs{position:relative;margin:2px 8px 8px 20px;padding:2px 0;border-left:2px solid var(--line);background:transparent;border-radius:0 6px 6px 0}#usHub .sxOl .sxOlCs .sxOlC{position:relative;padding:6px 8px 6px 22px;border-left:0;font-size:12.5px;min-height:36px}#usHub .sxOl .sxOlCs .sxOlC::before{content:"";position:absolute;left:0;top:18px;width:14px;height:2px;background:var(--line)}#usHub .sxOl .sxOlCs .sxOlC.s-cur{background:var(--p2);border-radius:0 6px 6px 0}#usHub .sxOl .sxOlCs .sxOlC.s-cur::before{background:var(--blue);height:3px}#usHub .sxOl .sxOlCs .sxOlC.s-cur::after{content:"";position:absolute;left:-2px;top:0;bottom:0;width:2px;background:var(--blue)}#usHub .sxOl .sxOlCs .sxOlN{min-width:2.3em;font-size:11px}#usHub .sxOl .sxOlCs .sxOlBar{margin-left:calc(2.3em + 8px);flex-basis:calc(100% - 2.3em - 8px);height:4px}#usHub .sxClLes .sxClK,#usHub .sxClName .sxClK{display:inline-block;font:700 10px/1.6 Arial,Helvetica,sans-serif;letter-spacing:.06em;text-transform:uppercase;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:2px}#usHub .sxClLes .sxClK{background:var(--gold,#c9a84a);color:#1b1b2b}#usHub .sxClName .sxClK{background:var(--blue);color:#fff}#usHub .sxClName{padding-left:12px;border-left:3px solid var(--blue);margin-left:2px}',
@@ -1357,10 +1358,10 @@
     var rows = {
       as: chipRow('Exam', 'as', EXO), yr: chipRow('Discipline', 'yr', YRO), sh: chipRow('Shift', 'sh', SHO),
       tp: chipRow('System', 'tp', TPO), ty: chipRow('Type', 'ty', TYPE_ORDER),
-      src: chipRow('Source', 'src', ['Original samplex', 'Modified samplex', 'Authentic exam archive', 'Other']),
+      src: mixOn() ? chipRow('Set', 'src', ['USMLE Question Bank', 'NBMSOM', 'Mock Recalls']) : chipRow('Source', 'src', ['Original samplex', 'Modified samplex', 'Authentic exam archive', 'Other']),
       sf: ''
     };
-    if (S.tab === 'sbr') { $('#usFilters').innerHTML = rows.yr + searchRow(); applyFilterToggle(); return; }
+    if (S.tab === 'sbr') { $('#usFilters').innerHTML = (mixOn() ? rows.src : '') + rows.yr + searchRow(); applyFilterToggle(); return; }
     var order = S.tab === 'type' ? ['ty', 'yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'case' ? ['yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'exam' ? ['yr', 'as', 'sh', 'ty', 'sf', 'src'] : ['yr', 'sh', 'tp', 'ty', 'sf', 'src'];
     var focused = document.activeElement && document.activeElement.id;
     if (S.tab === 'stats') $('#usFilters').innerHTML = chipRow('System', 'tp', TPO) + chipRow('Discipline', 'yr', YRO);
@@ -1812,9 +1813,23 @@
     for (var i = 0; i < UC.al.length; i++) if (UC.al[i][0].test(lesson)) return UC.al[i][1];
     return '';
   }
+  /* the system and concept whose patterns match a text best (used to place a question with no system) */
+  function ucScan(txt) {
+    var gb = '', gs = '', gn = 0;
+    (UC && UC.order || []).forEach(function (sy) {
+      (UC.rx[sy] || []).forEach(function (c) {
+        if (c[1].source === '.') return;
+        var re = new RegExp(c[1].source, 'gi'), m, seen = {}, k = 0;
+        while ((m = re.exec(txt))) { if (!m[0]) { re.lastIndex++; continue; } var w = m[0].toLowerCase(); if (!seen[w]) { seen[w] = 1; k++; } }
+        if (k > gn) { gn = k; gb = c[0]; gs = sy; }
+      });
+    });
+    return [gs, gb];
+  }
   function ucAssign() {
     if (ucFor === D) return;
     ucFor = D;
+    var MIXQ = mixOn();
     var byKey = {}, list = [], topicN = {};
     /* a topic shared by many questions is a section name, not a topic */
     D.forEach(function (q) { var t = (q.tp || '') + '\u0001' + String((q.raw && q.raw.topic) || ''); topicN[t] = (topicN[t] || 0) + 1; });
@@ -1861,6 +1876,15 @@
         if (!name) name = best(rl, plain(r.stem || '') + ' ' + plain((r.choices && r.choices[q.key]) || ''));
       }
       if (!name && rl.length) name = best(rl, les + ' ' + String(r.topic || '') + ' ' + plain(r.stem || '')) || best(rl, String(r.topic || '')) || rl[rl.length > 7 ? 7 : 0][0];
+      /* Mixed set: every question sits under one of the systems, so the three sets share lessons */
+      if (MIXQ && UC && UC.order.length && UC.order.indexOf(les) < 0) {
+        var txt2 = plain(r.stem || '') + ' ' + plain((r.choices && r.choices[q.key]) || ''), s2 = ucSys(les) || ucSys(String(r.topic || ''));
+        if (!s2) s2 = ucScan(String(name || '') + ' ' + String(r.topic || '') + ' ' + txt2)[0] || UC.order[0];
+        var rl2 = UC.rx[s2] || [], kept = false;
+        for (var z2 = 0; z2 < rl2.length; z2++) if (rl2[z2][0] === name) { kept = true; break; }
+        if (!kept) name = best(rl2, String(name || '') + ' ' + String(r.topic || '') + ' ' + txt2) || name || '';
+        les = s2; sys = s2; rl = rl2;
+      }
       var uncl = !name; if (uncl) name = 'Unclassified';
       var key = les + '\u0001' + name, c = byKey[key];
       if (!c) {
@@ -1883,6 +1907,12 @@
     if (moved) { var od = (UC && UC.order) || []; YRO = Object.keys(yc).sort(function (a, b) { var x = od.indexOf(a), y = od.indexOf(b); return (x < 0 ? 999 : x) - (y < 0 ? 999 : y) || (a < b ? -1 : 1); }); }
   }
   function ucRec(q) { var a = S.ans[q.id]; return a ? a : null; }
+  /* the sets (QB / NB / MR) that have questions in a lesson or concept of the mixed set */
+  function ucBkMarks(bk) {
+    if (!bk || !mixOn()) return '';
+    var h = ['QB', 'NB', 'MR'].filter(function (k) { return bk[k]; }).map(function (k) { return '<b class="s-' + k.toLowerCase() + '" title="' + esc(MIXB[k].n) + ': ' + bk[k] + '">' + k + '</b>'; }).join('');
+    return h ? '<span class="sxHyC">' + h + '</span>' : '';
+  }
   function ucMBar(done, n, bad, practice) {
     var st = !done ? 'none' : done < n ? 'prog' : bad ? 'fix' : practice ? 'prog' : 'ok', pct = n ? Math.max(done ? 4 : 0, Math.round(100 * done / n)) : 0;
     return '<i class="sxOlBar s-' + st + '"><b style="width:' + pct + '%"></b></i>';
@@ -1958,6 +1988,7 @@
       L.total++; if (rx) { L.done++; if (!isGraded(x)) L.practice++; else if (!rx.ok) L.bad++; }
       if (!seen[k.id]) { seen[k.id] = { c: k, at: j, n: 0, done: 0, bad: 0, practice: 0 }; L.list.push(seen[k.id]); }
       var E = seen[k.id]; E.n++; if (rx) { E.done++; if (!isGraded(x)) E.practice++; else if (!rx.ok) E.bad++; }
+      if (x.bk) { E.bk = E.bk || {}; E.bk[x.bk] = (E.bk[x.bk] || 0) + 1; L.bk = L.bk || {}; L.bk[x.bk] = (L.bk[x.bk] || 0) + 1; }
     });
     var allC = []; lessons.forEach(function (L) { L.list.forEach(function (e) { allC.push(e); }); });
     var at = 0; allC.forEach(function (e, k) { if (e.c === c) at = k; });
@@ -1966,13 +1997,13 @@
     var dots = '';
     for (var j = from; j <= to; j++) {
       var r = ucRec(view[j]);
-      dots += '<button type="button" class="usSq' + (r ? (r.ok ? ' s-ok' : ' s-bad') : '') + (S.star[view[j].id] ? ' s-st' : '') + (j === idx ? ' s-cur' : '') + '" data-i="' + j + '" aria-label="Question ' + (j - from + 1) + ' of this concept' + (!isGraded(view[j]) ? ', ungraded practice' : '') + '">' + (j - from + 1) + '</button>';
+      dots += '<button type="button" class="usSq' + (view[j].bk ? ' usSqBk s-b' + view[j].bk.toLowerCase() : '') + (r ? (r.ok ? ' s-ok' : ' s-bad') : '') + (S.star[view[j].id] ? ' s-st' : '') + (j === idx ? ' s-cur' : '') + '" data-i="' + j + '" aria-label="Question ' + (j - from + 1) + ' of this concept' + (view[j].bk ? ', ' + MIXB[view[j].bk].n : '') + (!isGraded(view[j]) ? ', ungraded practice' : '') + '">' + (j - from + 1) + '</button>';
     }
     ucSide = ucOutlineHtml(lessons, L, c);
     var pct = L.total ? Math.round(100 * L.done / L.total) : 0;
     return '<div class="sxCl" role="group" aria-label="Concept">' +
       '<div class="sxClTop"><span class="sxClLes"><span class="sxClK">Lesson ' + (li + 1) + '</span> ' + esc(L.short) + '</span></div>' +
-      '<div class="sxClName"><span class="sxClK">Concept ' + (li + 1) + '.' + (ci + 1) + '</span> ' + esc(c.label) + '</div>' +
+      '<div class="sxClName"><span class="sxClK">Concept ' + (li + 1) + '.' + (ci + 1) + '</span> ' + esc(c.label) + (seen[c.id] ? ucBkMarks(seen[c.id].bk) : '') + '</div>' +
       '<div class="sxClProg" title="' + L.done + ' of ' + L.total + ' answered in ' + esc(L.short) + '"><i style="width:' + pct + '%"></i></div>' +
       '<div class="sxClDots">' + dots + '</div>' + crHtml(c, from, to) +
       '<div class="sxClNav"><div class="sxClBtns"><button type="button" class="usBtn" data-clgo="' + (at > 0 ? allC[at - 1].at : '') + '"' + (at > 0 ? '' : ' disabled') + '>◀ Previous concept</button>' +
@@ -1980,13 +2011,14 @@
   }
   function ucOutlineHtml(lessons, L, c) {
     var h = '<div class="sxOl' + (ucOutline ? '' : ' s-shut') + '"><button type="button" class="sxOlTog" data-sbol="1" aria-expanded="' + ucOutline + '"><span><span class="sxOlCaret">' + (ucOutline ? '▾' : '▸') + ' </span>Lessons and concepts</span><span class="sxOlP">' + lessons.length + (lessons.length === 1 ? ' lesson' : ' lessons') + '</span></button>';
+    if (mixOn()) h += '<div class="sxOlKey usBkKey" aria-hidden="true"><span><b class="s-qb">QB</b>USMLE Question Bank</span><span><b class="s-nb">NB</b>NBMSOM</span><span><b class="s-mr">MR</b>Mock Recalls</span></div>';
     h += '<ol class="sxOlL">' + lessons.map(function (x, k) {
       var open = ucOpen[x.name] != null ? ucOpen[x.name] : x === L;
-      var row = '<li class="sxOlLi' + (x === L ? ' s-cur' : '') + '"><button type="button" class="sxOlLes" data-sbles="' + esc(x.name) + '" aria-expanded="' + open + '"><span class="sxOlK">Lesson ' + (k + 1) + ' · ' + x.list.length + (x.list.length === 1 ? ' concept' : ' concepts') + '</span><span class="sxOlCar">' + (open ? '▾' : '▸') + '</span><span class="sxOlN">' + (k + 1) + '.</span><span class="sxOlT">' + esc(x.short) + '</span><span class="sxOlP">' + x.done + '/' + x.total + '</span>' + ucMBar(x.done, x.total, x.bad, x.practice) + '</button>';
+      var row = '<li class="sxOlLi' + (x === L ? ' s-cur' : '') + '"><button type="button" class="sxOlLes" data-sbles="' + esc(x.name) + '" aria-expanded="' + open + '"><span class="sxOlK">Lesson ' + (k + 1) + ' · ' + x.list.length + (x.list.length === 1 ? ' concept' : ' concepts') + '</span><span class="sxOlCar">' + (open ? '▾' : '▸') + '</span><span class="sxOlN">' + (k + 1) + '.</span><span class="sxOlT">' + esc(x.short) + '</span>' + ucBkMarks(x.bk) + '<span class="sxOlP">' + x.done + '/' + x.total + '</span>' + ucMBar(x.done, x.total, x.bad, x.practice) + '</button>';
       if (open) {
         row += '<ol class="sxOlCs">' + x.list.map(function (e, j) {
           var cur = e.c === c, full = e.done >= e.n;
-          return '<li><button type="button" class="sxOlC' + (cur ? ' s-cur' : '') + (full && !e.bad && !e.practice ? ' s-done' : full && e.bad ? ' s-fixme' : e.done ? ' s-part' : '') + '" data-clgo="' + e.at + '"' + (cur ? ' aria-current="true"' : '') + '><span class="sxOlN">' + (k + 1) + '.' + (j + 1) + '</span><span class="sxOlT">' + esc(e.c.label) + '</span><span class="sxOlP">' + (full && !e.bad && !e.practice ? '✔ ' : '') + e.done + '/' + e.n + '</span>' + ucMBar(e.done, e.n, e.bad, e.practice) + '</button></li>';
+          return '<li><button type="button" class="sxOlC' + (cur ? ' s-cur' : '') + (full && !e.bad && !e.practice ? ' s-done' : full && e.bad ? ' s-fixme' : e.done ? ' s-part' : '') + '" data-clgo="' + e.at + '"' + (cur ? ' aria-current="true"' : '') + '><span class="sxOlN">' + (k + 1) + '.' + (j + 1) + '</span><span class="sxOlT">' + esc(e.c.label) + '</span>' + ucBkMarks(e.bk) + '<span class="sxOlP">' + (full && !e.bad && !e.practice ? '✔ ' : '') + e.done + '/' + e.n + '</span>' + ucMBar(e.done, e.n, e.bad, e.practice) + '</button></li>';
         }).join('') + '</ol>';
       }
       return row + '</li>';
@@ -2268,7 +2300,7 @@
     }
     var q = view[idx], r = q.raw, x = S.ans[q.id], h = S.hint[q.id] || 0;
     S.pos[posKey()] = q.id; hereMark(q);
-    var examUnanswered=nbActive()&&!x;
+    var examUnanswered=nbActive()&&!x&&!(mixOn()&&q.bk==='QB');
     if(examUnanswered)h=0;
     var out = q.open ? '' : eliminated(q), ratioPlan=x&&!q.open?usChoiceRatioPlan(q):null;
     var ord = !q.open ? usChoiceOrder(q, r) : null, show = null;
@@ -2276,7 +2308,7 @@
     else usShown = { id: q.id, toOrig: null };
     var L = function (l) { return show && show[l] ? show[l] : l; }, RM = function (t) { return show ? usRemapLetters(t, show) : t; };
     var bdI = null; try { if (x && !q.open) bdI = bdInline(q, L, RM); } catch (e) { bdI = null; }
-    var html = (S.tab === 'sbr' ? ucBar(q) : '') + '<div class="usTags">' + (examUnanswered ? (r.ungraded?'<span class="usTag">Ungraded practice item</span>':'') : '<span class="usTag s-yr">' + esc(q.yr) + '</span>' + (TYN > 1 ? '<span class="usTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="usTag">' + esc(/^unclassified$/i.test(String(q.tp||'')) && q.cl && q.cl.label ? q.cl.label : q.tp) + '</span>' +
+    var html = (S.tab === 'sbr' ? ucBar(q) : '') + '<div class="usTags">' + (q.bk ? '<span class="usTag usBkTag sxHyC">' + mixTag(q) + '<span>' + esc(MIXB[q.bk].n) + '</span></span>' : '') + (examUnanswered ? (r.ungraded?'<span class="usTag">Ungraded practice item</span>':'') : '<span class="usTag s-yr">' + esc(q.yr) + '</span>' + (TYN > 1 ? '<span class="usTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="usTag">' + esc(/^unclassified$/i.test(String(q.tp||'')) && q.cl && q.cl.label ? q.cl.label : q.tp) + '</span>' +
       (r.subtopic && r.subtopic !== q.tp ? '<span class="usTag">' + esc(r.subtopic) + '</span>' : '') +
       (q.ex && q.as !== q.tp ? '<span class="usTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
       (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="usTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
@@ -2678,6 +2710,7 @@
   var nbEpoch=0;
   var NB={
     Mock:{name:'NBMSOM',code:'NBMSOM_PRIVATE',file:'nbmsom-mock-v1.json',bank:'mock-practice',edition:'NBMSOM',re:/^nbm-\d{3,6}$/,pre:'NBMSOM-',label:'NBMSOM mock practice',sub:' questions · 1 mock assessment · Unofficial NBME-style practice'},
+    Mix:{name:'Mixed set',code:'USMLE_MIXED',mix:true,label:'Mixed set'},
     Recall:{name:'Mock Recalls',code:'MOCK_RECALLS_PUBLIC',file:'mock-recalls-v1.json',bank:'mock-recalls',edition:'MOCK-RECALLS',re:/^mrc-\d{3,6}$/,pre:'MOCKREC-',label:'Mock recalls',sub:' questions · Original recall-style practice, not real exam items'}
   };
   function nbBank(){return mounted&&NB[mounted.activeBank]||null;}
@@ -2792,58 +2825,117 @@
         grading:x.grading||'Practice study key',recallVisuals:refs,imageNeeded:(!!x.imageNeeded&&!refs.some(function(v){return isAllowedRecallVisual(v,'question');}))||refs.some(function(v){return v&&v.phase==='question'&&!isAllowedRecallVisual(v,'question');}),canonicalId:x.canonicalId||'',sourceBlock:x.block||'',sourceItem:x.item||''});
     });
   }
+  /* Loads one complete bank (NBMSOM or Mock Recalls) and resolves with its
+     mapped questions. alive() says whether the caller still wants the result;
+     status(text) reports progress. Rejects with {got,total} on failure. */
+  function nbLoad(nb,alive,status){
+    return new Promise(function(resolve,reject){
+      var recall=nb===NB.Recall,base=[],visuals={},corrections={},figureWarning=false;
+      if(typeof window.__bmsomCallServer!=='function'){reject({got:0,total:0,feed:true});return;}
+      var pageSize=400,parts={},total=0,got=0,next=0,active=0,failed=false;
+      var method=recall?'getMockRecallsPublicBankPage':'getNbmsomPublicBankPage';
+      var bank=recall?'mock-recalls-public-complete':'nbmsom-public-complete';
+      function fail(err){if(!alive()||failed)return;failed=true;reject({got:got,total:total,err:err});}
+      function fetchPage(offset,attempt){
+        active++;
+        window.__bmsomCallServer(method,[offset,pageSize]).then(function(r){
+          active--;if(!alive()||failed)return;
+          if(!r||r.bank!==bank||r.version!==2||r.offset!==offset||!Number.isInteger(r.total)||r.total<1||!Array.isArray(r.items)||r.items.length!==Math.min(pageSize,r.total-offset)){fail(Error('Invalid question bank page'));return;}
+          if(offset===0){total=r.total;next=pageSize;}
+          if(r.total!==total||parts[offset]){fail(Error('Bank changed during loading'));return;}
+          parts[offset]=r.items;got+=r.items.length;status(got,total);
+          if(got===total){
+            try{
+              var allItems=Object.keys(parts).map(Number).sort(function(a,b){return a-b;}).reduce(function(out,n){return out.concat(parts[n]);},[]);
+              var mapped=nbCompleteMap(allItems,nb,visuals,corrections);
+              if(mapped.length!==total)throw Error('Missing records');
+              var combined=base.concat(mapped),ids=new Set();
+              combined.forEach(function(q){if(ids.has(q.id))throw Error('Duplicate question ID');ids.add(q.id);});
+              resolve({items:combined,total:total,base:base.length,figureWarning:figureWarning});
+            }catch(e){fail(e);}
+            return;
+          }
+          pump();
+        },function(e){active--;if(!alive()||failed)return;if(attempt<2){fetchPage(offset,attempt+1);}else{fail(e);}});
+      }
+      function pump(){while(alive()&&!failed&&active<3&&next<total){var offset=next;next+=pageSize;fetchPage(offset,0);}}
+      if(recall){
+        Promise.all([
+          fetch('/usmle/data/'+nb.file,{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){if(!r.ok)throw Error('Original mock practice unavailable');return r.json();}),
+          fetch('/usmle/data/mock-recalls-figures-v1.json',{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){if(!r.ok)throw Error('Exhibits unavailable');return r.json();}).then(function(doc){if(!doc||doc.version!==1||!doc.items||typeof doc.items!=='object')throw Error('Malformed exhibits');return doc;}).catch(function(){figureWarning=true;return {items:{}};})
+        ]).then(function(docs){
+          if(!alive())return;base=nbMap(docs[0],nb);visuals=docs[1].items;corrections=docs[1].displayCorrections&&typeof docs[1].displayCorrections==='object'?docs[1].displayCorrections:{};fetchPage(0,0);
+        }).catch(fail);
+      }else{
+        fetch('/usmle/data/nbmsom-figures-v1.json',{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){if(!r.ok)throw Error('Exhibits unavailable');return r.json();}).then(function(doc){if(!doc||doc.version!==1||doc.bank!=='nbmsom-public-complete'||!doc.items||typeof doc.items!=='object')throw Error('Malformed exhibits');return doc;}).catch(function(){figureWarning=true;return {items:{}};}).then(function(data){if(!alive())return;visuals=data.items;corrections=data.displayCorrections&&typeof data.displayCorrections==='object'?data.displayCorrections:{};
+          /* Dec 27: an explanation under every choice (key unchanged), loaded beside the feed */
+          fetch('/usmle/data/nbmsom-perchoice-v1.json?v='+NBPC_V,{credentials:'omit',cache:'no-cache'}).then(function(r){return r.ok?r.json():{};}).catch(function(){return {};}).then(function(pc){if(!alive())return;NBPC=pc&&pc.items&&typeof pc.items==='object'?pc.items:{};fetchPage(0,0);});});
+      }
+    });
+  }
   function fillNbmsom(){
     var m=mounted,nb=nbBank();if(!nb)return;
+    if(nb.mix){fillMixed();return;}
     nbClear();loadState();restoreUsmleView=true;var ticket=nbEpoch;
     loading=true;nbStatus('Loading '+nb.name+'…',false);
     function current(){return mounted===m&&m.sec.isConnected&&nbBank()===nb&&ticket===nbEpoch;}
-    var recall=nb===NB.Recall,base=[],visuals={},corrections={},figureWarning=false;
-    if(typeof window.__bmsomCallServer!=='function'){
-      loading=false;nbStatus('The '+nb.name+' question feed is unavailable. Try again.',true);return;
-    }
-    var pageSize=400,parts={},total=0,got=0,next=0,active=0,failed=false;
-    var method=recall?'getMockRecallsPublicBankPage':'getNbmsomPublicBankPage';
-    var bank=recall?'mock-recalls-public-complete':'nbmsom-public-complete';
-    function fail(err){if(!current()||failed)return;failed=true;loading=false;
+    var recall=nb===NB.Recall;
+    nbLoad(nb,current,function(got,total){nbStatus('Loading '+got.toLocaleString()+' of '+total.toLocaleString()+' imported '+nb.name+' questions…',false);}).then(function(res){
+      if(!current())return;
+      var combined=res.items,total=res.total,figureWarning=res.figureWarning;
+      SUBJ=nb.code;m.subj=SUBJ;loadState();usResetView();restoreUsmleView=false;loading=false;
+      show(SUBJ,combined,false);
+      $('#usSub').textContent=recall?combined.length.toLocaleString()+' Mock Recalls questions · '+total.toLocaleString()+' imported practice reconstructions + '+res.base.toLocaleString()+' original mock questions · All available'+(figureWarning?' · Figures temporarily unavailable; reload to retry':''):total.toLocaleString()+' / '+total.toLocaleString()+' NBMSOM questions · All imported questions available · Practice bank'+(figureWarning?' · Figures temporarily unavailable; reload to retry':'');
+    },function(e){
+      if(!current())return;loading=false;
+      if(e&&e.feed){nbStatus('The '+nb.name+' question feed is unavailable. Try again.',true);return;}
+      var got=e&&e.got||0,total=e&&e.total||0;
       nbStatus('The complete '+nb.name+' bank could not be loaded. '+got.toLocaleString()+' imported questions received'+(total?' of '+total.toLocaleString():'')+'. Try again to load the full bank.',true);
-    }
-    function fetchPage(offset,attempt){
-      active++;
-      window.__bmsomCallServer(method,[offset,pageSize]).then(function(r){
-        active--;if(!current()||failed)return;
-        if(!r||r.bank!==bank||r.version!==2||r.offset!==offset||!Number.isInteger(r.total)||r.total<1||!Array.isArray(r.items)||r.items.length!==Math.min(pageSize,r.total-offset)){fail(Error('Invalid question bank page'));return;}
-        if(offset===0){total=r.total;next=pageSize;}
-        if(r.total!==total||parts[offset]){fail(Error('Bank changed during loading'));return;}
-        parts[offset]=r.items;got+=r.items.length;nbStatus('Loading '+got.toLocaleString()+' of '+total.toLocaleString()+' imported '+nb.name+' questions…',false);
-        if(got===total){
-          try{
-            var allItems=Object.keys(parts).map(Number).sort(function(a,b){return a-b;}).reduce(function(out,n){return out.concat(parts[n]);},[]);
-            var mapped=nbCompleteMap(allItems,nb,visuals,corrections);
-            if(mapped.length!==total)throw Error('Missing records');
-            var combined=base.concat(mapped),ids=new Set();
-            combined.forEach(function(q){if(ids.has(q.id))throw Error('Duplicate question ID');ids.add(q.id);});
-            SUBJ=nb.code;m.subj=SUBJ;loadState();usResetView();restoreUsmleView=false;loading=false;
-            show(SUBJ,combined,false);
-            $('#usSub').textContent=recall?combined.length.toLocaleString()+' Mock Recalls questions · '+total.toLocaleString()+' imported practice reconstructions + '+base.length.toLocaleString()+' original mock questions · All available'+(figureWarning?' · Figures temporarily unavailable; reload to retry':''):total.toLocaleString()+' / '+total.toLocaleString()+' NBMSOM questions · All imported questions available · Practice bank'+(figureWarning?' · Figures temporarily unavailable; reload to retry':'');
-          }catch(e){fail(e);}
-          return;
-        }
-        pump();
-      },function(e){active--;if(!current()||failed)return;if(attempt<2){fetchPage(offset,attempt+1);}else{fail(e);}});
-    }
-    function pump(){while(current()&&!failed&&active<3&&next<total){var offset=next;next+=pageSize;fetchPage(offset,0);}}
-    if(recall){
-      Promise.all([
-        fetch('/usmle/data/'+nb.file,{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){if(!r.ok)throw Error('Original mock practice unavailable');return r.json();}),
-        fetch('/usmle/data/mock-recalls-figures-v1.json',{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){if(!r.ok)throw Error('Exhibits unavailable');return r.json();}).then(function(doc){if(!doc||doc.version!==1||!doc.items||typeof doc.items!=='object')throw Error('Malformed exhibits');return doc;}).catch(function(){figureWarning=true;return {items:{}};})
-      ]).then(function(docs){
-        if(!current())return;base=nbMap(docs[0],nb);visuals=docs[1].items;corrections=docs[1].displayCorrections&&typeof docs[1].displayCorrections==='object'?docs[1].displayCorrections:{};fetchPage(0,0);
-      }).catch(fail);
-    }else{
-      fetch('/usmle/data/nbmsom-figures-v1.json',{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){if(!r.ok)throw Error('Exhibits unavailable');return r.json();}).then(function(doc){if(!doc||doc.version!==1||doc.bank!=='nbmsom-public-complete'||!doc.items||typeof doc.items!=='object')throw Error('Malformed exhibits');return doc;}).catch(function(){figureWarning=true;return {items:{}};}).then(function(data){if(!current())return;visuals=data.items;corrections=data.displayCorrections&&typeof data.displayCorrections==='object'?data.displayCorrections:{};
-        /* Dec 27: an explanation under every choice (key unchanged), loaded beside the feed */
-        fetch('/usmle/data/nbmsom-perchoice-v1.json?v='+NBPC_V,{credentials:'omit',cache:'no-cache'}).then(function(r){return r.ok?r.json():{};}).catch(function(){return {};}).then(function(pc){if(!current())return;NBPC=pc&&pc.items&&typeof pc.items==='object'?pc.items:{};fetchPage(0,0);});});
-    }
+    });
+  }
+  /* Dec 30, "the usmle should have a mixed set where its all the questions from all 3 qbanks":
+     the USMLE Question Bank, NBMSOM and Mock Recalls loaded together into one list, every
+     question kept (none dropped as a duplicate), each placed in the same system lessons and
+     concepts and carrying its own set mark (QB / NB / MR). Progress is saved as its own set. */
+  var MIXB={QB:{k:'QB',n:'USMLE Question Bank',r:0},NB:{k:'NB',n:'NBMSOM',r:1},MR:{k:'MR',n:'Mock Recalls',r:2}};
+  function mixOn(){var b=nbBank();return !!(b&&b.mix);}
+  function mixTag(q){var b=q&&q.bk&&MIXB[q.bk];return b?'<b class="s-'+b.k.toLowerCase()+'" title="'+esc(b.n)+'">'+b.k+'</b>':'';}
+  function fillMixed(){
+    var m=mounted,nb=nbBank();if(!nb)return;
+    nbClear();loadState();restoreUsmleView=true;var ticket=nbEpoch;
+    loading=true;
+    function current(){return mounted===m&&m.sec.isConnected&&nbBank()===nb&&ticket===nbEpoch;}
+    var prog={QB:'loading',NB:'loading',MR:'loading'};
+    function say(){if(current())nbStatus('Loading all 3 sets… USMLE Question Bank: '+prog.QB+' · NBMSOM: '+prog.NB+' · Mock Recalls: '+prog.MR,false);}
+    say();
+    function counter(k){return function(got,total){prog[k]=got.toLocaleString()+' of '+total.toLocaleString();say();};}
+    var qb=loadSubject('USMLE').then(function(rows){
+      if(!rows||!rows.length)throw {got:0,total:0,set:'USMLE Question Bank'};
+      prog.QB=rows.length.toLocaleString()+' ✓';say();
+      return rows.map(function(r){return prep(Object.assign({},r));});
+    },function(){throw {got:0,total:0,set:'USMLE Question Bank'};});
+    var nbP=nbLoad(NB.Mock,current,counter('NB')).then(function(res){prog.NB=res.items.length.toLocaleString()+' ✓';say();return res;},function(e){e=e||{};e.set='NBMSOM';throw e;});
+    var mrP=nbLoad(NB.Recall,current,counter('MR')).then(function(res){prog.MR=res.items.length.toLocaleString()+' ✓';say();return res;},function(e){e=e||{};e.set='Mock Recalls';throw e;});
+    Promise.all([qb,nbP,mrP]).then(function(got){
+      if(!current())return;
+      var parts=[['QB',got[0]],['NB',got[1].items],['MR',got[2].items]],ids={},all=[],renamed=0,n={};
+      parts.forEach(function(p){
+        var b=MIXB[p[0]];n[p[0]]=p[1].length;
+        p[1].forEach(function(q){
+          q.bk=b.k;q.src=b.n;q.raw=Object.assign({},q.raw,{mixBank:b.k});
+          if(ids[q.id]){q.id=q.id+'~'+b.k;renamed++;}
+          ids[q.id]=1;all.push(q);
+        });
+      });
+      if(all.length!==n.QB+n.NB+n.MR)throw Error('Missing records');
+      SUBJ=nb.code;m.subj=SUBJ;loadState();usResetView();restoreUsmleView=false;loading=false;
+      show(SUBJ,all,false);
+      $('#usSub').textContent=all.length.toLocaleString()+' questions · USMLE Question Bank '+n.QB.toLocaleString()+' + NBMSOM '+n.NB.toLocaleString()+' + Mock Recalls '+n.MR.toLocaleString()+' · All 3 sets complete'+(got[1].figureWarning||got[2].figureWarning?' · Figures temporarily unavailable; reload to retry':'');
+      try{console.info('[usmle hub] mixed set',{total:all.length,QB:n.QB,NB:n.NB,MR:n.MR,sameIdKeptTwice:renamed});}catch(_){}
+    }).catch(function(e){
+      if(!current())return;loading=false;e=e||{};
+      nbStatus('The mixed set could not load all 3 sets'+(e.set?' ('+e.set+' stopped'+(e.total?' at '+(e.got||0).toLocaleString()+' of '+e.total.toLocaleString():'')+')':'')+'. Try again to load every question.',true);
+    });
   }
   function selectUsBank(bank) {
     if(!mounted)return;
@@ -2856,14 +2948,15 @@
       if(S&&SUBJ)try{localStorage.setItem(stKey(),JSON.stringify(S));}catch(_){}
     }
     mounted.activeBank=bank;
-    ['Uworld','Mock','Recall'].forEach(function(name){
+    try{localStorage.setItem('usSetLast',bank);}catch(_){}
+    ['Uworld','Mock','Recall','Mix'].forEach(function(name){
       var button=$('#usSelect'+name);
       if(button)button.setAttribute('aria-pressed',String(bank===name));
     });
     var setSel=$('#usSetSel',mounted.sec);if(setSel&&setSel.value!==bank)setSel.value=bank;
     var title=$('.usTitle',mounted.sec), band=$('.usBand',mounted.sec);
-    if(title)title.textContent=nb?nb.name+' · Samplex':'USMLE Question Bank';
-    if(band)band.textContent=nb?nb.name:'USMLE';
+    if(title)title.textContent=nb?(nb.mix?'Mixed set · all 3 question banks':nb.name+' · Samplex'):'USMLE Question Bank';
+    if(band)band.textContent=nb?(nb.mix?'MIXED':nb.name):'USMLE';
     var legend=$('#usSavedLegend',mounted.sec);if(legend)legend.textContent=nb?nb.name+' progress is saved separately in this browser.':'Your answers and stars are saved in this browser, so reloading keeps your progress.';
     var select=$('#usSubj',mounted.sec);if(select&&select.parentElement)select.parentElement.hidden=!!nb;
     if(nb){
@@ -2878,9 +2971,9 @@
     var sec = document.createElement('section');
     sec.id = 'usHub';
     sec.innerHTML =
-      '<nav id="usBankSwitch" aria-label="USMLE banks"><button type="button" class="usBtn" id="usSelectUworld" aria-controls="usUworldPanel" aria-pressed="true">USMLE Question Bank</button><button type="button" class="usBtn" id="usSelectMock" aria-controls="usUworldPanel" aria-pressed="false">NBMSOM</button><button type="button" class="usBtn" id="usSelectRecall" aria-controls="usUworldPanel" aria-pressed="false">Mock Recalls</button></nav>' +
+      '<nav id="usBankSwitch" aria-label="USMLE banks"><button type="button" class="usBtn" id="usSelectUworld" aria-controls="usUworldPanel" aria-pressed="true">USMLE Question Bank</button><button type="button" class="usBtn" id="usSelectMock" aria-controls="usUworldPanel" aria-pressed="false">NBMSOM</button><button type="button" class="usBtn" id="usSelectRecall" aria-controls="usUworldPanel" aria-pressed="false">Mock Recalls</button><button type="button" class="usBtn" id="usSelectMix" aria-controls="usUworldPanel" aria-pressed="false">Mixed set</button></nav>' +
       '<section id="usMockPanel" hidden aria-hidden="true"></section>' +
-      '<div id="usUworldPanel"><div class="usHead"><div class="usHL"><div class="usTitle" role="heading" aria-level="2">USMLE Question Bank</div><p class="usSubLine"><span id="usSub">Loading…</span><span id="usSubStat"></span></p>' + subjectSwitcher() + '<label class="usSwap usSetSwap"><span>Set</span><select id="usSetSel" aria-label="Question set"><option value="Uworld">USMLE Question Bank</option><option value="Mock">NBMSOM</option><option value="Recall">Mock Recalls</option></select></label></div><div class="usBand">' + esc(SUBJ) + '</div></div>' +
+      '<div id="usUworldPanel"><div class="usHead"><div class="usHL"><div class="usTitle" role="heading" aria-level="2">USMLE Question Bank</div><p class="usSubLine"><span id="usSub">Loading…</span><span id="usSubStat"></span></p>' + subjectSwitcher() + '<label class="usSwap usSetSwap"><span>Set</span><select id="usSetSel" aria-label="Question set"><option value="Uworld">USMLE Question Bank</option><option value="Mock">NBMSOM</option><option value="Recall">Mock Recalls</option><option value="Mix">Mixed · all 3 sets</option></select></label></div><div class="usBand">' + esc(SUBJ) + '</div></div>' +
       "<nav class=\"usBtns usWorkspaceNav\" aria-label=\"USMLE study workspace\"><a class=\"usBtn\" href=\"#usCard\">Question bank</a><button type=\"button\" class=\"usBtn\" id=\"usShowAll\" hidden>Show all questions</button><a class=\"usBtn\" href=\"#usStudy\">Study next</a><button type=\"button\" class=\"usBtn\" id=\"usOpenResources\" aria-controls=\"usResourcePanel\">Resources</button></nav>" +
       '<div class="usBar"><div class="usPill" id="usScore">0 / 0 correct</div><div class="usBtns">' +
       '<button class="usBtn" id="usNewRound" title="Clear the answers in this view and start a fresh shuffled round">🆕 New round</button>' +
@@ -2946,7 +3039,7 @@
   function show(subj, prepped, partial) {
       if (!mounted || mounted.subj !== subj) return;
       D = prepped.slice();
-      D.sort(function (a, b) { return a.id < b.id ? -1 : a.id > b.id ? 1 : 0; });
+      D.sort(function (a, b) { return (a.bk && b.bk ? MIXB[a.bk].r - MIXB[b.bk].r : 0) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0); });
       D.forEach(function (q, i) { q.o = i; q.as = (q.ex || 'Unlabeled assessment') + (yearRank(q.yr) > 0 ? ' — ' + q.yr : ''); });
       var tc = {}, yc = {}, ec = {}, ey = {}, fc = {}, shc = {};
       D.forEach(function (q) { shc[q.sh] = 1; });
@@ -3095,7 +3188,7 @@
     var t = e.target.closest && e.target.closest('#usHub button');
     if (!t) return;
     // Switching banks only changes which panel is visible; it never touches attempts or filters.
-    if (/^usSelect(?:Uworld|Mock|Recall)$/.test(t.id)) {
+    if (/^usSelect(?:Uworld|Mock|Recall|Mix)$/.test(t.id)) {
       selectUsBank(t.id.slice('usSelect'.length)); return;
     }
     if (t.closest('#usMockPanel')) return;
@@ -3259,7 +3352,9 @@
     head.after(sec);
     mounted = { subj: SUBJ, sec: sec, home: true };
     homeMounted = mounted;
-    if(new URLSearchParams(window.location.search).get('bank')==='nbmsom')selectUsBank('Mock');else if(new URLSearchParams(window.location.search).get('bank')==='mock-recalls')selectUsBank('Recall');else fillHub(SUBJ);
+    var qBank=new URLSearchParams(window.location.search).get('bank'),lastSet='';try{lastSet=localStorage.getItem('usSetLast')||'';}catch(_){}
+    /* Dec 30: a refresh reopens the set that was open (the place inside it is kept per set) */
+    if(qBank==='nbmsom')selectUsBank('Mock');else if(qBank==='mock-recalls')selectUsBank('Recall');else if(qBank==='mixed')selectUsBank('Mix');else if(!qBank&&NB[lastSet])selectUsBank(lastSet);else fillHub(SUBJ);
   }
   function start() {
     mountUsmle();

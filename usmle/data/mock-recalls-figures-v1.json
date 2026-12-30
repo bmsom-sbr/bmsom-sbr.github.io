@@ -187,6 +187,13 @@
         "caption": "Labeled ventricular pressure–volume loop; mitral closure initiates isovolumetric contraction.",
         "page": 20,
         "sourceItem": "2014 Q212"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60337-1.jpg",
+        "page": 337,
+        "phase": "rationale",
+        "caption": "Labeled source cardiac pressure curves and valve opening and closing events",
+        "sourceItem": "Unnamed section (p. 317) Q120"
       }
     ],
     "MOCK-RECON-V1-Q256": [
@@ -1841,6 +1848,85 @@
         "phase": "rationale",
         "caption": "Labeled source Gaussian distribution showing mean symmetry and empirical rule",
         "sourceItem": "Unnamed section (p. 317) Q116"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P337-Q121-DILATED-HEART-CONTRACTILITY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60337-2.jpg",
+        "page": 337,
+        "phase": "question",
+        "caption": "Source gross cardiac specimen",
+        "sourceItem": "Unnamed section (p. 317) Q121"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P338-Q127-AAA-ATHEROSCLEROSIS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60338-1.jpg",
+        "page": 338,
+        "phase": "question",
+        "caption": "Source axial, sagittal and coronal abdominal CT images",
+        "sourceItem": "Unnamed section (p. 317) Q127"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P338-Q128-ZENKER-CRICOPHARYNGEUS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60339-1.jpg",
+        "page": 339,
+        "phase": "question",
+        "caption": "Source lateral contrast swallow showing an outpouching at the pharyngoesophageal junction",
+        "sourceItem": "Unnamed section (p. 317) Q128"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P339-Q131-LVH-HYPERTENSION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60339-2.jpg",
+        "page": 339,
+        "phase": "rationale",
+        "caption": "Labeled source comparison of left ventricular hypertrophy and normal cardiac cross sections",
+        "sourceItem": "Unnamed section (p. 317) Q131"
+      }
+    ],
+    "MOCK-RECON-A2014-Q538": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60340-1.jpg",
+        "page": 340,
+        "phase": "rationale",
+        "caption": "Labeled source clinical signs of infective endocarditis, including tender Osler nodes and painless Janeway lesions",
+        "sourceItem": "Unnamed section (p. 317) Q132"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P340-Q135-IBUTILIDE-K-EFFLUX": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60341-1.jpg",
+        "page": 341,
+        "phase": "rationale",
+        "caption": "Labeled source diagram of antiarrhythmic classes and myocardial action potential phases",
+        "sourceItem": "Unnamed section (p. 317) Q135"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P341-Q142-ANNULAR-PANCREAS-BUD": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60342-1.jpg",
+        "page": 342,
+        "phase": "question",
+        "caption": "Source contrast image of narrowed duodenal region",
+        "sourceItem": "Unnamed section (p. 317) Q142"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60342-2.jpg",
+        "page": 342,
+        "phase": "question",
+        "caption": "Source axial CT with arrows identifying the second portion of the duodenum",
+        "sourceItem": "Unnamed section (p. 317) Q142"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P342-Q145-INDIRECT-HERNIA-VESSELS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60342-3.jpg",
+        "page": 342,
+        "phase": "rationale",
+        "caption": "Labeled source diagram of direct, indirect, and femoral hernia locations",
+        "sourceItem": "Unnamed section (p. 317) Q145"
       }
     ]
   },

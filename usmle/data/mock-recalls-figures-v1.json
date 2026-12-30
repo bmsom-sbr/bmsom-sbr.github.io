@@ -3386,6 +3386,51 @@
         "caption": "Source oxidative-burst flow cytometry study plots",
         "sourceItem": "Unnamed section (p. 415) Q9"
       }
+    ],
+    "MOCK-RECON-UNNAMED9-P418-Q41-ENTEROBIUS-PERIANAL-TAPE-EGGS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60418-2.jpg",
+        "phase": "question",
+        "caption": "Adhesive tape specimen microscopy",
+        "page": 418,
+        "sourceItem": "Unnamed section (p. 415) Q41"
+      }
+    ],
+    "MOCK-RECON-SIDDHI-P207-HUMERAL-RADIAL": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60419-1.jpg",
+        "phase": "rationale",
+        "caption": "Humeral fracture radiograph",
+        "page": 419,
+        "sourceItem": "Unnamed section (p. 415) Q63"
+      }
+    ],
+    "MOCK-RECON-UNNAMED9-P419-Q66-MYCOSIS-FUNGOIDES-CEREBRIFORM-NUCLEI": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60419-2.jpg",
+        "phase": "question",
+        "caption": "Posterior lower-body skin lesions",
+        "page": 419,
+        "sourceItem": "Unnamed section (p. 415) Q66"
+      }
+    ],
+    "MOCK-RECON-V1-Q059": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60420-1.jpg",
+        "phase": "rationale",
+        "caption": "Pupillary reflex photograph",
+        "page": 420,
+        "sourceItem": "Unnamed section (p. 415) Q67"
+      }
+    ],
+    "MOCK-RECON-UNNAMED9-P420-Q68-HYPERKALEMIA-PEAKED-T-WAVES": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60420-2.jpg",
+        "phase": "question",
+        "caption": "Precordial electrocardiogram",
+        "page": 420,
+        "sourceItem": "Unnamed section (p. 415) Q68"
+      }
     ]
   },
   "displayCorrections": {

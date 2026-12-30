@@ -1251,6 +1251,13 @@
         "phase": "rationale",
         "caption": "Patent urachus, urachal sinus and urachal cyst anatomy",
         "sourceItem": "Unnamed section (p. 351) Q51"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60393-1.jpg",
+        "page": 393,
+        "phase": "rationale",
+        "caption": "Source urachal anomalies diagram",
+        "sourceItem": "Unnamed section (p. 382) Q47"
       }
     ],
     "MOCK-RECON-NOTES-P258-Q153-OROPHARYNGEAL-SENSATION": [
@@ -1305,6 +1312,13 @@
         "caption": "Receiver operating characteristic curves of the four tests.",
         "page": 266,
         "sourceItem": "Unnamed recall set Q64"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60391-2.jpg",
+        "page": 391,
+        "phase": "rationale",
+        "caption": "Source ROC comparison curves",
+        "sourceItem": "Unnamed section (p. 382) Q39"
       }
     ],
     "MOCK-RECON-UNNAMED-P266-Q72-CF-VITAMIN-D-OSTEOMALACIA": [
@@ -2843,6 +2857,131 @@
         "phase": "rationale",
         "caption": "Source schematic of sphingolipid storage disorders",
         "sourceItem": "Unnamed section (p. 382) Q14"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P386-Q15-P21-CDK-INHIBITION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60387-1.jpg",
+        "page": 387,
+        "phase": "rationale",
+        "caption": "Source p53-mediated DNA damage response diagram",
+        "sourceItem": "Unnamed section (p. 382) Q15"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60387-2.jpg",
+        "page": 387,
+        "phase": "rationale",
+        "caption": "Source p21–PCNA interaction diagram",
+        "sourceItem": "Unnamed section (p. 382) Q15"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60387-3.jpg",
+        "page": 387,
+        "phase": "rationale",
+        "caption": "Source p21 and cell-cycle regulation diagram",
+        "sourceItem": "Unnamed section (p. 382) Q15"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P387-Q18-ESSENTIAL-FATTY-ACIDS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60387-4.jpg",
+        "page": 387,
+        "phase": "rationale",
+        "caption": "Source diagram of arachidonic acid and eicosanoid synthesis",
+        "sourceItem": "Unnamed section (p. 382) Q18"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P387-Q20-CFTR-SWEAT-AIRWAY-CHLORIDE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60388-1.jpg",
+        "page": 388,
+        "phase": "rationale",
+        "caption": "Source normal and cystic fibrosis respiratory epithelium comparison",
+        "sourceItem": "Unnamed section (p. 382) Q20"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60388-2.jpg",
+        "page": 388,
+        "phase": "rationale",
+        "caption": "Source normal and cystic fibrosis sweat duct comparison",
+        "sourceItem": "Unnamed section (p. 382) Q20"
+      }
+    ],
+    "MOCK-RECON-V1-Q016": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60389-1.jpg",
+        "page": 389,
+        "phase": "rationale",
+        "caption": "Source muscle histology exhibit for Pompe disease",
+        "sourceItem": "Unnamed section (p. 382) Q23"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P389-Q33-SCHIZOPHRENIA-SECOND-GENERATION-AGENT": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60390-1.jpg",
+        "page": 390,
+        "phase": "rationale",
+        "caption": "Source comparison table of antipsychotic adverse effects",
+        "sourceItem": "Unnamed section (p. 382) Q33"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P390-Q36-INFLUENZA-NUCLEAR-CAP-SNATCHING": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60390-2.jpg",
+        "page": 390,
+        "phase": "rationale",
+        "caption": "Source influenza replication-cycle diagram",
+        "sourceItem": "Unnamed section (p. 382) Q36"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P391-Q38-THALAMIC-INFARCT-PCA-BRANCHES": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60391-1.jpg",
+        "page": 391,
+        "phase": "rationale",
+        "caption": "Source posterior circulation and artery of Percheron diagram",
+        "sourceItem": "Unnamed section (p. 382) Q38"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P392-Q46-ADRENAL-MEDULLA-CATECHOLAMINES": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60392-1.jpg",
+        "page": 392,
+        "phase": "rationale",
+        "caption": "Source gross adrenal cross-section",
+        "sourceItem": "Unnamed section (p. 382) Q46"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60392-2.jpg",
+        "page": 392,
+        "phase": "rationale",
+        "caption": "Source adrenal cortex and medulla histology",
+        "sourceItem": "Unnamed section (p. 382) Q46"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P393-Q53-JUNCTIONAL-MELANOCYTIC-NEVUS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60394-1.jpg",
+        "page": 394,
+        "phase": "rationale",
+        "caption": "Source comparison of junctional, compound and intradermal nevi",
+        "sourceItem": "Unnamed section (p. 382) Q53"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60394-2.jpg",
+        "page": 394,
+        "phase": "rationale",
+        "caption": "Source clinical photographs of melanocytic nevi",
+        "sourceItem": "Unnamed section (p. 382) Q53"
+      }
+    ],
+    "MOCK-RECON-SIDDHI-P206-SCLERODERMA-RHF": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60394-3.jpg",
+        "page": 394,
+        "phase": "rationale",
+        "caption": "Source chest CT showing interstitial pulmonary fibrosis",
+        "sourceItem": "Unnamed section (p. 382) Q54"
       }
     ]
   },

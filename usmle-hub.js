@@ -126,6 +126,23 @@
     '#usHub .usFb.s-ok{background:var(--okg);border-color:var(--okb)}#usHub .usFb.s-bad{background:var(--badg);border-color:var(--badb)}',
     '#usHub .usVd{font-weight:900;font-size:14.5px;color:var(--ink)}',
     '#usHub .usAns{font-weight:700;margin-top:6px;color:var(--ink)}',
+    /* Dec 30: case breakdown */
+    '#usHub .usBd{margin-top:12px;border:1px solid var(--line);border-radius:8px;background:var(--p);padding:12px 14px}',
+    '#usHub .usBd>h3{margin:0 0 4px;font:800 15px Arial,Helvetica,sans-serif;color:var(--ink)}#usHub .usBd .bdSub{margin:0 0 10px;font-size:12.5px;color:var(--mute)}',
+    '#usHub .bdFlow{display:flex;flex-direction:column;align-items:center;gap:6px;margin:6px 0 14px;padding:10px;border-radius:8px;background:var(--p2);border:1px dashed var(--line)}',
+    '#usHub .bdChips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}#usHub .bdChip{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:5px 11px;font-size:12.5px;font-weight:700;background:#e8f1ff;color:#1d4f9c;border:1px solid #b8d0f5}',
+    '#usHub .bdChip b{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#1d4f9c;color:#fff;font-size:11px}',
+    '#usHub .bdArrow{font-size:20px;line-height:1;color:var(--mute)}#usHub .bdMid{font-size:12.5px;color:var(--ink);text-align:center;max-width:560px}',
+    '#usHub .bdAns{border-radius:8px;padding:7px 14px;font-weight:800;font-size:13.5px;background:var(--okg);border:1px solid var(--okb);color:var(--ink);text-align:center}',
+    '#usHub .bdList{list-style:none;margin:0;padding:0;display:grid;gap:8px}#usHub .bdSeg{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;align-items:start}',
+    '#usHub .bdNum{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;font:800 12px Arial,Helvetica,sans-serif;background:var(--p2);border:1px solid var(--line);color:var(--mute)}',
+    '#usHub .bdSeg.k-clue .bdNum{background:#1d4f9c;border-color:#1d4f9c;color:#fff}#usHub .bdSeg.k-ask .bdNum{background:#b07c00;border-color:#b07c00;color:#fff}',
+    '#usHub .bdTxt{border-left:3px solid var(--line);padding:2px 0 2px 10px}#usHub .bdSeg.k-clue .bdTxt{border-left-color:#4a86d8}#usHub .bdSeg.k-ask .bdTxt{border-left-color:#e2a72e}',
+    '#usHub .bdQ{font-size:13.5px;color:var(--ink);font-style:italic}#usHub .bdQ mark{background:#fff2b3;color:inherit;padding:0 2px;border-radius:2px;font-style:normal;font-weight:700}',
+    '#usHub .bdTag{display:inline-block;margin:4px 6px 0 0;font:800 10.5px Arial,Helvetica,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}#usHub .bdSeg.k-clue .bdTag{color:#1d4f9c}#usHub .bdSeg.k-ask .bdTag{color:#b07c00}',
+    '#usHub .bdN{font-size:13.5px;color:var(--ink);margin-top:2px}#usHub .bdSeg.k-bg .bdN{color:var(--mute)}',
+    '#usHub .bdTake{margin-top:10px;padding:8px 10px;border-radius:6px;background:var(--p2);font-size:13.5px;color:var(--ink)}',
+    'body.darkMode #usHub .bdChip{background:#17325c;color:#cfe0ff;border-color:#2f5a96}body.darkMode #usHub .bdQ mark{background:#5a4a12;color:#fff}',
     '#usHub .usRat{margin-top:8px;font-size:14px;color:var(--ink)}#usHub .usRat .s-h{font-weight:700;color:var(--mute);margin-right:6px}',
     '#usHub .usXp{margin-top:10px;font-size:14px;background:var(--p2);border:1px solid var(--line);border-radius:6px;padding:10px 12px;color:var(--ink)}',
     /* justified stems, per-choice rationales and the full rationale */
@@ -2125,6 +2142,7 @@
         html += '<div class="usAns">'+(r.completeBank&&r.ungraded?'Study key: ':'Answer: ') + esc(L(q.key)) + '. ' + rich(r.choices[q.key] || r.correctAnswerText || '') + '</div>';
       }
       html += '</div>';
+      try { html += bdHtml(q, L, RM); } catch (e) { console.warn('[usmle] breakdown', e); }
       var rImgs = (r.rationaleImages || []).filter(Boolean);
       var mainExplanation=RM(ratioPlan?ratioPlan.main:r.rationale);
       var hadVisibleImages=rImgs.length&&plain(r.rationale).length>40;
@@ -2218,6 +2236,117 @@
     return t.replace(US_LET_SAFE, function (all) { return all.replace(/([^A-Za-z]|^)([A-J])(?![A-Za-z])/g, function (x, a, l) { return a + f(l); }); }).replace(/\u0000/g, '');
   }
   var usShown = { id: '', toOrig: null };
+  /* Dec 30: case breakdown. After an answer, a long case is split into its
+     parts. Each part says what it tells you and how it leads to the answer,
+     under a small clues → answer diagram. A hand-written breakdown in
+     /usmle/breakdown.json replaces the automatic one for that question. */
+  var BD_VER = '1', BD = null, BD_ASKED = false;
+  function bdLoad() {
+    if (BD || BD_ASKED) return; BD_ASKED = true;
+    try {
+      fetch('/usmle/breakdown.json?v=' + BD_VER).then(function (r) { return r.ok ? r.json() : {}; })
+        .then(function (d) { BD = (d && d.items) || {}; try { if (view[idx] && S.ans[view[idx].id]) renderCard(); } catch (e) {} })
+        .catch(function () { BD = {}; });
+    } catch (e) { BD = {}; }
+  }
+  var BD_STOP = {};
+  ('about above after again against also although among another because been before being below between both came comes come could does doing done down during each either even every following from further have having here hers himself however into itself just last least less like likely made many might more most much must near need next none other over past patient patients person same seen several shall should show shows showed since some such than that their them then there these they this those through times today under until upon very well were what when where which while whom whose will with within without would year years old woman man boy girl child infant mother father history physical examination exam reveals revealed following department emergency office clinic comes brought presents presented normal otherwise likely condition conditions change changes finding findings result results increase increased decrease decreased caused causes cause associated common commonly typically usually patient\u2019s').split(' ').forEach(function (w) { BD_STOP[w] = 1; });
+  function bdKey(w) {
+    w = w.toLowerCase().replace(/[^a-z0-9]/g, '');
+    if (!w || BD_STOP[w] || (w.length < 4 && !/\d/.test(w))) return '';
+    return w.length > 6 ? w.slice(0, 6) : w;
+  }
+  function bdKeys(t) { var o = {}; String(t || '').split(/[^A-Za-z0-9]+/).forEach(function (w) { var k = bdKey(w); if (k) o[k] = 1; }); return o; }
+  function bdSentences(t) {
+    t = String(t || '').replace(/\r\n?/g, '\n').replace(/\s*\n\s*/g, ' ').replace(/\s{2,}/g, ' ').trim();
+    if (!t) return [];
+    var safe = t.replace(/\b(eg|ie|vs|Dr|Mr|Mrs|Ms|St|approx|no|Fig)\.\s/gi, function (m) { return m.replace('. ', '.\u0001'); })
+      .replace(/(\d)\.(\d)/g, '$1\u0002$2');
+    return safe.split(/(?<=[.?!]["”’')]?)\s+(?=["“(]?[A-Z0-9])/).map(function (x) { return x.replace(/\u0001/g, ' ').replace(/\u0002/g, '.').trim(); }).filter(Boolean);
+  }
+  function bdMainParts(r) {
+    var main = plain(r.rationale || ''), edu = '';
+    var m = /\*?\*?Educational objective:?\*?\*?\s*([\s\S]+)$/i.exec(String(r.rationale || ''));
+    if (m) { edu = plain(m[1]).trim(); main = plain(String(r.rationale || '').slice(0, m.index)); }
+    return { main: main, edu: edu };
+  }
+  function bdAuto(q) {
+    var r = q.raw, segs = bdSentences(plain(r.stem));
+    if (segs.length < 3) return null;
+    var parts = bdMainParts(r), rs = bdSentences(parts.main).filter(function (x) { return x.length > 25; });
+    var df = {}; rs.forEach(function (x) { Object.keys(bdKeys(x)).forEach(function (k) { df[k] = (df[k] || 0) + 1; }); });
+    var used = {}, out = [];
+    segs.forEach(function (seg, i) {
+      var isAsk = i === segs.length - 1 && /\?\s*$/.test(seg);
+      if (isAsk) { out.push({ t: seg, k: 'ask', n: '' }); return; }
+      var sk = bdKeys(seg), best = -1, bestS = 0, bestHit = [];
+      rs.forEach(function (x, j) {
+        var xk = bdKeys(x), sc = 0, hit = [];
+        Object.keys(sk).forEach(function (k) { if (xk[k]) { sc += 1 + 0.5 / Math.sqrt(df[k] || 1); hit.push(k); } });
+        if (sc > bestS) { bestS = sc; best = j; bestHit = hit; }
+      });
+      if (best >= 0 && (bestHit.length >= 2 || (bestHit.length === 1 && (df[bestHit[0]] || 9) <= 2 && bestHit[0].length >= 6))) {
+        var n = used[best] !== undefined ? 'Points the same way as part ' + (used[best] + 1) + '.' : rs[best];
+        if (used[best] === undefined) used[best] = i;
+        out.push({ t: seg, k: 'clue', n: n, hit: bestHit });
+      } else out.push({ t: seg, k: 'bg', n: '' });
+    });
+    if (!out.some(function (x) { return x.k === 'clue'; })) return null;
+    return { segs: out, take: parts.edu, auto: true };
+  }
+  /* Hand-written: k is one letter per part of the stem (c clue, b case
+     detail, t distractor, a the question), n the note for each part, c the
+     chip label for a clue, m the reasoning step shown in the diagram. */
+  function bdHand(q, h) {
+    var r = q.raw, segs = bdSentences(plain(r.stem)), K = { c: 'clue', b: 'bg', t: 'trap', a: 'ask' };
+    if (h.k && h.k.length !== segs.length) return bdAuto(q);
+    var out = segs.map(function (t, i) {
+      var k = K[(h.k || '')[i]] || 'bg', sg = { t: t, k: k, n: (h.n || [])[i] || '' };
+      if (h.c && h.c[i]) sg.c = h.c[i];
+      if (h.hl && h.hl[i]) sg.hit = String(h.hl[i]).split('|').map(bdKey).filter(Boolean);
+      return sg;
+    });
+    return { segs: out, take: h.take || bdMainParts(r).edu, mid: h.m || '' };
+  }
+  function bdMark(seg, hit) {
+    var t = esc(seg.t);
+    if (!hit || !hit.length) return t;
+    return t.replace(/[A-Za-z0-9]+(?:[-\/][A-Za-z0-9]+)*/g, function (w) {
+      var k = bdKey(w.split(/[-\/]/)[0]) || bdKey(w);
+      return k && hit.indexOf(k) >= 0 ? '<mark>' + w + '</mark>' : w;
+    });
+  }
+  function bdChipLabel(seg) {
+    if (seg.c) return seg.c;
+    var words = [], seen = {};
+    String(seg.t).split(/\s+/).forEach(function (w) {
+      var c = w.replace(/^[^A-Za-z0-9]+|[^A-Za-z0-9%\/]+$/g, ''), k = bdKey(c);
+      if (k && seg.hit && seg.hit.indexOf(k) >= 0 && !seen[k] && words.length < 3) { seen[k] = 1; words.push(c); }
+    });
+    return words.join(' \u00b7 ') || String(seg.t).split(/\s+/).slice(0, 4).join(' ');
+  }
+  function bdHtml(q, L, RM) {
+    var r = q.raw;
+    if (q.open || plain(r.stem).length < 220) return '';
+    bdLoad();
+    var hand = BD && BD[q.id], bd = hand ? bdHand(q, hand) : bdAuto(q);
+    if (!bd || !bd.segs.length) return '';
+    var clues = [], html = '';
+    bd.segs.forEach(function (sg, i) { if (sg.k === 'clue') clues.push({ i: i, label: bdChipLabel(sg) }); });
+    var ans = (L ? L(q.key) : q.key) + '. ' + plain(r.choices[q.key] || '');
+    html += '<section class="usBd" aria-label="Case breakdown"><h3>\uD83E\uDDE9 Case breakdown</h3><p class="bdSub">How each part of the case leads to the answer.' + (bd.auto ? ' Matched from the explanation.' : '') + '</p>';
+    html += '<div class="bdFlow" role="img" aria-label="Clues leading to the answer"><div class="bdChips">' +
+      (bd.flow || clues.slice(0, 6).map(function (c) { return { n: c.i + 1, t: c.label }; })).map(function (c) { return '<span class="bdChip"><b>' + esc(String(c.n)) + '</b>' + esc(c.t) + '</span>'; }).join('') +
+      '</div><div class="bdArrow" aria-hidden="true">\u2193</div>' + (bd.mid ? '<div class="bdMid">' + rich(RM ? RM(bd.mid) : bd.mid) + '</div><div class="bdArrow" aria-hidden="true">\u2193</div>' : '') +
+      '<div class="bdAns">' + esc(ans) + '</div></div>';
+    html += '<ol class="bdList">' + bd.segs.map(function (sg, i) {
+      var tag = sg.k === 'clue' ? 'Key clue' : sg.k === 'ask' ? 'The question' : sg.k === 'trap' ? 'Distractor' : 'Case detail';
+      var note = sg.k === 'ask' && !sg.n ? 'You\u2019re asked to decide this. The case points to <b>' + esc(ans) + '</b>.' : rich(RM ? RM(sg.n || '') : (sg.n || ''));
+      return '<li class="bdSeg k-' + esc(sg.k || 'bg') + '"><span class="bdNum">' + (i + 1) + '</span><div class="bdTxt"><div class="bdQ">\u201c' + bdMark(sg, sg.hit) + '\u201d</div><span class="bdTag">' + tag + '</span>' + (note ? '<div class="bdN">' + note + '</div>' : '') + '</div></li>';
+    }).join('') + '</ol>';
+    if (bd.take) html += '<div class="bdTake"><b>Takeaway:</b> ' + rich(RM ? RM(bd.take) : bd.take) + '</div>';
+    return html + '</section>';
+  }
   /* Next: the next question not yet answered this round, later in the list
      first, then from the top; with every question answered, the next one. */
   function nextOpen(i) {

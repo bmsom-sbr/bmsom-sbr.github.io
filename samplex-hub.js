@@ -2665,21 +2665,36 @@
   /* An SBR round that was open when the page reloaded comes back on the
      same question, with the page scrolled to it. The marker lives on this
      device only and is cleared once the round ends or the start screen shows. */
-  var LIVE_KEY='sxLive:', liveResume=null, liveScrollT=[];
+  var LIVE_KEY='sxLive:', liveResume=null, liveScrollT=[], liveSeen=null, liveJust=false;
   function liveKey(){return LIVE_KEY+stateKey(SUBJ,stateOwner);}
   function liveArm(){
-    liveResume=null;
+    liveResume=null;liveSeen=null;
     try{var m=JSON.parse(localStorage.getItem(liveKey())||'null');
-      if(m&&m.id&&m.k&&Date.now()-(Number(m.t)||0)<14*864e5)liveResume={k:m.k,id:m.id,subj:SUBJ,state:S};}catch(_){}
+      if(m&&m.id&&Date.now()-(Number(m.t)||0)<14*864e5){
+        liveResume={k:m.k,id:m.id,cl:Array.isArray(m.cl)?m.cl:null,subj:SUBJ,state:S};
+        liveSeen={subj:SUBJ,who:stateOwner,t:Number(m.t)||0};
+      }}catch(_){}
   }
   function liveCancel(){liveResume=null;liveScrollT.forEach(clearTimeout);liveScrollT=[];}
+  /* Dec 30: "when i refresh it should go back to the original concept i was
+     currently on". The page comes back on the question that was on screen,
+     whatever the round, filters or shuffle were; if that question is no
+     longer in the view, on the first open question of the same concept. */
   function liveTry(){
     var r=liveResume;if(!r)return;
     if(r.state!==S||r.subj!==SUBJ){liveResume=null;return;}
-    if(S.tab!=='sbr'||posKey()!==r.k)return;
-    for(var i=0;i<view.length;i++)if(view[i].id===r.id){
-      idx=i;asking=false;shownAt=Date.now();S.pos[posKey()]=r.id;liveResume=null;if(!window.performance||performance.now()<25000)liveScrollSoon();return;
+    if(S.tab==='stats'||S.tab==='trend'||!view.length)return;
+    var at=-1,i;
+    for(i=0;i<view.length;i++)if(view[i].id===r.id){at=i;break;}
+    if(at<0){
+      /* wait until the whole bank and its concepts are in before falling back */
+      var settled=!loading&&(S.tab!=='sbr'||(sbReady()&&(S.gen===false||SB.genDone)));
+      if(!settled)return;
+      if(r.cl)for(i=0;i<view.length;i++){var c=view[i].cl;if(c&&c.lesson===r.cl[0]&&c.label===r.cl[1]){at=S.tab==='sbr'?sbNextIn(i):i;break;}}
+      if(at<0){liveResume=null;return;}
     }
+    idx=at;asking=false;askForced=false;liveJust=true;shownAt=Date.now();S.pos[posKey()]=view[at].id;liveResume=null;
+    if(!window.performance||performance.now()<60000)liveScrollSoon();
   }
   function liveScrollSoon(){
     liveScrollT.forEach(clearTimeout);liveScrollT=[];
@@ -2706,8 +2721,10 @@
   function liveMark(){
     if(liveResume||!SUBJ||!S)return;
     try{
-      if(!asking&&S.tab==='sbr'&&view[idx]&&!reviewing())localStorage.setItem(liveKey(),JSON.stringify({k:posKey(),id:view[idx].id,t:Date.now()}));
-      else localStorage.removeItem(liveKey());
+      var q=view[idx];
+      if(!asking&&q&&q.id&&S.tab!=='stats'&&S.tab!=='trend')localStorage.setItem(liveKey(),JSON.stringify({k:posKey(),id:q.id,t:Date.now(),cl:q.cl?[q.cl.lesson,q.cl.label]:null}));
+      /* only the start screen you chose (a round that ended, or Start over) clears it */
+      else if(asking&&askForced)localStorage.removeItem(liveKey());
     }catch(_){}
   }
   function save() {
@@ -3107,6 +3124,9 @@
     st.rounds = roundMerge({ a: {}, r: {}, s: {}, rounds: st.rounds || [] }, { a: {}, r: {}, s: {}, rounds: doc.rounds }).rounds;
     var x = doc.sess;
     if (x && sbrOpen && x.tab !== 'sbr') x = null; /* the hub opened in SBR; keep it there */
+    /* Dec 30: this device showed a question more recently than the account's round was saved, so a
+       refresh keeps the question you were on instead of taking the account's older place. */
+    if (x && liveSeen && liveSeen.subj === slot.subj && liveSeen.who === slot.who && liveSeen.t >= (doc.touch || 0)) x = null;
     if (x && doc.touch > touchOf(st) && ['year', 'type', 'exam', 'case', 'rep', 'sbr', 'trend', 'stats'].indexOf(x.tab) >= 0) {
       var mi = null, mh = x.mode && MODE_NAME[x.mode] ? hashes(x.mi) : [];
       if (mh.length) { mi = {}; mh.forEach(function (k) { if (id[k]) mi[id[k]] = 1; }); if (!Object.keys(mi).length) mi = null; }
@@ -5223,7 +5243,8 @@ function comparisonBoxes(parts, neutralFace) {
       }
     }
     /* A filter whose questions are all answered asks what to do next. */
-    if (freshView && view.length && S.tab !== 'stats' && S.tab !== 'trend' && !reviewing() && nextOpen() < 0) asking = true;
+    if (freshView && view.length && S.tab !== 'stats' && S.tab !== 'trend' && !reviewing() && !liveJust && nextOpen() < 0) asking = true;
+    liveJust = false;
     renderFilters(); renderCard(); renderGrid(); scoreView(); save();
   }
   function soft() { gridPage = -1; renderCard(); renderGrid(); scoreView(); save(); }

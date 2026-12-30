@@ -779,6 +779,37 @@
     return { tab: 'sbr', ucV: 1, f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [] }, qx: '', ans: {}, hint: {}, star: {}, pos: {}, shuffle: 0, h: {}, rounds: [], cr: {}, cra: {}, mode: '', modeIds: null, fl: {}, notes: {}, padOn: false, starT: {}, noteT: {}, clr: {} };
   }
   var restoreUsmleView = false;
+  /* Dec 30: "when i refresh it should go back to the original concept i was currently on".
+     The question on screen is noted on this device each time a card shows. A reload (which
+     resets shuffle and modes) comes back on that question, or on its concept if it left the view. */
+  var HERE_KEY = 'usHere:', hereWant = null, hereScrollT = [];
+  function hereKey() { return HERE_KEY + stKey(); }
+  function hereArm() {
+    hereWant = null;
+    try { var m = JSON.parse(localStorage.getItem(hereKey()) || 'null'); if (m && m.id && Date.now() - (Number(m.t) || 0) < 14 * 864e5) hereWant = { id: m.id, cl: Array.isArray(m.cl) ? m.cl : null, subj: SUBJ, state: S }; } catch (e) {}
+  }
+  function hereMark(q) {
+    if (hereWant || !q || !q.id || !SUBJ) return;
+    try { localStorage.setItem(hereKey(), JSON.stringify({ id: q.id, t: Date.now(), cl: q.cl ? [q.cl.lesson || '', q.cl.label || ''] : null })); } catch (e) {}
+  }
+  function hereTry() {
+    var r = hereWant; if (!r) return -1;
+    if (r.state !== S || r.subj !== SUBJ) { hereWant = null; return -1; }
+    if (!view.length || S.tab === 'stats' || S.tab === 'trend') return -1;
+    for (var i = 0; i < view.length; i++) if (view[i].id === r.id) { hereWant = null; hereScroll(); return i; }
+    if (loading) return -1;
+    hereWant = null;
+    if (r.cl) for (var j = 0; j < view.length; j++) { var c = view[j].cl; if (c && (c.lesson || '') === r.cl[0] && (c.label || '') === r.cl[1]) { hereScroll(); return j; } }
+    return -1;
+  }
+  function hereScroll() {
+    if (window.performance && performance.now() > 60000) return;
+    hereScrollT.forEach(clearTimeout); hereScrollT = [];
+    var stop = function () { hereScrollT.forEach(clearTimeout); hereScrollT = []; ['wheel', 'touchstart', 'keydown'].forEach(function (ev) { window.removeEventListener(ev, stop, true); }); };
+    ['wheel', 'touchstart', 'keydown'].forEach(function (ev) { window.addEventListener(ev, stop, true); });
+    [80, 600, 1400, 2600].forEach(function (ms) { hereScrollT.push(setTimeout(function () { var c = $('#usCard'); if (c && c.getClientRects().length) c.scrollIntoView({ block: 'start' }); }, ms)); });
+    hereScrollT.push(setTimeout(stop, 2700));
+  }
   function loadState() {
     S = blankState();
     try {
@@ -809,6 +840,7 @@
         }
       }
     } catch (e) {}
+    hereArm();
     acPull(false);
   }
   var saveT = 0;
@@ -1215,6 +1247,7 @@
     var at = -1;
     for (var i = 0; i < view.length; i++) if (view[i].id === p) { at = i; break; }
     if (at < 0 && S.tab === 'sbr') at = ucFirstOpen();
+    var here = hereTry(); if (here >= 0) { at = here; S.pos[posKey()] = view[here].id; }
     idx = Math.min(Math.max(0, at), Math.max(0, view.length - 1));
   }
   function posKey() { return S.tab + JSON.stringify(S.f) + '|' + S.qx + '|' + S.shuffle + '|' + (S.mode || ''); }
@@ -2231,7 +2264,7 @@
       return;
     }
     var q = view[idx], r = q.raw, x = S.ans[q.id], h = S.hint[q.id] || 0;
-    S.pos[posKey()] = q.id;
+    S.pos[posKey()] = q.id; hereMark(q);
     var examUnanswered=nbActive()&&!x;
     if(examUnanswered)h=0;
     var out = q.open ? '' : eliminated(q), ratioPlan=x&&!q.open?usChoiceRatioPlan(q):null;

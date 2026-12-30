@@ -1535,6 +1535,13 @@
         "caption": "Source diagram of colonic arterial collateral supply",
         "page": 298,
         "sourceItem": "The Yellow Blanket Q131"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60308-1.jpg",
+        "phase": "rationale",
+        "caption": "Labeled source diagram showing the marginal artery and colic branches",
+        "page": 308,
+        "sourceItem": "Unnamed section Q33"
       }
     ],
     "MOCK-RECON-SIDDHI-P211-ACCESSORY-DUCT": [
@@ -1589,6 +1596,24 @@
         "caption": "Source axial brain image; highlighted region not independently verified",
         "page": 303,
         "sourceItem": "The Yellow Blanket Q175"
+      }
+    ],
+    "MOCK-RECON-UNNAMED4-P307-Q20-SUPERIOR-THYROID-ARTERY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60307-1.jpg",
+        "phase": "rationale",
+        "caption": "Source diagram of thyroid arterial supply",
+        "page": 307,
+        "sourceItem": "Unnamed section Q20"
+      }
+    ],
+    "MOCK-RECON-UNNAMED4-P308-Q39b-COMPETITIVE-ANTAGONIST": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60308-2.jpg",
+        "phase": "rationale",
+        "caption": "Source labeled agonist concentration–response diagram",
+        "page": 308,
+        "sourceItem": "Unnamed section Q39b"
       }
     ]
   },

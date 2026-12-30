@@ -1618,7 +1618,7 @@
     if (UC) { done(); return; }
     if (!ucWait) {
       ucWait = [];
-      fetch('/usmle-concepts.json?v=4', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw Error('HTTP ' + r.status); return r.json(); }).then(function (j) {
+      fetch('/usmle-concepts.json?v=5', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw Error('HTTP ' + r.status); return r.json(); }).then(function (j) {
         var rx = {};
         Object.keys(j.systems || {}).forEach(function (s) { rx[s] = (j.systems[s] || []).map(function (c) { return [c[0], new RegExp(c[1], 'i')]; }); });
         UC = { rx: rx, ids: j.ids || {}, nb: j.nb || {}, order: j.order || [], al: (j.alias || []).map(function (a) { return [new RegExp(a[0], 'i'), a[1]]; }) };

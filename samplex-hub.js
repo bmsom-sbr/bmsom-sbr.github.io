@@ -1458,7 +1458,7 @@
      USMLE bank matched to this subject's concepts (same shape as the
      generated file). They load only when USMLE mix is on, and sit at the end
      of each concept unless Shuffle is on. */
-  var UMIX_VER = '1', UMIXF = {}, UMIX_SUBJ = { PHARMA: 1, PATHO: 1, MCB: 1, PARA: 1, ANES: 1, SURG: 1, MED1: 1, 'CLIN EPI': 1, ETH: 1 };
+  var UMIX_VER = '2', UMIXF = {}, UMIX_SUBJ = { PHARMA: 1, PATHO: 1, MCB: 1, PARA: 1, ANES: 1, SURG: 1, MED1: 1, 'CLIN EPI': 1, ETH: 1 };
   function umixLoad(subj, done) {
     var f = UMIXF[subj];
     if (f && f.data !== undefined) return done(f.data);

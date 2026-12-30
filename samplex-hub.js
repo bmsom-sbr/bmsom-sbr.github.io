@@ -492,7 +492,7 @@
   function uKeys(t) { var o = {}; uNorm(t).split(/[^A-Za-z0-9]+/).forEach(function (w) { var k = uKey(w); if (k) o[k] = 1; }); return o; }
   function uWordHit(t, re) { return t.trim().split(/\s+/).some(function (x) { x = x.replace(/[^A-Za-z]/g, ''); return x.length >= 6 && re.test(x); }); }
   var U_CLASS = /^(?:anti[a-z-]*|[a-z-]*(?:agonists?|antagonists?|blockers?|inhibitors?|receptors?|adrenoceptors?|drugs?|agents?|kinetics?|infusion|nsaids?|anesthetics?|anaesthetics?|analgesics?|antibiotics?|diuretics?|steroids?|hormones?|peptides?|vasoactive|parasympathetic|sympathetic|mediates?|mediators?|pathway|eicosanoids?))$/i;
-  var UKEYW = {};
+  var UKEYW = {}, UKREL = {}, UCHO = {}, UASKW = {};
   function uRelSet(q) {
     try {
       var r = q && q.raw; if (!r) { UREL = null; return; }
@@ -502,17 +502,62 @@
       Object.keys(cr).forEach(function (l) { parts.push(cr[l]); });
       UKEYW = uKeys(String(q.key || '').split('').map(function (l) { return ch[l]; }).join(' ') + ' ' + (r.correctAnswerText || ''));
       UREL = uKeys(parts.join(' '));
+      /* the key's own explanation, and every choice's words (never underlined as the clue) */
+      UKREL = uKeys([r.rationale, r.explanation, r.educationalObjective].concat(String(q.key || '').split('').map(function (l) { return cr[l]; })).join(' '));
+      UCHO = uKeys(Object.keys(ch).map(function (l) { return ch[l]; }).join(' '));
       if (Object.keys(UREL).length < 3) UREL = null;
     } catch (e) { UREL = null; }
   }
+  /* Dec 30 (Peaches): "Colon adenocarcinoma should be the one underlined, it's the
+     key word, not activated oncogene". An underline right after "which" or
+     "what" marks the kind of answer asked for, not the clue; the clue is the
+     disease, organ, finding or drug in the stem that the answer turns on. */
+  var U_ASK = /\b(?:which|what)(?:\s+(?:of\s+the\s+following|type\s+of|kind\s+of|class\s+of|form\s+of|is\s+the|are\s+the|is\s+an?|are))?\s*(?:\*\*)?$/i;
+  function uClue(value) {
+    var src = String(value), skip = [], re = /(\*\*)?<u>[\s\S]*?<\/u>(\*\*)?|\*\*[\s\S]*?\*\*|<[^>]+>|\\\([\s\S]*?\\\)/g, m;
+    while ((m = re.exec(src))) skip.push([m.index, m.index + m[0].length]);
+    var inSkip = function (i) { for (var k = 0; k < skip.length; k++) if (i >= skip[k][0] && i < skip[k][1]) return true; return false; };
+    var words = [], wr = /[A-Za-z][A-Za-z0-9'\-]*/g;
+    while ((m = wr.exec(src))) if (!inSkip(m.index)) words.push({ w: m[0], at: m.index, end: m.index + m[0].length });
+    var best = null, run = [];
+    var flush = function () {
+      while (run.length && !run[0].hit && !run[0].med) run.shift();
+      while (run.length && !run[run.length - 1].hit && !run[run.length - 1].med) run.pop();
+      var h = 0; run.forEach(function (x) { if (x.hit) h += x.med ? 1.5 : 1; });
+      if (h && run.length <= 4 && (!best || h > best.h || (h === best.h && run.length > best.r.length))) best = { h: h, r: run.slice() };
+      run = [];
+    };
+    words.forEach(function (x, i) {
+      var k = uKey(x.w), gap = i ? src.slice(words[i - 1].end, x.at) : ' ';
+      if (run.length && !/^\s+$/.test(gap)) flush();
+      if (!k || UCHO[k] || UASKW[k]) { flush(); return; }
+      x.hit = !!UKREL[k]; x.med = x.w.length >= 6 && (U_FIND.test(x.w) || U_DRUG.test(x.w) || /^[A-Z]/.test(x.w) && i > 0);
+      run.push(x);
+    });
+    flush();
+    if (!best) return src;
+    var a = best.r[0].at, z = best.r[best.r.length - 1].end;
+    return src.slice(0, a) + '**<u>' + src.slice(a, z) + '</u>**' + src.slice(z);
+  }
   function uFilter(value) {
     if (!UREL) return value;
-    return String(value).replace(/(\*\*)?<u>([\s\S]*?)<\/u>(\*\*)?/g, function (m, a, inner, b) {
+    var asked = false, kept = false; UASKW = {};
+    value = String(value).replace(/(\*\*)?<u>([\s\S]*?)<\/u>(\*\*)?/g, function (m, a, inner, b, at, all) {
+      if (U_ASK.test(all.slice(Math.max(0, at - 60), at).replace(/<[^>]+>/g, ''))) { asked = true; Object.keys(uKeys(inner)).forEach(function (k) { UASKW[k] = 1; }); return (a && !b ? a : '') + inner + (b && !a ? b : ''); }
+      return m;
+    });
+    var out = String(value).replace(/(\*\*)?<u>([\s\S]*?)<\/u>(\*\*)?/g, function (m, a, inner, b) {
+      var r = uKeep(m, a, inner, b); if (r === m) kept = true; return r;
+    });
+    return asked && !kept ? uClue(out) : out;
+  }
+  function uKeep(m, a, inner, b) {
+    {
       var txt = inner.replace(/<[^>]+>|\*\*/g, ''), ks = Object.keys(uKeys(txt));
       if (ks.length === 1 && U_CLASS.test(txt.trim()) && !UKEYW[ks[0]]) return (a && !b ? a : '') + inner + (b && !a ? b : '');
       if (U_QUAL.test(txt) || ks.length >= 2 || (txt.trim().split(/\s+/).length <= 2 && uWordHit(txt, U_DRUG)) || uWordHit(txt, U_FIND) || ks.some(function (x) { return UREL[x]; })) return m;
       return (a && !b ? a : '') + inner + (b && !a ? b : '');
-    });
+    }
   }
   function questionFaceText(value, answered) {
     value = reflow(value);

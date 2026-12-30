@@ -1677,7 +1677,7 @@
     var hasV = false; if (S.vm && SB.vars) for (var hv = from; hv <= to; hv++) { if (vmSet(vmKey(view[hv]), view[hv])) { hasV = true; break; } }
     return '<div class="sxCr" role="group" aria-label="Concept finished"><div class="sxCrHd">' + (bad ? '✔ Concept finished: ' + ok + ' of ' + n + ' right now' : vLeft ? '✔ All ' + n + ' right. ' + vLeft + ' variation' + (vLeft === 1 ? '' : 's') + ' still to master: start a new round' : '🏆 Concept mastered: all ' + n + ' right') + '</div>' + past +
       '<div class="sxCrGo">' + (bad ? '<button type="button" class="sxBtn s-main" data-crmis="' + esc(cid) + '">❌ Mistakes only (' + bad + ')</button>' : '') +
-      (hasV ? '<button type="button" class="sxBtn s-vmx" data-crmv="' + esc(cid) + '" title="Your mistakes again plus the next variation of every other question">' + (bad ? '❌ + 🔁 Variations' : '🔁 Next variations') + '</button>' : '') +
+      (hasV && (bad || vLeft) ? '<button type="button" class="sxBtn s-vmx" data-crmv="' + esc(cid) + '" title="Your mistakes again plus the next variation of every other question">' + (bad ? '❌ + 🔁 Variations' : '🔁 Next variations') + '</button>' : '') +
       '<button type="button" class="sxBtn" data-crnew="' + esc(cid) + '">🔁 New round</button></div></div>';
   }
   /* mode: false = new round, true = mistakes only (the same version you got

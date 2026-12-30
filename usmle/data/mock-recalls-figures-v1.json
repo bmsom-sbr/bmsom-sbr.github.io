@@ -208,6 +208,27 @@
         "phase": "rationale",
         "caption": "Labeled source cardiac pressure curves and valve opening and closing events",
         "sourceItem": "Unnamed section (p. 317) Q120"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60369-5.jpg",
+        "page": 369,
+        "phase": "rationale",
+        "caption": "Source normal pressure-volume loop",
+        "sourceItem": "Unnamed section (p. 351) Q102"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60369-6.jpg",
+        "page": 369,
+        "phase": "rationale",
+        "caption": "Source pressure-volume loop illustrating increased contractility",
+        "sourceItem": "Unnamed section (p. 351) Q102"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60369-7.jpg",
+        "page": 369,
+        "phase": "rationale",
+        "caption": "Source pressure-volume loop illustrating systolic dysfunction",
+        "sourceItem": "Unnamed section (p. 351) Q102"
       }
     ],
     "MOCK-RECON-V1-Q256": [
@@ -2394,6 +2415,153 @@
         "phase": "rationale",
         "caption": "Related developmental milestone study table; source's fine-motor recall is incomplete",
         "sourceItem": "Unnamed section (p. 351) Q80"
+      }
+    ],
+    "MOCK-RECON-A2014-Q234": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60366-1.jpg",
+        "page": 366,
+        "phase": "rationale",
+        "caption": "Pemphigus vulgaris: source clinical and immunofluorescence exhibit",
+        "sourceItem": "Unnamed section (p. 351) Q81"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P366-Q86-PICK-BODIES-TAU": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60366-2.jpg",
+        "page": 366,
+        "phase": "rationale",
+        "caption": "Source histology illustrating Pick bodies",
+        "sourceItem": "Unnamed section (p. 351) Q86"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P367-Q88-PROBENECID-PENICILLIN": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60367-1.jpg",
+        "page": 367,
+        "phase": "rationale",
+        "caption": "Source diagram of proximal tubular organic anion transport",
+        "sourceItem": "Unnamed section (p. 351) Q88"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P367-Q94-STRESS-INCONTINENCE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60368-1.jpg",
+        "page": 368,
+        "phase": "rationale",
+        "caption": "Source comparison of urinary incontinence types",
+        "sourceItem": "Unnamed section (p. 351) Q94"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P368-Q95-ENZYME-SATURATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60368-2.jpg",
+        "page": 368,
+        "phase": "rationale",
+        "caption": "Source graphs comparing enzyme inhibition",
+        "sourceItem": "Unnamed section (p. 351) Q95"
+      }
+    ],
+    "MOCK-RECON-A2014-Q589": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60368-3.jpg",
+        "page": 368,
+        "phase": "rationale",
+        "caption": "Source jugular venous pressure waveform",
+        "sourceItem": "Unnamed section (p. 351) Q99"
+      }
+    ],
+    "MOCK-RECON-YELLOW-P296-Q99-WPW-DELTA-WAVE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60369-1.jpg",
+        "page": 369,
+        "phase": "rationale",
+        "caption": "Source ventricular preexcitation schematic",
+        "sourceItem": "Unnamed section (p. 351) Q100"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60369-2.jpg",
+        "page": 369,
+        "phase": "rationale",
+        "caption": "Source ECG with ventricular preexcitation",
+        "sourceItem": "Unnamed section (p. 351) Q100"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P369-Q101-STEMI-ECG": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60369-4.jpg",
+        "page": 369,
+        "phase": "question",
+        "caption": "Source electrocardiogram",
+        "sourceItem": "Unnamed section (p. 351) Q101"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60369-3.jpg",
+        "page": 369,
+        "phase": "rationale",
+        "caption": "Source normal versus ST-elevation schematic",
+        "sourceItem": "Unnamed section (p. 351) Q101"
+      }
+    ],
+    "MOCK-RECON-V1-Q063": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60370-1.jpg",
+        "page": 370,
+        "phase": "rationale",
+        "caption": "Source defense mechanisms comparison chart",
+        "sourceItem": "Unnamed section (p. 351) Q103"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P370-Q104-HERNIA-STRANGULATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60370-2.jpg",
+        "page": 370,
+        "phase": "rationale",
+        "caption": "Source hernia anatomy exhibit",
+        "sourceItem": "Unnamed section (p. 351) Q104"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60370-3.jpg",
+        "page": 370,
+        "phase": "rationale",
+        "caption": "Source hernia clinical exhibit",
+        "sourceItem": "Unnamed section (p. 351) Q104"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P371-Q107-EDEMA-MECHANISMS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60371-1.jpg",
+        "page": 371,
+        "phase": "rationale",
+        "caption": "Source diagram comparing mechanisms of edema",
+        "sourceItem": "Unnamed section (p. 351) Q107"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P371-Q108-CROHN-COBBLESTONE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60371-2.jpg",
+        "page": 371,
+        "phase": "question",
+        "caption": "Source colonoscopic image",
+        "sourceItem": "Unnamed section (p. 351) Q108"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P372-Q109-PULMONARY-EMBOLISM-CTPA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60372-1.jpg",
+        "page": 372,
+        "phase": "question",
+        "caption": "Source contrast-enhanced pulmonary angiogram",
+        "sourceItem": "Unnamed section (p. 351) Q109"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P372-Q110-LES-RELAXATION-NO-VIP": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60372-2.jpg",
+        "page": 372,
+        "phase": "rationale",
+        "caption": "Source diagram of inhibitory and excitatory myenteric neurotransmission",
+        "sourceItem": "Unnamed section (p. 351) Q110"
       }
     ]
   },

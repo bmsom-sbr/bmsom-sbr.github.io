@@ -2291,7 +2291,7 @@
         Object.keys(sk).forEach(function (k) { if (xk[k] && (df[k] || 0) <= 3) { sc += 1 + 0.5 / Math.sqrt(df[k] || 1); hit.push(k); } });
         if (sc > bestS) { bestS = sc; best = j; bestHit = hit; }
       });
-      if (best >= 0 && (bestHit.length >= 2 || (bestHit.length === 1 && (df[bestHit[0]] || 9) <= 1 && bestHit[0].length >= 7))) {
+      if (best >= 0 && bestHit.length >= 2) {
         var n = used[best] !== undefined ? '' : rs[best];
         if (used[best] === undefined) used[best] = i;
         out.push({ t: seg, k: 'clue', n: n, hit: bestHit });

@@ -2244,7 +2244,7 @@
   function bdLoad() {
     if (BD || BD_ASKED) return; BD_ASKED = true;
     try {
-      fetch('/usmle/breakdown.json?v=' + BD_VER).then(function (r) { return r.ok ? r.json() : {}; })
+      fetch('/usmle/breakdown.json?v=' + BD_VER, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; })
         .then(function (d) { BD = (d && d.items) || {}; try { if (view[idx] && S.ans[view[idx].id]) renderCard(); } catch (e) {} })
         .catch(function () { BD = {}; });
     } catch (e) { BD = {}; }

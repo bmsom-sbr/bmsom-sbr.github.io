@@ -1,0 +1,735 @@
+{
+ "v": 1,
+ "subject": "MCB",
+ "source": "Batch 2029 MCB transes (A.Y. 2026-2027, 1st semester): \"Take Note / Important Info\" stars",
+ "note": "Each point lists the samplex question IDs that test it (any batch). Semester 2 lessons (virology, mycology) have no Batch 2029 trans yet.",
+ "lessons": {
+  "MCB::BACTERIALGROWTHSTRUCTURECLASSIFICATIONANDSURVIVAL": {
+   "label": "Bacterial Structure, Classification, Growth, and Survival",
+   "points": [
+    {
+     "id": "MCB-B01",
+     "text": "Selective media: sodium azide selects gram-positives; bile salts and MacConkey select gram-negative enterics; colistin-nalidixic acid (CNA) blood agar selects gram-positive cocci",
+     "qids": [
+      "MCB-SCSS-GAP-P0456-Q011",
+      "SCSSMICRO_P00267_N00X_f396364d3226b5",
+      "SCSSMICRO_P00456_N013_b0aa0362eac010"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-B02",
+     "text": "Lag phase: the key word is adaptation; enzymes are made but there is no major multiplication",
+     "qids": [
+      "SCSSMICRO_P00041_N033_d41b1147cdeedb",
+      "SCSSMICRO_RECOVER_P00132_2014LE1A_Q038",
+      "YL2-MCB-B2029-Q1-C16",
+      "YL2-MCB-SRC039-A14"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "MCB-B03",
+     "text": "Log (exponential) phase: cells divide at a constant maximal rate, are metabolically active, and biomass rises exponentially",
+     "qids": [
+      "MCB-B2029-DOC-Q1-B07",
+      "SCSSMICRO_P00186_N023_b7d090dad07a37",
+      "SCSSMICRO_RECOVER_P00125_2015LE1A_Q016",
+      "YL2-MCB-B2027-S1-009",
+      "YL2-MCB-LQ12-2025-B20",
+      "YL2-MCB-SE1-2025-060",
+      "YL2-MCB-SRC039-A16"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "MCB-B04",
+     "text": "Death (decline) phase: death outpaces growth",
+     "qids": [
+      "SCSSMICRO_P00186_N022_4d3cb21ccb38fe"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-B05",
+     "text": "A negative culture does not mean there are no viable organisms: some may be viable but not culturable (VBNC)",
+     "qids": [
+      "YL2-MCB-B2027-S1-018"
+     ],
+     "has2029": false,
+     "gen": []
+    }
+   ]
+  },
+  "MCB::PATHOGENESISOFBACTERIALINFECTIONANDNORMALHUMANMICROBIOTA": {
+   "label": "Pathogenesis of Bacterial Infection and Normal Human Microbiota",
+   "points": [
+    {
+     "id": "MCB-P01",
+     "text": "A more hydrophobic bacterial surface means more adherence to host cells",
+     "qids": [
+      "YL2-MCB-LQ12-2025-C22"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-P02",
+     "text": "Exotoxins vs endotoxins: exotoxins come from gram-positive and gram-negative bacteria, are heat-labile, highly antigenic, form toxoids and bind specific receptors; endotoxin (LPS, lipid A) is only in gram-negatives, heat-stable, weakly immunogenic, forms no toxoid and causes fever",
+     "qids": [
+      "SCSSMICRO_P00037_N010_40981193a18fc6",
+      "SCSSMICRO_P00054_N00X_51d2a0f870d390",
+      "SCSSMICRO_P00131_N014_a63244af075478",
+      "SCSSMICRO_P00187_N026_dc68f6a5e694f2",
+      "SCSSMICRO_P00188_N028_7a5171b357dbdc",
+      "SCSSMICRO_RECOVER_P00131_2014LE1A_Q014",
+      "YL2-MCB-B2026-S1-SE1-028",
+      "YL2-MCB-B2026-S1-SE1-038",
+      "YL2-MCB-B2027-S1-001",
+      "YL2-MCB-B2027-S1-002",
+      "YL2-MCB-B2029-Q1-A19",
+      "YL2-MCB-B2029-Q1-C18",
+      "YL2-MCB-B2029-Q1-D04",
+      "YL2-MCB-LQ12-2025-C23",
+      "YL2-MCB-SCSS-B2026-L2-LE104-010",
+      "YL2-MCB-SCSS-B2026-L2-LE104-012",
+      "YL2-MCB-SCSS-B2026-L2-SBR-026",
+      "YL2-MCB-SCSS-B2026-L2-SBR-028",
+      "YL2-MCB-SE1-2025-072",
+      "YL2-MCB-SRC038-CE1-U10",
+      "YL2-MCB-SRC038-CE1-U11"
+     ],
+     "has2029": true,
+     "gen": []
+    }
+   ]
+  },
+  "MCB::SPOREFORMINGGRAMPOSITIVEBACILLI": {
+   "label": "Spore-Forming Gram-Positive Bacilli",
+   "points": [
+    {
+     "id": "MCB-S01",
+     "text": "Both types of Bacillus cereus food poisoning (emetic and diarrheal) are self-limiting",
+     "qids": [
+      "MCB-B2029-DOC-Q5-B09",
+      "YL2-MCB-LQ03-2025-B24",
+      "YL2-MCB-LQ03-2025-B29",
+      "YL2-MCB-LQ34-2029-A09",
+      "YL2-MCB-LQ34-2029-C06"
+     ],
+     "has2029": true,
+     "gen": []
+    }
+   ]
+  },
+  "MCB::AEROBICNONSPOREFORMINGGRAMPOSITIVEBACILLI": {
+   "label": "Aerobic Non-Spore Forming Gram-Positive Bacilli",
+   "points": [
+    {
+     "id": "MCB-A01",
+     "text": "C. diphtheriae lives in the respiratory tract, wounds or skin of infected persons and spreads by droplets or contact",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-A02",
+     "text": "Listeriolysin O (with two phospholipases) lyses the phagolysosome membrane so Listeria escapes into the cytoplasm",
+     "qids": [
+      "SCSSMICRO_P00059_N00X_24b12837c73cab",
+      "SCSSMICRO_P00195_N056_862bdb90ba7ada",
+      "YL2-MCB-B2027-S1-100",
+      "YL2-MCB-SE1-2025-011"
+     ],
+     "has2029": false,
+     "gen": []
+    }
+   ]
+  },
+  "MCB::STREPTOCOCCIENTEROCOCCIANDRELATEDGENERA": {
+   "label": "Streptococci, Enterococci, and Related Genera",
+   "points": [
+    {
+     "id": "MCB-ST01",
+     "text": "S. pyogenes (group A) is inhibited by bacitracin (Taxo A disk)",
+     "qids": [
+      "SCSSMICRO_P00114_N016_504a86edbdda2f",
+      "SCSSMICRO_P00200_N075_717af4cfd40f2c",
+      "SCSSMICRO_P01227_N001_cf03d5cb222d93",
+      "SCSSMICRO_P01325_N003_2ff82d29bf114a",
+      "YL2-MCB-B2029-Q4-B04",
+      "YL2-MCB-SRC038-CE2-U55"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "MCB-ST02",
+     "text": "S. agalactiae (group B) is CAMP-test positive and hydrolyzes hippurate",
+     "qids": [
+      "MCB-SCSS-GAP-P0261-Q019",
+      "PE1-10",
+      "SCSSMICRO_P00198_N068_97f75ef043af58",
+      "SCSSMICRO_P00278_N012_56ca3158912800",
+      "SCSSMICRO_P00287_N017_a81558f1d51c50",
+      "SCSSMICRO_P01231_N008_d9cdafd188fb8f",
+      "SCSSMICRO_RECOVER_P00029_SHORT_Q028",
+      "YL2-MCB-B2026-S1-SE1-081",
+      "YL2-MCB-B2027-S1-056",
+      "YL2-MCB-PE1-2028-V2-10",
+      "YL2-MCB-PE1-2029-R04",
+      "YL2-MCB-SE1-2025-047",
+      "YL2-MCB-SE1-2025-050",
+      "YL2-MCB-SRC038-CE2-U31"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "MCB-ST03",
+     "text": "Enterococci grow in 6.5% NaCl; non-enterococcal group D streptococci do not",
+     "qids": [
+      "SCSSMICRO_P00175_N00X_d06a5f02d8f3ed",
+      "SCSSMICRO_P01028_N001_3f9829cab243d0",
+      "SCSSMICRO_P01034_N016_28f4065533c56e",
+      "SCSSMICRO_P01227_N002_636f9431e6419f",
+      "YL2-MCB-B2026-S1-SE1-088",
+      "YL2-MCB-B2027-S1-052",
+      "YL2-MCB-SE1-2025-042",
+      "YL2-MCB-SE1-2025-046",
+      "YL2-MCB-SRC038-CE2-U35"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-ST04",
+     "text": "S. pneumoniae is optochin-susceptible, bile-soluble and Quellung-positive (capsule)",
+     "qids": [
+      "KIWIPRAX-16",
+      "MCB-B2029-DOC-Q4-C09",
+      "MCB-B2029-DOC-Q4-D10",
+      "SCSSMICRO_P00078_N00X_0ea273410c7ee8",
+      "SCSSMICRO_P00116_N028_3462117663f40b",
+      "SCSSMICRO_P00208_N032_786cefadc63e06",
+      "SCSSMICRO_P00286_N010_5e811d2b91a902",
+      "SCSSMICRO_P01227_N004_6f87c31e019f6c",
+      "SCSSMICRO_P01232_N034_e4dbf5dd758b3c",
+      "SCSSMICRO_RECOVER_P00028_SHORT_Q020",
+      "SCSSMICRO_RECOVER_P00116_FS1_Q029",
+      "YL2-MCB-B2026-S1-SE1-097",
+      "YL2-MCB-B2027-S1-069",
+      "YL2-MCB-B2029-Q4-B09",
+      "YL2-MCB-B2029-Q4-C02",
+      "YL2-MCB-B2029-Q4-D03",
+      "YL2-MCB-SE1-2025-036",
+      "YL2-MCB-SRC038-CE1-U06",
+      "YL2-MCB-SRC038-CE2-U29",
+      "YL2-MCB-SRC038-CE2-U32",
+      "YL2-MCB-SRC038-CE2-U53"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "MCB-ST05",
+     "text": "M protein is the major virulence factor of S. pyogenes",
+     "qids": [
+      "MCB-B2029-DOC-Q4-C07",
+      "MCB-SEC-A-FLASH-20261014-02",
+      "YL2-MCB-B2026-S1-SE1-031",
+      "YL2-MCB-SRC038-CE1-U25"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "MCB-ST06",
+     "text": "Pharyngitis is the most common S. pyogenes infection",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-ST07",
+     "text": "Erysipelas has a distinct, raised border; cellulitis has an indistinct border",
+     "qids": [
+      "MCB-SCSS-SCAN-P1047-Q059",
+      "SCSSMICRO_P00017_N00X_20810b9cb37bc2",
+      "SCSSMICRO_P00226_N008_b7d1397de195d7",
+      "SCSSMICRO_RECOVER_P00175_SHIFT1B2022_Q079",
+      "YL2-MCB-B2026-S1-SE1-089"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-ST08",
+     "text": "Acute rheumatic fever major criteria (J-heart-NES): polyarthritis, carditis, nodules, erythema marginatum, Sydenham chorea",
+     "qids": [
+      "MCB-ORIG-FINAL-20260520-SETA-Q016",
+      "SCSSMICRO_P00173_N00X_08aeeb5a4637aa",
+      "SCSSMICRO_P00198_N069_0ede9ef9b8fba0",
+      "SCSSMICRO_RECOVER_P00015_Q085",
+      "SCSSMICRO_RECOVER_P00015_Q086",
+      "SCSSMICRO_RECOVER_P00149_SHIFT1A_Q070",
+      "SCSSMICRO_RECOVER_P00175_SHIFT1B2022_Q078",
+      "YL2-MCB-B2027-S1-051",
+      "YL2-MCB-B2027-S1-058",
+      "YL2-MCB-B2027-S1-068",
+      "YL2-MCB-B2029-Q4-B08",
+      "YL2-MCB-B2029-Q4-C03",
+      "YL2-MCB-B2029-Q4-D05",
+      "YL2-MCB-SE1-2025-038",
+      "YL2-MCB-SE1-2025-043",
+      "YL2-MCB-SE1-2025-053"
+     ],
+     "has2029": true,
+     "gen": []
+    }
+   ]
+  },
+  "MCB::ENTEROBACTERIACEAE": {
+   "label": "Enterobacteriaceae",
+   "points": [
+    {
+     "id": "MCB-E01",
+     "text": "ETEC strains that make both heat-stable (ST) and heat-labile (LT) toxins cause more severe diarrhea",
+     "qids": [
+      "MCB-YL2-20261108-EN02",
+      "SCSSMICRO_P00202_N087_86b5e74c66d012",
+      "SCSSMICRO_P01039_N00X_f88d56ef2f7070",
+      "SCSSMICRO_RECOVER_P00151_SHIFT1A_Q083",
+      "YL2-MCB-SE2-2025-002"
+     ],
+     "has2029": false,
+     "gen": []
+    }
+   ]
+  },
+  "MCB::PSEUDOMONASACTINOBACTERIAANDUNCOMMONGRAMNEGATIVEBACTERIA": {
+   "label": "Pseudomonas, Actinobacteria, and Uncommon Gram-Negative Bacteria",
+   "points": [
+    {
+     "id": "MCB-PS01",
+     "text": "Burkholderia mallei (glanders) is a Category B bioterrorism agent and was used in biowarfare",
+     "qids": [
+      "MCB-B2029-DOC-Q8-C03",
+      "MCB-B2029-DOC-Q8-C14",
+      "YL2-MCB-B2027-S2-099",
+      "YL2-MCB-SE2-2025-099",
+      "YL2-MCB-SRC040-L78-B16"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "MCB-PS02",
+     "text": "Stenotrophomonas maltophilia: lavender-green on blood agar, ammonia-like odor, oxidase negative, oxidizes glucose and maltose",
+     "qids": [
+      "MCB-B2028-L8-SD-Q03",
+      "MCB-B2029-DOC-Q8-C04",
+      "MCB-B2029-DOC-Q8-C15",
+      "MCB-ORIG-FINAL-20260520-SETA-Q020",
+      "MCB-TGC-20261205-B2026-S0-P104-Q11",
+      "MCB-TGC-20261205-B2028-S0-P041-Q79",
+      "YL2-MCB-B2025-L78-SC-Q12",
+      "YL2-MCB-SE2-2025-079",
+      "YL2-MCB-SRC040-L78-B17"
+     ],
+     "has2029": true,
+     "gen": []
+    }
+   ]
+  },
+  "MCB::VIBRIOCAMPYLOBACTERHELICOBACTER": {
+   "label": "Vibrio, Campylobacter, Helicobacter",
+   "points": [
+    {
+     "id": "MCB-V01",
+     "text": "Cholera toxin raises cAMP, causing hypersecretion of water and electrolytes, with no direct injury or inflammation of the bowel mucosa",
+     "qids": [
+      "MCB-SCSS-SCAN-P1047-Q064",
+      "SCSSMICRO_P00121_N057_255e929ae771f2",
+      "SCSSMICRO_P00204_N095_3319bf201c9f2b",
+      "SCSSMICRO_P00529_N094_a2ecffc7110977",
+      "SCSSMICRO_P00980_N024_f9a5c0f82bbb53",
+      "SCSSMICRO_P01283_N013_445198b2101033"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-V02",
+     "text": "V. cholerae O1 causes more severe disease than O139, but both cause cholera",
+     "qids": [
+      "YL2-MCB-B2029-SA-TBVCH-Q03"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "MCB-V03",
+     "text": "Campylobacter is invasive (acute inflammation, crypt abscesses), unlike non-invasive Vibrio",
+     "qids": [
+      "MCB-SCSS-S2-P520-Q88",
+      "SCSSMICRO_P00031_N00X_9e7831654ea37a",
+      "SCSSMICRO_P00155_N00X_0b2526dd3894e2",
+      "SCSSMICRO_P00179_N00X_0c223a64201cee"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-V04",
+     "text": "H. pylori urease neutralizes gastric acid so the organism survives in the stomach",
+     "qids": [
+      "SCSSMICRO_P00120_N054_22c154475e3270",
+      "SCSSMICRO_P00366_N00X_4eac6374503561",
+      "YL2-MCB-B2027-S2-024",
+      "YL2-MCB-B2029-SA-TBVCH-Q08",
+      "YL2-MCB-L7-2024-Q54"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "MCB-V05",
+     "text": "H. pylori: VacA forms pores (vacuolating toxin); CagA is linked to gastric cancer",
+     "qids": [
+      "YL2-MCB-B2029-SC-L14L09-Q15",
+      "YL2-MCB-SRC040-L910-B02"
+     ],
+     "has2029": true,
+     "gen": []
+    }
+   ]
+  },
+  "MCB::HAEMOPHILUSBORDETELLABRUCELLAFRANCISELLAYERSINIAPASTEURELLA": {
+   "label": "Haemophilus, Bordetella, Brucella, Francisella, Yersinia, Pasteurella",
+   "points": [
+    {
+     "id": "MCB-H01",
+     "text": "Francisella tularensis causes tularemia, rabbit fever (Francis the Rabbit)",
+     "qids": [
+      "MCB-SCSS-S2-P516-Q34",
+      "MCB-SCSS-S2-P524-Q21",
+      "MCB-SCSS-S2-P524-Q22",
+      "MCB-TGC-20261205-B2025-S0-P161-Q34",
+      "YL2-MCB-B2028-L910-SETC-Q07"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-H02",
+     "text": "Francisella is a lab hazard: biosafety level III for live cultures, level II for clinical specimens",
+     "qids": [
+      "YL2-MCB-SE2-2025-091",
+      "YL2-MCB-SRC040-L910-B08"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-H03",
+     "text": "Plague forms: bubonic (most common, flea bite), septicemic and pneumonic",
+     "qids": [
+      "MCB-SCSS-S2-P532-Q37",
+      "MCB-TGC-20261205-B2025-S0-P165-Q41",
+      "MCB-TGC-20261205-B2025-S0-P169-Q49",
+      "SCSSMICRO_P00319_N006_52506095dcb33c",
+      "SCSSMICRO_P00498_N017_719475d20b3d4b",
+      "YL2-MCB-B2027-S2-034",
+      "YL2-MCB-B2029-SC-L13L10-Q06"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "MCB-H04",
+     "text": "Y. enterocolitica and Y. pseudotuberculosis target the terminal ileum (Peyer's patches, mesenteric nodes) after fecal-oral spread",
+     "qids": [
+      "MCB-SCSS-S2-P1238-Q19",
+      "MCB-SCSS-S2-P524-Q26",
+      "MCB-SCSS-S2-P532-Q38",
+      "SCSSMICRO_P00388_N00X_7a41c48e4a6e66",
+      "SCSSMICRO_P00498_N019_359efe4719417f",
+      "SCSSMICRO_P00516_N080_9b275ad719a65d"
+     ],
+     "has2029": false,
+     "gen": []
+    }
+   ]
+  },
+  "MCB::NEISSERIA": {
+   "label": "Neisseria and Other Anaerobes",
+   "points": [
+    {
+     "id": "MCB-N01",
+     "text": "N. gonorrhoeae surface antigens (often in exams): pili, Por, Opa (adhesion), Rmp (protein III) and LOS (no long O side chain)",
+     "qids": [
+      "MCB-SCSS-DEC30-P1076-Q094",
+      "MCB-SCSS-S2-P1238-Q29",
+      "MCB-SCSS-S2-P529-Q99",
+      "MCB-SCSS-S2-P534-Q59",
+      "MCB-SCSS-S2-P535-Q81",
+      "MCB-SCSS-S2-P556-Q69",
+      "SCSSMICRO_P00405_N046_abaf19982c411c",
+      "SCSSMICRO_P00474_N00X_9ee710df1a4659",
+      "SCSSMICRO_P00500_N029_b48d9fc6f4f5ab",
+      "YL2-MCB-B2027-S2-074",
+      "YL2-MCB-SE2-2025-044"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-N02",
+     "text": "NAATs are not recommended as tests of cure because nucleic acid can persist up to 3 weeks after treatment",
+     "qids": [
+      "MCB-B2028-L11-SD-Q12",
+      "MCB-TGC-20261205-B2026-S0-P132-Q72",
+      "MCB-TGC-20261205-B2027-S0-P086-Q69",
+      "YL2-MCB-B2027-S2-069"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-N03",
+     "text": "Waterhouse-Friderichsen syndrome: DIC, circulatory collapse and bilateral adrenal hemorrhage",
+     "qids": [
+      "MCB-B2029-DOC-Q8-C05",
+      "MCB-SCSS-S2-P1249-Q81",
+      "MCB-SCSS-S2-P535-Q84",
+      "SCSSMICRO_P00404_N041_d3b71372b63a90",
+      "SCSSMICRO_P00500_N033_82a63f7ed3442c",
+      "YL2-MCB-SE2-2025-042"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "MCB-N04",
+     "text": "Anaerobic infections are often polymicrobial (Bacteroides mixed with Peptostreptococcus, Clostridium, Eubacterium)",
+     "qids": [
+      "YL2-MCB-B2025-L1112-SC-Q10"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-N05",
+     "text": "Prevotella and related anaerobes cause brain abscesses complicating periodontal disease",
+     "qids": [
+      "SCSSMICRO_P00402_N029_a1f76ddc19e529",
+      "SCSSMICRO_P00491_N00X_61d928fa27da49",
+      "YL2-MCB-B2027-S2-068"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-N06",
+     "text": "Actinomyces forms sulfur granules in lesions",
+     "qids": [
+      "MCB-SCSS-SCAN-P1085-Q047",
+      "MCB-TGC-20261205-B2024-S0-P211-Q38",
+      "SCSSMICRO_P00240_N008_fffa77cd28c257",
+      "SCSSMICRO_P00399_N013_8b113960e45c97",
+      "SCSSMICRO_P00406_N048_e6249620fa0281",
+      "SCSSMICRO_P00501_N038_136c91ec0f996e",
+      "YL2-MCB-B2027-S2-064",
+      "YL2-MCB-SE2-2025-052"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-N07",
+     "text": "Peptostreptococcus and Peptococcus are the anaerobic gram-positive cocci",
+     "qids": [
+      "MCB-SCSS-S2-P538-Q12"
+     ],
+     "has2029": false,
+     "gen": []
+    }
+   ]
+  },
+  "MCB::LEGIONELLABARTONELLAANDUNUSUALPATHOGENS": {
+   "label": "Legionella, Bartonella, and Unusual Pathogens",
+   "points": [
+    {
+     "id": "MCB-L01",
+     "text": "Legionella: beta-lactams are ineffective because they cannot enter host cells; use a macrolide or fluoroquinolone",
+     "qids": [
+      "SCSSMICRO_RECOVER_P00534_Q072"
+     ],
+     "has2029": false,
+     "gen": []
+    }
+   ]
+  },
+  "MCB::SPIROCHETESANDCHLAMYDIA": {
+   "label": "Spirochetes and Chlamydia",
+   "points": [
+    {
+     "id": "MCB-C01",
+     "text": "Urogenital C. trachomatis: dysuria with urethritis or epididymitis in men, and cervicitis with discharge in women",
+     "qids": [
+      "SCSSMICRO_P00506_N068_ce24e46ff3b602",
+      "SCSSMICRO_P00984_N044_a734e72837500d",
+      "SCSSMICRO_RECOVER_P00134_2008LE1B_Q021"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-C02",
+     "text": "Neonatal chlamydial infection is acquired during delivery; conjunctivitis appears days after birth",
+     "qids": [
+      "MCB-SCSS-S2-P526-Q48",
+      "SCSSMICRO_P00984_N045_c83e80d742026c",
+      "SCSSMICRO_RECOVER_P00134_2008LE1B_Q022",
+      "YL2-MCB-B2029-SC-L13L10-Q09"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "MCB-C03",
+     "text": "Trachoma is caused mainly by C. trachomatis serovars A to C",
+     "qids": [
+      "MCB-SCSS-S2-P534-Q61"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-C04",
+     "text": "Lymphogranuloma venereum: secondary stage is painful regional lymphadenopathy (buboes) or proctocolitis",
+     "qids": [
+      "MCB-TGC-20261205-B2025-S0-P186-Q90",
+      "SCSSMICRO_P00416_N034_d18eb6d0761665"
+     ],
+     "has2029": false,
+     "gen": []
+    }
+   ]
+  },
+  "MCB::MYCOPLASMARICKETTSIARELATEDGENERAANDCELLWALLDEFECTIVEBACTERIA": {
+   "label": "Mycoplasma, Rickettsia, Related Genera, and Cell Wall-Defective Bacteria",
+   "points": [
+    {
+     "id": "MCB-R01",
+     "text": "Rickettsial serology by immunofluorescence detects IgG and IgM and is used to confirm the diagnosis",
+     "qids": [
+      "MCB-SCSS-S2-P537-Q05"
+     ],
+     "has2029": false,
+     "gen": []
+    }
+   ]
+  },
+  "MCB::MYCOBACTERIA": {
+   "label": "Mycobacteria",
+   "points": [
+    {
+     "id": "MCB-M01",
+     "text": "Only conventional (culture-based) tests are used to monitor TB treatment",
+     "qids": [
+      "MCB-PT-S2-L1314-2025-Q04",
+      "YL2-MCB-B2027-S2-091",
+      "YL2-MCB-B2029-SA-TBVCH-Q07",
+      "YL2-MCB-B2029-SC-L14L09-Q07"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "MCB-M02",
+     "text": "Liquid culture (BACTEC MGIT) grows TB in 1 to 2 weeks and can test resistance to all anti-TB drugs",
+     "qids": [
+      "MCB-PT-S2-L1314-2025-Q04",
+      "SCSSMICRO_P01326_N057_0d4239a6211b8c",
+      "YL2-MCB-B2027-S2-091"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-M03",
+     "text": "Xpert MTB/RIF detects rifampicin resistance (rpoB), a surrogate marker for MDR-TB",
+     "qids": [
+      "MCB-SCSS-S2-P527-Q70",
+      "MCB-SCSS-S2-P538-Q10",
+      "MCB-TGC-20261205-B2026-S0-P128-Q63",
+      "MCB-TGC-20261205-B2028-S0-P016-Q27",
+      "YL2-MCB-B2027-S2-081",
+      "YL2-MCB-B2028-L1314-SECC-Q10",
+      "YL2-MCB-SE2-2025-026",
+      "YL2-MCB-SE2-2025-027",
+      "YL2-MCB-SRC040-L1314-D09"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-M04",
+     "text": "Leprosy has an incubation period of about 5 to 10 years",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-M05",
+     "text": "TB spreads by inhaled droplets to alveolar macrophages, then through lymphatics and blood",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-M06",
+     "text": "The two primary TB lesions are exudative (pneumonia-like) and productive (granuloma)",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-M07",
+     "text": "Pott disease is tuberculosis of the spine",
+     "qids": [
+      "YL2-MCB-SE2-2025-035"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "MCB-M08",
+     "text": "IGRA: a blood test of the host immune response, more advanced than the TST, used for TB infection (latent TB)",
+     "qids": [
+      "MCB-SCSS-S2-P524-Q29",
+      "MCB-SCSS-S2-P528-Q82",
+      "MCB-SCSS-S2-P538-Q09",
+      "MCB-SCSS-S2-P550-Q85",
+      "MCB-TGC-20261205-B2024-S0-P212-Q41",
+      "MCB-TGC-20261205-B2025-S0-P157-Q25",
+      "MCB-TGC-20261205-B2026-S0-P126-Q57",
+      "SCSSMICRO_P00502_N041_cdbbc74a098f9d",
+      "SCSSMICRO_P00504_N051_48f0416a1f2474",
+      "YL2-MCB-B2028-L1314-SECC-Q04",
+      "YL2-MCB-B2029-SC-L14L09-Q05",
+      "YL2-MCB-SE2-2025-038"
+     ],
+     "has2029": true,
+     "gen": []
+    }
+   ]
+  }
+ }
+}

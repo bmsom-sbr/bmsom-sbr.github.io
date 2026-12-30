@@ -1713,6 +1713,8 @@
      questions whose latest answer was wrong. Ungraded practice items count
      as done but not toward the score. Older attempts stay in history. */
   function crKey(c) { return String(c.lesson || '') + '\u0001' + String(c.label || ''); }
+  /* The concept count comes from the entire loaded bank, not the filtered view. */
+  function crWhole(c, n) { return !loading && n > 0 && n === c.n; }
   function crHtml(c, from, to) {
     S.cr = S.cr || {}; S.cra = S.cra || {};
     var n = 0, done = 0, ok = 0, bad = 0, g = 0;
@@ -1721,7 +1723,8 @@
       if (r) { done++; if (isGraded(q)) { g++; if (r.ok) ok++; else bad++; } } else if (isGraded(q)) g++;
     }
     var cid = crKey(c), act = S.cra[cid] || null, list = S.cr[cid] || [];
-    if (n && done >= n && g && !(act && act.logged)) {
+    var whole = crWhole(c, n);
+    if (whole && done >= n && g && !(act && act.logged)) {
       var rec = { t: Date.now(), n: g, ok: ok, k: act ? act.k : 'r' };
       if (act && act.k === 'm' && act.ids) {
         var redo = 0, fixed = 0;
@@ -1736,6 +1739,7 @@
       return '<span class="sxCrR' + (x.ok >= x.n ? ' s-ok' : '') + '">' + (i + 1) + '. ' + (x.k === 'm' ? 'Mistakes ' + (x.rok || 0) + '/' + (x.rn || 0) + ' fixed' : x.ok + '/' + x.n) + '</span>';
     }).join('') + '</div>' : '';
     if (!(n && done >= n)) return past;
+    if (!whole) return '<div class="sxCr" role="group" aria-label="Selection finished"><div class="sxCrHd">' + (loading ? '✔ Loaded selection finished (bank still loading)' : '✔ Filtered selection finished') + '</div>' + past + '</div>';
     var head = !g ? '✔ Concept finished (practice only)' : bad ? '✔ Concept finished: ' + ok + ' of ' + g + ' right now' : '🏆 Concept mastered: all ' + g + ' right';
     return '<div class="sxCr" role="group" aria-label="Concept finished"><div class="sxCrHd">' + head + '</div>' + past +
       '<div class="sxCrGo">' + (bad ? '<button type="button" class="usBtn s-main" data-crmis="' + from + '">❌ Mistakes only (' + bad + ')</button>' : '') +
@@ -1743,6 +1747,8 @@
   }
   function crStart(at, onlyWrong) {
     var c = view[at] && view[at].cl; if (!c) return;
+    var visible = view.filter(function (q) { return q.cl === c; }).length;
+    if (!crWhole(c, visible)) return;
     S.cr = S.cr || {}; S.cra = S.cra || {};
     var ids = [], first = -1;
     view.forEach(function (q, j) {

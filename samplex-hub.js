@@ -1441,25 +1441,22 @@
   function vmLast(v) { var best = latestRecorded(v); (v.dm || []).forEach(function (m) { if (m === v) return; var y = latestRecorded(m); if (y && (!best || Number(y.at || 0) > Number(best.at || 0))) best = y; }); return best; }
   function vmGood(v, key) { var r = vmLast(v); return !!(r && r.ok && Number(r.at || 0) >= Number((S.vmx || {})[key] || 0)); }
   function vmReask(v, i, key, now) { if (i) reopenQuestion(v.id, now); else D.forEach(function (x) { if (!x.vof && (x.dg || x.id) === key) reopenQuestion(x.id, now); }); }
+  /* Dec 30 (Peaches): one version per round. A miss only marks the question
+     (S.vmx); the next round brings the next version, the original included,
+     until every version is right after the last miss. */
   function vmChain(q, ok) {
-    if (!S || S.tab !== 'sbr' || !S.vm || !SB.vars || SB.subj !== SUBJ || !q) return;
-    var key = vmKey(q), vs = vmSet(key, q); if (!vs) return;
-    var me = q.vof ? q.id : '@', at = -1, now = Date.now();
-    vs.forEach(function (v, i) { if ((i ? v.id : '@') === me) at = i; }); if (at < 0) return;
-    S.vch = S.vch || {}; S.vmx = S.vmx || {};
-    var ch = S.vch[key];
-    if (!ok) {
-      S.vmx[key] = now;
-      if (!ch) ch = S.vch[key] = { c: [me] };
-      if (ch.c.indexOf(me) < 0) ch.c.push(me);
-    } else if (!ch || !ch.on) return;
-    var nx = -1;
-    for (var j = 1; j < vs.length; j++) { var k = (at + j) % vs.length; if (!vmGood(vs[k], key)) { nx = k; break; } }
-    if (nx < 0) { ch.on = 0; touch(); return; }
-    ch.on = 1;
-    var t = nx ? vs[nx].id : '@', p = ch.c.indexOf(t); if (p >= 0) ch.c.splice(p, 1); ch.c.push(t);
-    vmReask(vs[nx], nx, key, now);
-    touch(); computeView();
+    if (ok || !S || S.tab !== 'sbr' || !S.vm || !SB.vars || SB.subj !== SUBJ || !q) return;
+    var key = vmKey(q); if (!key || !vmSet(key, q)) return;
+    S.vmx = S.vmx || {}; S.vmx[key] = Date.now(); touch();
+  }
+  /* The version a question gets next round: never answered first, then any
+     version not yet right since the last miss; the current one only if it
+     is the last one left. */
+  function vmNext(vs, q, key) {
+    var at = Math.max(0, vs.indexOf(q)), nx = null, nb = null;
+    for (var j = 1; j < vs.length; j++) { var v = vs[(at + j) % vs.length]; if (vmGood(v, key)) continue; if (!vmLast(v)) { if (!nx) nx = v; } else if (!nb) nb = v; }
+    if (nx) return { v: nx, r: 0 }; if (nb) return { v: nb, r: 1 };
+    return vmGood(vs[at], key) ? null : { v: vs[at], r: 1 };
   }
   /* Dec 30: a version picked by tapping its chip on the card wins for this visit. */
   var VSEL = {};
@@ -1693,20 +1690,20 @@
       if (!q.cl || q.cl.id !== cid) return;
       var r = visibleRecorded(q), wrong = r && !r.ok;
       var base = q.vfor || q; if (q.vof && base === q) for (var m = 0; m < D.length; m++) if (D[m].id === q.vof) { base = D[m]; break; }
-      var vs = vmOn ? vmVersions(base) : null;
-      if (onlyWrong && !wrong) {
-        if (!mv || !vs) return;
-        /* Dec 30: versions never answered come first, then ones answered
-           wrong; when every version is right nothing reopens, so progress stays. */
-        var at = vs.indexOf(q), nx = null, nb = null;
-        for (var j = 1; j < vs.length; j++) { var v = vs[(at + j) % vs.length], vt = vmState(v); if (vt === 'new' && !nx) nx = v; if (vt === 'bad' && !nb) nb = v; }
-        var pk = nx || nb; if (!pk) return;
-        VSEL[base.id] = pk.id; reopenQuestion(pk.id, now); ids.push(pk.id); ord[pk.id] = nx ? 0 : 1; if (!first) first = pk.id; return;
+      var key = vmOn ? vmKey(q) : '', vs = key ? vmSet(key, base) : null;
+      if (onlyWrong && vs) {
+        /* Dec 30: one version per question per round. A missed question moves
+           on to its next version (the original too); a right one only comes
+           back while some version is still not right since its last miss. */
+        if (!wrong && !mv) return;
+        var nk = vmNext(vs, q, key); if (!nk) return;
+        VSEL[base.id] = nk.v.id; reopenQuestion(nk.v.id, now); ids.push(nk.v.id); ord[nk.v.id] = nk.r; if (!first) first = nk.v.id; return;
       }
+      if (onlyWrong && !wrong) return;
       ids.push(q.id); reopenQuestion(q.id, now); ord[q.id] = 1; if (!first) first = q.id;
       if (vs) {
         if (onlyWrong) VSEL[base.id] = q.id;
-        else { delete VSEL[base.id]; vs.forEach(function (v) { if (v !== q) reopenQuestion(v.id, now); }); }
+        else { var nn = vmNext(vs, q, key); if (nn) VSEL[base.id] = nn.v.id; else delete VSEL[base.id]; vs.forEach(function (v) { if (v !== q) reopenQuestion(v.id, now); }); }
       }
     });
     if (vmOn) { S.cra[cid] = { k: onlyWrong ? 'm' : 'r', t: now, ids: onlyWrong ? ids : null, ord: mv ? ord : null, logged: false }; computeView(); first = null; for (var f2 = 0; f2 < view.length; f2++) if (view[f2].cl && view[f2].cl.id === cid && (!onlyWrong || ids.indexOf(view[f2].id) >= 0)) { first = view[f2].id; break; } if (!first) return; }

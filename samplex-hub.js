@@ -1281,9 +1281,24 @@
     if (f && f.data !== undefined) return done(f.data);
     if (f) { f.wait.push(done); return; }
     f = GENF[subj] = { wait: [done] };
-    var fin = function (d) { f.data = d; f.wait.splice(0).forEach(function (cb) { cb(d); }); };
+    var fin = function (d) { prLoad(subj, function (p) { if (p && p.lessons) { d = d && d.lessons ? d : { lessons: {} }; Object.keys(p.lessons).forEach(function (l) { d.lessons[l] = p.lessons[l]; }); } f.data = d; f.wait.splice(0).forEach(function (cb) { cb(d); }); }); };
     try {
       fetch('samplex-generated/' + encodeURIComponent(subj) + '.json?v=' + GEN_FILE_VER, { cache: 'no-cache' })
+        .then(function (r) { return r.ok ? r.json() : null; }).then(fin, function () { fin(null); });
+    } catch (e) { fin(null); }
+  }
+  /* Dec 30: the Patho Pracs lesson (3rd shifting) lives in its own file,
+     samplex-pracs/<SUBJECT>.json: its concepts and its questions. */
+  var PR_FILE_VER = '1', PRF = {}, PR_SUBJ = { PATHO: 1 };
+  function prLoad(subj, done) {
+    if (!PR_SUBJ[subj]) return done(null);
+    var f = PRF[subj];
+    if (f && f.data !== undefined) return done(f.data);
+    if (f) { f.wait.push(done); return; }
+    f = PRF[subj] = { wait: [done] };
+    var fin = function (d) { f.data = d; f.wait.splice(0).forEach(function (cb) { cb(d); }); };
+    try {
+      fetch('samplex-pracs/' + encodeURIComponent(subj) + '.json?v=' + PR_FILE_VER, { cache: 'no-cache' })
         .then(function (r) { return r.ok ? r.json() : null; }).then(fin, function () { fin(null); });
     } catch (e) { fin(null); }
   }
@@ -1292,7 +1307,7 @@
     if (f && f.data !== undefined) return done(f.data);
     if (f) { f.wait.push(done); return; }
     f = SBF[subj] = { wait: [done] };
-    var fin = function (d) { f.data = d; f.wait.splice(0).forEach(function (cb) { cb(d); }); };
+    var fin = function (d) { prLoad(subj, function (p) { if (p && p.concepts && d && d.lessons) { Object.keys(p.concepts).forEach(function (l) { d.lessons[l] = p.concepts[l]; }); d.short = d.short || {}; Object.keys(p.short || {}).forEach(function (l) { d.short[l] = p.short[l]; }); } f.data = d; f.wait.splice(0).forEach(function (cb) { cb(d); }); }); };
     try {
       fetch('samplex-concepts/' + encodeURIComponent(subj) + '.json?v=' + SB_FILE_VER, { cache: 'no-cache' })
         .then(function (r) { return r.ok ? r.json() : null; }).then(fin, function () { fin(null); });
@@ -1361,9 +1376,9 @@
           (c.ids || []).forEach(function (id) { var q = byId[id]; if (!q || q.cl) return; mem.push(q); tps[q.tp] = (tps[q.tp] || 0) + 1; seenG[q.dg || q.id] = 1; });
           var n = Object.keys(seenG).length;
           var uncl = /^unclassified$/i.test(String(c.n || '').trim());
-          if (n < 1 && !c.rx) return;
+          if (n < 1 && !c.rx && !c.pr) return;
           var tp = Object.keys(tps).sort(function (u, v) { return tps[v] - tps[u]; })[0] || lesson;
-          var cl = { tp: tp, label: String(c.n || ''), n: n, uncl: uncl, rx: !!c.rx, fb: !!data.fb, lesson: lesson, short: String((data.short && data.short[lesson]) || lesson) };
+          var cl = { tp: tp, label: String(c.n || ''), n: n, uncl: uncl, rx: !!c.rx, pr: !!c.pr, po: Number(c.po) || 0, fb: !!data.fb, lesson: lesson, short: String((data.short && data.short[lesson]) || lesson) };
           mem.forEach(function (q) { q.cl = cl; });
           /* every copy of a placed question (the same question asked in other
              batches) joins its concept too, so repeats are never left out */
@@ -1392,7 +1407,7 @@
          then the biggest concepts first within each lesson. */
       var LO = Object.keys((data && data.lessons) || {});
       var lo = function (c) { var k = LO.indexOf(c.lesson); return k < 0 ? 999 : k; };
-      clusters.sort(function (u, v) { return lo(u) - lo(v) || (u.lesson < v.lesson ? -1 : u.lesson > v.lesson ? 1 : 0) || (u.uncl ? 2 : u.rx ? 1 : 0) - (v.uncl ? 2 : v.rx ? 1 : 0) || v.n - u.n || (u.label < v.label ? -1 : 1); });
+      clusters.sort(function (u, v) { return lo(u) - lo(v) || (u.lesson < v.lesson ? -1 : u.lesson > v.lesson ? 1 : 0) || (u.uncl ? 2 : u.rx ? 1 : 0) - (v.uncl ? 2 : v.rx ? 1 : 0) || (u.pr && v.pr ? u.po - v.po : 0) || v.n - u.n || (u.label < v.label ? -1 : 1); });
       clusters.forEach(function (c, k) { c.id = 'cl' + k; c.k = k; });
       SB.clusters = clusters; SB.ready = true; SB.none = !clusters.length; SBC[key] = SB;
       if (year3Subject(subj)) try {
@@ -1417,6 +1432,7 @@
               q.gen = true; q.cl = c; q.dg = q.id; q.ry = -1; q.rs = null; q.rc = '';
               q.yr = '✨ Generated'; q.ex = 'Patterned on samplex'; q.exRaw = ''; q.sf = 'Generated'; q.src = 'Generated';
               if (raw.fromIdent) { var oq = byId[raw.fromIdent]; q.idmc = true; q.yr = '🧩 From identification · ' + (oq && oq.yr && !/unknown/i.test(oq.yr) ? oq.yr : raw.fromIdentYear || (oq && oq.yr) || ''); q.ex = 'Made from an identification question'; }
+              if (raw.prKind) { q.pr = raw.prKind; q.yr = raw.prKind === 'LAB' ? '\uD83D\uDD2C Lab pracs' : '\uD83D\uDD2C MIC pracs'; q.ex = 'Pracs practice'; q.sf = 'Pracs'; q.src = 'Pracs'; }
               gen.push(q);
             });
           });
@@ -1503,6 +1519,18 @@
       });
       var link = (d && d.link) || {};
       (sb.gen || []).forEach(function (q) { var pid = link[q.id]; if (pid) add(pid, q); });
+      /* Dec 30: Patho Pracs questions carry their own variations (raw.prVars). */
+      (sb.gen || []).forEach(function (p) {
+        if (!p.pr) return;
+        (p.raw.prVars || []).forEach(function (raw) {
+          if (!raw || !raw.id || !raw.stem) return;
+          raw.topic = raw.topic || p.raw.topic;
+          var q = prep(raw, 2e6 + k++, subj);
+          q.gen = true; q.pr = p.pr; q.dg = q.id; q.ry = -1; q.rs = null; q.rc = ''; q.cl = p.cl;
+          q.yr = p.yr + ' \u00b7 variation'; q.ex = p.ex; q.exRaw = ''; q.sf = p.sf; q.src = p.src;
+          q.vof = p.id; (vars[p.id] || (vars[p.id] = [])).push(q); vbase[q.id] = p; vbase[p.id] = p; n++; varQ.push(q);
+        });
+      });
       sb.vars = vars; sb.varN = n; sb.varQs = varQ; sb.vbase = vbase;
       if (mounted && mounted.subj === subj && SUBJ === subj && S.tab === 'sbr') { try { var sl = RS[stateOwner + '|' + subj]; if (sl && sl.doc) roundApply(sl); } catch (e) {} all(); }
     });
@@ -3568,11 +3596,21 @@
         var more = S.f.more || [];
         SB.gen.forEach(function (q) {
           /* a lesson's Prescription writing concept shows its written cases whenever the lesson is in view */
-          if (!q.cl || !(per[q.cl.id] || (q.cl.rx && perL[q.cl.lesson]))) return;
+          if (!q.cl || !(q.cl.pr || per[q.cl.id] || (q.cl.rx && perL[q.cl.lesson]))) return;
           if (vmOn && q.vof) return;
           var x = visibleRecorded(q);
           if (more.indexOf('Unanswered') >= 0 && x && !stay[q.id]) return;
           if (more.indexOf('Wrong') >= 0 && !(x && !x.ok)) return;
+          if (vmOn && q.cl.pr) {
+            var pvs = vmVersions(q);
+            if (pvs) {
+              var pch = S.vch && S.vch[q.id], pl = [];
+              if (pch && pch.c) pch.c.forEach(function (t) { var v = t === '@' ? q : null; if (!v) for (var i = 1; i < pvs.length; i++) if (pvs[i].id === t) { v = pvs[i]; break; } if (v && pl.indexOf(v) < 0) pl.push(v); });
+              if (!pl.length) pl = [vmPick(pvs)];
+              pl.forEach(function (v) { if (v !== q) { v.cl = q.cl; v.o = q.o; v.ry = q.ry; } view.push(v); });
+              return;
+            }
+          }
           view.push(q);
         });
       }
@@ -4636,6 +4674,66 @@
     sxPaint(el, sbWrap(html)); padMount(); sbOlScroll(); sideFollowNow();
   }
   var sxgDraft = {};
+  /* ---------- Dec 30: Patho Pracs lab slides ----------
+     A lab pracs slide has two questions (raw.prSlide, raw.prRole main/side).
+     When both sit next to each other in the view they show on one card:
+     the slide picture with the main question on the left, the side question
+     on the right (stacked on a phone). Each saves as its own question. */
+  (function () {
+    try {
+      var st = document.createElement('style');
+      st.textContent = '#sxHub .sxPr{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:14px;align-items:start;margin:8px 0}' +
+        '@media (max-width:760px){#sxHub .sxPr{grid-template-columns:1fr}}' +
+        '#sxHub .sxPrCol{border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-width:0}' +
+        '#sxHub .sxPrK{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;opacity:.7;margin:0 0 6px}' +
+        '#sxHub .sxPrFig img{max-width:100%;height:auto;border-radius:6px}' +
+        '#sxHub .sxPrOpts .sxOpt{width:100%}' +
+        '#sxHub .sxPrCol .sxGWhy{margin-top:8px}';
+      document.head.appendChild(st);
+    } catch (e) {}
+  })();
+  function sxprActive() {
+    var q = view[idx]; if (!q || !q.raw || !q.raw.prSlide || S.tab === 'stats' || S.tab === 'trend') return null;
+    var s = q.raw.prSlide, a = idx, b = idx, o;
+    if (q.raw.prRole === 'side') { o = view[idx - 1]; if (o && o.raw && o.raw.prSlide === s && o.raw.prRole === 'main') a = idx - 1; else return null; }
+    else { o = view[idx + 1]; if (o && o.raw && o.raw.prSlide === s && o.raw.prRole === 'side') b = idx + 1; else return null; }
+    return { a: a, b: b, m: view[a], s: view[b] };
+  }
+  function sxprAnswer(role, l) {
+    var g = sxprActive(); if (!g) return;
+    var q = role === 'side' ? g.s : g.m;
+    if (!q || S.ans[q.id] || q.letters.indexOf(l) < 0) return;
+    var ok = l === q.key;
+    S.ans[q.id] = { p: l, ok: ok }; record(q, ok); queueAttempt(q, l, ok, shownAt); vmChain(q, ok); keepPlace(soft);
+  }
+  function sxprCol(q, role) {
+    var x = S.ans[q.id], r = q.raw, ord = sxChoiceOrder(q, r) || q.letters, show = {};
+    ord.forEach(function (l, i) { show[l] = String.fromCharCode(65 + i); });
+    var h = '<div class="sxPrCol s-' + role + '"><div class="sxPrK">' + (role === 'main' ? 'Main question' : 'Side question') + '</div>';
+    if (role === 'main' && q.fig.length) h += '<div class="sxFig sxPrFig">' + q.fig.map(function (f) { return img(f, 'Slide'); }).join('') + '</div>';
+    h += '<div class="sxQ">' + questionFace(r.stem, !!x) + '</div><div class="sxPrOpts">' + ord.map(function (l) {
+      var cl = x ? (l === q.key ? 's-ok' : l === x.p ? 's-bad' : 's-dim') : '';
+      return '<div class="sxBlock"><button type="button" class="sxOpt ' + cl + '" data-sxpr="' + role + '" data-l="' + l + '"' + (x ? ' disabled' : '') + '><span class="s-L">' + show[l] + '</span><span>' + questionFace(r.choices[l], !!x) + '</span></button></div>';
+    }).join('') + '</div>';
+    if (x) {
+      h += '<p class="sxGVerdict">' + (x.ok ? '\u2714 Correct \u00b7 ' : '\u2718 You picked ' + esc(show[x.p] || x.p) + '. Answer: ') + esc(show[q.key] || q.key) + '. ' + esc(plain(r.choices[q.key])) + '</p>';
+      var parts = '';
+      ord.forEach(function (l) { var t = r.choiceRationales && r.choiceRationales[l]; if (plain(t)) parts += '<div class="sxGP' + (l === q.key ? ' s-key' : '') + '"><b>' + esc(show[l]) + '.</b><div>' + rationaleRich(t) + '</div></div>'; });
+      if (plain(r.rationale) || parts) h += '<div class="sxGWhy s-open"><div class="sxGWhyH">Explanation</div><div class="sxXp sxKeep rBlocks sxGOne">' + (plain(r.rationale) ? '<div class="sxGLead">' + rationaleRich(r.rationale) + '</div>' : '') + parts + '</div></div>';
+    }
+    return h + '</div>';
+  }
+  function sxprRender(el, g) {
+    var m = g.m;
+    var html = (S.tab === 'sbr' ? sbBar(m) + vmRow(m) : '') + '<div class="sxTags">' + sxYearTags(m, SUBJ) + '<span class="sxTag">' + esc(m.tp) + '</span>' +
+      '<button class="sxStar ' + (S.star[m.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[m.id] + '">' + (S.star[m.id] ? '\u2605 Starred' : '\u2606 Star') + '</button>' +
+      '<button class="sxFlag ' + (flagOn(m.id) ? 's-on' : '') + '" id="sxFlagBtn" aria-pressed="' + flagOn(m.id) + '" title="COTE: mark this slide for fixing">' + (flagOn(m.id) ? '\u2691 COTE \u2713' : '\u2691 COTE') + '</button></div>' +
+      (flagEdit === m.id && flagOn(m.id) ? '<div class="sxFlagBox"><label for="sxFlagNote">COTE. What looks wrong? (optional)</label><textarea id="sxFlagNote" maxlength="300" placeholder="Wrong key, typo, picture, rationale\u2026">' + esc(S.fl[m.id].n || '') + '</textarea><div class="sxFlagAct"><button class="sxBtn" id="sxFlagSave">Save</button><button class="sxBtn" id="sxFlagDel">Remove flag</button></div></div>' : flagOn(m.id) ? '<p class="sxFlagShow">\u2691 COTE' + (S.fl[m.id].n ? ': ' + esc(S.fl[m.id].n) : '') + '</p>' : '') +
+      '<section class="sxPr" aria-label="Lab pracs slide">' + sxprCol(m, 'main') + sxprCol(g.s, 'side') + '</section>';
+    html += padHtml(m);
+    html += '<div class="sxNav"><button class="sxNb" id="sxPrev"' + (g.a === 0 ? ' disabled' : '') + '>\u2190 Prev</button><span class="sxCtr"></span><button class="sxNb" id="sxNext">' + (g.b === view.length - 1 ? 'Finish \u2713' : 'Next \u2192') + '</button></div>';
+    sxPaint(el, sbWrap(html)); padMount(); sbOlScroll(); sideFollowNow();
+  }
   function sxgCheck() {
     var g = sxgActive();
     if (!g) return;
@@ -5223,6 +5321,7 @@ function comparisonBoxes(parts, neutralFace) {
     try{el.setAttribute('data-lid',String((r&&r.lessonId)||''));el.setAttribute('data-subj',String((r&&r.subject)||''));el.setAttribute('data-tp',String(q.tp||''));el.setAttribute('data-qid',String(q.id||''));}catch(e){}
     var mg=sxmActive();if(mg&&mg.rows){sxmRender(el,mg);return;}
     var gg=sxgActive();if(gg){sxgRender(el,gg);return;}
+    var pg=sxprActive();if(pg){idx=pg.a;S.pos[posKey()]=view[idx].id;sxprRender(el,pg);return;}
     var qcs=sxQC(q), caseBox=qcs?null:sxCaseContext(q), comparison=caseBox||qcs?null:sxComparisonActive(q);
     var priorBox=caseBox||comparison||qcs||sxmKnown(q,true)?null:sxPriorParts(q,SUBJ);
     var cx=caseBox||comparison||qcs||priorBox||sxmKnown(q,true)?null:sxcFor(q);
@@ -5558,7 +5657,7 @@ function comparisonBoxes(parts, neutralFace) {
     var ok = !show && checkTyped(q, v);
     S.ans[q.id] = { p: v, ok: ok }; record(q, ok); queueAttempt(q, v, ok, shownAt); vmChain(q, ok); keepPlace(soft);
   }
-  function go(d) { cancelTopicResume(); if (asking) return; var g=sxmActive(), gs=g&&g.rows?null:sxgActive(), n=g&&g.rows ? (d<0?g.p[0]-1:g.p[3]+1) : gs ? (d<0?gs.a-1:gs.b+1) : d>0 ? sbNextAfter(idx) : idx+d; if (n >= view.length && view.length) { closeRound(); S.pos[posKey()] = view[idx].id; askAgain(); return; } if (n < 0 || n >= view.length) return; idx = n; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); }
+  function go(d) { cancelTopicResume(); if (asking) return; var g=sxmActive(), gs=g&&g.rows?null:sxgActive(), pr=sxprActive(), n=pr ? (d<0?pr.a-1:pr.b+1) : g&&g.rows ? (d<0?g.p[0]-1:g.p[3]+1) : gs ? (d<0?gs.a-1:gs.b+1) : d>0 ? sbNextAfter(idx) : idx+d; if (n >= view.length && view.length) { closeRound(); S.pos[posKey()] = view[idx].id; askAgain(); return; } if (n < 0 || n >= view.length) return; idx = n; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); }
   function hint() { cancelTopicResume(); var q = view[idx]; if (asking || !q || S.ans[q.id] || sxIdentification(q)) return; S.hint[q.id] = Math.min(2, (S.hint[q.id] || 0) + 1); soft(); }
 
   /* ---------- page shell ---------- */
@@ -5907,6 +6006,7 @@ function comparisonBoxes(parts, neutralFace) {
     if(t.dataset.sxmGrouped){sxmSolo.delete(S.ans);renderCard();var groupTitle=$('#sxmTitle');if(groupTitle)groupTitle.focus();return;}
     if(t.dataset.sxmStar!=null){var g=sxmActive(),q=g&&g.rows&&g.rows[+t.dataset.sxmStar];if(q){toggleStar(q);var sel='[data-sxm-star="'+(+t.dataset.sxmStar)+'"]';soft();var b=$(sel);if(b)b.focus();}return;}
     if(t.dataset.sxcGo!=null){var ci=+t.dataset.sxcGo;if(ci>=0&&ci<view.length&&ci!==idx){idx=ci;asking=false;shownAt=Date.now();soft();touch();var cb=$('.sxcItem.s-cur');if(cb)cb.focus({preventScroll:true});}return;}
+    if(t.dataset.sxpr){sxprAnswer(t.dataset.sxpr,t.dataset.l);return;}
     if(t.dataset.sxgCheck){sxgCheck();return;}
     if(t.dataset.sxgPick!=null){keepPlace(function(){sxgAnswer(+t.dataset.sxgPick,t.dataset.l);});return;}
     if(t.dataset.sxgStar!=null){var gs=sxgActive(),gq=gs&&gs.rows[+t.dataset.sxgStar];if(gq){toggleStar(gq);soft();var sb=$('[data-sxg-star="'+(+t.dataset.sxgStar)+'"]');if(sb)sb.focus();}return;}

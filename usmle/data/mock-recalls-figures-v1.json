@@ -1674,6 +1674,33 @@
         "caption": "Source ECG showing regularly conducted atrial flutter",
         "sourceItem": "Unnamed section (p. 317) Q14"
       }
+    ],
+    "MOCK-RECON-UNNAMED6-P321-Q17-GRANULOMA-ACE-ANGIOTENSIN": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60321-2.jpg",
+        "page": 321,
+        "phase": "question",
+        "caption": "Granulomatous inflammation, original histologic exhibit",
+        "sourceItem": "Unnamed section (p. 317) Q17"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P321-Q19-CONSTRICTIVE-POPULATION-PYRAMID": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60322-1.jpg",
+        "page": 322,
+        "phase": "rationale",
+        "caption": "Original labeled comparison of expansive, stationary and constrictive population pyramids",
+        "sourceItem": "Unnamed section (p. 317) Q19"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P323-Q31-ANTIGEN-ANTIBODY-EQUIVALENCE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60323-1.jpg",
+        "page": 323,
+        "phase": "rationale",
+        "caption": "Original labeled antigen–antibody precipitation curve and lattice diagram",
+        "sourceItem": "Unnamed section (p. 317) Q31"
+      }
     ]
   },
   "displayCorrections": {

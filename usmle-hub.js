@@ -1662,7 +1662,10 @@
     /* A path or full address (images kept with the site) is used as is;
        anything else is a Drive file id. */
     if (/^(\/|https?:)/.test(String(id))) return '<img loading="lazy" decoding="async" alt="' + esc(alt) + '" src="' + esc(id) + '">';
-    return '<img loading="lazy" decoding="async" alt="' + esc(alt) + '" src="https://lh3.googleusercontent.com/d/' + encodeURIComponent(id) + '=w1200">';
+    /* Drive pictures are kept on the site under usmle/dimg so they show for
+       everyone; a picture not copied yet falls back to Drive. */
+    var did = String(id).replace(/[^A-Za-z0-9_-]/g, '');
+    return '<img loading="lazy" decoding="async" alt="' + esc(alt) + '" src="/usmle/dimg/' + did + '.jpg" data-gd="' + did + '" onerror="if(this.dataset.gd){this.src=\'https://lh3.googleusercontent.com/d/\'+this.dataset.gd+\'=w1200\';this.removeAttribute(\'data-gd\');}">';
   }
   function eliminated(q) {
     var wrong = q.letters.filter(function (l) { return l !== q.key; });

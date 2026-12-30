@@ -174,6 +174,13 @@
         "caption": "Gross renal specimen.",
         "page": 14,
         "sourceItem": "2014 Q129"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60446-1.jpg",
+        "phase": "rationale",
+        "caption": "Additional gross polycystic renal specimen",
+        "page": 446,
+        "sourceItem": "Da77am-257 Q44"
       }
     ],
     "MOCK-RECON-V1-Q400": [
@@ -3438,6 +3445,13 @@
         "caption": "Humeral fracture radiograph",
         "page": 419,
         "sourceItem": "Unnamed section (p. 415) Q63"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60445-1.jpg",
+        "phase": "rationale",
+        "caption": "Brachial plexus diagram from additional source occurrence",
+        "page": 445,
+        "sourceItem": "Da77am-257 Q39"
       }
     ],
     "MOCK-RECON-UNNAMED9-P419-Q66-MYCOSIS-FUNGOIDES-CEREBRIFORM-NUCLEI": [
@@ -3749,6 +3763,60 @@
         "caption": "Source eicosanoid pathway and experimental response table",
         "page": 444,
         "sourceItem": "Da77am-257 Q35"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P445-Q40-PAPILLEDEMA-FUNDOSCOPY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60445-2.jpg",
+        "phase": "question",
+        "caption": "Funduscopic photograph",
+        "page": 445,
+        "sourceItem": "Da77am-257 Q40"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P446-Q45-POTTER-SEQUENCE-BILATERAL-RENAL-AGENESIS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60446-2.jpg",
+        "phase": "question",
+        "caption": "Source neonatal clinical photograph",
+        "page": 446,
+        "sourceItem": "Da77am-257 Q45"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P447-Q51-HSG-TUBAL-OPACIFICATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60447-1.jpg",
+        "phase": "question",
+        "caption": "Hysterosalpingogram",
+        "page": 447,
+        "sourceItem": "Da77am-257 Q51"
+      }
+    ],
+    "MOCK-RECON-SIDDHI-P212-RENAL-FMD": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60451-1.jpg",
+        "phase": "rationale",
+        "caption": "Additional source renal arteriogram",
+        "page": 451,
+        "sourceItem": "Da77am-257 Q103"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P451-Q104-PANCREATIC-HEAD-SMA-RELATIONSHIP": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60451-2.jpg",
+        "phase": "rationale",
+        "caption": "Labeled source CT of pancreatic tumor and adjacent artery",
+        "page": 451,
+        "sourceItem": "Da77am-257 Q104"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P452-Q114-NNT-RELATIVE-RISK-BASELINE-WOMEN": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60452-1.jpg",
+        "phase": "rationale",
+        "caption": "Arabic NNT source calculation; baseline risk wording is incomplete",
+        "page": 452,
+        "sourceItem": "Da77am-257 Q114"
       }
     ]
   },

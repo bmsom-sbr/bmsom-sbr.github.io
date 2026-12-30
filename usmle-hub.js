@@ -147,7 +147,7 @@
     'body.darkMode #usHub .bdS mark{background:#5a4a12;color:#fff}body.darkMode #usHub .bdNote.k-clue .bdTag{color:#8db8f0}',
     '#usHub .bdFlowH{align-self:flex-start;font:800 11px Arial,Helvetica,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mute)}#usHub .bdMid{background:var(--p);border:1px solid var(--line);border-radius:8px;padding:7px 10px;text-align:left;width:100%;max-width:600px;font-size:13px;line-height:1.45}#usHub .bdStepN{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#6b4fbf;color:#fff;font:800 10.5px Arial,Helvetica,sans-serif;margin-right:6px;vertical-align:1px}',
     '#usHub .bdOut{width:100%;max-width:600px;margin-top:8px;border-top:1px dashed var(--line);padding-top:6px}#usHub .bdOutH{font:800 11px Arial,Helvetica,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);margin-bottom:3px}#usHub .bdOutR{font-size:12.5px;line-height:1.4;color:var(--ink);margin:2px 0}#usHub .bdOutR b{display:inline-grid;place-items:center;min-width:18px;height:18px;border-radius:4px;background:var(--badg);margin-right:5px;font-size:11px}',
-    '#usHub .usBkF{gap:6px}#usHub .usBkB{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:var(--p);color:var(--mute);border-radius:999px;padding:3px 9px 3px 4px;font:600 11.5px Arial,Helvetica,sans-serif;cursor:pointer;opacity:.55}#usHub .usBkB.s-on{opacity:1;color:var(--ink);border-color:var(--lbd,#8ab4ff)}#usHub .usBkB b{pointer-events:none}#usHub .usSetSwap{display:none!important}',
+    '#usHub .usBkF{gap:6px}#usHub .usBkB{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:var(--p);color:var(--mute);border-radius:999px;padding:3px 9px 3px 4px;font:600 11.5px Arial,Helvetica,sans-serif;cursor:pointer;opacity:.55}#usHub .usBkB.s-on{opacity:1;color:var(--ink);border-color:var(--lbd,#8ab4ff)}#usHub .usBkB b{pointer-events:none}#usHub .usHL .usSwap.usSetSwap,#usHub .usSetSwap{display:none!important}',
     '#usHub .bdAnn{display:flex;flex-direction:column;gap:6px}#usHub .bdRow{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;border-radius:6px}#usHub .bdRow .bdL{font:inherit}#usHub .bdRow .bdR{font-size:13.5px;line-height:1.45;font-weight:400;color:var(--ink);padding:6px 10px;border-left:3px solid #4a86d8;background:var(--p2);border-radius:0 6px 6px 0}#usHub .bdRow .bdR:empty{display:none}#usHub .bdRow.k-clue .bdL{background:rgba(74,134,216,.12);border-radius:4px;padding:2px 5px}#usHub .bdRow.k-trap .bdL{background:rgba(176,124,0,.10);border-radius:4px;padding:2px 5px}#usHub .bdRow.k-ask .bdR{border-left-color:#e2a72e}#usHub .bdRow.k-trap .bdR{border-left-color:#b07c00}#usHub .bdRow.k-plain .bdL{color:var(--mute)}#usHub .bdRow mark{background:#fff2b3;color:#1b1b2b;padding:0 2px;border-radius:2px;font-weight:700}#usHub .bdRow .bdTag{display:block;margin:0 0 2px}@container (min-width:640px){#usHub .bdRow{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:12px;align-items:start}#usHub .bdRow.k-plain{grid-template-columns:minmax(0,1fr)}}',
     '#usHub .bdTake{margin-top:10px;padding:8px 10px;border-radius:6px;background:var(--p2);font-size:13.5px;color:var(--ink)}',
     'body.darkMode #usHub .bdChip{background:#17325c;color:#cfe0ff;border-color:#2f5a96}body.darkMode #usHub .bdQ mark{background:#5a4a12;color:#fff}',
@@ -1362,10 +1362,11 @@
     var rows = {
       as: chipRow('Exam', 'as', EXO), yr: chipRow('Discipline', 'yr', YRO), sh: chipRow('Shift', 'sh', SHO),
       tp: chipRow('System', 'tp', TPO), ty: chipRow('Type', 'ty', TYPE_ORDER),
-      src: mixOn() ? chipRow('Set', 'src', ['USMLE Question Bank', 'NBMSOM', 'Mock Recalls']) : chipRow('Source', 'src', ['Original samplex', 'Modified samplex', 'Authentic exam archive', 'Other']),
+      src: mixOn() ? '' : chipRow('Source', 'src', ['Original samplex', 'Modified samplex', 'Authentic exam archive', 'Other']),
       sf: ''
     };
-    if (S.tab === 'sbr') { $('#usFilters').innerHTML = (mixOn() ? rows.src : '') + rows.yr + searchRow(); applyFilterToggle(); return; }
+    if (mixOn() && S.f.src && S.f.src.length) { S.f.src = []; computeView(); }
+    if (S.tab === 'sbr') { $('#usFilters').innerHTML = rows.yr + searchRow(); applyFilterToggle(); return; }
     var order = S.tab === 'type' ? ['ty', 'yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'case' ? ['yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'exam' ? ['yr', 'as', 'sh', 'ty', 'sf', 'src'] : ['yr', 'sh', 'tp', 'ty', 'sf', 'src'];
     var focused = document.activeElement && document.activeElement.id;
     if (S.tab === 'stats') $('#usFilters').innerHTML = chipRow('System', 'tp', TPO) + chipRow('Discipline', 'yr', YRO);
@@ -2978,8 +2979,8 @@
     });
     var setSel=$('#usSetSel',mounted.sec);if(setSel&&setSel.value!==bank)setSel.value=bank;
     var title=$('.usTitle',mounted.sec), band=$('.usBand',mounted.sec);
-    if(title)title.textContent=nb?(nb.mix?'Mixed set · all 3 question banks':nb.name+' · Samplex'):'USMLE Question Bank';
-    if(band)band.textContent=nb?(nb.mix?'MIXED':nb.name):'USMLE';
+    if(title)title.textContent=nb?(nb.mix?'USMLE · all 3 question sets':nb.name+' · Samplex'):'USMLE Question Bank';
+    if(band)band.textContent=nb?(nb.mix?'USMLE':nb.name):'USMLE';
     var legend=$('#usSavedLegend',mounted.sec);if(legend)legend.textContent=nb?nb.name+' progress is saved separately in this browser.':'Your answers and stars are saved in this browser, so reloading keeps your progress.';
     var select=$('#usSubj',mounted.sec);if(select&&select.parentElement)select.parentElement.hidden=!!nb;
     if(nb){

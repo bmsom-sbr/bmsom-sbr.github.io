@@ -1493,6 +1493,15 @@
         "page": 289,
         "sourceItem": "The Yellow Blanket Q19"
       }
+    ],
+    "MOCK-RECON-V1-Q411": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60292-0.jpg",
+        "phase": "rationale",
+        "caption": "Source scalp photograph showing patchy alopecia and scale; species not inferable from appearance alone.",
+        "page": 292,
+        "sourceItem": "The Yellow Blanket Q59"
+      }
     ]
   },
   "displayCorrections": {

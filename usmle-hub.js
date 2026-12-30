@@ -1937,7 +1937,7 @@
       var x = w.querySelector('.usX');
       if (!x) { x = document.createElement('button'); x.type = 'button'; x.className = 'usX'; x.dataset.x = l; x.textContent = '\u2715'; w.appendChild(x); }
       x.classList.toggle('s-on', on); x.setAttribute('aria-pressed', on ? 'true' : 'false');
-      x.setAttribute('aria-label', (on ? 'Bring back choice ' : 'Cross out choice ') + l);
+      x.setAttribute('aria-label', (on ? 'Bring back choice ' : 'Cross out choice ') + (b.querySelector('.s-L') ? b.querySelector('.s-L').textContent : l));
       x.title = on ? 'Bring back' : 'Cross out';
     });
   }
@@ -2044,6 +2044,10 @@
     var examUnanswered=nbActive()&&!x;
     if(examUnanswered)h=0;
     var out = q.open ? '' : eliminated(q), ratioPlan=x&&!q.open?usChoiceRatioPlan(q):null;
+    var ord = !q.open ? usChoiceOrder(q, r) : null, show = null;
+    if (ord) { show = {}; var back = {}; ord.forEach(function (l, i) { var d = String.fromCharCode(65 + i); show[l] = d; back[d] = l; }); usShown = { id: q.id, toOrig: back }; }
+    else usShown = { id: q.id, toOrig: null };
+    var L = function (l) { return show && show[l] ? show[l] : l; }, RM = function (t) { return show ? usRemapLetters(t, show) : t; };
     var html = (S.tab === 'sbr' ? ucBar(q) : '') + '<div class="usTags">' + (examUnanswered ? (r.ungraded?'<span class="usTag">Ungraded practice item</span>':'') : '<span class="usTag s-yr">' + esc(q.yr) + '</span>' + (TYN > 1 ? '<span class="usTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="usTag">' + esc(/^unclassified$/i.test(String(q.tp||'')) && q.cl && q.cl.label ? q.cl.label : q.tp) + '</span>' +
       (r.subtopic && r.subtopic !== q.tp ? '<span class="usTag">' + esc(r.subtopic) + '</span>' : '') +
       (q.ex && q.as !== q.tp ? '<span class="usTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
@@ -2066,16 +2070,16 @@
     } else {
       /* Each choice carries its own rationale directly underneath once answered. */
       var choiceTable=r.choiceTable;
-      html += (choiceTable ? '<div class="usChoiceTable" tabindex="0" role="region" aria-label="Answer choices"><table><thead><tr><th scope="col">Choice</th>'+choiceTable.headings.map(function(v){return '<th scope="col">'+esc(v)+'</th>';}).join('')+'</tr></thead><tbody>' : '<div class="usOpts">') + q.letters.map(function (l,i) {
+      html += (choiceTable ? '<div class="usChoiceTable" tabindex="0" role="region" aria-label="Answer choices"><table><thead><tr><th scope="col">Choice</th>'+choiceTable.headings.map(function(v){return '<th scope="col">'+esc(v)+'</th>';}).join('')+'</tr></thead><tbody>' : '<div class="usOpts">') + (ord || q.letters).map(function (l,i) {
         var cl = '', bl = '';
         if (x) { cl = l === q.key ? 's-ok' : (l === x.p ? 's-bad' : 's-dim'); bl = l === q.key ? 's-key' : (l === x.p ? 's-pick' : ''); }
         else if (h >= 2 && l === out) cl = 's-out';
         var why = '';
         if (x) {
-          var rt = ratioPlan.texts[l], tied=ratioPlan.labels[l], originalVisual=usOriginalChoiceVisual(q,l);
+          var rt = RM(ratioPlan.texts[l]), tied=ratioPlan.labels[l], originalVisual=usOriginalChoiceVisual(q,l);
           if (plain(rt) || q.cut[l] || originalVisual) {
-            why = '<div class="usWhy rBlocks">' + (tied ? '<div class="s-h"><strong>Choices '+esc(tied.join(', '))+'</strong></div>' : '') + rationaleRich(rt || '') +
-              (q.cut[l] ? '<div class="usCut">' + img(q.cut[l], 'Reference for choice ' + l) + '</div>' : '') + originalVisual + '</div>';
+            why = '<div class="usWhy rBlocks">' + (tied ? '<div class="s-h"><strong>Choices '+esc(tied.map(L).sort().join(', '))+'</strong></div>' : '') + rationaleRich(rt || '') +
+              (q.cut[l] ? '<div class="usCut">' + img(q.cut[l], 'Reference for choice ' + L(l)) + '</div>' : '') + originalVisual + '</div>';
           }
         }
         if(choiceTable){
@@ -2084,13 +2088,13 @@
             (why?'<tr><td colspan="5"><div class="usBlock '+bl+'">'+why+'</div></td></tr>':'');
         }
         return '<div class="usBlock ' + bl + '">' +
-          '<button class="usOpt ' + cl + '" data-l="' + l + '" ' + (x ? 'disabled' : '') + '><span class="s-L">' + l + '</span><span>' + rich(r.choices[l]) + '</span></button>' +
+          '<button class="usOpt ' + cl + '" data-l="' + l + '" ' + (x ? 'disabled' : '') + '><span class="s-L">' + L(l) + '</span><span>' + rich(r.choices[l]) + '</span></button>' +
           why + '</div>';
       }).join('') + (choiceTable?'</tbody></table></div>':'</div>');
       if(x&&r.questionBankCategory==='NBMSOM_COMPLETE'){
         var missing=q.letters.filter(function(l){return !plain(r.choiceRationales&&r.choiceRationales[l]).trim();});
         if(missing.length===q.letters.length)html+='<div class="usHint">No separate choice explanations supplied; see the source rationale below.</div>';
-        else if(missing.length)html+='<div class="usHint">Separate explanations were not supplied for '+esc(missing.join(', '))+'.</div>';
+        else if(missing.length)html+='<div class="usHint">Separate explanations were not supplied for '+esc(missing.map(L).sort().join(', '))+'.</div>';
       }
     }
     html += '<div class="usHints">';
@@ -2105,29 +2109,29 @@
         var a0 = accepted(q)[0] || '';
         html += '<div class="usHint"><b>Hint 2 · Clue:</b> starts with “' + esc(a0.slice(0, Math.max(1, Math.ceil(a0.length / 4)))) + '…” (' + a0.split(/\s+/).length + ' word' + (a0.split(/\s+/).length > 1 ? 's' : '') + ')</div>';
       } else if (out) {
-        html += '<div class="usHint"><b>Hint 2 · Eliminate ' + out + ':</b> ' + rich(plain(r.choiceRationales && r.choiceRationales[out]) ? r.choiceRationales[out] : 'this choice does not fit the stem.') + '</div>';
+        html += '<div class="usHint"><b>Hint 2 · Eliminate ' + L(out) + ':</b> ' + rich(plain(r.choiceRationales && r.choiceRationales[out]) ? RM(r.choiceRationales[out]) : 'this choice does not fit the stem.') + '</div>';
       } else html += '<div class="usHint"><b>Hint 2 · Clue:</b> reread the stem’s underlined words.</div>';
     }
     html += '</div>';
     html += padHtml(q, 'pad');
     if (x) {
-      html += '<div class="usFb ' + (x.ok ? 's-ok' : 's-bad') + '"><div class="usVd">' + (r.completeBank&&r.ungraded?(x.ok?'Matches study key (ungraded)':'Does not match study key (ungraded) — you picked '+esc(x.p)+'.'):(x.ok ? '✔ Correct' : (q.open ? '✘ Not quite.' : '✘ Not quite — you picked ' + esc(x.p) + '.'))) + '</div>';
+      html += '<div class="usFb ' + (x.ok ? 's-ok' : 's-bad') + '"><div class="usVd">' + (r.completeBank&&r.ungraded?(x.ok?'Matches study key (ungraded)':'Does not match study key (ungraded) — you picked '+esc(L(x.p))+'.'):(x.ok ? '✔ Correct' : (q.open ? '✘ Not quite.' : '✘ Not quite — you picked ' + esc(L(x.p)) + '.'))) + '</div>';
       if (q.open) {
         html += '<div class="usAns">Answer: ' + rich(r.correctAnswer || r.correctAnswerText) + '</div>' +
           (x.p ? '<div class="usRat"><span class="s-h">You wrote:</span>' + esc(x.p) + '</div>' : '') +
           (!x.ok ? '<div style="margin-top:8px"><button class="usBtn" id="usCountOk">I was right — count it</button></div>' : '');
         if (plain(r.rationale)) html += '<div class="usXp rBlocks">' + rationaleRich(r.rationale) + '</div>';
       } else {
-        html += '<div class="usAns">'+(r.completeBank&&r.ungraded?'Study key: ':'Answer: ') + esc(q.key) + '. ' + rich(r.choices[q.key] || r.correctAnswerText || '') + '</div>';
+        html += '<div class="usAns">'+(r.completeBank&&r.ungraded?'Study key: ':'Answer: ') + esc(L(q.key)) + '. ' + rich(r.choices[q.key] || r.correctAnswerText || '') + '</div>';
       }
       html += '</div>';
       var rImgs = (r.rationaleImages || []).filter(Boolean);
-      var mainExplanation=ratioPlan?ratioPlan.main:r.rationale;
+      var mainExplanation=RM(ratioPlan?ratioPlan.main:r.rationale);
       var hadVisibleImages=rImgs.length&&plain(r.rationale).length>40;
       if (!q.open && (plain(mainExplanation).trim()||hadVisibleImages)) html += '<section class="usXp rBlocks" aria-label="Full rationale">' + rationaleRich(mainExplanation) + (hadVisibleImages ? '<div class="usFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + '</section>';
       html += renderRecallVisuals(q,'rationale');
     }
-    html += '<div class="usNav"><button class="usNb" id="usPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="usCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="usNb" id="usNext" ' + (idx < view.length - 1 ? '' : 'disabled') + '>Next →</button></div>';
+    html += '<div class="usNav"><button class="usNb" id="usPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="usCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="usNb" id="usNext" ' + (nextOpen(idx) < view.length ? '' : 'disabled') + '>Next →</button></div>';
     el.innerHTML = S.tab === 'sbr' ? ucWrap(html) : html;
     try { padMount(); usElimDecorate(); } catch (e) {}
     try { if (S && S !== coteSweptS) { coteSweptS = S; coteSweep(); } } catch (e) {}
@@ -2174,7 +2178,54 @@
     var ok = !show && checkTyped(q, v);
     S.ans[q.id] = { p: v, ok: ok }; record(q, ok); queueAttempt(q, v, ok, shownAt); soft();
   }
-  function go(d) { var n = idx + d; if (n < 0 || n >= view.length) return; idx = n; shownAt = Date.now(); soft(); $('#usCard').scrollIntoView({ block: 'nearest' }); }
+  /* Dec 30: choices shuffle each round, as in the Year 2 hub. Items whose
+     choices or explanations point at other choices ("both A and B", "all of
+     the above", a loose letter) keep their printed order. Answers are still
+     saved by original letter; only the letters shown change. */
+  var US_ORDER_RE = /\b(?:all|none|both|neither|either)\b|\b(?:above|below|of these|preceding|following)\b|\b[A-J]\s*(?:,|&|\+|and|or)\s*[A-J]\b|^\s*\(?[A-J1-9]\)?\s*$|^\s*(?:I|II|III|IV|V)\b|\b(?:1|2|3|4|I|II|III|IV)\s*(?:,|&|and)\s*(?:2|3|4|II|III|IV)\b|\bonly\b/i;
+  var US_LET_SAFE = /\b(?:Choices?|Options?|Answers?|Letters?)\s+\(?[A-J]\)?(?:\s*(?:,|&|and|or)\s*\(?[A-J]\)?)*\b|\((?:Choice\s+)?[A-J]\)|(?:^|\n|<br\s*\/?>)[ \t]*(?:\*\*)?\(?[A-J][.):](?=\s|\*)/gi;
+  function usLooseLetters(t) {
+    t = String(t || '').replace(US_LET_SAFE, ' ');
+    var re = /(^|[^A-Za-z0-9])([A-J])(?![A-Za-z0-9])/g, m;
+    while ((m = re.exec(t))) {
+      var before = t.slice(Math.max(0, m.index - 14), m.index + m[1].length).toLowerCase(), after = t.slice(re.lastIndex, re.lastIndex + 12);
+      if (m[2] === 'A' && /^ [a-z]/.test(after)) continue;
+      if (/^[-–]/.test(after) || /^\.? ?(?:coli|cells?\b|lymph)/i.test(after) || /^ cells?\b/i.test(after)) continue;
+      if (/(?:vitamin|hepatitis|type|group|class|factor|protein|phase|stage|grade|schedule|zone|band|apo|ig|complex|site|chain|subunit|ring|influenza|panel|toxin|coenzyme|cluster|category|plan|hba1|hb|wave|point|level|tier|step|part|section|set|form|version|lead)\s*$/.test(before)) continue;
+      return true;
+    }
+    return false;
+  }
+  function usChoiceOrder(q, r) {
+    var ls = q.letters || [];
+    if (ls.length < 3 || q.open || r.choiceTable) return null;
+    if (ls.join('') !== 'ABCDEFGHIJ'.slice(0, ls.length)) return null;
+    if (ls.some(function (l) { return US_ORDER_RE.test(plain(r.choices[l] || '')); })) return null;
+    if (ls.every(function (l) { return /^[\s\d.,%<>=+\-–\/]+(?:\s*[a-zµμ%\/]+)?$/i.test(plain(r.choices[l] || '')); })) return null;
+    if (/(?:^|\s)\(?[A-J][.)]\s/.test(String(r.stem || '')) || usLooseLetters(r.stem)) return null;
+    var notes = [r.rationale].concat(ls.map(function (l) { return r.choiceRationales && r.choiceRationales[l]; }));
+    if (notes.some(usLooseLetters)) return null;
+    var hx = S.h && S.h[q.id], tries = Math.max(0, ((hx && hx.n) || 0) - (S.ans[q.id] ? 1 : 0));
+    var seed = String(q.id) + '|' + ((S.rounds && S.rounds.length) || 0) + '|' + tries, h = 0;
+    for (var i = 0; i < seed.length; i++) h = (h * 31 + seed.charCodeAt(i)) | 0;
+    var out = ls.slice(), rnd = function () { h = (h * 1103515245 + 12345) | 0; return ((h >>> 0) % 100000) / 100000; };
+    for (var j = out.length - 1; j > 0; j--) { var k = Math.floor(rnd() * (j + 1)), t = out[j]; out[j] = out[k]; out[k] = t; }
+    return out.join('') === ls.join('') ? out.reverse() : out;
+  }
+  function usRemapLetters(t, map) {
+    if (typeof t !== 'string' || !map) return t;
+    var f = function (l) { return map[l.toUpperCase()] ? '\u0000' + map[l.toUpperCase()] : l; };
+    return t.replace(US_LET_SAFE, function (all) { return all.replace(/([^A-Za-z]|^)([A-J])(?![A-Za-z])/g, function (x, a, l) { return a + f(l); }); }).replace(/\u0000/g, '');
+  }
+  var usShown = { id: '', toOrig: null };
+  /* Next: the next question not yet answered this round, later in the list
+     first, then from the top; with every question answered, the next one. */
+  function nextOpen(i) {
+    for (var k = i + 1; k < view.length; k++) if (!S.ans[view[k].id]) return k;
+    for (k = 0; k < i; k++) if (!S.ans[view[k].id]) return k;
+    return i + 1;
+  }
+  function go(d) { var n = d === 1 ? nextOpen(idx) : idx + d; if (n < 0 || n >= view.length) return; idx = n; shownAt = Date.now(); soft(); $('#usCard').scrollIntoView({ block: 'nearest' }); }
   function hint() { var q = view[idx]; if (!q || S.ans[q.id]) return; S.hint[q.id] = Math.min(2, (S.hint[q.id] || 0) + 1); soft(); }
 
   /* ---------- page shell ---------- */
@@ -2771,6 +2822,7 @@
     /* Letters answer only when that choice exists, so H still opens a hint
        on questions with fewer than eight choices. */
     var cq = view[idx];
+    if (/^[A-K]$/.test(k) && cq && usShown.toOrig && usShown.id === cq.id && usShown.toOrig[k]) k = usShown.toOrig[k];
     if (/^[A-K]$/.test(k) && cq && cq.letters.indexOf(k) >= 0) { answer(k); e.preventDefault(); }
     else if (e.key === 'ArrowLeft') { go(-1); e.preventDefault(); }
     else if (e.key === 'ArrowRight') { go(1); e.preventDefault(); }

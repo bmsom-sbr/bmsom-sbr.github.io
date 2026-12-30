@@ -4773,7 +4773,11 @@ function comparisonBoxes(parts, neutralFace) {
     if (/(?:^|\s)\(?[A-J][.)]\s/.test(String(r.stem || '')) || sxLooseLetters(r.stem)) return null;
     var notes = [r.rationale].concat(ls.map(function(l) { return r.choiceRationales && r.choiceRationales[l]; }));
     if (notes.some(sxLooseLetters)) return null;
-    var seed = String(q.id) + '|' + ((S.rounds && S.rounds.length) || 0), h = 0;
+    /* Dec 30: a new order every round, including concept rounds. Tries before
+       this round = all tries, less the one on show if it is answered. */
+    var hx = S.h && S.h[q.id], tries = 0;
+    try { tries = Math.max(0, ((hx && hx.n) || 0) - (visibleRecorded(q) ? 1 : 0)); } catch (e) {}
+    var seed = String(q.id) + '|' + ((S.rounds && S.rounds.length) || 0) + '|' + tries, h = 0;
     for (var i = 0; i < seed.length; i++) h = (h * 31 + seed.charCodeAt(i)) | 0;
     var out = ls.slice(), rnd = function() { h = (h * 1103515245 + 12345) | 0; return ((h >>> 0) % 100000) / 100000; };
     for (var j = out.length - 1; j > 0; j--) { var k = Math.floor(rnd() * (j + 1)), t = out[j]; out[j] = out[k]; out[k] = t; }

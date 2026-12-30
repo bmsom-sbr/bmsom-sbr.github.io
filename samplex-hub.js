@@ -1300,7 +1300,7 @@
   }
   /* Dec 30: the Patho Pracs lesson (3rd shifting) lives in its own file,
      samplex-pracs/<SUBJECT>.json: its concepts and its questions. */
-  var PR_FILE_VER = '2', PRF = {}, PR_SUBJ = { PATHO: 1 };
+  var PR_FILE_VER = '3', PRF = {}, PR_SUBJ = { PATHO: 1 };
   function prLoad(subj, done) {
     if (!PR_SUBJ[subj]) return done(null);
     var f = PRF[subj];

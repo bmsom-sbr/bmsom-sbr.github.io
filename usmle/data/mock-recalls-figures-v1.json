@@ -223,6 +223,13 @@
         "caption": "Highlighted dominant frontal language region.",
         "page": 23,
         "sourceItem": "2014 Q255"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60326-1.jpg",
+        "page": 326,
+        "phase": "rationale",
+        "caption": "Source cortical functional map with Broca area circled",
+        "sourceItem": "Unnamed section (p. 317) Q49"
       }
     ],
     "MOCK-RECON-A2014-Q256": [
@@ -592,6 +599,13 @@
         "caption": "Source example of FoxP3 versus CD25 flow plot; double-positive upper-right population.",
         "page": 273,
         "sourceItem": "Step 1 notes (First Aid 2018 reference edition) Q10"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60328-1.jpg",
+        "page": 328,
+        "phase": "rationale",
+        "caption": "Source flow cytometry with FoxP3 vertical, CD25 horizontal, and upper-right population annotated",
+        "sourceItem": "Unnamed section (p. 317) Q58"
       }
     ],
     "MOCK-RECON-ALEP14-P191-OR": [
@@ -1700,6 +1714,74 @@
         "phase": "rationale",
         "caption": "Original labeled antigen–antibody precipitation curve and lattice diagram",
         "sourceItem": "Unnamed section (p. 317) Q31"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P325-Q43-FGFR3-GAIN-OF-FUNCTION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60325-1.jpg",
+        "page": 325,
+        "phase": "rationale",
+        "caption": "Labeled diagram contrasting physiologic receptor activation, gain of function, and amplification",
+        "sourceItem": "Unnamed section (p. 317) Q43"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60325-2.jpg",
+        "page": 325,
+        "phase": "rationale",
+        "caption": "Source skull imaging and explanatory labels; not a confirmed image of the recalled patient",
+        "sourceItem": "Unnamed section (p. 317) Q43"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P326-Q50-GERSTMANN-ANGULAR-GYRUS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60326-2.jpg",
+        "page": 326,
+        "phase": "rationale",
+        "caption": "Brain specimen with parietal region highlighted",
+        "sourceItem": "Unnamed section (p. 317) Q50"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60326-3.jpg",
+        "page": 326,
+        "phase": "rationale",
+        "caption": "Labeled lateral cortical map highlighting the parietal association region",
+        "sourceItem": "Unnamed section (p. 317) Q50"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P327-Q55-FATTY-ACID-SYNTHESIS-CYTOSOL": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60327-1.jpg",
+        "page": 327,
+        "phase": "rationale",
+        "caption": "Original diagram of citrate shuttle and cytosolic fatty acid synthesis",
+        "sourceItem": "Unnamed section (p. 317) Q55"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P327-Q56-HOMOCYSTINURIA-PYRIDOXINE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60327-2.jpg",
+        "page": 327,
+        "phase": "rationale",
+        "caption": "Labeled source pathway showing methionine synthase and pyridoxine-dependent transsulfuration",
+        "sourceItem": "Unnamed section (p. 317) Q56"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P329-Q66-SUNLIGHT-VITAMIN-D-SKIN": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60329-1.jpg",
+        "page": 329,
+        "phase": "rationale",
+        "caption": "Source diagram labeling skin vitamin D3 synthesis, hepatic 25-hydroxylation, and renal activation",
+        "sourceItem": "Unnamed section (p. 317) Q66"
+      }
+    ],
+    "MOCK-RECON-ALEP14-P188-AMMONIA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60330-1.jpg",
+        "page": 330,
+        "phase": "rationale",
+        "caption": "Labeled source hyperammonemia diagram showing glutamine accumulation in astrocytes",
+        "sourceItem": "Unnamed section (p. 317) Q73"
       }
     ]
   },

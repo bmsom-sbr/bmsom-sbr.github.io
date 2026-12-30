@@ -1423,6 +1423,44 @@
   }
   function vmState(v) { var r = visibleRecorded(v); if (r) return r.ok ? 'ok' : 'bad'; var h = S.h[v.id]; return h && h.n ? (h.l ? 'ok' : 'bad') : 'new'; }
   function vmVersions(q) { var vs = SB.vars && SB.vars[q.dg || q.id]; return vs && vs.length ? [q].concat(vs) : null; }
+  /* Dec 30 (Bryan): a missed version of a question (a variation, or the
+     original) brings back the next version right after it, the original
+     again too, until every version is answered right after that miss. Only
+     then does the question count as mastered.
+     S.vmx[key]: when a version of that question was last missed (synced with
+     the account). S.vch[key].c: the versions shown for it this round, in
+     order ('@' is the original); .on while it still needs another version. */
+  function vmKey(q) { if (!q) return ''; if (q.vof) { var b = SB.vbase && SB.vbase[q.id]; return b ? (b.dg || b.id) : ''; } return q.dg || q.id; }
+  function vmSet(key, here) {
+    var vars = key && SB.vars && SB.vars[key]; if (!vars || !vars.length) return null;
+    var o = here && !here.vof && (here.dg || here.id) === key ? here : null;
+    if (!o) for (var i = 0; i < view.length; i++) if (!view[i].vof && (view[i].dg || view[i].id) === key) { o = view[i]; break; }
+    if (!o) o = SB.vbase && SB.vbase[vars[0].id];
+    return o ? [o].concat(vars) : null;
+  }
+  function vmLast(v) { var best = latestRecorded(v); (v.dm || []).forEach(function (m) { if (m === v) return; var y = latestRecorded(m); if (y && (!best || Number(y.at || 0) > Number(best.at || 0))) best = y; }); return best; }
+  function vmGood(v, key) { var r = vmLast(v); return !!(r && r.ok && Number(r.at || 0) >= Number((S.vmx || {})[key] || 0)); }
+  function vmReask(v, i, key, now) { if (i) reopenQuestion(v.id, now); else D.forEach(function (x) { if (!x.vof && (x.dg || x.id) === key) reopenQuestion(x.id, now); }); }
+  function vmChain(q, ok) {
+    if (!S || S.tab !== 'sbr' || !S.vm || !SB.vars || SB.subj !== SUBJ || !q) return;
+    var key = vmKey(q), vs = vmSet(key, q); if (!vs) return;
+    var me = q.vof ? q.id : '@', at = -1, now = Date.now();
+    vs.forEach(function (v, i) { if ((i ? v.id : '@') === me) at = i; }); if (at < 0) return;
+    S.vch = S.vch || {}; S.vmx = S.vmx || {};
+    var ch = S.vch[key];
+    if (!ok) {
+      S.vmx[key] = now;
+      if (!ch) ch = S.vch[key] = { c: [me] };
+      if (ch.c.indexOf(me) < 0) ch.c.push(me);
+    } else if (!ch || !ch.on) return;
+    var nx = -1;
+    for (var j = 1; j < vs.length; j++) { var k = (at + j) % vs.length; if (!vmGood(vs[k], key)) { nx = k; break; } }
+    if (nx < 0) { ch.on = 0; touch(); return; }
+    ch.on = 1;
+    var t = nx ? vs[nx].id : '@', p = ch.c.indexOf(t); if (p >= 0) ch.c.splice(p, 1); ch.c.push(t);
+    vmReask(vs[nx], nx, key, now);
+    touch(); computeView();
+  }
   /* Dec 30: a version picked by tapping its chip on the card wins for this visit. */
   var VSEL = {};
   function vmPick(vs) {
@@ -1434,11 +1472,11 @@
   }
   function vmRow(q) {
     if (S.tab !== 'sbr' || !S.vm || !SB.vbase) return '';
-    var base = SB.vbase[q.id]; if (!base) return '';
-    var vs = vmVersions(base); if (!vs) return '';
+    var key = vmKey(q), vs = vmSet(key, q); if (!vs) return '';
+    var base = vs[0];
     var h = '<div class="sxVmRow" role="group" aria-label="Versions of this question"><span class="sxVmLbl">\uD83D\uDD01 ' + vs.length + ' versions</span>';
     vs.forEach(function (v, i) {
-      var a = S.ans[v.id], hh = S.h[v.id], ok = a ? a.ok : hh && hh.n ? !!hh.l : null;
+      var lr = vmLast(v), ok = vmGood(v, key) ? true : lr && !lr.ok ? false : null;
       h += '<button type="button" data-sxvv="' + esc(base.id + '|' + v.id) + '" class="' + (v === q ? 's-on' : '') + (ok === true ? ' s-ok' : ok === false ? ' s-bad' : '') + '" aria-pressed="' + (v === q ? 'true' : 'false') + '">' + (i ? 'Variation ' + i : 'Original') + (ok === true ? ' \u2713' : ok === false ? ' \u2717' : '') + '</button>';
     });
     return h + '</div>';
@@ -1446,12 +1484,11 @@
   /* How many versions in this stretch of a concept still need a right answer. */
   function vmLeft(from, to) {
     if (!S.vm || !SB.vars) return 0;
-    var left = 0;
+    var left = 0, seen = {};
     for (var j = from; j <= to; j++) {
-      var q = view[j], base = q.vof ? null : q;
-      if (q.vof) { for (var m = 0; m < D.length; m++) if (D[m].id === q.vof) { base = D[m]; break; } }
-      var vs = base && vmVersions(base); if (!vs) continue;
-      vs.forEach(function (v) { var h = S.h[v.id], a = S.ans[v.id]; if (!(a ? a.ok : h && h.l)) left++; });
+      var key = vmKey(view[j]); if (!key || seen[key]) continue; seen[key] = 1;
+      var vs = vmSet(key, view[j]); if (!vs) continue;
+      vs.forEach(function (v) { if (!vmGood(v, key)) left++; });
     }
     return left;
   }
@@ -1489,7 +1526,7 @@
     /* Dec 30: SBR mode (a new variation of each samplex question every round)
        and a question shuffle, under the legend. */
     var vmN = SB && SB.subj === SUBJ && SB.varN ? SB.varN : 0;
-    h += '<div class="sxOlTools"><button type="button" data-sxvm="1" class="s-sbr' + (S.vm ? ' s-on' : '') + '" aria-pressed="' + (S.vm ? 'true' : 'false') + '" aria-label="SBR mode ' + (S.vm ? 'on' : 'off') + '" title="SBR mode: each new round shows a variation of each samplex question' + (vmN ? ' (' + vmN + ' variations)' : '') + '; a concept is mastered only when every variation is answered right">SBR</button>' +
+    h += '<div class="sxOlTools"><button type="button" data-sxvm="1" class="s-sbr' + (S.vm ? ' s-on' : '') + '" aria-pressed="' + (S.vm ? 'true' : 'false') + '" aria-label="SBR mode ' + (S.vm ? 'on' : 'off') + '" title="SBR mode: each new round shows a variation of each samplex question' + (vmN ? ' (' + vmN + ' variations)' : '') + '; miss one and the next variation or the original comes right back, and a question is mastered only when the original and all its variations are right after the last miss">SBR</button>' +
       '<button type="button" data-sxqsh="1" class="' + (S.qsh ? 's-on' : '') + '" aria-pressed="' + (S.qsh ? 'true' : 'false') + '" aria-label="Shuffle ' + (S.qsh ? 'on' : 'off') + '" title="Mix the questions inside each concept into a random order">Shuffle</button></div>';
     /* Lessons sit under their shifting (the lesson's own shift from the
        subject's lesson list, the 2028 samplex split), shown as headings. */
@@ -1640,7 +1677,7 @@
     }).join('') + '</div>' : '';
     if (!(n && done >= n)) return past;
     var vLeft = bad ? 0 : vmLeft(from, to);
-    var hasV = false; if (S.vm && SB.vars) for (var hv = from; hv <= to; hv++) { var bq = view[hv].vfor || view[hv]; if (vmVersions(bq)) { hasV = true; break; } }
+    var hasV = false; if (S.vm && SB.vars) for (var hv = from; hv <= to; hv++) { if (vmSet(vmKey(view[hv]), view[hv])) { hasV = true; break; } }
     return '<div class="sxCr" role="group" aria-label="Concept finished"><div class="sxCrHd">' + (bad ? '✔ Concept finished: ' + ok + ' of ' + n + ' right now' : vLeft ? '✔ All ' + n + ' right. ' + vLeft + ' variation' + (vLeft === 1 ? '' : 's') + ' still to master: start a new round' : '🏆 Concept mastered: all ' + n + ' right') + '</div>' + past +
       '<div class="sxCrGo">' + (bad ? '<button type="button" class="sxBtn s-main" data-crmis="' + esc(cid) + '">❌ Mistakes only (' + bad + ')</button>' : '') +
       (hasV ? '<button type="button" class="sxBtn s-vmx" data-crmv="' + esc(cid) + '" title="Your mistakes again plus the next variation of every other question">' + (bad ? '❌ + 🔁 Variations' : '🔁 Next variations') + '</button>' : '') +
@@ -1651,6 +1688,7 @@
   function crStart(cid, onlyWrong) {
     crState();
     var mv = onlyWrong === 'mv', now = Date.now(), ids = [], first = null, vmOn = !!(S.vm && SB.vars); var ord = {};
+    if (S.vch) view.forEach(function (q) { if (q.cl && q.cl.id === cid) { var kk = vmKey(q); if (kk) delete S.vch[kk]; } });
     view.forEach(function (q) {
       if (!q.cl || q.cl.id !== cid) return;
       var r = visibleRecorded(q), wrong = r && !r.ok;
@@ -3064,6 +3102,7 @@
     Object.keys(st.reopened || {}).forEach(function (id) { if (st.h[id]) doc.r[qh(id)] = Number(st.reopened[id]) || 0; });
     Object.keys(st.star || {}).forEach(function (id) { doc.s[qh(id)] = 1; });
     Object.keys(st.starT || {}).forEach(function (id) { doc.s[qh(id)] = st.star[id] ? st.starT[id] : -st.starT[id]; });
+    doc.vx = {}; Object.keys(st.vmx || {}).forEach(function (k) { if (st.vmx[k]) doc.vx[k] = Number(st.vmx[k]) || 0; });
     doc.fl = {}; Object.keys(st.fl || {}).forEach(function (id) { var f = st.fl[id]; if (f && f.t) doc.fl[id] = [f.t, String(f.n || '').slice(0, 300), f.d ? 1 : 0]; });
     var key = st.tab + JSON.stringify(st.f) + '|' + st.qx + '|' + st.shuffle + '|' + (st.mode || '');
     doc.sess = { tab: st.tab, f: st.f, qx: st.qx || '', sh: st.shuffle || 0, mode: st.mode || '',
@@ -3072,8 +3111,9 @@
   }
   function roundMerge(x, y) {
     if (!x) return y; if (!y) return x;
-    var newer = (y.touch || 0) > (x.touch || 0) ? y : x, out = { v: 1, touch: newer.touch || 0, a: {}, r: {}, s: {}, sess: newer.sess || null, rounds: [], fl: {} };
+    var newer = (y.touch || 0) > (x.touch || 0) ? y : x, out = { v: 1, touch: newer.touch || 0, a: {}, r: {}, s: {}, sess: newer.sess || null, rounds: [], fl: {}, vx: {} };
     [x, y].forEach(function (d) {
+      Object.keys(d.vx || {}).forEach(function (k) { out.vx[k] = Math.max(out.vx[k] || 0, Number(d.vx[k]) || 0); });
       Object.keys(d.fl || {}).forEach(function (k) { var n = d.fl[k]; if (Array.isArray(n) && (!out.fl[k] || n[0] > out.fl[k][0])) out.fl[k] = n; });
       Object.keys(d.a).forEach(function (k) {
         var o = out.a[k], n = d.a[k]; if (!o) { out.a[k] = n; return; }
@@ -3091,7 +3131,7 @@
   function roundPack(doc) {
     var g = {}, keep = Object.keys(doc.a).sort(function (p, q) { return doc.a[q][4] - doc.a[p][4]; });
     Object.keys(doc.r).forEach(function (k) { var a = doc.a[k]; if (a && a[4] > doc.r[k]) return; var t = doc.r[k]; g[t] = (g[t] || '') + k; });
-    var out = { v: 1, touch: doc.touch, sess: doc.sess, rounds: doc.rounds, s: doc.s, fl: doc.fl || {}, r: g, a: {} };
+    var out = { v: 1, touch: doc.touch, sess: doc.sess, rounds: doc.rounds, s: doc.s, fl: doc.fl || {}, vx: doc.vx || {}, r: g, a: {} };
     var room = 280000 - JSON.stringify(out).length;
     for (var i = 0; i < keep.length; i++) { var row = doc.a[keep[i]]; room -= JSON.stringify(row).length + 10; if (room < 0) break; out.a[keep[i]] = row; }
     return out;
@@ -3099,7 +3139,7 @@
   function roundUnpack(raw) {
     if (!raw || raw.v !== 1) return null;
     var obj = function (o) { return o && typeof o === 'object' ? o : {}; };
-    var doc = { v: 1, touch: Number(raw.touch) || 0, sess: raw.sess || null, rounds: Array.isArray(raw.rounds) ? raw.rounds : [], a: {}, r: {}, s: obj(raw.s), fl: obj(raw.fl) }, a = obj(raw.a), r = obj(raw.r);
+    var doc = { v: 1, touch: Number(raw.touch) || 0, sess: raw.sess || null, rounds: Array.isArray(raw.rounds) ? raw.rounds : [], a: {}, r: {}, s: obj(raw.s), fl: obj(raw.fl), vx: obj(raw.vx) }, a = obj(raw.a), r = obj(raw.r);
     Object.keys(a).forEach(function (k) { if (Array.isArray(a[k]) && a[k][0] > 0) doc.a[k] = a[k]; });
     Object.keys(r).forEach(function (t) { hashes(r[t]).forEach(function (k) { doc.r[k] = Number(t) || 0; }); });
     return doc;
@@ -3123,6 +3163,7 @@
     Object.keys(doc.fl || {}).forEach(function (fid) { var n = doc.fl[fid], o = st.fl[fid];
       if (Array.isArray(n) && (!o || n[0] > (o.t || 0))) st.fl[fid] = { t: n[0], n: n[1] || '', d: n[2] ? 1 : 0 }; });
     flagMirror();
+    st.vmx = st.vmx || {}; Object.keys(doc.vx || {}).forEach(function (k) { var t = Number(doc.vx[k]) || 0; if (t > (st.vmx[k] || 0)) st.vmx[k] = t; });
     st.rounds = roundMerge({ a: {}, r: {}, s: {}, rounds: st.rounds || [] }, { a: {}, r: {}, s: {}, rounds: doc.rounds }).rounds;
     var x = doc.sess;
     if (x && sbrOpen && x.tab !== 'sbr') x = null; /* the hub opened in SBR; keep it there */
@@ -3422,7 +3463,18 @@
       /* Dec 30: SBR mode shows one version of each samplex question: the one
          answered this round, else the one seen least recently. */
       var vmOn = !!(S.vm && SB.vars && SB.subj === SUBJ);
-      if (vmOn) view = view.map(function (q) { var vs = vmVersions(q); if (!vs) return q; var v = vmPick(vs); if (v !== q) { v.cl = q.cl; v.o = q.o; v.ry = q.ry; } return v; });
+      if (vmOn) {
+        /* a question with a missed version shows each version it brought back, in order */
+        var vout = [];
+        view.forEach(function (q) {
+          var vs = vmVersions(q); if (!vs) { vout.push(q); return; }
+          var ch = S.vch && S.vch[q.dg || q.id], list = [];
+          if (ch && ch.c) ch.c.forEach(function (t) { var v = t === '@' ? q : null; if (!v) for (var i = 1; i < vs.length; i++) if (vs[i].id === t) { v = vs[i]; break; } if (v && list.indexOf(v) < 0) list.push(v); });
+          if (!list.length) list = [vmPick(vs)];
+          list.forEach(function (v) { if (v !== q) { v.cl = q.cl; v.o = q.o; v.ry = q.ry; } vout.push(v); });
+        });
+        view = vout;
+      }
       /* Dec 27: every question shows, also a concept's only question */
       if (S.gen !== false && SB.gen && SB.gen.length && SB.subj === SUBJ) {
         var more = S.f.more || [];
@@ -3890,7 +3942,7 @@
     if (!ids) { flashSub(m === 'mistakes' ? 'No mistakes in this view yet.' : m === 'unfinished' ? 'Everything in this view is answered. Start a new round to go again.' : 'Nothing is due for review right now.'); return; }
     closeRound();
     var now = Date.now();
-    if (m !== 'unfinished') Object.keys(ids).forEach(function (id) { reopenQuestion(id, now); });
+    if (m !== 'unfinished') { Object.keys(ids).forEach(function (id) { reopenQuestion(id, now); }); S.vch = {}; }
     S.mode = m; S.modeIds = ids; delete S.pos[posKey()]; view = []; viewKey = null; asking = false; touch(); shownAt = Date.now(); all();
     $('#sxCard').scrollIntoView({ block: 'start' });
   }
@@ -3903,6 +3955,7 @@
     sxmDiscardInView();
     var now = Date.now();
     view.forEach(function (q) { reopenQuestion(q.id, now); });
+    S.vch = {};
     S.shuffle = shuffled ? (now % 100000) + 1 : 0; delete S.pos[posKey()]; view = []; viewKey = null; touch(); shownAt = now; all();
     $('#sxCard').scrollIntoView({ block: 'start' });
   }
@@ -5394,14 +5447,14 @@ function comparisonBoxes(parts, neutralFace) {
     var q = view[idx]; if (asking || !q || sxModifiedErgotamine(q) || S.ans[q.id] || q.open) return;
     if (q.letters.indexOf(l) < 0) return;
     var ok = l === q.key;
-    S.ans[q.id] = { p: l, ok: ok }; delete ELIM[q.id]; record(q, ok); queueAttempt(q, l, ok, shownAt); keepPlace(soft);
+    S.ans[q.id] = { p: l, ok: ok }; delete ELIM[q.id]; record(q, ok); queueAttempt(q, l, ok, shownAt); vmChain(q, ok); keepPlace(soft);
   }
   function answerTyped(show) {
     var q = view[idx]; if (!q || sxModifiedErgotamine(q) || S.ans[q.id] || !q.open || sxIdentification(q)) return;
     var v = show ? '' : (($('#sxIdIn') || {}).value || '').trim();
     if (!show && !v) return;
     var ok = !show && checkTyped(q, v);
-    S.ans[q.id] = { p: v, ok: ok }; record(q, ok); queueAttempt(q, v, ok, shownAt); keepPlace(soft);
+    S.ans[q.id] = { p: v, ok: ok }; record(q, ok); queueAttempt(q, v, ok, shownAt); vmChain(q, ok); keepPlace(soft);
   }
   function go(d) { cancelTopicResume(); if (asking) return; var g=sxmActive(), gs=g&&g.rows?null:sxgActive(), n=g&&g.rows ? (d<0?g.p[0]-1:g.p[3]+1) : gs ? (d<0?gs.a-1:gs.b+1) : d>0 ? sbNextAfter(idx) : idx+d; if (n >= view.length && view.length) { closeRound(); S.pos[posKey()] = view[idx].id; askAgain(); return; } if (n < 0 || n >= view.length) return; idx = n; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); }
   function hint() { cancelTopicResume(); var q = view[idx]; if (asking || !q || S.ans[q.id] || sxIdentification(q)) return; S.hint[q.id] = Math.min(2, (S.hint[q.id] || 0) + 1); soft(); }

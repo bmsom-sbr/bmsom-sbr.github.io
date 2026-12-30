@@ -2657,6 +2657,192 @@
         "phase": "rationale",
         "caption": "Source diagram of palmar fascia and related ligaments",
         "sourceItem": "Unnamed section (p. 351) Q133"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60379-1.jpg",
+        "page": 379,
+        "phase": "rationale",
+        "caption": "Source study illustration of progression of palmar contracture",
+        "sourceItem": "Unnamed section (p. 351) Q133"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P379-Q134-JAK2-STAT-SIGNALING": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60379-2.jpg",
+        "page": 379,
+        "phase": "rationale",
+        "caption": "Source comparison table of myeloproliferative disorders",
+        "sourceItem": "Unnamed section (p. 351) Q134"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60379-3.jpg",
+        "page": 379,
+        "phase": "rationale",
+        "caption": "Source schematic of the JAK–STAT pathway",
+        "sourceItem": "Unnamed section (p. 351) Q134"
+      }
+    ],
+    "MOCK-RECON-V1-Q186": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60380-1.jpg",
+        "page": 380,
+        "phase": "rationale",
+        "caption": "Supplemental source comparison table of blood transfusion reactions",
+        "sourceItem": "Unnamed section (p. 351) Q135"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P380-Q136-DIFFUSE-GASTRIC-ADENOCARCINOMA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60380-2.jpg",
+        "page": 380,
+        "phase": "rationale",
+        "caption": "Source histology of signet-ring gastric carcinoma",
+        "sourceItem": "Unnamed section (p. 351) Q136"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P381-Q137-ACA-LOWER-LIMB-TERRITORY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60381-1.jpg",
+        "page": 381,
+        "phase": "rationale",
+        "caption": "Source schematic of cerebral arterial territories",
+        "sourceItem": "Unnamed section (p. 351) Q137"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60381-2.jpg",
+        "page": 381,
+        "phase": "rationale",
+        "caption": "Source annotated cerebral angiogram",
+        "sourceItem": "Unnamed section (p. 351) Q137"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60381-3.jpg",
+        "page": 381,
+        "phase": "rationale",
+        "caption": "Source labeled cerebral angiographic anatomy",
+        "sourceItem": "Unnamed section (p. 351) Q137"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P382-Q1-THUMB-IP-EXTENSION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60382-3.jpg",
+        "page": 382,
+        "phase": "rationale",
+        "caption": "Source illustration of thumb extensor muscles",
+        "sourceItem": "Unnamed section (p. 382) Q1"
+      }
+    ],
+    "MOCK-RECON-NOTES-P258-Q151-MUSCULOCUTANEOUS-LESION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60382-1.jpg",
+        "page": 382,
+        "phase": "rationale",
+        "caption": "Source labeled brachial plexus diagram",
+        "sourceItem": "Unnamed section (p. 382) Q2"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P382-Q4-PROSTATE-INFERIOR-VESICAL": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60382-2.jpg",
+        "page": 382,
+        "phase": "rationale",
+        "caption": "Source diagram of prostatic arterial supply",
+        "sourceItem": "Unnamed section (p. 382) Q4"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P383-Q5-WOODRUFF-PLEXUS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60383-1.jpg",
+        "page": 383,
+        "phase": "rationale",
+        "caption": "Source arterial and venous anatomy of the nasal cavity",
+        "sourceItem": "Unnamed section (p. 382) Q5"
+      }
+    ],
+    "MOCK-RECON-A2014-Q489": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60383-2.jpg",
+        "page": 383,
+        "phase": "rationale",
+        "caption": "Source diagram of anal canal lymphatic drainage",
+        "sourceItem": "Unnamed section (p. 382) Q6"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P384-Q7-FDP-DUAL-INNERVATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60384-1.jpg",
+        "page": 384,
+        "phase": "rationale",
+        "caption": "Source diagram of flexor digitorum profundus and its dual innervation",
+        "sourceItem": "Unnamed section (p. 382) Q7"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P384-Q8-HICCUP-PHRENIC-NERVE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60384-2.jpg",
+        "page": 384,
+        "phase": "rationale",
+        "caption": "Source schematic of nerves associated with the hiccup reflex",
+        "sourceItem": "Unnamed section (p. 382) Q8"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P384-Q10-SUBCARINAL-LYMPH-NODES": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60384-3.jpg",
+        "page": 384,
+        "phase": "rationale",
+        "caption": "Source map of intrathoracic lymph node groups",
+        "sourceItem": "Unnamed section (p. 382) Q10"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60384-4.jpg",
+        "page": 384,
+        "phase": "rationale",
+        "caption": "Source annotated axial chest CT at the carina",
+        "sourceItem": "Unnamed section (p. 382) Q10"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P385-Q11-BRACHIAL-ARTERY-CUBITAL-FOSSA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60385-1.jpg",
+        "page": 385,
+        "phase": "rationale",
+        "caption": "Source illustration of upper limb arterial anatomy",
+        "sourceItem": "Unnamed section (p. 382) Q11"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60385-2.jpg",
+        "page": 385,
+        "phase": "rationale",
+        "caption": "Adjacent source elbow radiograph illustrating fat-pad signs in fracture (supplemental)",
+        "sourceItem": "Unnamed section (p. 382) Q11"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P385-Q12-INFERIOR-EPIGASTRIC-RECTUS-SHEATH": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60385-3.jpg",
+        "page": 385,
+        "phase": "rationale",
+        "caption": "Source diagram of anterior abdominal wall and inferior epigastric vessels",
+        "sourceItem": "Unnamed section (p. 382) Q12"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P386-Q13-VISCERAL-PAIN-DORSAL-ROOT-GANGLION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60386-1.jpg",
+        "page": 386,
+        "phase": "rationale",
+        "caption": "Source diagram of afferent pain pathways and descending modulation",
+        "sourceItem": "Unnamed section (p. 382) Q13"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P386-Q14-ACID-SPHINGOMYELINASE-DEFICIENCY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60386-2.jpg",
+        "page": 386,
+        "phase": "rationale",
+        "caption": "Source schematic of sphingolipid storage disorders",
+        "sourceItem": "Unnamed section (p. 382) Q14"
       }
     ]
   },

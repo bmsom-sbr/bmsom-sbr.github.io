@@ -435,7 +435,8 @@
 "qids": [
 "PTL-SCSS-2018-SE3-P295-Q101",
 "PTL-SCSS-2017-SE3B-P1429-Q115",
-"PTL-SCSS-2015-DEC10-SHIFT2-SETA-P1214-Q086"
+"PTL-SCSS-2015-DEC10-SHIFT2-SETA-P1214-Q086",
+"PTL-TRANS-ENV-B2028-Q05"
 ],
 "has2029": false,
 "gen": [
@@ -614,7 +615,9 @@
 {
 "id": "renal-3-5.41",
 "text": "Collapsing variant 50% ESRD in 6 months (worst prognosis)",
-"qids": [],
+"qids": [
+"PTL-TRANS-RENAL-B2027-Q06"
+],
 "has2029": false,
 "gen": [
 "GEN-PATHO-EMP-050"

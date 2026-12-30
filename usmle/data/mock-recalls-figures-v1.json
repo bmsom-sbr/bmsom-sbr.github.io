@@ -1502,6 +1502,31 @@
         "page": 292,
         "sourceItem": "The Yellow Blanket Q59"
       }
+    ],
+    "MOCK-RECON-YELLOW-P294-Q89-ROC-HIGH-SENSITIVITY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60295-1.jpg",
+        "phase": "question",
+        "caption": "Handwritten ROC curve with candidate operating points A–E.",
+        "page": 295,
+        "sourceItem": "The Yellow Blanket Q89"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60295-0.jpg",
+        "phase": "rationale",
+        "caption": "Companion ROC plot illustrating a sensitivity–specificity tradeoff.",
+        "page": 295,
+        "sourceItem": "The Yellow Blanket Q89"
+      }
+    ],
+    "MOCK-RECON-YELLOW-P295-Q96-DECREASED-TPR-CARDIAC-OUTPUT": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60296-0.jpg",
+        "phase": "rationale",
+        "caption": "Labeled cardiac function and venous return curves at different total peripheral resistances.",
+        "page": 296,
+        "sourceItem": "The Yellow Blanket Q96"
+      }
     ]
   },
   "displayCorrections": {

@@ -512,7 +512,8 @@
      key word, not activated oncogene". An underline right after "which" or
      "what" marks the kind of answer asked for, not the clue; the clue is the
      disease, organ, finding or drug in the stem that the answer turns on. */
-  var U_ASK = /\b(?:which|what)(?:\s+(?:of\s+the\s+following|type\s+of|kind\s+of|class\s+of|form\s+of|is\s+the|are\s+the|is\s+an?|are))?\s*(?:\*\*)?$/i;
+  var U_ASK = /\b(?:which|what)(?:\s+(?:of\s+the\s+following|type\s+of|kind\s+of|class\s+of|form\s+of|is|are|was|were|the|an?|most(?:\s+likely)?|best))*\s*(?:\*\*)?$/i;
+  var U_CFIND = /(?:emia|aemia|osis|iasis|itis|ia|axis|algia|pathy|uria|rrhea|rrhoea|spasm|cardia|tension|plegia|oma|ectomy|ism|itis)$/i;
   function uClue(value) {
     var src = String(value), skip = [], re = /(\*\*)?<u>[\s\S]*?<\/u>(\*\*)?|\*\*[\s\S]*?\*\*|<[^>]+>|\\\([\s\S]*?\\\)/g, m;
     while ((m = re.exec(src))) skip.push([m.index, m.index + m[0].length]);
@@ -523,7 +524,9 @@
     var flush = function () {
       while (run.length && !run[0].hit && !run[0].med) run.shift();
       while (run.length && !run[run.length - 1].hit && !run[run.length - 1].med) run.pop();
-      var h = 0; run.forEach(function (x) { if (x.hit) h += x.med ? 1.5 : 1; });
+      var h = 0, md = false; run.forEach(function (x) { if (x.med) md = true; h += x.hit ? (x.med ? 1.5 : 1) : (x.med ? 0.75 : 0); });
+      /* one plain word ("cause") is not a clue */
+      if (!md && (h < 2 || run.length < 2)) h = 0;
       if (h && run.length <= 4 && (!best || h > best.h || (h === best.h && run.length > best.r.length))) best = { h: h, r: run.slice() };
       run = [];
     };
@@ -531,7 +534,9 @@
       var k = uKey(x.w), gap = i ? src.slice(words[i - 1].end, x.at) : ' ';
       if (run.length && !/^\s+$/.test(gap)) flush();
       if (!k || UCHO[k] || UASKW[k]) { flush(); return; }
-      x.hit = !!UKREL[k]; x.med = x.w.length >= 6 && (U_FIND.test(x.w) || U_DRUG.test(x.w) || /^[A-Z]/.test(x.w) && i > 0);
+      /* a finding the stem rules out ("neither dysuria") is not the clue */
+      if (/\b(?:no|not|neither|nor|without|denies|denied|absent)\s+(?:\S+\s+)?$/i.test(src.slice(Math.max(0, x.at - 30), x.at))) { flush(); return; }
+      x.hit = !!UKREL[k]; x.med = x.w.length >= 6 && (U_CFIND.test(x.w) || (x.hit && (U_DRUG.test(x.w) || /^[A-Z]/.test(x.w) && i > 0)));
       run.push(x);
     });
     flush();
@@ -541,19 +546,24 @@
   }
   function uFilter(value) {
     if (!UREL) return value;
-    var asked = false, kept = false; UASKW = {};
+    var asked = false, kept = false, had = false, orig = value; UASKW = {};
     value = String(value).replace(/(\*\*)?<u>([\s\S]*?)<\/u>(\*\*)?/g, function (m, a, inner, b, at, all) {
-      if (U_ASK.test(all.slice(Math.max(0, at - 60), at).replace(/<[^>]+>/g, ''))) { asked = true; Object.keys(uKeys(inner)).forEach(function (k) { UASKW[k] = 1; }); return (a && !b ? a : '') + inner + (b && !a ? b : ''); }
+      had = true;
+      if (!U_QUAL.test(inner) && U_ASK.test(all.slice(Math.max(0, at - 60), at).replace(/<[^>]+>/g, ''))) { asked = true; Object.keys(uKeys(inner)).forEach(function (k) { UASKW[k] = 1; }); return (a && !b ? a : '') + inner + (b && !a ? b : ''); }
       return m;
     });
     var out = String(value).replace(/(\*\*)?<u>([\s\S]*?)<\/u>(\*\*)?/g, function (m, a, inner, b) {
       var r = uKeep(m, a, inner, b); if (r === m) kept = true; return r;
     });
-    return asked && !kept ? uClue(out) : out;
+    /* nothing left underlined: find the clue instead of showing a bare stem */
+    if (!had || kept) return out;
+    var c = uClue(out);
+    return c !== out ? c : orig;
   }
   function uKeep(m, a, inner, b) {
     {
       var txt = inner.replace(/<[^>]+>|\*\*/g, ''), ks = Object.keys(uKeys(txt));
+      if (/^[A-Z][A-Z0-9]{1,5}s?$/.test(txt.trim()) || /\b[A-Z]{2,5}\b/.test(txt) || /\d/.test(txt)) return m;
       if (ks.length === 1 && U_CLASS.test(txt.trim()) && !UKEYW[ks[0]]) return (a && !b ? a : '') + inner + (b && !a ? b : '');
       if (U_QUAL.test(txt) || ks.length >= 2 || (txt.trim().split(/\s+/).length <= 2 && uWordHit(txt, U_DRUG)) || uWordHit(txt, U_FIND) || ks.some(function (x) { return UREL[x]; })) return m;
       return (a && !b ? a : '') + inner + (b && !a ? b : '');

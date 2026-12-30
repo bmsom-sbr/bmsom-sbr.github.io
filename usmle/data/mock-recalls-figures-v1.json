@@ -920,6 +920,13 @@
         "caption": "Source gel demonstrating oligoclonal immunoglobulin bands.",
         "page": 242,
         "sourceItem": "Unlabeled review notes Q34"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60425-5.jpg",
+        "phase": "rationale",
+        "caption": "Spinal MRI showing lesions",
+        "page": 425,
+        "sourceItem": "Unnamed section (p. 415) Q129"
       }
     ],
     "MOCK-RECON-NOTES-P243-Q40-DERMATOMYOSITIS": [
@@ -1581,6 +1588,13 @@
         "caption": "Axial abdominal CT with arrows from the source exhibit.",
         "page": 283,
         "sourceItem": "Unnamed review set beginning PDF p. 282 Q20"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60425-1.jpg",
+        "phase": "rationale",
+        "caption": "Additional axial pelvic CT source exhibit",
+        "page": 425,
+        "sourceItem": "Unnamed section (p. 415) Q126"
       }
     ],
     "MOCK-RECON-UNNAMED3-P283-Q30-TINEA-CORPORIS-KOH": [
@@ -2017,6 +2031,13 @@
         "phase": "rationale",
         "caption": "Labeled source comparison of left ventricular hypertrophy and normal cardiac cross sections",
         "sourceItem": "Unnamed section (p. 317) Q131"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60426-3.jpg",
+        "phase": "rationale",
+        "caption": "Transverse gross heart section",
+        "page": 426,
+        "sourceItem": "Unnamed section (p. 415) Q134"
       }
     ],
     "MOCK-RECON-A2014-Q538": [
@@ -2425,6 +2446,13 @@
         "phase": "rationale",
         "caption": "Midbrain structures and substantia nigra in a second diagram",
         "sourceItem": "Unnamed section (p. 351) Q55"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60424-1.jpg",
+        "phase": "rationale",
+        "caption": "Midbrain localization on axial MRI",
+        "page": 424,
+        "sourceItem": "Unnamed section (p. 415) Q114"
       }
     ],
     "MOCK-RECON-UNNAMED7-P361-Q63-CHEDIAK-HIGASHI-LYST": [
@@ -3430,6 +3458,112 @@
         "caption": "Precordial electrocardiogram",
         "page": 420,
         "sourceItem": "Unnamed section (p. 415) Q68"
+      }
+    ],
+    "MOCK-RECON-UNNAMED9-P421-Q79-CML-BCR-ABL-PCR": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60421-1.jpg",
+        "phase": "question",
+        "caption": "Peripheral blood cells from the source exhibit",
+        "page": 421,
+        "sourceItem": "Unnamed section (p. 415) Q79"
+      }
+    ],
+    "MOCK-RECON-ALEP14-P200-SPINAL-MENINGIOMA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60421-2.jpg",
+        "phase": "rationale",
+        "caption": "Histology demonstrating lamellated calcifications",
+        "page": 421,
+        "sourceItem": "Unnamed section (p. 415) Q84"
+      }
+    ],
+    "MOCK-RECON-UNNAMED9-P422-Q93-ATROPINE-MYDRIASIS-CYCLOPLEGIA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60422-2.jpg",
+        "phase": "question",
+        "caption": "Changes in pupil diameter and accommodation",
+        "page": 422,
+        "sourceItem": "Unnamed section (p. 415) Q93"
+      }
+    ],
+    "MOCK-RECON-UNNAMED9-P423-Q113-DORSAL-ROOT-GANGLION-NEURAL-CREST": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60423-1.jpg",
+        "phase": "rationale",
+        "caption": "Dorsal column pathways on labeled spinal cord diagram",
+        "page": 423,
+        "sourceItem": "Unnamed section (p. 415) Q113"
+      }
+    ],
+    "MOCK-RECON-UNNAMED9-P424-Q119-PULMONARY-ALVEOLAR-PROTEINOSIS-HISTOLOGY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60424-2.jpg",
+        "phase": "question",
+        "caption": "Pulmonary histologic specimen",
+        "page": 424,
+        "sourceItem": "Unnamed section (p. 415) Q119"
+      }
+    ],
+    "MOCK-RECON-UNNAMED9-P425-Q127-MENSTRUAL-BLOOD-LOSS-IRON-DEFICIENCY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60425-2.jpg",
+        "phase": "question",
+        "caption": "Peripheral blood smear",
+        "page": 425,
+        "sourceItem": "Unnamed section (p. 415) Q127"
+      }
+    ],
+    "MOCK-RECON-UNNAMED9-P425-Q128-LEIOMYOMA-MALIGNANT-TRANSFORMATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60425-3.jpg",
+        "phase": "question",
+        "caption": "Gross uterine specimen",
+        "page": 425,
+        "sourceItem": "Unnamed section (p. 415) Q128"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60425-4.jpg",
+        "phase": "question",
+        "caption": "Uterine mass microscopy",
+        "page": 425,
+        "sourceItem": "Unnamed section (p. 415) Q128"
+      }
+    ],
+    "MOCK-RECON-HARSH-P224-LITHIUM-ADH": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60426-1.jpg",
+        "phase": "rationale",
+        "caption": "ADH versus plasma osmolality graph with source answer marked",
+        "page": 426,
+        "sourceItem": "Unnamed section (p. 415) Q131"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P347-Q168-THUMB-C6-DERMATOME": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60426-2.jpg",
+        "phase": "rationale",
+        "caption": "Labeled upper-limb dermatomes",
+        "page": 426,
+        "sourceItem": "Unnamed section (p. 415) Q133"
+      }
+    ],
+    "MOCK-RECON-UNNAMED9-P426-Q137-PREGNANCY-HCG-TSH-RECEPTOR": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60426-4.jpg",
+        "phase": "question",
+        "caption": "Hormone concentrations across gestation",
+        "page": 426,
+        "sourceItem": "Unnamed section (p. 415) Q137"
+      }
+    ],
+    "MOCK-RECON-UNNAMED9-P427-Q151-STAGHORN-CALCULUS-GROSS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60427-1.jpg",
+        "phase": "question",
+        "caption": "Gross renal specimen",
+        "page": 427,
+        "sourceItem": "Unnamed section (p. 415) Q151"
       }
     ]
   },

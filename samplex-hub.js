@@ -1388,7 +1388,7 @@
   /* Dec 30: variations for SBR mode live in samplex-variations/<SUBJECT>.json:
      items maps a samplex question id to its written variations, and link maps
      a generated question id to the samplex question it varies. */
-  var VAR_FILE_VER = '21', VARF = {};
+  var VAR_FILE_VER = '22', VARF = {};
   function varLoad(subj, done) {
     var f = VARF[subj];
     if (f && f.data !== undefined) return done(f.data);
@@ -1421,6 +1421,7 @@
       if (mounted && mounted.subj === subj && SUBJ === subj && S.tab === 'sbr') { try { var sl = RS[stateOwner + '|' + subj]; if (sl && sl.doc) roundApply(sl); } catch (e) {} all(); }
     });
   }
+  function vmState(v) { var r = visibleRecorded(v); if (r) return r.ok ? 'ok' : 'bad'; var h = S.h[v.id]; return h && h.n ? (h.l ? 'ok' : 'bad') : 'new'; }
   function vmVersions(q) { var vs = SB.vars && SB.vars[q.dg || q.id]; return vs && vs.length ? [q].concat(vs) : null; }
   /* Dec 30: a version picked by tapping its chip on the card wins for this visit. */
   var VSEL = {};
@@ -1649,7 +1650,7 @@
      wrong), 'mv' = mistakes plus the next variation of every other question. */
   function crStart(cid, onlyWrong) {
     crState();
-    var mv = onlyWrong === 'mv', now = Date.now(), ids = [], first = null, vmOn = !!(S.vm && SB.vars);
+    var mv = onlyWrong === 'mv', now = Date.now(), ids = [], first = null, vmOn = !!(S.vm && SB.vars); var ord = {};
     view.forEach(function (q) {
       if (!q.cl || q.cl.id !== cid) return;
       var r = visibleRecorded(q), wrong = r && !r.ok;
@@ -1657,21 +1658,22 @@
       var vs = vmOn ? vmVersions(base) : null;
       if (onlyWrong && !wrong) {
         if (!mv || !vs) return;
-        var at = vs.indexOf(q), nx = null;
-        for (var j = 1; j <= vs.length; j++) { var v = vs[(at + j) % vs.length], hh = S.h[v.id]; if (!(hh && hh.l)) { nx = v; break; } }
-        if (!nx) nx = vs[(at + 1) % vs.length];
-        if (nx === q) return;
-        VSEL[base.id] = nx.id; reopenQuestion(nx.id, now); ids.push(nx.id); if (!first) first = nx.id; return;
+        /* Dec 30: versions never answered come first, then ones answered
+           wrong; when every version is right nothing reopens, so progress stays. */
+        var at = vs.indexOf(q), nx = null, nb = null;
+        for (var j = 1; j < vs.length; j++) { var v = vs[(at + j) % vs.length], vt = vmState(v); if (vt === 'new' && !nx) nx = v; if (vt === 'bad' && !nb) nb = v; }
+        var pk = nx || nb; if (!pk) return;
+        VSEL[base.id] = pk.id; reopenQuestion(pk.id, now); ids.push(pk.id); ord[pk.id] = nx ? 0 : 1; if (!first) first = pk.id; return;
       }
-      ids.push(q.id); reopenQuestion(q.id, now); if (!first) first = q.id;
+      ids.push(q.id); reopenQuestion(q.id, now); ord[q.id] = 1; if (!first) first = q.id;
       if (vs) {
         if (onlyWrong) VSEL[base.id] = q.id;
         else { delete VSEL[base.id]; vs.forEach(function (v) { if (v !== q) reopenQuestion(v.id, now); }); }
       }
     });
-    if (vmOn) { computeView(); first = null; for (var f2 = 0; f2 < view.length; f2++) if (view[f2].cl && view[f2].cl.id === cid && (!onlyWrong || ids.indexOf(view[f2].id) >= 0)) { first = view[f2].id; break; } if (!first) return; }
+    if (vmOn) { S.cra[cid] = { k: onlyWrong ? 'm' : 'r', t: now, ids: onlyWrong ? ids : null, ord: mv ? ord : null, logged: false }; computeView(); first = null; for (var f2 = 0; f2 < view.length; f2++) if (view[f2].cl && view[f2].cl.id === cid && (!onlyWrong || ids.indexOf(view[f2].id) >= 0)) { first = view[f2].id; break; } if (!first) return; }
     if (!first) return;
-    S.cra[cid] = { k: onlyWrong ? 'm' : 'r', t: now, ids: onlyWrong ? ids : null, logged: false };
+    S.cra[cid] = { k: onlyWrong ? 'm' : 'r', t: now, ids: onlyWrong ? ids : null, ord: mv ? ord : null, logged: false };
     S.pos[posKey()] = first; liveCancel(); asking = false; shownAt = now; touch(); all();
     for (var i = 0; i < view.length; i++) if (view[i].id === first) { idx = i; soft(); break; }
     $('#sxCard').scrollIntoView({ block: 'start' });
@@ -3451,6 +3453,18 @@
     } else if (S.tab === 'rep') {
       view.sort(function (a, b) { return b.rs.n - a.rs.n || b.rs.members.length - a.rs.members.length || b.ry - a.ry || a.o - b.o; });
     } else view.sort(function (a, b) { return a.o - b.o; });
+    /* Dec 30: in a mistakes + variations round, versions never answered
+       come before the ones answered wrong; the rest keep their place. */
+    if (S.tab === 'sbr' && S.cra) {
+      var cOrd = {}; Object.keys(S.cra).forEach(function (c) { var a = S.cra[c]; if (a && a.ord) cOrd[c] = a.ord; });
+      if (Object.keys(cOrd).length) view = view.map(function (q, i) { return { q: q, i: i }; }).sort(function (a, b) {
+        var ca = a.q.cl && a.q.cl.id, cb = b.q.cl && b.q.cl.id;
+        if (ca !== cb || !cOrd[ca]) return a.i - b.i;
+        var ra = cOrd[ca][a.q.id], rb = cOrd[ca][b.q.id];
+        ra = ra == null ? 2 : ra; rb = rb == null ? 2 : rb;
+        return ra - rb || a.i - b.i;
+      }).map(function (x) { return x.q; });
+    }
     /* Answers that arrive later (another device, another tab, or a copy of the
        question answered elsewhere) also move behind, so the queue ahead stays
        unanswered. */

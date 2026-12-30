@@ -2034,6 +2034,165 @@
         "caption": "Source chest radiograph showing a large left pleural effusion",
         "sourceItem": "Unnamed section (p. 317) Q190"
       }
+    ],
+    "MOCK-RECON-UNNAMED7-P351-Q3-B12-SPINAL-TRACTS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60351-1.jpg",
+        "page": 351,
+        "phase": "rationale",
+        "caption": "Vitamin B12-dependent metabolic reactions",
+        "sourceItem": "Unnamed section (p. 351) Q3"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60351-2.jpg",
+        "page": 351,
+        "phase": "rationale",
+        "caption": "Spinal tracts affected in subacute combined degeneration",
+        "sourceItem": "Unnamed section (p. 351) Q3"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P351-Q5-MAMMILLARY-BODY-MRI": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60351-3.jpg",
+        "page": 351,
+        "phase": "question",
+        "caption": "Midsagittal brain MRI with lettered structures",
+        "sourceItem": "Unnamed section (p. 351) Q5"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P352-Q8-PAGET-PRECURSOR-OSTEOSARCOMA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60352-1.jpg",
+        "page": 352,
+        "phase": "rationale",
+        "caption": "Normal bone compared with Paget bone architecture",
+        "sourceItem": "Unnamed section (p. 351) Q8"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P352-Q9-SEVEN-TRANSMEMBRANE-GPCR": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60352-2.jpg",
+        "page": 352,
+        "phase": "rationale",
+        "caption": "Seven-transmembrane receptor topology",
+        "sourceItem": "Unnamed section (p. 351) Q9"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P353-Q11-AGONIST-ANTAGONIST-CURVES": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60353-1.jpg",
+        "page": 353,
+        "phase": "rationale",
+        "caption": "Competitive and noncompetitive antagonist dose-response curves, including partial agonism",
+        "sourceItem": "Unnamed section (p. 351) Q11"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P353-Q13-DNA-BINDING-TRANSCRIPTION-FACTORS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60353-2.jpg",
+        "page": 353,
+        "phase": "rationale",
+        "caption": "Structural families of transcription factors",
+        "sourceItem": "Unnamed section (p. 351) Q13"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60353-3.jpg",
+        "page": 353,
+        "phase": "rationale",
+        "caption": "Zinc finger DNA-binding motif",
+        "sourceItem": "Unnamed section (p. 351) Q13"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60353-4.jpg",
+        "page": 353,
+        "phase": "rationale",
+        "caption": "Leucine zipper dimerization and DNA-binding domains",
+        "sourceItem": "Unnamed section (p. 351) Q13"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P354-Q23-CATARACT-LENS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60354-1.jpg",
+        "page": 354,
+        "phase": "question",
+        "caption": "Anterior eye photograph",
+        "sourceItem": "Unnamed section (p. 351) Q23"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60354-2.jpg",
+        "page": 354,
+        "phase": "rationale",
+        "caption": "Normal lens and lens opacity comparison",
+        "sourceItem": "Unnamed section (p. 351) Q23"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P355-Q27-DELIRIUM-BENZODIAZEPINES": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60355-1.jpg",
+        "page": 355,
+        "phase": "rationale",
+        "caption": "Delirium predisposing and precipitating factors",
+        "sourceItem": "Unnamed section (p. 351) Q27"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P355-Q28-MCAD-FATTY-ACID-OXIDATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60355-2.jpg",
+        "page": 355,
+        "phase": "rationale",
+        "caption": "Fatty acid oxidation, acetyl-CoA generation and ketone production",
+        "sourceItem": "Unnamed section (p. 351) Q28"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P356-Q32-TATTOO-PIGMENT-MACROPHAGE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60356-1.jpg",
+        "page": 356,
+        "phase": "rationale",
+        "caption": "Tattoo pigment within phagocytic cells",
+        "sourceItem": "Unnamed section (p. 351) Q32"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60356-2.jpg",
+        "page": 356,
+        "phase": "rationale",
+        "caption": "Schematic of cutaneous tattoo pigment deposition",
+        "sourceItem": "Unnamed section (p. 351) Q32"
+      }
+    ],
+    "MOCK-RECON-V1-Q496": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60356-3.jpg",
+        "page": 356,
+        "phase": "rationale",
+        "caption": "Membranous urethral disruption and retropubic extravasation",
+        "sourceItem": "Unnamed section (p. 351) Q34"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P357-Q39-DHT-EXTERNAL-GENITALIA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60357-1.jpg",
+        "page": 357,
+        "phase": "rationale",
+        "caption": "Sexual differentiation pathways and hormones",
+        "sourceItem": "Unnamed section (p. 351) Q39"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P357-Q40-TYPE-I-II-ERROR-INTERPRETATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60357-2.jpg",
+        "page": 357,
+        "phase": "rationale",
+        "caption": "Type I and type II error illustrations",
+        "sourceItem": "Unnamed section (p. 351) Q40"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60357-3.jpg",
+        "page": 357,
+        "phase": "rationale",
+        "caption": "Null-hypothesis decision matrix and power",
+        "sourceItem": "Unnamed section (p. 351) Q40"
+      }
     ]
   },
   "displayCorrections": {

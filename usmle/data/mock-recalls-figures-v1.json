@@ -1441,6 +1441,58 @@
         "page": 285,
         "sourceItem": "Unnamed review set beginning PDF p. 282 Q73"
       }
+    ],
+    "MOCK-RECON-YELLOW-P287-Q04-MRNA-POLY-A-TAIL": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60287-0.jpg",
+        "phase": "rationale",
+        "caption": "Labeled schematic of a eukaryotic gene and its 3′ processing signal.",
+        "page": 287,
+        "sourceItem": "The Yellow Blanket Q4"
+      }
+    ],
+    "MOCK-RECON-YELLOW-P287-Q09-LCH-BONE-SKIN": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60288-0.jpg",
+        "phase": "question",
+        "caption": "Clinical photograph accompanying the source case.",
+        "page": 288,
+        "sourceItem": "The Yellow Blanket Q9"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60287-1.jpg",
+        "phase": "rationale",
+        "caption": "Annotated teaching excerpt on diagnostic cell markers.",
+        "page": 287,
+        "sourceItem": "The Yellow Blanket Q9"
+      }
+    ],
+    "MOCK-RECON-YELLOW-P288-Q11-DNA-PRIMER-TEMPLATE-ORIENTATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60288-1.jpg",
+        "phase": "question",
+        "caption": "Source DNA schematic with candidate primer-binding regions A–D.",
+        "page": 288,
+        "sourceItem": "The Yellow Blanket Q11"
+      }
+    ],
+    "MOCK-RECON-YELLOW-P288-Q12-CFTR-PEDIGREE-INCONSISTENCY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60288-2.jpg",
+        "phase": "rationale",
+        "caption": "Original pedigree sketch with reported 507 and 508 CFTR variant labels.",
+        "page": 288,
+        "sourceItem": "The Yellow Blanket Q12"
+      }
+    ],
+    "MOCK-RECON-YELLOW-P289-Q19-APLASTIC-MARROW": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60289-0.jpg",
+        "phase": "question",
+        "caption": "Source bone marrow biopsy photograph.",
+        "page": 289,
+        "sourceItem": "The Yellow Blanket Q19"
+      }
     ]
   },
   "displayCorrections": {

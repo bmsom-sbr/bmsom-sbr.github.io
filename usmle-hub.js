@@ -2265,7 +2265,7 @@
      parts. Each part says what it tells you and how it leads to the answer,
      under a small clues → answer diagram. A hand-written breakdown in
      /usmle/breakdown.json replaces the automatic one for that question. */
-  var BD_VER = '2', BD = null, BD_ASKED = false;
+  var BD_VER = '4', BD = null, BD_ASKED = false;
   function bdLoad() {
     if (BD || BD_ASKED) return; BD_ASKED = true;
     try {
@@ -2332,7 +2332,8 @@
       if (h.hl && h.hl[i]) sg.hit = String(h.hl[i]).split('|').map(bdKey).filter(Boolean);
       return sg;
     });
-    return { segs: out, take: h.take || bdMainParts(r).edu, mid: h.m || '' };
+    var steps = h.s && h.s.length ? h.s : (h.m ? String(h.m).split(/\s*\u2192\s*/).filter(Boolean) : null);
+    return { segs: out, take: h.take || bdMainParts(r).edu, mid: '', steps: steps && steps.length > 1 ? steps : null, outs: h.o || null, hand: true };
   }
   function bdMark(seg, hit) {
     var t = esc(seg.t);
@@ -2383,18 +2384,18 @@
     var clues = [], r = q.raw, ans = (L ? L(q.key) : q.key) + '. ' + plain(r.choices[q.key] || '');
     if (bd) bd.segs.forEach(function (sg, i) { if (sg.k === 'clue') clues.push({ i: i, label: bdChipLabel(sg) }); });
     var chips = bd ? (bd.flow || clues.slice(0, 6).map(function (c) { return { n: c.i + 1, t: c.label }; })) : [];
-    var steps = bd && bd.mid ? [plain(RM ? RM(bd.mid) : bd.mid)] : bdSteps(q, bd);
+    var steps = bd && bd.steps ? bd.steps : bdSteps(q, bd);
     if (!steps.length && !chips.length) return '';
     var out = '<div class="bdFlow" role="group" aria-label="How to reach the answer"><div class="bdFlowH">How to get there</div>';
     var arrow = '<div class="bdArrow" aria-hidden="true">\u2193</div>';
     if (chips.length) out += '<div class="bdChips">' + chips.map(function (c) { return '<span class="bdChip"><b>' + esc(String(c.n)) + '</b>' + esc(c.t) + '</span>'; }).join('') + '</div>' + arrow;
-    steps.forEach(function (t, i) { out += '<div class="bdMid"><span class="bdStepN">' + (i + 1) + '</span>' + esc(RM ? RM(t) : t) + '</div>' + arrow; });
+    steps.forEach(function (t, i) { out += '<div class="bdMid"><span class="bdStepN">' + (i + 1) + '</span>' + (bd && bd.hand ? rich(RM ? RM(t) : t) : esc(RM ? RM(t) : t)) + '</div>' + arrow; });
     out += '<div class="bdAns">' + esc(ans) + '</div>';
     var cr = r.choiceRationales || {}, auth = r.authoredChoiceRationale || {};
-    var outs = (q.letters || Object.keys(r.choices)).filter(function (l) { return l !== q.key && auth[l] && plain(cr[l]).trim(); });
+    var HO = bd && bd.outs, outs = (q.letters || Object.keys(r.choices)).filter(function (l) { return l !== q.key && (HO ? HO[l] : auth[l] && plain(cr[l]).trim()); });
     if (outs.length) out += '<div class="bdOut"><div class="bdOutH">Why the others fall out</div>' + outs.map(function (l) {
-      return '<div class="bdOutR"><b>' + esc(L ? L(l) : l) + '</b> ' + esc(bdTrim(RM ? RM(cr[l]) : cr[l], 130)) + '</div>';
-    }).sort().join('') + '</div>';
+      return { k: L ? L(l) : l, h: '<div class="bdOutR"><b>' + esc(L ? L(l) : l) + '</b> ' + (HO ? rich(RM ? RM(HO[l]) : HO[l]) : esc(bdTrim(RM ? RM(cr[l]) : cr[l], 130))) + '</div>' };
+    }).sort(function (a, b) { return a.k < b.k ? -1 : 1; }).map(function (x) { return x.h; }).join('') + '</div>';
     return out + '</div>';
   }
   function bdInline(q, L, RM) {

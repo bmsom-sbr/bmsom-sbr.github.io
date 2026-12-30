@@ -3394,6 +3394,15 @@
       return '<button class="sxChip ' + (on ? 's-on' : '') + ' ' + (!counts[v] && !on ? 's-zero' : '') + '" data-k="more" data-v="' + esc(v) + '">' + esc(v) + '<b>' + counts[v] + '</b></button>';
     }).join('') + '</div></div>';
   }
+  function sbrFiltersActive() {
+    return S.tab === 'sbr' && (!!S.qx || ['as', 'yr', 'ty', 'src', 'sf', 'more'].some(function (k) { return S.f[k].length > 0; }));
+  }
+  function clearSbrFilters() {
+    if (S.tab !== 'sbr') return;
+    clearTimeout(qxT); qxT = 0;
+    ['as', 'yr', 'ty', 'src', 'sf', 'more'].forEach(function (k) { S.f[k] = []; });
+    S.qx = ''; touch(); all();
+  }
   function searchRow() {
     var exCounts = {}, sfCounts = {};
     D.forEach(function (q) { if (pass(q, 'as')) exCounts[q.as] = (exCounts[q.as] || 0) + 1; });
@@ -3403,13 +3412,15 @@
     return '<div class="sxRow"><span class="sxLab">Find</span><div class="sxSearch">' +
       '<input type="search" id="sxQx" placeholder="Search question or choice text" value="' + esc(S.qx) + '">' +
       (S.tab === 'exam' ? '' : '<select id="sxEx" aria-label="Assessment"><option value="">All assessments</option>' +
+       (S.f.as.length > 1 ? '<option value="__sx_multi_assessment__" selected disabled>' + S.f.as.length + ' assessments selected</option>' : '') +
       EXO.filter(function (e) { return exCounts[e] || e === one; }).map(function (e) { return '<option value="' + esc(e) + '"' + (one === e ? ' selected' : '') + '>' + esc(e) + ' (' + (exCounts[e] || 0) + ')</option>'; }).join('') +
       '</select>') +
       /* Subjects carry hundreds of source files, far too many for chips, so the
          full list lives in a dropdown and the chip row shows only the busiest. */
       (SFO.length > CHIP_CAP ? '<select id="sxSf" aria-label="Source file"><option value="">All source files</option>' +
+         (S.f.sf.length > 1 ? '<option value="__sx_multi_source__" selected disabled>' + S.f.sf.length + ' source files selected</option>' : '') +
         SFO.filter(function (e) { return sfCounts[e] || e === oneSf; }).map(function (e) { return '<option value="' + esc(e) + '"' + (oneSf === e ? ' selected' : '') + '>' + esc(e) + ' (' + (sfCounts[e] || 0) + ')</option>'; }).join('') +
-        '</select>' : '') + '</div></div>';
+        '</select>' : '') + (sbrFiltersActive() ? '<button type="button" class="sxBtn" id="sxClearFilters">Clear filters</button>' : '') + '</div></div>';
   }
   var FILT_KEY = STORE_KEY + 'filters-open';
   function filtersOpen() {
@@ -5560,6 +5571,7 @@ function comparisonBoxes(parts, neutralFace) {
       case 'sxShuffle': S.shuffle = S.shuffle ? 0 : (Date.now() % 100000) + 1; touch(); all(); break;
       case 'sxRounds': askAgain(); break;
       case 'sxExitMode': exitMode(); break;
+      case 'sxClearFilters': clearSbrFilters(); break;
       case '__none__': break;
       case 'sxDrill':
         closeRound(); asking = false;
@@ -5599,7 +5611,15 @@ function comparisonBoxes(parts, neutralFace) {
   document.addEventListener('input', function (e) {
     if (!mounted || !e.target) return;
     if (e.target.closest && e.target.closest('#sxHub')) cancelTopicResume();
-    if (e.target.id === 'sxQx') { clearTimeout(qxT); var v = e.target.value; qxT = setTimeout(function () { S.qx = v.trim(); touch(); all(); }, 250); }
+    if (e.target.id === 'sxQx') {
+      clearTimeout(qxT);
+      var v = e.target.value, state = S, subject = SUBJ, who = stateOwner, hub = mounted;
+      qxT = setTimeout(function () {
+        qxT = 0;
+        if (!mounted || mounted !== hub || S !== state || SUBJ !== subject || stateOwner !== who || owner() !== who) return;
+        S.qx = v.trim(); touch(); all();
+      }, 250);
+    }
   });
   document.addEventListener('change', function (e) {
     if (!mounted || !e.target) return;

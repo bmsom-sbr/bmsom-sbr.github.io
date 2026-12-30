@@ -309,6 +309,13 @@
         "caption": "Archive intestinal tissue microscopy shows organisms at the epithelial surface; the practice diagnosis also relies on stool testing.",
         "page": 30,
         "sourceItem": "2014 Q313"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60333-3.jpg",
+        "page": 333,
+        "phase": "rationale",
+        "caption": "Source acid-fast stool microscopy showing Cryptosporidium oocysts",
+        "sourceItem": "Unnamed section (p. 317) Q98"
       }
     ],
     "MOCK-RECON-V1-Q168": [
@@ -1782,6 +1789,58 @@
         "phase": "rationale",
         "caption": "Labeled source hyperammonemia diagram showing glutamine accumulation in astrocytes",
         "sourceItem": "Unnamed section (p. 317) Q73"
+      }
+    ],
+    "MOCK-RECON-V1-Q061": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60331-1.jpg",
+        "page": 331,
+        "phase": "rationale",
+        "caption": "Source diagram distinguishes liver glucagon signaling from epinephrine signaling in liver and muscle",
+        "sourceItem": "Unnamed section (p. 317) Q74"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60331-2.jpg",
+        "page": 331,
+        "phase": "rationale",
+        "caption": "Labeled source hepatic PFK-2/FBPase-2 response to glucagon and insulin",
+        "sourceItem": "Unnamed section (p. 317) Q74"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P333-Q96-NIPPLE-PAGET-MAMMOGRAPHY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60333-1.jpg",
+        "page": 333,
+        "phase": "question",
+        "caption": "Source clinical photograph of persistent erythematous nipple lesion",
+        "sourceItem": "Unnamed section (p. 317) Q96"
+      }
+    ],
+    "MOCK-RECON-V1-Q025": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60333-2.jpg",
+        "page": 333,
+        "phase": "rationale",
+        "caption": "Source paired India ink and mucicarmine staining appearances of encapsulated Cryptococcus",
+        "sourceItem": "Unnamed section (p. 317) Q97"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P335-Q113-AGONIST-POTENCY-EC50": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60335-1.jpg",
+        "page": 335,
+        "phase": "rationale",
+        "caption": "Source labeled dose-response graph of drugs A–D and the direction of increasing potency",
+        "sourceItem": "Unnamed section (p. 317) Q113"
+      }
+    ],
+    "MOCK-RECON-A2014-Q563": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60336-1.jpg",
+        "page": 336,
+        "phase": "rationale",
+        "caption": "Labeled source Gaussian distribution showing mean symmetry and empirical rule",
+        "sourceItem": "Unnamed section (p. 317) Q116"
       }
     ]
   },

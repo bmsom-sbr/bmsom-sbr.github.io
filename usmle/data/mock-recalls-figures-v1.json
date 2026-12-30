@@ -1563,6 +1563,33 @@
         "page": 300,
         "sourceItem": "The Yellow Blanket Q136"
       }
+    ],
+    "MOCK-RECON-YELLOW-P302-Q173-LISSENCEPHALY-MIGRATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60302-1.jpg",
+        "phase": "question",
+        "caption": "Comparison of cerebral specimens from the source",
+        "page": 302,
+        "sourceItem": "The Yellow Blanket Q173"
+      }
+    ],
+    "MOCK-RECON-YELLOW-P302-Q174-DENTATE-NUCLEUS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60303-1.jpg",
+        "phase": "rationale",
+        "caption": "Labeled source diagram of deep cerebellar nuclei",
+        "page": 303,
+        "sourceItem": "The Yellow Blanket Q174"
+      }
+    ],
+    "MOCK-RECON-YELLOW-P303-Q175-PARKINSON-GPI": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60303-2.jpg",
+        "phase": "rationale",
+        "caption": "Source axial brain image; highlighted region not independently verified",
+        "page": 303,
+        "sourceItem": "The Yellow Blanket Q175"
+      }
     ]
   },
   "displayCorrections": {

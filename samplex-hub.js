@@ -5594,6 +5594,7 @@ function comparisonBoxes(parts, neutralFace) {
   function ancKey(el) { return { id: el.id || '', tag: el.tagName, txt: String(el.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 80) }; }
   function ancFind(a) {
     if (a.el && a.el.isConnected) return a.el;
+    if (a.sel) { var bySel = document.querySelector(a.sel); if (bySel) return bySel; }
     var k = a.key, hub = document.getElementById('sxHub'); if (!hub) return null;
     if (k.id) { var byId = document.getElementById(k.id); if (byId) return byId; }
     if (!k.txt) return null;
@@ -5621,8 +5622,8 @@ function comparisonBoxes(parts, neutralFace) {
     if (Math.abs(d) > 1 && Math.abs(d) < innerHeight * 3) rawScrollBy(0, d);
     a.el = el; a.top = el.getBoundingClientRect().top; return true;
   }
-  function keepPlace(fn) {
-    var a = ancPick(true);
+  function keepPlace(fn, sel) {
+    var se = sel && document.querySelector(sel), a = se && se.getClientRects().length ? { el: se, top: se.getBoundingClientRect().top, key: ancKey(se), sel: sel } : ancPick(true);
     fn();
     if (!a) return;
     var want = null;
@@ -5670,14 +5671,14 @@ function comparisonBoxes(parts, neutralFace) {
     var q = view[idx]; if (asking || !q || sxModifiedErgotamine(q) || S.ans[q.id] || q.open) return;
     if (q.letters.indexOf(l) < 0) return;
     var ok = l === q.key;
-    S.ans[q.id] = { p: l, ok: ok }; delete ELIM[q.id]; record(q, ok); queueAttempt(q, l, ok, shownAt); vmChain(q, ok); keepPlace(soft);
+    S.ans[q.id] = { p: l, ok: ok }; delete ELIM[q.id]; record(q, ok); queueAttempt(q, l, ok, shownAt); vmChain(q, ok); keepPlace(soft, '#sxCard .sxOpt[data-l="' + l + '"]');
   }
   function answerTyped(show) {
     var q = view[idx]; if (!q || sxModifiedErgotamine(q) || S.ans[q.id] || !q.open || sxIdentification(q)) return;
     var v = show ? '' : (($('#sxIdIn') || {}).value || '').trim();
     if (!show && !v) return;
     var ok = !show && checkTyped(q, v);
-    S.ans[q.id] = { p: v, ok: ok }; record(q, ok); queueAttempt(q, v, ok, shownAt); vmChain(q, ok); keepPlace(soft);
+    S.ans[q.id] = { p: v, ok: ok }; record(q, ok); queueAttempt(q, v, ok, shownAt); vmChain(q, ok); keepPlace(soft, '#sxIdIn');
   }
   function go(d) { cancelTopicResume(); if (asking) return; var g=sxmActive(), gs=g&&g.rows?null:sxgActive(), pr=sxprActive(), n=pr ? (d<0?pr.a-1:pr.b+1) : g&&g.rows ? (d<0?g.p[0]-1:g.p[3]+1) : gs ? (d<0?gs.a-1:gs.b+1) : d>0 ? sbNextAfter(idx) : idx+d; if (n >= view.length && view.length) { closeRound(); S.pos[posKey()] = view[idx].id; askAgain(); return; } if (n < 0 || n >= view.length) return; idx = n; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); }
   function hint() { cancelTopicResume(); var q = view[idx]; if (asking || !q || S.ans[q.id] || sxIdentification(q)) return; S.hint[q.id] = Math.min(2, (S.hint[q.id] || 0) + 1); soft(); }

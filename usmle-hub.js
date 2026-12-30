@@ -147,6 +147,8 @@
     'body.darkMode #usHub .bdS mark{background:#5a4a12;color:#fff}body.darkMode #usHub .bdNote.k-clue .bdTag{color:#8db8f0}',
     '#usHub .bdFlowH{align-self:flex-start;font:800 11px Arial,Helvetica,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mute)}#usHub .bdMid{background:var(--p);border:1px solid var(--line);border-radius:8px;padding:7px 10px;text-align:left;width:100%;max-width:600px;font-size:13px;line-height:1.45}#usHub .bdStepN{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#6b4fbf;color:#fff;font:800 10.5px Arial,Helvetica,sans-serif;margin-right:6px;vertical-align:1px}',
     '#usHub .bdOut{width:100%;max-width:600px;margin-top:8px;border-top:1px dashed var(--line);padding-top:6px}#usHub .bdOutH{font:800 11px Arial,Helvetica,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);margin-bottom:3px}#usHub .bdOutR{font-size:12.5px;line-height:1.4;color:var(--ink);margin:2px 0}#usHub .bdOutR b{display:inline-grid;place-items:center;min-width:18px;height:18px;border-radius:4px;background:var(--badg);margin-right:5px;font-size:11px}',
+    '#usHub .usBkF{gap:6px}#usHub .usBkB{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:var(--p);color:var(--mute);border-radius:999px;padding:3px 9px 3px 4px;font:600 11.5px Arial,Helvetica,sans-serif;cursor:pointer;opacity:.55}#usHub .usBkB.s-on{opacity:1;color:var(--ink);border-color:var(--lbd,#8ab4ff)}#usHub .usBkB b{pointer-events:none}#usHub .usSetSwap{display:none!important}',
+    '#usHub .bdAnn{display:flex;flex-direction:column;gap:6px}#usHub .bdRow{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;border-radius:6px}#usHub .bdRow .bdL{font:inherit}#usHub .bdRow .bdR{font-size:13.5px;line-height:1.45;font-weight:400;color:var(--ink);padding:6px 10px;border-left:3px solid #4a86d8;background:var(--p2);border-radius:0 6px 6px 0}#usHub .bdRow .bdR:empty{display:none}#usHub .bdRow.k-clue .bdL{background:rgba(74,134,216,.12);border-radius:4px;padding:2px 5px}#usHub .bdRow.k-trap .bdL{background:rgba(176,124,0,.10);border-radius:4px;padding:2px 5px}#usHub .bdRow.k-ask .bdR{border-left-color:#e2a72e}#usHub .bdRow.k-trap .bdR{border-left-color:#b07c00}#usHub .bdRow.k-plain .bdL{color:var(--mute)}#usHub .bdRow mark{background:#fff2b3;color:#1b1b2b;padding:0 2px;border-radius:2px;font-weight:700}#usHub .bdRow .bdTag{display:block;margin:0 0 2px}@container (min-width:640px){#usHub .bdRow{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:12px;align-items:start}#usHub .bdRow.k-plain{grid-template-columns:minmax(0,1fr)}}',
     '#usHub .bdTake{margin-top:10px;padding:8px 10px;border-radius:6px;background:var(--p2);font-size:13.5px;color:var(--ink)}',
     'body.darkMode #usHub .bdChip{background:#17325c;color:#cfe0ff;border-color:#2f5a96}body.darkMode #usHub .bdQ mark{background:#5a4a12;color:#fff}',
     '#usHub .usRat{margin-top:8px;font-size:14px;color:var(--ink)}#usHub .usRat .s-h{font-weight:700;color:var(--mute);margin-right:6px}',
@@ -1185,8 +1187,11 @@
   /* Keep imported ungraded study-key attempts available for coverage and feedback,
      but never treat them as scored performance. Historical attempts remain intact. */
   function isGraded(q) { return !(q && q.raw && q.raw.completeBank && q.raw.ungraded); }
+  /* Dec 30: in the mixed view the 3 sets are filters, all on by default */
+  var BKOFF = {}; try { BKOFF = JSON.parse(localStorage.getItem('usBkOff') || '{}') || {}; } catch (e) { BKOFF = {}; }
   function pass(q, skip) {
     var f = S.f;
+    if (q.bk && BKOFF[q.bk] && mixOn()) return false;
     if (S.mode && S.modeIds && !S.modeIds[q.id]) return false;
     if (/^(mistakes|dues|studyReview)$/.test(S.mode) && !isGraded(q)) return false;
     if (S.tab === 'case' && !q.isCase) return false;
@@ -1704,8 +1709,10 @@
   function usRatioDisplayKey(v) {
     var t = usRatioExact(v);
     if (!t.trim() || usRatioProtected(t)) return '';
-    if (/[>*_`]/.test(t)) return 'exact:'+t;
-    return 'plain:'+t.normalize('NFC').replace(/\s+/g,' ').trim();
+    /* Dec 30: a closing full stop or spacing difference does not make two
+       copies of the same choice note different */
+    if (/[>*_`]/.test(t)) return 'exact:'+t.replace(/[\s.;:]+$/,'');
+    return 'plain:'+t.normalize('NFC').replace(/\s+/g,' ').trim().replace(/[\s.;:]+$/,'');
   }
   function usChoiceRatioPlan(q) {
     var r=q.raw, authored=r.authoredChoiceRationale||{}, texts=Object.create(null),
@@ -1760,6 +1767,21 @@
         if(ended>at){for(var i=at;i<ended;i++)pieces[i]='';at=ended-1;changed=true;}
       }
       if(changed)main=pieces.join('');
+    }
+    /* Dec 30, "if the ratio was already at the per choice ratio remove them
+       from here": a (Choice X) paragraph goes when every choice it names
+       already shows its own explanation under the choice. */
+    if(eligible&&typeof main==='string'){
+      var shown=Object.create(null);
+      q.letters.forEach(function(l){if(plain(texts[l]||'').trim())shown[l]=1;});
+      Object.keys(labels).forEach(function(h){(labels[h]||[]).forEach(function(l){shown[l]=1;});});
+      var segs=main.replace(/\r\n?/g,'\n').split(/\n[ \t]*\n|\n(?=[ \t]*\(Choices? [A-K])/), cut=false;
+      segs=segs.filter(function(b){
+        var mk=usRatioSourceLabel(b,nbLabels);
+        if(mk.letters.length&&!/educational\s+objective/i.test(b)&&mk.letters.every(function(l){return shown[l];})){cut=true;return false;}
+        return true;
+      });
+      if(cut)main=segs.join('\n\n');
     }
     return {texts:texts,labels:labels,main:main};
   }
@@ -2010,7 +2032,7 @@
   }
   function ucOutlineHtml(lessons, L, c) {
     var h = '<div class="sxOl' + (ucOutline ? '' : ' s-shut') + '"><button type="button" class="sxOlTog" data-sbol="1" aria-expanded="' + ucOutline + '"><span><span class="sxOlCaret">' + (ucOutline ? '▾' : '▸') + ' </span>Lessons and concepts</span><span class="sxOlP">' + lessons.length + (lessons.length === 1 ? ' lesson' : ' lessons') + '</span></button>';
-    if (mixOn()) h += '<div class="sxOlKey usBkKey" aria-hidden="true"><span><b class="s-qb">QB</b>USMLE Question Bank</span><span><b class="s-nb">NB</b>NBMSOM</span><span><b class="s-mr">MR</b>Mock Recalls</span></div>';
+    if (mixOn()) h += '<div class="sxOlKey usBkKey usBkF" role="group" aria-label="Show questions from">' + ['QB', 'NB', 'MR'].map(function (k) { var on = !BKOFF[k]; return '<button type="button" class="usBkB' + (on ? ' s-on' : '') + '" data-bkf="' + k + '" aria-pressed="' + on + '"><b class="s-' + k.toLowerCase() + '">' + k + '</b>' + esc(MIXB[k].n) + '</button>'; }).join('') + '</div>';
     h += '<ol class="sxOlL">' + lessons.map(function (x, k) {
       var open = ucOpen[x.name] != null ? ucOpen[x.name] : x === L;
       var row = '<li class="sxOlLi' + (x === L ? ' s-cur' : '') + '"><button type="button" class="sxOlLes" data-sbles="' + esc(x.name) + '" aria-expanded="' + open + '"><span class="sxOlK">Lesson ' + (k + 1) + ' · ' + x.list.length + (x.list.length === 1 ? ' concept' : ' concepts') + '</span><span class="sxOlCar">' + (open ? '▾' : '▸') + '</span><span class="sxOlN">' + (k + 1) + '.</span><span class="sxOlT">' + esc(x.short) + '</span>' + ucBkMarks(x.bk) + '<span class="sxOlP">' + x.done + '/' + x.total + '</span>' + ucMBar(x.done, x.total, x.bad, x.practice) + '</button>';
@@ -2430,14 +2452,30 @@
   function answer(l) {
     var q = view[idx]; if (!q || S.ans[q.id] || q.open || q.letters.indexOf(l) < 0) return;
     var ok = l === q.key;
-    S.ans[q.id] = { p: l, ok: ok, at: Date.now() }; record(q, ok); queueAttempt(q, l, ok, shownAt); soft();
+    var pin = keepPlace('#usCard .usOpt[data-l="' + l + '"]');
+    S.ans[q.id] = { p: l, ok: ok, at: Date.now() }; record(q, ok); queueAttempt(q, l, ok, shownAt); soft(); pin();
+  }
+  /* Dec 30: answering keeps the screen where it was. The picked choice is
+     held at the same spot on screen after the card redraws, so the reader
+     does not have to scroll back down to the explanation. */
+  function keepPlace(sel) {
+    var el = document.querySelector(sel), top = el ? el.getBoundingClientRect().top : null, y = window.scrollY;
+    return function () {
+      var fix = function () {
+        var n = document.querySelector(sel);
+        if (n && top != null) { var d = n.getBoundingClientRect().top - top; if (Math.abs(d) > 1) window.scrollBy(0, d); }
+        else if (Math.abs(window.scrollY - y) > 1) window.scrollTo(0, y);
+      };
+      fix(); try { requestAnimationFrame(fix); } catch (e) {} setTimeout(fix, 120);
+    };
   }
   function answerTyped(show) {
     var q = view[idx]; if (!q || S.ans[q.id] || !q.open) return;
     var v = show ? '' : (($('#usIdIn') || {}).value || '').trim();
     if (!show && !v) return;
     var ok = !show && checkTyped(q, v);
-    S.ans[q.id] = { p: v, ok: ok, at: Date.now() }; record(q, ok); queueAttempt(q, v, ok, shownAt); soft();
+    var pin = keepPlace('#usIdIn');
+    S.ans[q.id] = { p: v, ok: ok, at: Date.now() }; record(q, ok); queueAttempt(q, v, ok, shownAt); soft(); pin();
   }
   /* Dec 30: choices shuffle each round, as in the Year 2 hub. Items whose
      choices or explanations point at other choices ("both A and B", "all of
@@ -2617,43 +2655,29 @@
     flushBg();
     return '<div class="bdFlow bdBoxes" role="group" aria-label="How the case leads to the answer">' + out + '<div class="bdAns">' + esc(ans) + '</div></div>';
   }
+  /* Dec 30: the case annotated in place. After answering, the stem is shown
+     piece by piece: the words of the case on the left and what each piece
+     tells you beside it on the right (stacked on a narrow screen). Plain
+     background lines run on with no note. Nothing is repeated under it. */
   function bdInline(q, L, RM) {
     var r = q.raw, st = String(r.stem || '');
     if (/<table|(^|\n)\s*\|.*\|/i.test(st) || (q.fig && q.fig.length && /\b(?:shown|below|image|figure)\b/i.test(st) && /\n\s*\n/.test(st))) return null;
     var bd = bdData(q); if (!bd) return null;
-    var ans = (L ? L(q.key) : q.key) + '. ' + plain(r.choices[q.key] || ''), out = '', para = [];
-    function flush() { if (para.length) { out += '<p class="bdP">' + para.join(' ') + '</p>'; para = []; } }
+    var ans = (L ? L(q.key) : q.key) + '. ' + plain(r.choices[q.key] || ''), out = '', bg = [];
+    function flushBg() { if (bg.length) { out += '<div class="bdRow k-plain"><div class="bdL">' + bg.join(' ') + '</div></div>'; bg = []; } }
     bd.segs.forEach(function (sg, i) {
       var k = sg.k || 'bg', txt = bdMark(sg, sg.hit);
       var note = k === 'ask' && !sg.n ? 'The case points to <b>' + esc(ans) + '</b>.' : (sg.n ? rich(RM ? RM(sg.n) : sg.n) : '');
-      if (k === 'bg' && !note) { para.push('<span class="bdS">' + txt + '</span>'); return; }
-      para.push('<span class="bdS k-' + esc(k) + '"><span class="bdNum">' + (i + 1) + '</span>' + txt + '</span>');
-      if (!bd.hand) flush();
-      var tag = k === 'clue' ? '' : k === 'ask' ? 'The question' : k === 'trap' ? 'Distractor' : 'Case detail';
-      if (note && !bd.hand) out += '<div class="bdNote k-' + esc(k) + '">' + (tag ? '<span class="bdTag">' + tag + '</span>' : '') + note + '</div>';
+      if (!note) { bg.push(txt); return; }
+      flushBg();
+      var tag = k === 'ask' ? 'The question' : k === 'trap' ? 'Distractor' : k === 'bg' ? 'Case detail' : '';
+      out += '<div class="bdRow k-' + esc(k) + '"><div class="bdL">' + txt + '</div><div class="bdR">' + (tag ? '<span class="bdTag">' + tag + '</span>' : '') + note + '</div></div>';
     });
-    flush();
-    out += bdFlowHtml(q, bd, L, RM);
+    flushBg();
     if (bd.take && bd.hand) out += '<div class="bdTake"><b>Takeaway:</b> ' + rich(RM ? RM(bd.take) : bd.take) + '</div>';
-    return '<div class="bdInline">' + out + '</div>';
+    return '<div class="bdInline bdAnn" role="group" aria-label="The case, annotated">' + out + '</div>';
   }
-  function bdHtml(q, L, RM) {
-    var r = q.raw;
-    if (q.open) return '';
-    var bd = plain(r.stem).length >= 220 ? bdData(q) : null;
-    var flow = bdFlowHtml(q, bd, L, RM);
-    if (bd && bd.hand) return flow ? '<section class="usBd" aria-label="How the case leads to the answer">' + flow + (bd.take ? '<div class="bdTake"><b>Takeaway:</b> ' + rich(RM ? RM(bd.take) : bd.take) + '</div>' : '') + '</section>' : '';
-    if (bd && !bd.hand) return '';
-    if (!bd) return flow ? '<section class="usBd" aria-label="How to reach the answer">' + flow + '</section>' : '';
-    var ans = (L ? L(q.key) : q.key) + '. ' + plain(r.choices[q.key] || ''), html = '<section class="usBd" aria-label="How the case leads to the answer">' + flow;
-    html += '<ol class="bdList">' + bd.segs.map(function (sg, i) {
-      var tag = sg.k === 'clue' ? '' : sg.k === 'ask' ? 'The question' : sg.k === 'trap' ? 'Distractor' : 'Case detail';
-      var note = sg.k === 'ask' && !sg.n ? 'You\u2019re asked to decide this. The case points to <b>' + esc(ans) + '</b>.' : rich(RM ? RM(sg.n || '') : (sg.n || ''));
-      return '<li class="bdSeg k-' + esc(sg.k || 'bg') + '"><span class="bdNum">' + (i + 1) + '</span><div class="bdTxt"><div class="bdQ">\u201c' + bdMark(sg, sg.hit) + '\u201d</div><span class="bdTag">' + tag + '</span>' + (note ? '<div class="bdN">' + note + '</div>' : '') + '</div></li>';
-    }).join('') + '</ol>';
-    if (bd.take && bd.hand) html += '<div class="bdTake"><b>Takeaway:</b> ' + rich(RM ? RM(bd.take) : bd.take) + '</div>';
-    return html + '</section>';
-  }
+  function bdHtml(q, L, RM) { return ''; }
   /* Next: the next question not yet answered this round, later in the list
      first, then from the top; with every question answered, the next one. */
   function nextOpen(i) {
@@ -3195,6 +3219,7 @@
     restoreUsmleView = false;
     var viewNotice = $('#usViewNotice'); if (viewNotice) viewNotice.hidden = true;
     if (t.classList.contains('usTab')) { S.tab = t.dataset.tab; all(); return; }
+    if (t.dataset.bkf) { var bk = t.dataset.bkf; BKOFF[bk] = !BKOFF[bk]; if (!['QB', 'NB', 'MR'].some(function (k) { return !BKOFF[k]; })) BKOFF = {}; try { localStorage.setItem('usBkOff', JSON.stringify(BKOFF)); } catch (e3) {} var cur = view[idx] && view[idx].id; computeView(); var at = -1; view.forEach(function (x, i) { if (x.id === cur) at = i; }); idx = at >= 0 ? at : Math.min(idx, Math.max(0, view.length - 1)); all(); return; }
     if (t.dataset.sbol) { ucOutline = !ucOutline; try { localStorage.setItem('usOutlineM', ucOutline ? '1' : '0'); } catch (e2) {} renderCard(); return; }
     if (t.dataset.sbles != null) { var lk = t.dataset.sbles, isOpen = t.getAttribute('aria-expanded') === 'true'; ucOpen[lk] = !isOpen; renderCard(); return; }
     if (t.dataset.crnew != null || t.dataset.crmis != null) { crStart(+(t.dataset.crnew != null ? t.dataset.crnew : t.dataset.crmis), t.dataset.crmis != null); return; }
@@ -3353,7 +3378,7 @@
     homeMounted = mounted;
     var qBank=new URLSearchParams(window.location.search).get('bank'),lastSet='';try{lastSet=localStorage.getItem('usSetLast')||'';}catch(_){}
     /* Dec 30: a refresh reopens the set that was open (the place inside it is kept per set) */
-    if(qBank==='nbmsom')selectUsBank('Mock');else if(qBank==='mock-recalls')selectUsBank('Recall');else if(qBank==='mixed')selectUsBank('Mix');else if(!qBank&&NB[lastSet])selectUsBank(lastSet);else fillHub(SUBJ);
+    if(qBank==='nbmsom')selectUsBank('Mock');else if(qBank==='mock-recalls')selectUsBank('Recall');else if(qBank==='uworld')fillHub(SUBJ);else selectUsBank('Mix');
   }
   function start() {
     mountUsmle();

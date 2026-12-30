@@ -3565,6 +3565,87 @@
         "page": 427,
         "sourceItem": "Unnamed section (p. 415) Q151"
       }
+    ],
+    "MOCK-RECON-UNNAMED9-P428-Q156-HYDRONEPHROSIS-GROSS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60428-2.jpg",
+        "phase": "question",
+        "caption": "Gross renal specimen",
+        "page": 428,
+        "sourceItem": "Unnamed section (p. 415) Q156"
+      }
+    ],
+    "MOCK-RECON-ANUSHA-P230-HORSESHOE-BLASTEMA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60428-3.jpg",
+        "phase": "rationale",
+        "caption": "Abdominal CT from an additional source occurrence",
+        "page": 428,
+        "sourceItem": "Unnamed section (p. 415) Q157"
+      }
+    ],
+    "MOCK-RECON-UNNAMED9-P429-Q169a-CONGENITAL-DIAPHRAGMATIC-HERNIA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60429-1.jpg",
+        "phase": "question",
+        "caption": "Neonatal chest radiograph",
+        "page": 429,
+        "sourceItem": "Unnamed section (p. 415) Q169a"
+      }
+    ],
+    "MOCK-RECON-UNNAMED9-P429-Q169b-MENSTRUAL-CYCLE-PROGESTERONE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60429-2.jpg",
+        "phase": "rationale",
+        "caption": "Menstrual-cycle hormone curves",
+        "page": 429,
+        "sourceItem": "Unnamed section (p. 415) Q169b"
+      }
+    ],
+    "MOCK-RECON-UNNAMED9-P429-Q170-ENDOMETRIOSIS-HISTOLOGY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60429-3.jpg",
+        "phase": "question",
+        "caption": "Histologic section of pelvic nodule",
+        "page": 429,
+        "sourceItem": "Unnamed section (p. 415) Q170"
+      }
+    ],
+    "MOCK-RECON-UNNAMED9-P429-Q172-EXTRINSIC-RESTRICTION-MUSCLE-WEAKNESS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60430-1.jpg",
+        "phase": "rationale",
+        "caption": "Flow-volume loop accompanying source pulmonary-function data",
+        "page": 430,
+        "sourceItem": "Unnamed section (p. 415) Q172"
+      }
+    ],
+    "MOCK-RECON-V1-Q047": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60430-2.jpg",
+        "phase": "rationale",
+        "caption": "Endoscopic appearance from additional source occurrence",
+        "page": 430,
+        "sourceItem": "Unnamed section (p. 415) Q178"
+      }
+    ],
+    "MOCK-RECON-NEEPA-P232-DIVERTICULA-VASA-RECTA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60430-3.jpg",
+        "phase": "rationale",
+        "caption": "Colonic endoscopic image",
+        "page": 430,
+        "sourceItem": "Unnamed section (p. 415) Q182"
+      }
+    ],
+    "MOCK-RECON-UNNAMED9-P433-Q211-SILDENAFIL-PDE5-CGMP": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60433-1.jpg",
+        "phase": "rationale",
+        "caption": "Nitric oxide and cyclic GMP signaling in cavernosal smooth muscle",
+        "page": 433,
+        "sourceItem": "Unnamed section (p. 415) Q211"
+      }
     ]
   },
   "displayCorrections": {

@@ -333,6 +333,20 @@
         "caption": "Blood smear from the supplied archive.",
         "page": 28,
         "sourceItem": "2014 Q296"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60373-1.jpg",
+        "page": 373,
+        "phase": "rationale",
+        "caption": "Source peripheral smear showing malaria ring forms for comparison with Babesia",
+        "sourceItem": "Unnamed section (p. 351) Q114"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60373-2.jpg",
+        "page": 373,
+        "phase": "rationale",
+        "caption": "Source Babesia smear with annotated ring form and Maltese cross",
+        "sourceItem": "Unnamed section (p. 351) Q114"
       }
     ],
     "MOCK-RECON-A2014-Q304": [
@@ -2562,6 +2576,87 @@
         "phase": "rationale",
         "caption": "Source diagram of inhibitory and excitatory myenteric neurotransmission",
         "sourceItem": "Unnamed section (p. 351) Q110"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P373-Q115-KAPOSI-SARCOMA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60373-3.jpg",
+        "page": 373,
+        "phase": "rationale",
+        "caption": "Source clinical photograph of violaceous Kaposi sarcoma lesions",
+        "sourceItem": "Unnamed section (p. 351) Q115"
+      }
+    ],
+    "MOCK-RECON-V1-Q129": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60374-1.jpg",
+        "page": 374,
+        "phase": "rationale",
+        "caption": "Source comparison of dengue fever and dengue hemorrhagic features",
+        "sourceItem": "Unnamed section (p. 351) Q117"
+      }
+    ],
+    "MOCK-RECON-V1-Q275": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60375-1.jpg",
+        "page": 375,
+        "phase": "rationale",
+        "caption": "Source table of common nosocomial bloodstream pathogens; not evidence for the recalled endocarditis organism",
+        "sourceItem": "Unnamed section (p. 351) Q121"
+      }
+    ],
+    "MOCK-RECON-A2014-Q382": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60375-2.jpg",
+        "page": 375,
+        "phase": "rationale",
+        "caption": "Source diagram of mitochondrial dysfunction and decreased ATP production",
+        "sourceItem": "Unnamed section (p. 351) Q122"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P375-Q123-PHASE-I-MAXIMUM-TOLERATED-DOSE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60376-1.jpg",
+        "page": 376,
+        "phase": "rationale",
+        "caption": "Source comparison of clinical trial phases and their purposes",
+        "sourceItem": "Unnamed section (p. 351) Q123"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P376-Q124-OXIDATIVE-BURST-OXYGEN-DEPENDENT-KILLING": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60376-2.jpg",
+        "page": 376,
+        "phase": "rationale",
+        "caption": "Source diagram of the neutrophil oxygen-dependent respiratory burst",
+        "sourceItem": "Unnamed section (p. 351) Q124"
+      }
+    ],
+    "MOCK-RECON-V1-Q343": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60377-1.jpg",
+        "page": 377,
+        "phase": "rationale",
+        "caption": "Source comparison of congenital adrenal hyperplasia enzyme deficiencies",
+        "sourceItem": "Unnamed section (p. 351) Q129"
+      }
+    ],
+    "MOCK-RECON-V1-Q032": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60378-1.jpg",
+        "page": 378,
+        "phase": "rationale",
+        "caption": "Source labeled axial CT of normal superior vena cava and great-vessel anatomy; not the recalled target image",
+        "sourceItem": "Unnamed section (p. 351) Q132"
+      }
+    ],
+    "MOCK-RECON-V1-Q122": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60378-2.jpg",
+        "page": 378,
+        "phase": "rationale",
+        "caption": "Source diagram of palmar fascia and related ligaments",
+        "sourceItem": "Unnamed section (p. 351) Q133"
       }
     ]
   },

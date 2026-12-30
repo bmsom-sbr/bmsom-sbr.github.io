@@ -1459,9 +1459,11 @@
     return vmGood(vs[at], key) ? null : { v: vs[at], r: 1 };
   }
   /* Dec 30: a version picked by tapping its chip on the card wins for this visit. */
-  var VSEL = {};
+  /* Dec 30: the version picked for each question is kept with the subject's
+     progress, so a refresh shows the same version of the same question. */
+  function VS() { return S ? (S.vsel || (S.vsel = {})) : {}; }
   function vmPick(vs) {
-    var want = VSEL[vs[0].id]; if (want) for (var w = 0; w < vs.length; w++) if (vs[w].id === want) return vs[w];
+    var want = VS()[vs[0].id]; if (want) for (var w = 0; w < vs.length; w++) if (vs[w].id === want) return vs[w];
     for (var i = 0; i < vs.length; i++) if (visibleRecorded(vs[i])) return vs[i];
     var best = vs[0], bt = Infinity;
     vs.forEach(function (v) { var h = S.h[v.id], t = h && h.n ? Number(h.at || 1) : 0; if (t < bt) { bt = t; best = v; } });
@@ -1697,13 +1699,13 @@
            back while some version is still not right since its last miss. */
         if (!wrong && !mv) return;
         var nk = vmNext(vs, q, key); if (!nk) return;
-        VSEL[base.id] = nk.v.id; reopenQuestion(nk.v.id, now); ids.push(nk.v.id); ord[nk.v.id] = nk.r; if (!first) first = nk.v.id; return;
+        VS()[base.id] = nk.v.id; reopenQuestion(nk.v.id, now); ids.push(nk.v.id); ord[nk.v.id] = nk.r; if (!first) first = nk.v.id; return;
       }
       if (onlyWrong && !wrong) return;
       ids.push(q.id); reopenQuestion(q.id, now); ord[q.id] = 1; if (!first) first = q.id;
       if (vs) {
-        if (onlyWrong) VSEL[base.id] = q.id;
-        else { var nn = vmNext(vs, q, key); if (nn) VSEL[base.id] = nn.v.id; else delete VSEL[base.id]; vs.forEach(function (v) { if (v !== q) reopenQuestion(v.id, now); }); }
+        if (onlyWrong) VS()[base.id] = q.id;
+        else { var nn = vmNext(vs, q, key); if (nn) VS()[base.id] = nn.v.id; else delete VS()[base.id]; vs.forEach(function (v) { if (v !== q) reopenQuestion(v.id, now); }); }
       }
     });
     if (vmOn) { S.cra[cid] = { k: onlyWrong ? 'm' : 'r', t: now, ids: onlyWrong ? ids : null, ord: mv ? ord : null, logged: false }; computeView(); first = null; for (var f2 = 0; f2 < view.length; f2++) if (view[f2].cl && view[f2].cl.id === cid && (!onlyWrong || ids.indexOf(view[f2].id) >= 0)) { first = view[f2].id; break; } if (!first) return; }
@@ -3101,7 +3103,9 @@
     Object.keys(st.starT || {}).forEach(function (id) { doc.s[qh(id)] = st.star[id] ? st.starT[id] : -st.starT[id]; });
     doc.vx = {}; Object.keys(st.vmx || {}).forEach(function (k) { if (st.vmx[k]) doc.vx[k] = Number(st.vmx[k]) || 0; });
     doc.fl = {}; Object.keys(st.fl || {}).forEach(function (id) { var f = st.fl[id]; if (f && f.t) doc.fl[id] = [f.t, String(f.n || '').slice(0, 300), f.d ? 1 : 0]; });
-    var key = st.tab + JSON.stringify(st.f) + '|' + st.qx + '|' + st.shuffle + '|' + (st.mode || '');
+    /* Dec 30: the same key the page uses for its place (SBR mode and question
+       shuffle included), so the account keeps the question actually on screen. */
+    var key = posKeyOf(st);
     doc.sess = { tab: st.tab, f: st.f, qx: st.qx || '', sh: st.shuffle || 0, mode: st.mode || '',
       mi: st.mode && st.modeIds ? Object.keys(st.modeIds).map(qh).join('') : '', pos: st.pos[key] ? qh(st.pos[key]) : '' };
     return doc;
@@ -3558,7 +3562,8 @@
     for (var k = a; k <= b; k++) if (!visibleRecorded(view[k])) return k;
     return b;
   }
-  function posKey() { return S.tab + JSON.stringify(S.f) + '|' + S.qx + '|' + S.shuffle + '|' + (S.mode || '') + (S.vm ? '|vm' : '') + (S.qsh ? '|q' + S.qsh : ''); }
+  function posKeyOf(st) { return st.tab + JSON.stringify(st.f) + '|' + st.qx + '|' + st.shuffle + '|' + (st.mode || '') + (st.vm ? '|vm' : '') + (st.qsh ? '|q' + st.qsh : ''); }
+  function posKey() { return posKeyOf(S); }
 
   /* ---------- rendering ---------- */
   /* A filter row shows the busiest chips and hides the tail behind one
@@ -5765,7 +5770,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (t.dataset.sbol) { sbOutline = !sbOutline; try { localStorage.setItem('sxSbOutlineM', sbOutline ? '1' : '0'); } catch (e2) {} soft(); var tg = $('.sxOlTog'); if (tg) tg.focus({ preventScroll: true }); return; }
     if (t.dataset.sbles != null) { var lk = +t.dataset.sbles, isOpen = $('[data-sbles="' + lk + '"]').getAttribute('aria-expanded') === 'true'; sbOpen[lk] = !isOpen; soft(); var lb = $('[data-sbles="' + lk + '"]'); if (lb) lb.focus({ preventScroll: true }); return; }
     if (t.dataset.sxvm) { S.vm = !S.vm; touch(); all(); return; }
-    if (t.dataset.sxvv) { var pv = t.dataset.sxvv.split('|'); VSEL[pv[0]] = pv[1]; var at = idx; all(); if (view[at] && SB.vbase && SB.vbase[view[at].id] && SB.vbase[view[at].id].id === pv[0]) idx = at; else for (var vi = 0; vi < view.length; vi++) if (view[vi].id === pv[1]) { idx = vi; break; } soft(); return; }
+    if (t.dataset.sxvv) { var pv = t.dataset.sxvv.split('|'); VS()[pv[0]] = pv[1]; var at = idx; all(); if (view[at] && SB.vbase && SB.vbase[view[at].id] && SB.vbase[view[at].id].id === pv[0]) idx = at; else for (var vi = 0; vi < view.length; vi++) if (view[vi].id === pv[1]) { idx = vi; break; } soft(); return; }
     if (t.dataset.sxqsh) { S.qsh = S.qsh ? 0 : (Date.now() % 100000) + 1; touch(); all(); return; }
     if (t.dataset.crmv) { crStart(t.dataset.crmv, 'mv'); return; }
     if (t.dataset.crnew || t.dataset.crmis) { crStart(t.dataset.crnew || t.dataset.crmis, !!t.dataset.crmis); return; }

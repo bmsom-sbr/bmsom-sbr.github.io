@@ -236,6 +236,7 @@
     '#sxHub .sxSq.s-cur{outline:2px solid var(--blue);outline-offset:1px;color:var(--blue)}',
     '#sxHub .sxPadBar{margin:12px 0 6px}#sxHub .sxPadT.s-on{border-color:var(--blue);color:var(--blue)}#sxHub .sxPad{border:1px solid var(--line);border-radius:8px;background:var(--p2);padding:8px;margin:0 0 12px}#sxHub .sxPadTools{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}#sxHub .sxPadTools .sxBtn.s-on{border-color:var(--blue);color:var(--blue)}#sxHub .sxPadTools .sxBtn,#sxHub .sxPadBar .sxBtn,#sxHub .sxHints .sxBtn,#sxHub #sxHintBtn{min-height:0;padding:4px 10px;font-size:12.5px;line-height:1.3;border-radius:6px}#sxHub .sxPadTools{gap:5px}#sxHub .sxPadCv{display:block;width:100%;background-color:#2b2f36;background-image:linear-gradient(rgba(255,255,255,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.11) 1px,transparent 1px);background-size:20px 20px;background-position:-1px -1px;border:1px dashed var(--line);border-radius:6px;touch-action:none;cursor:crosshair}#sxHub .sxPadNote{display:block;width:100%;margin:8px 0 0;padding:8px;border:1px solid var(--line);border-radius:6px;background:#2b2f36;color:#f3f5fa;font:14px/1.45 Arial,Helvetica,sans-serif;resize:vertical}',
     '#sxHub .sxSq{position:relative}#sxHub .sxSq.s-y29::before,#sxHub .sxSq.s-y28::before{content:"";position:absolute;left:-1px;right:-1px;top:-1px;height:4px;border-radius:3px 3px 0 0;background:#e8590c}#sxHub .sxSq.s-y28::before{background:#1098ad}#sxHub .sxSq.s-y29.s-y28::before{background:linear-gradient(90deg,#e8590c 50%,#1098ad 50%)}#sxHub .sxSq.s-emp::after{content:"\\1F4CC";position:absolute;top:-9px;right:-7px;font-size:11px;line-height:1;pointer-events:none}',
+    '#sxHub .sxOlTools{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 8px}#sxHub .sxOlTools button{border:1px solid var(--line);background:var(--p2);color:var(--ink);border-radius:999px;padding:4px 10px;font:700 11.5px Arial,Helvetica,sans-serif;min-height:28px;cursor:pointer}#sxHub .sxOlTools button.s-on{background:var(--lbg);border-color:var(--lbd);color:var(--lfg)}#sxHub .sxOlTools small{font-weight:600;opacity:.8}',
     '#sxHub .sxHyC{display:inline-flex;gap:3px;flex:none;align-items:center}#sxHub .sxHyC b,#sxHub .sxOlKey b{display:inline-block;min-width:1.9em;text-align:center;font:700 10px/16px Arial,Helvetica,sans-serif;border-radius:8px;color:#fff;padding:0 4px}#sxHub .sxHyC b.s-29,#sxHub .sxOlKey b.s-29{background:#e8590c}#sxHub .sxHyC b.s-28,#sxHub .sxOlKey b.s-28{background:#1098ad}#sxHub .sxHyC b.s-emp,#sxHub .sxOlKey b.s-emp{background:none;min-width:0;padding:0;font-size:12px}#sxHub .sxClName .sxHyC{margin-left:8px;vertical-align:2px}#sxHub .sxClKey{display:flex;flex-wrap:wrap;gap:4px 12px;margin:-3px 0 9px;font:600 11px Arial,Helvetica,sans-serif;color:var(--mute)}#sxHub .sxClKey i{display:inline-block;width:14px;height:4px;border-radius:2px;margin-right:5px;vertical-align:middle}',
     '#sxHub .sxTag.s-y29{background:#e8590c;border-color:#e8590c;color:#fff}#sxHub .sxTag.s-y28{background:#1098ad;border-color:#1098ad;color:#fff}#sxHub .sxTag.s-emp{color:#b02a5b;border-color:#f0b3c8;background:#fdeef3}body.darkMode #sxHub .sxTag.s-emp{color:#ffb3cf;background:#3a1f2a;border-color:#7a3a55}#sxHub .sxEmpN{margin:12px 0 4px;padding:10px 12px;border:1px solid #f0b3c8;border-left:4px solid #d6336c;border-radius:6px;background:#fdf3f7;font-size:13.5px;color:var(--ink)}body.darkMode #sxHub .sxEmpN{background:#2d1a22;border-color:#7a3a55;border-left-color:#e0608f}#sxHub .sxEmpN ul{margin:6px 0 0;padding-left:18px}#sxHub .sxEmpN small{color:var(--mute);font-weight:700}',
     '#sxHub .sxSq.s-gen{border-color:#9b6bd6;background:rgba(155,107,214,.18);color:#7c4dbd;border-style:dashed}body.darkMode #sxHub .sxSq.s-gen{color:#c9a6ff}#sxHub .sxSq .sxPz{position:absolute;bottom:1px;right:1px;font-size:10px;line-height:1;font-style:normal;pointer-events:none}#sxHub .sxSq.s-gen.s-ok{background:#2f855a;border-color:#b48cf0;color:#fff;border-style:solid}#sxHub .sxSq.s-gen.s-bad{background:#c2414b;border-color:#b48cf0;color:#fff;border-style:solid}#sxHub .sxGenTxt{color:#9b6bd6;font-weight:700}body.darkMode #sxHub .sxGenTxt{color:#c9a6ff}#sxHub .sxGenRow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 9px;font-size:12px;color:var(--mute)}#sxHub .sxGenBtn.s-on{border-color:#9b6bd6;color:#9b6bd6}body.darkMode #sxHub .sxGenBtn.s-on{color:#c9a6ff}',
@@ -1334,12 +1335,68 @@
         });
         mySB.gen = gen;
         sbGeneratedSettled(subj, mySB);
+        try { vmBuild(subj, mySB, byId); } catch (e) { console.warn('[samplex hub] variations', e); }
       });
     });
   }
   /* Retry account session adoption after the generated source settles, even
      when the request failed or returned no questions. An obsolete grouping
      must not adopt a session against another subject or an older bank copy. */
+  /* Dec 30: variations for SBR mode live in samplex-variations/<SUBJECT>.json:
+     items maps a samplex question id to its written variations, and link maps
+     a generated question id to the samplex question it varies. */
+  var VAR_FILE_VER = '1', VARF = {};
+  function varLoad(subj, done) {
+    var f = VARF[subj];
+    if (f && f.data !== undefined) return done(f.data);
+    if (f) { f.wait.push(done); return; }
+    f = VARF[subj] = { wait: [done] };
+    var fin = function (d) { f.data = d; f.wait.splice(0).forEach(function (cb) { cb(d); }); };
+    try {
+      fetch('samplex-variations/' + encodeURIComponent(subj) + '.json?v=' + VAR_FILE_VER, { cache: 'no-cache' })
+        .then(function (r) { return r.ok ? r.json() : null; }).then(fin, function () { fin(null); });
+    } catch (e) { fin(null); }
+  }
+  function vmBuild(subj, sb, byId) {
+    varLoad(subj, function (d) {
+      if (SB !== sb) return;
+      var vars = {}, n = 0, varQ = [], k = 0;
+      var add = function (pid, v) { var p = byId[pid]; if (!p || p.gen) return; var g = p.dg || p.id; (vars[g] || (vars[g] = [])).push(v); v.vof = pid; n++; };
+      if (d && d.items) Object.keys(d.items).forEach(function (pid) {
+        (d.items[pid] || []).forEach(function (raw) {
+          if (!raw || !raw.id || !raw.stem || !byId[pid]) return;
+          raw.topic = raw.topic || byId[pid].tp;
+          var q = prep(raw, 2e6 + k++, subj);
+          q.gen = true; q.dg = q.id; q.ry = -1; q.rs = null; q.rc = '';
+          q.yr = '🔁 Variation'; q.ex = 'Variation of a samplex question'; q.exRaw = ''; q.sf = 'Variation'; q.src = 'Variation';
+          add(pid, q); varQ.push(q);
+        });
+      });
+      var link = (d && d.link) || {};
+      (sb.gen || []).forEach(function (q) { var pid = link[q.id]; if (pid) add(pid, q); });
+      sb.vars = vars; sb.varN = n; sb.varQs = varQ;
+      if (mounted && mounted.subj === subj && SUBJ === subj && S.tab === 'sbr') { try { var sl = RS[stateOwner + '|' + subj]; if (sl && sl.doc) roundApply(sl); } catch (e) {} all(); }
+    });
+  }
+  function vmVersions(q) { var vs = SB.vars && SB.vars[q.dg || q.id]; return vs && vs.length ? [q].concat(vs) : null; }
+  function vmPick(vs) {
+    for (var i = 0; i < vs.length; i++) if (visibleRecorded(vs[i])) return vs[i];
+    var best = vs[0], bt = Infinity;
+    vs.forEach(function (v) { var h = S.h[v.id], t = h && h.n ? Number(h.at || 1) : 0; if (t < bt) { bt = t; best = v; } });
+    return best;
+  }
+  /* How many versions in this stretch of a concept still need a right answer. */
+  function vmLeft(from, to) {
+    if (!S.vm || !SB.vars) return 0;
+    var left = 0;
+    for (var j = from; j <= to; j++) {
+      var q = view[j], base = q.vof ? null : q;
+      if (q.vof) { for (var m = 0; m < D.length; m++) if (D[m].id === q.vof) { base = D[m]; break; } }
+      var vs = base && vmVersions(base); if (!vs) continue;
+      vs.forEach(function (v) { var h = S.h[v.id], a = S.ans[v.id]; if (!(a ? a.ok : h && h.l)) left++; });
+    }
+    return left;
+  }
   function sbGeneratedSettled(subj, sb) {
     if (SB !== sb || sb.list !== D || !mounted || mounted.subj !== subj || SUBJ !== subj || !S) return;
     try { var sl = RS[stateOwner + '|' + subj]; if (sl && sl.doc) roundApply(sl); else hydrateHistory(); } catch (e) {}
@@ -1371,6 +1428,11 @@
   function sbOutlineHtml(lessons, L, c) {
     var h = '<div class="sxOl' + (sbOutline ? '' : ' s-shut') + '"><button type="button" class="sxOlTog" data-sbol="1" aria-expanded="' + sbOutline + '"><span><span class="sxOlCaret">' + (sbOutline ? '▾' : '▸') + ' </span>Lessons and concepts</span><span class="sxOlP">' + lessons.length + ' lessons</span></button>';
     h += '<div class="sxOlKey" aria-hidden="true"><span><b class="s-29">29</b>2029</span><span><b class="s-28">28</b>2028</span><span><b class="s-emp">📌</b>Lec</span></div>';
+    /* Dec 30: SBR mode (a new variation of each samplex question every round)
+       and a question shuffle, under the legend. */
+    var vmN = SB && SB.subj === SUBJ && SB.varN ? SB.varN : 0;
+    h += '<div class="sxOlTools"><button type="button" data-sxvm="1" class="' + (S.vm ? 's-on' : '') + '" aria-pressed="' + (S.vm ? 'true' : 'false') + '" title="Each new round shows a variation of each samplex question; a concept is mastered only when every variation is answered right">🔁 SBR mode ' + (S.vm ? 'on' : 'off') + (vmN ? ' <small>' + vmN + ' variations</small>' : '') + '</button>' +
+      '<button type="button" data-sxqsh="1" class="' + (S.qsh ? 's-on' : '') + '" aria-pressed="' + (S.qsh ? 'true' : 'false') + '" title="Mix the questions inside each concept into a random order">🔀 Shuffle ' + (S.qsh ? 'on' : 'off') + '</button></div>';
     /* Lessons sit under their shifting (the lesson's own shift from the
        subject's lesson list, the 2028 samplex split), shown as headings. */
     var y3o = !!year3Subject(SUBJ);
@@ -1519,7 +1581,8 @@
       return '<span class="sxCrR' + (x.ok >= x.n ? ' s-ok' : '') + '">' + (i + 1) + '. ' + (x.k === 'm' ? 'Mistakes ' + (x.rok || 0) + '/' + (x.rn || 0) + ' fixed' : x.ok + '/' + x.n) + '</span>';
     }).join('') + '</div>' : '';
     if (!(n && done >= n)) return past;
-    return '<div class="sxCr" role="group" aria-label="Concept finished"><div class="sxCrHd">' + (bad ? '✔ Concept finished: ' + ok + ' of ' + n + ' right now' : '🏆 Concept mastered: all ' + n + ' right') + '</div>' + past +
+    var vLeft = bad ? 0 : vmLeft(from, to);
+    return '<div class="sxCr" role="group" aria-label="Concept finished"><div class="sxCrHd">' + (bad ? '✔ Concept finished: ' + ok + ' of ' + n + ' right now' : vLeft ? '✔ All ' + n + ' right. ' + vLeft + ' variation' + (vLeft === 1 ? '' : 's') + ' still to master: start a new round' : '🏆 Concept mastered: all ' + n + ' right') + '</div>' + past +
       '<div class="sxCrGo">' + (bad ? '<button type="button" class="sxBtn s-main" data-crmis="' + esc(cid) + '">❌ Mistakes only (' + bad + ')</button>' : '') +
       '<button type="button" class="sxBtn" data-crnew="' + esc(cid) + '">🔁 New round of this concept</button></div></div>';
   }
@@ -1530,7 +1593,12 @@
       if (!q.cl || q.cl.id !== cid) return;
       if (onlyWrong) { var r = visibleRecorded(q); if (!r || r.ok) return; }
       ids.push(q.id); reopenQuestion(q.id, now); if (!first) first = q.id;
+      if (S.vm && SB.vars) {
+        var base = q; if (q.vof) for (var m = 0; m < D.length; m++) if (D[m].id === q.vof) { base = D[m]; break; }
+        var vs = vmVersions(base); if (vs) vs.forEach(function (v) { if (v !== q) reopenQuestion(v.id, now); });
+      }
     });
+    if (S.vm && SB.vars) { computeView(); first = null; for (var f2 = 0; f2 < view.length; f2++) if (view[f2].cl && view[f2].cl.id === cid) { first = view[f2].id; break; } if (!first) return; }
     if (!first) return;
     S.cra[cid] = { k: onlyWrong ? 'm' : 'r', t: now, ids: onlyWrong ? ids : null, logged: false };
     S.pos[posKey()] = first; liveCancel(); asking = false; shownAt = now; touch(); all();
@@ -2697,7 +2765,7 @@
   /* Dec 29: generated questions live beside the bank (SB.gen), not in D, so
      answers to them were saved to the account but never read back on another
      device. Every place that reads saved answers now walks both. */
-  function syncQs(){var g=(SB&&SB.subj===SUBJ&&SB.gen)||[];return g.length?D.concat(g):D;}
+  function syncQs(){var g=(SB&&SB.subj===SUBJ&&SB.gen)||[],v=(SB&&SB.subj===SUBJ&&SB.varQs)||[];return g.length||v.length?D.concat(g,v):D;}
   function hydrateHistory(){
     syncQs().forEach(function(q){
       var h=S.h[q.id],a=S.ans[q.id],reopen=Number(S.reopened[q.id]||0);if(!h||!h.n||(reopen&&h.at<=reopen))return;
@@ -3258,12 +3326,17 @@
       view = view.filter(function (q) { return pick[q.dg] === q; });
       var perL = {};
       view.forEach(function (q) { per[q.cl.id] = (per[q.cl.id] || 0) + 1; perL[q.cl.lesson] = 1; });
+      /* Dec 30: SBR mode shows one version of each samplex question: the one
+         answered this round, else the one seen least recently. */
+      var vmOn = !!(S.vm && SB.vars && SB.subj === SUBJ);
+      if (vmOn) view = view.map(function (q) { var vs = vmVersions(q); if (!vs) return q; var v = vmPick(vs); if (v !== q) { v.cl = q.cl; v.o = q.o; v.ry = q.ry; } return v; });
       /* Dec 27: every question shows, also a concept's only question */
       if (S.gen !== false && SB.gen && SB.gen.length && SB.subj === SUBJ) {
         var more = S.f.more || [];
         SB.gen.forEach(function (q) {
           /* a lesson's Prescription writing concept shows its written cases whenever the lesson is in view */
           if (!q.cl || !(per[q.cl.id] || (q.cl.rx && perL[q.cl.lesson]))) return;
+          if (vmOn && q.vof) return;
           var x = visibleRecorded(q);
           if (more.indexOf('Unanswered') >= 0 && x && !stay[q.id]) return;
           if (more.indexOf('Wrong') >= 0 && !(x && !x.ok)) return;
@@ -3280,6 +3353,8 @@
       view.sort(function (a, b) { return TYPE_ORDER.indexOf(a.ty) - TYPE_ORDER.indexOf(b.ty) || a.o - b.o; });
     } else if (S.tab === 'exam') {
       view.sort(function (a, b) { return EXO.indexOf(a.as) - EXO.indexOf(b.as) || a.o - b.o; });
+    } else if (S.tab === 'sbr' && S.qsh) {
+      view.sort(function (a, b) { return a.cl.k - b.cl.k || seeded(S.qsh + a.o * 7.13) - seeded(S.qsh + b.o * 7.13); });
     } else if (S.tab === 'sbr') {
       view.sort(function (a, b) { return a.cl.k - b.cl.k || (a.gen ? 1 : 0) - (b.gen ? 1 : 0) || sbRep(b) - sbRep(a) || b.ry - a.ry || a.o - b.o; });
     } else if (S.tab === 'rep') {
@@ -3329,7 +3404,7 @@
     for (var k = a; k <= b; k++) if (!visibleRecorded(view[k])) return k;
     return b;
   }
-  function posKey() { return S.tab + JSON.stringify(S.f) + '|' + S.qx + '|' + S.shuffle + '|' + (S.mode || ''); }
+  function posKey() { return S.tab + JSON.stringify(S.f) + '|' + S.qx + '|' + S.shuffle + '|' + (S.mode || '') + (S.vm ? '|vm' : '') + (S.qsh ? '|q' + S.qsh : ''); }
 
   /* ---------- rendering ---------- */
   /* A filter row shows the busiest chips and hides the tail behind one
@@ -5511,6 +5586,8 @@ function comparisonBoxes(parts, neutralFace) {
     if (t.dataset.gen) { S.gen = S.gen === false; var keep = view[idx]; touch(); all(); if (keep && view.indexOf(keep) >= 0) { idx = view.indexOf(keep); soft(); } return; }
     if (t.dataset.sbol) { sbOutline = !sbOutline; try { localStorage.setItem('sxSbOutlineM', sbOutline ? '1' : '0'); } catch (e2) {} soft(); var tg = $('.sxOlTog'); if (tg) tg.focus({ preventScroll: true }); return; }
     if (t.dataset.sbles != null) { var lk = +t.dataset.sbles, isOpen = $('[data-sbles="' + lk + '"]').getAttribute('aria-expanded') === 'true'; sbOpen[lk] = !isOpen; soft(); var lb = $('[data-sbles="' + lk + '"]'); if (lb) lb.focus({ preventScroll: true }); return; }
+    if (t.dataset.sxvm) { S.vm = !S.vm; touch(); all(); return; }
+    if (t.dataset.sxqsh) { S.qsh = S.qsh ? 0 : (Date.now() % 100000) + 1; touch(); all(); return; }
     if (t.dataset.crnew || t.dataset.crmis) { crStart(t.dataset.crnew || t.dataset.crmis, !!t.dataset.crmis); return; }
     if (t.dataset.clgo) { idx = S.tab === 'sbr' ? sbNextIn(+t.dataset.clgo) : +t.dataset.clgo; asking = false; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); return; }
     if (t.classList.contains('sxTab')) { sbrOpen = false; S.tab = t.dataset.tab; touch(); all(); return; }

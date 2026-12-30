@@ -145,6 +145,8 @@
     '#usHub .bdS .bdNum{display:inline-grid;width:18px;height:18px;font-size:10.5px;margin-right:5px;vertical-align:1px}#usHub .bdS.k-clue .bdNum{background:#1d4f9c;border-color:#1d4f9c;color:#fff}#usHub .bdS.k-ask .bdNum{background:#b07c00;border-color:#b07c00;color:#fff}#usHub .bdS.k-trap .bdNum{background:#8a5a00;border-color:#8a5a00;color:#fff}',
     '#usHub .bdNote{margin:2px 0 10px 4px;padding:5px 10px;border-left:3px solid #4a86d8;background:var(--p2);border-radius:0 6px 6px 0;font-size:13px;line-height:1.45;color:var(--ink);font-weight:400}#usHub .bdNote.k-ask{border-left-color:#e2a72e}#usHub .bdNote.k-trap{border-left-color:#b07c00}#usHub .bdNote .bdTag{display:block;margin:0 0 1px}#usHub .bdNote.k-clue .bdTag{color:#1d4f9c}#usHub .bdNote.k-ask .bdTag{color:#b07c00}',
     'body.darkMode #usHub .bdS mark{background:#5a4a12;color:#fff}body.darkMode #usHub .bdNote.k-clue .bdTag{color:#8db8f0}',
+    '#usHub .bdFlowH{align-self:flex-start;font:800 11px Arial,Helvetica,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mute)}#usHub .bdMid{background:var(--p);border:1px solid var(--line);border-radius:8px;padding:7px 10px;text-align:left;width:100%;max-width:600px;font-size:13px;line-height:1.45}#usHub .bdStepN{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#6b4fbf;color:#fff;font:800 10.5px Arial,Helvetica,sans-serif;margin-right:6px;vertical-align:1px}',
+    '#usHub .bdOut{width:100%;max-width:600px;margin-top:8px;border-top:1px dashed var(--line);padding-top:6px}#usHub .bdOutH{font:800 11px Arial,Helvetica,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);margin-bottom:3px}#usHub .bdOutR{font-size:12.5px;line-height:1.4;color:var(--ink);margin:2px 0}#usHub .bdOutR b{display:inline-grid;place-items:center;min-width:18px;height:18px;border-radius:4px;background:var(--badg);margin-right:5px;font-size:11px}',
     '#usHub .bdTake{margin-top:10px;padding:8px 10px;border-radius:6px;background:var(--p2);font-size:13.5px;color:var(--ink)}',
     'body.darkMode #usHub .bdChip{background:#17325c;color:#cfe0ff;border-color:#2f5a96}body.darkMode #usHub .bdQ mark{background:#5a4a12;color:#fff}',
     '#usHub .usRat{margin-top:8px;font-size:14px;color:var(--ink)}#usHub .usRat .s-h{font-weight:700;color:var(--mute);margin-right:6px}',
@@ -666,6 +668,23 @@
         return {headings,rows};
       }catch(_){return null;}
     }
+    /* Dec 30: questions whose stem ends with "Choice columns: a | b | c" or
+       "Column order: a | b" show their choices as a real table; the column
+       line leaves the stem. */
+    function colTable(stem, choices) {
+      var m = /\n\s*(?:Choice columns|Column order)\s*:\s*\n?\s*([^\n]*\|[^\n]*)\s*$/i.exec(String(stem || ''));
+      if (!m) return null;
+      var heads = m[1].split('|').map(function (v) { return v.trim(); });
+      if (heads.length < 2 || heads.some(function (v) { return !v; })) return null;
+      var rows = [], ok = true;
+      Object.keys(choices).forEach(function (l) {
+        var cells = String(choices[l]).split('|').map(function (v) { return v.trim(); });
+        if (cells.length !== heads.length) ok = false;
+        rows[l.charCodeAt(0) - 65] = cells;
+      });
+      if (!ok) return null;
+      return { headings: heads, rows: rows, stem: String(stem).slice(0, m.index).replace(/\s+$/, '') };
+    }
     function toQ(r) {
       var id = String(r.Question_ID || '').trim(), femoral = id === 'USMLE-SBR-0659';
       var L = 'ABCDEFGHIJ'.split(''), choices = {}, cr = {}, authored = {};
@@ -684,10 +703,11 @@
         if (!t) t = 'Not discussed separately in the source explanation; see the full rationale below.';
         cr[l] = t;
       });
+      var stemT = usOcrStudyText(r.Question, femoral, 'stem'), ctab = approvedChoiceTable(r, id, choices, key) || colTable(stemT, choices);
       return {
-        id: id, stem: usOcrStudyText(r.Question, femoral, 'stem'), choices: choices, correctAnswer: key,
+        id: id, stem: ctab && ctab.stem ? ctab.stem : stemT, choices: choices, correctAnswer: key,
         choiceRationales: cr, authoredChoiceRationale: authored,
-        choiceTable: approvedChoiceTable(r, id, choices, key),
+        choiceTable: ctab,
         rationale: usOcrStudyText(String(r.Rationale || ''), femoral, 'rationale') + (edu ? '\n\n**Educational objective:** ' + edu : ''),
         referenceImages: list(r.Question_Images).map(function (f) { return { fileId: f, imageType: 'QUESTION_FIGURE' }; }),
         rationaleImages: list(r.Rationale_Images),
@@ -2105,9 +2125,9 @@
           }
         }
         if(choiceTable){
-          var cells=choiceTable.rows[l.charCodeAt(0)-65], label='Choice '+l+', '+cells.map(function(v,j){return choiceTable.headings[j]+': '+v;}).join('; ');
-          return '<tr class="'+cl+'"><th scope="row"><button class="usOpt '+cl+'" data-l="'+l+'" '+(x?'disabled':'')+' aria-label="'+esc(label)+'"><span class="s-L">'+l+'</span></button></th>'+cells.map(function(v){return '<td>'+esc(v)+'</td>';}).join('')+'</tr>'+
-            (why?'<tr><td colspan="5"><div class="usBlock '+bl+'">'+why+'</div></td></tr>':'');
+          var cells=choiceTable.rows[l.charCodeAt(0)-65], label='Choice '+L(l)+', '+cells.map(function(v,j){return choiceTable.headings[j]+': '+v;}).join('; ');
+          return '<tr class="'+cl+'"><th scope="row"><button class="usOpt '+cl+'" data-l="'+l+'" '+(x?'disabled':'')+' aria-label="'+esc(label)+'"><span class="s-L">'+L(l)+'</span></button></th>'+cells.map(function(v){return '<td>'+esc(v)+'</td>';}).join('')+'</tr>'+
+            (why?'<tr><td colspan="'+(choiceTable.headings.length+1)+'"><div class="usBlock '+bl+'">'+why+'</div></td></tr>':'');
         }
         return '<div class="usBlock ' + bl + '">' +
           '<button class="usOpt ' + cl + '" data-l="' + l + '" ' + (x ? 'disabled' : '') + '><span class="s-L">' + L(l) + '</span><span>' + rich(r.choices[l]) + '</span></button>' +
@@ -2341,13 +2361,41 @@
     var hand = BD && BD[q.id], bd = hand ? bdHand(q, hand) : bdAuto(q);
     return bd && bd.segs.length ? bd : null;
   }
+  /* Dec 30: the flowchart walks the reasoning: the clues, then the steps of
+     the explanation that link them to the answer, then the answer, then a
+     line on why each other choice falls out. */
+  function bdTrim(t, n) { t = plain(t).replace(/\s+/g, ' ').trim(); if (t.length <= n) return t; var c = t.slice(0, n); c = c.slice(0, c.lastIndexOf(' ')); return c.replace(/[,;:]$/, '') + '\u2026'; }
+  function bdSteps(q, bd) {
+    var r = q.raw, parts = bdMainParts(r), cr = r.choiceRationales || {};
+    var ks = bdKeys([r.choices[q.key], cr[q.key], parts.edu].join(' ')), clueK = {};
+    (bd ? bd.segs : []).forEach(function (sg) { if (sg.k === 'clue') (sg.hit || []).forEach(function (k) { clueK[k] = 1; }); });
+    var sents = bdSentences(parts.main).filter(function (x) { return x.length > 30 && !/^(?:Choice|Choices|\(Choice)/.test(x); });
+    var scored = sents.map(function (x, i) {
+      var k = bdKeys(x), sc = 0;
+      Object.keys(k).forEach(function (w) { if (ks[w]) sc += 2; if (clueK[w]) sc += 1; });
+      if (/\b(?:adverse|side effect|also used|other uses|in contrast|unlike)\b/i.test(x)) sc -= 2;
+      return { i: i, t: x, sc: sc };
+    }).filter(function (o) { return o.sc >= 3; });
+    scored.sort(function (a, b) { return b.sc - a.sc; });
+    return scored.slice(0, 3).sort(function (a, b) { return a.i - b.i; }).map(function (o) { return bdTrim(o.t, 170); });
+  }
   function bdFlowHtml(q, bd, L, RM) {
     var clues = [], r = q.raw, ans = (L ? L(q.key) : q.key) + '. ' + plain(r.choices[q.key] || '');
-    bd.segs.forEach(function (sg, i) { if (sg.k === 'clue') clues.push({ i: i, label: bdChipLabel(sg) }); });
-    return '<div class="bdFlow" role="img" aria-label="Clues leading to the answer"><div class="bdChips">' +
-      (bd.flow || clues.slice(0, 6).map(function (c) { return { n: c.i + 1, t: c.label }; })).map(function (c) { return '<span class="bdChip"><b>' + esc(String(c.n)) + '</b>' + esc(c.t) + '</span>'; }).join('') +
-      '</div><div class="bdArrow" aria-hidden="true">\u2193</div>' + (bd.mid ? '<div class="bdMid">' + rich(RM ? RM(bd.mid) : bd.mid) + '</div><div class="bdArrow" aria-hidden="true">\u2193</div>' : '') +
-      '<div class="bdAns">' + esc(ans) + '</div></div>';
+    if (bd) bd.segs.forEach(function (sg, i) { if (sg.k === 'clue') clues.push({ i: i, label: bdChipLabel(sg) }); });
+    var chips = bd ? (bd.flow || clues.slice(0, 6).map(function (c) { return { n: c.i + 1, t: c.label }; })) : [];
+    var steps = bd && bd.mid ? [plain(RM ? RM(bd.mid) : bd.mid)] : bdSteps(q, bd);
+    if (!steps.length && !chips.length) return '';
+    var out = '<div class="bdFlow" role="group" aria-label="How to reach the answer"><div class="bdFlowH">How to get there</div>';
+    var arrow = '<div class="bdArrow" aria-hidden="true">\u2193</div>';
+    if (chips.length) out += '<div class="bdChips">' + chips.map(function (c) { return '<span class="bdChip"><b>' + esc(String(c.n)) + '</b>' + esc(c.t) + '</span>'; }).join('') + '</div>' + arrow;
+    steps.forEach(function (t, i) { out += '<div class="bdMid"><span class="bdStepN">' + (i + 1) + '</span>' + esc(RM ? RM(t) : t) + '</div>' + arrow; });
+    out += '<div class="bdAns">' + esc(ans) + '</div>';
+    var cr = r.choiceRationales || {}, auth = r.authoredChoiceRationale || {};
+    var outs = (q.letters || Object.keys(r.choices)).filter(function (l) { return l !== q.key && auth[l] && plain(cr[l]).trim(); });
+    if (outs.length) out += '<div class="bdOut"><div class="bdOutH">Why the others fall out</div>' + outs.map(function (l) {
+      return '<div class="bdOutR"><b>' + esc(L ? L(l) : l) + '</b> ' + esc(bdTrim(RM ? RM(cr[l]) : cr[l], 130)) + '</div>';
+    }).sort().join('') + '</div>';
+    return out + '</div>';
   }
   function bdInline(q, L, RM) {
     var r = q.raw, st = String(r.stem || '');
@@ -2371,18 +2419,11 @@
   }
   function bdHtml(q, L, RM) {
     var r = q.raw;
-    if (q.open || plain(r.stem).length < 220) return '';
-    bdLoad();
-    var hand = BD && BD[q.id], bd = hand ? bdHand(q, hand) : bdAuto(q);
-    if (!bd || !bd.segs.length) return '';
-    var clues = [], html = '';
-    bd.segs.forEach(function (sg, i) { if (sg.k === 'clue') clues.push({ i: i, label: bdChipLabel(sg) }); });
-    var ans = (L ? L(q.key) : q.key) + '. ' + plain(r.choices[q.key] || '');
-    html += '<section class="usBd" aria-label="How the case leads to the answer">';
-    html += '<div class="bdFlow" role="img" aria-label="Clues leading to the answer"><div class="bdChips">' +
-      (bd.flow || clues.slice(0, 6).map(function (c) { return { n: c.i + 1, t: c.label }; })).map(function (c) { return '<span class="bdChip"><b>' + esc(String(c.n)) + '</b>' + esc(c.t) + '</span>'; }).join('') +
-      '</div><div class="bdArrow" aria-hidden="true">\u2193</div>' + (bd.mid ? '<div class="bdMid">' + rich(RM ? RM(bd.mid) : bd.mid) + '</div><div class="bdArrow" aria-hidden="true">\u2193</div>' : '') +
-      '<div class="bdAns">' + esc(ans) + '</div></div>';
+    if (q.open) return '';
+    var bd = plain(r.stem).length >= 220 ? bdData(q) : null;
+    var flow = bdFlowHtml(q, bd, L, RM);
+    if (!bd) return flow ? '<section class="usBd" aria-label="How to reach the answer">' + flow + '</section>' : '';
+    var ans = (L ? L(q.key) : q.key) + '. ' + plain(r.choices[q.key] || ''), html = '<section class="usBd" aria-label="How the case leads to the answer">' + flow;
     html += '<ol class="bdList">' + bd.segs.map(function (sg, i) {
       var tag = sg.k === 'clue' ? 'Key clue' : sg.k === 'ask' ? 'The question' : sg.k === 'trap' ? 'Distractor' : 'Case detail';
       var note = sg.k === 'ask' && !sg.n ? 'You\u2019re asked to decide this. The case points to <b>' + esc(ans) + '</b>.' : rich(RM ? RM(sg.n || '') : (sg.n || ''));

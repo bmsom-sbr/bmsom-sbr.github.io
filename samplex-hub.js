@@ -477,29 +477,36 @@
      words the answer turns on: words that the correct choice, its own
      explanation or the main explanation use, or exam qualifiers such as
      EXCEPT and NOT. Other underlines read as plain text. */
+  /* Underlines shown after answering: keep only the ones the answer turns on
+     (words in the key or any choice explanation, drug names, findings,
+     multi-word clue phrases, EXCEPT/NOT style qualifiers); drop the rest. */
   var UREL = null;
-  var U_QUAL = /\b(?:except|not|least|most|best|first|initial|next|true|false|correct|incorrect|false|wrong|never|always|only|unlikely|likely|contraindicated|avoid|should not|cannot|greater|less|equal)\b/i;
+  var U_QUAL = /\b(?:except|not|least|most|best|first|initial|next|true|false|correct|incorrect|wrong|never|always|only|unlikely|likely|contraindicated|avoid|cannot|greater|less|equal)\b/i;
   var U_GEN = {};
-  ('patient patients drug drugs medication medications agent agents effect effects adverse given give giving following appropriate diagnosed diagnosis present presents presented history year years old male female woman women child children treatment treat treated therapy used use using condition disease case clinical associated mechanism action actions type types which what most this that with from into have been known').split(' ').forEach(function (w) { U_GEN[w] = 1; });
-  function uKey(w) { w = String(w).toLowerCase().replace(/[^a-z0-9]/g, ''); if (w.length < 4 && !/\d/.test(w)) return ''; if (U_GEN[w]) return ''; w = w.replace(/(?:ies)$/, 'y').replace(/(?:ing|ed|es|s)$/, ''); return w.length < 3 ? '' : w.slice(0, 7); }
-  function uKeys(t) { var o = {}; String(t || '').replace(/<[^>]+>/g, ' ').split(/[^A-Za-z0-9]+/).forEach(function (w) { var k = uKey(w); if (k) o[k] = 1; }); return o; }
+  ('patient patients drug drugs medication medications agent agents effect effects adverse given give giving following appropriate diagnosed diagnosis present presents presented history year years old male female woman women child children treatment treat treated therapy used use using condition disease case clinical associated mechanism action actions type types which what most this that with from into have been known would could should also likely about after before because these those their there where when while other than then them they will such some more much very each both over under between during without within upon your does done being were found noted brought came started receiving receives undergoes reports').split(' ').forEach(function (w) { U_GEN[w] = 1; });
+  var U_GR = { '\u03b1': 'alpha', '\u03b2': 'beta', '\u03b3': 'gamma', '\u03b4': 'delta', '\u03ba': 'kappa', '\u03bc': 'mu', '\u2081': '1', '\u2082': '2', '\u2083': '3', '\u2084': '4' };
+  var U_DRUG = /(?:in|ine|ol|pril|sartan|mab|cept|azole|statin|pine|tide|one|ide|ate|pam|lam|vir|cycline|parin|xaban|gatran|platin|taxel|sone|trel|fen|amine|ium|il|ast|cin|oin|azine|apine|idone|afil|olone|terol|tropium|uride)$/i;
+  var U_FIND = /(?:emia|aemia|osis|itis|ia|axis|ing|algia|pathy|uria|rrhea|rrhoea|spasm|idrosis|cardia|tension|plegia|oma|ectomy|ism|ure|ness)$/i;
+  function uNorm(t) { return String(t || '').replace(/[\u03b1\u03b2\u03b3\u03b4\u03ba\u03bc\u2081\u2082\u2083\u2084]/g, function (c) { return U_GR[c]; }).replace(/<[^>]+>|\*\*|\\\(|\\\)/g, ' '); }
+  function uKey(w) { w = String(w).toLowerCase().replace(/[^a-z0-9]/g, ''); if (w.length < 4 && !/[a-z]\d|\d[a-z]/.test(w)) return ''; if (U_GEN[w] || /^\d+$/.test(w)) return ''; w = w.replace(/ies$/, 'y').replace(/(?:ing|ed|es|s)$/, ''); return w.length < 3 ? '' : w.slice(0, 6); }
+  function uKeys(t) { var o = {}; uNorm(t).split(/[^A-Za-z0-9]+/).forEach(function (w) { var k = uKey(w); if (k) o[k] = 1; }); return o; }
+  function uWordHit(t, re) { return t.trim().split(/\s+/).some(function (x) { x = x.replace(/[^A-Za-z]/g, ''); return x.length >= 6 && re.test(x); }); }
   function uRelSet(q) {
     try {
       var r = q && q.raw; if (!r) { UREL = null; return; }
-      var k = q.key, cr = r.choiceRationales || {}, ch = r.choices || {};
-      var parts = [r.rationale, r.explanation, r.educationalObjective, r.correctAnswerText];
-      String(k || '').split('').forEach(function (l) { parts.push(ch[l], cr[l]); });
+      var cr = r.choiceRationales || {}, ch = r.choices || {};
+      var parts = [q.key, r.rationale, r.explanation, r.educationalObjective, r.correctAnswerText, r.correctAnswer];
+      String(q.key || '').split('').forEach(function (l) { parts.push(ch[l]); });
+      Object.keys(cr).forEach(function (l) { parts.push(cr[l]); });
       UREL = uKeys(parts.join(' '));
-      if (!Object.keys(UREL).length) UREL = null;
+      if (Object.keys(UREL).length < 3) UREL = null;
     } catch (e) { UREL = null; }
   }
   function uFilter(value) {
     if (!UREL) return value;
     return String(value).replace(/(\*\*)?<u>([\s\S]*?)<\/u>(\*\*)?/g, function (m, a, inner, b) {
-      var txt = inner.replace(/<[^>]+>|\*\*/g, '');
-      if (U_QUAL.test(txt)) return m;
-      var ks = Object.keys(uKeys(txt));
-      if (ks.some(function (x) { return UREL[x]; })) return m;
+      var txt = inner.replace(/<[^>]+>|\*\*/g, ''), ks = Object.keys(uKeys(txt));
+      if (U_QUAL.test(txt) || ks.length >= 2 || (txt.trim().split(/\s+/).length <= 2 && uWordHit(txt, U_DRUG)) || uWordHit(txt, U_FIND) || ks.some(function (x) { return UREL[x]; })) return m;
       return (a && !b ? a : '') + inner + (b && !a ? b : '');
     });
   }

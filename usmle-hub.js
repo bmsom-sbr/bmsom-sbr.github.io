@@ -2240,7 +2240,7 @@
      parts. Each part says what it tells you and how it leads to the answer,
      under a small clues → answer diagram. A hand-written breakdown in
      /usmle/breakdown.json replaces the automatic one for that question. */
-  var BD_VER = '1', BD = null, BD_ASKED = false;
+  var BD_VER = '2', BD = null, BD_ASKED = false;
   function bdLoad() {
     if (BD || BD_ASKED) return; BD_ASKED = true;
     try {
@@ -2250,19 +2250,20 @@
     } catch (e) { BD = {}; }
   }
   var BD_STOP = {};
-  ('about above after again against also although among another because been before being below between both came comes come could does doing done down during each either even every following from further have having here hers himself however into itself just last least less like likely made many might more most much must near need next none other over past patient patients person same seen several shall should show shows showed since some such than that their them then there these they this those through times today under until upon very well were what when where which while whom whose will with within without would year years old woman man boy girl child infant mother father history physical examination exam reveals revealed following department emergency office clinic comes brought presents presented normal otherwise likely condition conditions change changes finding findings result results increase increased decrease decreased caused causes cause associated common commonly typically usually patient\u2019s').split(' ').forEach(function (w) { BD_STOP[w] = 1; });
+  ('about above after again against also although among another because been before being below between both came comes come could does doing done down during each either even every following from further have having here hers himself however into itself just last least less like likely made many might more most much must near need next none other over past patient patients person same seen several shall should show shows showed since some such than that their them then there these they this those through times today under until upon very well were what when where which while whom whose will with within without would year years old woman man boy girl child infant mother father history physical examination exam reveals revealed following department emergency office clinic comes brought presents presented normal otherwise likely condition conditions change changes finding findings result results increase increased decrease decreased caused causes cause associated common commonly typically usually patient\u2019s identified identify gene genes protein proteins mutation mutations cell cells level levels result shows show found reveal reveals performed perform test tested testing evaluated evaluation following significant several months weeks days hours history medical').split(' ').forEach(function (w) { BD_STOP[w] = 1; });
   function bdKey(w) {
     w = w.toLowerCase().replace(/[^a-z0-9]/g, '');
     if (!w || BD_STOP[w] || (w.length < 4 && !/\d/.test(w))) return '';
-    return w.length > 6 ? w.slice(0, 6) : w;
+    w = w.replace(/ies$/, 'y').replace(/(?:ing|ed|es|s)$/, '');
+    return w.length < 4 && !/\d/.test(w) ? '' : w;
   }
   function bdKeys(t) { var o = {}; String(t || '').split(/[^A-Za-z0-9]+/).forEach(function (w) { var k = bdKey(w); if (k) o[k] = 1; }); return o; }
   function bdSentences(t) {
     t = String(t || '').replace(/\r\n?/g, '\n').replace(/\s*\n\s*/g, ' ').replace(/\s{2,}/g, ' ').trim();
     if (!t) return [];
     var safe = t.replace(/\b(eg|ie|vs|Dr|Mr|Mrs|Ms|St|approx|no|Fig)\.\s/gi, function (m) { return m.replace('. ', '.\u0001'); })
-      .replace(/(\d)\.(\d)/g, '$1\u0002$2');
-    return safe.split(/(?<=[.?!]["”’')]?)\s+(?=["“(]?[A-Z0-9])/).map(function (x) { return x.replace(/\u0001/g, ' ').replace(/\u0002/g, '.').trim(); }).filter(Boolean);
+      .replace(/(\d)\.(\d)/g, '$1\u0002$2').replace(/([^.?!])\s+(?=(?:Which|What) (?:of the following|is the most)\b)/g, '$1\u0003');
+    return safe.split(/\u0003|(?<=[.?!]["”’')]?)\s+(?=["“(]?[A-Z0-9])/).map(function (x) { return x.replace(/\u0001/g, ' ').replace(/\u0002/g, '.').trim(); }).filter(Boolean);
   }
   function bdMainParts(r) {
     var main = plain(r.rationale || ''), edu = '';
@@ -2282,10 +2283,10 @@
       var sk = bdKeys(seg), best = -1, bestS = 0, bestHit = [];
       rs.forEach(function (x, j) {
         var xk = bdKeys(x), sc = 0, hit = [];
-        Object.keys(sk).forEach(function (k) { if (xk[k]) { sc += 1 + 0.5 / Math.sqrt(df[k] || 1); hit.push(k); } });
+        Object.keys(sk).forEach(function (k) { if (xk[k] && (df[k] || 0) <= 3) { sc += 1 + 0.5 / Math.sqrt(df[k] || 1); hit.push(k); } });
         if (sc > bestS) { bestS = sc; best = j; bestHit = hit; }
       });
-      if (best >= 0 && (bestHit.length >= 2 || (bestHit.length === 1 && (df[bestHit[0]] || 9) <= 2 && bestHit[0].length >= 6))) {
+      if (best >= 0 && (bestHit.length >= 2 || (bestHit.length === 1 && (df[bestHit[0]] || 9) <= 1 && bestHit[0].length >= 7))) {
         var n = used[best] !== undefined ? 'Points the same way as part ' + (used[best] + 1) + '.' : rs[best];
         if (used[best] === undefined) used[best] = i;
         out.push({ t: seg, k: 'clue', n: n, hit: bestHit });

@@ -1527,6 +1527,42 @@
         "page": 296,
         "sourceItem": "The Yellow Blanket Q96"
       }
+    ],
+    "MOCK-RECON-YELLOW-P298-Q131-IMA-COLLATERAL": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60298-1.jpg",
+        "phase": "rationale",
+        "caption": "Source diagram of colonic arterial collateral supply",
+        "page": 298,
+        "sourceItem": "The Yellow Blanket Q131"
+      }
+    ],
+    "MOCK-RECON-SIDDHI-P211-ACCESSORY-DUCT": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60299-1.jpg",
+        "phase": "rationale",
+        "caption": "Source diagram of the accessory pancreatic duct and minor papilla",
+        "page": 299,
+        "sourceItem": "The Yellow Blanket Q132"
+      }
+    ],
+    "MOCK-RECON-SIDDHI-P211-INGUINAL-RING": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60299-2.jpg",
+        "phase": "rationale",
+        "caption": "Source diagram of indirect inguinal hernia and inguinal rings",
+        "page": 299,
+        "sourceItem": "The Yellow Blanket Q133"
+      }
+    ],
+    "MOCK-RECON-YELLOW-P299-Q136-DH-DERMAL-PAPILLAE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60300-1.jpg",
+        "phase": "question",
+        "caption": "Clinical photograph from the source",
+        "page": 300,
+        "sourceItem": "The Yellow Blanket Q136"
+      }
     ]
   },
   "displayCorrections": {

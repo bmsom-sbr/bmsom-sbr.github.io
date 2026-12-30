@@ -491,6 +491,8 @@
   function uKey(w) { w = String(w).toLowerCase().replace(/[^a-z0-9]/g, ''); if (w.length < 4 && !/[a-z]\d|\d[a-z]/.test(w)) return ''; if (U_GEN[w] || /^\d+$/.test(w)) return ''; w = w.replace(/ies$/, 'y').replace(/(?:ing|ed|es|s)$/, ''); return w.length < 3 ? '' : w.slice(0, 6); }
   function uKeys(t) { var o = {}; uNorm(t).split(/[^A-Za-z0-9]+/).forEach(function (w) { var k = uKey(w); if (k) o[k] = 1; }); return o; }
   function uWordHit(t, re) { return t.trim().split(/\s+/).some(function (x) { x = x.replace(/[^A-Za-z]/g, ''); return x.length >= 6 && re.test(x); }); }
+  var U_CLASS = /^(?:anti[a-z-]*|[a-z-]*(?:agonists?|antagonists?|blockers?|inhibitors?|receptors?|adrenoceptors?|drugs?|agents?|kinetics?|infusion|nsaids?|anesthetics?|anaesthetics?|analgesics?|antibiotics?|diuretics?|steroids?|hormones?|peptides?|vasoactive|parasympathetic|sympathetic|mediates?|mediators?|pathway|eicosanoids?))$/i;
+  var UKEYW = {};
   function uRelSet(q) {
     try {
       var r = q && q.raw; if (!r) { UREL = null; return; }
@@ -498,6 +500,7 @@
       var parts = [q.key, r.rationale, r.explanation, r.educationalObjective, r.correctAnswerText, r.correctAnswer];
       String(q.key || '').split('').forEach(function (l) { parts.push(ch[l]); });
       Object.keys(cr).forEach(function (l) { parts.push(cr[l]); });
+      UKEYW = uKeys(String(q.key || '').split('').map(function (l) { return ch[l]; }).join(' ') + ' ' + (r.correctAnswerText || ''));
       UREL = uKeys(parts.join(' '));
       if (Object.keys(UREL).length < 3) UREL = null;
     } catch (e) { UREL = null; }
@@ -506,6 +509,7 @@
     if (!UREL) return value;
     return String(value).replace(/(\*\*)?<u>([\s\S]*?)<\/u>(\*\*)?/g, function (m, a, inner, b) {
       var txt = inner.replace(/<[^>]+>|\*\*/g, ''), ks = Object.keys(uKeys(txt));
+      if (ks.length === 1 && U_CLASS.test(txt.trim()) && !UKEYW[ks[0]]) return (a && !b ? a : '') + inner + (b && !a ? b : '');
       if (U_QUAL.test(txt) || ks.length >= 2 || (txt.trim().split(/\s+/).length <= 2 && uWordHit(txt, U_DRUG)) || uWordHit(txt, U_FIND) || ks.some(function (x) { return UREL[x]; })) return m;
       return (a && !b ? a : '') + inner + (b && !a ? b : '');
     });

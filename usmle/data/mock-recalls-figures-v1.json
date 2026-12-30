@@ -3323,6 +3323,69 @@
         "caption": "Source table comparing preclinical and clinical drug-development phases",
         "sourceItem": "Unnamed section (p. 382) Q110"
       }
+    ],
+    "MOCK-RECON-UNNAMED8-P411-Q112-BUPRENORPHINE-PRECIPITATED-WITHDRAWAL": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60411-2.jpg",
+        "page": 411,
+        "phase": "rationale",
+        "caption": "Source illustration of reduced receptor activation with partial agonist displacement",
+        "sourceItem": "Unnamed section (p. 382) Q112"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P411-Q113-FACTITIOUS-DISORDER-IMPOSED-ON-ANOTHER": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60412-1.jpg",
+        "page": 412,
+        "phase": "rationale",
+        "caption": "Source comparison table of types of elder abuse",
+        "sourceItem": "Unnamed section (p. 382) Q113"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P412-Q114-NORMAL-TWELVE-MONTH-DEVELOPMENT": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60412-2.jpg",
+        "page": 412,
+        "phase": "rationale",
+        "caption": "Source developmental milestones by age table",
+        "sourceItem": "Unnamed section (p. 382) Q114"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P412-Q115-POSTOPERATIVE-DELIRIUM": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60413-1.jpg",
+        "page": 413,
+        "phase": "rationale",
+        "caption": "Source table of predisposing and precipitating factors for delirium",
+        "sourceItem": "Unnamed section (p. 382) Q115"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P414-Q118-SMOKE-INHALATION-AIRWAY-CLEARANCE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60414-1.jpg",
+        "page": 414,
+        "phase": "rationale",
+        "caption": "Source smoke inhalation injury and respiratory consequences schematic",
+        "sourceItem": "Unnamed section (p. 382) Q118"
+      }
+    ],
+    "MOCK-RECON-UNNAMED9-P415-Q6-RECURRENT-APHTHOUS-ULCERS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60415-1.jpg",
+        "page": 415,
+        "phase": "question",
+        "caption": "Oral mucosal lesions",
+        "sourceItem": "Unnamed section (p. 415) Q6"
+      }
+    ],
+    "MOCK-RECON-V1-Q177": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60415-2.jpg",
+        "page": 415,
+        "phase": "rationale",
+        "caption": "Source oxidative-burst flow cytometry study plots",
+        "sourceItem": "Unnamed section (p. 415) Q9"
+      }
     ]
   },
   "displayCorrections": {

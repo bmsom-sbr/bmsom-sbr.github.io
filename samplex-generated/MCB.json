@@ -1,0 +1,3073 @@
+{
+  "v": 1,
+  "subject": "MCB",
+  "note": "Generated practice questions patterned on the samplex questions of each SBR concept. Not part of the question banks.",
+  "lessons": {
+    "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria": {
+      "MacConkey agar and lactose fermentation": [
+        {
+          "id": "GEN-MCB-PR2-001",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: pink colonies on MacConkey agar are surrounded by a hazy pink zone. Which component of the medium turns the colonies pink?",
+          "choices": {
+            "A": "Neutral red",
+            "B": "Crystal violet",
+            "C": "Bile salts",
+            "D": "Peptone"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Neutral red",
+          "rationale": "The pink color comes from **<u>neutral red</u>**, the pH indicator, as lactose fermentation makes acid.",
+          "choiceRationales": {
+            "A": "**<u>Neutral red</u>**: turns pink-red when lactose fermentation lowers the pH.",
+            "B": "**<u>Crystal violet</u>**: inhibits Gram-positive organisms; it is not the color indicator.",
+            "C": "**<u>Bile salts</u>**: inhibit Gram-positive organisms and may precipitate around strong fermenters, but the color itself is from the indicator.",
+            "D": "**<u>Peptone</u>**: is the nitrogen source, not an indicator."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-002",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: pale, colorless colonies grow on MacConkey agar from a urine culture, and the same isolate swarms on blood agar. Which organism is most consistent?",
+          "choices": {
+            "A": "Klebsiella pneumoniae",
+            "B": "Proteus mirabilis",
+            "C": "Escherichia coli",
+            "D": "Enterobacter cloacae"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Proteus mirabilis",
+          "rationale": "**<u>Proteus mirabilis</u>** is a **<u>non-lactose fermenter</u>** (colorless on MacConkey) that swarms on blood agar.",
+          "choiceRationales": {
+            "A": "**<u>Klebsiella pneumoniae</u>**: ferments lactose (pink, mucoid) and is nonmotile.",
+            "B": "**<u>Proteus mirabilis</u>**: does not ferment lactose, and its swarming on blood agar is characteristic.",
+            "C": "**<u>Escherichia coli</u>**: ferments lactose and gives pink colonies.",
+            "D": "**<u>Enterobacter cloacae</u>**: ferments lactose and gives pink colonies; it does not swarm."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-003",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: large, mucoid, pink colonies grow on MacConkey agar from a sputum culture. Which organism is most consistent?",
+          "choices": {
+            "A": "Pseudomonas aeruginosa",
+            "B": "Proteus mirabilis",
+            "C": "Klebsiella pneumoniae",
+            "D": "Shigella flexneri"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Klebsiella pneumoniae",
+          "rationale": "**<u>Klebsiella pneumoniae</u>** is an encapsulated **<u>lactose fermenter</u>**, so its colonies are pink and mucoid.",
+          "choiceRationales": {
+            "A": "**<u>Pseudomonas aeruginosa</u>**: does not ferment lactose; colonies are colorless, sometimes with blue-green pigment.",
+            "B": "**<u>Proteus mirabilis</u>**: does not ferment lactose; colonies are colorless.",
+            "C": "**<u>Klebsiella pneumoniae</u>**: has a large capsule (mucoid) and ferments lactose (pink).",
+            "D": "**<u>Shigella flexneri</u>**: does not ferment lactose; colonies are colorless."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex",
+          "imageFileId": "/lesson-notes/MCB/img/pracs2/078.webp"
+        },
+        {
+          "id": "GEN-MCB-PR2-004",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Which group lists only rapid lactose fermenters on MacConkey agar?",
+          "choices": {
+            "A": "Salmonella, Shigella, Proteus",
+            "B": "Pseudomonas, Proteus, Morganella",
+            "C": "Citrobacter, Serratia, Shigella sonnei",
+            "D": "E. coli, Klebsiella, Enterobacter"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "E. coli, Klebsiella, Enterobacter",
+          "rationale": "**<u>E. coli, Klebsiella and Enterobacter</u>** ferment lactose quickly and give pink colonies within a day.",
+          "choiceRationales": {
+            "A": "**<u>Salmonella, Shigella, Proteus</u>**: are non-lactose fermenters and give colorless colonies.",
+            "B": "**<u>Pseudomonas, Proteus, Morganella</u>**: do not ferment lactose; Pseudomonas does not ferment at all.",
+            "C": "**<u>Citrobacter, Serratia, Shigella sonnei</u>**: ferment lactose late or slowly, so they may look colorless on an early reading.",
+            "D": "**<u>E. coli, Klebsiella, Enterobacter</u>**: are the rapid lactose fermenters."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-005",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "In MacConkey agar, crystal violet and bile salts are added mainly to:",
+          "choices": {
+            "A": "Inhibit Gram-positive organisms",
+            "B": "Indicate a change in pH",
+            "C": "Supply the fermentable carbohydrate",
+            "D": "Detect hydrogen sulfide"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Inhibit Gram-positive organisms",
+          "rationale": "**<u>Crystal violet and bile salts</u>** make MacConkey selective by **<u>inhibiting Gram-positive</u>** organisms.",
+          "choiceRationales": {
+            "A": "**<u>Inhibit Gram-positive organisms</u>**: is the selective role of both agents.",
+            "B": "**<u>Indicate a change in pH</u>**: is the job of neutral red.",
+            "C": "**<u>Supply the fermentable carbohydrate</u>**: is the job of lactose.",
+            "D": "**<u>Detect hydrogen sulfide</u>**: MacConkey agar has no H2S indicator."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-006",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "A stool isolate looks colorless on MacConkey agar after 18 hours but turns pink after 48 hours. Which organism behaves this way?",
+          "choices": {
+            "A": "Escherichia coli",
+            "B": "Citrobacter freundii",
+            "C": "Klebsiella pneumoniae",
+            "D": "Salmonella Typhi"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Citrobacter freundii",
+          "rationale": "**<u>Citrobacter</u>** is a **<u>late lactose fermenter</u>**, so it can look colorless on an early reading.",
+          "choiceRationales": {
+            "A": "**<u>Escherichia coli</u>**: ferments lactose rapidly and is pink by 18–24 hours.",
+            "B": "**<u>Citrobacter freundii</u>**: ferments lactose slowly; the ONPG test detects its β-galactosidase early.",
+            "C": "**<u>Klebsiella pneumoniae</u>**: ferments lactose rapidly and is pink and mucoid by 18–24 hours.",
+            "D": "**<u>Salmonella Typhi</u>**: does not ferment lactose, even with longer incubation."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-007",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Pseudomonas aeruginosa on MacConkey agar typically appears as:",
+          "choices": {
+            "A": "Pink colonies with a bile precipitate",
+            "B": "Colonies with black centers",
+            "C": "Colorless colonies, sometimes tinted blue-green",
+            "D": "Dark colonies with a green metallic sheen like E. coli"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Colorless colonies, sometimes tinted blue-green",
+          "rationale": "**<u>Pseudomonas aeruginosa</u>** does not ferment lactose, so colonies are **<u>colorless</u>**, sometimes tinted by its **<u>pyocyanin</u>** pigment.",
+          "choiceRationales": {
+            "A": "**<u>Pink colonies with a bile precipitate</u>**: fits a strong lactose fermenter such as E. coli.",
+            "B": "**<u>Colonies with black centers</u>**: requires an H2S indicator, which MacConkey agar lacks.",
+            "C": "**<u>Colorless colonies, sometimes tinted blue-green</u>**: fits a nonfermenter whose own pigment may tint the colonies.",
+            "D": "**<u>Dark colonies with a green metallic sheen like E. coli</u>**: is an EMB finding for E. coli."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-008",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Which member of the Enterobacterales does NOT typically grow as pink colonies on MacConkey agar?",
+          "choices": {
+            "A": "Escherichia coli",
+            "B": "Enterobacter cloacae",
+            "C": "Klebsiella aerogenes",
+            "D": "Shigella dysenteriae"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "Shigella dysenteriae",
+          "rationale": "**<u>Shigella</u>** does not ferment lactose, so its colonies are colorless.",
+          "choiceRationales": {
+            "A": "**<u>Escherichia coli</u>**: ferments lactose (pink).",
+            "B": "**<u>Enterobacter cloacae</u>**: ferments lactose (pink).",
+            "C": "**<u>Klebsiella aerogenes</u>**: ferments lactose (pink).",
+            "D": "**<u>Shigella dysenteriae</u>**: does not ferment lactose (colorless)."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        }
+      ],
+      "Eosin methylene blue agar": [
+        {
+          "id": "GEN-MCB-PR2-009",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: colonies on eosin methylene blue agar show a green metallic sheen. What does the sheen indicate?",
+          "choices": {
+            "A": "Rapid, strong lactose fermentation",
+            "B": "Production of hydrogen sulfide from thiosulfate",
+            "C": "Fermentation of sucrose only",
+            "D": "Failure to ferment sorbitol"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Rapid, strong lactose fermentation",
+          "rationale": "The **<u>green metallic sheen</u>** forms when strong acid from **<u>rapid lactose fermentation</u>** precipitates the dyes, typical of E. coli.",
+          "choiceRationales": {
+            "A": "**<u>Rapid, strong lactose fermentation</u>**: makes enough acid to precipitate the eosin–methylene blue complex.",
+            "B": "**<u>Production of hydrogen sulfide from thiosulfate</u>**: needs an iron indicator, which EMB lacks.",
+            "C": "**<u>Fermentation of sucrose only</u>**: is read on TCBS, not EMB.",
+            "D": "**<u>Failure to ferment sorbitol</u>**: is read on sorbitol MacConkey."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-010",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "The two dyes of EMB agar are:",
+          "choices": {
+            "A": "Crystal violet and neutral red",
+            "B": "Eosin Y and methylene blue",
+            "C": "Bromothymol blue and acid fuchsin",
+            "D": "Malachite green and carbol fuchsin"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Eosin Y and methylene blue",
+          "rationale": "EMB contains **<u>eosin Y and methylene blue</u>**, which inhibit Gram-positive organisms and indicate lactose fermentation.",
+          "choiceRationales": {
+            "A": "**<u>Crystal violet and neutral red</u>**: are the MacConkey agents.",
+            "B": "**<u>Eosin Y and methylene blue</u>**: are the EMB dyes.",
+            "C": "**<u>Bromothymol blue and acid fuchsin</u>**: are the Hektoen enteric agar indicators.",
+            "D": "**<u>Malachite green and carbol fuchsin</u>**: belong to Löwenstein–Jensen medium and the acid-fast stain."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-011",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: mucoid pink-purple colonies without a metallic sheen grow on EMB from a urine culture. Which organism is most consistent?",
+          "choices": {
+            "A": "Escherichia coli",
+            "B": "Salmonella Typhimurium",
+            "C": "Klebsiella pneumoniae",
+            "D": "Proteus vulgaris"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Klebsiella pneumoniae",
+          "rationale": "**<u>Klebsiella pneumoniae</u>** ferments lactose but gives **<u>mucoid pink-purple</u>** colonies, usually without the strong sheen of E. coli.",
+          "choiceRationales": {
+            "A": "**<u>Escherichia coli</u>**: usually gives the green metallic sheen.",
+            "B": "**<u>Salmonella Typhimurium</u>**: does not ferment lactose; colonies are colorless.",
+            "C": "**<u>Klebsiella pneumoniae</u>**: is mucoid and lactose positive, usually without sheen.",
+            "D": "**<u>Proteus vulgaris</u>**: does not ferment lactose; colonies are colorless."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-012",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "On EMB agar, a non-lactose fermenter such as Salmonella grows as:",
+          "choices": {
+            "A": "Colonies with a green metallic sheen",
+            "B": "Dark purple colonies with black centers",
+            "C": "Pink mucoid colonies",
+            "D": "Colorless or pale amber colonies"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "Colorless or pale amber colonies",
+          "rationale": "**<u>Non-lactose fermenters</u>** make no acid, so their colonies stay **<u>colorless or pale</u>** on EMB.",
+          "choiceRationales": {
+            "A": "**<u>Colonies with a green metallic sheen</u>**: fits rapid lactose fermentation (E. coli).",
+            "B": "**<u>Dark purple colonies with black centers</u>**: fits a lactose fermenter; EMB has no H2S indicator.",
+            "C": "**<u>Pink mucoid colonies</u>**: fits Klebsiella, a lactose fermenter.",
+            "D": "**<u>Colorless or pale amber colonies</u>**: fits a non-lactose fermenter."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-013",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Besides showing lactose fermentation, the dyes of EMB agar also:",
+          "choices": {
+            "A": "Inhibit Gram-positive organisms",
+            "B": "Supply the X factor",
+            "C": "Detect urease activity in the colonies",
+            "D": "Bind iron for H2S detection"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Inhibit Gram-positive organisms",
+          "rationale": "**<u>Eosin and methylene blue</u>** also make the medium selective by **<u>inhibiting Gram-positive</u>** organisms.",
+          "choiceRationales": {
+            "A": "**<u>Inhibit Gram-positive organisms</u>**: is the selective role of the dyes.",
+            "B": "**<u>Supply the X factor</u>**: comes from heated blood in chocolate agar.",
+            "C": "**<u>Detect urease activity in the colonies</u>**: is read with phenol red in urea agar.",
+            "D": "**<u>Bind iron for H2S detection</u>**: needs an iron salt, which EMB lacks."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        }
+      ],
+      "Salmonella–Shigella agar and other enteric media": [
+        {
+          "id": "GEN-MCB-PR2-014",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: on Salmonella–Shigella agar, colorless colonies have black centers. What produces the black centers?",
+          "choices": {
+            "A": "Acid from lactose fermentation",
+            "B": "H2S reacting with ferric citrate",
+            "C": "Reduction of bismuth sulfite",
+            "D": "Bile salts precipitated around colonies"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "H2S reacting with ferric citrate",
+          "rationale": "**<u>H2S</u>** from thiosulfate reacts with **<u>ferric citrate</u>** to form black iron sulfide, as in Salmonella.",
+          "choiceRationales": {
+            "A": "**<u>Acid from lactose fermentation</u>**: would turn colonies pink, not black.",
+            "B": "**<u>H2S reacting with ferric citrate</u>**: forms black iron sulfide in the colony.",
+            "C": "**<u>Reduction of bismuth sulfite</u>**: happens on bismuth sulfite agar, not SSA.",
+            "D": "**<u>Bile salts precipitated around colonies</u>**: may form a haze around strong lactose fermenters, not black centers."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-015",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Which agent of Salmonella–Shigella agar suppresses coliforms and Proteus swarming?",
+          "choices": {
+            "A": "Neutral red indicator",
+            "B": "Lactose",
+            "C": "Brilliant green",
+            "D": "Ferric citrate"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Brilliant green",
+          "rationale": "**<u>Brilliant green</u>**, with bile salts and sodium citrate, suppresses coliforms, Gram-positive flora and Proteus swarming.",
+          "choiceRationales": {
+            "A": "**<u>Neutral red indicator</u>**: is the pH indicator.",
+            "B": "**<u>Lactose</u>**: is the differential sugar.",
+            "C": "**<u>Brilliant green</u>**: is one of the selective agents.",
+            "D": "**<u>Ferric citrate</u>**: is the H2S indicator."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-016",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "On Hektoen enteric agar, green-blue colonies WITHOUT black centers suggest:",
+          "choices": {
+            "A": "Salmonella",
+            "B": "Escherichia coli",
+            "C": "Klebsiella",
+            "D": "Shigella"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "Shigella",
+          "rationale": "**<u>Shigella</u>** does not ferment the sugars of HEA and makes no H2S, so colonies are green without black centers.",
+          "choiceRationales": {
+            "A": "**<u>Salmonella</u>**: is usually green-blue with black centers from H2S.",
+            "B": "**<u>Escherichia coli</u>**: ferments the sugars and gives orange colonies.",
+            "C": "**<u>Klebsiella</u>**: ferments the sugars and gives salmon-yellow colonies.",
+            "D": "**<u>Shigella</u>**: is green-blue and H2S negative."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-017",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Orange or salmon colonies on Hektoen enteric agar mean the organism:",
+          "choices": {
+            "A": "Fermented lactose, sucrose or salicin",
+            "B": "Produced hydrogen sulfide from thiosulfate",
+            "C": "Decarboxylated lysine",
+            "D": "Reduced bismuth salts"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Fermented lactose, sucrose or salicin",
+          "rationale": "On HEA, **<u>fermentation of lactose, sucrose or salicin</u>** makes acid, which turns the indicators orange or salmon.",
+          "choiceRationales": {
+            "A": "**<u>Fermented lactose, sucrose or salicin</u>**: is the cause of orange or salmon colonies.",
+            "B": "**<u>Produced hydrogen sulfide from thiosulfate</u>**: gives black centers.",
+            "C": "**<u>Decarboxylated lysine</u>**: is not read on HEA.",
+            "D": "**<u>Reduced bismuth salts</u>**: happens on bismuth sulfite agar."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-018",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "On XLD agar, red colonies with black centers are most consistent with:",
+          "choices": {
+            "A": "Escherichia coli",
+            "B": "Salmonella enterica",
+            "C": "Shigella sonnei",
+            "D": "Klebsiella pneumoniae"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Salmonella enterica",
+          "rationale": "**<u>Salmonella</u>** ferments xylose, then decarboxylates lysine so the colony turns red again, and its **<u>H2S</u>** gives black centers.",
+          "choiceRationales": {
+            "A": "**<u>Escherichia coli</u>**: ferments xylose, lactose and sucrose, giving yellow colonies.",
+            "B": "**<u>Salmonella enterica</u>**: is red with black centers.",
+            "C": "**<u>Shigella sonnei</u>**: is red without black centers (no H2S).",
+            "D": "**<u>Klebsiella pneumoniae</u>**: ferments the sugars, giving yellow colonies."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-019",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Why do Shigella colonies stay red on XLD agar?",
+          "choices": {
+            "A": "Shigella produces hydrogen sulfide",
+            "B": "Shigella decarboxylates ornithine",
+            "C": "Shigella does not ferment xylose",
+            "D": "Shigella ferments lactose late"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Shigella does not ferment xylose",
+          "rationale": "**<u>Shigella</u>** does not ferment **<u>xylose</u>**, so no acid forms and the phenol red stays red.",
+          "choiceRationales": {
+            "A": "**<u>Shigella produces hydrogen sulfide</u>**: is wrong; Shigella makes no H2S.",
+            "B": "**<u>Shigella decarboxylates ornithine</u>**: S. sonnei does, but XLD has no ornithine.",
+            "C": "**<u>Shigella does not ferment xylose</u>**: is the reason the colonies stay red.",
+            "D": "**<u>Shigella ferments lactose late</u>**: late lactose fermentation would turn colonies yellow, not keep them red."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-020",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Black colonies with a metallic sheen on bismuth sulfite agar are typical of:",
+          "choices": {
+            "A": "Shigella sonnei",
+            "B": "Escherichia coli",
+            "C": "Vibrio cholerae",
+            "D": "Salmonella Typhi"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "Salmonella Typhi",
+          "rationale": "**<u>Bismuth sulfite agar</u>** isolates **<u>Salmonella Typhi</u>**, whose H2S and reduction of bismuth make black, shiny colonies.",
+          "choiceRationales": {
+            "A": "**<u>Shigella sonnei</u>**: makes no H2S, and its growth is suppressed.",
+            "B": "**<u>Escherichia coli</u>**: is suppressed by bismuth sulfite and brilliant green.",
+            "C": "**<u>Vibrio cholerae</u>**: is isolated on TCBS.",
+            "D": "**<u>Salmonella Typhi</u>**: gives black colonies with a metallic sheen."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-021",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Selenite F broth is used in stool culture to:",
+          "choices": {
+            "A": "Enrich Salmonella before plating",
+            "B": "Show lactose fermentation by color",
+            "C": "Detect H2S as a black precipitate",
+            "D": "Support Legionella growth"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Enrich Salmonella before plating",
+          "rationale": "**<u>Selenite F</u>** is a selective **<u>enrichment broth</u>** for Salmonella; it is not a differential color medium.",
+          "choiceRationales": {
+            "A": "**<u>Enrich Salmonella before plating</u>**: sodium selenite holds back competing flora so Salmonella can be recovered.",
+            "B": "**<u>Show lactose fermentation by color</u>**: it has no differential color reaction.",
+            "C": "**<u>Detect H2S as a black precipitate</u>**: it has no H2S indicator.",
+            "D": "**<u>Support Legionella growth</u>**: Legionella needs BCYE."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        }
+      ],
+      "Sorbitol MacConkey and E. coli O157:H7": [
+        {
+          "id": "GEN-MCB-PR2-022",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: a sorbitol MacConkey plate shows pink colonies on half A and colorless colonies on half B. Which half fits E. coli O157:H7?",
+          "choices": {
+            "A": "Half A",
+            "B": "Half B",
+            "C": "Both halves",
+            "D": "Neither half"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Half B",
+          "rationale": "Typical **<u>E. coli O157:H7</u>** does **<u>not ferment sorbitol</u>**, so its colonies stay colorless.",
+          "choiceRationales": {
+            "A": "**<u>Half A</u>**: pink colonies are sorbitol fermenters, like most E. coli.",
+            "B": "**<u>Half B</u>**: colorless colonies fit a sorbitol nonfermenter such as O157:H7.",
+            "C": "**<u>Both halves</u>**: only the colorless half fits.",
+            "D": "**<u>Neither half</u>**: the colorless half fits O157:H7."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex",
+          "imageFileId": "/lesson-notes/MCB/img/pracs2/025.webp"
+        },
+        {
+          "id": "GEN-MCB-PR2-023",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "In sorbitol MacConkey agar, the lactose of standard MacConkey is replaced by:",
+          "choices": {
+            "A": "Sucrose",
+            "B": "Sorbitol",
+            "C": "Xylose",
+            "D": "Mannitol"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Sorbitol",
+          "rationale": "**<u>Sorbitol</u>** replaces lactose so the sorbitol-negative O157:H7 stands out.",
+          "choiceRationales": {
+            "A": "**<u>Sucrose</u>**: is the sugar of TCBS.",
+            "B": "**<u>Sorbitol</u>**: is the substituted sugar.",
+            "C": "**<u>Xylose</u>**: is a sugar of XLD.",
+            "D": "**<u>Mannitol</u>**: is used in mannitol salt agar for staphylococci."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-024",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "A colorless colony picked from sorbitol MacConkey agar is next tested to confirm E. coli O157:H7 with:",
+          "choices": {
+            "A": "Kovac reagent",
+            "B": "Ferric chloride",
+            "C": "O157 antiserum agglutination",
+            "D": "Oxidase reagent on filter paper"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "O157 antiserum agglutination",
+          "rationale": "Colorless SMAC colonies are presumptive; **<u>O157 antigen testing</u>** (latex agglutination), with Shiga toxin testing, confirms.",
+          "choiceRationales": {
+            "A": "**<u>Kovac reagent</u>**: detects indole; most E. coli are positive, so it does not confirm O157.",
+            "B": "**<u>Ferric chloride</u>**: is used for the PAD test.",
+            "C": "**<u>O157 antiserum agglutination</u>**: detects the O157 antigen.",
+            "D": "**<u>Oxidase reagent on filter paper</u>**: E. coli is oxidase negative, so it does not confirm O157."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-025",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "E. coli O157:H7 infection is classically associated with:",
+          "choices": {
+            "A": "Painless rice-water diarrhea",
+            "B": "Typhoid fever",
+            "C": "Ecthyma gangrenosum",
+            "D": "Hemolytic uremic syndrome"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "Hemolytic uremic syndrome",
+          "rationale": "**<u>Enterohemorrhagic E. coli O157:H7</u>** makes **<u>Shiga toxin</u>**, causing bloody diarrhea and hemolytic uremic syndrome.",
+          "choiceRationales": {
+            "A": "**<u>Painless rice-water diarrhea</u>**: is cholera.",
+            "B": "**<u>Typhoid fever</u>**: is Salmonella Typhi.",
+            "C": "**<u>Ecthyma gangrenosum</u>**: is invasive Pseudomonas infection.",
+            "D": "**<u>Hemolytic uremic syndrome</u>**: follows Shiga toxin damage to kidney vessels."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        }
+      ],
+      "Proteus swarming on blood agar": [
+        {
+          "id": "GEN-MCB-PR2-026",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: thin, concentric waves of growth cover the whole blood agar plate instead of isolated colonies. Which organism is this?",
+          "choices": {
+            "A": "Proteus mirabilis",
+            "B": "Klebsiella pneumoniae",
+            "C": "Serratia marcescens",
+            "D": "Escherichia coli"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Proteus mirabilis",
+          "rationale": "Concentric waves across the plate are **<u>swarming</u>**, characteristic of **<u>Proteus</u>**.",
+          "choiceRationales": {
+            "A": "**<u>Proteus mirabilis</u>**: swarms on noninhibitory solid media.",
+            "B": "**<u>Klebsiella pneumoniae</u>**: is nonmotile and grows as mucoid colonies.",
+            "C": "**<u>Serratia marcescens</u>**: is motile but does not swarm; some strains are red.",
+            "D": "**<u>Escherichia coli</u>**: forms discrete colonies."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex",
+          "imageFileId": "/lesson-notes/MCB/img/pracs2/021.webp"
+        },
+        {
+          "id": "GEN-MCB-PR2-027",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Proteus swarms on blood agar because of its:",
+          "choices": {
+            "A": "Polysaccharide capsule",
+            "B": "Peritrichous flagella",
+            "C": "Polar flagellum",
+            "D": "Urease activity"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Peritrichous flagella",
+          "rationale": "**<u>Peritrichous flagella</u>** let Proteus move in waves over the agar surface.",
+          "choiceRationales": {
+            "A": "**<u>Polysaccharide capsule</u>**: Klebsiella's capsule makes colonies mucoid, not motile.",
+            "B": "**<u>Peritrichous flagella</u>**: drive swarming motility.",
+            "C": "**<u>Polar flagellum</u>**: gives Vibrio its darting motility.",
+            "D": "**<u>Urease activity</u>**: makes alkaline urine and stones, not swarming."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-028",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: red colonies grow on a nutrient agar plate incubated at room temperature. Which organism is most consistent?",
+          "choices": {
+            "A": "Pseudomonas aeruginosa",
+            "B": "Proteus vulgaris",
+            "C": "Serratia marcescens",
+            "D": "Klebsiella pneumoniae"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Serratia marcescens",
+          "rationale": "Some **<u>Serratia marcescens</u>** strains make the red pigment **<u>prodigiosin</u>**, best at room temperature.",
+          "choiceRationales": {
+            "A": "**<u>Pseudomonas aeruginosa</u>**: makes blue-green pyocyanin; red pyorubin is uncommon.",
+            "B": "**<u>Proteus vulgaris</u>**: swarms and has no pigment.",
+            "C": "**<u>Serratia marcescens</u>**: makes red prodigiosin.",
+            "D": "**<u>Klebsiella pneumoniae</u>**: has no pigment."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-029",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: a blue-green pigment spreads into the nutrient agar around flat colonies with a grape-like odor. Which organism is most consistent?",
+          "choices": {
+            "A": "Serratia marcescens",
+            "B": "Chromobacterium violaceum",
+            "C": "Escherichia coli",
+            "D": "Pseudomonas aeruginosa"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "Pseudomonas aeruginosa",
+          "rationale": "The diffusible **<u>blue-green pigment</u> (pyocyanin with pyoverdine)** and fruity odor point to **<u>Pseudomonas aeruginosa</u>**.",
+          "choiceRationales": {
+            "A": "**<u>Serratia marcescens</u>**: red pigment stays with the colonies.",
+            "B": "**<u>Chromobacterium violaceum</u>**: makes a violet pigment (violacein), not a diffusible blue-green one.",
+            "C": "**<u>Escherichia coli</u>**: has no pigment.",
+            "D": "**<u>Pseudomonas aeruginosa</u>**: makes diffusible pyocyanin and pyoverdine."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-030",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Which Pseudomonas aeruginosa pigment fluoresces yellow-green under ultraviolet light?",
+          "choices": {
+            "A": "Pyoverdine",
+            "B": "Pyocyanin",
+            "C": "Pyorubin",
+            "D": "Pyomelanin"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Pyoverdine",
+          "rationale": "**<u>Pyoverdine</u>** is the yellow-green, **<u>fluorescent</u>** iron-binding pigment.",
+          "choiceRationales": {
+            "A": "**<u>Pyoverdine</u>**: is yellow-green and fluorescent.",
+            "B": "**<u>Pyocyanin</u>**: is blue and does not fluoresce.",
+            "C": "**<u>Pyorubin</u>**: is dark red.",
+            "D": "**<u>Pyomelanin</u>**: is brown-black."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        }
+      ],
+      "TCBS agar and Vibrio": [
+        {
+          "id": "GEN-MCB-PR2-031",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: yellow colonies grow on TCBS agar from rice-water stool. The yellow color shows fermentation of:",
+          "choices": {
+            "A": "Lactose",
+            "B": "Sucrose",
+            "C": "Glucose only",
+            "D": "Sorbitol"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Sucrose",
+          "rationale": "On TCBS, **<u>sucrose</u>** fermentation makes acid and turns bromothymol blue **<u>yellow</u>**, as with V. cholerae.",
+          "choiceRationales": {
+            "A": "**<u>Lactose</u>**: TCBS has no lactose.",
+            "B": "**<u>Sucrose</u>**: is the differential sugar of TCBS.",
+            "C": "**<u>Glucose only</u>**: glucose is not the differential sugar.",
+            "D": "**<u>Sorbitol</u>**: is the sugar of sorbitol MacConkey."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-032",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Which pair of Vibrio species typically gives green (sucrose-negative) colonies on TCBS?",
+          "choices": {
+            "A": "V. cholerae and V. alginolyticus",
+            "B": "V. cholerae O1 and V. cholerae O139 strains",
+            "C": "V. parahaemolyticus and V. vulnificus",
+            "D": "V. alginolyticus and V. fluvialis"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "V. parahaemolyticus and V. vulnificus",
+          "rationale": "**<u>V. parahaemolyticus and V. vulnificus</u>** usually do not ferment sucrose, so their colonies stay green.",
+          "choiceRationales": {
+            "A": "**<u>V. cholerae and V. alginolyticus</u>**: both ferment sucrose (yellow).",
+            "B": "**<u>V. cholerae O1 and V. cholerae O139 strains</u>**: both ferment sucrose (yellow).",
+            "C": "**<u>V. parahaemolyticus and V. vulnificus</u>**: are both sucrose negative (green).",
+            "D": "**<u>V. alginolyticus and V. fluvialis</u>**: both ferment sucrose (yellow)."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-033",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "The high pH (about 8.6) of TCBS agar mainly:",
+          "choices": {
+            "A": "Turns every colony yellow regardless of sugar",
+            "B": "Supplies X and V factors",
+            "C": "Detects hydrogen sulfide",
+            "D": "Favors Vibrio over other gut flora"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "Favors Vibrio over other gut flora",
+          "rationale": "**<u>Alkaline pH</u>**, with bile salts and citrate, **<u>favors Vibrio</u>** and holds back other enteric flora.",
+          "choiceRationales": {
+            "A": "**<u>Turns every colony yellow regardless of sugar</u>**: yellow comes from sucrose fermentation, not from pH alone.",
+            "B": "**<u>Supplies X and V factors</u>**: these come from heated blood in chocolate agar.",
+            "C": "**<u>Detects hydrogen sulfide</u>**: TCBS has thiosulfate and ferric citrate, but its main point is Vibrio selection.",
+            "D": "**<u>Favors Vibrio over other gut flora</u>**: Vibrio tolerate alkaline pH; most other gut flora do not."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-034",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Before plating on TCBS, stool for Vibrio may be enriched in:",
+          "choices": {
+            "A": "Alkaline peptone water",
+            "B": "Selenite F broth",
+            "C": "Middlebrook 7H9 liquid broth",
+            "D": "Thioglycollate broth"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Alkaline peptone water",
+          "rationale": "**<u>Alkaline peptone water</u>** is the enrichment broth for Vibrio.",
+          "choiceRationales": {
+            "A": "**<u>Alkaline peptone water</u>**: enriches Vibrio.",
+            "B": "**<u>Selenite F broth</u>**: enriches Salmonella.",
+            "C": "**<u>Middlebrook 7H9 liquid broth</u>**: is a mycobacterial broth.",
+            "D": "**<u>Thioglycollate broth</u>**: is a general broth for anaerobes and aerobes."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-035",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: a Gram stain of rice-water stool shows curved, comma-shaped Gram-negative rods with darting motility on wet mount. Identify the genus.",
+          "choices": {
+            "A": "Campylobacter",
+            "B": "Vibrio",
+            "C": "Proteus",
+            "D": "Pseudomonas"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Vibrio",
+          "rationale": "**<u>Vibrio</u>** are **<u>curved Gram-negative rods</u>** with a polar flagellum and darting motility.",
+          "choiceRationales": {
+            "A": "**<u>Campylobacter</u>**: is curved (gull-wing) but causes bloody diarrhea, not rice-water stool.",
+            "B": "**<u>Vibrio</u>**: fits curved rods, darting motility and rice-water stool.",
+            "C": "**<u>Proteus</u>**: is a straight rod that swarms.",
+            "D": "**<u>Pseudomonas</u>**: is a straight rod and a nonfermenter."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-036",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Cholera toxin causes rice-water stool by:",
+          "choices": {
+            "A": "Inhibiting elongation factor 2",
+            "B": "Invading M cells of Peyer patches",
+            "C": "Raising cAMP in intestinal cells",
+            "D": "Cleaving synaptobrevin"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Raising cAMP in intestinal cells",
+          "rationale": "Cholera toxin ADP-ribosylates Gs, **<u>raising cAMP</u>**, so chloride and water pour into the gut lumen.",
+          "choiceRationales": {
+            "A": "**<u>Inhibiting elongation factor 2</u>**: is exotoxin A of Pseudomonas (and diphtheria toxin).",
+            "B": "**<u>Invading M cells of Peyer patches</u>**: is how Shigella and Salmonella enter.",
+            "C": "**<u>Raising cAMP in intestinal cells</u>**: drives chloride and water secretion.",
+            "D": "**<u>Cleaving synaptobrevin</u>**: is the action of tetanus and botulinum toxins."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-037",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Vibrio differ from the Enterobacterales because Vibrio are:",
+          "choices": {
+            "A": "Lactose fermenters",
+            "B": "Nonmotile",
+            "C": "Gram-positive",
+            "D": "Oxidase positive"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "Oxidase positive",
+          "rationale": "**<u>Vibrio are oxidase positive</u>**; Enterobacterales are oxidase negative.",
+          "choiceRationales": {
+            "A": "**<u>Lactose fermenters</u>**: most Vibrio do not ferment lactose.",
+            "B": "**<u>Nonmotile</u>**: Vibrio are actively motile.",
+            "C": "**<u>Gram-positive</u>**: Vibrio are Gram-negative.",
+            "D": "**<u>Oxidase positive</u>**: is the key separating test."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-038",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "The vibriostatic agent O/129 helps separate:",
+          "choices": {
+            "A": "Vibrio cholerae from Aeromonas",
+            "B": "Escherichia coli from Shigella species",
+            "C": "Neisseria from Moraxella",
+            "D": "M. tuberculosis from M. bovis"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Vibrio cholerae from Aeromonas",
+          "rationale": "**<u>V. cholerae</u>** is usually **<u>O/129 susceptible</u>** while Aeromonas is resistant.",
+          "choiceRationales": {
+            "A": "**<u>Vibrio cholerae from Aeromonas</u>**: is the use of O/129.",
+            "B": "**<u>Escherichia coli from Shigella species</u>**: is done with biochemical and serologic tests.",
+            "C": "**<u>Neisseria from Moraxella</u>**: is done with carbohydrate and DNase tests.",
+            "D": "**<u>M. tuberculosis from M. bovis</u>**: is done with pyrazinamidase and niacin."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        }
+      ],
+      "TSI and LIA reactions": [
+        {
+          "id": "GEN-MCB-PR2-039",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: in a row of TSI tubes, the fourth tube from the left has a yellow slant, a yellow butt and cracks in the agar. How is it read?",
+          "choices": {
+            "A": "K/A, no gas",
+            "B": "A/A with gas",
+            "C": "K/K",
+            "D": "K/A with H2S"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "A/A with gas",
+          "rationale": "Yellow slant and butt mean **<u>A/A</u>** (glucose plus lactose and/or sucrose); cracks mean **<u>gas</u>**.",
+          "choiceRationales": {
+            "A": "**<u>K/A, no gas</u>**: would show a red slant.",
+            "B": "**<u>A/A with gas</u>**: fits a yellow slant, yellow butt and cracks.",
+            "C": "**<u>K/K</u>**: would be red throughout.",
+            "D": "**<u>K/A with H2S</u>**: would show a red slant and blackening."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex",
+          "imageFileId": "/lesson-notes/MCB/img/pracs2/031.webp"
+        },
+        {
+          "id": "GEN-MCB-PR2-040",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: in the same row of TSI tubes, the rightmost tube has a red slant and a black butt. Which organism is most consistent?",
+          "choices": {
+            "A": "Escherichia coli",
+            "B": "Shigella sonnei",
+            "C": "Salmonella enterica",
+            "D": "Pseudomonas aeruginosa"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Salmonella enterica",
+          "rationale": "Red slant with black butt is **<u>K/A with H2S</u>**, the usual **<u>Salmonella</u>** pattern; a black butt is read as acid.",
+          "choiceRationales": {
+            "A": "**<u>Escherichia coli</u>**: is A/A with gas and no H2S.",
+            "B": "**<u>Shigella sonnei</u>**: is K/A without H2S.",
+            "C": "**<u>Salmonella enterica</u>**: is K/A with H2S.",
+            "D": "**<u>Pseudomonas aeruginosa</u>**: is K/K, a nonfermenter."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex",
+          "imageFileId": "/lesson-notes/MCB/img/pracs2/031.webp"
+        },
+        {
+          "id": "GEN-MCB-PR2-041",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "A K/K (red slant, red butt) TSI reaction suggests:",
+          "choices": {
+            "A": "A glucose-only fermenter",
+            "B": "A lactose and sucrose fermenter",
+            "C": "An H2S producer such as Salmonella spp.",
+            "D": "A nonfermenter such as Pseudomonas"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "A nonfermenter such as Pseudomonas",
+          "rationale": "**<u>K/K</u>** means no sugar was fermented, as with the **<u>nonfermenter Pseudomonas</u>**.",
+          "choiceRationales": {
+            "A": "**<u>A glucose-only fermenter</u>**: gives K/A.",
+            "B": "**<u>A lactose and sucrose fermenter</u>**: gives A/A.",
+            "C": "**<u>An H2S producer such as Salmonella spp.</u>**: shows blackening.",
+            "D": "**<u>A nonfermenter such as Pseudomonas</u>**: gives K/K or K/NC."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-042",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "A glucose-only fermenter shows a red slant on TSI after 18–24 hours because:",
+          "choices": {
+            "A": "Glucose runs out and peptone breakdown makes it alkaline",
+            "B": "Lactose fermentation turns the slant red",
+            "C": "Hydrogen sulfide bleaches the phenol red indicator on the slant",
+            "D": "Phenol red turns red in acid"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Glucose runs out and peptone breakdown makes it alkaline",
+          "rationale": "Glucose is only **<u>0.1%</u>**; once used up, aerobic **<u>peptone breakdown</u>** makes ammonia and the slant reverts to red.",
+          "choiceRationales": {
+            "A": "**<u>Glucose runs out and peptone breakdown makes it alkaline</u>**: explains the alkaline slant.",
+            "B": "**<u>Lactose fermentation turns the slant red</u>**: lactose fermentation makes acid (yellow).",
+            "C": "**<u>Hydrogen sulfide bleaches the phenol red indicator on the slant</u>**: H2S gives a black precipitate.",
+            "D": "**<u>Phenol red turns red in acid</u>**: phenol red turns yellow in acid."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-043",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "The pH indicators of TSI and LIA are, respectively:",
+          "choices": {
+            "A": "Bromocresol purple and phenol red",
+            "B": "Phenol red and bromocresol purple",
+            "C": "Neutral red and phenol red",
+            "D": "Bromothymol blue and neutral red"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Phenol red and bromocresol purple",
+          "rationale": "TSI uses **<u>phenol red</u>** (alkaline red) and LIA uses **<u>bromocresol purple</u>** (alkaline purple).",
+          "choiceRationales": {
+            "A": "**<u>Bromocresol purple and phenol red</u>**: is reversed.",
+            "B": "**<u>Phenol red and bromocresol purple</u>**: is correct.",
+            "C": "**<u>Neutral red and phenol red</u>**: neutral red is the MacConkey indicator.",
+            "D": "**<u>Bromothymol blue and neutral red</u>**: bromothymol blue is in citrate agar and TCBS."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-044",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Which component of TSI supplies the sulfur for H2S production?",
+          "choices": {
+            "A": "Ferrous sulfate",
+            "B": "Phenol red",
+            "C": "Sodium thiosulfate",
+            "D": "Beef extract and peptone"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Sodium thiosulfate",
+          "rationale": "**<u>Sodium thiosulfate</u>** is the sulfur source; the iron salt reacts with H2S to form black iron sulfide.",
+          "choiceRationales": {
+            "A": "**<u>Ferrous sulfate</u>**: is the iron indicator that turns black.",
+            "B": "**<u>Phenol red</u>**: is the pH indicator.",
+            "C": "**<u>Sodium thiosulfate</u>**: is the sulfur source.",
+            "D": "**<u>Beef extract and peptone</u>**: is the protein source."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-045",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: an LIA tube shows a red (burgundy) slant over a yellow butt. This means:",
+          "choices": {
+            "A": "Lysine decarboxylation",
+            "B": "H2S production",
+            "C": "No glucose fermentation",
+            "D": "Lysine deamination"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "Lysine deamination",
+          "rationale": "A **<u>red slant (R/A)</u>** is **<u>lysine deamination</u>**, seen with Proteus, Providencia and Morganella.",
+          "choiceRationales": {
+            "A": "**<u>Lysine decarboxylation</u>**: gives a purple butt.",
+            "B": "**<u>H2S production</u>**: gives blackening.",
+            "C": "**<u>No glucose fermentation</u>**: the yellow butt shows glucose was fermented.",
+            "D": "**<u>Lysine deamination</u>**: gives a red slant."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-046",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "A purple slant and purple butt (K/K) on LIA indicates:",
+          "choices": {
+            "A": "Lysine decarboxylation",
+            "B": "Lysine deamination",
+            "C": "No growth in the tube at all",
+            "D": "Lactose fermentation"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Lysine decarboxylation",
+          "rationale": "**<u>Lysine decarboxylase</u>** makes cadaverine, which turns the butt back to **<u>purple</u>**.",
+          "choiceRationales": {
+            "A": "**<u>Lysine decarboxylation</u>**: gives a purple butt.",
+            "B": "**<u>Lysine deamination</u>**: gives a red slant.",
+            "C": "**<u>No growth in the tube at all</u>**: uninoculated medium is purple, but this tube shows growth and reaction.",
+            "D": "**<u>Lactose fermentation</u>**: LIA has no lactose."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-047",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Which organism typically gives a purple slant and yellow butt (K/A) on LIA?",
+          "choices": {
+            "A": "Salmonella Typhi",
+            "B": "Shigella sonnei",
+            "C": "Proteus mirabilis",
+            "D": "Escherichia coli"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Shigella sonnei",
+          "rationale": "**<u>Shigella</u>** ferments glucose but does not decarboxylate lysine, giving **<u>K/A</u>**.",
+          "choiceRationales": {
+            "A": "**<u>Salmonella Typhi</u>**: decarboxylates lysine (K/K).",
+            "B": "**<u>Shigella sonnei</u>**: is lysine decarboxylase negative (K/A).",
+            "C": "**<u>Proteus mirabilis</u>**: deaminates lysine (R/A).",
+            "D": "**<u>Escherichia coli</u>**: decarboxylates lysine (K/K)."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-048",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: an LIA tube shows a purple butt with blackening. Which organism is most consistent?",
+          "choices": {
+            "A": "Shigella sonnei",
+            "B": "Proteus vulgaris",
+            "C": "Salmonella enterica",
+            "D": "Klebsiella pneumoniae"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Salmonella enterica",
+          "rationale": "**<u>Salmonella</u>** decarboxylates lysine (purple) and makes **<u>H2S</u>** (black).",
+          "choiceRationales": {
+            "A": "**<u>Shigella sonnei</u>**: is K/A without H2S.",
+            "B": "**<u>Proteus vulgaris</u>**: deaminates lysine (red slant).",
+            "C": "**<u>Salmonella enterica</u>**: decarboxylates lysine and makes H2S.",
+            "D": "**<u>Klebsiella pneumoniae</u>**: decarboxylates lysine but makes no H2S."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-049",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Which test can both TSI and LIA detect?",
+          "choices": {
+            "A": "Lactose fermentation",
+            "B": "Lysine deamination",
+            "C": "Sucrose fermentation",
+            "D": "Hydrogen sulfide"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "Hydrogen sulfide",
+          "rationale": "Both media contain thiosulfate and an iron salt, so both detect **<u>H2S</u>**.",
+          "choiceRationales": {
+            "A": "**<u>Lactose fermentation</u>**: only TSI has lactose.",
+            "B": "**<u>Lysine deamination</u>**: only LIA has lysine.",
+            "C": "**<u>Sucrose fermentation</u>**: only TSI has sucrose.",
+            "D": "**<u>Hydrogen sulfide</u>**: both detect H2S."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        }
+      ],
+      "SIM, MIO, citrate, urease, IMViC and oxidase": [
+        {
+          "id": "GEN-MCB-PR2-050",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: a Simmons citrate slant turned from green to blue with growth. This means the organism:",
+          "choices": {
+            "A": "Uses citrate as its only carbon source",
+            "B": "Ferments lactose and makes acid in the slant",
+            "C": "Produces indole",
+            "D": "Hydrolyzes urea"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Uses citrate as its only carbon source",
+          "rationale": "**<u>Citrate utilization</u>** makes the medium alkaline, turning **<u>bromothymol blue</u>** from green to blue (e.g. Klebsiella, Enterobacter).",
+          "choiceRationales": {
+            "A": "**<u>Uses citrate as its only carbon source</u>**: explains the blue color.",
+            "B": "**<u>Ferments lactose and makes acid in the slant</u>**: Simmons citrate has no lactose.",
+            "C": "**<u>Produces indole</u>**: is read with Kovac reagent.",
+            "D": "**<u>Hydrolyzes urea</u>**: is read on urea agar."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex",
+          "imageFileId": "/lesson-notes/MCB/img/pracs2/038.webp"
+        },
+        {
+          "id": "GEN-MCB-PR2-051",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: after ferric chloride is added, the phenylalanine slant on the right turns dark green. Which group gives this reaction?",
+          "choices": {
+            "A": "E. coli, Klebsiella and Enterobacter",
+            "B": "Proteus, Morganella and Providencia",
+            "C": "Salmonella and Shigella",
+            "D": "Pseudomonas and Vibrio"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Proteus, Morganella and Providencia",
+          "rationale": "A **<u>green color</u>** shows **<u>phenylalanine deamination</u>**, typical of the Proteus–Morganella–Providencia group.",
+          "choiceRationales": {
+            "A": "**<u>E. coli, Klebsiella and Enterobacter</u>**: are PAD negative.",
+            "B": "**<u>Proteus, Morganella and Providencia</u>**: are PAD positive.",
+            "C": "**<u>Salmonella and Shigella</u>**: are PAD negative.",
+            "D": "**<u>Pseudomonas and Vibrio</u>**: are PAD negative."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex",
+          "imageFileId": "/lesson-notes/MCB/img/pracs2/040.webp"
+        },
+        {
+          "id": "GEN-MCB-PR2-052",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: tube A shows a red ring after Kovac reagent is added; tube B shows none. Tube A is:",
+          "choices": {
+            "A": "Citrate positive",
+            "B": "Urease positive",
+            "C": "Indole positive",
+            "D": "Ornithine positive"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Indole positive",
+          "rationale": "A **<u>red ring</u>** after Kovac reagent means **<u>indole</u>** was made from tryptophan (e.g. E. coli).",
+          "choiceRationales": {
+            "A": "**<u>Citrate positive</u>**: is read as blue on a citrate slant.",
+            "B": "**<u>Urease positive</u>**: is read as pink on urea agar.",
+            "C": "**<u>Indole positive</u>**: is the red ring.",
+            "D": "**<u>Ornithine positive</u>**: is read as a purple butt in MIO."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex",
+          "imageFileId": "/lesson-notes/MCB/img/pracs2/037.webp"
+        },
+        {
+          "id": "GEN-MCB-PR2-053",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "In a motility agar tube, diffuse cloudiness spreading away from the stab line means the organism is:",
+          "choices": {
+            "A": "Nonmotile",
+            "B": "An H2S producer",
+            "C": "A lactose fermenter",
+            "D": "Motile"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "Motile",
+          "rationale": "**<u>Diffuse growth</u>** beyond the stab means the organism is **<u>motile</u>**.",
+          "choiceRationales": {
+            "A": "**<u>Nonmotile</u>**: growth would stay along the stab line.",
+            "B": "**<u>An H2S producer</u>**: is shown by blackening.",
+            "C": "**<u>A lactose fermenter</u>**: is not read in motility agar.",
+            "D": "**<u>Motile</u>**: is shown by spreading growth."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-054",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "In SIM medium, blackening along the stab indicates:",
+          "choices": {
+            "A": "H2S production",
+            "B": "Motility",
+            "C": "Indole production",
+            "D": "Urease activity"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "H2S production",
+          "rationale": "In SIM, black iron sulfide shows **<u>H2S</u>**.",
+          "choiceRationales": {
+            "A": "**<u>H2S production</u>**: is blackening.",
+            "B": "**<u>Motility</u>**: is diffuse growth.",
+            "C": "**<u>Indole production</u>**: is a red ring after Kovac reagent.",
+            "D": "**<u>Urease activity</u>**: is not part of SIM."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-055",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "In MIO medium, a purple butt indicates:",
+          "choices": {
+            "A": "Indole production",
+            "B": "Ornithine decarboxylation",
+            "C": "Lack of motility",
+            "D": "Glucose fermentation only"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Ornithine decarboxylation",
+          "rationale": "**<u>Ornithine decarboxylase</u>** makes putrescine, raising the pH so the butt turns **<u>purple</u>**.",
+          "choiceRationales": {
+            "A": "**<u>Indole production</u>**: is a red ring after Kovac reagent.",
+            "B": "**<u>Ornithine decarboxylation</u>**: is the purple butt.",
+            "C": "**<u>Lack of motility</u>**: is growth confined to the stab.",
+            "D": "**<u>Glucose fermentation only</u>**: leaves the butt yellow."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-056",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "When is Kovac reagent added to an MIO tube?",
+          "choices": {
+            "A": "Before inoculation",
+            "B": "Only when the butt stays yellow after incubation",
+            "C": "After reading motility and ornithine",
+            "D": "Before incubation"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "After reading motility and ornithine",
+          "rationale": "Read **<u>motility and ornithine first</u>**, then add Kovac reagent for indole.",
+          "choiceRationales": {
+            "A": "**<u>Before inoculation</u>**: the reagent is added after growth.",
+            "B": "**<u>Only when the butt stays yellow after incubation</u>**: indole is read whatever the ornithine result.",
+            "C": "**<u>After reading motility and ornithine</u>**: is the correct order.",
+            "D": "**<u>Before incubation</u>**: indole needs growth first."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-057",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Which pair is separated by indole and ornithine decarboxylase?",
+          "choices": {
+            "A": "E. coli and Shigella sonnei, both indole positive and ODC positive",
+            "B": "Klebsiella and Enterobacter, both ODC −",
+            "C": "Salmonella and Vibrio, both indole −",
+            "D": "P. mirabilis (indole −, ODC +) and P. vulgaris (indole +, ODC −)"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "P. mirabilis (indole −, ODC +) and P. vulgaris (indole +, ODC −)",
+          "rationale": "**<u>P. mirabilis</u>** is indole negative and ODC positive; **<u>P. vulgaris</u>** is the reverse.",
+          "choiceRationales": {
+            "A": "**<u>E. coli and Shigella sonnei, both indole positive and ODC positive</u>**: S. sonnei is indole negative.",
+            "B": "**<u>Klebsiella and Enterobacter, both ODC −</u>**: K. aerogenes is ODC positive.",
+            "C": "**<u>Salmonella and Vibrio, both indole −</u>**: V. cholerae is indole positive.",
+            "D": "**<u>P. mirabilis (indole −, ODC +) and P. vulgaris (indole +, ODC −)</u>**: is the classic Proteus pair."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-058",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Which IMViC pattern is typical of Escherichia coli?",
+          "choices": {
+            "A": "+ + − −",
+            "B": "− − + +",
+            "C": "+ − + −",
+            "D": "− + − +"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "+ + − −",
+          "rationale": "**<u>E. coli</u>** is indole +, methyl red +, Voges–Proskauer −, citrate − (**<u>++−−</u>**).",
+          "choiceRationales": {
+            "A": "**<u>+ + − −</u>**: is E. coli.",
+            "B": "**<u>− − + +</u>**: is Klebsiella and Enterobacter.",
+            "C": "**<u>+ − + −</u>**: is not a typical pattern.",
+            "D": "**<u>− + − +</u>**: fits P. mirabilis (indole −, MR +, VP −, citrate +)."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-059",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "A red color after methyl red reagent indicates:",
+          "choices": {
+            "A": "Acetoin from the butanediol pathway",
+            "B": "Stable mixed-acid fermentation",
+            "C": "Citrate utilization",
+            "D": "Cytochrome oxidase"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Stable mixed-acid fermentation",
+          "rationale": "**<u>Methyl red</u>** turns red when **<u>stable mixed acids</u>** keep the pH low.",
+          "choiceRationales": {
+            "A": "**<u>Acetoin from the butanediol pathway</u>**: is detected by the VP test.",
+            "B": "**<u>Stable mixed-acid fermentation</u>**: is the MR reaction.",
+            "C": "**<u>Citrate utilization</u>**: is read on citrate agar.",
+            "D": "**<u>Cytochrome oxidase</u>**: is the oxidase test."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-060",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "The Voges–Proskauer test detects:",
+          "choices": {
+            "A": "Indole",
+            "B": "Ammonia",
+            "C": "Acetoin",
+            "D": "Nitrite"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Acetoin",
+          "rationale": "**<u>VP</u>** detects **<u>acetoin</u>** from the 2,3-butanediol pathway; it turns red after α-naphthol and KOH.",
+          "choiceRationales": {
+            "A": "**<u>Indole</u>**: is detected with Kovac reagent.",
+            "B": "**<u>Ammonia</u>**: comes from urease.",
+            "C": "**<u>Acetoin</u>**: is the VP product.",
+            "D": "**<u>Nitrite</u>**: comes from nitrate reduction."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-061",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "A purple color within seconds of applying tetramethyl-p-phenylenediamine indicates:",
+          "choices": {
+            "A": "Heat-stable catalase activity",
+            "B": "Urease activity",
+            "C": "β-galactosidase activity",
+            "D": "Cytochrome oxidase activity"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "Cytochrome oxidase activity",
+          "rationale": "The reagent is oxidized to purple indophenol by **<u>cytochrome oxidase</u>** (e.g. Pseudomonas, Vibrio, Neisseria).",
+          "choiceRationales": {
+            "A": "**<u>Heat-stable catalase activity</u>**: is bubbling with hydrogen peroxide.",
+            "B": "**<u>Urease activity</u>**: turns urea agar pink.",
+            "C": "**<u>β-galactosidase activity</u>**: is detected by ONPG (yellow).",
+            "D": "**<u>Cytochrome oxidase activity</u>**: is the oxidase reaction."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-062",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Which organism is oxidase positive?",
+          "choices": {
+            "A": "Pseudomonas aeruginosa",
+            "B": "Escherichia coli",
+            "C": "Klebsiella pneumoniae",
+            "D": "Salmonella enterica Typhi"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Pseudomonas aeruginosa",
+          "rationale": "**<u>Pseudomonas aeruginosa</u>** is oxidase positive; the Enterobacterales are oxidase negative.",
+          "choiceRationales": {
+            "A": "**<u>Pseudomonas aeruginosa</u>**: is oxidase positive.",
+            "B": "**<u>Escherichia coli</u>**: is oxidase negative.",
+            "C": "**<u>Klebsiella pneumoniae</u>**: is oxidase negative.",
+            "D": "**<u>Salmonella enterica Typhi</u>**: is oxidase negative."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-063",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "The ONPG test detects β-galactosidase and helps separate:",
+          "choices": {
+            "A": "Motile from nonmotile organisms",
+            "B": "Late lactose fermenters from true nonfermenters",
+            "C": "H2S producers from nonproducers",
+            "D": "Oxidase-positive from oxidase-negative organisms"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Late lactose fermenters from true nonfermenters",
+          "rationale": "**<u>ONPG</u>** (yellow when positive) finds **<u>β-galactosidase</u>** in late lactose fermenters such as Citrobacter.",
+          "choiceRationales": {
+            "A": "**<u>Motile from nonmotile organisms</u>**: is read in motility agar.",
+            "B": "**<u>Late lactose fermenters from true nonfermenters</u>**: is the use of ONPG.",
+            "C": "**<u>H2S producers from nonproducers</u>**: is read in TSI or SIM.",
+            "D": "**<u>Oxidase-positive from oxidase-negative organisms</u>**: is read with oxidase reagent."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-064",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: Christensen urea agar turned pink throughout within 4 hours. Which organism is most consistent?",
+          "choices": {
+            "A": "Klebsiella pneumoniae",
+            "B": "Escherichia coli",
+            "C": "Proteus mirabilis",
+            "D": "Salmonella Typhi"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Proteus mirabilis",
+          "rationale": "**<u>Rapid, strong urease</u>** (whole tube pink within hours) is typical of **<u>Proteus</u>** and Morganella.",
+          "choiceRationales": {
+            "A": "**<u>Klebsiella pneumoniae</u>**: is often a weak, slow positive, pink mostly on the slant.",
+            "B": "**<u>Escherichia coli</u>**: is urease negative.",
+            "C": "**<u>Proteus mirabilis</u>**: is a rapid, strong urease producer.",
+            "D": "**<u>Salmonella Typhi</u>**: is urease negative."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-065",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Urea hydrolysis turns phenol red pink because:",
+          "choices": {
+            "A": "Acid is produced",
+            "B": "H2S is released",
+            "C": "Carbon dioxide lowers the pH",
+            "D": "Ammonia raises the pH"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "Ammonia raises the pH",
+          "rationale": "Urease splits urea into **<u>ammonia</u>** and CO2; ammonia **<u>raises the pH</u>**, turning phenol red pink.",
+          "choiceRationales": {
+            "A": "**<u>Acid is produced</u>**: acid would turn phenol red yellow.",
+            "B": "**<u>H2S is released</u>**: is not a product of urease.",
+            "C": "**<u>Carbon dioxide lowers the pH</u>**: CO2 is made, but the alkaline ammonia sets the color.",
+            "D": "**<u>Ammonia raises the pH</u>**: is the reason for the pink color."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        }
+      ],
+      "Neisseria: smear and culture": [
+        {
+          "id": "GEN-MCB-PR2-066",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Modified Thayer–Martin agar contains vancomycin, colistin, nystatin and trimethoprim. Vancomycin inhibits:",
+          "choices": {
+            "A": "Gram-positive organisms",
+            "B": "Fungi",
+            "C": "Swarming of Proteus species",
+            "D": "Gram-negative bacilli"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Gram-positive organisms",
+          "rationale": "**<u>Vancomycin</u>** inhibits **<u>Gram-positive</u>** organisms.",
+          "choiceRationales": {
+            "A": "**<u>Gram-positive organisms</u>**: is the role of vancomycin.",
+            "B": "**<u>Fungi</u>**: nystatin inhibits fungi.",
+            "C": "**<u>Swarming of Proteus species</u>**: trimethoprim inhibits swarming.",
+            "D": "**<u>Gram-negative bacilli</u>**: colistin inhibits many competing Gram-negative organisms."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-067",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Which agent of modified Thayer–Martin agar inhibits swarming Proteus?",
+          "choices": {
+            "A": "Vancomycin",
+            "B": "Trimethoprim",
+            "C": "Colistin sulfate",
+            "D": "Nystatin"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Trimethoprim",
+          "rationale": "**<u>Trimethoprim</u>** inhibits **<u>Proteus swarming</u>**.",
+          "choiceRationales": {
+            "A": "**<u>Vancomycin</u>**: inhibits Gram-positive organisms.",
+            "B": "**<u>Trimethoprim</u>**: inhibits Proteus swarming.",
+            "C": "**<u>Colistin sulfate</u>**: inhibits many Gram-negative organisms.",
+            "D": "**<u>Nystatin</u>**: inhibits fungi."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-068",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Chocolate agar supports pathogenic Neisseria and Haemophilus because:",
+          "choices": {
+            "A": "It contains vancomycin and colistin",
+            "B": "Its high pH favors fastidious organisms",
+            "C": "Heated blood releases hemin and NAD",
+            "D": "Charcoal removes toxic products"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Heated blood releases hemin and NAD",
+          "rationale": "**<u>Heating the blood</u>** lyses red cells and releases **<u>hemin (X) and NAD (V)</u>**, enriching the medium.",
+          "choiceRationales": {
+            "A": "**<u>It contains vancomycin and colistin</u>**: these make Thayer–Martin selective; plain chocolate agar has none.",
+            "B": "**<u>Its high pH favors fastidious organisms</u>**: high pH is a TCBS feature.",
+            "C": "**<u>Heated blood releases hemin and NAD</u>**: explains its enrichment.",
+            "D": "**<u>Charcoal removes toxic products</u>**: charcoal is in BCYE."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-069",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Gonococci and meningococci grow best on chocolate agar incubated in:",
+          "choices": {
+            "A": "Ordinary room air at 25°C",
+            "B": "Strict anaerobic conditions",
+            "C": "Light at 42°C",
+            "D": "3–7% CO2 at 35–37°C"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "3–7% CO2 at 35–37°C",
+          "rationale": "Pathogenic Neisseria are **<u>capnophilic</u>**: they grow best in **<u>increased CO2</u>** at body temperature.",
+          "choiceRationales": {
+            "A": "**<u>Ordinary room air at 25°C</u>**: is too cold and lacks CO2.",
+            "B": "**<u>Strict anaerobic conditions</u>**: Neisseria are aerobic, not strict anaerobes.",
+            "C": "**<u>Light at 42°C</u>**: 42°C fits Pseudomonas growth, not Neisseria.",
+            "D": "**<u>3–7% CO2 at 35–37°C</u>**: is the preferred atmosphere."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-070",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: a Gram stain of urethral discharge shows pink, kidney-shaped cocci in pairs with their flat sides facing, inside neutrophils. Describe the organisms.",
+          "choices": {
+            "A": "Gram-negative intracellular diplococci",
+            "B": "Gram-positive cocci in chains",
+            "C": "Gram-negative curved rods",
+            "D": "Gram-positive diplococci, lancet-shaped"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Gram-negative intracellular diplococci",
+          "rationale": "Pink, kidney-shaped pairs inside PMNs are **<u>Gram-negative intracellular diplococci</u>**, the gonococcal pattern.",
+          "choiceRationales": {
+            "A": "**<u>Gram-negative intracellular diplococci</u>**: fits Neisseria in PMNs.",
+            "B": "**<u>Gram-positive cocci in chains</u>**: fits streptococci.",
+            "C": "**<u>Gram-negative curved rods</u>**: fits Vibrio or Campylobacter.",
+            "D": "**<u>Gram-positive diplococci, lancet-shaped</u>**: fits Streptococcus pneumoniae."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-071",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Neisseria and Moraxella both appear as Gram-negative diplococci and are oxidase positive. A key feature of Moraxella catarrhalis is that it:",
+          "choices": {
+            "A": "Ferments glucose and maltose like meningococci",
+            "B": "Is asaccharolytic and DNase positive",
+            "C": "Requires X and V factors",
+            "D": "Grows only on BCYE"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Is asaccharolytic and DNase positive",
+          "rationale": "**<u>Moraxella catarrhalis</u>** makes no acid from carbohydrates (asaccharolytic) and is **<u>DNase positive</u>**.",
+          "choiceRationales": {
+            "A": "**<u>Ferments glucose and maltose like meningococci</u>**: fits N. meningitidis.",
+            "B": "**<u>Is asaccharolytic and DNase positive</u>**: separates Moraxella from Neisseria.",
+            "C": "**<u>Requires X and V factors</u>**: fits Haemophilus influenzae.",
+            "D": "**<u>Grows only on BCYE</u>**: fits Legionella."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-072",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Pathogenic Neisseria are typically:",
+          "choices": {
+            "A": "Oxidase negative and catalase negative",
+            "B": "Oxidase negative and catalase positive",
+            "C": "Oxidase positive and catalase positive",
+            "D": "Oxidase positive and catalase negative"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Oxidase positive and catalase positive",
+          "rationale": "Both **<u>N. gonorrhoeae and N. meningitidis</u>** are **<u>oxidase positive and catalase positive</u>**.",
+          "choiceRationales": {
+            "A": "**<u>Oxidase negative and catalase negative</u>**: Neisseria are oxidase positive.",
+            "B": "**<u>Oxidase negative and catalase positive</u>**: Neisseria are oxidase positive.",
+            "C": "**<u>Oxidase positive and catalase positive</u>**: is the usual pair.",
+            "D": "**<u>Oxidase positive and catalase negative</u>**: Neisseria are catalase positive."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        }
+      ],
+      "Neisseria carbohydrate utilization": [
+        {
+          "id": "GEN-MCB-PR2-073",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: cystine trypticase agar tubes show acid (yellow) in glucose and maltose, with no change in lactose or sucrose. Identify the species.",
+          "choices": {
+            "A": "Neisseria gonorrhoeae",
+            "B": "Neisseria lactamica",
+            "C": "Moraxella (Branhamella) catarrhalis",
+            "D": "Neisseria meningitidis"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "Neisseria meningitidis",
+          "rationale": "**<u>Glucose and maltose</u>** positive is **<u>N. meningitidis</u>** (\"M for maltose\").",
+          "choiceRationales": {
+            "A": "**<u>Neisseria gonorrhoeae</u>**: uses glucose only.",
+            "B": "**<u>Neisseria lactamica</u>**: also uses lactose.",
+            "C": "**<u>Moraxella (Branhamella) catarrhalis</u>**: uses no carbohydrates.",
+            "D": "**<u>Neisseria meningitidis</u>**: uses glucose and maltose."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-074",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Neisseria gonorrhoeae produces acid from:",
+          "choices": {
+            "A": "Glucose only",
+            "B": "Glucose and maltose",
+            "C": "Glucose, maltose and lactose",
+            "D": "No carbohydrates"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Glucose only",
+          "rationale": "**<u>N. gonorrhoeae</u>** uses **<u>glucose only</u>** (\"G for glucose\").",
+          "choiceRationales": {
+            "A": "**<u>Glucose only</u>**: is the gonococcal pattern.",
+            "B": "**<u>Glucose and maltose</u>**: is N. meningitidis.",
+            "C": "**<u>Glucose, maltose and lactose</u>**: is N. lactamica.",
+            "D": "**<u>No carbohydrates</u>**: is Moraxella catarrhalis."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-075",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "A Neisseria isolate from the nasopharynx of a child makes acid from glucose, maltose and lactose and is ONPG positive. It is most likely:",
+          "choices": {
+            "A": "Neisseria gonorrhoeae",
+            "B": "Neisseria lactamica",
+            "C": "Neisseria meningitidis",
+            "D": "Neisseria sicca"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Neisseria lactamica",
+          "rationale": "**<u>N. lactamica</u>** also uses **<u>lactose</u>** (β-galactosidase, ONPG positive).",
+          "choiceRationales": {
+            "A": "**<u>Neisseria gonorrhoeae</u>**: uses glucose only.",
+            "B": "**<u>Neisseria lactamica</u>**: uses lactose.",
+            "C": "**<u>Neisseria meningitidis</u>**: does not use lactose.",
+            "D": "**<u>Neisseria sicca</u>**: uses sucrose but not lactose."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-076",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "The basal medium for Neisseria carbohydrate utilization tubes is:",
+          "choices": {
+            "A": "Triple sugar iron agar slants",
+            "B": "Lysine iron agar",
+            "C": "Cystine trypticase agar",
+            "D": "Löwenstein–Jensen medium"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Cystine trypticase agar",
+          "rationale": "**<u>Cystine trypticase agar (CTA)</u>** with each sugar and phenol red turns **<u>yellow</u>** where acid forms.",
+          "choiceRationales": {
+            "A": "**<u>Triple sugar iron agar slants</u>**: is for enteric fermenters.",
+            "B": "**<u>Lysine iron agar</u>**: is for lysine reactions.",
+            "C": "**<u>Cystine trypticase agar</u>**: is the medium used.",
+            "D": "**<u>Löwenstein–Jensen medium</u>**: is for mycobacteria."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        }
+      ],
+      "Haemophilus X and V factors": [
+        {
+          "id": "GEN-MCB-PR2-077",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: growth appears only around the XV disk on a plain agar plate with X, V and XV disks. Identify the organism.",
+          "choices": {
+            "A": "Haemophilus parainfluenzae",
+            "B": "Haemophilus ducreyi",
+            "C": "Neisseria meningitidis",
+            "D": "Haemophilus influenzae"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "Haemophilus influenzae",
+          "rationale": "Growth only around **<u>XV</u>** means both **<u>X (hemin) and V (NAD)</u>** are needed: **<u>H. influenzae</u>**.",
+          "choiceRationales": {
+            "A": "**<u>Haemophilus parainfluenzae</u>**: needs V only, so it would also grow around the V disk.",
+            "B": "**<u>Haemophilus ducreyi</u>**: needs X only, so it would also grow around the X disk.",
+            "C": "**<u>Neisseria meningitidis</u>**: needs neither factor.",
+            "D": "**<u>Haemophilus influenzae</u>**: needs both X and V."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex",
+          "imageFileId": "/lesson-notes/MCB/img/pracs2/087.webp"
+        },
+        {
+          "id": "GEN-MCB-PR2-078",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "X factor and V factor are, respectively:",
+          "choices": {
+            "A": "Hemin and NAD",
+            "B": "NAD and hemin",
+            "C": "Cysteine and iron",
+            "D": "Hemin and cysteine"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Hemin and NAD",
+          "rationale": "**<u>X factor is hemin</u>**; **<u>V factor is NAD</u>**.",
+          "choiceRationales": {
+            "A": "**<u>Hemin and NAD</u>**: is correct.",
+            "B": "**<u>NAD and hemin</u>**: is reversed.",
+            "C": "**<u>Cysteine and iron</u>**: are Legionella's requirements.",
+            "D": "**<u>Hemin and cysteine</u>**: cysteine is not V factor."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-079",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Satellite colonies of Haemophilus influenzae grow next to a Staphylococcus aureus streak on blood agar because S. aureus:",
+          "choices": {
+            "A": "Produces catalase that removes peroxide",
+            "B": "Releases NAD and lyses red cells",
+            "C": "Inhibits competing flora",
+            "D": "Makes the medium acidic"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Releases NAD and lyses red cells",
+          "rationale": "**<u>S. aureus</u>** secretes **<u>NAD (V factor)</u>** and its hemolysis frees hemin, so H. influenzae grows beside it.",
+          "choiceRationales": {
+            "A": "**<u>Produces catalase that removes peroxide</u>**: catalase does not supply growth factors.",
+            "B": "**<u>Releases NAD and lyses red cells</u>**: explains satellitism.",
+            "C": "**<u>Inhibits competing flora</u>**: S. aureus does not suppress flora this way.",
+            "D": "**<u>Makes the medium acidic</u>**: acidity does not support Haemophilus."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-080",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Haemophilus parainfluenzae grows around which disk(s)?",
+          "choices": {
+            "A": "X only",
+            "B": "X only and XV",
+            "C": "V only and XV",
+            "D": "None of the disks"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "V only and XV",
+          "rationale": "**<u>H. parainfluenzae</u>** needs **<u>V factor only</u>**, so it grows around V and XV.",
+          "choiceRationales": {
+            "A": "**<u>X only</u>**: fits an X-only requirement (H. ducreyi).",
+            "B": "**<u>X only and XV</u>**: fits an X-only requirement.",
+            "C": "**<u>V only and XV</u>**: fits a V-only requirement.",
+            "D": "**<u>None of the disks</u>**: H. parainfluenzae still needs V factor."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-081",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Which medium supplies both X and V factors for Haemophilus influenzae?",
+          "choices": {
+            "A": "Sheep blood agar",
+            "B": "MacConkey agar",
+            "C": "TCBS agar",
+            "D": "Chocolate agar"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "Chocolate agar",
+          "rationale": "**<u>Chocolate agar</u>** has heated blood that releases both factors.",
+          "choiceRationales": {
+            "A": "**<u>Sheep blood agar</u>**: has hemin but its NAD is broken down by NADase, so H. influenzae grows only as satellites.",
+            "B": "**<u>MacConkey agar</u>**: is for enteric Gram-negative bacilli.",
+            "C": "**<u>TCBS agar</u>**: is for Vibrio.",
+            "D": "**<u>Chocolate agar</u>**: supplies both factors."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        }
+      ],
+      "Legionella: BCYE and diagnosis": [
+        {
+          "id": "GEN-MCB-PR2-082",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: small gray, ground-glass colonies appear on a black charcoal medium after 3–5 days from a sputum of a patient with pneumonia after exposure to a hotel cooling tower. Identify the organism.",
+          "choices": {
+            "A": "Legionella pneumophila",
+            "B": "Bordetella pertussis",
+            "C": "Haemophilus influenzae",
+            "D": "Neisseria meningitidis"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Legionella pneumophila",
+          "rationale": "**<u>Legionella</u>** grows slowly on **<u>BCYE</u>** as ground-glass colonies; water aerosols are its source.",
+          "choiceRationales": {
+            "A": "**<u>Legionella pneumophila</u>**: grows on BCYE with ground-glass colonies.",
+            "B": "**<u>Bordetella pertussis</u>**: uses charcoal media too, but causes whooping cough, not pneumonia from water aerosols.",
+            "C": "**<u>Haemophilus influenzae</u>**: grows on chocolate agar within a day.",
+            "D": "**<u>Neisseria meningitidis</u>**: grows on chocolate agar within a day."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex",
+          "imageFileId": "/lesson-notes/MCB/img/pracs2/024.webp"
+        },
+        {
+          "id": "GEN-MCB-PR2-083",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Charcoal is added to BCYE agar to:",
+          "choices": {
+            "A": "Supply iron",
+            "B": "Adsorb toxic products",
+            "C": "Inhibit Gram-positive organisms",
+            "D": "Indicate pH change"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Adsorb toxic products",
+          "rationale": "**<u>Charcoal adsorbs toxic</u>** fatty acids and oxygen products that would harm Legionella.",
+          "choiceRationales": {
+            "A": "**<u>Supply iron</u>**: iron is supplied as ferric pyrophosphate.",
+            "B": "**<u>Adsorb toxic products</u>**: is the role of charcoal.",
+            "C": "**<u>Inhibit Gram-positive organisms</u>**: vancomycin does this in selective BCYE.",
+            "D": "**<u>Indicate pH change</u>**: BCYE is not differential."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-084",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "A presumptive Legionella isolate grows on BCYE but not on BCYE without cysteine. This tests its requirement for:",
+          "choices": {
+            "A": "Hemin",
+            "B": "Nicotinamide adenine dinucleotide",
+            "C": "L-cysteine",
+            "D": "Sorbitol"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "L-cysteine",
+          "rationale": "Legionella needs **<u>L-cysteine</u>** (and iron); no growth without it supports identification.",
+          "choiceRationales": {
+            "A": "**<u>Hemin</u>**: is X factor for Haemophilus.",
+            "B": "**<u>Nicotinamide adenine dinucleotide</u>**: is NAD, the V factor for Haemophilus.",
+            "C": "**<u>L-cysteine</u>**: is the factor tested.",
+            "D": "**<u>Sorbitol</u>**: is the SMAC sugar."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-085",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: this rapid card test for Legionella shows a control line and a test line. Which specimen is tested?",
+          "choices": {
+            "A": "Sputum",
+            "B": "Cerebrospinal fluid",
+            "C": "Stool",
+            "D": "Urine"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "Urine",
+          "rationale": "The rapid card detects **<u>Legionella antigen in urine</u>**.",
+          "choiceRationales": {
+            "A": "**<u>Sputum</u>**: is used for culture and PCR, not this card.",
+            "B": "**<u>Cerebrospinal fluid</u>**: is not used for Legionella.",
+            "C": "**<u>Stool</u>**: is not used for Legionella.",
+            "D": "**<u>Urine</u>**: is the specimen for the antigen test."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex",
+          "imageFileId": "/lesson-notes/MCB/img/pracs2/086.webp"
+        },
+        {
+          "id": "GEN-MCB-PR2-086",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "A negative Legionella urinary antigen test does not rule out disease because the test mainly detects:",
+          "choices": {
+            "A": "L. pneumophila serogroup 1",
+            "B": "All Legionella species",
+            "C": "Only cases of Pontiac fever, not pneumonia",
+            "D": "Only nosocomial strains"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "L. pneumophila serogroup 1",
+          "rationale": "The urinary antigen detects mainly **<u>L. pneumophila serogroup 1</u>**; other serogroups and species can be missed.",
+          "choiceRationales": {
+            "A": "**<u>L. pneumophila serogroup 1</u>**: explains the false negatives.",
+            "B": "**<u>All Legionella species</u>**: it misses many species.",
+            "C": "**<u>Only cases of Pontiac fever, not pneumonia</u>**: it is used for pneumonia.",
+            "D": "**<u>Only nosocomial strains</u>**: it is not strain-specific in this way."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-087",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Legionella is often missed on a routine Gram stain because it:",
+          "choices": {
+            "A": "Is Gram-positive",
+            "B": "Stains faintly",
+            "C": "Is acid-fast",
+            "D": "Lacks a cell wall"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Stains faintly",
+          "rationale": "**<u>Legionella stains faintly</u>**; silver stains or antibody stains show it better.",
+          "choiceRationales": {
+            "A": "**<u>Is Gram-positive</u>**: it is Gram-negative.",
+            "B": "**<u>Stains faintly</u>**: is the reason.",
+            "C": "**<u>Is acid-fast</u>**: it is not acid-fast.",
+            "D": "**<u>Lacks a cell wall</u>**: Mycoplasma lacks a cell wall."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-088",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Which illness from Legionella is a self-limited flu-like syndrome without pneumonia?",
+          "choices": {
+            "A": "Legionnaires' disease",
+            "B": "Q fever",
+            "C": "Pontiac fever",
+            "D": "Whooping cough"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Pontiac fever",
+          "rationale": "**<u>Pontiac fever</u>** is self-limited and has **<u>no pneumonia</u>**.",
+          "choiceRationales": {
+            "A": "**<u>Legionnaires' disease</u>**: is pneumonia with high fever.",
+            "B": "**<u>Q fever</u>**: is caused by Coxiella.",
+            "C": "**<u>Pontiac fever</u>**: is the flu-like form.",
+            "D": "**<u>Whooping cough</u>**: is caused by Bordetella."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        }
+      ],
+      "Acid-fast staining": [
+        {
+          "id": "GEN-MCB-PR2-089",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: a sputum smear shows red rods against a blue background. How is this read?",
+          "choices": {
+            "A": "Gram-negative bacilli present",
+            "B": "Gram-positive bacilli present",
+            "C": "Fungal hyphae present",
+            "D": "Acid-fast bacilli present"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "Acid-fast bacilli present",
+          "rationale": "Red rods that keep carbol fuchsin after acid-alcohol are **<u>acid-fast bacilli</u>**; the blue is the counterstain.",
+          "choiceRationales": {
+            "A": "**<u>Gram-negative bacilli present</u>**: a Gram stain would show pink rods, but this is an acid-fast smear.",
+            "B": "**<u>Gram-positive bacilli present</u>**: a Gram stain would show purple rods.",
+            "C": "**<u>Fungal hyphae present</u>**: hyphae are long and branched.",
+            "D": "**<u>Acid-fast bacilli present</u>**: is the reading."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex",
+          "imageFileId": "/lesson-notes/MCB/img/pracs2/088.webp"
+        },
+        {
+          "id": "GEN-MCB-PR2-090",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "In the Ziehl–Neelsen stain, heat is applied to:",
+          "choices": {
+            "A": "Help carbol fuchsin penetrate the waxy wall",
+            "B": "Fix the smear to the slide",
+            "C": "Decolorize the non-acid-fast organisms in the smear",
+            "D": "Darken the counterstain"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Help carbol fuchsin penetrate the waxy wall",
+          "rationale": "**<u>Heat</u>** drives **<u>carbol fuchsin</u>** through the mycolic acid wall.",
+          "choiceRationales": {
+            "A": "**<u>Help carbol fuchsin penetrate the waxy wall</u>**: is the purpose of heating.",
+            "B": "**<u>Fix the smear to the slide</u>**: is done before staining by heat fixing, not during.",
+            "C": "**<u>Decolorize the non-acid-fast organisms in the smear</u>**: is the job of acid-alcohol.",
+            "D": "**<u>Darken the counterstain</u>**: methylene blue is not heated."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-091",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "The decolorizer and counterstain of the Ziehl–Neelsen stain are:",
+          "choices": {
+            "A": "Acetone-alcohol and basic fuchsin",
+            "B": "Acid-alcohol and methylene blue",
+            "C": "Ethanol and crystal violet",
+            "D": "Water and malachite green"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Acid-alcohol and methylene blue",
+          "rationale": "**<u>Acid-alcohol</u>** decolorizes and **<u>methylene blue</u>** counterstains.",
+          "choiceRationales": {
+            "A": "**<u>Acetone-alcohol and basic fuchsin</u>**: are Gram stain reagents (safranin).",
+            "B": "**<u>Acid-alcohol and methylene blue</u>**: are the ZN reagents.",
+            "C": "**<u>Ethanol and crystal violet</u>**: crystal violet is the Gram primary stain.",
+            "D": "**<u>Water and malachite green</u>**: malachite green is used in the endospore stain."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-092",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: bright yellow-green rods glow on a dark background under fluorescence microscopy. Which stain was used?",
+          "choices": {
+            "A": "Kinyoun stain",
+            "B": "Gram stain",
+            "C": "Auramine–rhodamine stain",
+            "D": "Ziehl–Neelsen (hot) stain"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Auramine–rhodamine stain",
+          "rationale": "**<u>Auramine–rhodamine</u>** is a **<u>fluorochrome</u>** stain: acid-fast bacilli glow yellow-orange on a dark field.",
+          "choiceRationales": {
+            "A": "**<u>Kinyoun stain</u>**: shows red rods on blue under ordinary light.",
+            "B": "**<u>Gram stain</u>**: does not stain mycobacteria well.",
+            "C": "**<u>Auramine–rhodamine stain</u>**: is the fluorochrome stain.",
+            "D": "**<u>Ziehl–Neelsen (hot) stain</u>**: shows red rods on blue under ordinary light."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex",
+          "imageFileId": "/lesson-notes/MCB/img/pracs2/095.webp"
+        },
+        {
+          "id": "GEN-MCB-PR2-093",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "An advantage of fluorochrome staining for AFB is that it:",
+          "choices": {
+            "A": "Identifies the species",
+            "B": "Needs no confirmation",
+            "C": "Distinguishes live from dead bacilli by color",
+            "D": "Allows faster screening at low power"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "Allows faster screening at low power",
+          "rationale": "**<u>Fluorochrome smears</u>** are scanned faster at lower power; positives are confirmed by ZN or Kinyoun.",
+          "choiceRationales": {
+            "A": "**<u>Identifies the species</u>**: no smear identifies the species.",
+            "B": "**<u>Needs no confirmation</u>**: positive fluorescent smears are confirmed.",
+            "C": "**<u>Distinguishes live from dead bacilli by color</u>**: standard fluorochrome staining does not separate live from dead.",
+            "D": "**<u>Allows faster screening at low power</u>**: is the advantage."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-094",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Mycobacteria resist acid-alcohol decolorization because their cell wall is rich in:",
+          "choices": {
+            "A": "Mycolic acids",
+            "B": "Teichoic acid",
+            "C": "Peptidoglycan only",
+            "D": "Lipopolysaccharide"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Mycolic acids",
+          "rationale": "**<u>Mycolic acids</u>** make the wall waxy, so carbol fuchsin is held after acid-alcohol.",
+          "choiceRationales": {
+            "A": "**<u>Mycolic acids</u>**: is the basis of acid-fastness.",
+            "B": "**<u>Teichoic acid</u>**: is a Gram-positive wall polymer.",
+            "C": "**<u>Peptidoglycan only</u>**: all bacteria with walls have peptidoglycan.",
+            "D": "**<u>Lipopolysaccharide</u>**: is the outer membrane of Gram-negative bacteria."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-095",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Which organism is only weakly acid-fast and is shown with a modified stain using a weaker decolorizer?",
+          "choices": {
+            "A": "Mycobacterium tuberculosis",
+            "B": "Nocardia",
+            "C": "Escherichia coli",
+            "D": "Legionella"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Nocardia",
+          "rationale": "**<u>Nocardia</u>** is **<u>weakly acid-fast</u>**; the modified stain uses weaker acid.",
+          "choiceRationales": {
+            "A": "**<u>Mycobacterium tuberculosis</u>**: is strongly acid-fast.",
+            "B": "**<u>Nocardia</u>**: is weakly acid-fast.",
+            "C": "**<u>Escherichia coli</u>**: is not acid-fast.",
+            "D": "**<u>Legionella</u>**: is not acid-fast."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        }
+      ],
+      "AFB smear grading": [
+        {
+          "id": "GEN-MCB-PR2-096",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "A sputum smear shows 25 AFB in 100 oil immersion fields. How is it reported?",
+          "choices": {
+            "A": "Scanty (exact count)",
+            "B": "1+",
+            "C": "2+",
+            "D": "3+"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "1+",
+          "rationale": "**<u>10–99 AFB in 100 fields</u>** is graded **<u>1+</u>**.",
+          "choiceRationales": {
+            "A": "**<u>Scanty (exact count)</u>**: is for 1–9 AFB in 100 fields.",
+            "B": "**<u>1+</u>**: fits 10–99 AFB in 100 fields.",
+            "C": "**<u>2+</u>**: is 1–10 AFB per field.",
+            "D": "**<u>3+</u>**: is more than 10 AFB per field."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-097",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "A smear shows 6 AFB in 100 oil immersion fields. How is it reported?",
+          "choices": {
+            "A": "Negative, since fewer than 10 seen",
+            "B": "Exact number (scanty)",
+            "C": "1+",
+            "D": "2+"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Exact number (scanty)",
+          "rationale": "**<u>1–9 AFB in 100 fields</u>** is reported by the **<u>exact number</u>**, not as a grade.",
+          "choiceRationales": {
+            "A": "**<u>Negative, since fewer than 10 seen</u>**: needs no AFB in 100 fields.",
+            "B": "**<u>Exact number (scanty)</u>**: fits 1–9 AFB in 100 fields.",
+            "C": "**<u>1+</u>**: needs 10–99 in 100 fields.",
+            "D": "**<u>2+</u>**: needs 1–10 per field."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-098",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "A smear shows about 5 AFB per field in at least 50 fields. How is it reported?",
+          "choices": {
+            "A": "1+",
+            "B": "2+",
+            "C": "3+",
+            "D": "Scanty"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "2+",
+          "rationale": "**<u>1–10 AFB per field</u>** in at least 50 fields is **<u>2+</u>**.",
+          "choiceRationales": {
+            "A": "**<u>1+</u>**: is 10–99 in 100 fields.",
+            "B": "**<u>2+</u>**: fits 1–10 per field.",
+            "C": "**<u>3+</u>**: needs more than 10 per field.",
+            "D": "**<u>Scanty</u>**: is 1–9 in 100 fields."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-099",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "A smear shows more than 10 AFB per field in at least 20 fields. How is it reported?",
+          "choices": {
+            "A": "1+",
+            "B": "2+",
+            "C": "3+",
+            "D": "Scanty"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "3+",
+          "rationale": "**<u>More than 10 AFB per field</u>** is graded **<u>3+</u>**.",
+          "choiceRationales": {
+            "A": "**<u>1+</u>**: is 10–99 in 100 fields.",
+            "B": "**<u>2+</u>**: is 1–10 per field.",
+            "C": "**<u>3+</u>**: fits more than 10 per field.",
+            "D": "**<u>Scanty</u>**: is 1–9 in 100 fields."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-100",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "A positive AFB smear tells the clinician that:",
+          "choices": {
+            "A": "The organism is M. tuberculosis",
+            "B": "The organism is drug susceptible",
+            "C": "AFB seen; species unknown",
+            "D": "The patient has latent infection"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "AFB seen; species unknown",
+          "rationale": "An AFB smear shows **<u>acid-fast bacilli</u>** but **<u>cannot name the species</u>**; culture or molecular tests do.",
+          "choiceRationales": {
+            "A": "**<u>The organism is M. tuberculosis</u>**: NTM look the same on a smear.",
+            "B": "**<u>The organism is drug susceptible</u>**: needs susceptibility testing.",
+            "C": "**<u>AFB seen; species unknown</u>**: is what a smear shows.",
+            "D": "**<u>The patient has latent infection</u>**: latent infection is shown by TST or IGRA."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        }
+      ],
+      "M. tuberculosis culture and identification": [
+        {
+          "id": "GEN-MCB-PR2-101",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: rough, dry, buff, nonpigmented colonies grow after 3–4 weeks on a green egg-based slant. Identify the medium.",
+          "choices": {
+            "A": "Middlebrook 7H10 agar plate",
+            "B": "BCYE agar",
+            "C": "Chocolate agar",
+            "D": "Löwenstein–Jensen medium"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "Löwenstein–Jensen medium",
+          "rationale": "**<u>Löwenstein–Jensen</u>** is an **<u>egg-based</u>** slant colored by **<u>malachite green</u>**.",
+          "choiceRationales": {
+            "A": "**<u>Middlebrook 7H10 agar plate</u>**: is a clear agar-based medium.",
+            "B": "**<u>BCYE agar</u>**: is black (charcoal).",
+            "C": "**<u>Chocolate agar</u>**: is brown (heated blood).",
+            "D": "**<u>Löwenstein–Jensen medium</u>**: is egg-based and green."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-102",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Malachite green in Löwenstein–Jensen medium serves to:",
+          "choices": {
+            "A": "Inhibit contaminating bacteria",
+            "B": "Supply iron",
+            "C": "Indicate acid production by the colonies",
+            "D": "Stain mycobacteria green"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Inhibit contaminating bacteria",
+          "rationale": "**<u>Malachite green</u>** suppresses contaminants during the long incubation.",
+          "choiceRationales": {
+            "A": "**<u>Inhibit contaminating bacteria</u>**: is its role.",
+            "B": "**<u>Supply iron</u>**: is not its role.",
+            "C": "**<u>Indicate acid production by the colonies</u>**: LJ is not read by pH color.",
+            "D": "**<u>Stain mycobacteria green</u>**: colonies stay buff."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-103",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: tube A turned yellow after the niacin test reagents; tube B stayed colorless. Tube A is consistent with:",
+          "choices": {
+            "A": "Mycobacterium avium complex",
+            "B": "Mycobacterium tuberculosis",
+            "C": "Mycobacterium kansasii",
+            "D": "Mycobacterium bovis"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Mycobacterium tuberculosis",
+          "rationale": "**<u>M. tuberculosis</u>** accumulates niacin, giving a **<u>yellow niacin test</u>**.",
+          "choiceRationales": {
+            "A": "**<u>Mycobacterium avium complex</u>**: is niacin negative.",
+            "B": "**<u>Mycobacterium tuberculosis</u>**: is niacin positive.",
+            "C": "**<u>Mycobacterium kansasii</u>**: is niacin negative.",
+            "D": "**<u>Mycobacterium bovis</u>**: is niacin negative."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex",
+          "imageFileId": "/lesson-notes/MCB/img/pracs2/105.webp"
+        },
+        {
+          "id": "GEN-MCB-PR2-104",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Serpentine cords of mycobacteria in liquid culture are linked to:",
+          "choices": {
+            "A": "Teichoic acid",
+            "B": "Capsular polysaccharide",
+            "C": "Cord factor",
+            "D": "Pyocyanin"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Cord factor",
+          "rationale": "**<u>Serpentine cording</u>** reflects **<u>cord factor</u> (trehalose dimycolate)** of M. tuberculosis.",
+          "choiceRationales": {
+            "A": "**<u>Teichoic acid</u>**: is a Gram-positive wall polymer.",
+            "B": "**<u>Capsular polysaccharide</u>**: is not the cause of cording.",
+            "C": "**<u>Cord factor</u>**: is cord factor.",
+            "D": "**<u>Pyocyanin</u>**: is a Pseudomonas pigment."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex",
+          "imageFileId": "/lesson-notes/MCB/img/pracs2/102.webp"
+        },
+        {
+          "id": "GEN-MCB-PR2-105",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Which identification result fits typical M. tuberculosis?",
+          "choices": {
+            "A": "Catalase active after heating to 68°C",
+            "B": "Tellurite reduction positive",
+            "C": "Growth on PNB medium",
+            "D": "Nitrate reduction positive"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "Nitrate reduction positive",
+          "rationale": "**<u>M. tuberculosis</u>** is **<u>nitrate positive</u>**, has heat-labile catalase, does not reduce tellurite and is inhibited by PNB.",
+          "choiceRationales": {
+            "A": "**<u>Catalase active after heating to 68°C</u>**: its catalase is heat-labile.",
+            "B": "**<u>Tellurite reduction positive</u>**: fits MAC.",
+            "C": "**<u>Growth on PNB medium</u>**: M. tuberculosis is inhibited by PNB.",
+            "D": "**<u>Nitrate reduction positive</u>**: fits M. tuberculosis."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-106",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Which mycobacterium lacks pyrazinamidase and is naturally resistant to pyrazinamide?",
+          "choices": {
+            "A": "M. bovis",
+            "B": "M. tuberculosis",
+            "C": "M. kansasii",
+            "D": "M. avium"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "M. bovis",
+          "rationale": "**<u>M. bovis</u>** lacks **<u>pyrazinamidase</u>**, so it resists pyrazinamide.",
+          "choiceRationales": {
+            "A": "**<u>M. bovis</u>**: lacks pyrazinamidase.",
+            "B": "**<u>M. tuberculosis</u>**: is pyrazinamidase positive.",
+            "C": "**<u>M. kansasii</u>**: is not the classic answer.",
+            "D": "**<u>M. avium</u>**: is not the classic answer."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-107",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "GenoType MTBDRplus line probe assay detects M. tuberculosis complex and resistance to:",
+          "choices": {
+            "A": "Fluoroquinolones and injectables",
+            "B": "Rifampicin and isoniazid",
+            "C": "Ethambutol and streptomycin",
+            "D": "Pyrazinamide only"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Rifampicin and isoniazid",
+          "rationale": "**<u>MTBDRplus</u>** detects **<u>rifampicin and isoniazid</u>** resistance (rpoB, katG, inhA).",
+          "choiceRationales": {
+            "A": "**<u>Fluoroquinolones and injectables</u>**: are MTBDRsl targets.",
+            "B": "**<u>Rifampicin and isoniazid</u>**: is the MTBDRplus target.",
+            "C": "**<u>Ethambutol and streptomycin</u>**: are tested in the MGIT SIRE panel.",
+            "D": "**<u>Pyrazinamide only</u>**: has a separate PZA test."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-108",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Xpert MTB/RIF detects M. tuberculosis DNA and resistance to:",
+          "choices": {
+            "A": "Isoniazid",
+            "B": "Ethambutol",
+            "C": "Rifampicin",
+            "D": "Streptomycin"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Rifampicin",
+          "rationale": "**<u>Xpert</u>** detects MTB complex DNA and **<u>rifampicin resistance</u>** (rpoB).",
+          "choiceRationales": {
+            "A": "**<u>Isoniazid</u>**: is detected by line probe assays.",
+            "B": "**<u>Ethambutol</u>**: is tested phenotypically.",
+            "C": "**<u>Rifampicin</u>**: is detected by Xpert.",
+            "D": "**<u>Streptomycin</u>**: is tested phenotypically."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-109",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Which liquid mycobacterial culture system detects growth by oxygen-dependent fluorescence?",
+          "choices": {
+            "A": "Löwenstein–Jensen",
+            "B": "Middlebrook 7H11",
+            "C": "Ogawa medium",
+            "D": "MGIT broth"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "MGIT broth",
+          "rationale": "**<u>MGIT</u>** tubes glow as growing mycobacteria use up oxygen.",
+          "choiceRationales": {
+            "A": "**<u>Löwenstein–Jensen</u>**: is a solid egg medium.",
+            "B": "**<u>Middlebrook 7H11</u>**: is a solid agar medium.",
+            "C": "**<u>Ogawa medium</u>**: is a solid egg medium.",
+            "D": "**<u>MGIT broth</u>**: uses a fluorescence indicator."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        }
+      ],
+      "Nontuberculous mycobacteria and M. leprae": [
+        {
+          "id": "GEN-MCB-PR2-110",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Station: an NTM isolate is buff when grown in the dark and turns lemon-yellow after light exposure. Which Runyon group is it?",
+          "choices": {
+            "A": "Group I photochromogen",
+            "B": "Group II scotochromogen",
+            "C": "Group III nonchromogen",
+            "D": "Group IV rapid grower"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Group I photochromogen",
+          "rationale": "Pigment only **<u>after light exposure</u>** is a **<u>photochromogen</u>** (Runyon I), e.g. M. kansasii.",
+          "choiceRationales": {
+            "A": "**<u>Group I photochromogen</u>**: fits pigment after light.",
+            "B": "**<u>Group II scotochromogen</u>**: makes pigment even in the dark.",
+            "C": "**<u>Group III nonchromogen</u>**: makes little or no pigment.",
+            "D": "**<u>Group IV rapid grower</u>**: grows within 7 days, whatever the pigment."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex",
+          "imageFileId": "/lesson-notes/MCB/img/pracs2/118.webp"
+        },
+        {
+          "id": "GEN-MCB-PR2-111",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Which mycobacterium is a scotochromogen, making yellow-orange pigment even in the dark?",
+          "choices": {
+            "A": "M. kansasii",
+            "B": "M. gordonae",
+            "C": "M. avium complex",
+            "D": "M. fortuitum"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "M. gordonae",
+          "rationale": "**<u>M. gordonae</u>** (and M. scrofulaceum) are **<u>scotochromogens</u>** (Runyon II).",
+          "choiceRationales": {
+            "A": "**<u>M. kansasii</u>**: is a photochromogen.",
+            "B": "**<u>M. gordonae</u>**: is a scotochromogen.",
+            "C": "**<u>M. avium complex</u>**: is a nonchromogen.",
+            "D": "**<u>M. fortuitum</u>**: is a rapid grower."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-112",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Mycobacterium avium complex belongs to which Runyon group?",
+          "choices": {
+            "A": "Group I (photochromogens)",
+            "B": "Group II (scotochromogens)",
+            "C": "Group III (nonchromogens)",
+            "D": "Group IV (rapid growers)"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Group III (nonchromogens)",
+          "rationale": "**<u>MAC</u>** is a slow-growing **<u>nonchromogen</u>** (Runyon III).",
+          "choiceRationales": {
+            "A": "**<u>Group I (photochromogens)</u>**: is the photochromogens.",
+            "B": "**<u>Group II (scotochromogens)</u>**: is the scotochromogens.",
+            "C": "**<u>Group III (nonchromogens)</u>**: is the nonchromogens.",
+            "D": "**<u>Group IV (rapid growers)</u>**: is the rapid growers."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-113",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Which mycobacteria are rapid growers (Runyon IV), forming colonies within 7 days?",
+          "choices": {
+            "A": "M. kansasii, M. marinum",
+            "B": "M. gordonae, M. scrofulaceum, M. szulgai",
+            "C": "M. fortuitum, M. chelonae, M. abscessus",
+            "D": "M. tuberculosis, M. bovis"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "M. fortuitum, M. chelonae, M. abscessus",
+          "rationale": "**<u>M. fortuitum, M. chelonae and M. abscessus</u>** grow within 7 days.",
+          "choiceRationales": {
+            "A": "**<u>M. kansasii, M. marinum</u>**: are photochromogens.",
+            "B": "**<u>M. gordonae, M. scrofulaceum, M. szulgai</u>**: are scotochromogens.",
+            "C": "**<u>M. fortuitum, M. chelonae, M. abscessus</u>**: are the rapid growers.",
+            "D": "**<u>M. tuberculosis, M. bovis</u>**: grow slowly over weeks."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-114",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "A tropical fish hobbyist develops a nodular skin lesion on the hand. The culture grows best at 30–32°C and is a photochromogen. Identify the organism.",
+          "choices": {
+            "A": "M. kansasii",
+            "B": "M. avium complex",
+            "C": "M. leprae",
+            "D": "M. marinum"
+          },
+          "correctAnswer": "D",
+          "correctAnswerText": "M. marinum",
+          "rationale": "**<u>M. marinum</u>** is a **<u>photochromogen</u>** linked to fish tanks and swimming pools (\"fish-tank granuloma\").",
+          "choiceRationales": {
+            "A": "**<u>M. kansasii</u>**: is a photochromogen but causes lung disease.",
+            "B": "**<u>M. avium complex</u>**: is a nonchromogen.",
+            "C": "**<u>M. leprae</u>**: cannot be cultured on artificial media.",
+            "D": "**<u>M. marinum</u>**: fits the aquatic skin lesion."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-115",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Mycobacterium leprae is diagnosed by slit-skin smear or biopsy rather than routine culture because it:",
+          "choices": {
+            "A": "Does not grow on artificial media",
+            "B": "Grows within 7 days on routine media",
+            "C": "Is not acid-fast",
+            "D": "Grows only on BCYE"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Does not grow on artificial media",
+          "rationale": "**<u>M. leprae</u>** cannot be grown on artificial media; mouse footpad and armadillo models are used.",
+          "choiceRationales": {
+            "A": "**<u>Does not grow on artificial media</u>**: is the reason.",
+            "B": "**<u>Grows within 7 days on routine media</u>**: it grows very slowly.",
+            "C": "**<u>Is not acid-fast</u>**: it is acid-fast.",
+            "D": "**<u>Grows only on BCYE</u>**: BCYE is for Legionella."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        },
+        {
+          "id": "GEN-MCB-PR2-116",
+          "subject": "MCB",
+          "topic": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "lectureLabel": "Pracs 2 - Gram-negative bacilli, Neisseria, Vibrio, Haemophilus, Legionella and Mycobacteria",
+          "questionType": "MCQ",
+          "stem": "Compared with tuberculoid leprosy, lepromatous leprosy shows:",
+          "choices": {
+            "A": "Strong cell-mediated immunity and few AFB",
+            "B": "Weak cell-mediated immunity and many AFB",
+            "C": "A positive lepromin test",
+            "D": "Few sharply demarcated anesthetic lesions"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Weak cell-mediated immunity and many AFB",
+          "rationale": "**<u>Lepromatous leprosy</u>** has **<u>weak CMI</u>**, numerous AFB and globi, and a negative lepromin test.",
+          "choiceRationales": {
+            "A": "**<u>Strong cell-mediated immunity and few AFB</u>**: fits tuberculoid leprosy.",
+            "B": "**<u>Weak cell-mediated immunity and many AFB</u>**: fits lepromatous leprosy.",
+            "C": "**<u>A positive lepromin test</u>**: fits tuberculoid leprosy.",
+            "D": "**<u>Few sharply demarcated anesthetic lesions</u>**: fits tuberculoid leprosy."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude from the Pracs 2 reviewer and KiwiNotes MICRO Pracs 2, in the station style of this concept's practical samplex"
+        }
+      ]
+    }
+  }
+}

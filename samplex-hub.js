@@ -1225,12 +1225,12 @@
   /* SBR concepts are assigned question by question (read by hand, lesson by
      lesson) and published as samplex-concepts/<SUBJECT>.json. Lessons not
      done yet simply don't appear in SBR mode. */
-  var SB_FILE_VER = '22', SBF = {};
+  var SB_FILE_VER = '23', SBF = {};
   /* Generated practice questions, written to match each concept's samplex
      questions, live in samplex-generated/<SUBJECT>.json, apart from the
      question banks. They appear only in SBR mode, only when the student turns
      them on, and after that concept's samplex questions. */
-  var GEN_FILE_VER = '11', GENF = {};
+  var GEN_FILE_VER = '12', GENF = {};
   function genLoad(subj, done) {
     var f = GENF[subj];
     if (f && f.data !== undefined) return done(f.data);
@@ -4264,7 +4264,26 @@
     if (num.some(isNaN) || new Set(num).size !== num.length) return rows;
     return rows.map(function (q, i) { return [num[i], q]; }).sort(function (x, y) { return x[0] - y[0]; }).map(function (x) { return x[1]; });
   }
-  var SX_ADD_QFIG = { 'SF26-P0500-N39-e0f923': '1i_voiLWE4a3rpNLALOMLRSqGdOLo-tb3', 'SF26-P0500-N40-36d93c': '1i_voiLWE4a3rpNLALOMLRSqGdOLo-tb3', 'PHA-SCSS-DIU-P0500-38': '1i_voiLWE4a3rpNLALOMLRSqGdOLo-tb3', 'PHA-SCSS-DIU-P0500-41': '1i_voiLWE4a3rpNLALOMLRSqGdOLo-tb3' };
+  var SX_ADD_QFIG = { 'SF26-P0500-N39-e0f923': '1i_voiLWE4a3rpNLALOMLRSqGdOLo-tb3', 'SF26-P0500-N40-36d93c': '1i_voiLWE4a3rpNLALOMLRSqGdOLo-tb3', 'PHA-SCSS-DIU-P0500-38': '1i_voiLWE4a3rpNLALOMLRSqGdOLo-tb3', 'PHA-SCSS-DIU-P0500-41': '1i_voiLWE4a3rpNLALOMLRSqGdOLo-tb3',
+    /* MCB Pracs 2 (B2028 Section D): the station exhibits were not archived, so each station shows the representative laboratory image from the Pracs 2 reviewer. */
+    'MCB-PT-PE1-20260127-SOURCE-Q1': '/lesson-notes/MCB/img/pracs2/121.webp',
+    'MCB-PT-PE1-20260127-SOURCE-Q2': '/lesson-notes/MCB/img/pracs2/121.webp',
+    'MCB-PT-PE1-20260127-SOURCE-Q3_4': '/lesson-notes/MCB/img/pracs2/122.webp',
+    'MCB-PT-PE1-20260127-SOURCE-Q5': '/lesson-notes/MCB/img/pracs2/123.webp',
+    'MCB-PT-PE1-20260127-SOURCE-Q6': '/lesson-notes/MCB/img/pracs2/124.webp',
+    'MCB-PT-PE1-20260127-SOURCE-Q7': '/lesson-notes/MCB/img/pracs2/125.webp',
+    'MCB-PT-PE1-20260127-SOURCE-Q8': '/lesson-notes/MCB/img/pracs2/125.webp',
+    'MCB-PT-PE1-20260127-SOURCE-Q9_10': '/lesson-notes/MCB/img/pracs2/126.webp',
+    'MCB-PT-PE1-20260127-SOURCE-Q11_12': '/lesson-notes/MCB/img/pracs2/127.webp',
+    'MCB-PRACTICAL-20260127-Q013': '/lesson-notes/MCB/img/pracs2/128.webp',
+    'MCB-PT-PE1-20260127-SOURCE-Q14': '/lesson-notes/MCB/img/pracs2/129.webp',
+    'MCB-PT-PE1-20260127-SOURCE-Q15': '/lesson-notes/MCB/img/pracs2/129.webp',
+    'MCB-PT-PE1-20260127-SOURCE-Q16_17': '/lesson-notes/MCB/img/pracs2/130.webp',
+    'MCB-PT-PE1-20260127-SOURCE-Q18': '/lesson-notes/MCB/img/pracs2/131.webp',
+    'MCB-PT-PE1-20260127-SOURCE-Q19_20': '/lesson-notes/MCB/img/pracs2/132.webp',
+    'MCB-B2028-PE2-Q21-22': '/lesson-notes/MCB/img/pracs2/133.webp',
+    'MCB-B2028-PE2-Q23': '/lesson-notes/MCB/img/pracs2/133.webp',
+    'MCB-B2028-PE2-Q24-25': '/lesson-notes/MCB/img/pracs2/134.webp' };
   var sxgMateIx = null;
   function sxgMates(key) {
     if (!sxgMateIx || sxgMateIx.d !== D || sxgMateIx.n !== D.length) {

@@ -132,6 +132,7 @@
     '#usHub .bdFlow{display:flex;flex-direction:column;align-items:center;gap:6px;margin:6px 0 14px;padding:10px;border-radius:8px;background:var(--p2);border:1px dashed var(--line)}',
     '#usHub .bdChips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}#usHub .bdChip{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:5px 11px;font-size:12.5px;font-weight:700;background:#e8f1ff;color:#1d4f9c;border:1px solid #b8d0f5}',
     '#usHub .bdChip b{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#1d4f9c;color:#fff;font-size:11px}',
+    '#usHub .bdBoxes{align-items:stretch}#usHub .bdBox{background:var(--p);border:1px solid var(--line);border-left:4px solid #4a86d8;border-radius:8px;padding:8px 11px;font-size:13px;line-height:1.5;color:var(--ink)}#usHub .bdBox.k-bg{border-left-color:var(--line);opacity:.85}#usHub .bdBox.k-ask{border-left-color:#e2a72e}#usHub .bdBox.k-trap{border-left-color:#b07c00}#usHub .bdBoxQ{font-style:italic}#usHub .bdBoxQ .bdNum{font-style:normal;margin-right:6px}#usHub .bdBoxN{margin-top:5px;padding-top:5px;border-top:1px dashed var(--line);font-style:normal}#usHub .bdBoxes .bdArrow{align-self:center}#usHub .bdBoxes .bdAns{align-self:center}',
     '#usHub .bdArrow{font-size:20px;line-height:1;color:var(--mute)}#usHub .bdMid{font-size:12.5px;color:var(--ink);text-align:center;max-width:560px}',
     '#usHub .bdAns{border-radius:8px;padding:7px 14px;font-weight:800;font-size:13.5px;background:var(--okg);border:1px solid var(--okb);color:var(--ink);text-align:center}',
     '#usHub .bdList{list-style:none;margin:0;padding:0;display:grid;gap:8px}#usHub .bdSeg{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;align-items:start}',
@@ -775,13 +776,16 @@
   var SUBJ = '', D = [], view = [], idx = 0, S = null, mounted = null, loading = false;
   var TPO = [], YRO = [], EXO = [], SFO = [], SHO = ['1st shifting', '2nd shifting', 'Other'], TYN = 0;
   function blankState() {
-    return { tab: 'sbr', ucV: 1, f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [] }, qx: '', ans: {}, hint: {}, star: {}, pos: {}, shuffle: 0, h: {}, rounds: [], cr: {}, cra: {}, mode: '', modeIds: null, fl: {}, notes: {}, padOn: false };
+    return { tab: 'sbr', ucV: 1, f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [] }, qx: '', ans: {}, hint: {}, star: {}, pos: {}, shuffle: 0, h: {}, rounds: [], cr: {}, cra: {}, mode: '', modeIds: null, fl: {}, notes: {}, padOn: false, starT: {}, noteT: {}, clr: {} };
   }
   var restoreUsmleView = false;
   function loadState() {
     S = blankState();
     try {
-      var s = JSON.parse(localStorage.getItem(STORE_KEY + SUBJ) || 'null');
+      stOwner = owner();
+      var raw = localStorage.getItem(stKey());
+      if (raw == null && stOwner) raw = localStorage.getItem(STORE_KEY + SUBJ); /* Dec 30: this device's copy from before account sync */
+      var s = JSON.parse(raw || 'null');
       if (s && typeof s === 'object' && !Array.isArray(s)) {
         S = Object.assign(S, s);
         var restored = blankState().f;
@@ -796,6 +800,7 @@
         if (typeof S.qx !== 'string') S.qx = '';
         if (!S.fl || typeof S.fl !== 'object') S.fl = {};
         if (!S.notes || typeof S.notes !== 'object') S.notes = {};
+        ['starT', 'noteT', 'clr'].forEach(function (k) { if (!S[k] || typeof S[k] !== 'object' || Array.isArray(S[k])) S[k] = {}; });
         /* Dec 27: the hub has one view, Lessons and concepts, like the Year 2 page */
         S.tab = 'sbr'; S.ucV = 1; S.mode = ''; S.modeIds = null; S.shuffle = 0;
         if (!/^(mistakes|unfinished|dues|studyCoverage|studyReview)$/.test(S.mode) ||
@@ -804,12 +809,151 @@
         }
       }
     } catch (e) {}
+    acPull(false);
   }
   var saveT = 0;
   function save() {
     clearTimeout(saveT);
-    saveT = setTimeout(function () { try { localStorage.setItem(STORE_KEY + SUBJ, JSON.stringify(S)); } catch (e) {} }, 250);
+    saveT = setTimeout(function () { try { localStorage.setItem(stKey(), JSON.stringify(S)); } catch (e) {} }, 250);
+    acDirty();
   }
+
+  /* ---------- account sync (Dec 30) ----------
+     Progress follows the signed-in account to every device: answers in the
+     current round, answer history (so Mistakes only works anywhere), finished
+     rounds, stars and scratch notes. One small file per bank in the account
+     (key ushub.<bank>), with question ids stored as short hashes. Each save
+     reads the account copy, merges, then writes, so two open devices never
+     erase each other: per question the newer change wins. COTE reports sync
+     on their own (key cote.<bank>). Drawings stay on the device. */
+  var stOwner = '', AC = {}, acHash = Object.create(null);
+  function owner() { try { return authToken && currentUser && currentUser.userId ? String(currentUser.userId) : ''; } catch (e) { return ''; } }
+  function stKey(subj) { var w = owner(); return STORE_KEY + (w ? w + '|' : '') + (subj == null ? SUBJ : subj); }
+  function qh(id) {
+    id = String(id); if (acHash[id]) return acHash[id];
+    var a = 0x811c9dc5, b = 0x9e3779b1;
+    for (var i = 0; i < id.length; i++) { var c = id.charCodeAt(i); a = Math.imul(a ^ c, 16777619); b = Math.imul(b ^ c, 2246822519); b ^= b >>> 13; }
+    a = (a ^ (a >>> 15)) >>> 0; b = (b ^ (b >>> 16)) >>> 0;
+    var A = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_', out = '';
+    for (var k = 0; k < 3; k++) out += A[(a >>> (k * 6)) & 63] + A[(b >>> (k * 6)) & 63];
+    return (acHash[id] = out);
+  }
+  function acSlot(subj, who) { var k = who + '|' + subj; return AC[k] || (AC[k] = { subj: subj, who: who, doc: null, busy: false, again: false, t: 0, at: 0, state: null, applied: null, dirty: 0 }); }
+  function acEnc(st) {
+    var d = { v: 1, h: {}, a: {}, c: {}, s: {}, n: {}, rounds: (st.rounds || []).slice(-24) };
+    Object.keys(st.h || {}).forEach(function (id) { var h = st.h[id]; if (h && h.n) d.h[qh(id)] = [h.n, h.w || 0, h.f || 0, h.l || 0, h.at || 0]; });
+    Object.keys(st.ans || {}).forEach(function (id) { var a = st.ans[id]; if (a) d.a[qh(id)] = [String(a.p == null ? '' : a.p).slice(0, 120), a.ok ? 1 : 0, a.at || 0]; });
+    Object.keys(st.clr || {}).forEach(function (id) { d.c[qh(id)] = st.clr[id]; });
+    Object.keys(st.star || {}).forEach(function (id) { if (st.star[id]) d.s[qh(id)] = (st.starT && st.starT[id]) || 1; });
+    Object.keys(st.starT || {}).forEach(function (id) { if (!st.star[id]) d.s[qh(id)] = -st.starT[id]; });
+    Object.keys(st.notes || {}).forEach(function (id) { d.n[qh(id)] = [(st.noteT && st.noteT[id]) || 1, String(st.notes[id]).slice(0, 4000)]; });
+    Object.keys(st.noteT || {}).forEach(function (id) { if (!st.notes[id]) d.n[qh(id)] = [st.noteT[id], '']; });
+    return d;
+  }
+  function acMerge(x, y) {
+    if (!x) return y; if (!y) return x;
+    var o = { v: 1, h: {}, a: {}, c: {}, s: {}, n: {}, rounds: [] }, ob = function (v) { return v && typeof v === 'object' ? v : {}; };
+    [x, y].forEach(function (d) {
+      Object.keys(ob(d.h)).forEach(function (k) { var n = d.h[k], p = o.h[k]; if (!Array.isArray(n)) return;
+        if (!p) { o.h[k] = n; return; } var last = (n[4] || 0) > (p[4] || 0) ? n : p;
+        o.h[k] = [Math.max(p[0], n[0]), Math.max(p[1], n[1]), p[2], last[3], last[4]]; });
+      Object.keys(ob(d.c)).forEach(function (k) { o.c[k] = Math.max(o.c[k] || 0, Number(d.c[k]) || 0); });
+      Object.keys(ob(d.a)).forEach(function (k) { var n = d.a[k], p = o.a[k]; if (Array.isArray(n) && (!p || (n[2] || 0) > (p[2] || 0))) o.a[k] = n; });
+      Object.keys(ob(d.s)).forEach(function (k) { var n = Number(d.s[k]) || 0; if (!o.s[k] || Math.abs(n) > Math.abs(o.s[k])) o.s[k] = n; });
+      Object.keys(ob(d.n)).forEach(function (k) { var n = d.n[k]; if (Array.isArray(n) && (!o.n[k] || n[0] > o.n[k][0])) o.n[k] = n; });
+      (Array.isArray(d.rounds) ? d.rounds : []).forEach(function (r) { if (r && r.t && !o.rounds.some(function (z) { return z.t === r.t; })) o.rounds.push(r); });
+    });
+    Object.keys(o.a).forEach(function (k) { if (o.c[k] && (o.a[k][2] || 0) <= o.c[k]) delete o.a[k]; });
+    o.rounds = o.rounds.sort(function (a, b) { return a.t - b.t; }).slice(-24);
+    return o;
+  }
+  /* keep the file small: the newest history first, up to about 280 kB */
+  function acPack(d) {
+    var out = { v: 1, h: {}, a: d.a, c: d.c, s: d.s, n: d.n, rounds: d.rounds }, room = 280000 - JSON.stringify(out).length;
+    Object.keys(d.h).sort(function (p, q) { return (d.h[q][4] || 0) - (d.h[p][4] || 0); }).some(function (k) {
+      room -= JSON.stringify(d.h[k]).length + 12; if (room < 0) return true; out.h[k] = d.h[k]; return false; });
+    return out;
+  }
+  /* Fold the account copy into the open bank once its questions are loaded. */
+  function acApply(slot) {
+    var d = slot.doc, st = S;
+    if (!d || !D.length || !st || slot.state !== st || slot.subj !== SUBJ || owner() !== slot.who) return false;
+    var ch = false;
+    D.forEach(function (q) {
+      var id = q.id, k = qh(id), h = d.h[k], c = d.c[k] || 0, a = d.a[k], s = d.s[k], n = d.n[k];
+      if (h) { var cur = st.h[id];
+        if (!cur || !cur.n) { st.h[id] = { n: h[0], w: h[1], f: h[2], l: h[3], at: h[4] }; ch = true; }
+        else if (h[0] > cur.n || (h[4] || 0) > (cur.at || 0)) { var last = (h[4] || 0) > (cur.at || 0); st.h[id] = { n: Math.max(cur.n, h[0]), w: Math.max(cur.w || 0, h[1]), f: cur.f, l: last ? h[3] : cur.l, at: last ? h[4] : cur.at }; ch = true; } }
+      if (c > (st.clr[id] || 0)) { st.clr[id] = c; if (st.ans[id] && (st.ans[id].at || 0) <= c) { delete st.ans[id]; delete st.hint[id]; } ch = true; }
+      if (a && (a[2] || 0) > (st.clr[id] || 0) && (!st.ans[id] || (st.ans[id].at || 0) < (a[2] || 0))) { st.ans[id] = { p: a[0], ok: !!a[1], at: a[2] }; ch = true; }
+      if (s) { var mine = st.starT[id] || (st.star[id] ? 1 : 0); if (Math.abs(s) > mine) { if (s > 0) st.star[id] = 1; else delete st.star[id]; st.starT[id] = Math.abs(s); ch = true; } }
+      if (n && n[0] > (st.noteT[id] || 0)) { if (n[1]) st.notes[id] = n[1]; else delete st.notes[id]; st.noteT[id] = n[0]; ch = true; }
+    });
+    var before = (st.rounds || []).length;
+    st.rounds = acMerge({ rounds: st.rounds || [] }, { rounds: d.rounds || [] }).rounds;
+    if (st.rounds.length !== before) ch = true;
+    slot.applied = d;
+    if (ch) try { localStorage.setItem(stKey(), JSON.stringify(st)); } catch (e) {}
+    return ch;
+  }
+  function acPull(force) {
+    var run = bridge(), who = owner(), subj = SUBJ, st = S;
+    if (!run || !who || !subj || !st) return;
+    var slot = acSlot(subj, who); slot.state = st;
+    if (slot.busy || (!force && Date.now() - slot.at < 60000 && slot.doc)) { if (slot.doc && slot.applied !== slot.doc && acApply(slot) && mounted && D.length) soft(); return; }
+    slot.busy = true; slot.at = Date.now();
+    run.withSuccessHandler(function (res) {
+      slot.busy = false;
+      slot.doc = acMerge(slot.doc, res && res.data && res.data.v === 1 ? res.data : null) || slot.doc;
+      if (S === st && slot.doc && acApply(slot) && mounted && D.length) all();
+      if (slot.again || slot.dirty) { slot.again = false; acPush(slot, 800); }
+    }).withFailureHandler(function (err) {
+      slot.busy = false; slot.at = Date.now() - 45000;
+      try { console.warn('[usmle hub] account progress not loaded yet:', err && err.message || err); } catch (e) {}
+      if (slot.again || slot.dirty) { slot.again = false; acPush(slot, 15000); }
+    }).getMyStudyProgress(token(), 'ushub.' + subj);
+  }
+  function acDirty() {
+    var who = owner(); if (!who || !SUBJ || !S || stOwner !== who) return;
+    var slot = acSlot(SUBJ, who); slot.state = S; slot.dirty = Date.now(); acPush(slot, 3000);
+  }
+  /* Read, merge, then write. */
+  function acPush(slot, ms) {
+    clearTimeout(slot.t);
+    slot.t = setTimeout(function () {
+      var run = bridge(), st = slot.state;
+      if (!run || owner() !== slot.who || !st) return;
+      if (slot.busy) { slot.again = true; return; }
+      slot.busy = true; var sentAt = slot.dirty;
+      var fail = function (err) { slot.busy = false; try { console.warn('[usmle hub] progress not saved to the account yet:', err && err.message || err); } catch (e) {} acPush(slot, 20000); };
+      run.withSuccessHandler(function (res) {
+        slot.doc = acMerge(slot.doc, res && res.data && res.data.v === 1 ? res.data : null);
+        if (S === st && slot.doc && slot.applied !== slot.doc && acApply(slot) && mounted && D.length) soft();
+        var merged = acMerge(slot.doc, acEnc(st));
+        (bridge() || run).withSuccessHandler(function () {
+          slot.busy = false; slot.doc = merged; slot.applied = merged; if (slot.dirty === sentAt) slot.dirty = 0;
+          if (slot.dirty || slot.again) { slot.again = false; acPush(slot, 3000); }
+        }).withFailureHandler(fail).saveMyStudyProgress({ authToken: token(), key: 'ushub.' + slot.subj, data: acPack(merged), clientUpdatedAt: new Date().toISOString() });
+      }).withFailureHandler(fail).getMyStudyProgress(token(), 'ushub.' + slot.subj);
+    }, ms);
+  }
+  function acBeacon() {
+    if (!navigator.sendBeacon || !token()) return;
+    var access = ''; try { access = sessionStorage.getItem('bmsom-site-access-token-v1') || ''; } catch (_) {}
+    Object.keys(AC).forEach(function (k) {
+      var slot = AC[k]; if (!slot.dirty || !slot.doc || !slot.state || slot.who !== owner()) return;
+      try {
+        var body = JSON.stringify({ fn: 'saveMyStudyProgress', args: [{ authToken: token(), key: 'ushub.' + slot.subj, data: acPack(acMerge(slot.doc, acEnc(slot.state))), clientUpdatedAt: new Date().toISOString() }], gateToken: access, accountToken: (function () { try { return localStorage.getItem('bmsom_auth_token') || ''; } catch (_) { return ''; } })() });
+        if (body.length < 60000) navigator.sendBeacon(BEACON_URL(), new Blob([body], { type: 'text/plain;charset=utf-8' }));
+      } catch (e) {}
+    });
+  }
+  try {
+    window.addEventListener('pagehide', function () { acBeacon(); });
+    window.addEventListener('visibilitychange', function () { if (document.hidden) { Object.keys(AC).forEach(function (k) { if (AC[k].dirty) acPush(AC[k], 0); }); } else if (mounted && SUBJ) acPull(true); });
+    /* signing in or out after the bank opened: switch to that account's progress */
+    setInterval(function () { if (!mounted || !SUBJ || !S || loading) return; if (owner() !== stOwner) { loadState(); if (D.length) all(); } }, 4000);
+  } catch (e) {}
 
   /* ---------- shared answer history ----------
      The hub is not a separate scorebook. Every answer here goes into
@@ -1451,7 +1595,7 @@
     ELIM = {};
     closeRound();
     S.mode = ''; S.modeIds = null; computeView();
-    view.forEach(function (q) { delete S.ans[q.id]; delete S.hint[q.id]; });
+    var clrAt = Date.now(); view.forEach(function (q) { if (S.ans[q.id]) S.clr[q.id] = clrAt; delete S.ans[q.id]; delete S.hint[q.id]; });
     S.shuffle = (Date.now() % 100000) + 1; idx = 0; all();
     $('#usCard').scrollIntoView({ block: 'start' });
   }
@@ -2058,7 +2202,7 @@
     var note = box.querySelector('#usPadNote');
     if (note) note.addEventListener('input', function () {
       var v = note.value; S.notes = S.notes || {};
-      if (v.trim()) S.notes[pm.id] = v.slice(0, 4000); else delete S.notes[pm.id];
+      if (v.trim()) S.notes[pm.id] = v.slice(0, 4000); else delete S.notes[pm.id]; S.noteT = S.noteT || {}; S.noteT[pm.id] = Date.now();
       clearTimeout(padNoteT); padNoteT = setTimeout(save, 700);
     });
   }
@@ -2193,6 +2337,7 @@
      time comparable to the one the lesson quiz records. */
   var shownAt = Date.now();
   function all(resumeTopic) {
+    try { var acs = owner() && SUBJ && AC[owner() + '|' + SUBJ]; if (acs && acs.doc && acs.applied !== acs.doc && acs.state === S) acApply(acs); } catch (e) {}
     var previousId = view[idx] && view[idx].id;
     gridPage = -1;
     computeView();
@@ -2218,14 +2363,14 @@
   function answer(l) {
     var q = view[idx]; if (!q || S.ans[q.id] || q.open || q.letters.indexOf(l) < 0) return;
     var ok = l === q.key;
-    S.ans[q.id] = { p: l, ok: ok }; record(q, ok); queueAttempt(q, l, ok, shownAt); soft();
+    S.ans[q.id] = { p: l, ok: ok, at: Date.now() }; record(q, ok); queueAttempt(q, l, ok, shownAt); soft();
   }
   function answerTyped(show) {
     var q = view[idx]; if (!q || S.ans[q.id] || !q.open) return;
     var v = show ? '' : (($('#usIdIn') || {}).value || '').trim();
     if (!show && !v) return;
     var ok = !show && checkTyped(q, v);
-    S.ans[q.id] = { p: v, ok: ok }; record(q, ok); queueAttempt(q, v, ok, shownAt); soft();
+    S.ans[q.id] = { p: v, ok: ok, at: Date.now() }; record(q, ok); queueAttempt(q, v, ok, shownAt); soft();
   }
   /* Dec 30: choices shuffle each round, as in the Year 2 hub. Items whose
      choices or explanations point at other choices ("both A and B", "all of
@@ -2271,7 +2416,7 @@
      parts. Each part says what it tells you and how it leads to the answer,
      under a small clues → answer diagram. A hand-written breakdown in
      /usmle/breakdown.json replaces the automatic one for that question. */
-  var BD_VER = '4', BD = null, BD_ASKED = false;
+  var BD_VER = '5', BD = null, BD_ASKED = false;
   function bdLoad() {
     if (BD || BD_ASKED) return; BD_ASKED = true;
     try {
@@ -2339,7 +2484,7 @@
       return sg;
     });
     var steps = h.s && h.s.length ? h.s : (h.m ? String(h.m).split(/\s*\u2192\s*/).filter(Boolean) : null);
-    return { segs: out, take: h.take || bdMainParts(r).edu, mid: '', steps: steps && steps.length > 1 ? steps : null, outs: h.o || null, hand: true };
+    return { segs: out, take: h.take || h.m || '', mid: '', steps: steps && steps.length > 1 ? steps : null, outs: h.o || null, hand: true };
   }
   function bdMark(seg, hit) {
     var t = esc(seg.t);
@@ -2386,19 +2531,24 @@
     scored.sort(function (a, b) { return b.sc - a.sc; });
     return scored.slice(0, 3).sort(function (a, b) { return a.i - b.i; }).map(function (o) { return bdTrim(o.t, 170); });
   }
+  /* Dec 30: the case cut into boxes. Each box quotes one piece of the stem
+     with a short plain note on what it tells you, and the boxes flow down to
+     the answer. Only hand-written breakdowns get it; an auto-built one could
+     only repeat the explanation. */
   function bdFlowHtml(q, bd, L, RM) {
-    var clues = [], r = q.raw, ans = (L ? L(q.key) : q.key) + '. ' + plain(r.choices[q.key] || '');
-    if (bd) bd.segs.forEach(function (sg, i) { if (sg.k === 'clue') clues.push({ i: i, label: bdChipLabel(sg) }); });
-    var chips = bd ? (bd.flow || clues.slice(0, 6).map(function (c) { return { n: c.i + 1, t: c.label }; })) : [];
-    var steps = bd && bd.steps ? bd.steps : bdSteps(q, bd);
-    if (!steps.length && !chips.length) return '';
-    var out = '<div class="bdFlow" role="group" aria-label="How to reach the answer">';
-    var arrow = '<div class="bdArrow" aria-hidden="true">\u2193</div>';
-    if (chips.length) out += '<div class="bdChips">' + chips.map(function (c) { return '<span class="bdChip"><b>' + esc(String(c.n)) + '</b>' + esc(c.t) + '</span>'; }).join('') + '</div>' + arrow;
-    steps.forEach(function (t, i) { out += '<div class="bdMid"><span class="bdStepN">' + (i + 1) + '</span>' + (bd && bd.hand ? rich(RM ? RM(t) : t) : esc(RM ? RM(t) : t)) + '</div>' + arrow; });
-    out += '<div class="bdAns">' + esc(ans) + '</div>';
-    /* Dec 30: the list of why the other choices fall out was removed; the per-choice explanations already cover it */
-    return out + '</div>';
+    if (!bd || !bd.hand) return '';
+    var r = q.raw, ans = (L ? L(q.key) : q.key) + '. ' + plain(r.choices[q.key] || '');
+    var arrow = '<div class="bdArrow" aria-hidden="true">\u2193</div>', out = '', bg = [], bgN = 0;
+    function flushBg() { if (bg.length) { out += '<div class="bdBox k-bg"><div class="bdBoxQ"><span class="bdNum">' + bgN + '</span>' + bg.join(' ') + '</div></div>' + arrow; bg = []; } }
+    bd.segs.forEach(function (sg, i) {
+      var k = sg.k || 'bg', note = sg.n ? rich(RM ? RM(sg.n) : sg.n) : '';
+      if (k === 'ask' && !note) note = 'The case points to <b>' + esc(ans) + '</b>.';
+      if (!note) { if (!bg.length) bgN = i + 1; bg.push(bdMark(sg, sg.hit)); return; }
+      flushBg();
+      out += '<div class="bdBox k-' + esc(k) + '"><div class="bdBoxQ"><span class="bdNum">' + (i + 1) + '</span>' + bdMark(sg, sg.hit) + '</div><div class="bdBoxN">' + note + '</div></div>' + arrow;
+    });
+    flushBg();
+    return '<div class="bdFlow bdBoxes" role="group" aria-label="How the case leads to the answer">' + out + '<div class="bdAns">' + esc(ans) + '</div></div>';
   }
   function bdInline(q, L, RM) {
     var r = q.raw, st = String(r.stem || '');
@@ -2411,13 +2561,13 @@
       var note = k === 'ask' && !sg.n ? 'The case points to <b>' + esc(ans) + '</b>.' : (sg.n ? rich(RM ? RM(sg.n) : sg.n) : '');
       if (k === 'bg' && !note) { para.push('<span class="bdS">' + txt + '</span>'); return; }
       para.push('<span class="bdS k-' + esc(k) + '"><span class="bdNum">' + (i + 1) + '</span>' + txt + '</span>');
-      flush();
+      if (!bd.hand) flush();
       var tag = k === 'clue' ? '' : k === 'ask' ? 'The question' : k === 'trap' ? 'Distractor' : 'Case detail';
-      if (note) out += '<div class="bdNote k-' + esc(k) + '">' + (tag ? '<span class="bdTag">' + tag + '</span>' : '') + note + '</div>';
+      if (note && !bd.hand) out += '<div class="bdNote k-' + esc(k) + '">' + (tag ? '<span class="bdTag">' + tag + '</span>' : '') + note + '</div>';
     });
     flush();
     out += bdFlowHtml(q, bd, L, RM);
-    if (bd.take) out += '<div class="bdTake"><b>Takeaway:</b> ' + rich(RM ? RM(bd.take) : bd.take) + '</div>';
+    if (bd.take && bd.hand) out += '<div class="bdTake"><b>Takeaway:</b> ' + rich(RM ? RM(bd.take) : bd.take) + '</div>';
     return '<div class="bdInline">' + out + '</div>';
   }
   function bdHtml(q, L, RM) {
@@ -2425,6 +2575,8 @@
     if (q.open) return '';
     var bd = plain(r.stem).length >= 220 ? bdData(q) : null;
     var flow = bdFlowHtml(q, bd, L, RM);
+    if (bd && bd.hand) return flow ? '<section class="usBd" aria-label="How the case leads to the answer">' + flow + (bd.take ? '<div class="bdTake"><b>Takeaway:</b> ' + rich(RM ? RM(bd.take) : bd.take) + '</div>' : '') + '</section>' : '';
+    if (bd && !bd.hand) return '';
     if (!bd) return flow ? '<section class="usBd" aria-label="How to reach the answer">' + flow + '</section>' : '';
     var ans = (L ? L(q.key) : q.key) + '. ' + plain(r.choices[q.key] || ''), html = '<section class="usBd" aria-label="How the case leads to the answer">' + flow;
     html += '<ol class="bdList">' + bd.segs.map(function (sg, i) {
@@ -2432,7 +2584,7 @@
       var note = sg.k === 'ask' && !sg.n ? 'You\u2019re asked to decide this. The case points to <b>' + esc(ans) + '</b>.' : rich(RM ? RM(sg.n || '') : (sg.n || ''));
       return '<li class="bdSeg k-' + esc(sg.k || 'bg') + '"><span class="bdNum">' + (i + 1) + '</span><div class="bdTxt"><div class="bdQ">\u201c' + bdMark(sg, sg.hit) + '\u201d</div><span class="bdTag">' + tag + '</span>' + (note ? '<div class="bdN">' + note + '</div>' : '') + '</div></li>';
     }).join('') + '</ol>';
-    if (bd.take) html += '<div class="bdTake"><b>Takeaway:</b> ' + rich(RM ? RM(bd.take) : bd.take) + '</div>';
+    if (bd.take && bd.hand) html += '<div class="bdTake"><b>Takeaway:</b> ' + rich(RM ? RM(bd.take) : bd.take) + '</div>';
     return html + '</section>';
   }
   /* Next: the next question not yet answered this round, later in the list
@@ -2662,10 +2814,10 @@
     var from=mounted.activeBank||'Uworld';
     if(from===bank)return;
     var oldNb=!!NB[from],nb=NB[bank]||null;
-    if(oldNb){if(S)try{localStorage.setItem(STORE_KEY+SUBJ,JSON.stringify(S));}catch(_){}nbClear();}
+    if(oldNb){if(S)try{localStorage.setItem(stKey(),JSON.stringify(S));}catch(_){}nbClear();}
     if(nb&&!oldNb){
       clearTimeout(qxT);clearTimeout(saveT);
-      if(S&&SUBJ)try{localStorage.setItem(STORE_KEY+SUBJ,JSON.stringify(S));}catch(_){}
+      if(S&&SUBJ)try{localStorage.setItem(stKey(),JSON.stringify(S));}catch(_){}
     }
     mounted.activeBank=bank;
     ['Uworld','Mock','Recall'].forEach(function(name){
@@ -2830,7 +2982,7 @@
 
   function closeHub(silent) {
     if (!mounted) return;
-    if(nbActive()){try{localStorage.setItem(STORE_KEY+SUBJ,JSON.stringify(S));}catch(_){}nbClear();}
+    if(nbActive()){try{localStorage.setItem(stKey(),JSON.stringify(S));}catch(_){}nbClear();}
     if (mounted.sec && mounted.sec.parentNode) mounted.sec.remove();
     if (homeMounted === mounted) homeMounted = null;
     mounted = null; D = []; view = [];
@@ -2963,7 +3115,7 @@
         if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, function () { if (tb) { tb.focus(); tb.select(); } });
         else if (tb) { tb.focus(); tb.select(); try { document.execCommand('copy'); done(); } catch (e) {} }
         break;
-      case 'usStarBtn': var qs = view[idx]; if (qs) { if (S.star[qs.id]) delete S.star[qs.id]; else S.star[qs.id] = 1; soft(); } break;
+      case 'usStarBtn': var qs = view[idx]; if (qs) { if (S.star[qs.id]) delete S.star[qs.id]; else S.star[qs.id] = 1; S.starT[qs.id] = Date.now(); soft(); } break;
       case 'usShuffle': S.shuffle = S.shuffle ? 0 : (Date.now() % 100000) + 1; all(); break;
       case 'usNewRound': newRound(); break;
       case 'usMistakes': startMode('mistakes'); break;
@@ -2990,7 +3142,7 @@
         idx = 0; all();
         $('#usCard').scrollIntoView({ block: 'start' });
         break;
-      case 'usReset': closeRound(); view.forEach(function (q) { delete S.ans[q.id]; delete S.hint[q.id]; }); all(); break;
+      case 'usReset': closeRound(); var clrAt = Date.now(); view.forEach(function (q) { if (S.ans[q.id]) S.clr[q.id] = clrAt; delete S.ans[q.id]; delete S.hint[q.id]; }); all(); break;
       case 'usClearFilters':
         clearFilters();
         if ($('#usFiltToggle')) $('#usFiltToggle').focus();
@@ -3044,7 +3196,7 @@
     else if (e.key === 'ArrowLeft') { go(-1); e.preventDefault(); }
     else if (e.key === 'ArrowRight') { go(1); e.preventDefault(); }
     else if (k === 'H') hint();
-    else if (k === 'S') { var q = view[idx]; if (q) { if (S.star[q.id]) delete S.star[q.id]; else S.star[q.id] = 1; soft(); } }
+    else if (k === 'S') { var q = view[idx]; if (q) { if (S.star[q.id]) delete S.star[q.id]; else S.star[q.id] = 1; S.starT[q.id] = Date.now(); soft(); } }
   });
 
   function mountUsmle() {

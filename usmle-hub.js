@@ -141,6 +141,10 @@
     '#usHub .bdQ{font-size:13.5px;color:var(--ink);font-style:italic}#usHub .bdQ mark{background:#fff2b3;color:inherit;padding:0 2px;border-radius:2px;font-style:normal;font-weight:700}',
     '#usHub .bdTag{display:inline-block;margin:4px 6px 0 0;font:800 10.5px Arial,Helvetica,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}#usHub .bdSeg.k-clue .bdTag{color:#1d4f9c}#usHub .bdSeg.k-ask .bdTag{color:#b07c00}',
     '#usHub .bdN{font-size:13.5px;color:var(--ink);margin-top:2px}#usHub .bdSeg.k-bg .bdN{color:var(--mute)}',
+    '#usHub .usQ.usQbd{display:flex;gap:6px;align-items:flex-start}#usHub .usQbd .bdInline{flex:1;min-width:0}#usHub .bdP{margin:0 0 4px}#usHub .bdS.k-clue{background:rgba(74,134,216,.12);border-radius:4px;padding:1px 3px}#usHub .bdS.k-trap{background:rgba(176,124,0,.10);border-radius:4px;padding:1px 3px}#usHub .bdS mark{background:#fff2b3;color:inherit;padding:0 2px;border-radius:2px;font-weight:700}',
+    '#usHub .bdS .bdNum{display:inline-grid;width:18px;height:18px;font-size:10.5px;margin-right:5px;vertical-align:1px}#usHub .bdS.k-clue .bdNum{background:#1d4f9c;border-color:#1d4f9c;color:#fff}#usHub .bdS.k-ask .bdNum{background:#b07c00;border-color:#b07c00;color:#fff}#usHub .bdS.k-trap .bdNum{background:#8a5a00;border-color:#8a5a00;color:#fff}',
+    '#usHub .bdNote{margin:2px 0 10px 4px;padding:5px 10px;border-left:3px solid #4a86d8;background:var(--p2);border-radius:0 6px 6px 0;font-size:13px;line-height:1.45;color:var(--ink);font-weight:400}#usHub .bdNote.k-ask{border-left-color:#e2a72e}#usHub .bdNote.k-trap{border-left-color:#b07c00}#usHub .bdNote .bdTag{display:block;margin:0 0 1px}#usHub .bdNote.k-clue .bdTag{color:#1d4f9c}#usHub .bdNote.k-ask .bdTag{color:#b07c00}',
+    'body.darkMode #usHub .bdS mark{background:#5a4a12;color:#fff}body.darkMode #usHub .bdNote.k-clue .bdTag{color:#8db8f0}',
     '#usHub .bdTake{margin-top:10px;padding:8px 10px;border-radius:6px;background:var(--p2);font-size:13.5px;color:var(--ink)}',
     'body.darkMode #usHub .bdChip{background:#17325c;color:#cfe0ff;border-color:#2f5a96}body.darkMode #usHub .bdQ mark{background:#5a4a12;color:#fff}',
     '#usHub .usRat{margin-top:8px;font-size:14px;color:var(--ink)}#usHub .usRat .s-h{font-weight:700;color:var(--mute);margin-right:6px}',
@@ -2065,6 +2069,7 @@
     if (ord) { show = {}; var back = {}; ord.forEach(function (l, i) { var d = String.fromCharCode(65 + i); show[l] = d; back[d] = l; }); usShown = { id: q.id, toOrig: back }; }
     else usShown = { id: q.id, toOrig: null };
     var L = function (l) { return show && show[l] ? show[l] : l; }, RM = function (t) { return show ? usRemapLetters(t, show) : t; };
+    var bdI = null; try { if (x && !q.open) bdI = bdInline(q, L, RM); } catch (e) { bdI = null; }
     var html = (S.tab === 'sbr' ? ucBar(q) : '') + '<div class="usTags">' + (examUnanswered ? (r.ungraded?'<span class="usTag">Ungraded practice item</span>':'') : '<span class="usTag s-yr">' + esc(q.yr) + '</span>' + (TYN > 1 ? '<span class="usTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="usTag">' + esc(/^unclassified$/i.test(String(q.tp||'')) && q.cl && q.cl.label ? q.cl.label : q.tp) + '</span>' +
       (r.subtopic && r.subtopic !== q.tp ? '<span class="usTag">' + esc(r.subtopic) + '</span>' : '') +
       (q.ex && q.as !== q.tp ? '<span class="usTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
@@ -2078,7 +2083,7 @@
         '<div class="usFlagAct"><button class="usBtn" id="usFlagSave">Save</button><button class="usBtn" id="usFlagDel">Remove flag</button></div></div>'
        : flagOn(q.id) ? '<p class="usFlagShow">⚑ COTE' + (S.fl[q.id].n ? ': ' + esc(S.fl[q.id].n) : '') + '<button class="usBtn" id="usFlagsBtn">All COTE (' + flagCount() + ')</button></p>' : '') +
       '<div class="usFlagsPanel" id="usFlagsPanel" hidden></div>' +
-      '<div class="usQ"><span class="usN">' + (idx + 1) + '.</span>' + rich(r.stem) + '</div>' +
+      (bdI ? '<div class="usQ usQbd"><span class="usN">' + (idx + 1) + '.</span>' + bdI + '</div>' : '<div class="usQ"><span class="usN">' + (idx + 1) + '.</span>' + rich(r.stem) + '</div>') +
       (q.fig.length ? '<div class="usFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '') +
       renderRecallVisuals(q,'question') +
       (r.completeBank&&r.imageNeeded?'<p class="usHint">A required or referenced question exhibit is unavailable in this view.</p>':'');
@@ -2142,7 +2147,7 @@
         html += '<div class="usAns">'+(r.completeBank&&r.ungraded?'Study key: ':'Answer: ') + esc(L(q.key)) + '. ' + rich(r.choices[q.key] || r.correctAnswerText || '') + '</div>';
       }
       html += '</div>';
-      try { html += bdHtml(q, L, RM); } catch (e) { console.warn('[usmle] breakdown', e); }
+      if (!bdI) { try { html += bdHtml(q, L, RM); } catch (e) { console.warn('[usmle] breakdown', e); } }
       var rImgs = (r.rationaleImages || []).filter(Boolean);
       var mainExplanation=RM(ratioPlan?ratioPlan.main:r.rationale);
       var hadVisibleImages=rImgs.length&&plain(r.rationale).length>40;
@@ -2287,7 +2292,7 @@
         if (sc > bestS) { bestS = sc; best = j; bestHit = hit; }
       });
       if (best >= 0 && (bestHit.length >= 2 || (bestHit.length === 1 && (df[bestHit[0]] || 9) <= 1 && bestHit[0].length >= 7))) {
-        var n = used[best] !== undefined ? 'Points the same way as part ' + (used[best] + 1) + '.' : rs[best];
+        var n = used[best] !== undefined ? '' : rs[best];
         if (used[best] === undefined) used[best] = i;
         out.push({ t: seg, k: 'clue', n: n, hit: bestHit });
       } else out.push({ t: seg, k: 'bg', n: '' });
@@ -2326,6 +2331,44 @@
     });
     return words.join(' \u00b7 ') || String(seg.t).split(/\s+/).slice(0, 4).join(' ');
   }
+  /* Dec 30: the breakdown sits on the question itself. After answering, the
+     stem is shown part by part; each clue, distractor and the question line
+     carries its note right under it, then the clues to answer diagram. */
+  function bdData(q) {
+    var r = q.raw;
+    if (q.open || plain(r.stem).length < 220) return null;
+    bdLoad();
+    var hand = BD && BD[q.id], bd = hand ? bdHand(q, hand) : bdAuto(q);
+    return bd && bd.segs.length ? bd : null;
+  }
+  function bdFlowHtml(q, bd, L, RM) {
+    var clues = [], r = q.raw, ans = (L ? L(q.key) : q.key) + '. ' + plain(r.choices[q.key] || '');
+    bd.segs.forEach(function (sg, i) { if (sg.k === 'clue') clues.push({ i: i, label: bdChipLabel(sg) }); });
+    return '<div class="bdFlow" role="img" aria-label="Clues leading to the answer"><div class="bdChips">' +
+      (bd.flow || clues.slice(0, 6).map(function (c) { return { n: c.i + 1, t: c.label }; })).map(function (c) { return '<span class="bdChip"><b>' + esc(String(c.n)) + '</b>' + esc(c.t) + '</span>'; }).join('') +
+      '</div><div class="bdArrow" aria-hidden="true">\u2193</div>' + (bd.mid ? '<div class="bdMid">' + rich(RM ? RM(bd.mid) : bd.mid) + '</div><div class="bdArrow" aria-hidden="true">\u2193</div>' : '') +
+      '<div class="bdAns">' + esc(ans) + '</div></div>';
+  }
+  function bdInline(q, L, RM) {
+    var r = q.raw, st = String(r.stem || '');
+    if (/<table|(^|\n)\s*\|.*\|/i.test(st) || (q.fig && q.fig.length && /\b(?:shown|below|image|figure)\b/i.test(st) && /\n\s*\n/.test(st))) return null;
+    var bd = bdData(q); if (!bd) return null;
+    var ans = (L ? L(q.key) : q.key) + '. ' + plain(r.choices[q.key] || ''), out = '', para = [];
+    function flush() { if (para.length) { out += '<p class="bdP">' + para.join(' ') + '</p>'; para = []; } }
+    bd.segs.forEach(function (sg, i) {
+      var k = sg.k || 'bg', txt = bdMark(sg, sg.hit);
+      var note = k === 'ask' && !sg.n ? 'The case points to <b>' + esc(ans) + '</b>.' : (sg.n ? rich(RM ? RM(sg.n) : sg.n) : '');
+      if (k === 'bg' && !note) { para.push('<span class="bdS">' + txt + '</span>'); return; }
+      para.push('<span class="bdS k-' + esc(k) + '"><span class="bdNum">' + (i + 1) + '</span>' + txt + '</span>');
+      flush();
+      var tag = k === 'clue' ? 'Key clue' : k === 'ask' ? 'The question' : k === 'trap' ? 'Distractor' : 'Case detail';
+      if (note) out += '<div class="bdNote k-' + esc(k) + '"><span class="bdTag">' + tag + '</span>' + note + '</div>';
+    });
+    flush();
+    out += bdFlowHtml(q, bd, L, RM);
+    if (bd.take) out += '<div class="bdTake"><b>Takeaway:</b> ' + rich(RM ? RM(bd.take) : bd.take) + '</div>';
+    return '<div class="bdInline">' + out + '</div>';
+  }
   function bdHtml(q, L, RM) {
     var r = q.raw;
     if (q.open || plain(r.stem).length < 220) return '';
@@ -2335,7 +2378,7 @@
     var clues = [], html = '';
     bd.segs.forEach(function (sg, i) { if (sg.k === 'clue') clues.push({ i: i, label: bdChipLabel(sg) }); });
     var ans = (L ? L(q.key) : q.key) + '. ' + plain(r.choices[q.key] || '');
-    html += '<section class="usBd" aria-label="Case breakdown"><h3>\uD83E\uDDE9 Case breakdown</h3><p class="bdSub">How each part of the case leads to the answer.' + (bd.auto ? ' Matched from the explanation.' : '') + '</p>';
+    html += '<section class="usBd" aria-label="How the case leads to the answer">';
     html += '<div class="bdFlow" role="img" aria-label="Clues leading to the answer"><div class="bdChips">' +
       (bd.flow || clues.slice(0, 6).map(function (c) { return { n: c.i + 1, t: c.label }; })).map(function (c) { return '<span class="bdChip"><b>' + esc(String(c.n)) + '</b>' + esc(c.t) + '</span>'; }).join('') +
       '</div><div class="bdArrow" aria-hidden="true">\u2193</div>' + (bd.mid ? '<div class="bdMid">' + rich(RM ? RM(bd.mid) : bd.mid) + '</div><div class="bdArrow" aria-hidden="true">\u2193</div>' : '') +

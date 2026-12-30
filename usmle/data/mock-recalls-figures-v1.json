@@ -1259,6 +1259,13 @@
         "caption": "Insects found in bedding.",
         "page": 272,
         "sourceItem": "Step 1 notes (First Aid 2018 reference edition) Q4"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60318-1.jpg",
+        "page": 318,
+        "phase": "rationale",
+        "caption": "Additional source bedbug photograph",
+        "sourceItem": "Unnamed section (p. 317) Q5"
       }
     ],
     "MOCK-RECON-V1-Q525": [
@@ -1614,6 +1621,58 @@
         "caption": "Source labeled agonist concentration–response diagram",
         "page": 308,
         "sourceItem": "Unnamed section Q39b"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P317-Q2-SYPHILITIC-ALOPECIA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60317-1.jpg",
+        "page": 317,
+        "phase": "question",
+        "caption": "Clinical scalp exhibit from the source",
+        "sourceItem": "Unnamed section (p. 317) Q2"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P317-Q3-CIPRO-PREGNANCY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60317-2.jpg",
+        "page": 317,
+        "phase": "rationale",
+        "caption": "Original labeled antimicrobial class reference table; historic cautions, not a prescribing guideline",
+        "sourceItem": "Unnamed section (p. 317) Q3"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P318-Q6-HIP-ROTATORS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60318-2.jpg",
+        "page": 318,
+        "phase": "rationale",
+        "caption": "Labeled posterior hip anatomy from the source",
+        "sourceItem": "Unnamed section (p. 317) Q6"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P318-Q7-SUBCLAVIAN-SCALENE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60319-1.jpg",
+        "page": 319,
+        "phase": "rationale",
+        "caption": "Labeled cross-sectional anatomy at the root of the neck",
+        "sourceItem": "Unnamed section (p. 317) Q7"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60319-2.jpg",
+        "page": 319,
+        "phase": "rationale",
+        "caption": "Source surface anatomy illustration",
+        "sourceItem": "Unnamed section (p. 317) Q7"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P320-Q14-ATRIAL-FLUTTER": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60320-3.jpg",
+        "page": 320,
+        "phase": "rationale",
+        "caption": "Source ECG showing regularly conducted atrial flutter",
+        "sourceItem": "Unnamed section (p. 317) Q14"
       }
     ]
   },

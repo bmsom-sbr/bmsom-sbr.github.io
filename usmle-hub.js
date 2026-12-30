@@ -2397,11 +2397,7 @@
     if (chips.length) out += '<div class="bdChips">' + chips.map(function (c) { return '<span class="bdChip"><b>' + esc(String(c.n)) + '</b>' + esc(c.t) + '</span>'; }).join('') + '</div>' + arrow;
     steps.forEach(function (t, i) { out += '<div class="bdMid"><span class="bdStepN">' + (i + 1) + '</span>' + (bd && bd.hand ? rich(RM ? RM(t) : t) : esc(RM ? RM(t) : t)) + '</div>' + arrow; });
     out += '<div class="bdAns">' + esc(ans) + '</div>';
-    var cr = r.choiceRationales || {}, auth = r.authoredChoiceRationale || {};
-    var HO = bd && bd.outs, outs = (q.letters || Object.keys(r.choices)).filter(function (l) { return l !== q.key && (HO ? HO[l] : auth[l] && plain(cr[l]).trim()); });
-    if (outs.length) out += '<div class="bdOut"><div class="bdOutH">Why the others fall out</div>' + outs.map(function (l) {
-      return { k: L ? L(l) : l, h: '<div class="bdOutR"><b>' + esc(L ? L(l) : l) + '</b> ' + (HO ? rich(RM ? RM(HO[l]) : HO[l]) : esc(bdTrim(RM ? RM(cr[l]) : cr[l], 130))) + '</div>' };
-    }).sort(function (a, b) { return a.k < b.k ? -1 : 1; }).map(function (x) { return x.h; }).join('') + '</div>';
+    /* Dec 30: the list of why the other choices fall out was removed; the per-choice explanations already cover it */
     return out + '</div>';
   }
   function bdInline(q, L, RM) {

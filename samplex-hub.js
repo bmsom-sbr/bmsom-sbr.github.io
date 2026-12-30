@@ -1300,7 +1300,7 @@
   }
   /* Dec 30: the Patho Pracs lesson (3rd shifting) lives in its own file,
      samplex-pracs/<SUBJECT>.json: its concepts and its questions. */
-  var PR_FILE_VER = '6', PRF = {}, PR_SUBJ = { PATHO: 1 };
+  var PR_FILE_VER = '7', PRF = {}, PR_SUBJ = { PATHO: 1 };
   function prLoad(subj, done) {
     if (!PR_SUBJ[subj]) return done(null);
     var f = PRF[subj];
@@ -4732,7 +4732,7 @@
     var x = S.ans[q.id], r = q.raw, ord = sxChoiceOrder(q, r) || q.letters, show = {};
     ord.forEach(function (l, i) { show[l] = String.fromCharCode(65 + i); });
     var h = '<div class="sxPrCol s-' + role + '"><div class="sxPrK">' + (role === 'main' ? 'Main question' : 'Side question') + '</div>';
-    if (role === 'main' && q.fig.length) h += '<div class="sxFig sxPrFig">' + q.fig.map(function (f) { return img(f, 'Slide'); }).join('') + '</div>';
+    if (role === 'main' && q.fig.length) h += '<div class="sxFig sxPrFig">' + (x && r.prAnno ? [r.prAnno] : q.fig).map(function (f) { return img(f, x && r.prAnno ? 'Labeled answer picture' : 'Slide'); }).join('') + '</div>';
     h += '<div class="sxQ">' + questionFace(r.stem, !!x) + '</div><div class="sxPrOpts">' + ord.map(function (l) {
       var cl = x ? (l === q.key ? 's-ok' : l === x.p ? 's-bad' : 's-dim') : '';
       return '<div class="sxBlock"><button type="button" class="sxOpt ' + cl + '" data-sxpr="' + role + '" data-l="' + l + '"' + (x ? ' disabled' : '') + '><span class="s-L">' + show[l] + '</span><span>' + questionFace(r.choices[l], !!x) + '</span></button></div>';
@@ -5375,7 +5375,7 @@ function comparisonBoxes(parts, neutralFace) {
         '<div class="sxFlagAct"><button class="sxBtn" id="sxFlagSave">Save</button><button class="sxBtn" id="sxFlagDel">Remove flag</button></div></div>'
        : flagOn(q.id) ? '<p class="sxFlagShow">⚑ COTE' + (S.fl[q.id].n ? ': ' + esc(S.fl[q.id].n) : '') + '</p>' : '') +
       (qcs ? qcHead(q, qcs, x) : comparison ? comparisonBoxes(comparison,questionFace)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+(comparison.prompt?questionFace(comparison.prompt,x):'<span class="sxSrOnly">Compare the displayed items.</span>')+'</div>' : caseBox ? sxCaseHeader(caseBox)+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(caseBox.prompt,x) + '</div>' : priorBox ? sxPriorHeader(priorBox,!!x)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+questionFace(priorBox.followup,x)+'</div>' : cx ? sxcHead(cx,q)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+questionFace(untangleOptions(sxTFClean(sxSimpleTFStem(printedMatchingStem(cx.prompt),simpleTF),!!tfl),r.choices,q.letters),x)+'</div>' : (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");var lp=show?null:sxLeadParts(r.stem);return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):lp?sxLeadBox(lp,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:untangleOptions(sxTFClean(sxSimpleTFStem(printedMatchingStem(lp?lp.ask:r.stem),simpleTF),!!tfl),r.choices,q.letters), x) + '</div>';})()) +
-      (q.fig.length ? '<div class="sxFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '');
+      (q.fig.length ? '<div class="sxFig">' + (x && r.prAnno ? [r.prAnno] : q.fig).map(function (f) { return img(f, x && r.prAnno ? 'Labeled answer picture' : 'Question figure'); }).join('') + '</div>' : ''); /* Dec 30: Patho Pracs answer pictures (raw.prAnno) */
     if (q.open) {
       if (!x && idOpen) {
         if (!idKey) html += '<p class="sxNote" role="status">Answer under review</p>';

@@ -204,6 +204,7 @@
     /* grouped matching sets */
     '#sxHub .sxGScore{margin-left:auto;font-size:12px;font-weight:700;color:var(--mute)}',
     '#sxHub .sxGroup{display:block}#sxHub .sxGPrompt{margin-bottom:10px}',
+    '#sxHub .sxGInstr{margin:0 0 10px;padding:10px 12px;background:var(--p2);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:6px}#sxHub .sxGLab{display:block;font:800 10.5px Arial,Helvetica,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);margin-bottom:4px}#sxHub .sxGInstrT{font:600 16px/1.5 Arial,Helvetica,sans-serif;color:var(--ink);text-align:justify;-webkit-hyphens:auto;hyphens:auto;overflow-wrap:anywhere}',
     '#sxHub .sxGBank{list-style:none;margin:0 0 12px;padding:10px 12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:8px 14px;background:var(--p2);border:1px solid var(--line);border-radius:6px}',
     '#sxHub .sxGBank li{display:flex;gap:10px;align-items:center;font:700 15px/1.35 Arial,Helvetica,sans-serif;color:var(--ink)}',
     '#sxHub .sxGBank .s-L{flex:none;width:30px;height:30px;border-radius:3px;display:grid;place-items:center;font:900 14px Arial,Helvetica,sans-serif;background:var(--lbg);border:1px solid var(--lbd);color:var(--lfg)}',
@@ -4214,6 +4215,7 @@
     var mates = sxgMates(key), at = mates.indexOf(view[idx]);
     if (mates.length < 2 || at < 0) return null;
     var from = Math.max(0, Math.min(at - 7, mates.length - SXG_MAX)), part = sxgParts(mates.slice(from, from + SXG_MAX));
+    if (!part.prompt) { var own = sxgParts([view[idx]]); if (own.prompt && own.items[0] && sxBare(own.items[0]) !== sxBare(own.prompt)) return { a: a, b: b, rows: rows, ls: rows[0].letters, solo: true, parts: own }; }
     return { a: a, b: b, rows: rows, ls: rows[0].letters, solo: true, parts: { prompt: part.prompt, items: [part.items[at - from]], exactInstruction: part.exactInstruction } };
   }
   /* Dec 29: a set split across two imports (P0500-38/41 and N39/N40) shows
@@ -4328,9 +4330,10 @@
       (!q0.gen && q0.sf && q0.sf !== 'Source not recorded' ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(r0.sourceTitle || q0.sf)) + '">\uD83D\uDCC4 ' + esc(q0.sf.length > 38 ? q0.sf.slice(0, 36) + '…' : q0.sf) + '</span>' : '') +
       (g.solo ? '' : '<span class="sxGScore">' + done + ' of ' + g.rows.length + ' answered' + (done ? ' · ' + right + ' correct' : '') + '</span>') + '</div>';
     html += '<section class="sxGroup" aria-label="Matching set">';
-    var gp = g.parts.exactInstruction ? g.parts.prompt : sxgPromptClean(g.parts.prompt);
-    html += '<div class="sxQcHead"><span class="sxQcK">Matching</span><span class="sxQcP">' + (gp ? questionFace(gp, done === g.rows.length) : 'Match each item to a choice') + '</span>' +
-      (g.solo ? '' : '<span class="sxNote" style="margin:0">' + g.rows.length + ' items</span>') + '</div>';
+    var gp = g.parts.exactInstruction ? String(g.parts.prompt || '').replace(/^\s*(?:\*\*|<\/?u>)*\s*matching\s*(?:type)?\s*(?:\*\*|<\/?u>)*\s*[:.—–-]+\s*/i, '') : sxgPromptClean(g.parts.prompt);
+    /* Dec 30: the set's instruction sits in its own box, shown once, like the choices box. */
+    html += '<div class="sxQcHead"><span class="sxQcK">Matching</span>' + (g.solo ? '' : '<span class="sxNote" style="margin:0">' + g.rows.length + ' items</span>') + '</div>' +
+      '<div class="sxGInstr" role="note" aria-label="Instructions"><span class="sxGLab">Instructions</span><div class="sxGInstrT">' + (gp ? questionFace(gp, done === g.rows.length) : 'Match each item below with the best choice.') + '</div></div>';
     /* Dec 28: a matching set that prints a figure (a graph, a table) shows it once, under the instruction.
        A lone item borrows the figure from its set mates. */
     var gFig = [];

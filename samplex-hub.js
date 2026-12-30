@@ -237,7 +237,7 @@
     '#sxHub .sxSq.s-cur{outline:2px solid var(--blue);outline-offset:1px;color:var(--blue)}',
     '#sxHub .sxPadBar{margin:12px 0 6px}#sxHub .sxPadT.s-on{border-color:var(--blue);color:var(--blue)}#sxHub .sxPad{border:1px solid var(--line);border-radius:8px;background:var(--p2);padding:8px;margin:0 0 12px}#sxHub .sxPadTools{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}#sxHub .sxPadTools .sxBtn.s-on{border-color:var(--blue);color:var(--blue)}#sxHub .sxPadTools .sxBtn,#sxHub .sxPadBar .sxBtn,#sxHub .sxHints .sxBtn,#sxHub #sxHintBtn{min-height:0;padding:4px 10px;font-size:12.5px;line-height:1.3;border-radius:6px}#sxHub .sxPadTools{gap:5px}#sxHub .sxPadCv{display:block;width:100%;background-color:#2b2f36;background-image:linear-gradient(rgba(255,255,255,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.11) 1px,transparent 1px);background-size:20px 20px;background-position:-1px -1px;border:1px dashed var(--line);border-radius:6px;touch-action:none;cursor:crosshair}#sxHub .sxPadNote{display:block;width:100%;margin:8px 0 0;padding:8px;border:1px solid var(--line);border-radius:6px;background:#2b2f36;color:#f3f5fa;font:14px/1.45 Arial,Helvetica,sans-serif;resize:vertical}',
     '#sxHub .sxSq{position:relative}#sxHub .sxSq.s-y29::before,#sxHub .sxSq.s-y28::before{content:"";position:absolute;left:-1px;right:-1px;top:-1px;height:4px;border-radius:3px 3px 0 0;background:#e8590c}#sxHub .sxSq.s-y28::before{background:#1098ad}#sxHub .sxSq.s-y29.s-y28::before{background:linear-gradient(90deg,#e8590c 50%,#1098ad 50%)}#sxHub .sxSq.s-emp::after{content:"\\1F4CC";position:absolute;top:-9px;right:-7px;font-size:11px;line-height:1;pointer-events:none}',
-    '#sxHub .sxOlTools{display:flex;flex-wrap:wrap;gap:5px;padding:0 12px 8px}#sxHub .sxOlTools button{border:1px solid var(--line);background:transparent;color:var(--mute);border-radius:999px;padding:1px 9px;font:700 10.5px Arial,Helvetica,sans-serif;line-height:18px;min-height:22px;cursor:pointer}#sxHub .sxOlTools button.s-on{background:var(--lbg);border-color:var(--lbd);color:var(--lfg)}#sxHub .sxOlTools button.s-sbr{border-color:#9b6bd6;color:#7c4dbd}body.darkMode #sxHub .sxOlTools button.s-sbr{color:#c9a6ff}#sxHub .sxOlTools button.s-sbr.s-on{background:#9b6bd6;border-color:#9b6bd6;color:#fff}',
+    '#sxHub .sxOlTools{display:flex;flex-wrap:wrap;gap:5px;padding:0 12px 8px}#sxHub .sxOlTools button{border:1px solid var(--line);background:transparent;color:var(--mute);border-radius:999px;padding:1px 9px;font:700 10.5px Arial,Helvetica,sans-serif;line-height:18px;min-height:22px;cursor:pointer}#sxHub .sxOlTools button.s-on{background:var(--lbg);border-color:var(--lbd);color:var(--lfg)}#sxHub .sxOlTools button.s-sbr{border-color:#9b6bd6;color:#7c4dbd}body.darkMode #sxHub .sxOlTools button.s-sbr{color:#c9a6ff}#sxHub .sxOlTools button.s-sbr.s-on{background:#9b6bd6;border-color:#9b6bd6;color:#fff}#sxHub .sxVmRow{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 8px;font:700 11px Arial,Helvetica,sans-serif;color:#7c4dbd}body.darkMode #sxHub .sxVmRow{color:#c9a6ff}#sxHub .sxVmRow button{border:1px dashed #9b6bd6;background:transparent;color:inherit;border-radius:999px;padding:1px 9px;font:700 10.5px Arial,Helvetica,sans-serif;line-height:18px;min-height:22px;cursor:pointer}#sxHub .sxVmRow button.s-on{background:#9b6bd6;color:#fff;border-style:solid}#sxHub .sxVmRow button.s-ok{border-color:#2f855a}#sxHub .sxVmRow button.s-bad{border-color:#c2414b}',
     '#sxHub .sxHyC{display:inline-flex;gap:3px;flex:none;align-items:center}#sxHub .sxHyC b,#sxHub .sxOlKey b{display:inline-block;min-width:1.9em;text-align:center;font:700 10px/16px Arial,Helvetica,sans-serif;border-radius:8px;color:#fff;padding:0 4px}#sxHub .sxHyC b.s-29,#sxHub .sxOlKey b.s-29{background:#e8590c}#sxHub .sxHyC b.s-28,#sxHub .sxOlKey b.s-28{background:#1098ad}#sxHub .sxHyC b.s-emp,#sxHub .sxOlKey b.s-emp{background:none;min-width:0;padding:0;font-size:12px}#sxHub .sxClName .sxHyC{margin-left:8px;vertical-align:2px}#sxHub .sxClKey{display:flex;flex-wrap:wrap;gap:4px 12px;margin:-3px 0 9px;font:600 11px Arial,Helvetica,sans-serif;color:var(--mute)}#sxHub .sxClKey i{display:inline-block;width:14px;height:4px;border-radius:2px;margin-right:5px;vertical-align:middle}',
     '#sxHub .sxTag.s-y29{background:#e8590c;border-color:#e8590c;color:#fff}#sxHub .sxTag.s-y28{background:#1098ad;border-color:#1098ad;color:#fff}#sxHub .sxTag.s-emp{color:#b02a5b;border-color:#f0b3c8;background:#fdeef3}body.darkMode #sxHub .sxTag.s-emp{color:#ffb3cf;background:#3a1f2a;border-color:#7a3a55}#sxHub .sxEmpN{margin:12px 0 4px;padding:10px 12px;border:1px solid #f0b3c8;border-left:4px solid #d6336c;border-radius:6px;background:#fdf3f7;font-size:13.5px;color:var(--ink)}body.darkMode #sxHub .sxEmpN{background:#2d1a22;border-color:#7a3a55;border-left-color:#e0608f}#sxHub .sxEmpN ul{margin:6px 0 0;padding-left:18px}#sxHub .sxEmpN small{color:var(--mute);font-weight:700}',
     '#sxHub .sxSq.s-gen{border-color:#9b6bd6;background:rgba(155,107,214,.18);color:#7c4dbd;border-style:dashed}body.darkMode #sxHub .sxSq.s-gen{color:#c9a6ff}#sxHub .sxSq .sxPz{position:absolute;bottom:1px;right:1px;font-size:10px;line-height:1;font-style:normal;pointer-events:none}#sxHub .sxSq.s-gen.s-ok{background:#2f855a;border-color:#b48cf0;color:#fff;border-style:solid}#sxHub .sxSq.s-gen.s-bad{background:#c2414b;border-color:#b48cf0;color:#fff;border-style:solid}#sxHub .sxGenTxt{color:#9b6bd6;font-weight:700}#sxHub .sxTag.s-gen{background:rgba(155,107,214,.18);border-color:#9b6bd6;color:#7c4dbd;font-weight:700}body.darkMode #sxHub .sxTag.s-gen{color:#d6bbff;background:rgba(155,107,214,.28)}#sxHub .sxQ.s-genq,#sxHub .s-genq{box-shadow:inset 4px 0 0 #9b6bd6}#sxHub .sxSq.s-gen.s-ok,#sxHub .sxSq.s-gen.s-bad{border-width:2px;border-color:#9b6bd6}body.darkMode #sxHub .sxGenTxt{color:#c9a6ff}#sxHub .sxGenRow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 9px;font-size:12px;color:var(--mute)}#sxHub .sxGenBtn.s-on{border-color:#9b6bd6;color:#9b6bd6}body.darkMode #sxHub .sxGenBtn.s-on{color:#c9a6ff}',
@@ -1403,8 +1403,8 @@
   function vmBuild(subj, sb, byId) {
     varLoad(subj, function (d) {
       if (SB !== sb) return;
-      var vars = {}, n = 0, varQ = [], k = 0;
-      var add = function (pid, v) { var p = byId[pid]; if (!p || p.gen) return; var g = p.dg || p.id; (vars[g] || (vars[g] = [])).push(v); v.vof = pid; n++; };
+      var vars = {}, n = 0, varQ = [], k = 0, vbase = {};
+      var add = function (pid, v) { var p = byId[pid]; if (!p || p.gen) return; var g = p.dg || p.id; (vars[g] || (vars[g] = [])).push(v); v.vof = pid; vbase[v.id] = p; vbase[p.id] = p; n++; };
       if (d && d.items) Object.keys(d.items).forEach(function (pid) {
         (d.items[pid] || []).forEach(function (raw) {
           if (!raw || !raw.id || !raw.stem || !byId[pid]) return;
@@ -1417,16 +1417,30 @@
       });
       var link = (d && d.link) || {};
       (sb.gen || []).forEach(function (q) { var pid = link[q.id]; if (pid) add(pid, q); });
-      sb.vars = vars; sb.varN = n; sb.varQs = varQ;
+      sb.vars = vars; sb.varN = n; sb.varQs = varQ; sb.vbase = vbase;
       if (mounted && mounted.subj === subj && SUBJ === subj && S.tab === 'sbr') { try { var sl = RS[stateOwner + '|' + subj]; if (sl && sl.doc) roundApply(sl); } catch (e) {} all(); }
     });
   }
   function vmVersions(q) { var vs = SB.vars && SB.vars[q.dg || q.id]; return vs && vs.length ? [q].concat(vs) : null; }
+  /* Dec 30: a version picked by tapping its chip on the card wins for this visit. */
+  var VSEL = {};
   function vmPick(vs) {
+    var want = VSEL[vs[0].id]; if (want) for (var w = 0; w < vs.length; w++) if (vs[w].id === want) return vs[w];
     for (var i = 0; i < vs.length; i++) if (visibleRecorded(vs[i])) return vs[i];
     var best = vs[0], bt = Infinity;
     vs.forEach(function (v) { var h = S.h[v.id], t = h && h.n ? Number(h.at || 1) : 0; if (t < bt) { bt = t; best = v; } });
     return best;
+  }
+  function vmRow(q) {
+    if (S.tab !== 'sbr' || !S.vm || !SB.vbase) return '';
+    var base = SB.vbase[q.id]; if (!base) return '';
+    var vs = vmVersions(base); if (!vs) return '';
+    var h = '<div class="sxVmRow" role="group" aria-label="Versions of this question"><span class="sxVmLbl">\uD83D\uDD01 ' + vs.length + ' versions</span>';
+    vs.forEach(function (v, i) {
+      var a = S.ans[v.id], hh = S.h[v.id], ok = a ? a.ok : hh && hh.n ? !!hh.l : null;
+      h += '<button type="button" data-sxvv="' + esc(base.id + '|' + v.id) + '" class="' + (v === q ? 's-on' : '') + (ok === true ? ' s-ok' : ok === false ? ' s-bad' : '') + '" aria-pressed="' + (v === q ? 'true' : 'false') + '">' + (i ? 'Variation ' + i : 'Original') + (ok === true ? ' \u2713' : ok === false ? ' \u2717' : '') + '</button>';
+    });
+    return h + '</div>';
   }
   /* How many versions in this stretch of a concept still need a right answer. */
   function vmLeft(from, to) {
@@ -5006,7 +5020,7 @@ function comparisonBoxes(parts, neutralFace) {
     else sxShown = { id: q.id, toOrig: null };
     var L = function(l) { return show && show[l] ? show[l] : l; }, RM = function(t) { return show ? sxRemapLetters(t, show) : t; };
     var out = q.open ? '' : eliminated(q);
-    var html = (S.tab === 'sbr' ? sbBar(q) : '') + '<div class="sxTags">' + sxYearTags(q, SUBJ) + sxEmpTag(q, SUBJ) + (TYN > 1 ? '<span class="sxTag s-ty">' + esc(qcs ? (qcs.kind === 'vr' ? 'Variation Relationship' : 'Quantitative Comparison') : q.ty) + '</span>' : '') + '<span class="sxTag">' + esc(q.tp) + '</span>' +
+    var html = (S.tab === 'sbr' ? sbBar(q) + vmRow(q) : '') + '<div class="sxTags">' + sxYearTags(q, SUBJ) + sxEmpTag(q, SUBJ) + (TYN > 1 ? '<span class="sxTag s-ty">' + esc(qcs ? (qcs.kind === 'vr' ? 'Variation Relationship' : 'Quantitative Comparison') : q.ty) + '</span>' : '') + '<span class="sxTag">' + esc(q.tp) + '</span>' +
       (r.subtopic && r.subtopic !== q.tp ? '<span class="sxTag">' + esc(r.subtopic) + '</span>' : '') +
       (q.ex && q.as && q.as !== q.tp ? '<span class="sxTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
       (!q.gen && q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
@@ -5633,6 +5647,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (t.dataset.sbol) { sbOutline = !sbOutline; try { localStorage.setItem('sxSbOutlineM', sbOutline ? '1' : '0'); } catch (e2) {} soft(); var tg = $('.sxOlTog'); if (tg) tg.focus({ preventScroll: true }); return; }
     if (t.dataset.sbles != null) { var lk = +t.dataset.sbles, isOpen = $('[data-sbles="' + lk + '"]').getAttribute('aria-expanded') === 'true'; sbOpen[lk] = !isOpen; soft(); var lb = $('[data-sbles="' + lk + '"]'); if (lb) lb.focus({ preventScroll: true }); return; }
     if (t.dataset.sxvm) { S.vm = !S.vm; touch(); all(); return; }
+    if (t.dataset.sxvv) { var pv = t.dataset.sxvv.split('|'); VSEL[pv[0]] = pv[1]; var at = idx; all(); if (view[at] && SB.vbase && SB.vbase[view[at].id] && SB.vbase[view[at].id].id === pv[0]) idx = at; else for (var vi = 0; vi < view.length; vi++) if (view[vi].id === pv[1]) { idx = vi; break; } soft(); return; }
     if (t.dataset.sxqsh) { S.qsh = S.qsh ? 0 : (Date.now() % 100000) + 1; touch(); all(); return; }
     if (t.dataset.crnew || t.dataset.crmis) { crStart(t.dataset.crnew || t.dataset.crmis, !!t.dataset.crmis); return; }
     if (t.dataset.clgo) { idx = S.tab === 'sbr' ? sbNextIn(+t.dataset.clgo) : +t.dataset.clgo; asking = false; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); return; }

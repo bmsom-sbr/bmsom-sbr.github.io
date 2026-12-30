@@ -1300,7 +1300,7 @@
   }
   /* Dec 30: the Patho Pracs lesson (3rd shifting) lives in its own file,
      samplex-pracs/<SUBJECT>.json: its concepts and its questions. */
-  var PR_FILE_VER = '1', PRF = {}, PR_SUBJ = { PATHO: 1 };
+  var PR_FILE_VER = '2', PRF = {}, PR_SUBJ = { PATHO: 1 };
   function prLoad(subj, done) {
     if (!PR_SUBJ[subj]) return done(null);
     var f = PRF[subj];
@@ -3666,6 +3666,17 @@
         ra = ra == null ? 2 : ra; rb = rb == null ? 2 : rb;
         return ra - rb || a.i - b.i;
       }).map(function (x) { return x.q; });
+    }
+    /* Dec 30 (prRegroup): a Lab pracs slide's side question always sits right
+       after its main question, so the two show side by side even when shuffled. */
+    if (S.tab === 'sbr') {
+      var prSide = {}, prMain = {};
+      view.forEach(function (q) { var r = q.raw; if (r && r.prSlide) { if (r.prRole === 'side') prSide[r.prSlide] = q; else if (r.prRole === 'main') prMain[r.prSlide] = 1; } });
+      if (Object.keys(prSide).length) {
+        var prOut = [];
+        view.forEach(function (q) { var r = q.raw; if (r && r.prSlide && r.prRole === 'side' && prMain[r.prSlide]) return; prOut.push(q); if (r && r.prSlide && r.prRole === 'main' && prSide[r.prSlide]) prOut.push(prSide[r.prSlide]); });
+        view = prOut;
+      }
     }
     /* Answers that arrive later (another device, another tab, or a copy of the
        question answered elsewhere) also move behind, so the queue ahead stays

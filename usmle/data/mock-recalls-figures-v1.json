@@ -2022,6 +2022,13 @@
         "phase": "question",
         "caption": "Source lateral contrast swallow showing an outpouching at the pharyngoesophageal junction",
         "sourceItem": "Unnamed section (p. 317) Q128"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60442-2.jpg",
+        "phase": "rationale",
+        "caption": "Additional source contrast swallow images",
+        "page": 442,
+        "sourceItem": "Da77am-257 Q30"
       }
     ],
     "MOCK-RECON-UNNAMED6-P339-Q131-LVH-HYPERTENSION": [
@@ -3645,6 +3652,103 @@
         "caption": "Nitric oxide and cyclic GMP signaling in cavernosal smooth muscle",
         "page": 433,
         "sourceItem": "Unnamed section (p. 415) Q211"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P437-Q2-BMI-GERD-ODDS-RATIO": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60437-1.jpg",
+        "phase": "rationale",
+        "caption": "Source odds-ratio table and calculation",
+        "page": 437,
+        "sourceItem": "Da77am-257 Q2"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P437-Q8-CONDITIONAL-FOURTH-YEAR-SURVIVAL": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60437-3.jpg",
+        "phase": "rationale",
+        "caption": "Source life table: final death count conflicts with stated survival percentage",
+        "page": 437,
+        "sourceItem": "Da77am-257 Q8"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P438-Q13-BRONCHIECTASIS-CILIARY-DEFECT": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60438-1.jpg",
+        "phase": "question",
+        "caption": "Pulmonary histologic section",
+        "page": 438,
+        "sourceItem": "Da77am-257 Q13"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60438-2.jpg",
+        "phase": "question",
+        "caption": "Gross lung specimen",
+        "page": 438,
+        "sourceItem": "Da77am-257 Q13"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P439-Q16-SCURVY-PETECHIAE-NORMAL-COAGULATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60439-1.jpg",
+        "phase": "question",
+        "caption": "Lower-leg skin findings",
+        "page": 439,
+        "sourceItem": "Da77am-257 Q16"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P440-Q22-PARVOVIRUS-APLASTIC-CRISIS-SICKLE-CELL": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60440-1.jpg",
+        "phase": "question",
+        "caption": "Facial skin findings",
+        "page": 440,
+        "sourceItem": "Da77am-257 Q22"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P440-Q23-NEOSTIGMINE-DOSE-RESPONSE-CURVE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60440-2.jpg",
+        "phase": "question",
+        "caption": "Concentration-response curves",
+        "page": 440,
+        "sourceItem": "Da77am-257 Q23"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P441-Q26-DOPAMINE-CONCENTRATION-RECEPTOR-ORDER": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60441-1.jpg",
+        "phase": "question",
+        "caption": "Renal blood-flow response to increasing dopamine levels",
+        "page": 441,
+        "sourceItem": "Da77am-257 Q26"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P441-Q27-SECOND-HEART-SOUND-WIGGERS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60441-2.jpg",
+        "phase": "question",
+        "caption": "Cardiac-cycle pressure tracings",
+        "page": 441,
+        "sourceItem": "Da77am-257 Q27"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P443-Q32-MALIGNANT-PLEURAL-EFFUSION-CYTOLOGY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60443-1.jpg",
+        "phase": "question",
+        "caption": "Pleural-fluid cytology",
+        "page": 443,
+        "sourceItem": "Da77am-257 Q32"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P444-Q35-SELECTIVE-PLATELET-THROMBOXANE-SYNTHASE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60444-1.jpg",
+        "phase": "rationale",
+        "caption": "Source eicosanoid pathway and experimental response table",
+        "page": 444,
+        "sourceItem": "Da77am-257 Q35"
       }
     ]
   },

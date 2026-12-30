@@ -1054,8 +1054,11 @@
         };
         paint();
         var saved = {}; try { saved = JSON.parse(localStorage.getItem('bmsomNotesAt:' + subj + '/' + slug) || '{}'); } catch (e) {}
-        requestAnimationFrame(function () {
-          if (!pg.offsetParent) return;
+        /* the Transes screen may still be hidden for a moment after a reload; wait for it before restoring */
+        var restoreTry = 0;
+        requestAnimationFrame(function restoreSpot() {
+          if (!live()) return;
+          if (!pg.offsetParent) { if (++restoreTry < 30) setTimeout(function () { requestAnimationFrame(restoreSpot); }, 200); return; }
           if (unit) { if (host.classList.contains('lnHYOn')) { var hyb = host.querySelector('.lnHYBtn'); if (hyb) { host.classList.remove('lnHYOn'); hyb.setAttribute('aria-pressed', 'false'); hyb.textContent = '\u2605 High yield'; } } goUnit(host, unit); }
           else if (side && sideOn) side.set(true);
           else if (saved.tbl) { tReady.then(function (have) { if (have && live()) { showTables(true); paint(); if (saved.y) setTimeout(function () { window.scrollTo(0, Math.max(0, pg.getBoundingClientRect().top + window.scrollY + saved.y)); }, 300); } }); }
@@ -1424,8 +1427,8 @@
     { k: '_pool', hide: true, q: ['#year3', '#usmleHeader', '#home .usHubHome', '.usHubHome', '#sxHub.sxHubHome', '.sxYearBar:not(.lnY3Sx)'] }
   ];
   function tabEls(t) { var out = [], qs = typeof t.q === 'function' ? t.q() : t.q; qs.forEach(function (q) { document.querySelectorAll(q).forEach(function (e) { if (out.indexOf(e) < 0) out.push(e); }); }); return out; }
-  /* a reload never lands on Transes, which has no bar button: it opens from note links only */
-  try { if (localStorage.getItem('bmsomHomeTab') === 'tr') localStorage.setItem('bmsomHomeTab', 'sx'); } catch (e) {}
+  /* Dec 30: "Transes too": a reload on Transes stays on Transes, on the lesson and spot you were reading
+     (its Back to Samplex button is the way out). It used to always go back to Samplex. */
   function curTab() {
     var k = ''; try { k = localStorage.getItem('bmsomHomeTab') || ''; } catch (e) {}
     /* the USMLE tab is now a bank inside Samplex */

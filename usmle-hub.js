@@ -91,7 +91,6 @@
     '#usHub .usPadT.s-on{border-color:var(--blue);color:var(--blue)}#usHub .usPad{border:1px solid var(--line);border-radius:8px;background:var(--p2);padding:8px;margin:10px 0 12px}#usHub .usPadTools{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 8px}#usHub .usPadTools .usBtn.s-on{border-color:var(--blue);color:var(--blue)}#usHub .usPadTools .usBtn,#usHub .usHints .usBtn{min-height:0;padding:4px 10px;font-size:12.5px;line-height:1.3;border-radius:6px}#usHub .usPadCv{display:block;width:100%;background-color:#2b2f36;background-image:linear-gradient(rgba(255,255,255,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.11) 1px,transparent 1px);background-size:20px 20px;background-position:-1px -1px;border:1px dashed var(--line);border-radius:6px;touch-action:none;cursor:crosshair}#usHub .usPadNote{display:block;width:100%;box-sizing:border-box;margin:8px 0 0;padding:8px;border:1px solid var(--line);border-radius:6px;background:#2b2f36;color:#f3f5fa;font:14px/1.45 Arial,Helvetica,sans-serif;resize:vertical}',
     'body.darkMode #usHub .usStar.s-on{background:#3a2f12;border-color:#6d5a24;color:#f0cd6a}',
     '#usHub .usQ{font:500 17px/1.55 Arial,Helvetica,sans-serif;margin:0 0 14px;color:var(--ink);overflow-wrap:anywhere}',
-    '#usHub .usQ .usN{font-weight:900;color:var(--blue);margin-right:8px}',
     '#usHub .usFig{margin:6px 0 13px}#usHub .usFig img,#usHub .usCut img{max-width:100%;height:auto;border-radius:4px;border:1px solid var(--line);background:#fff;display:block;margin-left:auto;margin-right:auto}',
     '#usHub .usOpts{display:block}',
     '#usHub .usChoiceTable{overflow-x:auto;max-width:100%;margin:8px 0}#usHub .usChoiceTable table{border-collapse:collapse;width:100%;text-align:left}#usHub .usChoiceTable th,#usHub .usChoiceTable td{padding:6px;border:1px solid var(--line2);overflow-wrap:anywhere}#usHub .usChoiceTable tbody tr.s-ok{background:var(--okg)}#usHub .usChoiceTable tbody tr.s-bad{background:var(--badg)}#usHub .usChoiceTable tbody tr.s-out{opacity:.45;text-decoration:line-through}#usHub .usChoiceTable [scope=row]{width:1%}#usHub .usChoiceTable .usOpt{padding:4px}',
@@ -2321,7 +2320,7 @@
         '<div class="usFlagAct"><button class="usBtn" id="usFlagSave">Save</button><button class="usBtn" id="usFlagDel">Remove flag</button></div></div>'
        : flagOn(q.id) ? '<p class="usFlagShow">⚑ COTE' + (S.fl[q.id].n ? ': ' + esc(S.fl[q.id].n) : '') + '<button class="usBtn" id="usFlagsBtn">All COTE (' + flagCount() + ')</button></p>' : '') +
       '<div class="usFlagsPanel" id="usFlagsPanel" hidden></div>' +
-      (bdI ? '<div class="usQ usQbd"><span class="usN">' + (idx + 1) + '.</span>' + bdI + '</div>' : '<div class="usQ"><span class="usN">' + (idx + 1) + '.</span>' + rich(r.stem) + '</div>') +
+      (bdI ? '<div class="usQ usQbd">' + bdI + '</div>' : '<div class="usQ">' + rich(r.stem) + '</div>') +
       (q.fig.length ? '<div class="usFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '') +
       renderRecallVisuals(q,'question') +
       (r.completeBank&&r.imageNeeded?'<p class="usHint">A required or referenced question exhibit is unavailable in this view.</p>':'');

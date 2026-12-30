@@ -133,6 +133,20 @@
         "caption": "Labeled sinus anatomy provides orientation after the anatomy question.",
         "page": 12,
         "sourceItem": "2014 Q113"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60360-4.jpg",
+        "page": 360,
+        "phase": "rationale",
+        "caption": "Nasal cavity and meatus anatomy",
+        "sourceItem": "Unnamed section (p. 351) Q54"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60360-5.jpg",
+        "page": 360,
+        "phase": "rationale",
+        "caption": "Nasal polyps and their sinus origins",
+        "sourceItem": "Unnamed section (p. 351) Q54"
       }
     ],
     "MOCK-RECON-V1-Q530": [
@@ -1073,6 +1087,13 @@
         "caption": "Source Hardy-Weinberg genotype probability diagram.",
         "page": 253,
         "sourceItem": "Unlabeled review notes Q119"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60363-2.jpg",
+        "page": 363,
+        "phase": "rationale",
+        "caption": "Hardy–Weinberg allele and genotype frequencies",
+        "sourceItem": "Unnamed section (p. 351) Q72"
       }
     ],
     "MOCK-RECON-NOTES-P253-Q122-BURN-RULE-NINES": [
@@ -1188,6 +1209,13 @@
         "caption": "Source diagram compares patent urachus, urachal sinus and urachal cyst.",
         "page": 258,
         "sourceItem": "Unlabeled review notes Q150"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60359-4.jpg",
+        "page": 359,
+        "phase": "rationale",
+        "caption": "Patent urachus, urachal sinus and urachal cyst anatomy",
+        "sourceItem": "Unnamed section (p. 351) Q51"
       }
     ],
     "MOCK-RECON-NOTES-P258-Q153-OROPHARYNGEAL-SENSATION": [
@@ -2192,6 +2220,180 @@
         "phase": "rationale",
         "caption": "Null-hypothesis decision matrix and power",
         "sourceItem": "Unnamed section (p. 351) Q40"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P357-Q41-CORTICOSTEROID-COX2-TRANSCRIPTION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60358-1.jpg",
+        "page": 358,
+        "phase": "rationale",
+        "caption": "Arachidonic acid pathway and anti-inflammatory drug targets",
+        "sourceItem": "Unnamed section (p. 351) Q41"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60358-2.jpg",
+        "page": 358,
+        "phase": "rationale",
+        "caption": "NF-kappa B signaling and transcription pathway",
+        "sourceItem": "Unnamed section (p. 351) Q41"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P358-Q47-NECATOR-SKIN-PENETRATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60358-3.jpg",
+        "page": 358,
+        "phase": "rationale",
+        "caption": "Source egg microscopy exhibit associated with hookworm entry; not used as the sole species identifier",
+        "sourceItem": "Unnamed section (p. 351) Q47"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P358-Q48-PANCOAST-LOWER-BRACHIAL-PLEXUS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60359-1.jpg",
+        "page": 359,
+        "phase": "question",
+        "caption": "Chest radiograph with circled apical lesion",
+        "sourceItem": "Unnamed section (p. 351) Q48"
+      }
+    ],
+    "MOCK-RECON-FA2018REF-P275-Q35-SARCOID-HISTOLOGY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60359-2.jpg",
+        "page": 359,
+        "phase": "rationale",
+        "caption": "Histologic granulomas, chest radiograph and thoracic CT of sarcoidosis",
+        "sourceItem": "Unnamed section (p. 351) Q49"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P359-Q50-MECKEL-PERTECHNETATE-SCAN": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60359-3.jpg",
+        "page": 359,
+        "phase": "rationale",
+        "caption": "Labeled gross Meckel diverticulum specimen",
+        "sourceItem": "Unnamed section (p. 351) Q50"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P360-Q52-SPOROTHRIX-FUNGAL-MORPHOLOGY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60360-1.jpg",
+        "page": 360,
+        "phase": "question",
+        "caption": "Mold-phase fungal culture microscopy",
+        "sourceItem": "Unnamed section (p. 351) Q52"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P360-Q53-MEDIAL-ORBITAL-WALL-ETHMOID": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60360-2.jpg",
+        "page": 360,
+        "phase": "question",
+        "caption": "Coronal facial CT with arrow at medial orbital wall",
+        "sourceItem": "Unnamed section (p. 351) Q53"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60360-3.jpg",
+        "page": 360,
+        "phase": "rationale",
+        "caption": "Orbital bones and paranasal sinus relationships",
+        "sourceItem": "Unnamed section (p. 351) Q53"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P361-Q55-SUBSTANTIA-NIGRA-MIDBRAIN-LOCATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60361-1.jpg",
+        "page": 361,
+        "phase": "rationale",
+        "caption": "Labeled midbrain cross-section showing substantia nigra",
+        "sourceItem": "Unnamed section (p. 351) Q55"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60361-2.jpg",
+        "page": 361,
+        "phase": "rationale",
+        "caption": "Midbrain structures and substantia nigra in a second diagram",
+        "sourceItem": "Unnamed section (p. 351) Q55"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P361-Q63-CHEDIAK-HIGASHI-LYST": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60362-1.jpg",
+        "page": 362,
+        "phase": "question",
+        "caption": "Peripheral-blood leukocyte with abnormal cytoplasmic granules",
+        "sourceItem": "Unnamed section (p. 351) Q63"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P362-Q64-TLR-INFLAMMASOME-PRIMING": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60362-2.jpg",
+        "page": 362,
+        "phase": "rationale",
+        "caption": "Inflammasome activation and cytokine processing",
+        "sourceItem": "Unnamed section (p. 351) Q64"
+      }
+    ],
+    "MOCK-RECON-V1-Q366": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60363-1.jpg",
+        "page": 363,
+        "phase": "rationale",
+        "caption": "Mechanisms and examples of antiemetic drug classes",
+        "sourceItem": "Unnamed section (p. 351) Q71"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P363-Q73-NUMBER-NEEDED-TO-HARM": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60363-3.jpg",
+        "page": 363,
+        "phase": "rationale",
+        "caption": "Attributable risk calculation from a two-by-two table",
+        "sourceItem": "Unnamed section (p. 351) Q73"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P363-Q74-MAINTENANCE-DOSE-FORMULA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60364-3.jpg",
+        "page": 364,
+        "phase": "rationale",
+        "caption": "Maintenance dose equation and variable definitions",
+        "sourceItem": "Unnamed section (p. 351) Q74"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P364-Q75-ZERO-ORDER-ELIMINATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60364-1.jpg",
+        "page": 364,
+        "phase": "rationale",
+        "caption": "Comparison of first-order and zero-order plasma concentration-time curves",
+        "sourceItem": "Unnamed section (p. 351) Q75"
+      }
+    ],
+    "MOCK-RECON-UNNAMED7-P364-Q76-ORAL-IV-GLUCOSE-INCRETIN": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60364-2.jpg",
+        "page": 364,
+        "phase": "rationale",
+        "caption": "Insulin responses to oral versus intravenous glucose",
+        "sourceItem": "Unnamed section (p. 351) Q76"
+      }
+    ],
+    "MOCK-RECON-A2014-Q198": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60365-1.jpg",
+        "page": 365,
+        "phase": "rationale",
+        "caption": "NK cell tumor recognition, cytotoxicity and immune responses",
+        "sourceItem": "Unnamed section (p. 351) Q77"
+      }
+    ],
+    "MOCK-RECON-MOH20180301-P270-E14-INFANT-MILESTONES": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60365-2.jpg",
+        "page": 365,
+        "phase": "rationale",
+        "caption": "Related developmental milestone study table; source's fine-motor recall is incomplete",
+        "sourceItem": "Unnamed section (p. 351) Q80"
       }
     ]
   },

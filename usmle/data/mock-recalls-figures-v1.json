@@ -590,6 +590,13 @@
         "page": 12,
         "sourceItem": "Standalone recall Q63",
         "sourceForm": "Standalone recall PDF"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60409-1.jpg",
+        "page": 409,
+        "phase": "rationale",
+        "caption": "Source lymphoblast morphology exhibit; not independently lineage-specific",
+        "sourceItem": "Unnamed section (p. 382) Q104"
       }
     ],
     "MOCK-RECON-A2014-Q350": [
@@ -820,6 +827,13 @@
         "caption": "Source teaching schematic of downstream RAS activation and anti-EGFR resistance.",
         "page": 238,
         "sourceItem": "Unlabeled review notes Q3"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60406-2.jpg",
+        "page": 406,
+        "phase": "rationale",
+        "caption": "Source KRAS-mediated resistance to EGFR blockade diagram",
+        "sourceItem": "Unnamed section (p. 382) Q96"
       }
     ],
     "MOCK-RECON-NOTES-P238-Q05-XANTHOMAS": [
@@ -1455,6 +1469,27 @@
         "caption": "Source PCOS pathway diagram emphasizing anovulation and reduced progesterone; individual hormone concentrations can vary.",
         "page": 278,
         "sourceItem": "Unnamed review set following Step 1 notes Q19"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60403-2.jpg",
+        "page": 403,
+        "phase": "rationale",
+        "caption": "Source ovarian theca and granulosa hormone synthesis diagram",
+        "sourceItem": "Unnamed section (p. 382) Q85"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60403-3.jpg",
+        "page": 403,
+        "phase": "rationale",
+        "caption": "Source PCOS hormonal mechanism schematic",
+        "sourceItem": "Unnamed section (p. 382) Q85"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60404-1.jpg",
+        "page": 404,
+        "phase": "rationale",
+        "caption": "Source menstrual cycle hormone-level illustration",
+        "sourceItem": "Unnamed section (p. 382) Q85"
       }
     ],
     "MOCK-RECON-UNNAMED2-P278-Q21-BILIARY-ATRESIA-NEONATAL-CHOLESTASIS": [
@@ -2315,6 +2350,13 @@
         "phase": "rationale",
         "caption": "Source egg microscopy exhibit associated with hookworm entry; not used as the sole species identifier",
         "sourceItem": "Unnamed section (p. 351) Q47"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60407-1.jpg",
+        "page": 407,
+        "phase": "rationale",
+        "caption": "Source hookworm microscopy study exhibit",
+        "sourceItem": "Unnamed section (p. 382) Q98"
       }
     ],
     "MOCK-RECON-UNNAMED7-P358-Q48-PANCOAST-LOWER-BRACHIAL-PLEXUS": [
@@ -3153,6 +3195,133 @@
         "phase": "rationale",
         "caption": "Source constrictive population pyramid",
         "sourceItem": "Unnamed section (p. 382) Q81"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P403-Q83-RELATIVE-RISK-COHORT-CALCULATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60403-1.jpg",
+        "page": 403,
+        "phase": "rationale",
+        "caption": "Source relative risk formula",
+        "sourceItem": "Unnamed section (p. 382) Q83"
+      }
+    ],
+    "MOCK-RECON-HARSH-P226-IGA-IF": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60404-2.jpg",
+        "page": 404,
+        "phase": "rationale",
+        "caption": "Source mesangial pathology schematic",
+        "sourceItem": "Unnamed section (p. 382) Q87"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60404-3.jpg",
+        "page": 404,
+        "phase": "rationale",
+        "caption": "Source IgA immunofluorescence image",
+        "sourceItem": "Unnamed section (p. 382) Q87"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P405-Q90-PULMONARY-EMBOLUS-DEAD-SPACE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60405-1.jpg",
+        "page": 405,
+        "phase": "rationale",
+        "caption": "Source annotated CT pulmonary angiogram with pulmonary arterial filling defects",
+        "sourceItem": "Unnamed section (p. 382) Q90"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P406-Q93-SULFASALAZINE-AZOREDUCTION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60406-1.jpg",
+        "page": 406,
+        "phase": "rationale",
+        "caption": "Source chemical schematic of sulfasalazine azo bond cleavage",
+        "sourceItem": "Unnamed section (p. 382) Q93"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P407-Q99-PROPRANOLOL-EPINEPHRINE-HEMODYNAMICS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60407-2.jpg",
+        "page": 407,
+        "phase": "rationale",
+        "caption": "Source hemodynamic effects of epinephrine by receptor",
+        "sourceItem": "Unnamed section (p. 382) Q99"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60407-3.jpg",
+        "page": 407,
+        "phase": "rationale",
+        "caption": "Source comparing epinephrine response before and after beta blockade",
+        "sourceItem": "Unnamed section (p. 382) Q99"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P408-Q100-S1-RADICULOPATHY-ACHILLES-REFLEX": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60408-1.jpg",
+        "page": 408,
+        "phase": "rationale",
+        "caption": "Source spinal reflex level chart",
+        "sourceItem": "Unnamed section (p. 382) Q100"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P408-Q103-PARAPNEUMONIC-EFFUSION-VASCULAR-PERMEABILITY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60408-2.jpg",
+        "page": 408,
+        "phase": "rationale",
+        "caption": "Source chest radiograph of pleural effusion",
+        "sourceItem": "Unnamed section (p. 382) Q103"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60408-3.jpg",
+        "page": 408,
+        "phase": "rationale",
+        "caption": "Source physical examination findings in pulmonary conditions",
+        "sourceItem": "Unnamed section (p. 382) Q103"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P409-Q105-CEREBELLAR-HEMISPHERE-IPSILATERAL-ATAXIA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60409-2.jpg",
+        "page": 409,
+        "phase": "rationale",
+        "caption": "Source cerebellar pathway decussation illustration",
+        "sourceItem": "Unnamed section (p. 382) Q105"
+      }
+    ],
+    "MOCK-RECON-V1-Q039": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60410-1.jpg",
+        "page": 410,
+        "phase": "rationale",
+        "caption": "Source location of nucleus accumbens and ventral tegmental area",
+        "sourceItem": "Unnamed section (p. 382) Q106"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60410-2.jpg",
+        "page": 410,
+        "phase": "rationale",
+        "caption": "Source central neurotransmitter pathway summary table",
+        "sourceItem": "Unnamed section (p. 382) Q106"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P410-Q109-COLIPASE-LIPASE-BILE-SALTS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60410-3.jpg",
+        "page": 410,
+        "phase": "rationale",
+        "caption": "Source lipid droplet, bile salts, lipase and colipase schematic",
+        "sourceItem": "Unnamed section (p. 382) Q109"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P410-Q110-PRECLINICAL-DRUG-STUDY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60411-1.jpg",
+        "page": 411,
+        "phase": "rationale",
+        "caption": "Source table comparing preclinical and clinical drug-development phases",
+        "sourceItem": "Unnamed section (p. 382) Q110"
       }
     ]
   },

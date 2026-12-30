@@ -2392,7 +2392,7 @@
     var chips = bd ? (bd.flow || clues.slice(0, 6).map(function (c) { return { n: c.i + 1, t: c.label }; })) : [];
     var steps = bd && bd.steps ? bd.steps : bdSteps(q, bd);
     if (!steps.length && !chips.length) return '';
-    var out = '<div class="bdFlow" role="group" aria-label="How to reach the answer"><div class="bdFlowH">How to get there</div>';
+    var out = '<div class="bdFlow" role="group" aria-label="How to reach the answer">';
     var arrow = '<div class="bdArrow" aria-hidden="true">\u2193</div>';
     if (chips.length) out += '<div class="bdChips">' + chips.map(function (c) { return '<span class="bdChip"><b>' + esc(String(c.n)) + '</b>' + esc(c.t) + '</span>'; }).join('') + '</div>' + arrow;
     steps.forEach(function (t, i) { out += '<div class="bdMid"><span class="bdStepN">' + (i + 1) + '</span>' + (bd && bd.hand ? rich(RM ? RM(t) : t) : esc(RM ? RM(t) : t)) + '</div>' + arrow; });
@@ -2416,8 +2416,8 @@
       if (k === 'bg' && !note) { para.push('<span class="bdS">' + txt + '</span>'); return; }
       para.push('<span class="bdS k-' + esc(k) + '"><span class="bdNum">' + (i + 1) + '</span>' + txt + '</span>');
       flush();
-      var tag = k === 'clue' ? 'Key clue' : k === 'ask' ? 'The question' : k === 'trap' ? 'Distractor' : 'Case detail';
-      if (note) out += '<div class="bdNote k-' + esc(k) + '"><span class="bdTag">' + tag + '</span>' + note + '</div>';
+      var tag = k === 'clue' ? '' : k === 'ask' ? 'The question' : k === 'trap' ? 'Distractor' : 'Case detail';
+      if (note) out += '<div class="bdNote k-' + esc(k) + '">' + (tag ? '<span class="bdTag">' + tag + '</span>' : '') + note + '</div>';
     });
     flush();
     out += bdFlowHtml(q, bd, L, RM);
@@ -2432,7 +2432,7 @@
     if (!bd) return flow ? '<section class="usBd" aria-label="How to reach the answer">' + flow + '</section>' : '';
     var ans = (L ? L(q.key) : q.key) + '. ' + plain(r.choices[q.key] || ''), html = '<section class="usBd" aria-label="How the case leads to the answer">' + flow;
     html += '<ol class="bdList">' + bd.segs.map(function (sg, i) {
-      var tag = sg.k === 'clue' ? 'Key clue' : sg.k === 'ask' ? 'The question' : sg.k === 'trap' ? 'Distractor' : 'Case detail';
+      var tag = sg.k === 'clue' ? '' : sg.k === 'ask' ? 'The question' : sg.k === 'trap' ? 'Distractor' : 'Case detail';
       var note = sg.k === 'ask' && !sg.n ? 'You\u2019re asked to decide this. The case points to <b>' + esc(ans) + '</b>.' : rich(RM ? RM(sg.n || '') : (sg.n || ''));
       return '<li class="bdSeg k-' + esc(sg.k || 'bg') + '"><span class="bdNum">' + (i + 1) + '</span><div class="bdTxt"><div class="bdQ">\u201c' + bdMark(sg, sg.hit) + '\u201d</div><span class="bdTag">' + tag + '</span>' + (note ? '<div class="bdN">' + note + '</div>' : '') + '</div></li>';
     }).join('') + '</ol>';

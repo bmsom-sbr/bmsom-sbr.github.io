@@ -237,7 +237,7 @@
     '#sxHub .sxSq.s-cur{outline:2px solid var(--blue);outline-offset:1px;color:var(--blue)}',
     '#sxHub .sxPadBar{margin:12px 0 6px}#sxHub .sxPadT.s-on{border-color:var(--blue);color:var(--blue)}#sxHub .sxPad{border:1px solid var(--line);border-radius:8px;background:var(--p2);padding:8px;margin:0 0 12px}#sxHub .sxPadTools{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}#sxHub .sxPadTools .sxBtn.s-on{border-color:var(--blue);color:var(--blue)}#sxHub .sxPadTools .sxBtn,#sxHub .sxPadBar .sxBtn,#sxHub .sxHints .sxBtn,#sxHub #sxHintBtn{min-height:0;padding:4px 10px;font-size:12.5px;line-height:1.3;border-radius:6px}#sxHub .sxPadTools{gap:5px}#sxHub .sxPadCv{display:block;width:100%;background-color:#2b2f36;background-image:linear-gradient(rgba(255,255,255,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.11) 1px,transparent 1px);background-size:20px 20px;background-position:-1px -1px;border:1px dashed var(--line);border-radius:6px;touch-action:none;cursor:crosshair}#sxHub .sxPadNote{display:block;width:100%;margin:8px 0 0;padding:8px;border:1px solid var(--line);border-radius:6px;background:#2b2f36;color:#f3f5fa;font:14px/1.45 Arial,Helvetica,sans-serif;resize:vertical}',
     '#sxHub .sxSq{position:relative}#sxHub .sxSq.s-y29::before,#sxHub .sxSq.s-y28::before{content:"";position:absolute;left:-1px;right:-1px;top:-1px;height:4px;border-radius:3px 3px 0 0;background:#e8590c}#sxHub .sxSq.s-y28::before{background:#1098ad}#sxHub .sxSq.s-y29.s-y28::before{background:linear-gradient(90deg,#e8590c 50%,#1098ad 50%)}#sxHub .sxSq.s-emp::after{content:"\\1F4CC";position:absolute;top:-9px;right:-7px;font-size:11px;line-height:1;pointer-events:none}',
-    '#sxHub .sxOlTools{display:flex;flex-wrap:wrap;gap:5px;padding:0 12px 8px}#sxHub .sxOlTools button{border:1px solid var(--line);background:transparent;color:var(--mute);border-radius:999px;padding:1px 9px;font:700 10.5px Arial,Helvetica,sans-serif;line-height:18px;min-height:22px;cursor:pointer}#sxHub .sxOlTools button.s-on{background:var(--lbg);border-color:var(--lbd);color:var(--lfg)}#sxHub .sxOlTools button.s-sbr{border-color:#9b6bd6;color:#7c4dbd}body.darkMode #sxHub .sxOlTools button.s-sbr{color:#c9a6ff}#sxHub .sxOlTools button.s-sbr.s-on{background:#9b6bd6;border-color:#9b6bd6;color:#fff}#sxHub .sxVmRow{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 8px;font:700 11px Arial,Helvetica,sans-serif;color:#7c4dbd}body.darkMode #sxHub .sxVmRow{color:#c9a6ff}#sxHub .sxVmRow button{border:1px dashed #9b6bd6;background:transparent;color:inherit;border-radius:999px;padding:1px 9px;font:700 10.5px Arial,Helvetica,sans-serif;line-height:18px;min-height:22px;cursor:pointer}#sxHub .sxVmRow button.s-on{background:#9b6bd6;color:#fff;border-style:solid}#sxHub .sxVmRow button.s-ok{border-color:#2f855a}#sxHub .sxVmRow button.s-bad{border-color:#c2414b}',
+    '#sxHub .sxOlTools{display:flex;flex-wrap:wrap;gap:5px;padding:0 12px 8px}#sxHub .sxOlTools button{border:1px solid var(--line);background:transparent;color:var(--mute);border-radius:999px;padding:1px 9px;font:700 10.5px Arial,Helvetica,sans-serif;line-height:18px;min-height:22px;cursor:pointer}#sxHub .sxOlTools button.s-on{background:var(--lbg);border-color:var(--lbd);color:var(--lfg)}#sxHub .sxOlTools button.s-sbr{border-color:#9b6bd6;color:#7c4dbd}body.darkMode #sxHub .sxOlTools button.s-sbr{color:#c9a6ff}#sxHub .sxOlTools button.s-sbr.s-on{background:#9b6bd6;border-color:#9b6bd6;color:#fff}#sxHub .sxCrGo .sxBtn.s-vmx{border-color:#9b6bd6;color:#7c4dbd}body.darkMode #sxHub .sxCrGo .sxBtn.s-vmx{color:#c9a6ff}#sxHub .sxVmRow{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 8px;font:700 11px Arial,Helvetica,sans-serif;color:#7c4dbd}body.darkMode #sxHub .sxVmRow{color:#c9a6ff}#sxHub .sxVmRow button{border:1px dashed #9b6bd6;background:transparent;color:inherit;border-radius:999px;padding:1px 9px;font:700 10.5px Arial,Helvetica,sans-serif;line-height:18px;min-height:22px;cursor:pointer}#sxHub .sxVmRow button.s-on{background:#9b6bd6;color:#fff;border-style:solid}#sxHub .sxVmRow button.s-ok{border-color:#2f855a}#sxHub .sxVmRow button.s-bad{border-color:#c2414b}',
     '#sxHub .sxHyC{display:inline-flex;gap:3px;flex:none;align-items:center}#sxHub .sxHyC b,#sxHub .sxOlKey b{display:inline-block;min-width:1.9em;text-align:center;font:700 10px/16px Arial,Helvetica,sans-serif;border-radius:8px;color:#fff;padding:0 4px}#sxHub .sxHyC b.s-29,#sxHub .sxOlKey b.s-29{background:#e8590c}#sxHub .sxHyC b.s-28,#sxHub .sxOlKey b.s-28{background:#1098ad}#sxHub .sxHyC b.s-emp,#sxHub .sxOlKey b.s-emp{background:none;min-width:0;padding:0;font-size:12px}#sxHub .sxClName .sxHyC{margin-left:8px;vertical-align:2px}#sxHub .sxClKey{display:flex;flex-wrap:wrap;gap:4px 12px;margin:-3px 0 9px;font:600 11px Arial,Helvetica,sans-serif;color:var(--mute)}#sxHub .sxClKey i{display:inline-block;width:14px;height:4px;border-radius:2px;margin-right:5px;vertical-align:middle}',
     '#sxHub .sxTag.s-y29{background:#e8590c;border-color:#e8590c;color:#fff}#sxHub .sxTag.s-y28{background:#1098ad;border-color:#1098ad;color:#fff}#sxHub .sxTag.s-emp{color:#b02a5b;border-color:#f0b3c8;background:#fdeef3}body.darkMode #sxHub .sxTag.s-emp{color:#ffb3cf;background:#3a1f2a;border-color:#7a3a55}#sxHub .sxEmpN{margin:12px 0 4px;padding:10px 12px;border:1px solid #f0b3c8;border-left:4px solid #d6336c;border-radius:6px;background:#fdf3f7;font-size:13.5px;color:var(--ink)}body.darkMode #sxHub .sxEmpN{background:#2d1a22;border-color:#7a3a55;border-left-color:#e0608f}#sxHub .sxEmpN ul{margin:6px 0 0;padding-left:18px}#sxHub .sxEmpN small{color:var(--mute);font-weight:700}',
     '#sxHub .sxSq.s-gen{border-color:#9b6bd6;background:rgba(155,107,214,.18);color:#7c4dbd;border-style:dashed}body.darkMode #sxHub .sxSq.s-gen{color:#c9a6ff}#sxHub .sxSq .sxPz{position:absolute;bottom:1px;right:1px;font-size:10px;line-height:1;font-style:normal;pointer-events:none}#sxHub .sxSq.s-gen.s-ok{background:#2f855a;border-color:#b48cf0;color:#fff;border-style:solid}#sxHub .sxSq.s-gen.s-bad{background:#c2414b;border-color:#b48cf0;color:#fff;border-style:solid}#sxHub .sxGenTxt{color:#9b6bd6;font-weight:700}#sxHub .sxTag.s-gen{background:rgba(155,107,214,.18);border-color:#9b6bd6;color:#7c4dbd;font-weight:700}body.darkMode #sxHub .sxTag.s-gen{color:#d6bbff;background:rgba(155,107,214,.28)}#sxHub .sxQ.s-genq,#sxHub .s-genq{box-shadow:inset 4px 0 0 #9b6bd6}#sxHub .sxSq.s-gen.s-ok,#sxHub .sxSq.s-gen.s-bad{border-width:2px;border-color:#9b6bd6}body.darkMode #sxHub .sxGenTxt{color:#c9a6ff}#sxHub .sxGenRow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 9px;font-size:12px;color:var(--mute)}#sxHub .sxGenBtn.s-on{border-color:#9b6bd6;color:#9b6bd6}body.darkMode #sxHub .sxGenBtn.s-on{color:#c9a6ff}',
@@ -1639,23 +1639,37 @@
     }).join('') + '</div>' : '';
     if (!(n && done >= n)) return past;
     var vLeft = bad ? 0 : vmLeft(from, to);
+    var hasV = false; if (S.vm && SB.vars) for (var hv = from; hv <= to; hv++) { var bq = view[hv].vfor || view[hv]; if (vmVersions(bq)) { hasV = true; break; } }
     return '<div class="sxCr" role="group" aria-label="Concept finished"><div class="sxCrHd">' + (bad ? '✔ Concept finished: ' + ok + ' of ' + n + ' right now' : vLeft ? '✔ All ' + n + ' right. ' + vLeft + ' variation' + (vLeft === 1 ? '' : 's') + ' still to master: start a new round' : '🏆 Concept mastered: all ' + n + ' right') + '</div>' + past +
       '<div class="sxCrGo">' + (bad ? '<button type="button" class="sxBtn s-main" data-crmis="' + esc(cid) + '">❌ Mistakes only (' + bad + ')</button>' : '') +
+      (hasV ? '<button type="button" class="sxBtn s-vmx" data-crmv="' + esc(cid) + '" title="Your mistakes again plus the next variation of every other question">' + (bad ? '❌ + 🔁 Variations' : '🔁 Next variations') + '</button>' : '') +
       '<button type="button" class="sxBtn" data-crnew="' + esc(cid) + '">🔁 New round of this concept</button></div></div>';
   }
+  /* mode: false = new round, true = mistakes only (the same version you got
+     wrong), 'mv' = mistakes plus the next variation of every other question. */
   function crStart(cid, onlyWrong) {
     crState();
-    var now = Date.now(), ids = [], first = null;
+    var mv = onlyWrong === 'mv', now = Date.now(), ids = [], first = null, vmOn = !!(S.vm && SB.vars);
     view.forEach(function (q) {
       if (!q.cl || q.cl.id !== cid) return;
-      if (onlyWrong) { var r = visibleRecorded(q); if (!r || r.ok) return; }
+      var r = visibleRecorded(q), wrong = r && !r.ok;
+      var base = q.vfor || q; if (q.vof && base === q) for (var m = 0; m < D.length; m++) if (D[m].id === q.vof) { base = D[m]; break; }
+      var vs = vmOn ? vmVersions(base) : null;
+      if (onlyWrong && !wrong) {
+        if (!mv || !vs) return;
+        var at = vs.indexOf(q), nx = null;
+        for (var j = 1; j <= vs.length; j++) { var v = vs[(at + j) % vs.length], hh = S.h[v.id]; if (!(hh && hh.l)) { nx = v; break; } }
+        if (!nx) nx = vs[(at + 1) % vs.length];
+        if (nx === q) return;
+        VSEL[base.id] = nx.id; reopenQuestion(nx.id, now); ids.push(nx.id); if (!first) first = nx.id; return;
+      }
       ids.push(q.id); reopenQuestion(q.id, now); if (!first) first = q.id;
-      if (S.vm && SB.vars) {
-        var base = q; if (q.vof) for (var m = 0; m < D.length; m++) if (D[m].id === q.vof) { base = D[m]; break; }
-        var vs = vmVersions(base); if (vs) vs.forEach(function (v) { if (v !== q) reopenQuestion(v.id, now); });
+      if (vs) {
+        if (onlyWrong) VSEL[base.id] = q.id;
+        else { delete VSEL[base.id]; vs.forEach(function (v) { if (v !== q) reopenQuestion(v.id, now); }); }
       }
     });
-    if (S.vm && SB.vars) { computeView(); first = null; for (var f2 = 0; f2 < view.length; f2++) if (view[f2].cl && view[f2].cl.id === cid) { first = view[f2].id; break; } if (!first) return; }
+    if (vmOn) { computeView(); first = null; for (var f2 = 0; f2 < view.length; f2++) if (view[f2].cl && view[f2].cl.id === cid && (!onlyWrong || ids.indexOf(view[f2].id) >= 0)) { first = view[f2].id; break; } if (!first) return; }
     if (!first) return;
     S.cra[cid] = { k: onlyWrong ? 'm' : 'r', t: now, ids: onlyWrong ? ids : null, logged: false };
     S.pos[posKey()] = first; liveCancel(); asking = false; shownAt = now; touch(); all();
@@ -5649,6 +5663,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (t.dataset.sxvm) { S.vm = !S.vm; touch(); all(); return; }
     if (t.dataset.sxvv) { var pv = t.dataset.sxvv.split('|'); VSEL[pv[0]] = pv[1]; var at = idx; all(); if (view[at] && SB.vbase && SB.vbase[view[at].id] && SB.vbase[view[at].id].id === pv[0]) idx = at; else for (var vi = 0; vi < view.length; vi++) if (view[vi].id === pv[1]) { idx = vi; break; } soft(); return; }
     if (t.dataset.sxqsh) { S.qsh = S.qsh ? 0 : (Date.now() % 100000) + 1; touch(); all(); return; }
+    if (t.dataset.crmv) { crStart(t.dataset.crmv, 'mv'); return; }
     if (t.dataset.crnew || t.dataset.crmis) { crStart(t.dataset.crnew || t.dataset.crmis, !!t.dataset.crmis); return; }
     if (t.dataset.clgo) { idx = S.tab === 'sbr' ? sbNextIn(+t.dataset.clgo) : +t.dataset.clgo; asking = false; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); return; }
     if (t.classList.contains('sxTab')) { sbrOpen = false; S.tab = t.dataset.tab; touch(); all(); return; }

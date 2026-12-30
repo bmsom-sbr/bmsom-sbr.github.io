@@ -472,9 +472,39 @@
     flush();
     return out.join('');
   }
+  /* Underlines in a question are only kept after answering when they mark
+     words the answer turns on: words that the correct choice, its own
+     explanation or the main explanation use, or exam qualifiers such as
+     EXCEPT and NOT. Other underlines read as plain text. */
+  var UREL = null;
+  var U_QUAL = /\b(?:except|not|least|most|best|first|initial|next|true|false|correct|incorrect|false|wrong|never|always|only|unlikely|likely|contraindicated|avoid|should not|cannot|greater|less|equal)\b/i;
+  var U_GEN = {};
+  ('patient patients drug drugs medication medications agent agents effect effects adverse given give giving following appropriate diagnosed diagnosis present presents presented history year years old male female woman women child children treatment treat treated therapy used use using condition disease case clinical associated mechanism action actions type types which what most this that with from into have been known').split(' ').forEach(function (w) { U_GEN[w] = 1; });
+  function uKey(w) { w = String(w).toLowerCase().replace(/[^a-z0-9]/g, ''); if (w.length < 4 && !/\d/.test(w)) return ''; if (U_GEN[w]) return ''; w = w.replace(/(?:ies)$/, 'y').replace(/(?:ing|ed|es|s)$/, ''); return w.length < 3 ? '' : w.slice(0, 7); }
+  function uKeys(t) { var o = {}; String(t || '').replace(/<[^>]+>/g, ' ').split(/[^A-Za-z0-9]+/).forEach(function (w) { var k = uKey(w); if (k) o[k] = 1; }); return o; }
+  function uRelSet(q) {
+    try {
+      var r = q && q.raw; if (!r) { UREL = null; return; }
+      var k = q.key, cr = r.choiceRationales || {}, ch = r.choices || {};
+      var parts = [r.rationale, r.explanation, r.educationalObjective, r.correctAnswerText];
+      String(k || '').split('').forEach(function (l) { parts.push(ch[l], cr[l]); });
+      UREL = uKeys(parts.join(' '));
+      if (!Object.keys(UREL).length) UREL = null;
+    } catch (e) { UREL = null; }
+  }
+  function uFilter(value) {
+    if (!UREL) return value;
+    return String(value).replace(/(\*\*)?<u>([\s\S]*?)<\/u>(\*\*)?/g, function (m, a, inner, b) {
+      var txt = inner.replace(/<[^>]+>|\*\*/g, '');
+      if (U_QUAL.test(txt)) return m;
+      var ks = Object.keys(uKeys(txt));
+      if (ks.some(function (x) { return UREL[x]; })) return m;
+      return (a && !b ? a : '') + inner + (b && !a ? b : '');
+    });
+  }
   function questionFaceText(value, answered) {
     value = reflow(value);
-    if (answered) return rich(value);
+    if (answered) return rich(uFilter(value));
     return esc(value)
       .replace(/&lt;\/?(?:u|b|strong|mark)&gt;/gi, '')
       .replace(/&lt;(\/?)(i|em|sup|sub)&gt;/gi, '<$1$2>')
@@ -4102,7 +4132,7 @@
     var pending=sxmPending(g), graded=g.done===g.rows.length;
     var html='<section class="sxMatching" aria-labelledby="sxmTitle"><h3 id="sxmTitle" tabindex="-1">'+(graded?'Matching results':'Matching questions')+'</h3>'+sxmBox('Instructions',g.m.directions,graded)+sxmBox('Shared case',g.m.sharedCaseText,graded)+'<ol style="list-style:none;padding-left:0" aria-label="Shared answer bank">'+g.m.bank.map(function(x,i){return '<li>'+(graded?esc(g.ls[i]+'. '+x):questionFace(g.ls[i]+'. '+x,false))+'</li>';}).join('')+'</ol>';
     html+=g.rows.map(function(v,i){
-      var n=g.m.start+i, x=S.ans[v.id], r=v.raw, star=!!S.star[v.id], stem=questionFace(sxmCase(r.stem,g.m.directions,g.m.caseFoldDirections),graded);
+      uRelSet(v); var n=g.m.start+i, x=S.ans[v.id], r=v.raw, star=!!S.star[v.id], stem=questionFace(sxmCase(r.stem,g.m.directions,g.m.caseFoldDirections),graded);
       var card='<div id="sxmItem'+n+'" tabindex="-1" class="sxBlock"><button type="button" class="sxBtn" data-sxm-star="'+i+'" aria-pressed="'+star+'" aria-label="Star question '+n+'">'+(star?'★':'☆')+'</button> ';
       if(x&&!graded) return card+'<p>'+n+'. '+stem+'</p><p class="sxMatchOutcome">Saved answer: '+esc(x.p)+' (locked)</p></div>';
       if(x){
@@ -4919,6 +4949,7 @@ function comparisonBoxes(parts, neutralFace) {
   }
   function renderCard() {
     texWatch($('#sxHub'));
+    try { uRelSet(view && view[idx]); } catch (e) { UREL = null; }
     if (S.tab === 'stats') { $('#sxCard').innerHTML = renderStats(); return; }
     if (S.tab === 'trend') { $('#sxCard').innerHTML = renderExamTrends(); return; }
     var el = $('#sxCard');

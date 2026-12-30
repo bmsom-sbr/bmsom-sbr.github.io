@@ -1928,6 +1928,112 @@
         "caption": "Labeled source diagram of direct, indirect, and femoral hernia locations",
         "sourceItem": "Unnamed section (p. 317) Q145"
       }
+    ],
+    "MOCK-RECON-UNNAMED6-P342-Q146-CEPHALIC-PHASE-VAGUS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60343-1.jpg",
+        "page": 343,
+        "phase": "rationale",
+        "caption": "Labeled source cephalic-phase neural and gastric secretory pathway",
+        "sourceItem": "Unnamed section (p. 317) Q146"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P343-Q150-MALLORY-DENK-KERATIN": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60343-2.jpg",
+        "page": 343,
+        "phase": "question",
+        "caption": "Source liver histology with arrows highlighting cytoplasmic inclusions",
+        "sourceItem": "Unnamed section (p. 317) Q150"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P344-Q162-DERMATOMYOSITIS-ANTI-MI2": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60345-1.jpg",
+        "page": 345,
+        "phase": "rationale",
+        "caption": "Source comparison of inflammatory myopathies; antibody associations require the qualifications in the rationale",
+        "sourceItem": "Unnamed section (p. 317) Q162"
+      }
+    ],
+    "MOCK-RECON-NISHAT-P227-ACNE-BACTERIUM": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60345-2.jpg",
+        "page": 345,
+        "phase": "rationale",
+        "caption": "Source microscopy showing gram-positive pleomorphic rods",
+        "sourceItem": "Unnamed section (p. 317) Q164"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P345-Q165-MELANOMA-BRESLOW-THICKNESS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60346-1.jpg",
+        "page": 346,
+        "phase": "rationale",
+        "caption": "Labeled source diagram comparing Breslow thickness and historical Clark levels",
+        "sourceItem": "Unnamed section (p. 317) Q165"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60346-2.jpg",
+        "page": 346,
+        "phase": "rationale",
+        "caption": "Source diagram of melanocytic lesion progression and vertical growth",
+        "sourceItem": "Unnamed section (p. 317) Q165"
+      }
+    ],
+    "MOCK-RECON-A2014-Q277": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60347-1.jpg",
+        "page": 347,
+        "phase": "rationale",
+        "caption": "Source sagittal spinal MRI showing an expanded central cord cavity",
+        "sourceItem": "Unnamed section (p. 317) Q166"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P347-Q167-VESTIBULAR-SCHWANNOMA-CORNEAL-REFLEX": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60347-2.jpg",
+        "page": 347,
+        "phase": "question",
+        "caption": "Source axial brain image of a cerebellopontine angle mass",
+        "sourceItem": "Unnamed section (p. 317) Q167"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P347-Q173-HIV-VENTRICULOMEGALY-EX-VACUO": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60348-1.jpg",
+        "page": 348,
+        "phase": "question",
+        "caption": "Source coronal brain imaging showing ventricular enlargement and widened sulci",
+        "sourceItem": "Unnamed section (p. 317) Q173"
+      }
+    ],
+    "MOCK-RECON-V1-Q494": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60349-1.jpg",
+        "page": 349,
+        "phase": "rationale",
+        "caption": "Source labeled table comparing mechanisms and presentations of stress, urge, and overflow incontinence",
+        "sourceItem": "Unnamed section (p. 317) Q182"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P349-Q187-RESTRICTIVE-FLOW-VOLUME": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60349-2.jpg",
+        "page": 349,
+        "phase": "rationale",
+        "caption": "Labeled source comparison of normal, obstructive, and restrictive flow-volume loops",
+        "sourceItem": "Unnamed section (p. 317) Q187"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P350-Q190-HEMORRHAGIC-EFFUSION-MESOTHELIOMA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60350-1.jpg",
+        "page": 350,
+        "phase": "question",
+        "caption": "Source chest radiograph showing a large left pleural effusion",
+        "sourceItem": "Unnamed section (p. 317) Q190"
+      }
     ]
   },
   "displayCorrections": {

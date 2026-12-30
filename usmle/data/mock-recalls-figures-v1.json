@@ -183,6 +183,13 @@
         "caption": "Separate cohort follow-up schematic: differing follow-up times and exits matter when calculating incidence. The practice case uses complete follow-up.",
         "page": 15,
         "sourceItem": "2014 Q134"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60401-3.jpg",
+        "page": 401,
+        "phase": "rationale",
+        "caption": "Source incidence formula",
+        "sourceItem": "Unnamed section (p. 382) Q79"
       }
     ],
     "MOCK-RECON-A2014-Q184": [
@@ -1464,6 +1471,20 @@
         "caption": "Source gross hepatic specimen associated with the neonatal cholestasis discussion; appearance alone is not diagnostic.",
         "page": 279,
         "sourceItem": "Unnamed review set Q21 (answer continued from p. 278)"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60400-1.jpg",
+        "page": 400,
+        "phase": "rationale",
+        "caption": "Source comparison of normal biliary tree and biliary atresia",
+        "sourceItem": "Unnamed section (p. 382) Q74"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60400-2.jpg",
+        "page": 400,
+        "phase": "rationale",
+        "caption": "Source biopsy illustration of portal fibrosis and bile duct proliferation",
+        "sourceItem": "Unnamed section (p. 382) Q74"
       }
     ],
     "MOCK-RECON-UNNAMED2-P279-Q27-CACHEXIA-CYTOKINES": [
@@ -2982,6 +3003,156 @@
         "phase": "rationale",
         "caption": "Source chest CT showing interstitial pulmonary fibrosis",
         "sourceItem": "Unnamed section (p. 382) Q54"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P395-Q59-NATRIURETIC-PEPTIDE-RENIN": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60395-1.jpg",
+        "page": 395,
+        "phase": "rationale",
+        "caption": "Source cardiovascular and renal actions of natriuretic peptides schematic",
+        "sourceItem": "Unnamed section (p. 382) Q59"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60395-2.jpg",
+        "page": 395,
+        "phase": "rationale",
+        "caption": "Source summary of natriuretic peptide actions",
+        "sourceItem": "Unnamed section (p. 382) Q59"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P395-Q60-ADOLESCENT-ANDROGEN-EPIPHYSEAL-CLOSURE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60396-1.jpg",
+        "page": 396,
+        "phase": "rationale",
+        "caption": "Source table of adverse effects of androgen excess including premature epiphyseal closure",
+        "sourceItem": "Unnamed section (p. 382) Q60"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P396-Q61-STANDING-BARORECEPTOR-REFLEX": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60396-2.jpg",
+        "page": 396,
+        "phase": "rationale",
+        "caption": "Source standing baroreceptor reflex flowchart",
+        "sourceItem": "Unnamed section (p. 382) Q61"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60396-3.jpg",
+        "page": 396,
+        "phase": "rationale",
+        "caption": "Source table of initial and compensatory hemodynamic changes while standing",
+        "sourceItem": "Unnamed section (p. 382) Q61"
+      }
+    ],
+    "MOCK-RECON-YELLOW-P293-Q64-HBV-RESOLVED-INFECTION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60397-1.jpg",
+        "page": 397,
+        "phase": "rationale",
+        "caption": "Source hepatitis B serology time-course graph",
+        "sourceItem": "Unnamed section (p. 382) Q64"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P397-Q68-PARTIAL-AGONIST-MAXIMAL-EFFICACY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60398-1.jpg",
+        "page": 398,
+        "phase": "rationale",
+        "caption": "Source dose-response comparison of full and partial agonists",
+        "sourceItem": "Unnamed section (p. 382) Q68"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P398-Q71-LV-PRESSURE-OVERLOAD-CONCENTRIC-HYPERTROPHY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60399-1.jpg",
+        "page": 399,
+        "phase": "rationale",
+        "caption": "Source diagram comparing concentric and eccentric ventricular hypertrophy",
+        "sourceItem": "Unnamed section (p. 382) Q71"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60399-2.jpg",
+        "page": 399,
+        "phase": "rationale",
+        "caption": "Source left ventricular and aortic pressure tracing",
+        "sourceItem": "Unnamed section (p. 382) Q71"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60399-3.jpg",
+        "page": 399,
+        "phase": "rationale",
+        "caption": "Source ECG with high-voltage R waves and repolarization changes",
+        "sourceItem": "Unnamed section (p. 382) Q71"
+      }
+    ],
+    "MOCK-RECON-V1-Q006": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60399-4.jpg",
+        "page": 399,
+        "phase": "rationale",
+        "caption": "Source statin mechanism diagram",
+        "sourceItem": "Unnamed section (p. 382) Q72"
+      }
+    ],
+    "MOCK-RECON-YELLOW-P297-Q121-DKA-LAB-PATTERN": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60400-3.jpg",
+        "page": 400,
+        "phase": "rationale",
+        "caption": "Source diabetic ketoacidosis pathophysiology flowchart",
+        "sourceItem": "Unnamed section (p. 382) Q75"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P400-Q76-BPH-TRABECULATED-BLADDER": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60401-1.jpg",
+        "page": 401,
+        "phase": "rationale",
+        "caption": "Source gross specimen of trabeculated urinary bladder",
+        "sourceItem": "Unnamed section (p. 382) Q76"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P401-Q77-CROSSOVER-TRIAL-WITHIN-SUBJECT": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60401-2.jpg",
+        "page": 401,
+        "phase": "rationale",
+        "caption": "Source randomized crossover study design diagram",
+        "sourceItem": "Unnamed section (p. 382) Q77"
+      }
+    ],
+    "MOCK-RECON-UNNAMED8-P401-Q80-POSITIVE-SKEW-MEAN-MEDIAN-MODE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60402-1.jpg",
+        "page": 402,
+        "phase": "rationale",
+        "caption": "Source positively skewed distribution graphic",
+        "sourceItem": "Unnamed section (p. 382) Q80"
+      }
+    ],
+    "MOCK-RECON-V1-Q073": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60402-2.jpg",
+        "page": 402,
+        "phase": "rationale",
+        "caption": "Source expansive population pyramid",
+        "sourceItem": "Unnamed section (p. 382) Q81"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60402-3.jpg",
+        "page": 402,
+        "phase": "rationale",
+        "caption": "Source stationary population pyramid",
+        "sourceItem": "Unnamed section (p. 382) Q81"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60402-4.jpg",
+        "page": 402,
+        "phase": "rationale",
+        "caption": "Source constrictive population pyramid",
+        "sourceItem": "Unnamed section (p. 382) Q81"
       }
     ]
   },

@@ -50,7 +50,8 @@
      "bmHuAA",
      "1jZwwR",
      "8r3pDd",
-     "8yORyI"
+     "8yORyI",
+     "jf8uyA"
     ]
    },
    {
@@ -68,18 +69,15 @@
      "gnMEVB",
      "c421Vh",
      "MO_PDT",
-     "2zTlDD"
+     "2zTlDD",
+     "77kngk"
     ]
    },
    {
-    "n": "Unclassified",
+    "n": "Stroke rehabilitation",
     "ids": [
-     "h681Bf",
-     "jf8uyA",
-     "8L-byp",
-     "qVIJ2v",
-     "0jpDFy",
-     "JU_uF6"
+     "SAuwBn",
+     "h681Bf"
     ]
    }
   ],
@@ -101,18 +99,6 @@
      "etSC-E",
      "N0Uq-H",
      "iyb2K9"
-    ]
-   },
-   {
-    "n": "Unclassified",
-    "ids": [
-     "JMKnOQ",
-     "Brb8-n",
-     "sUM7-d",
-     "77kngk",
-     "dIHq2m",
-     "zHDOyn",
-     "AIFLyB"
     ]
    },
    {
@@ -149,6 +135,17 @@
     "ids": [
      "gmFuCE"
     ]
+   },
+   {
+    "n": "Fitness components and exercise types",
+    "ids": [
+     "Brb8-n",
+     "sUM7-d",
+     "JMKnOQ",
+     "dIHq2m",
+     "zHDOyn",
+     "AIFLyB"
+    ]
    }
   ],
   "Children with disability": [
@@ -162,11 +159,21 @@
     ]
    },
    {
-    "n": "Unclassified",
+    "n": "Pediatric orthopedic conditions",
     "ids": [
+     "CdS-Tk",
      "UL80Km",
+     "8L-byp",
+     "qVIJ2v"
+    ]
+   },
+   {
+    "n": "Cerebral palsy and spina bifida",
+    "ids": [
      "GGf0ez",
-     "ait8F2"
+     "0jpDFy",
+     "ait8F2",
+     "JU_uF6"
     ]
    }
   ],
@@ -326,12 +333,6 @@
     "ids": [
      "92L3Gc"
     ]
-   },
-   {
-    "n": "Unclassified",
-    "ids": [
-     "CdS-Tk"
-    ]
    }
   ],
   "Other topics": [
@@ -355,12 +356,6 @@
     "n": "Skeletal alignment",
     "ids": [
      "yRu_S2"
-    ]
-   },
-   {
-    "n": "Unclassified",
-    "ids": [
-     "SAuwBn"
     ]
    }
   ]

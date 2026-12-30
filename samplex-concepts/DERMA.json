@@ -31,7 +31,8 @@
      "CYkj1r",
      "6mXdNB",
      "zn8EQW",
-     "LHCEH2"
+     "LHCEH2",
+     "SaaaD0"
     ]
    },
    {
@@ -53,13 +54,17 @@
     "n": "Papulosquamous disease — pityriasis rosea vs guttate psoriasis",
     "ids": [
      "LHYCOm",
-     "_bQgy5"
+     "_bQgy5",
+     "MwiPyg",
+     "prQgqS",
+     "GhdTxe"
     ]
    },
    {
     "n": "HLA association in psoriatic arthritis",
     "ids": [
-     "f7znSC"
+     "f7znSC",
+     "elFZHJ"
     ]
    }
   ],
@@ -129,7 +134,11 @@
     "n": "Superficial bacterial blistering",
     "ids": [
      "SDUq73",
-     "_aw-q0"
+     "_aw-q0",
+     "2PZDar",
+     "kecaj0",
+     "zWKHjm",
+     "FZE9j2"
     ]
    }
   ],
@@ -197,7 +206,8 @@
      "oI9JoB",
      "2laDfK",
      "bibit1",
-     "99s9o9"
+     "99s9o9",
+     "5jsRbF"
     ]
    },
    {
@@ -215,7 +225,8 @@
      "4ULfL0",
      "h8RKLv",
      "b1_07_",
-     "mpPVP_"
+     "mpPVP_",
+     "YMlMar"
     ]
    },
    {
@@ -242,7 +253,8 @@
    {
     "n": "Miliaria rubra: eccrine sweat duct blockage",
     "ids": [
-     "rtuc50"
+     "rtuc50",
+     "IFex2d"
     ]
    }
   ],
@@ -271,7 +283,8 @@
      "IzpDt6",
      "ja2AKz",
      "MLw3K9",
-     "H42243"
+     "H42243",
+     "vBmeap"
     ]
    },
    {
@@ -287,7 +300,8 @@
     "ids": [
      "tNqX4w",
      "EnMrHH",
-     "fX8IcU"
+     "fX8IcU",
+     "9Jd7n7"
     ]
    }
   ],
@@ -309,7 +323,11 @@
      "35RwBs",
      "0osh7V",
      "IYW1Rn",
-     "7fjp7T"
+     "7fjp7T",
+     "4Jt_x7",
+     "KyYjqm",
+     "m0WYFt",
+     "rkbSxx"
     ]
    },
    {
@@ -391,6 +409,23 @@
     "ids": [
      "GSarq-"
     ]
+   },
+   {
+    "n": "Molluscum contagiosum",
+    "ids": [
+     "QbbHyF",
+     "Zwkvyu",
+     "q_fbHJ"
+    ]
+   },
+   {
+    "n": "Warts and HPV",
+    "ids": [
+     "s_5qxt",
+     "2Unfy5",
+     "VoWnqX",
+     "IEm9-9"
+    ]
    }
   ],
   "Acne and hair, nail and pigment disorders": [
@@ -412,7 +447,10 @@
      "gFngr4",
      "l1RM2T",
      "s2cQmA",
-     "mxFS3j"
+     "mxFS3j",
+     "vdDHjC",
+     "QsC8jK",
+     "BYopC8"
     ]
    },
    {
@@ -431,7 +469,8 @@
    {
     "n": "Dermatophytosis: endothrix hair invasion",
     "ids": [
-     "OOxHcj"
+     "OOxHcj",
+     "eHRwqR"
     ]
    }
   ],
@@ -485,7 +524,8 @@
      "uHzwUx",
      "BO0qyL",
      "BULOT0",
-     "qDfExC"
+     "qDfExC",
+     "4xJxHh"
     ]
    },
    {
@@ -535,7 +575,9 @@
     "n": "Pityriasis versicolor: Wood lamp fluorescence",
     "ids": [
      "AmWeVr",
-     "0uVcyD"
+     "0uVcyD",
+     "zdLDxh",
+     "9RNdHB"
     ]
    },
    {
@@ -613,7 +655,8 @@
    {
     "n": "Psoriasis biologics: IL-17A blockade",
     "ids": [
-     "0Ousc2"
+     "0Ousc2",
+     "s88RtV"
     ]
    },
    {
@@ -644,12 +687,6 @@
     "n": "Groin rash — rapid mycologic confirmation",
     "ids": [
      "Yz4Oea"
-    ]
-   },
-   {
-    "n": "Unclassified",
-    "ids": [
-     "IEm9-9"
     ]
    }
   ],
@@ -706,12 +743,6 @@
     "n": "Miliaria crystallina — conservative management",
     "ids": [
      "YAb4nb"
-    ]
-   },
-   {
-    "n": "Unclassified",
-    "ids": [
-     "IFex2d"
     ]
    }
   ]

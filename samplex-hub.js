@@ -1225,7 +1225,7 @@
   /* SBR concepts are assigned question by question (read by hand, lesson by
      lesson) and published as samplex-concepts/<SUBJECT>.json. Lessons not
      done yet simply don't appear in SBR mode. */
-  var SB_FILE_VER = '19', SBF = {};
+  var SB_FILE_VER = '20', SBF = {};
   /* Generated practice questions, written to match each concept's samplex
      questions, live in samplex-generated/<SUBJECT>.json, apart from the
      question banks. They appear only in SBR mode, only when the student turns

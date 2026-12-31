@@ -1394,6 +1394,13 @@
         "caption": "Gross renal specimen.",
         "page": 265,
         "sourceItem": "Unnamed recall set Q54"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60600-23204.jpg",
+        "phase": "rationale",
+        "caption": "Additional source-provided gross renal specimen with destructive lesions, distinct from the nodular specimen in the linked question.",
+        "page": 600,
+        "sourceItem": "Wood Q130"
       }
     ],
     "MOCK-RECON-UNNAMED-P266-Q64-ROC-CURVE-AUC": [
@@ -1428,6 +1435,13 @@
         "caption": "Cutaneous lesions.",
         "page": 267,
         "sourceItem": "Unnamed recall set Q75"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60597-23161.jpg",
+        "phase": "question",
+        "caption": "Additional source-provided representative cutaneous lesions.",
+        "page": 597,
+        "sourceItem": "Wood Q120"
       }
     ],
     "MOCK-RECON-UNNAMED-P267-Q79-CLASS-IA-DISOPYRAMIDE": [
@@ -4658,6 +4672,42 @@
         "caption": "Representative coronary section with plaque disruption and occluding thrombus. Source annotations are illustrative and not the original recall question letters.",
         "page": 590,
         "sourceItem": "Wood Q98"
+      }
+    ],
+    "MOCK-RECON-WOOD-P598-Q124-OXYHEMOGLOBIN-RIGHT-SHIFT-CO2": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60598-23181.jpg",
+        "phase": "question",
+        "caption": "Oxygen saturation as a function of oxygen partial pressure; curves 1 and 2.",
+        "page": 598,
+        "sourceItem": "Wood Q124"
+      }
+    ],
+    "MOCK-RECON-V1-Q088": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60601-23212.jpg",
+        "phase": "rationale",
+        "caption": "Source-provided labeled gross kidney illustrating hydronephrosis and cortical thinning.",
+        "page": 601,
+        "sourceItem": "Wood Q131"
+      }
+    ],
+    "MOCK-RECON-WOOD-P602-Q136-SMALL-CELL-LUNG-SYNAPTOPHYSIN": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60603-23233.jpg",
+        "phase": "question",
+        "caption": "Source-provided representative pulmonary tumor histology.",
+        "page": 603,
+        "sourceItem": "Wood Q136"
+      }
+    ],
+    "MOCK-RECON-WOOD-P603-Q137-PRETERM-GERMINAL-MATRIX-HEMORRHAGE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60603-23234.jpg",
+        "phase": "question",
+        "caption": "Source-provided representative coronal brain section.",
+        "page": 603,
+        "sourceItem": "Wood Q137"
       }
     ]
   },

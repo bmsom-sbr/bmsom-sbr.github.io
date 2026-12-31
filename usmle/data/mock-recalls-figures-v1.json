@@ -4944,6 +4944,15 @@
         "page": 694,
         "sourceItem": "Photograph 004 Q5"
       }
+    ],
+    "MOCK-RECON-HARSH-P225-RCC-VHL": [
+      {
+        "src": "/usmle/figures/mock-recalls/p753-1.jpg",
+        "phase": "rationale",
+        "caption": "Gross renal specimen with a yellow cortical mass",
+        "page": 753,
+        "sourceItem": "Unnamed tabulated section (p. 752) Q9"
+      }
     ]
   },
   "displayCorrections": {

@@ -4602,6 +4602,15 @@
         "page": 566,
         "sourceItem": "Wood Q29"
       }
+    ],
+    "MOCK-RECON-WOOD-P577-Q61b-PANCREATIC-PSEUDOCYST": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60577-1.jpg",
+        "phase": "question",
+        "caption": "Source-provided illustrative abdominal CT, not the original examination image.",
+        "page": 577,
+        "sourceItem": "Wood Q61b"
+      }
     ]
   },
   "displayCorrections": {

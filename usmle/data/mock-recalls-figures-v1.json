@@ -1417,6 +1417,13 @@
         "phase": "rationale",
         "caption": "Source ROC comparison curves",
         "sourceItem": "Unnamed section (p. 382) Q39"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60605-23304.jpg",
+        "phase": "rationale",
+        "caption": "Additional ROC comparison from the Wood source; curve labels differ from the linked question.",
+        "page": 605,
+        "sourceItem": "Wood Q140"
       }
     ],
     "MOCK-RECON-UNNAMED-P266-Q72-CF-VITAMIN-D-OSTEOMALACIA": [
@@ -4708,6 +4715,60 @@
         "caption": "Source-provided representative coronal brain section.",
         "page": 603,
         "sourceItem": "Wood Q137"
+      }
+    ],
+    "MOCK-RECON-WOOD-P604-Q138-ISOPROTERENOL-CONSTITUTIVE-RECEPTOR-ACTIVITY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60604-23242.jpg",
+        "phase": "question",
+        "caption": "Source-provided isoproterenol response curves with normal response N.",
+        "page": 604,
+        "sourceItem": "Wood Q138"
+      }
+    ],
+    "MOCK-RECON-WOOD-P606-Q144-X-LINKED-SCID-TMINUS-BPLUS-NKMINUS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60606-23324.jpg",
+        "phase": "question",
+        "caption": "Source-provided illustrative lymphocyte flow cytometry plots.",
+        "page": 606,
+        "sourceItem": "Wood Q144"
+      }
+    ],
+    "MOCK-RECON-YELLOW-P297-Q109-HHT-VASCULAR": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60607-23338.jpg",
+        "phase": "question",
+        "caption": "Representative oral mucosal lesions supplied with the Wood source.",
+        "page": 607,
+        "sourceItem": "Wood Q147"
+      }
+    ],
+    "MOCK-RECON-YELLOW-P290-Q28-G6PASE-FASTING-HYPOGLYCEMIA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60608-23346.jpg",
+        "phase": "rationale",
+        "caption": "Representative hepatic histology supplied by the Wood source; not diagnostic of a single enzyme deficiency alone.",
+        "page": 608,
+        "sourceItem": "Wood Q148"
+      }
+    ],
+    "MOCK-RECON-YELLOW-P292-Q60-TINEA-VERSICOLOR-KOH": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60610-23371.jpg",
+        "phase": "question",
+        "caption": "Source-provided representative back lesions.",
+        "page": 610,
+        "sourceItem": "Wood Q154"
+      }
+    ],
+    "MOCK-RECON-WOOD-P611-Q155-PITYRIASIS-VERSICOLOR-DIAGNOSIS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60610-23371.jpg",
+        "phase": "question",
+        "caption": "Source-provided representative back lesions; Q155 refers to the Q154 image.",
+        "page": 610,
+        "sourceItem": "Wood Q155"
       }
     ]
   },

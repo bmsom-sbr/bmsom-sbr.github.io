@@ -2524,7 +2524,7 @@
      parts. Each part says what it tells you and how it leads to the answer,
      under a small clues → answer diagram. A hand-written breakdown in
      /usmle/breakdown.json replaces the automatic one for that question. */
-  var BD_VER = '53', BD = null, BD_ASKED = false;
+  var BD_VER = '54', BD = null, BD_ASKED = false;
   function bdLoad() {
     if (BD || BD_ASKED) return; BD_ASKED = true;
     try {

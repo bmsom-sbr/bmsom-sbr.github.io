@@ -722,6 +722,13 @@
         "caption": "Source illustration of ocular finding.",
         "page": 193,
         "sourceItem": "Aleppo 2014 Q65"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60496-1.jpg",
+        "phase": "rationale",
+        "caption": "Source ocular photograph from Faith occurrence",
+        "page": 496,
+        "sourceItem": "Faith Q73"
       }
     ],
     "MOCK-RECON-ALEP14-P194-COOMBS": [
@@ -4215,6 +4222,132 @@
         "caption": "Source vertebral gross pathology specimen",
         "page": 493,
         "sourceItem": "Faith Q56"
+      }
+    ],
+    "MOCK-RECON-FAITH-P494-Q60-SECONDARY-IMMUNE-RESPONSE-CONTRACTION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60494-1.jpg",
+        "phase": "question",
+        "caption": "Source schematic immune response after two immunizations",
+        "page": 494,
+        "sourceItem": "Faith Q60"
+      }
+    ],
+    "MOCK-RECON-FAITH-P494-Q61-ARDS-IL1-ENDOTHELIAL-ACTIVATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60494-2.jpg",
+        "phase": "question",
+        "caption": "Source lung histology",
+        "page": 494,
+        "sourceItem": "Faith Q61"
+      }
+    ],
+    "MOCK-RECON-FAITH-P495-Q63-HBV-UNVACCINATED-PERINATAL-RISK": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60495-1.jpg",
+        "phase": "rationale",
+        "caption": "Arabic immunization source fragment",
+        "page": 495,
+        "sourceItem": "Faith Q63"
+      }
+    ],
+    "MOCK-RECON-FAITH-P495-Q66-LEPROSY-MACROPHAGE-GRANULOMA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60495-2.jpg",
+        "phase": "question",
+        "caption": "Source clinical skin photograph",
+        "page": 495,
+        "sourceItem": "Faith Q66"
+      }
+    ],
+    "MOCK-RECON-ALEP14-P186-CGD": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60495-3.jpg",
+        "phase": "rationale",
+        "caption": "Arabic oxidative burst source fragment",
+        "page": 495,
+        "sourceItem": "Faith Q67"
+      }
+    ],
+    "MOCK-RECON-FAITH-P497-Q76-WPW-ECG-DIAGNOSIS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60497-1.jpg",
+        "phase": "question",
+        "caption": "Source 12-lead ECG",
+        "page": 497,
+        "sourceItem": "Faith Q76"
+      }
+    ],
+    "MOCK-RECON-FAITH-P498-Q85-AAA-ATHEROSCLEROTIC-RISK-PHOTO": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60498-1.jpg",
+        "phase": "question",
+        "caption": "Source abdominal aortic gross specimen",
+        "page": 498,
+        "sourceItem": "Faith Q85"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P461-Q179-PE-ACCENTUATED-P2": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60498-2.jpg",
+        "phase": "rationale",
+        "caption": "Source auscultation site schematic",
+        "page": 498,
+        "sourceItem": "Faith Q86"
+      }
+    ],
+    "MOCK-RECON-FAITH-P499-Q90-AXIAL-CT-SUPERIOR-INFERIOR-ORDER": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60499-1.jpg",
+        "phase": "question",
+        "caption": "Three axial CT sections labeled X, Y and Z",
+        "page": 499,
+        "sourceItem": "Faith Q90"
+      }
+    ],
+    "MOCK-RECON-FAITH-P502-Q105-PPI-H2-BLOCKER-PH-GRAPH": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60502-1.jpg",
+        "phase": "question",
+        "caption": "Source gastric pH versus time curves",
+        "page": 502,
+        "sourceItem": "Faith Q105"
+      }
+    ],
+    "MOCK-RECON-A2014-Q356": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60502-2.jpg",
+        "phase": "rationale",
+        "caption": "Arabic gastrointestinal pacemaker fragment",
+        "page": 502,
+        "sourceItem": "Faith Q106"
+      }
+    ],
+    "MOCK-RECON-FAITH-P502-Q108-G6PD-TMP-SMX-BITE-CELLS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60503-1.jpg",
+        "phase": "question",
+        "caption": "Source peripheral blood smear",
+        "page": 503,
+        "sourceItem": "Faith Q108"
+      }
+    ],
+    "MOCK-RECON-FAITH-P503-Q109-HODGKIN-LYMPHOMA-STAGE-PROGNOSIS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60503-2.jpg",
+        "phase": "question",
+        "caption": "Source lymph node histology",
+        "page": 503,
+        "sourceItem": "Faith Q109"
+      }
+    ],
+    "MOCK-RECON-FAITH-P503-Q112-CERVICAL-RIB-THORACIC-OUTLET": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60504-1.jpg",
+        "phase": "question",
+        "caption": "Cervicothoracic three-dimensional CT",
+        "page": 504,
+        "sourceItem": "Faith Q112"
       }
     ]
   },

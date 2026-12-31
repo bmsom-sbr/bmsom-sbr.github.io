@@ -2096,6 +2096,13 @@
         "phase": "rationale",
         "caption": "Source paired India ink and mucicarmine staining appearances of encapsulated Cryptococcus",
         "sourceItem": "Unnamed section (p. 317) Q97"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60628-23538.jpg",
+        "phase": "rationale",
+        "caption": "Representative source-provided yeast histology; cropped to exclude the comparison question, not definitive of species in isolation.",
+        "page": 628,
+        "sourceItem": "Wood Q200"
       }
     ],
     "MOCK-RECON-UNNAMED6-P335-Q113-AGONIST-POTENCY-EC50": [
@@ -3580,6 +3587,13 @@
         "caption": "Posterior lower-body skin lesions",
         "page": 419,
         "sourceItem": "Unnamed section (p. 415) Q66"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60626-23522.jpg",
+        "phase": "question",
+        "caption": "Representative skin plaques from Wood source; diagnosis requires supporting clinical and histological findings.",
+        "page": 626,
+        "sourceItem": "Wood Q196"
       }
     ],
     "MOCK-RECON-V1-Q059": [
@@ -4830,6 +4844,51 @@
         "caption": "Representative source-provided axial brain MRI; circled region used for anatomical localization.",
         "page": 623,
         "sourceItem": "Wood Q188"
+      }
+    ],
+    "MOCK-RECON-WOOD-P624-Q191-EARLY-GESTATION-HCG-CURVE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60624-23505.jpg",
+        "phase": "rationale",
+        "caption": "Source-provided pregnancy hormone graph with original labels.",
+        "page": 624,
+        "sourceItem": "Wood Q191"
+      }
+    ],
+    "MOCK-RECON-HARSH-P224-STRUVITE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60625-23513.jpg",
+        "phase": "rationale",
+        "caption": "Representative source stone photograph; stone chemistry cannot be determined from appearance alone.",
+        "page": 625,
+        "sourceItem": "Wood Q192"
+      }
+    ],
+    "MOCK-RECON-WOOD-P625-Q194-VENTRAL-PONS-FACIAL-WEAKNESS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60625-23514.jpg",
+        "phase": "rationale",
+        "caption": "Source lower pontine anatomy diagram with labels and highlighted region.",
+        "page": 625,
+        "sourceItem": "Wood Q194"
+      }
+    ],
+    "MOCK-RECON-WOOD-P627-Q199-X-LINKED-COLOR-VISION-MALE-FETUS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60628-23537.jpg",
+        "phase": "question",
+        "caption": "Source-provided family pedigree with arrow indicating the pregnant woman.",
+        "page": 628,
+        "sourceItem": "Wood Q199"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P448-Q73-OCCIPITAL-CORTEX-HOMONYMOUS-HEMIANOPIA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60629-23546.jpg",
+        "phase": "rationale",
+        "caption": "Source-provided visual field patterns; original field option and side are uncertain.",
+        "page": 629,
+        "sourceItem": "Wood Q201"
       }
     ]
   },

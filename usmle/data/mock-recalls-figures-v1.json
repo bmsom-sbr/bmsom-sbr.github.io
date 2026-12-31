@@ -4575,6 +4575,33 @@
         "page": 535,
         "sourceItem": "Unnamed p533 Q23"
       }
+    ],
+    "MOCK-RECON-UNNAMED533-P537-Q62-RECTOCELE-SPLINTING": [
+      {
+        "src": "/usmle/figures/mock-recalls/wood-p559-22229.jpeg",
+        "phase": "rationale",
+        "caption": "Illustrative posterior vaginal wall bulge included in Wood recall; not the original exam photograph.",
+        "page": 559,
+        "sourceItem": "Wood Q9"
+      }
+    ],
+    "MOCK-RECON-WOOD-P562-Q21b-PSOAS-ABSCESS-ACTIVE-FLEXION": [
+      {
+        "src": "/usmle/figures/mock-recalls/wood-p563-22316.jpeg",
+        "phase": "question",
+        "caption": "Source-provided illustrative coronal CT, not the original exam image.",
+        "page": 563,
+        "sourceItem": "Wood Q21b"
+      }
+    ],
+    "MOCK-RECON-WOOD-P566-Q29-CANDIDIASIS-DIABETES-RISK": [
+      {
+        "src": "/usmle/figures/mock-recalls/wood-p566-22371.jpeg",
+        "phase": "question",
+        "caption": "Source-provided representative Candida microscopy; not the original exam slide.",
+        "page": 566,
+        "sourceItem": "Wood Q29"
+      }
     ]
   },
   "displayCorrections": {

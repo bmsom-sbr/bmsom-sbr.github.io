@@ -43,30 +43,31 @@
 
   function render(html, hash, checkForUpdate) {
     html = supportNestedNoteBullets(html);
-    var inject = '<script src="bridge.js?v=site-lock-50"><\/script>' +
-      '<script src="/music.js" defer><\/script>' +
+    html = /<title[^>]*>[\s\S]*?<\/title>/i.test(html) ? html.replace(/<title[^>]*>[\s\S]*?<\/title>/i, '<title>bmsom-sbr</title>') : html;
+    var inject = '<script src="bridge.js?v=sbr-51"><\/script>' +
+      '<script src="/music.js?v=sbr" defer><\/script>' +
       '<script src="/microbiology-reviewer-link.js?v=samplex" defer><\/script>' +
       '<script src="/samplex-repeat-evidence.js?v=2" defer><\/script>' +
-      '<script src="/samplex-hub.js?v=287-var" defer><\/script>' +
-      '<script src="/lesson-notes.js?v=113-here" defer><\/script>' +
+      '<script src="/samplex-hub.js?v=288-sbr" defer><\/script>' +
+      '<script src="/lesson-notes.js?v=114-sbr" defer><\/script>' +
       '<script src="/year3-hub.js?v=13" defer><\/script>' +
       '<script src="/bmsom-study-tips.js?v=3" defer><\/script>' +
-      '<script src="/usmle-hub.js?v=468-bd" defer><\/script>' +
+      '<script src="/usmle-hub.js?v=469-sbr" defer><\/script>' +
       '<script src="/grade-hub.js?v=7" defer><\/script>' +
       '<script src="/practice-bank.js?v=2" defer><\/script>' +
       '<script src="/notes-reader.js?v=7" defer><\/script>' +
       '<script src="/speed.js?v=9" defer><\/script>' +
-      '<script src="/ui-fixes.js?v=10" defer><\/script>' +
+      '<script src="/ui-fixes.js?v=11-sbr" defer><\/script>' +
       '<script src="/stem-format.js?v=1" defer><\/script>' +
       '<script src="/owner-lock.js?v=1" defer><\/script>' +
       '<script src="/christmas.js?v=5" defer><\/script>' +
-      '<style>#home .samplexTrends .samplexTrendHelp{display:none}#home .homeSubjects>h3,#bmsomRecentLessons,#bmsomFinalsOpen,#savedProgressHome,.nrCont,.bmsomYear2Guide,#home #bmsomGradeLedger,#year3 .year3Tools a.year3Guide[href$="#year-3"]{display:none!important}#homeSubjectGrid{display:block!important;height:0!important;min-height:0!important;overflow:hidden!important;margin:0!important;padding:0!important;border:0!important;opacity:0;pointer-events:none}html:not(.lnReady) #home>:not(.homeHeader){visibility:hidden}html:not(.lnReady) .brandBar{visibility:hidden}</style>' +
+      '<style>#home .homeHeader{display:none!important}#home .samplexTrends .samplexTrendHelp{display:none}#home .homeSubjects>h3,#bmsomRecentLessons,#bmsomFinalsOpen,#savedProgressHome,.nrCont,.bmsomYear2Guide,#home #bmsomGradeLedger,#year3 .year3Tools a.year3Guide[href$="#year-3"]{display:none!important}#homeSubjectGrid{display:block!important;height:0!important;min-height:0!important;overflow:hidden!important;margin:0!important;padding:0!important;border:0!important;opacity:0;pointer-events:none}html:not(.lnReady) #home>:not(.homeHeader){visibility:hidden}html:not(.lnReady) .brandBar{visibility:hidden}</style>' +
       '<script>setTimeout(function(){document.documentElement.classList.add("lnReady")},6000);<\/script>' +
       '<script>window.__BMSOM_PAGE_HASH=' + JSON.stringify(hash) + ';<\/script>';
     if (checkForUpdate) {
       inject += '<script>addEventListener("load",function(){setTimeout(function(){' +
         'window.__bmsomCheckForUpdate&&window.__bmsomCheckForUpdate();},5000);});<\/script>' +
-        '<script src="loader.js?v=recall-wording-77" data-role="updater"><\/script>';
+        '<script src="loader.js?v=sbr-78" data-role="updater"><\/script>';
     }
     var out = /<head[^>]*>/i.test(html)
       ? html.replace(/<head[^>]*>/i, function (m) { return m + inject; })
@@ -108,7 +109,7 @@
   // cached frontend can otherwise retain outdated quiz-loading logic.
   // Never render the cached application unless the server confirms site access.
   readCached().then(function (cached) {
-    showStatus(cached ? 'Checking for the latest BMSOM…' : 'Loading BMSOM for the first time…');
+    showStatus(cached ? 'Checking for the latest bmsom-sbr…' : 'Loading bmsom-sbr for the first time…');
     return fetchFresh(cached ? cached.hash : '').then(function (res) {
       if (res && res.unchanged && cached) {
         render(cached.html, cached.hash, true);
@@ -118,6 +119,6 @@
       return saveCached(res.hash, res.html).then(function () { render(res.html, res.hash, true); });
     });
   }).catch(function (err) {
-    showStatus('Could not load BMSOM: ' + ((err && err.message) || err) + '. Check your connection and reload.');
+    showStatus('Could not load bmsom-sbr: ' + ((err && err.message) || err) + '. Check your connection and reload.');
   });
 })();

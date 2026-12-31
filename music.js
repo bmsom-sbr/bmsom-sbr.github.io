@@ -505,7 +505,7 @@
     }
     var main = page.querySelector('.bmw-main'), top = main ? main.scrollTop : 0;
     page.innerHTML = '<aside class="bmw-side"><h2><span style="color:#1db954">' + I.note + '</span>bmsom radio</h2>' + subs + '</aside>' +
-      '<main class="bmw-main"><button class="bmw-close" data-a="close" title="Back to BMSOM World" aria-label="Close">' + I.close + '</button>' +
+      '<main class="bmw-main"><button class="bmw-close" data-a="close" title="Back to bmsom-sbr" aria-label="Close">' + I.close + '</button>' +
       '<div class="bmw-mtabs">' + subs + '</div>' +
       '<section class="bmw-hero" style="background:linear-gradient(180deg,' + S.c2 + ',#121212)"><div class="bmw-cover" style="background:linear-gradient(135deg,' + S.c1 + ',' + S.c2 + ' 75%)"><small>bmsom radio</small>' + esc(S.name) + '<br>tape</div><div>' +
         '<div class="k">playlist</div><h1>' + esc(S.name) + ' tape</h1><p>' + esc(S.blurb) + ' · ' + list.length + (list.length === 1 ? ' track' : ' tracks') + '</p></div></section>' +

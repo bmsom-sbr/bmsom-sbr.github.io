@@ -130,9 +130,9 @@
     var hub = [document.getElementById('sxHub'), document.getElementById('usHub')].filter(function (h) { return h && h.getClientRects().length; })[0];
     var slot = document.getElementById('bmFriendsSlot');
     if (!slot) { slot = document.createElement('div'); slot.id = 'bmFriendsSlot'; }
-    var acct = document.querySelector('#bmsomAccountButton.lnAcctTop');
-    if (acct && acct.parentNode) { if (acct.nextSibling !== slot) acct.after(slot); slot.classList.add('bmFriendsTop'); }
-    else if (hub && hub.parentNode) { if (slot.parentNode !== hub.parentNode || slot.nextSibling !== hub) hub.parentNode.insertBefore(slot, hub); }
+    /* Dec 31: the friends button no longer sits beside the account button (Bryan removed the banner's buttons) */
+    slot.hidden = true; slot.style.setProperty('display', 'none', 'important');
+    if (hub && hub.parentNode) { if (slot.parentNode !== hub.parentNode || slot.nextSibling !== hub) hub.parentNode.insertBefore(slot, hub); }
     else if (slot.parentNode !== document.body) document.body.appendChild(slot);
     if (el.parentNode !== slot) slot.appendChild(el);
     ['position:relative','left:auto','right:auto','top:auto','bottom:auto','transform:none','translate:none'].forEach(function (d) { var kv = d.split(':'); if (el.style.getPropertyValue(kv[0]) !== kv[1] || el.style.getPropertyPriority(kv[0]) !== 'important') el.style.setProperty(kv[0], kv[1], 'important'); });

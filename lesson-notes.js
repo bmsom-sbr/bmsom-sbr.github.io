@@ -305,6 +305,7 @@
     '#lnTabs .lnTabArr{flex:0 0 auto;width:30px;height:30px;border-radius:50%;border:1px solid rgba(231,192,120,.45);background:transparent;color:#f5e8cf;font:700 20px/1 system-ui,sans-serif;cursor:pointer;padding:0}#lnTabs .lnTabArr:disabled{opacity:.3;cursor:default}',
     '#lnTabs .lnTabList{flex:1;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;justify-content:center}#lnTabs .lnTabList::-webkit-scrollbar{display:none}',
     '#lnTabs .lnTabB{flex:0 0 auto;border:1px solid transparent;background:transparent;color:#d9d2c3;border-radius:19px;padding:5px 12px;font:600 13.5px/1.2 system-ui,sans-serif;cursor:pointer;white-space:nowrap}#lnTabs .lnTabB.on{background:#f5e8cf;color:#1b2330;border-color:#f5e8cf}',
+    '.lnAcctBand #bmsomAccountButton.lnAcctTop{margin:6px 0 0!important;padding:4px 11px!important;font:700 12px/1.3 system-ui,-apple-system,sans-serif!important;letter-spacing:0!important;min-height:0!important;width:auto!important;border-radius:14px!important;border:1px solid rgba(255,255,255,.75)!important;background:rgba(10,14,30,.6)!important;color:#fff!important;box-shadow:0 2px 8px rgba(0,0,0,.4)!important;cursor:pointer;align-self:flex-end;white-space:nowrap}#usHub .usBand.lnAcctBand{display:flex!important;flex-direction:column;align-items:flex-end;justify-content:center;gap:2px;padding:10px 22px!important}#home .homeHeader{display:none!important}',
     '#home .homeHeader.lnHeroRel{position:relative}.lnHeroBtns{position:absolute;right:12px;bottom:10px;z-index:40;display:flex;align-items:center;gap:6px;flex-wrap:nowrap;justify-content:flex-end}',
     '.lnHeroBtns #bmsomAccountButton.lnAcctTop{margin:0!important;padding:4px 10px!important;font-size:12px!important;line-height:1.3!important;min-height:0!important;border-radius:14px!important;box-shadow:0 2px 8px rgba(0,0,0,.45)!important}',
     '.lnHeroBtns #bmFriendsSlot{margin:0!important;width:auto!important;flex:0 0 auto;display:flex!important;align-items:center}.lnHeroBtns #mmFriendsControls{display:flex!important;align-items:center;gap:6px;line-height:1.2!important;margin:0!important;padding:0!important;min-height:0!important;height:auto!important}.lnHeroBtns #bmFriendsSlot button,.lnHeroBtns #bmFriendsSlot a{font-size:11.5px!important;padding:4px 10px!important;min-height:0!important;line-height:1.3!important;border-radius:14px!important}',
@@ -1459,7 +1460,7 @@
     try {
       var hb = document.querySelector('#home .homeHeader');
       var hub = [].filter.call(document.querySelectorAll('#sxHub.sxHubHome,#usHub.usHubHome'), function (h) { return h.offsetParent !== null; })[0];
-      if (hb && hub) {
+      if (hb && hb.offsetParent && hub) {
         var cur = parseFloat(getComputedStyle(hub).marginTop) || 0;
         var d = hub.getBoundingClientRect().top - hb.getBoundingClientRect().bottom;
         if (d > (hub.id === 'usHub' && cur < 0 ? -160 : -40) && d < 200 && Math.abs(d - 10) > 1) hub.style.setProperty('margin-top', Math.max(-80, Math.round(cur - (d - 10))) + 'px', 'important');
@@ -1612,25 +1613,32 @@
       after = el;
     });
   }
-  /* the account button sits in the top header, in place of "Signed in as" */
+  /* Dec 31: the photo banner and its buttons are gone. The account button sits on the hub's own banner
+     (the SBR band in Year 2 / Year 3, the USMLE band in USMLE), at its bottom right under SBR. */
+  var lnAcctBtn = null;
   function syncAccount() {
-    var btn = document.getElementById('bmsomAccountButton'), st = document.getElementById('status');
+    /* keep hold of the button: a hub redraw can drop the band it sits in */
+    var btn = lnAcctBtn = document.getElementById('bmsomAccountButton') || lnAcctBtn, st = document.getElementById('status');
     var hero = document.querySelector('#home .homeHeader'), bb = document.querySelector('.brandBar');
+    if (document.title !== 'bmsom-sbr') document.title = 'bmsom-sbr';
     if (!btn) return;
     addCss();
     var old = btn.parentNode;
     btn.classList.add('lnAcctTop'); if (st) st.classList.add('lnAcctHid');
+    if (bb) bb.classList.add('lnAcctHid');
     if (hero) {
-      /* the top bar goes away: its sticker sits on the banner, account and friends in the banner's lower right */
+      /* keep a hidden holder so code that still looks for the banner's button row finds one */
       hero.classList.add('lnHeroRel');
-      var wrap = hero.querySelector('.lnHeroBtns');
-      if (!wrap) { wrap = document.createElement('div'); wrap.className = 'lnHeroBtns'; hero.appendChild(wrap); }
-      if (btn.parentNode !== wrap) wrap.insertBefore(btn, wrap.firstChild);
-      var lg = bb && bb.querySelector('.brandLogo');
-      if (lg && !hero.querySelector('.lnSticker')) { var im = document.createElement('img'); im.className = 'lnSticker'; im.src = lg.src; im.alt = lg.alt || ''; im.setAttribute('aria-hidden', 'true'); hero.appendChild(im); }
-      if (bb) bb.classList.add('lnAcctHid');
-    } else if (st && st.parentNode && btn.previousElementSibling !== st) st.after(btn);
-    if (old && old !== btn.parentNode && old.classList && !old.classList.contains('lnHeroBtns') && !old.textContent.trim() && !old.querySelector('button,a,img,input')) old.classList.add('lnAcctHid');
+      if (!hero.querySelector('.lnHeroBtns')) { var w = document.createElement('div'); w.className = 'lnHeroBtns'; hero.appendChild(w); }
+    }
+    var band = [].filter.call(document.querySelectorAll('#home #sxHub .sxHR, #home #usHub .usBand, #sxHub .sxHR, #usHub .usBand'), function (e) { return e.offsetParent !== null; })[0];
+    if (band) {
+      band.classList.add('lnAcctBand');
+      if (btn.parentNode !== band || band.lastElementChild !== btn) band.appendChild(btn);
+    } else if (!btn.closest('.lnAcctBand') && (!btn.parentNode || btn.closest('.homeHeader'))) {
+      if (st && st.parentNode && btn.previousElementSibling !== st) st.after(btn);
+    }
+    if (old && old !== btn.parentNode && old.classList && !old.classList.contains('lnHeroBtns') && !old.classList.contains('lnAcctBand') && !old.textContent.trim() && !old.querySelector('button,a,img,input')) old.classList.add('lnAcctHid');
   }
   /* runs often while the page is drawing so the new home is in place before anything old shows, then settles to every 1.5 s */
   function homeTick() {

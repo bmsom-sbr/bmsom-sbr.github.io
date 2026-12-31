@@ -81,9 +81,9 @@
         '#bmsom-site-password-gate button{display:block;width:100%;height:49px;border:1px solid #f4d494;border-radius:8px;font-size:14px;font-weight:750;background:linear-gradient(105deg,#f3d899,#bf8b3b);color:#27160d;cursor:pointer;box-shadow:0 3px 10px #0004;margin-top:18px}#bmsom-site-password-gate button:focus-visible{outline:2px solid #f6dca8;outline-offset:3px}#bmsom-site-password-gate button:disabled{opacity:.72;cursor:wait}' +
         '#bmsom-site-password-gate .gate-ornament{text-align:center;letter-spacing:16px;color:#d3a85a9c;font-size:12px;margin:23px 0 -13px}#bmsom-site-password-gate .gate-brand{position:absolute;bottom:8vh;left:50%;transform:translateX(-50%);font-family:MedievalSharp,Georgia,serif;font-size:clamp(50px,14vw,150px);line-height:1;color:#dfbc7620;letter-spacing:.08em;white-space:nowrap;pointer-events:none;text-shadow:0 0 20px #deaf5820}' +
         '@media(max-width:500px){#bmsom-site-password-gate .gate-content{padding:16px 24px 25px}#bmsom-site-password-gate .gate-banner{height:83px}#bmsom-site-password-gate .gate-shield{height:65px;width:57px;font-size:23px}}' +
-        '</style><div class="gate-aura" aria-hidden="true"><div class="gate-arches"></div><div class="gate-brand">BMSOM</div></div>' +
+        '</style><div class="gate-aura" aria-hidden="true"><div class="gate-arches"></div><div class="gate-brand">bmsom-sbr</div></div>' +
         '<form id="bmsom-site-unlock-form" class="gate-panel"><div class="gate-banner" aria-hidden="true"><div class="gate-shield"><span>♜</span><span>G</span></div></div>' +
-        '<div class="gate-content"><div class="gate-kicker">✦ BMSOM COMMON ROOM ✦</div><h1 id="bmsom-access-title">Enter the Common Room</h1>' +
+        '<div class="gate-content"><div class="gate-kicker">✦ bmsom-sbr COMMON ROOM ✦</div><h1 id="bmsom-access-title">Enter the Common Room</h1>' +
         '<p class="gate-copy">Enter the site password to access your private study space.</p>' +
         '<label for="bmsom-access-password">Site password</label><input id="bmsom-access-password" type="password" name="password" autocomplete="current-password" required maxlength="128">' +
         '<p id="bmsom-access-error" role="alert"></p><button type="submit">Enter</button><div class="gate-ornament" aria-hidden="true">◇ ✦ ◇</div></div></form>';

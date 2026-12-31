@@ -2991,6 +2991,8 @@
       nbStatus('The mixed set could not load all 3 sets'+(e.set?' ('+e.set+' stopped'+(e.total?' at '+(e.got||0).toLocaleString()+' of '+e.total.toLocaleString():'')+')':'')+'. Try again to load every question.',true);
     });
   }
+  /* the band's text changes with the set; the account button that sits in the band must stay */
+  function usBandText(band, t) { var n = band.firstChild; if (n && n.nodeType === 3) { if (n.nodeValue !== t) n.nodeValue = t; } else band.insertBefore(document.createTextNode(t), band.firstChild); [].slice.call(band.childNodes, 1).forEach(function (c) { if (c.nodeType === 3) band.removeChild(c); }); }
   function selectUsBank(bank) {
     if(!mounted)return;
     var from=mounted.activeBank||'Uworld';
@@ -3010,7 +3012,7 @@
     var setSel=$('#usSetSel',mounted.sec);if(setSel&&setSel.value!==bank)setSel.value=bank;
     var title=$('.usTitle',mounted.sec), band=$('.usBand',mounted.sec);
     if(title)title.textContent=nb?(nb.mix?'USMLE · all 3 question sets':nb.name+' · Samplex'):'USMLE Question Bank';
-    if(band)band.textContent=nb?(nb.mix?'USMLE':nb.name):'USMLE';
+    if(band)usBandText(band,nb?(nb.mix?'USMLE':nb.name):'USMLE');
     var legend=$('#usSavedLegend',mounted.sec);if(legend)legend.textContent=nb?nb.name+' progress is saved separately in this browser.':'Your answers and stars are saved in this browser, so reloading keeps your progress.';
     var select=$('#usSubj',mounted.sec);if(select&&select.parentElement)select.parentElement.hidden=!!nb;
     if(nb){
@@ -3151,7 +3153,7 @@
     SUBJ = code;
     mounted.subj = code;
     loadState();
-    var band = $('.usBand', mounted.sec); if (band) band.textContent = code;
+    var band = $('.usBand', mounted.sec); if (band) usBandText(band, code);
     var title = $('.usTitle', mounted.sec);
     var nice = (subjectList().filter(function (x) { return x.code === code; })[0] || {}).name || code;
     if (title) title.textContent = 'Samplex · ' + nice;

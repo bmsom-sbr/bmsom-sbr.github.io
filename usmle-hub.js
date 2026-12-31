@@ -2524,7 +2524,7 @@
      parts. Each part says what it tells you and how it leads to the answer,
      under a small clues → answer diagram. A hand-written breakdown in
      /usmle/breakdown.json replaces the automatic one for that question. */
-  var BD_VER = '221', BD = null, BD_ASKED = false;
+  var BD_VER = '222', BD = null, BD_ASKED = false;
   function bdLoad() {
     if (BD || BD_ASKED) return; BD_ASKED = true;
     try {
@@ -2643,7 +2643,7 @@
     var r = q.raw;
     if (q.open || plain(r.stem).length < 80) return null;
     bdLoad();
-    var hand = BD && BD[q.id], bd = hand ? bdHand(q, hand) : bdAuto(q);
+    var hand = BD && (BD[q.id] || (r.canonicalId && BD[r.canonicalId]) || BD[String(q.id || '').replace(/^NBMSOM-/i, '')]), bd = hand ? bdHand(q, hand) : bdAuto(q);
     return bd && bd.segs.length ? bd : null;
   }
   /* Dec 30: the flowchart walks the reasoning: the clues, then the steps of
@@ -2813,7 +2813,7 @@
     }).map(prep);
   }
   // Keep the prior complete-bank local progress namespace; no login is required.
-  var NBPC={},NBPC_V='2';
+  var NBPC={},NBPC_V='3';
   // Existing NBMSOM source display only: explicit labelled explanations may
   // be moved under the named choices. Never infer an unlabelled distractor.
   function nbSourceChoiceBlocks(value,opts,why,authored) {

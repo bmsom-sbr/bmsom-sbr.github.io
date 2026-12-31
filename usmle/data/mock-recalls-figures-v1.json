@@ -131,6 +131,13 @@
         "caption": "Renal histology illustrates interstitial inflammatory changes; the image alone does not establish immune mechanism.",
         "page": 12,
         "sourceItem": "2014 Q112"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60619-23466.jpg",
+        "phase": "rationale",
+        "caption": "Representative renal interstitial inflammatory changes accompanying the Wood recall.",
+        "page": 619,
+        "sourceItem": "Wood Q179"
       }
     ],
     "MOCK-RECON-A2014-Q113": [
@@ -4769,6 +4776,60 @@
         "caption": "Source-provided representative back lesions; Q155 refers to the Q154 image.",
         "page": 610,
         "sourceItem": "Wood Q155"
+      }
+    ],
+    "MOCK-RECON-WOOD-P613-Q164-RV-APICAL-PACEMAKER": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60613-23399.jpg",
+        "phase": "rationale",
+        "caption": "Representative source cardiac CT; labels do not establish the original answer letter.",
+        "page": 613,
+        "sourceItem": "Wood Q164"
+      }
+    ],
+    "MOCK-RECON-WOOD-P614-Q165-SECONDARY-HYPERPARATHYROIDISM": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60614-23429.jpg",
+        "phase": "rationale",
+        "caption": "Source PTH–calcium relationship diagram; labeled region is shown after answering.",
+        "page": 614,
+        "sourceItem": "Wood Q165"
+      }
+    ],
+    "MOCK-RECON-NEEPA-P231-STRONGY-RHABDITIFORM": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60618-23458.jpg",
+        "phase": "rationale",
+        "caption": "Representative low-resolution larval image accompanying the Wood recall.",
+        "page": 618,
+        "sourceItem": "Wood Q177"
+      }
+    ],
+    "MOCK-RECON-UNNAMED-P265-Q53-EXPANSIVE-POPULATION-PYRAMID": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60620-23474.jpg",
+        "phase": "question",
+        "caption": "Representative source-provided expansive population pyramid.",
+        "page": 620,
+        "sourceItem": "Wood Q182"
+      }
+    ],
+    "MOCK-RECON-WOOD-P620-Q183-AGING-POPULATION-SERVICE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60621-23482.jpg",
+        "phase": "question",
+        "caption": "Representative source-provided population age distribution.",
+        "page": 621,
+        "sourceItem": "Wood Q183"
+      }
+    ],
+    "MOCK-RECON-WOOD-P622-Q188-MEDIAL-TEMPORAL-LOCALIZATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60623-23497.jpg",
+        "phase": "question",
+        "caption": "Representative source-provided axial brain MRI; circled region used for anatomical localization.",
+        "page": 623,
+        "sourceItem": "Wood Q188"
       }
     ]
   },

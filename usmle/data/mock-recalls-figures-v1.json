@@ -4360,6 +4360,13 @@
         "caption": "Source 12-lead ECG",
         "page": 497,
         "sourceItem": "Faith Q76"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p768-1.jpg",
+        "phase": "rationale",
+        "caption": "Additional source 12-lead ECG",
+        "page": 768,
+        "sourceItem": "Unnamed tabulated section (p. 752) Q52"
       }
     ],
     "MOCK-RECON-FAITH-P498-Q85-AAA-ATHEROSCLEROTIC-RISK-PHOTO": [
@@ -4369,6 +4376,13 @@
         "caption": "Source abdominal aortic gross specimen",
         "page": 498,
         "sourceItem": "Faith Q85"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p767-1.jpg",
+        "phase": "rationale",
+        "caption": "Additional archived aortic gross specimen",
+        "page": 767,
+        "sourceItem": "Unnamed tabulated section (p. 752) Q49"
       }
     ],
     "MOCK-RECON-DA77AM-P461-Q179-PE-ACCENTUATED-P2": [
@@ -4475,6 +4489,13 @@
         "caption": "Source lateral cerebral hemisphere with language-area labels",
         "page": 507,
         "sourceItem": "Faith Q126"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p770-1.jpg",
+        "phase": "rationale",
+        "caption": "Source diagram of language regions",
+        "page": 770,
+        "sourceItem": "Unnamed tabulated section (p. 752) Q58"
       }
     ],
     "MOCK-RECON-FAITH-P507-Q127-MULTIPLE-SCLEROSIS-MRI-OPTIC-PAIN": [
@@ -4968,6 +4989,15 @@
         "caption": "Enzyme kinetics plot",
         "page": 756,
         "sourceItem": "Unnamed tabulated section (p. 752) Q18 continuation"
+      }
+    ],
+    "MOCK-RECON-UNNAMED752-P763-Q40-INVASIVE-CANDIDA-CASPOFUNGIN": [
+      {
+        "src": "/usmle/figures/mock-recalls/p764-1.jpg",
+        "phase": "question",
+        "caption": "Blood culture isolate microscopy",
+        "page": 764,
+        "sourceItem": "Unnamed tabulated section (p. 752) Q40 continuation"
       }
     ]
   },

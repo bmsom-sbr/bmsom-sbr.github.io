@@ -14451,6 +14451,53 @@
         "H": "Cognitive: Normal; Motor: normal; Social: normal"
       },
       "replaceChoices": true
+    },
+    "Form33-B2-24": {
+      "choices": {
+        "B": "\"If you don't want to have complications similar to those your mother had, you'll refer to this pamphlet for its valuable information.\"",
+        "D": "\"Read the pamphlet at home; my phone number is printed right on the back if you have any questions.\""
+      }
+    },
+    "Form33-B2-49": {
+      "choices": {
+        "A": "Chronic renal failure",
+        "B": "Clavicle fracture",
+        "C": "Paraneoplastic syndrome",
+        "D": "Primary hyperparathyroidism",
+        "E": "Sarcoidosis"
+      },
+      "replaceChoices": true
+    },
+    "Form33-B3-08": {
+      "choices": {
+        "A": "Persons not taking vitamin C are twice as likely to develop CAD as persons taking this vitamin"
+      }
+    },
+    "Form33-B3-34": {
+      "choices": {
+        "D": "Recommend that the mother avoid using corticosteroid creams on her daughter"
+      }
+    },
+    "Form33-B3-50": {
+      "choices": {
+        "A": "Gastric adenocarcinoma associated with long-standing Barrett esophagus"
+      }
+    },
+    "NBME-16-S195": {
+      "choices": {
+        "A": "Candida albicans",
+        "B": "Chlamydia trachomatis",
+        "C": "Group B streptococcus",
+        "D": "Hepatitis B",
+        "E": "Herpes simplex virus",
+        "F": "Human papillomavirus",
+        "G": "Neisseria gonorrhoeae",
+        "H": "Parvovirus",
+        "I": "Treponema pallidum",
+        "J": "Trichomonas vaginalis",
+        "K": "Varicella-zoster virus"
+      },
+      "replaceChoices": true
     }
   }
 }

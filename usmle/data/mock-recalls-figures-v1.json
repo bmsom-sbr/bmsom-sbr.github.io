@@ -923,6 +923,13 @@
         "caption": "Source diagram of the brachial plexus and scalene muscles.",
         "page": 241,
         "sourceItem": "Unlabeled review notes Q25"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60477-1.jpg",
+        "phase": "rationale",
+        "caption": "Source-labeled interscalene brachial plexus diagram.",
+        "page": 477,
+        "sourceItem": "Paracetamol 2015 Q44"
       }
     ],
     "MOCK-RECON-A2014-Q421": [
@@ -1194,6 +1201,13 @@
         "caption": "Source adult rule-of-nines reference diagram.",
         "page": 253,
         "sourceItem": "Unlabeled review notes Q122"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60475-1.jpg",
+        "phase": "rationale",
+        "caption": "Source Rule of Nines diagram with labeled percentages; answer-bearing.",
+        "page": 475,
+        "sourceItem": "Paracetamol 2015 Q37"
       }
     ],
     "MOCK-RECON-NOTES-P253-Q123-CORONARY-CALCIFICATION": [
@@ -4018,6 +4032,60 @@
         "caption": "Original source intestinal histology.",
         "page": 464,
         "sourceItem": "Da77am-257 Q213"
+      }
+    ],
+    "MOCK-RECON-PARA2015Q3-P470-Q8-NORMAL-DISTRIBUTION-EMPIRIC-RULE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60470-1.jpg",
+        "phase": "question",
+        "caption": "Source normal distribution with mean and standard deviation markings.",
+        "page": 470,
+        "sourceItem": "Paracetamol 2015 Q8"
+      }
+    ],
+    "MOCK-RECON-V1-Q253": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60473-1.jpg",
+        "phase": "rationale",
+        "caption": "Source Gram stain example with intracellular diplococci.",
+        "page": 473,
+        "sourceItem": "Paracetamol 2015 Q26"
+      }
+    ],
+    "MOCK-RECON-PARA2015Q3-P474-Q36-CORRECTED-DATA-MEAN-MEDIAN-MODE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60474-1.jpg",
+        "phase": "question",
+        "caption": "Original source data table with eight values.",
+        "page": 474,
+        "sourceItem": "Paracetamol 2015 Q36"
+      }
+    ],
+    "MOCK-RECON-PARA2015Q3-P475-Q39-COMPETITIVE-ANTAGONIST-RIGHTWARD-CURVE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60475-2.jpg",
+        "phase": "question",
+        "caption": "Source concentration-response curves A–E.",
+        "page": 475,
+        "sourceItem": "Paracetamol 2015 Q39"
+      }
+    ],
+    "MOCK-RECON-A2014-Q435": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60476-1.jpg",
+        "phase": "rationale",
+        "caption": "Related source gross bone tumor specimen; described as similar rather than identical.",
+        "page": 476,
+        "sourceItem": "Paracetamol 2015 Q40"
+      }
+    ],
+    "MOCK-RECON-PARA2015Q3-P479-Q61-HYPOCALCEMIA-INAPPROPRIATE-PTH": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60479-1.jpg",
+        "phase": "question",
+        "caption": "Original source calcium and PTH graph with reference interval.",
+        "page": 479,
+        "sourceItem": "Paracetamol 2015 Q61"
       }
     ]
   },

@@ -148,6 +148,8 @@
     '#usHub .bdFlowH{align-self:flex-start;font:800 11px Arial,Helvetica,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mute)}#usHub .bdMid{background:var(--p);border:1px solid var(--line);border-radius:8px;padding:7px 10px;text-align:left;width:100%;max-width:600px;font-size:13px;line-height:1.45}#usHub .bdStepN{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#6b4fbf;color:#fff;font:800 10.5px Arial,Helvetica,sans-serif;margin-right:6px;vertical-align:1px}',
     '#usHub .bdOut{width:100%;max-width:600px;margin-top:8px;border-top:1px dashed var(--line);padding-top:6px}#usHub .bdOutH{font:800 11px Arial,Helvetica,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);margin-bottom:3px}#usHub .bdOutR{font-size:12.5px;line-height:1.4;color:var(--ink);margin:2px 0}#usHub .bdOutR b{display:inline-grid;place-items:center;min-width:18px;height:18px;border-radius:4px;background:var(--badg);margin-right:5px;font-size:11px}',
     '#usHub .usBkF{gap:6px}#usHub .usBkB{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:var(--p);color:var(--mute);border-radius:999px;padding:3px 9px 3px 4px;font:600 11.5px Arial,Helvetica,sans-serif;cursor:pointer;opacity:.55}#usHub .usBkB.s-on{opacity:1;color:var(--ink);border-color:var(--lbd,#8ab4ff)}#usHub .usBkB b{pointer-events:none}#usHub .usHL .usSwap.usSetSwap,#usHub .usSetSwap{display:none!important}',
+    '#usHub .bdU{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:2px;font-weight:700}#usHub .bdLegs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 2px}#usHub .bdLeg{font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:999px;border:1px solid currentColor}#usHub .bdRow .bdTag{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}#usHub .bdRow.k-clue.c-h .bdL{background:rgba(74,134,216,.13)}#usHub .bdRow.c-h .bdR{border-left-color:#4a86d8}#usHub .bdRow.c-h .bdTag,#usHub .bdLeg.c-h{color:#4a86d8}#usHub .bdRow.c-h .bdU{text-decoration-color:#4a86d8}#usHub .bdRow.k-clue.c-e .bdL{background:rgba(46,158,106,.13)}#usHub .bdRow.c-e .bdR{border-left-color:#2e9e6a}#usHub .bdRow.c-e .bdTag,#usHub .bdLeg.c-e{color:#2e9e6a}#usHub .bdRow.c-e .bdU{text-decoration-color:#2e9e6a}#usHub .bdRow.k-clue.c-l .bdL{background:rgba(138,92,214,.13)}#usHub .bdRow.c-l .bdR{border-left-color:#8a5cd6}#usHub .bdRow.c-l .bdTag,#usHub .bdLeg.c-l{color:#8a5cd6}#usHub .bdRow.c-l .bdU{text-decoration-color:#8a5cd6}#usHub .bdRow.k-clue.c-i .bdL{background:rgba(208,103,42,.13)}#usHub .bdRow.c-i .bdR{border-left-color:#d0672a}#usHub .bdRow.c-i .bdTag,#usHub .bdLeg.c-i{color:#d0672a}#usHub .bdRow.c-i .bdU{text-decoration-color:#d0672a}#usHub .bdRow.k-clue.c-p .bdL{background:rgba(194,65,122,.13)}#usHub .bdRow.c-p .bdR{border-left-color:#c2417a}#usHub .bdRow.c-p .bdTag,#usHub .bdLeg.c-p{color:#c2417a}#usHub .bdRow.c-p .bdU{text-decoration-color:#c2417a}#usHub .bdRow.k-trap .bdU{text-decoration-color:#b07c00}#usHub .bdRow.k-ask .bdU{text-decoration-color:#e2a72e}',
+    'body.darkMode #usHub .bdRow.k-clue.c-h .bdL{background:rgba(74,134,216,.24)}body.darkMode #usHub .bdRow.c-h .bdTag,body.darkMode #usHub .bdLeg.c-h{color:#8db8f0}body.darkMode #usHub .bdRow.c-h .bdU{text-decoration-color:#8db8f0}body.darkMode #usHub .bdRow.c-h .bdR{border-left-color:#8db8f0}body.darkMode #usHub .bdRow.k-clue.c-e .bdL{background:rgba(46,158,106,.24)}body.darkMode #usHub .bdRow.c-e .bdTag,body.darkMode #usHub .bdLeg.c-e{color:#7fd6a8}body.darkMode #usHub .bdRow.c-e .bdU{text-decoration-color:#7fd6a8}body.darkMode #usHub .bdRow.c-e .bdR{border-left-color:#7fd6a8}body.darkMode #usHub .bdRow.k-clue.c-l .bdL{background:rgba(138,92,214,.24)}body.darkMode #usHub .bdRow.c-l .bdTag,body.darkMode #usHub .bdLeg.c-l{color:#c3a6f5}body.darkMode #usHub .bdRow.c-l .bdU{text-decoration-color:#c3a6f5}body.darkMode #usHub .bdRow.c-l .bdR{border-left-color:#c3a6f5}body.darkMode #usHub .bdRow.k-clue.c-i .bdL{background:rgba(208,103,42,.24)}body.darkMode #usHub .bdRow.c-i .bdTag,body.darkMode #usHub .bdLeg.c-i{color:#f2a77a}body.darkMode #usHub .bdRow.c-i .bdU{text-decoration-color:#f2a77a}body.darkMode #usHub .bdRow.c-i .bdR{border-left-color:#f2a77a}body.darkMode #usHub .bdRow.k-clue.c-p .bdL{background:rgba(194,65,122,.24)}body.darkMode #usHub .bdRow.c-p .bdTag,body.darkMode #usHub .bdLeg.c-p{color:#f08cb8}body.darkMode #usHub .bdRow.c-p .bdU{text-decoration-color:#f08cb8}body.darkMode #usHub .bdRow.c-p .bdR{border-left-color:#f08cb8}',
     '#usHub .bdAnn{display:flex;flex-direction:column;gap:6px}#usHub .bdRow{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;border-radius:6px}#usHub .bdRow .bdL{font:inherit}#usHub .bdRow .bdR{font-size:13.5px;line-height:1.45;font-weight:400;color:var(--ink);padding:6px 10px;border-left:3px solid #4a86d8;background:var(--p2);border-radius:0 6px 6px 0}#usHub .bdRow .bdR:empty{display:none}#usHub .bdRow.k-clue .bdL{background:rgba(74,134,216,.12);border-radius:4px;padding:2px 5px}#usHub .bdRow.k-trap .bdL{background:rgba(176,124,0,.10);border-radius:4px;padding:2px 5px}#usHub .bdRow.k-ask .bdR{border-left-color:#e2a72e}#usHub .bdRow.k-trap .bdR{border-left-color:#b07c00}#usHub .bdRow.k-plain .bdL{color:var(--mute)}#usHub .bdRow mark{background:#fff2b3;color:#1b1b2b;padding:0 2px;border-radius:2px;font-weight:700}#usHub .bdRow .bdTag{display:block;margin:0 0 2px}@container (min-width:640px){#usHub .bdRow{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:12px;align-items:start}#usHub .bdRow.k-plain{grid-template-columns:minmax(0,1fr)}}',
     '#usHub .bdTake{margin-top:10px;padding:8px 10px;border-radius:6px;background:var(--p2);font-size:13.5px;color:var(--ink)}',
     'body.darkMode #usHub .bdChip{background:#17325c;color:#cfe0ff;border-color:#2f5a96}body.darkMode #usHub .bdQ mark{background:#5a4a12;color:#fff}',
@@ -2522,7 +2524,7 @@
      parts. Each part says what it tells you and how it leads to the answer,
      under a small clues → answer diagram. A hand-written breakdown in
      /usmle/breakdown.json replaces the automatic one for that question. */
-  var BD_VER = '7', BD = null, BD_ASKED = false;
+  var BD_VER = '8', BD = null, BD_ASKED = false;
   function bdLoad() {
     if (BD || BD_ASKED) return; BD_ASKED = true;
     try {
@@ -2587,6 +2589,8 @@
       var k = K[(h.k || '')[i]] || 'bg', sg = { t: t, k: k, n: (h.n || [])[i] || '' };
       if (h.c && h.c[i]) sg.c = h.c[i];
       if (h.hl && h.hl[i]) sg.hit = String(h.hl[i]).split('|').map(bdKey).filter(Boolean);
+      if (h.u && h.u[i]) sg.u = String(h.u[i]).split('|').map(function (x) { return x.trim(); }).filter(Boolean);
+      if (h.g && h.g[i] && h.g[i] !== '.') sg.g = h.g[i];
       return sg;
     });
     var steps = h.s && h.s.length ? h.s : (h.m ? String(h.m).split(/\s*\u2192\s*/).filter(Boolean) : null);
@@ -2594,11 +2598,30 @@
   }
   function bdMark(seg, hit) {
     var t = esc(seg.t);
+    /* Dec 31: key words are bold and underlined in the colour of their clue
+       kind. Hand-written notes name the exact phrases (u); otherwise the
+       matched key words are used. */
+    if (seg.u && seg.u.length) {
+      var ps = seg.u.map(esc).sort(function (a, b) { return b.length - a.length; })
+        .map(function (x) { return x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); });
+      return t.replace(new RegExp('(' + ps.join('|') + ')', 'gi'), '<u class="bdU">$1</u>');
+    }
     if (!hit || !hit.length) return t;
     return t.replace(/[A-Za-z0-9]+(?:[-\/][A-Za-z0-9]+)*/g, function (w) {
       var k = bdKey(w.split(/[-\/]/)[0]) || bdKey(w);
-      return k && hit.indexOf(k) >= 0 ? '<mark>' + w + '</mark>' : w;
+      return k && hit.indexOf(k) >= 0 ? '<u class="bdU">' + w + '</u>' : w;
     });
+  }
+  /* Dec 31: each clue gets a colour by what kind of finding it is. */
+  var BD_CAT = { h: 'History', e: 'Exam', l: 'Labs', i: 'Imaging', p: 'Pathology' };
+  function bdCat(seg) {
+    if (seg.g && BD_CAT[seg.g]) return seg.g;
+    var t = String(seg.t);
+    if (/\b(?:biops|histolog|microscop|smear|stain|aspirat\w* shows|specimen|autopsy|gross examination|light microscopy|electron microscopy|immunofluoresc|cytolog|section of|Rosenthal|cells are mixed|cells show)/i.test(t)) return 'p';
+    if (/\b(?:x-ray|radiograph|CT scan|\bCT\b|MRI|ultraso|sonograph|echocardiogra|angiogra|imaging|scan of|mammogra|endoscop|colonoscop|bronchoscop|ECG|electrocardiogra|EEG|EMG|doppler)/i.test(t)) return 'i';
+    if (/\b(?:serum|laborator|studies show|blood (?:count|test|culture)|hemoglobin|hematocrit|leukocyte count|platelet count|urinalysis|mg\/dL|mEq\/L|mmol\/L|U\/L|g\/dL|\/mm3|titer|antibod\w* (?:are|is) (?:positive|negative|detected)|arterial blood gas|PCO2|PO2|culture|assay|concentration of|serum concentration|level of|levels? (?:is|are)|PCR)/i.test(t)) return 'l';
+    if (/\b(?:temperature is|pulse is|respirations are|blood pressure is|BMI|examination shows|on examination|physical examination|exam(?:ination)? (?:shows|reveals)|palpat|auscultat|tender|murmur|rash|reflexes|on inspection|appears|is noted|are noted|there is|vital signs|febrile|afebrile|sign is|signs are|pupils|dysarthri|facial droop|hemiparesis|muscle strength|nystagmus|ptosis|pallor|jaundiced|cyanosis|clubbing|splenomegaly|hepatomegaly|lymphadenopathy|mental status examination|state examination)/i.test(t)) return 'e';
+    return 'h';
   }
   function bdChipLabel(seg) {
     if (seg.c) return seg.c;
@@ -2664,19 +2687,22 @@
     var r = q.raw, st = String(r.stem || '');
     if (/<table|(^|\n)\s*\|.*\|/i.test(st) || (q.fig && q.fig.length && /\b(?:shown|below|image|figure)\b/i.test(st) && /\n\s*\n/.test(st))) return null;
     var bd = bdData(q); if (!bd) return null;
-    var ans = (L ? L(q.key) : q.key) + '. ' + plain(r.choices[q.key] || ''), out = '', bg = [];
+    var ans = (L ? L(q.key) : q.key) + '. ' + plain(r.choices[q.key] || ''), out = '', bg = [], seen = {};
     function flushBg() { if (bg.length) { out += '<div class="bdRow k-plain"><div class="bdL">' + bg.join(' ') + '</div></div>'; bg = []; } }
     bd.segs.forEach(function (sg, i) {
       var k = sg.k || 'bg', txt = bdMark(sg, sg.hit);
       var note = k === 'ask' && !sg.n ? 'The case points to <b>' + esc(ans) + '</b>.' : (sg.n ? rich(RM ? RM(sg.n) : sg.n) : '');
       if (!note) { bg.push(txt); return; }
       flushBg();
-      var tag = k === 'ask' ? 'The question' : k === 'trap' ? 'Distractor' : k === 'bg' ? 'Case detail' : '';
-      out += '<div class="bdRow k-' + esc(k) + '"><div class="bdL">' + txt + '</div><div class="bdR">' + (tag ? '<span class="bdTag">' + tag + '</span>' : '') + note + '</div></div>';
+      var cat = k === 'clue' || k === 'bg' ? bdCat(sg) : '';
+      if (cat) seen[cat] = 1;
+      var tag = k === 'ask' ? 'The question' : k === 'trap' ? 'Distractor' : cat ? BD_CAT[cat] : '';
+      out += '<div class="bdRow k-' + esc(k) + (cat ? ' c-' + cat : '') + '"><div class="bdL">' + txt + '</div><div class="bdR">' + (tag ? '<span class="bdTag">' + tag + '</span>' : '') + note + '</div></div>';
     });
     flushBg();
     if (bd.take && bd.hand) out += '<div class="bdTake"><b>Takeaway:</b> ' + rich(RM ? RM(bd.take) : bd.take) + '</div>';
-    return '<div class="bdInline bdAnn" role="group" aria-label="The case, annotated">' + out + '</div>';
+    var leg = Object.keys(BD_CAT).filter(function (c) { return seen[c]; }).map(function (c) { return '<span class="bdLeg c-' + c + '">' + BD_CAT[c] + '</span>'; }).join('');
+    return '<div class="bdInline bdAnn" role="group" aria-label="The case, annotated">' + (leg ? '<div class="bdLegs">' + leg + '</div>' : '') + out + '</div>';
   }
   function bdHtml(q, L, RM) { return ''; }
   /* Next: the next question not yet answered this round, later in the list

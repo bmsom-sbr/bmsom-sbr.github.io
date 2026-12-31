@@ -4566,6 +4566,15 @@
         "page": 532,
         "sourceItem": "Bidaya Q59"
       }
+    ],
+    "MOCK-RECON-UNNAMED533-P534-Q23-ELISA-CONCENTRATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/unnamed533-p535-q23.png",
+        "phase": "question",
+        "caption": "Illustrative ELISA calibration curve provided in the recall; not the original exam graph.",
+        "page": 535,
+        "sourceItem": "Unnamed p533 Q23"
+      }
     ]
   },
   "displayCorrections": {

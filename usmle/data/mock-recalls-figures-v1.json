@@ -4890,6 +4890,33 @@
         "page": 629,
         "sourceItem": "Wood Q201"
       }
+    ],
+    "MOCK-RECON-AUG30-2017-P669-Q72-ACHALASIA-NO-CGMP": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60669-25228.jpg",
+        "phase": "question",
+        "caption": "Representative source-provided contrast esophagram.",
+        "page": 669,
+        "sourceItem": "30 August 2017 Q72"
+      }
+    ],
+    "MOCK-RECON-AUG30-2017-P675-Q94-TROPONIN-MYOCARDIAL-INJURY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60676-25530.jpg",
+        "phase": "rationale",
+        "caption": "Source-provided labeled cardiac biomarker time-course graph; not the original unlabeled graph. Marker specificity cannot be inferred from duration alone.",
+        "page": 676,
+        "sourceItem": "30 August 2017 Q94"
+      }
+    ],
+    "MOCK-RECON-UNNAMED9-P417-Q32-HOT-TUB-PSEUDOMONAS-FOLLICULITIS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60679-25628.jpg",
+        "phase": "rationale",
+        "caption": "Representative follicular eruption from the source recall (Medscape; original publication credit retained).",
+        "page": 679,
+        "sourceItem": "30 August 2017 Q102"
+      }
     ]
   },
   "displayCorrections": {

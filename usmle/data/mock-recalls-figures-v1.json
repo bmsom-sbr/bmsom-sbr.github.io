@@ -4299,6 +4299,13 @@
         "caption": "Source vertebral gross pathology specimen",
         "page": 493,
         "sourceItem": "Faith Q56"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p759-1.jpg",
+        "phase": "rationale",
+        "caption": "Additional archived sagittal vertebral specimen",
+        "page": 759,
+        "sourceItem": "Unnamed tabulated section (p. 752) Q27"
       }
     ],
     "MOCK-RECON-FAITH-P494-Q60-SECONDARY-IMMUNE-RESPONSE-CONTRACTION": [
@@ -4952,6 +4959,15 @@
         "caption": "Gross renal specimen with a yellow cortical mass",
         "page": 753,
         "sourceItem": "Unnamed tabulated section (p. 752) Q9"
+      }
+    ],
+    "MOCK-RECON-UNNAMED752-P755-Q18-IBUPROFEN-COMPETITIVE-KINETICS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p756-1.jpg",
+        "phase": "question",
+        "caption": "Enzyme kinetics plot",
+        "page": 756,
+        "sourceItem": "Unnamed tabulated section (p. 752) Q18 continuation"
       }
     ]
   },

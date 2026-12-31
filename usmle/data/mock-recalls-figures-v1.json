@@ -34,6 +34,13 @@
         "caption": "Archive fungal microscopy; broad-based budding supports the morphology discussed.",
         "page": 5,
         "sourceItem": "2014 Q45"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60519-2.jpg",
+        "phase": "rationale",
+        "caption": "Approximate broad-based budding yeast histology",
+        "page": 519,
+        "sourceItem": "Bidaya Q11"
       }
     ],
     "MOCK-RECON-A2014-Q061": [
@@ -1922,6 +1929,13 @@
         "phase": "rationale",
         "caption": "Original labeled comparison of expansive, stationary and constrictive population pyramids",
         "sourceItem": "Unnamed section (p. 317) Q19"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60526-1.jpg",
+        "phase": "rationale",
+        "caption": "Source age-sex population pyramid",
+        "page": 526,
+        "sourceItem": "Bidaya Q35a"
       }
     ],
     "MOCK-RECON-UNNAMED6-P323-Q31-ANTIGEN-ANTIBODY-EQUIVALENCE": [
@@ -4445,6 +4459,112 @@
         "caption": "Source graded dose–response curves X, Y and Z",
         "page": 515,
         "sourceItem": "Faith Q166"
+      }
+    ],
+    "MOCK-RECON-BIDAYA-P519-Q9-BV-GARDNERELLA-CLUE-CELL": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60519-1.jpg",
+        "phase": "question",
+        "caption": "Source vaginal epithelial cell microscopy",
+        "page": 519,
+        "sourceItem": "Bidaya Q9"
+      }
+    ],
+    "MOCK-RECON-BIDAYA-P521-Q16-PANCOAST-LOWER-PLEXUS-HAND-WEAKNESS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60521-1.jpg",
+        "phase": "question",
+        "caption": "Source chest radiograph and axial CT, apical mass",
+        "page": 521,
+        "sourceItem": "Bidaya Q16"
+      }
+    ],
+    "MOCK-RECON-BIDAYA-P521-Q17-THIRD-DEGREE-AV-BLOCK-ECG": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60521-2.jpg",
+        "phase": "question",
+        "caption": "Source rhythm strip",
+        "page": 521,
+        "sourceItem": "Bidaya Q17"
+      }
+    ],
+    "MOCK-RECON-A2014-Q590": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60521-3.jpg",
+        "phase": "rationale",
+        "caption": "Source twelve-lead ECG",
+        "page": 521,
+        "sourceItem": "Bidaya Q18"
+      }
+    ],
+    "MOCK-RECON-BIDAYA-P524-Q27-EMPHYSEMA-PEDIGREE-GENE-ENVIRONMENT": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60524-1.jpg",
+        "phase": "question",
+        "caption": "Source family pedigree, age and smoking symbols",
+        "page": 524,
+        "sourceItem": "Bidaya Q27"
+      }
+    ],
+    "MOCK-RECON-BIDAYA-P527-Q36-ATOPIC-DERMATITIS-FILAGGRIN": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60527-1.jpg",
+        "phase": "question",
+        "caption": "Source photograph of flexural skin lesions",
+        "page": 527,
+        "sourceItem": "Bidaya Q36"
+      }
+    ],
+    "MOCK-RECON-BIDAYA-P528-Q39-NEONATAL-PULMONARY-APLASIA-RADIOGRAPH": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60528-2.jpg",
+        "phase": "question",
+        "caption": "Source neonatal chest radiograph",
+        "page": 528,
+        "sourceItem": "Bidaya Q39"
+      }
+    ],
+    "MOCK-RECON-BIDAYA-P529-Q41-CHI-SQUARE-CATEGORICAL-PAIN-OUTCOME": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60529-1.jpg",
+        "phase": "rationale",
+        "caption": "Source contingency table with placeholder cell counts",
+        "page": 529,
+        "sourceItem": "Bidaya Q41"
+      }
+    ],
+    "MOCK-RECON-UNNAMED-P263-Q35-BABESIA-TICK-EXPOSURE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60531-1.jpg",
+        "phase": "rationale",
+        "caption": "Source peripheral blood film",
+        "page": 531,
+        "sourceItem": "Bidaya Q55"
+      }
+    ],
+    "MOCK-RECON-BIDAYA-P531-Q57-PAN-SPARES-PULMONARY-ARTERIES": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60531-2.jpg",
+        "phase": "question",
+        "caption": "Source renal angiogram",
+        "page": 531,
+        "sourceItem": "Bidaya Q57"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60531-3.jpg",
+        "phase": "question",
+        "caption": "Source vascular histology",
+        "page": 531,
+        "sourceItem": "Bidaya Q57"
+      }
+    ],
+    "MOCK-RECON-BIDAYA-P532-Q59-VITILIGO-BASAL-MELANOCYTES-HISTO": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60532-1.jpg",
+        "phase": "question",
+        "caption": "Source labeled epidermal layers",
+        "page": 532,
+        "sourceItem": "Bidaya Q59"
       }
     ]
   },

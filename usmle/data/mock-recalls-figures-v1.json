@@ -361,6 +361,13 @@
         "phase": "rationale",
         "caption": "Source Babesia smear with annotated ring form and Maltese cross",
         "sourceItem": "Unnamed section (p. 351) Q114"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60456-1.jpg",
+        "phase": "rationale",
+        "caption": "Arabic source fragment containing organism and diagnostic findings.",
+        "page": 456,
+        "sourceItem": "Da77am-257 Q141–151 fragment 01"
       }
     ],
     "MOCK-RECON-A2014-Q304": [
@@ -386,6 +393,13 @@
         "phase": "rationale",
         "caption": "Source acid-fast stool microscopy showing Cryptosporidium oocysts",
         "sourceItem": "Unnamed section (p. 317) Q98"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60454-1.jpg",
+        "phase": "rationale",
+        "caption": "Source screenshot with small-intestinal biopsy and remembered answer.",
+        "page": 454,
+        "sourceItem": "Da77am-257 Q124"
       }
     ],
     "MOCK-RECON-V1-Q168": [
@@ -979,6 +993,13 @@
         "caption": "Breast biopsy.",
         "page": 244,
         "sourceItem": "Unlabeled review notes Q51"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60459-2.jpg",
+        "phase": "rationale",
+        "caption": "Related source breast histology, not an authenticated original test image.",
+        "page": 459,
+        "sourceItem": "Da77am-257 Q168"
       }
     ],
     "MOCK-RECON-HARSH-P224-LEWY-DEMENTIA": [
@@ -3817,6 +3838,186 @@
         "caption": "Arabic NNT source calculation; baseline risk wording is incomplete",
         "page": 452,
         "sourceItem": "Da77am-257 Q114"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P453-Q123-TINEA-FACIEI-SCRAPING": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60453-1.jpg",
+        "phase": "question",
+        "caption": "Original source skin scraping microscopy.",
+        "page": 453,
+        "sourceItem": "Da77am-257 Q123"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P454-Q128-ONYCHOMYCOSIS-PHOTO": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60454-2.jpg",
+        "phase": "question",
+        "caption": "Original source clinical nail photograph.",
+        "page": 454,
+        "sourceItem": "Da77am-257 Q128"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P454-Q129-ONYCHOMYCOSIS-TERBINAFINE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60454-2.jpg",
+        "phase": "rationale",
+        "caption": "Source nail photograph associated with treatment question.",
+        "page": 454,
+        "sourceItem": "Da77am-257 Q129"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P455-Q137-TAYSACHS-GOALS-OF-CARE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60455-1.jpg",
+        "phase": "rationale",
+        "caption": "Arabic source screenshot; highlighted remembered answer is not authoritative.",
+        "page": 455,
+        "sourceItem": "Da77am-257 Q137"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P455-Q138-ANGRY-PATIENT-CANCER-DISCLOSURE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60455-2.jpg",
+        "phase": "rationale",
+        "caption": "Arabic source screenshot containing the remembered discussion.",
+        "page": 455,
+        "sourceItem": "Da77am-257 Q138"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P455-Q139-PARENTAL-CONCERNS-OPEN-ENDED": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60455-3.jpg",
+        "phase": "rationale",
+        "caption": "Arabic source screenshot with remembered response.",
+        "page": 455,
+        "sourceItem": "Da77am-257 Q139"
+      }
+    ],
+    "MOCK-RECON-HARSH-P225-BOTULINUM-ACH": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60455-4.jpg",
+        "phase": "rationale",
+        "caption": "Arabic source screenshot containing drug name.",
+        "page": 455,
+        "sourceItem": "Da77am-257 Q140"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P456-Q141-151.F02-HBV-NEUTRALIZING-ANTIBODY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60456-2.jpg",
+        "phase": "rationale",
+        "caption": "Arabic source fragment with remembered neutralization answer.",
+        "page": 456,
+        "sourceItem": "Da77am-257 Q141–151 fragment 02"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P456-Q141-151.F03-SULFONAMIDE-FOLATE-MECHANISM": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60456-3a.jpg",
+        "phase": "rationale",
+        "caption": "First mechanism fragment, cropped from grouped Arabic screenshot.",
+        "page": 456,
+        "sourceItem": "Da77am-257 Q141–151 fragment 03"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P456-Q141-151.F04-ISONIAZID-MYCOLIC-ACID": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60456-3b.jpg",
+        "phase": "rationale",
+        "caption": "Second mechanism fragment, cropped from grouped Arabic screenshot.",
+        "page": 456,
+        "sourceItem": "Da77am-257 Q141–151 fragment 04"
+      }
+    ],
+    "MOCK-RECON-UNNAMED6-P341-Q141-GLITAZONE-PPARG": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60456-4.jpg",
+        "phase": "rationale",
+        "caption": "Arabic source pioglitazone mechanism fragment.",
+        "page": 456,
+        "sourceItem": "Da77am-257 Q141–151 fragment 05"
+      }
+    ],
+    "MOCK-RECON-ALEP14-P203-VIP": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60456-5.jpg",
+        "phase": "rationale",
+        "caption": "Arabic source screenshot containing remembered VIP answer.",
+        "page": 456,
+        "sourceItem": "Da77am-257 Q141–151 fragment 06"
+      }
+    ],
+    "MOCK-RECON-A2014-Q380": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60456-6a.jpg",
+        "phase": "rationale",
+        "caption": "Abciximab fragment separated from grouped source screenshot.",
+        "page": 456,
+        "sourceItem": "Da77am-257 Q141–151 fragment 07"
+      }
+    ],
+    "MOCK-RECON-V1-Q571": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60456-6b.jpg",
+        "phase": "rationale",
+        "caption": "Colchicine mechanism fragment separated from grouped source screenshot.",
+        "page": 456,
+        "sourceItem": "Da77am-257 Q141–151 fragment 08"
+      }
+    ],
+    "MOCK-RECON-A2014-Q371": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60456-6c.jpg",
+        "phase": "rationale",
+        "caption": "Chemotherapy adverse-effect fragment separated from grouped source screenshot.",
+        "page": 456,
+        "sourceItem": "Da77am-257 Q141–151 fragment 09"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P456-Q141-151.F10-GOUT-ALCOHOL-FLARE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60456-7a.jpg",
+        "phase": "rationale",
+        "caption": "Gout fragment separated from grouped source screenshot.",
+        "page": 456,
+        "sourceItem": "Da77am-257 Q141–151 fragment 10"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P456-Q141-151.F11-UPJ-OBSTRUCTION-IMAGE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60456-7b.jpg",
+        "phase": "rationale",
+        "caption": "Source urinary tract radiograph and Arabic context.",
+        "page": 456,
+        "sourceItem": "Da77am-257 Q141–151 fragment 11"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P459-Q167-PYRAMIDAL-LOBE-SCINTIGRAPHY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60459-1.jpg",
+        "phase": "question",
+        "caption": "Original thyroid scintigraphy with arrow.",
+        "page": 459,
+        "sourceItem": "Da77am-257 Q167"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P461-Q188-B12-VS-VITAMIN-E": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60461-1.jpg",
+        "phase": "rationale",
+        "caption": "Illustrative source smear; not the exact recalled morphology.",
+        "page": 461,
+        "sourceItem": "Da77am-257 Q188"
+      }
+    ],
+    "MOCK-RECON-DA77AM-P464-Q213-CELIAC-WHEAT-AVOIDANCE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60464-1.jpg",
+        "phase": "question",
+        "caption": "Original source intestinal histology.",
+        "page": 464,
+        "sourceItem": "Da77am-257 Q213"
       }
     ]
   },

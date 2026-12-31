@@ -1,0 +1,2662 @@
+{
+ "v": 1,
+ "subject": "SURG",
+ "source": "Batch 2029 Surgery I and PMS transes (A.Y. 2026-2027): starred points",
+ "note": "Each point lists the samplex question IDs that test it (any batch). Points with no question yet have an empty list.",
+ "lessons": {
+  "SURG::S1::PS01": {
+   "label": "Fluids and Electrolytes",
+   "points": [
+    {
+     "id": "SURG-PS01-01",
+     "text": "Total body water is 60% of body weight, distributed among the intracellular (40%), interstitial (15%), and intravascular (5%) compartments in constant equilibrium.",
+     "qids": [
+      "SURG-FULL-C0430",
+      "YL2-SURG-B2028-CE2-A-005",
+      "SURG-ROLI-MINI-54c7fbe3-aa6d-42aa-bf70-94f4880c4926",
+      "SURG-FULL-C0477",
+      "SURG-FULL-C1194",
+      "SURG-ROLI-MINI-f80792e4-3e31-4780-accc-ecb6db407300",
+      "SURG-ROLI-MINI-df9c1d3d-72b0-43be-82e0-abe54b156405"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS01-02",
+     "text": "The homeostatic intracellular:interstitial:intravascular fluid ratio is 8:3:1, and hydrostatic pressure keeps this ratio.",
+     "qids": [
+      "SURG-ROLI-MINI-54c7fbe3-aa6d-42aa-bf70-94f4880c4926",
+      "SURG-SF-P00008_4c1420e9e61c5c"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS01-03",
+     "text": "During major surgery, an open thoracic or peritoneal cavity can cause insensible fluid losses of up to 1 L/hr, which must be included in output monitoring.",
+     "qids": [
+      "SURG-FULL-C1117"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS01-04",
+     "text": "Most fluid and electrolyte deficiencies in surgical patients trace back to NPO status or a reduced GI absorptive surface after resection.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS01-05",
+     "text": "Third spacing, movement of water into serous cavities where it is no longer physiologically available (e.g., bowel obstruction, peritonitis), is the more common cause of isotonic dehydration in surgical patients.",
+     "qids": [
+      "SURG-ROLI-MINI-e773acaa-c5c4-4277-b8f8-c0362adc7323",
+      "YL2-SURG-B2028-CE2-A-007",
+      "SURG-ROLI-MINI-3d1f0f88-a2f1-44ca-8624-08a2cc3caeaf",
+      "SURG-ROLI-MINI-97ce0d67-4cd4-4c96-89e0-20c4fca6bd8c",
+      "SURG-ROLI-MINI-9a283343-618b-4c06-bb5d-e8cf89893f0b",
+      "SURG-FULL-C0359",
+      "SURG-SF-P00012_c60b7ab4cd66e9",
+      "SURG-FULL-C0116",
+      "SURG-FULL-C0115",
+      "SURG-FULL-C0463",
+      "SURG-FULL-C0913"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS01-06",
+     "text": "Normal central venous pressure is 2–8 mmHg (3–10 cm H2O); a CVP below 3 suggests dehydration or volume depletion, while above 10 suggests volume overload.",
+     "qids": [
+      "SURG-FULL-C1061",
+      "SURG-FULL-C0459",
+      "SURG-ROLI-MINI-faad4429-c89e-406f-bbf8-73a588ad007f",
+      "SURG-CSV-SURG1SE2F-cb1542245668",
+      "SURG-ROLI-MINI-579c55a1-6050-4ed1-b000-aa0f430d1ae0",
+      "SURG-ROLI-MINI-5b11e1ba-d496-4e5d-8c9b-8f042e1f2419",
+      "SURG-FULL-C0174",
+      "SURG-ROLI-MINI-7b3faa13-6517-4e91-8d57-a1681d4c5ce1",
+      "SURG-FULL-C0437",
+      "SURG-SF-P00683_33c45c9f98c47d"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS01-07",
+     "text": "On point-of-care ultrasound, normal IVC collapsibility is 20–50%, computed as (IVC max − IVC min) / IVC max × 100%, e.g., (2.17 − 1.53) / 2.17 ≈ 29%.",
+     "qids": [
+      "SURG-FULL-C1064",
+      "SURG-ROLI-MINI-efbdd5b7-4301-426c-be7d-c682493eaace"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS01-08",
+     "text": "IVC collapsibility below 20% indicates volume overload because the IVC is less compressible, while collapsibility above 50% indicates volume depletion.",
+     "qids": [
+      "SURG-FULL-C1064",
+      "SURG-ROLI-MINI-efbdd5b7-4301-426c-be7d-c682493eaace"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS01-09",
+     "text": "Crystalloids are the default resuscitation fluid; most surgeons favor balanced solutions like lactated Ringer's over normal saline, whose large volumes cause hyperchloremic mild acidosis.",
+     "qids": [
+      "SURG-FULL-C1131",
+      "SURG-FULL-C0090",
+      "SURG-FULL-C0405",
+      "SURG-ROLI-MINI-cbad6220-1cb9-4eb5-8cc5-271655f54a2b",
+      "SURG-CSV-SURG1SE1-76962358cced",
+      "SURG-SF-P00342_5dff0a399f2a00",
+      "SURG-FULL-C0381",
+      "SURG-ROLI-MINI-4422f1a2-f3e5-43c1-a918-4e29ca3b7cdf",
+      "SURG-FULL-C0496",
+      "SURG-CSV-SURG1CE4-6664bc5083ce"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS01-10",
+     "text": "Colloids are not first-line fluids but are used to immediately expand intravascular volume, since their large molecules stay intravascular without loading total body water.",
+     "qids": [
+      "SURG-ROLI-MINI-5458540f-3b65-4ffd-8ae5-93555e2fa7cb",
+      "SURG-FULL-C0903",
+      "SURG-CSV-SURG1SE2F-f66cd9f68135",
+      "SURG-FULL-C0405"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS01-11",
+     "text": "Albumin is the most commonly used colloid in surgical patients and the default choice, though it is very costly and can cause bleeding problems.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS01-12",
+     "text": "In septic patients, the fluid to give is about 30 mL/kg, a volume that can also be given to patients with intestinal obstruction.",
+     "qids": [
+      "SURG-SF-P00343_7ac0620d7819b0",
+      "SURG-ROLI-MINI-1f88f785-1694-48ad-b02f-c6bf45ad6e1a"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS01-13",
+     "text": "The priority of acute fluid and electrolyte management is resuscitation, then maintenance, then electrolyte correction, then pH, which usually self-corrects once tissue perfusion is adequate.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS01-14",
+     "text": "In a patient with hyponatremia, the first step is determining serum tonicity (hypotonic, isotonic, or hypertonic); if hypotonic, volume status is then assessed to establish the differential diagnosis.",
+     "qids": [
+      "SURG-ROLI-MINI-09cebb35-c1b0-4f7f-b983-17622e9e49cb"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS01-15",
+     "text": "Hypotonic hyponatremia by volume status: hypovolemic from volume depletion, thiazides, adrenal insufficiency; euvolemic from SIADH, primary polydipsia, hypothyroidism; hypervolemic from heart failure, cirrhosis, advanced renal failure.",
+     "qids": [
+      "SURG-FULL-C1122",
+      "SURG-FULL-C0431",
+      "SURG-FULL-C1115",
+      "SURG-ROLI-MINI-eb9f284c-d7d5-45c1-8f23-9c69c266f7d1",
+      "SURG-FULL-C0089",
+      "SURG-FULL-C0362"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS01-16",
+     "text": "Sodium imbalances affect neurologic status first, potassium imbalances affect cardiac rhythm first, and calcium and magnesium imbalances drive neuromuscular signs such as tetany, cramps, and tremors.",
+     "qids": [
+      "SURG-ROLI-MINI-c9f6d5c1-c045-440f-a4ca-cf58e0f8189b",
+      "SURG-FULL-C0928",
+      "SURG-SF-P00680_3c3fe1a52d23cc",
+      "SURG-FULL-C0456",
+      "SURG-FULL-C1125"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS01-17",
+     "text": "Thresholds: hyponatremia Na <135 (correct slowly to avoid central pontine myelinolysis), hypernatremia Na >145, hypokalemia K <3.5 (U waves), and hyperkalemia K >5.0 (peaked T waves, wide QRS).",
+     "qids": [
+      "SURG-ROLI-MINI-07267302-d52a-4d9e-a81a-ad2aa21f86c6",
+      "SURG-ROLI-MINI-17f51f11-e251-4238-a728-d48f7b70e62c",
+      "SURG-ROLI-MINI-80fb8644-300e-4a57-bdbc-2b4e1eefd9ed",
+      "SURG-ROLI-MINI-1f816ba0-0eed-4520-b657-1de88bc18ce9",
+      "SURG-ROLI-MINI-c512a994-aeed-49c9-ae68-b57f7746ffcd",
+      "SURG-CSV-SURG1SE1-4f769927a267"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS01-18",
+     "text": "Thresholds: hypocalcemia Ca <8.6 (Chvostek/Trousseau signs), hypercalcemia Ca >10.2, hypomagnesemia Mg <1.4 (torsades), hypermagnesemia Mg >2.3, hypophosphatemia <2.5, and hyperphosphatemia >4.5.",
+     "qids": [
+      "SURG-SF-P00007_113410cd1818de",
+      "SURG-FULL-C1125",
+      "SURG-SF-P00339_1339b110946a78",
+      "SURG-FULL-C0401",
+      "SURG-FULL-C0110",
+      "YL2-SURG-B2028-CE2-A-015"
+     ],
+     "has2029": true,
+     "gen": []
+    }
+   ]
+  },
+  "SURG::S1::PS02": {
+   "label": "Systemic Response to Injury & Metabolic Support",
+   "points": [
+    {
+     "id": "SURG-PS02-01",
+     "text": "Systemic inflammation is the central feature of severe trauma and sepsis; after trauma it is sterile, producing an infection-like inflammatory response without any microbial insult.",
+     "qids": [
+      "SURG-FULL-C0143",
+      "SURG-ROLI-MINI-2297d11b-e85e-4e58-9e6f-36ec20546838",
+      "SURG-SF-P00005_ed6b287a89075d"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-02",
+     "text": "On the infection–SIRS spectrum, infection is an identifiable microbial source, sepsis is infection plus SIRS, and septic shock is sepsis plus cardiovascular collapse (hypotension or need for vasopressor support).",
+     "qids": [
+      "SURG-CSV-SURG1SE1-c600fc4a41ab",
+      "SURG-FULL-C0004",
+      "SURG-ROLI-MINI-796d81fa-7cd9-49f7-b7c1-9f7df7fe4bff",
+      "SURG-FULL-C0121",
+      "SURG-ROLI-MINI-2c3ece64-249f-49ee-9b35-464a85e3e987",
+      "SURG-ROLI-MINI-b7b6e878-5f81-450f-b59c-2e6f58b2de0c",
+      "SURG-ROLI-MINI-97c87e22-aa00-46ca-a3b1-1460711a5e3f",
+      "SURG-FULL-C1113"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-03",
+     "text": "SIRS requires two or more of: temperature ≥38°C or ≤36°C, heart rate ≥90 bpm, RR ≥20 or PaCO2 ≤32 mmHg or mechanical ventilation, and WBC ≥12,000 or ≤4,000/μL or ≥10% bands.",
+     "qids": [
+      "SURG-FULL-C0120",
+      "SURG-FULL-C0000",
+      "SURG-FULL-C1058",
+      "SURG-ROLI-MINI-bdd2d320-71db-464a-82a4-2383f48a58d4",
+      "SURG-CSV-SURG1SE1-12e8a052883c",
+      "SURG-ROLI-MINI-db331cff-411b-4428-bf00-0c21c6c8b4d8",
+      "SURG-FULL-C1101",
+      "SURG-CSV-SURG1SE1-000804783585",
+      "SURG-SF-RECON_P00003_Q1",
+      "SURG-FULL-C0140",
+      "SURG-FULL-C0141",
+      "YL2-SURG-B2028-CE2-A-016",
+      "SURG-ROLI-MINI-9d853568-7928-4aa8-af13-a57af6d18b55"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-04",
+     "text": "Severe sepsis is sepsis plus organ dysfunction, commonly of the kidney, liver, or lungs; normal urine output is 0.5–1 cc/kg/hr in adults and 1 cc/kg/hr in children.",
+     "qids": [
+      "SURG-FULL-C0147",
+      "YL2-SURG-B2028-CE2-A-028",
+      "SURG-ROLI-MINI-651a9656-8131-442e-8477-a68bf847f70c",
+      "SURG-FULL-C0425",
+      "SURG-FULL-C0199",
+      "SURG-FULL-C1121",
+      "SURG-FULL-C0504",
+      "SURG-SF-P00915_e26a8291c3ac19"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-05",
+     "text": "Injury or infection triggers inflammation, and a balanced pro-inflammatory and anti-inflammatory response is what returns the body to homeostasis after injury.",
+     "qids": [
+      "SURG-FULL-C0320"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-06",
+     "text": "HMGB1, a nonhistone chromosomal protein involved in DNA repair and transcription, is the best-characterized DAMP and is released into the circulation within 30 minutes after trauma.",
+     "qids": [
+      "SURG-SF-P00674_b7c7d6ae6e3198",
+      "SURG-FULL-C0152"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-07",
+     "text": "HMGB1 is linked to sickness behavior; animals injected with HMGB1 developed fever, weight loss, epithelial barrier dysfunction, and even death.",
+     "qids": [
+      "SURG-FULL-C1102",
+      "SURG-ROLI-MINI-f929b637-1d1c-4043-8d5b-0fba2e2e46ec"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-08",
+     "text": "DAMPs other than HMGB1 are normally known cellular structures or components that begin acting as danger signals only during trauma or severe stress.",
+     "qids": [
+      "SURG-ROLI-MINI-2688be65-ef95-4508-a291-db2d4f459fea",
+      "YL2-SURG-B2027-S1-CE1-017",
+      "SURG-ROLI-MINI-f97f14c4-ebbe-406b-8262-44aa4ed0e9d3",
+      "YL2-SURG-B2028-CE2-A-039"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-09",
+     "text": "Toll-like receptors are the best-characterized and most prominent pattern recognition receptors; they are transmembrane proteins that detect a wide variety of DAMPs, especially HMGB1.",
+     "qids": [
+      "SURG-SF-P00693_eaa99c442027e6",
+      "SURG-ROLI-MINI-a42968bd-825e-4f89-9b2a-e2126956a2db"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-10",
+     "text": "C-reactive protein is a pentraxin and acute-phase protein synthesized in the liver in response to IL-6; a rising CRP marks an increased proinflammatory response.",
+     "qids": [
+      "SURG-FULL-C0087",
+      "SURG-ROLI-MINI-747c8a37-2e1c-4431-bd8d-7a7b3e41fa1f",
+      "SURG-ROLI-MINI-19b92bd1-d051-4108-97ba-cd14552217c0",
+      "SURG-ROLI-MINI-ebab355e-cd6e-40d4-ac84-832701e0ebb8"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-11",
+     "text": "In detecting injury, DAMPs (injury) and PAMPs (infection) are the signals, pattern recognition receptors (PRRs) detect them, and pattern recognition molecules (PRMs) such as CRP amplify the response.",
+     "qids": [
+      "SURG-ROLI-MINI-1cab9070-39fd-4d62-bd3c-9ce6706e4b3e",
+      "SURG-ROLI-MINI-f97f14c4-ebbe-406b-8262-44aa4ed0e9d3",
+      "SURG-ROLI-MINI-2688be65-ef95-4508-a291-db2d4f459fea",
+      "SURG-ROLI-MINI-96e08dad-a1d2-439f-8724-b61d4025d0ad"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-12",
+     "text": "Cortisol released through the HPA axis during stress has a net anti-inflammatory effect, deactivating TLRs, cytokines, growth factors, adhesion molecules, and nitric oxide.",
+     "qids": [
+      "SURG-ROLI-MINI-add63c67-2784-483c-bd23-604633ef2413",
+      "SURG-ROLI-MINI-9204c67f-c4f6-45df-ba41-45f6233ceb77",
+      "SURG-ROLI-MINI-ba2e2903-cd14-4666-b139-a6ec6bd49d3e"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-13",
+     "text": "CIRCI is an exaggerated proinflammatory response with a blunted adrenocortical response, diagnosed by a delta cortisol under 9 µg/dL at 60 minutes after cosyntropin (an ACTH analog).",
+     "qids": [
+      "SURG-ROLI-MINI-5a93b920-6ab3-4bc9-a7e3-6542fe30fca0",
+      "SURG-ROLI-MINI-2e83c526-cb00-4334-b66b-c27d1a43c5f5",
+      "SURG-ROLI-MINI-8e816ffd-81e5-410f-afda-8a491b4d4f5b"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-14",
+     "text": "Critical illness-related corticosteroid insufficiency (CIRCI) characteristically shows hypoglycemia, hyponatremia, and hyperkalemia on labs, with tachycardia, hypotension, weakness, nausea, vomiting, and fever.",
+     "qids": [
+      "SURG-FULL-C1103",
+      "SURG-ROLI-MINI-3df00a5e-5909-4b67-b62f-43f93a6f0dd6",
+      "SURG-SF-P00692_79a7ae9420f230",
+      "SURG-ROLI-MINI-a7ab9fee-eba5-4c34-a513-4741d82193dd",
+      "SURG-ROLI-MINI-5a93b920-6ab3-4bc9-a7e3-6542fe30fca0",
+      "SURG-FULL-C0089"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-15",
+     "text": "Growth hormone participates in the inflammatory response by enhancing hepatic insulin-like growth factor synthesis, enhancing phagocytic activity of immunocytes, and increasing T-cell proliferation.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-16",
+     "text": "Catecholamines released after injury decrease insulin release, compounding the hyperglycemia that results from mobilization of glucose from the liver.",
+     "qids": [
+      "SURG-CSV-SURG1SE1-3dff2daf5c89",
+      "SURG-CSV-SURG1SE1-41c59f9df344",
+      "SURG-ROLI-MINI-3d8c73d1-8392-4076-9def-2ef32191834d",
+      "SURG-FULL-C0596"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-17",
+     "text": "Epinephrine plays a role in both proinflammatory cytokine regulation and modulation of cytokine activity, promoting both inflammatory and anti-inflammatory responses.",
+     "qids": [
+      "SURG-FULL-C0529"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-18",
+     "text": "Hyperglycemia and insulin resistance are hallmarks of injury and critical illness, caused by proglycemic and catabolic mediators such as catecholamines, cortisol, glucagon, and growth hormone.",
+     "qids": [
+      "SURG-SF-P00096_6778651be5f292",
+      "SURG-CSV-SURG1SE1-36120887053d",
+      "SURG-ROLI-MINI-62785fdd-da71-49ab-8dde-8eb1cd2454d0",
+      "SURG-SF-P00005_9dd095b25b2dee",
+      "SURG-FULL-C0226",
+      "SURG-ROLI-MINI-9d844b03-396a-475b-b236-3bc452f92c11",
+      "SURG-ROLI-MINI-e5c4f19b-ab8c-4f4b-bad9-fb56b428759b"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-19",
+     "text": "Proinflammatory signals modulate the phosphorylation of insulin receptors, producing insulin resistance in which even increased insulin cannot be processed properly.",
+     "qids": [
+      "SURG-SF-P00675_74275401b107a6",
+      "SURG-FULL-C0220",
+      "YL2-SURG-B2027-S1-CE1-004"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-20",
+     "text": "The CNS regulates inflammation through two neuroendocrine pathways: the HPA axis, which produces glucocorticoids, and the sympathetic nervous system, which produces catecholamines.",
+     "qids": [
+      "SURG-ROLI-MINI-9204c67f-c4f6-45df-ba41-45f6233ceb77",
+      "SURG-ROLI-MINI-2fe73a89-44e0-4c84-ba1b-4c8a94f5b302",
+      "YL2-SURG-SAS1-S2CE1-Q015"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-21",
+     "text": "A prolonged unfolded protein response (UPR) leads to cellular damage and cell death; it is seen in burn patients and linked to diabetes, cancer, and Parkinson's disease.",
+     "qids": [
+      "SURG-ROLI-MINI-bd81964a-40c2-4919-bcd9-9ab9cd50e0e8"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-22",
+     "text": "The complement system opsonizes antigens, attracts macrophages and neutrophils, forms the membrane attack complex (C5b–C9), and clears immune complexes and dead cells; the liver is its major source.",
+     "qids": [
+      "YL2-SURG-B2028-CE2-A-019",
+      "SURG-SF-P00101_330e4f2349f3d7"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-23",
+     "text": "Inflammation triggers endothelial expression of selectins, adhesion molecules that promote neutrophil adhesion, rolling, chemotaxis, and extravasation, leading to leaky blood vessels.",
+     "qids": [
+      "SURG-SF-P00676_1c840d1763609b"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-24",
+     "text": "Nitric oxide, a potent vascular smooth muscle relaxant that is increased in septic shock, is the culprit of hypotension.",
+     "qids": [
+      "SURG-ROLI-MINI-db37f1a8-1580-4554-b2f0-707c90107391",
+      "SURG-CSV-SURG1CE3-94107cc9779d",
+      "SURG-FULL-C0216",
+      "SURG-CSV-SURG1SE2F-523587f038ce"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-25",
+     "text": "A normal healthy adult requires approximately 22–25 kcal/kg/day, drawn from carbohydrate, lipid, and protein, to maintain basal metabolic needs.",
+     "qids": [
+      "SURG-FULL-C0005",
+      "YL2-SURG-B2027-S1-CE1-008",
+      "SURG-FULL-C1057",
+      "SURG-ROLI-MINI-aeb02941-7bae-479d-b575-aa157e6e25b6"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-26",
+     "text": "Short-term fasting (simple starvation) lasts less than 5 days; its principal fuel sources are muscle protein and body fat, fat being the most abundant energy source.",
+     "qids": [
+      "SURG-SF-P00003_de732b34e92f5c",
+      "SURG-FULL-C0145",
+      "SURG-SF-P00675_7203ab813117ad",
+      "SURG-SF-P00098_1bd9bd3ee9a0ec"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-27",
+     "text": "Long-term fasting (prolonged starvation) lasts more than 5 days; ketones become the principal fuel source while systemic proteolysis is reduced.",
+     "qids": [
+      "SURG-FULL-C0148",
+      "SURG-SF-P00675_250d53deb084f1",
+      "SURG-FULL-C0142",
+      "SURG-ROLI-MINI-673bc32e-8af0-4a9c-b2da-6e65aa0e3a35",
+      "SURG-FULL-C0222",
+      "SURG-FULL-C0341",
+      "YL2-SURG-B2027-S1-CE1-015",
+      "SURG-ROLI-MINI-8512dd24-d14a-48ab-abe4-d70361aef101",
+      "YL2-SURG-B2027-S1-CE1-016",
+      "SURG-SF-P00003_21f755a417694d"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-28",
+     "text": "Major burns increase total energy expenditure by more than double compared with other injuries.",
+     "qids": [
+      "SURG-ROLI-MINI-4da42fab-efeb-4942-a55f-45e97a2ae781",
+      "YL2-SURG-B2027-S1-CE1-020"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-29",
+     "text": "Oxidation of 1 gram of fat yields 9 kcal of energy, and adipose triglycerides are the predominant energy source during stress, fasting, and trauma.",
+     "qids": [
+      "SURG-ROLI-MINI-5dd22bf3-27be-4307-acdf-5ff5c02c0407",
+      "SURG-ROLI-MINI-9f0f8f48-7f77-4259-9d08-f836a646c112",
+      "SURG-SF-P00675_7203ab813117ad",
+      "SURG-FULL-C0105",
+      "SURG-SF-P00003_de732b34e92f5c"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-30",
+     "text": "Oxidation of 1 gram of carbohydrate yields 4 kcal of energy, while parenteral carbohydrate such as IV dextrose yields slightly less, 3.4 kcal per gram.",
+     "qids": [
+      "SURG-FULL-C1110",
+      "SURG-ROLI-MINI-bdca00ef-a453-4332-833e-2ae19fc112a1"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-31",
+     "text": "Oxidation of 1 gram of protein yields 4 kcal of energy, the same caloric value per gram as oral carbohydrate.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-32",
+     "text": "Estimated energy requirement equals daily total energy expenditure for the stress level times weight in kg; an 80-kg mild-stress post-cholecystectomy patient needs 30 × 80 = 2,400 kcal/day.",
+     "qids": [
+      "SURG-SF-P00099_92e3958da5390e",
+      "SURG-ROLI-MINI-9823d8ba-ddf9-4320-b90c-1cac26b4aecb",
+      "SURG-SF-P00691_e3ace93502a4c3"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-33",
+     "text": "A nasogastric tube is for short-term enteral feeding (2 weeks or less); its risks include aspiration, nasopharyngeal trauma, frequent dislodgement, and pain.",
+     "qids": [
+      "SURG-SF-P00006_29173a4c3cd17e"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-34",
+     "text": "Percutaneous endoscopic gastrostomy (PEG) is for long-term feeding (12–24 months) and is minimally invasive, but it needs endoscopy and cannot be used when a mass blocks the endoscope.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-35",
+     "text": "Surgical gastrostomy is used when an endoscope cannot be inserted, such as with an esophageal or hypopharyngeal mass, and requires general anesthesia and a small laparotomy.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS02-36",
+     "text": "Surgical jejunostomy, like gastrostomy but into the jejunum, is used when the stomach is unavailable (e.g., after gastrectomy or with an obstructing gastric mass) and requires an elemental diet.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    }
+   ]
+  },
+  "SURG::S1::PS03": {
+   "label": "Wound Healing",
+   "points": [
+    {
+     "id": "SURG-PS03-01",
+     "text": "The proliferative phase of wound healing occurs from day 4 to day 12, so asking when the injury happened tells you the wound's phase and guides prompt management.",
+     "qids": [
+      "SURG-ROLI-MINI-91cd14e4-a164-418c-9d61-48764738ad9b"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS03-02",
+     "text": "Granulation tissue formation is initiated in the proliferative phase, re-establishing tissue continuity, with fibroblasts and endothelial cells as the main key players.",
+     "qids": [
+      "SURG-FULL-C0569",
+      "SURG-SF-P00106_96c836727e629a",
+      "SURG-ROLI-MINI-a47ca164-c6a8-446d-b6d7-cb03fad84cdc",
+      "SURG-ROLI-MINI-6a1e5069-0845-4a35-acde-b4d264fc79bc",
+      "SURG-ROLI-MINI-d9aae20e-1b7c-4d55-9fe5-32453a241207"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS03-03",
+     "text": "Fibroblasts, whose strongest chemotactic factor is PDGF, must first proliferate before activation and are responsible for matrix synthesis and remodeling, with lactate a potent regulator of collagen synthesis.",
+     "qids": [
+      "YL2-SURG-B2027-S1-CE2-035",
+      "SURG-ROLI-MINI-c1541d30-842f-4c9a-ba50-e87710838ddf",
+      "YL2-SURG-SHIFT1REV-DOC-Q063",
+      "SURG-ROLI-MINI-bd0d437f-d408-4180-8904-9681153cffdb",
+      "SURG-ROLI-MINI-981bbf4d-e00d-4f2d-9adf-97ca2fa6cc52"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS03-04",
+     "text": "Collagen is the most abundant protein in the body and most important in wound healing; type III becomes prominent during repair and is replaced by type I during maturation.",
+     "qids": [
+      "SURG-SF-P00016_a2c26174fadb5d",
+      "SURG-SF-P00104_bad6f20a3a4e95",
+      "SURG-SF-P00016_a57f4fd7091fe5",
+      "SURG-FULL-C1143",
+      "YL2-SURG-CE2-2025-036",
+      "SURG-ROLI-MINI-a63867c2-284f-49a4-926c-2835405a3989",
+      "SURG-ROLI-MINI-22af8a06-ae44-412e-abd8-61c3b2eb565e",
+      "SURG-ROLI-MINI-b82b32e5-79e8-4cb4-ae1c-ecd1a0def151",
+      "SURG-FULL-C0811",
+      "SURG-ROLI-MINI-952dd727-42fa-4a87-a951-29f2fc25a41e",
+      "SURG-ROLI-MINI-9c7feec6-d6ef-4403-91b6-c356097f7b4c",
+      "SURG-ROLI-MINI-c5e55955-a501-4c3b-b82f-ca158ec6c107",
+      "SURG-ROLI-MINI-e4952e2e-380a-4f38-96f6-9ebfe7020a5f"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS03-05",
+     "text": "Proteoglycans form the ground substance of granulation tissue; the major wound glycosaminoglycans are dermatan sulfate and chondroitin sulfate, synthesized by fibroblasts during the first 3 weeks.",
+     "qids": [
+      "SURG-FULL-C0831",
+      "SURG-ROLI-MINI-8fb9109b-f68e-431e-b63e-60260705b177"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS03-06",
+     "text": "The GI serosa allows a watertight fibrin seal over a healing repair; the esophagus and rectum lack serosa, so repairs there need extra care.",
+     "qids": [
+      "YL2-SURG-B2027-S1-CE2-025",
+      "SURG-ROLI-MINI-83420503-c024-479c-9f78-9985e8059a59",
+      "SURG-ROLI-MINI-985c5b02-aec7-43fa-a2a6-275d94293353"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS03-07",
+     "text": "Steroids delay healing by inhibiting the inflammatory phase, epithelialization, and contraction, and this steroid-delayed healing can be stimulated by giving vitamin A.",
+     "qids": [
+      "SURG-SF-P00108_7a1e1dd0239e4f",
+      "SURG-ROLI-MINI-d2cab676-6787-40f7-86e3-855e9e706bdd",
+      "SURG-FULL-C1144",
+      "SURG-ROLI-MINI-31d6f35d-8516-426c-8394-f14bebb4af79"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS03-08",
+     "text": "Sterile skin tapes are not appropriate for a cut on the hand because the tapes will not stick there; such a wound should be sutured.",
+     "qids": [
+      "SURG-FULL-C1197",
+      "SURG-ROLI-MINI-4995b180-677c-410b-8b6c-d0136124e72b"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS03-09",
+     "text": "A cut from a sterile scalpel during aseptic technique carries no risk of tetanus and needs no antibiotics, because it is a sterile wound.",
+     "qids": [
+      "SURG-FULL-C1197"
+     ],
+     "has2029": false,
+     "gen": []
+    }
+   ]
+  },
+  "SURG::S1::PS04": {
+   "label": "Surgical Infections",
+   "points": [
+    {
+     "id": "SURG-PS04-01",
+     "text": "The impact of history on surgical infection really starts in 1840, the important era to note, and not with the discovery of antibiotics.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS04-02",
+     "text": "Ether anesthesia, discovered by Crawford Long in 1842, is considered the biggest discovery in surgery because it let surgeons operate on patients who were asleep.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS04-03",
+     "text": "Nitrous oxide, or laughing gas, was used by William Morton in 1845 for dental extractions.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS04-04",
+     "text": "Ignaz Semmelweis traced puerperal fever to medical students' unwashed hands and required handwashing with diluted chlorine, dropping mortality to 1.5%, lower than midwife-assisted deliveries.",
+     "qids": [
+      "SURG-FULL-C1200",
+      "SURG-ROLI-MINI-081d16c1-278c-4a0b-b1f4-35e69b9c173d"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS04-05",
+     "text": "Joseph Lister showed in 1867 that compound fractures healed without infection when treated with carbolic acid, giving birth to the antiseptic principle (Listerian method).",
+     "qids": [
+      "SURG-ROLI-MINI-d5e161c8-0934-424c-b762-c2cdf5e38860",
+      "SURG-ROLI-MINI-d3234d86-de4e-41c8-a3f7-9b862ce6cf91"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS04-06",
+     "text": "William Stewart Halsted is the Father of Surgical Residency Training and is credited with the use of rubber gloves, hand washing, masks, caps, and gowns.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS04-07",
+     "text": "Between 1840 and 1940, all big discoveries in surgery started with the letter A: anesthesia, antisepsis, and antibiotic use.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS04-08",
+     "text": "Penicillin was discovered by Alexander Fleming in 1928, and its clinical use was introduced by Howard Florey in 1940.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS04-09",
+     "text": "Mortality from appendicitis fell below 5% because of anesthesia and antisepsis before penicillin was widely available in the late 1940s, so antibiotics did not cause the greatest drop.",
+     "qids": [
+      "SURG-SF-P00031_cdd0d7c3b7c009",
+      "SURG-ROLI-MINI-6b4d1894-9552-4b5c-bb48-3636c2272ba7",
+      "SURG-SF-P00911_a4862c2820ab8d"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS04-10",
+     "text": "Incision and drainage of a soft tissue abscess does not require antibiotics afterward, except when the patient has fever, spreading surrounding cellulitis, or high risk for MRSA.",
+     "qids": [
+      "SURG-ROLI-MINI-16566018-8cfd-4bbf-9d73-3c59b18c2a87",
+      "SURG-FULL-C0617",
+      "SURG-SF-P00920_7b8f5a4ff1bd37",
+      "SURG-SF-P01284_96bf734a05497f",
+      "SURG-ROLI-MINI-05955d21-e12c-4292-a17a-e40dcc20a12b"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS04-11",
+     "text": "Superficial surgical wound infection is infection at the incision site above the fascial layer within 30 days after operation, with purulent drainage, a positive aseptic culture, or deliberate opening by the surgeon.",
+     "qids": [
+      "SURG-CSV-SURG1SE1-09910aff0a18",
+      "SURG-FULL-C1077",
+      "SURG-ROLI-MINI-2e7fd299-ebc5-4c3c-aa26-dcce6cec1e62",
+      "SURG-FULL-C0934",
+      "SURG-FULL-C1137",
+      "SURG-ROLI-MINI-83e3a95e-831c-4a7c-89c7-71224cc89f92",
+      "SURG-ROLI-MINI-4f210989-5379-44c2-bf8b-147f6aef833f"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS04-12",
+     "text": "Deep surgical wound infection is infection at the operative site beneath the fascial layer within 30 days after operation, or within 1 year if an implant or prosthesis was used.",
+     "qids": [
+      "SURG-CSV-SURG1SE1-09910aff0a18",
+      "SURG-FULL-C0934",
+      "SURG-FULL-C1140",
+      "SURG-ROLI-MINI-83e3a95e-831c-4a7c-89c7-71224cc89f92",
+      "SURG-SF-P00915_5e505913d4e717",
+      "SURG-ROLI-MINI-0ab3ab23-4ccc-443f-b65c-64c41baa6cfe",
+      "SURG-ROLI-MINI-456f9bf7-f908-4e90-ad4a-01cc0170efa6"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS04-13",
+     "text": "Clean-contaminated (Class II) wounds are the only surgical wound class in which prophylactic antibiotics work, so prophylaxis is given only for this class.",
+     "qids": [
+      "SURG-FULL-C0891",
+      "SURG-ROLI-MINI-15ac2e7d-9d84-48f4-a54a-14fe30219554",
+      "SURG-ROLI-MINI-2dab87e4-0754-4f58-b7df-bb7dc64ba9ba",
+      "SURG-ROLI-MINI-c659c222-942f-4f05-8855-f755dbde112e"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS04-14",
+     "text": "Antibiotic use by wound class: clean wounds get none, clean-contaminated wounds get prophylactic antibiotics, and contaminated and dirty wounds get therapeutic antibiotics for about 7 days.",
+     "qids": [
+      "SURG-FULL-C0891",
+      "SURG-ROLI-MINI-2dab87e4-0754-4f58-b7df-bb7dc64ba9ba",
+      "SURG-FULL-C0124"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS04-15",
+     "text": "To remember wound infection rates, go to the extremes: clean wounds have under 2% and dirty wounds over 20%; minor clean surgery needs no antibiotics because the rate stays under 2% regardless.",
+     "qids": [
+      "SURG-ROLI-MINI-bcd8d8d3-8c7e-4af5-9ee8-837348ea813b",
+      "SURG-CSV-SURG1SE1-7d49a26aafa7",
+      "SURG-ROLI-MINI-76e26535-49ae-4b96-be10-3ed3f114dc5e",
+      "SURG-ROLI-MINI-23160be6-7afc-4adf-a26b-80700628a864"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS04-16",
+     "text": "Prophylactic antibiotics are administered 30–60 minutes before skin incision to allow tissue penetration, for example at 7 o'clock for an operation at 8 o'clock.",
+     "qids": [
+      "SURG-ROLI-MINI-5f79a6ce-a5af-4df8-b238-4933159f3b50",
+      "SURG-ROLI-MINI-26da348d-7182-4ae5-b385-890b3d903776",
+      "SURG-ROLI-MINI-06d63c51-7579-407e-8d37-2069306833e7",
+      "SURG-ROLI-MINI-d33f9a2e-a164-474d-b031-db616f73b719",
+      "SURG-ROLI-MINI-d92874a2-94f5-4660-900b-33dae7ce2d6b",
+      "SURG-SF-P01285_adb0c582d699f4",
+      "SURG-ROLI-MINI-dab109b6-54c6-4f47-a686-e2818b79c9f5",
+      "YL2-SURG-CE2-2025-029",
+      "YL2-SURG-B2027-S1-CE2-003",
+      "SURG-CSV-SURG1SE1-e7f8e1a832e2",
+      "SURG-ROLI-MINI-2bddfdef-6187-4df4-aec2-382f9fe9fd0c"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS04-17",
+     "text": "Prophylactic antibiotics are discontinued 24 hours after the operation, because patients acquire surgical infection at the time of surgery and are no longer at risk afterward.",
+     "qids": [
+      "SURG-ROLI-MINI-82f1e4d7-2730-4af0-bd23-a3a265422b01",
+      "SURG-ROLI-MINI-cfefa002-7fb7-47ab-8fae-ea46a8a243d6",
+      "SURG-ROLI-MINI-dba32cc7-34b6-4ca9-8a31-c85d57e21bd1",
+      "YL2-SURG-CE2-2025-001",
+      "SURG-ROLI-MINI-30743301-e4c0-4286-96d7-3091478064e1",
+      "YL2-SURG-B2027-S1-CE2-014",
+      "SURG-ROLI-MINI-77dc2e2d-9358-448b-bda8-74181cfd5b40"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS04-18",
+     "text": "Clindamycin and metronidazole have predominantly anaerobic broad-spectrum activity, and metronidazole is the most used antibiotic for anaerobic microorganisms.",
+     "qids": [
+      "SURG-ROLI-MINI-349eb030-0ff1-4186-93f0-9a936d840c33"
+     ],
+     "has2029": false,
+     "gen": []
+    }
+   ]
+  },
+  "SURG::S2::PS05": {
+   "label": "Shock",
+   "points": [
+    {
+     "id": "SURG-PS05-01",
+     "text": "In shock, the magnitude of the neuroendocrine and inflammatory responses is proportional to the degree and duration of the shock.",
+     "qids": [
+      "SURG-SF-P00005_4089fdee1859a2",
+      "YL2-SURG-B2027-S1-CE1-002"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-02",
+     "text": "Many organ-specific responses in shock are aimed at maintaining perfusion of the cerebral and coronary circulations.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-30a1eeba324a",
+      "SURG-CSV-SURG1SE2F-1bd19deafc20",
+      "SURG-ROLI-MINI-6aefba1a-c705-4125-8040-21363258551e",
+      "SURG-CSV-SURG1SE1-c5d3f2eefa3f"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-03",
+     "text": "Even in the initial phase of shock, tissues shift to anaerobic metabolism and lactic acid builds up, so measuring serum lactate can recognize shock before obvious signs.",
+     "qids": [
+      "SURG-FULL-C0443",
+      "SURG-SF-P00692_a0d278e9a9ba1e",
+      "SURG-FULL-C0017",
+      "SURG-FULL-C0421",
+      "SURG-CSV-SURG1SE2F-c9f4798e7377",
+      "SURG-FULL-C0514",
+      "SURG-FULL-C0555",
+      "SURG-CSV-SURG1CE3-d16a37678e05",
+      "SURG-FULL-C0956",
+      "SURG-FULL-C0367",
+      "SURG-CSV-SURG1SE1-8df4913a87fa",
+      "SURG-FULL-C0370"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-04",
+     "text": "In the compensated phase of shock, the body compensates for the initial loss of blood volume through the neuroendocrine response, mainly the SNS and RAAS.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-cd6fc0231cfe"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-05",
+     "text": "In the decompensated (progressive) phase of shock, continued hypoperfusion leads to cellular death and injury as compensatory mechanisms fail.",
+     "qids": [
+      "SURG-CSV-SURG1CE3-b13eaa02b882"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-06",
+     "text": "In progressive shock, microcirculatory dysfunction, parenchymal tissue damage and inflammatory cell activation perpetuate the hypoperfusion.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-07",
+     "text": "Increased capillary permeability is the key pathology of the progressive phase of shock, drawing fluid and protein into the interstitium and depleting blood volume.",
+     "qids": [
+      "SURG-FULL-C0244",
+      "SURG-CSV-SURG1SE1-6ac8df959861"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-08",
+     "text": "The most common cause of shock is hemorrhagic shock in children and septic shock in adults.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-09",
+     "text": "All compensatory mechanisms in shock aim to increase circulating blood volume; patients already in the progressive or refractory stage are very difficult to manage.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-10",
+     "text": "The irreversible (refractory) phase is cardiovascular collapse from persistent hypoperfusion, with injury so severe that volume resuscitation and vasopressors fail to reverse it, leading to death.",
+     "qids": [
+      "SURG-FULL-C0398",
+      "SURG-FULL-C0429",
+      "SURG-CSV-SURG1CE3-f12eb9799a36",
+      "SURG-CSV-SURG1SE2F-7bcd6797839a"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-11",
+     "text": "Hypovolemic shock is due to loss of circulating intravascular volume, which decreases venous return and cardiac output.",
+     "qids": [
+      "YL2-SURG-SBRCE3-S2-021",
+      "SURG-CSV-SURG1SE2F-87334479f768",
+      "SURG-SF-P00690_f9de47fae568fd",
+      "SURG-ROLI-MINI-caa6f01f-f785-4e6e-9f07-9ca410b7509f",
+      "SURG-CSV-SURG1SE2F-f8c62942b79e",
+      "SURG-CSV-SURG1CE3-94b90d392cee"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-12",
+     "text": "Class I hemorrhage is <750 mL (<15%) blood loss with HR <100 and normal BP; Class II is 750–1500 mL (15–30%), HR >100, orthostatic BP, anxious patient.",
+     "qids": [
+      "SURG-SF-P00877_39f642c146b52e",
+      "SURG-ROLI-MINI-e8908945-ad0b-41a5-a254-9ecea4db0c03",
+      "YL2-SURG-B2027-S2-CE3-011",
+      "SURG-FULL-C0192",
+      "SURG-FULL-C0184",
+      "SURG-CSV-SURG1CE3-c7c0fdf2985d",
+      "SURG-CSV-SURG1SE1-ab36b1348fe7"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-13",
+     "text": "Class III hemorrhage is 1500–2000 mL (30–40%) blood loss with HR >120, hypotension and confusion; Class IV is >2000 mL (>40%), HR >140, severe hypotension, obtunded.",
+     "qids": [
+      "SURG-FULL-C1205",
+      "SURG-FULL-C0489",
+      "SURG-FULL-C0203",
+      "SURG-FULL-C0158",
+      "SURG-FULL-C0169",
+      "SURG-FULL-C1204",
+      "SURG-CSV-SURG1SE2F-e1c8426f881a",
+      "SURG-CSV-SURG1SE2F-1dea06028218",
+      "SURG-ROLI-MINI-bad021a8-998c-4ffa-8ab8-041d94837dd8",
+      "SURG-FULL-C0202",
+      "SURG-CSV-SURG1SE1-3e76e4efc4c7",
+      "SURG-ROLI-MINI-b7d9de2b-7e72-4118-8395-2bdc87feb24f",
+      "SURG-CSV-SURG1SE2F-40f402eacc9a",
+      "SURG-CSV-SURG1SE1-bddc4374b69b"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-14",
+     "text": "Crystalloids are the mainstay IV fluid of choice for resuscitation in hemorrhagic shock, normal saline being the most commonly used.",
+     "qids": [
+      "SURG-ROLI-MINI-8659968b-000b-4a59-9a8a-5d1ba2ca04cc",
+      "SURG-FULL-C0496",
+      "SURG-ROLI-MINI-cbad6220-1cb9-4eb5-8cc5-271655f54a2b",
+      "SURG-FULL-C0919",
+      "SURG-SF-P00683_3c60b0ace5ed33",
+      "SURG-CSV-SURG1CE4-6664bc5083ce",
+      "SURG-CSV-SURG1SE2F-f66cd9f68135",
+      "SURG-FULL-C0405",
+      "SURG-CSV-SURG1CE4-fa952dfa0bac"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-15",
+     "text": "Stopping the bleeding is the definitive management of hemorrhagic shock; if the source is not controlled, the patient may progress to irreversible shock despite fluids and blood.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-a461e58c8f66",
+      "SURG-CSV-SURG1SE2F-e1fc228b195f",
+      "SURG-FULL-C1206"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-16",
+     "text": "Traumatic shock results from the systemic response to trauma, combining soft tissue injury, long bone fractures and blood loss, and may be multifactorial rather than purely vasodilatory.",
+     "qids": [
+      "SURG-FULL-C0426",
+      "SURG-CSV-SURG1CE3-10a3d795f6f5"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-17",
+     "text": "Traumatic shock involves small-volume hemorrhage with accompanying soft tissue injury such as long bone fractures or crush injury, unlike the massive blood loss of hemorrhagic shock.",
+     "qids": [
+      "SURG-FULL-C0426",
+      "SURG-FULL-C0452",
+      "SURG-CSV-SURG1CE3-10a3d795f6f5"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-18",
+     "text": "In traumatic shock, the hypoperfusion deficit is magnified by proinflammatory activation from DAMPs (damage-associated molecular patterns) recognized by PRRs.",
+     "qids": [
+      "YL2-SURG-B2028-CE2-A-039",
+      "SURG-ROLI-MINI-2688be65-ef95-4508-a291-db2d4f459fea",
+      "SURG-ROLI-MINI-f97f14c4-ebbe-406b-8262-44aa4ed0e9d3",
+      "YL2-SURG-B2027-S1-CE1-017",
+      "SURG-FULL-C0426"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-19",
+     "text": "Septic (vasodilatory) shock results from dysfunction of the endothelium and vasculature secondary to circulating inflammatory mediators and cells.",
+     "qids": [
+      "SURG-CSV-SURG1CE3-fe55fc6cb1fe",
+      "YL2-SURG-SBRCE3-S2-034",
+      "SURG-CSV-SURG1CE3-abe23f53f474",
+      "YL2-SURG-SBRCE3-S2-027",
+      "SURG-FULL-C0507",
+      "SURG-ROLI-MINI-c298a1c3-fa10-49e1-a0ff-2196aab31efc",
+      "SURG-ROLI-MINI-ddb218b8-d293-4749-9b4d-db04161ce2a9",
+      "SURG-FULL-C0179"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-20",
+     "text": "In septic shock, released bacterial products act as PAMPs (pathogen-associated molecular patterns) that PRRs recognize, triggering a proinflammatory cascade and excessive vasodilation.",
+     "qids": [
+      "SURG-CSV-SURG1CE3-fe55fc6cb1fe",
+      "SURG-ROLI-MINI-ddb218b8-d293-4749-9b4d-db04161ce2a9",
+      "SURG-CSV-SURG1CE3-abe23f53f474",
+      "SURG-CSV-SURG1SE1-afe2b49e951c",
+      "SURG-SF-P00344_268391a37a942e",
+      "SURG-FULL-C0507"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-21",
+     "text": "SIRS is two or more of: temperature ≥38°C or ≤36°C, HR ≥90, RR ≥20 or PaCO2 ≤32 mmHg, or WBC ≥12,000/μL, ≤4,000/μL or ≥10% bands.",
+     "qids": [
+      "SURG-FULL-C0120",
+      "SURG-FULL-C1101",
+      "SURG-FULL-C0000",
+      "SURG-CSV-SURG1SE1-12e8a052883c",
+      "SURG-ROLI-MINI-bdd2d320-71db-464a-82a4-2383f48a58d4",
+      "SURG-SF-RECON_P00003_Q1",
+      "SURG-FULL-C1005",
+      "SURG-CSV-SURG1SE1-000804783585",
+      "SURG-FULL-C0141",
+      "SURG-FULL-C1058",
+      "SURG-FULL-C0140",
+      "YL2-SURG-B2028-CE2-A-016",
+      "SURG-ROLI-MINI-db331cff-411b-4428-bf00-0c21c6c8b4d8"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-22",
+     "text": "Sepsis is an identifiable source of infection plus SIRS; severe sepsis adds organ dysfunction; septic shock is sepsis with cardiovascular collapse requiring vasopressor support.",
+     "qids": [
+      "SURG-SF-P00915_e26a8291c3ac19",
+      "SURG-FULL-C0147",
+      "SURG-FULL-C0199",
+      "SURG-FULL-C1043",
+      "SURG-ROLI-MINI-651a9656-8131-442e-8477-a68bf847f70c",
+      "SURG-FULL-C0783",
+      "SURG-CSV-SURG1SE1-c600fc4a41ab",
+      "SURG-FULL-C0931",
+      "SURG-ROLI-MINI-796d81fa-7cd9-49f7-b7c1-9f7df7fe4bff",
+      "YL2-SURG-B2028-CE2-A-028",
+      "SURG-FULL-C0410",
+      "SURG-FULL-C0092"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-23",
+     "text": "Source control as necessary—draining infected fluid collections and removing foreign bodies or devitalized tissue—is a key part of septic shock treatment.",
+     "qids": [
+      "YL2-SURG-B2027-S2-CE3-002",
+      "SURG-SF-P00878_9c81341dcd8228",
+      "SURG-CSV-SURG1SE2F-247486467052",
+      "YL2-SURG-SBRCE3-S2-030",
+      "SURG-ROLI-MINI-0be559d8-958e-4a13-94b6-40d555c5b430",
+      "SURG-FULL-C0411",
+      "SURG-SF-P00920_8faca9fb4772f2",
+      "SURG-SF-P00918_e3fefd6abecd2b",
+      "SURG-ROLI-MINI-614a348e-71d8-42ad-8c7c-c726d8fba973",
+      "SURG-SF-P00030_d905b2eefb07ba",
+      "SURG-ROLI-MINI-51fac7df-c611-47d3-b9a6-d97ea56a70be"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-24",
+     "text": "Per the Surviving Sepsis bundle, vasopressors are applied within 6 hours for hypotension not responding to initial fluids, to maintain a MAP of 65 mmHg.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-17e98f81ccdb",
+      "SURG-SF-P00345_b72064608b09ff",
+      "YL2-SURG-SBRCE3-S2-035",
+      "SURG-SF-P00343_920f072fc4b6ec",
+      "SURG-CSV-SURG1SE2F-53266c75a8ca",
+      "SURG-SF-P00341_0fdf268b3ef725",
+      "SURG-SF-P00877_9f45a1c99e1608"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-25",
+     "text": "Neurogenic shock is diminished tissue perfusion from loss of vasomotor tone to peripheral arterial beds, as spinal cord injury disrupts sympathetic regulation of vascular tone.",
+     "qids": [
+      "SURG-SF-P00876_f52e82b6e30ca7",
+      "SURG-CSV-SURG1SE2F-31e4ad8dd908",
+      "SURG-ROLI-MINI-4d84a621-232e-4008-b47b-9df2b60d9147",
+      "YL2-SURG-B2027-S2-CE3-028",
+      "YL2-SURG-SBRCE3-S2-033"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-26",
+     "text": "Cardiogenic shock is circulatory pump failure causing diminished forward flow and tissue hypoxia in the setting of adequate intravascular volume.",
+     "qids": [
+      "YL2-SURG-FINALPHOTO-Q032"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-27",
+     "text": "Acute myocardial infarction is the most common cause of cardiogenic shock.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-d6667efad823",
+      "SURG-FULL-C0512",
+      "SURG-FULL-C0451",
+      "SURG-CSV-SURG1CE3-1bee7eb2a6da"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-28",
+     "text": "In obstructive shock, a mechanical obstruction reduces filling of the right side of the heart, decreasing cardiac output with increased central venous pressure.",
+     "qids": [
+      "SURG-SF-P00876_894bc9c5afc316",
+      "YL2-SURG-B2027-S2-CE3-031",
+      "YL2-SURG-B2027-S2-CE3-021",
+      "SURG-ROLI-MINI-9ed09932-c689-4d09-83fb-e03ec31d9a8d",
+      "SURG-CSV-SURG1CE3-3302a4353812",
+      "YL2-SURG-SBRCE3-S2-024",
+      "SURG-CSV-SURG1CE3-2e39e997204f"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-29",
+     "text": "Beck's triad of cardiac tamponade is hypotension, muffled heart tones and neck vein distension.",
+     "qids": [
+      "SURG-CSV-SURG1CE3-145a04de1a72",
+      "SURG-FULL-C0424",
+      "SURG-SF-P00878_6f6a662fa95196",
+      "SURG-CSV-SURG1CE4-bb66b09ac354",
+      "SURG-CSV-SURG1SE2F-40f2c9f664d0",
+      "SURG-FULL-C0180",
+      "SURG-CSV-SURG1CE3-a4f128c72c66",
+      "YL2-SURG-SBRCE3-S2-023",
+      "SURG-FULL-C0177",
+      "SURG-CSV-SURG1CE3-fbb59eb01932",
+      "SURG-FULL-C0957",
+      "SURG-SF-P00683_07d74e08e14e6c",
+      "SURG-FULL-C0040"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-30",
+     "text": "Tension pneumothorax (respiratory distress, hypotension, unilateral diminished breath sounds, hyperresonance, JVD, tracheal deviation) should not be diagnosed by X-ray and needs immediate intervention.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-6fea98dcbb47",
+      "SURG-CSV-SURG1CE3-c356971dcbe6",
+      "YL2-SURG-B2027-S2-CE3-020",
+      "SURG-FULL-C0908",
+      "SURG-CSV-SURG1SE2F-711228c09468",
+      "YL2-SURG-SBRCE3-S2-040",
+      "SURG-FULL-C0028",
+      "SURG-CSV-SURG1SE2F-06a8f4ef938e",
+      "SURG-CSV-SURG1CE4-c172d2a1aca3",
+      "SURG-FULL-C0007"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-31",
+     "text": "Tension pneumothorax is treated by needle decompression with a large-bore needle at the 2nd intercostal space, midclavicular line, followed by chest tube thoracostomy.",
+     "qids": [
+      "SURG-FULL-C1208",
+      "SURG-CSV-SURG1CE4-334db57180db",
+      "SURG-FULL-C1159",
+      "SURG-CSV-SURG1CE4-f4f20990dedb",
+      "SURG-CSV-SURG1SE2F-06a8f4ef938e",
+      "SURG-CSV-SURG1SE2F-35992869dcf5",
+      "SURG-SF-P01294_9d786a5e0530c2",
+      "SURG-FULL-C0036",
+      "SURG-SF-P00890_64bdccdda82e5d",
+      "SURG-FULL-C0007",
+      "SURG-CSV-SURG1SE2F-05a90dc2045e",
+      "YL2-SURG-B2027-S2-CE4-050"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-32",
+     "text": "Resuscitation from shock is complete when the oxygen debt is repaid, tissue acidosis is corrected and aerobic metabolism is restored.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-65d0f2fe0ddd",
+      "SURG-SF-P00344_d21c31361ea4fa"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS05-33",
+     "text": "Recognizing subclinical hypoperfusion requires information beyond vital signs and urine output, such as serum lactate or mixed venous oxygen saturation.",
+     "qids": [
+      "SURG-FULL-C0370",
+      "SURG-ROLI-MINI-73160335-4b98-42be-9385-d8d06930491c"
+     ],
+     "has2029": false,
+     "gen": []
+    }
+   ]
+  },
+  "SURG::S2::PS06": {
+   "label": "Hematologic Principles of Surgery",
+   "points": [
+    {
+     "id": "SURG-PS06-01",
+     "text": "Thromboxane A2 is a vasoconstrictor released from platelets that causes vasoconstriction after vessel injury.",
+     "qids": [
+      "SURG-FULL-C0294",
+      "SURG-CSV-SURG1CE3-144dd3726609"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS06-02",
+     "text": "The trans lists thromboxane A2 as the most potent vasoconstrictor, released from both platelets and the subendothelial layer.",
+     "qids": [
+      "SURG-SF-P00922_d685ee53ee849b",
+      "SURG-SF-P00916_0a8cd0e358e4e6",
+      "SURG-SF-P00908_dc4ca91ef60f04",
+      "SURG-FULL-C0294",
+      "SURG-CSV-SURG1CE3-144dd3726609"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS06-03",
+     "text": "Endothelin is a potent smooth-muscle vasoconstrictor released from blood vessels, synthesized by injured endothelium.",
+     "qids": [
+      "SURG-FULL-C0598",
+      "SURG-SF-P00676_a20d9bde5cdf0f",
+      "YL2-SURG-B2027-S1-CE1-007"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS06-04",
+     "text": "Secondary (irreversible) platelet aggregation is associated with granule secretion; fibrinogen is its cofactor, and it is inhibited by aspirin and NSAIDs, which block granule release.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-46a889f72025",
+      "SURG-CSV-SURG1CE3-767ad1a1ddca",
+      "SURG-CSV-SURG1CE3-5948e4ec6284",
+      "SURG-ROLI-MINI-d914db5e-b4b8-467e-bb96-b28c4292c13c",
+      "SURG-CSV-SURG1CE3-eed9ecd0c931",
+      "SURG-FULL-C0070",
+      "SURG-SF-P00902_68b046963e1315"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS06-05",
+     "text": "Moderately severe hemophilia (plasma factor level 1–5% of normal) has less spontaneous bleeding, but patients are likely to bleed severely after trauma or surgery.",
+     "qids": [
+      "SURG-SF-P00881_8cd420248357f3"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS06-06",
+     "text": "Permissive hypotension in damage control resuscitation keeps systolic BP normal or low because raised pressure can dislodge formed clots; BP is normalized only after bleeding is controlled.",
+     "qids": [
+      "SURG-ROLI-MINI-7a30bbe9-d17c-47db-98fc-26c928f9cad1",
+      "SURG-CSV-SURG1SE2F-2eb351349e4a",
+      "SURG-CSV-SURG1CE4-df0aec1fecbe"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS06-07",
+     "text": "Massive transfusion is defined as more than 10 units of blood transfused within 24 hours.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-3bfdfe46f796",
+      "SURG-FULL-C0795",
+      "SURG-SF-P00922_31e24a5a3ddf1a",
+      "SURG-CSV-SURG1CE3-6625882cc254",
+      "SURG-CSV-SURG1CE3-cba97813b372"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS06-08",
+     "text": "In massive transfusion, plasma, platelets and RBCs are given in a 1:1:1 ratio, e.g., 2 units of plasma with 2 platelets and 2 RBCs.",
+     "qids": [
+      "SURG-FULL-C0652",
+      "SURG-CSV-SURG1CE3-2192a29917e6",
+      "SURG-SF-P00907_471956937df673",
+      "YL2-SURG-B2027-S2-CE3-014",
+      "SURG-CSV-SURG1SE2F-487f71076690"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS06-09",
+     "text": "A febrile nonhemolytic transfusion reaction is a temperature rise of more than 1°C associated with a transfusion, seen in about 1% of transfusions.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS06-10",
+     "text": "Per the trans, the most common cause of these transfusion reactions is gram-negative organisms capable of growth at 4°C, i.e., bacterial contamination of stored blood products.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-4c457332ed20",
+      "SURG-FULL-C1173"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS06-11",
+     "text": "Allergic transfusion reactions (about 1% of transfusions) can follow any blood product but are most commonly associated with FFP and platelets.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS06-12",
+     "text": "TRALI, a noncardiogenic pulmonary edema, occurs within 1 to 2 hours after the onset of transfusion and virtually always before 6 hours.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-168ba01ab37f",
+      "SURG-CSV-SURG1CE3-217391228266",
+      "YL2-SURG-SBRCE3-S2-014",
+      "SURG-SF-P00882_88041d72512e62"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS06-13",
+     "text": "Delayed hemolytic transfusion reactions occur 2 to 10 days after transfusion and are diagnosed by a positive Coombs' test.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    }
+   ]
+  },
+  "SURG::S2::PS07": {
+   "label": "Trauma",
+   "points": [
+    {
+     "id": "SURG-PS07-01",
+     "text": "In mass-casualty triage (SORT), victims are prioritized by abnormal physiologic signs, then obvious anatomic injuries, mechanism of injury, and concurrent diseases.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-02",
+     "text": "Before transport, trauma victims must first be assessed and resuscitated: any life-threatening condition found in the primary survey is treated with life-saving measures.",
+     "qids": [
+      "SURG-SF-P01108_2c1778c733a7c3",
+      "SURG-SF-P01095_a99cd77c74a5a8",
+      "SURG-CSV-SURG1SE2F-293b105c4652",
+      "SURG-CSV-SURG1SE2F-25cd344f9672",
+      "SURG-CSV-SURG1CE4-832543f7b4e5",
+      "SURG-CSV-SURG1CE4-40bb4acafe45",
+      "SURG-CSV-SURG1SE2F-7bdb405e4c96",
+      "SURG-FULL-C0740",
+      "SURG-CSV-SURG1SE2F-e8d95288b5f1",
+      "SURG-FULL-C0738"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-03",
+     "text": "The primary survey is assessment of ABCDE: airway with cervical spine protection, breathing, circulation, disability (neurologic), and exposure.",
+     "qids": [
+      "SURG-FULL-C1190",
+      "SURG-FULL-C0023",
+      "SURG-FULL-C1189",
+      "SURG-CSV-SURG1SE2F-934e598f671e",
+      "SURG-CSV-SURG1SE2F-5a6c45de2083",
+      "SURG-FULL-C0769"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-04",
+     "text": "A trauma victim is transported to the appropriate facility only after primary survey and resuscitation, with proper handling and immobilization.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-05",
+     "text": "Trauma prevention is promoted through education, legislation, training and implementation, such as seat belt laws, motorcycle helmets and speed limits.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-06",
+     "text": "Second-peak (early) trauma deaths, minutes to hours after injury from ABC problems, are preventable and addressed by ATLS-trained physicians or personnel.",
+     "qids": [
+      "SURG-SF-P01093_7d728610278521",
+      "SURG-CSV-SURG1SE2F-01dac22eb207",
+      "SURG-CSV-SURG1CE4-21fd1e0e3ba5",
+      "SURG-SF-P00890_b1713b61a0bfaa",
+      "SURG-CSV-SURG1SE2F-d6311e623e04"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-07",
+     "text": "Primary survey priority is Airway > Breathing > Circulation > Disability > Exposure, because an obstructed airway kills faster than breathing problems, which kill faster than circulation problems.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-7a29cf3454db",
+      "SURG-CSV-SURG1SE2F-dd29d8411919",
+      "SURG-FULL-C1189",
+      "SURG-FULL-C0680",
+      "SURG-CSV-SURG1SE2F-10d00f835dc9",
+      "SURG-FULL-C0744"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-08",
+     "text": "The ABCDE approach is not recommended in cardiac arrest, where circulation is prioritized (C-A-B).",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-322bd4fdcc60"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-09",
+     "text": "Airway obstruction and airway injury are the immediately life-threatening airway problems to identify during the primary survey.",
+     "qids": [
+      "SURG-CSV-SURG1CE4-2517b1c71615",
+      "SURG-CSV-SURG1CE4-500c5882d7b1"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-10",
+     "text": "When prioritizing multiple trauma victims, the airway-compromised victim comes first, then breathing, then circulation, then disability; putting circulation first applies only to BLS CPR.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-dd29d8411919",
+      "SURG-CSV-SURG1SE2F-7a29cf3454db",
+      "SURG-FULL-C1189"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-11",
+     "text": "A trauma patient who responds when you talk to them has an open, uncompromised airway.",
+     "qids": [
+      "SURG-CSV-SURG1CE4-72bae7bf80c7"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-12",
+     "text": "Airway and breathing should not be confused: breathing is the function of the lungs, chest wall and diaphragm, although both cause hypoxia, agitation and cyanosis.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-954dfde108ed",
+      "SURG-FULL-C0779",
+      "SURG-FULL-C0736",
+      "SURG-CSV-SURG1SE2F-12f85da7bdd5",
+      "SURG-CSV-SURG1CE4-318bf753a363"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-13",
+     "text": "An airway problem must be addressed first, before any other parameter in the primary survey.",
+     "qids": [
+      "SURG-FULL-C0781",
+      "SURG-FULL-C1189",
+      "SURG-FULL-C0733",
+      "SURG-FULL-C0680",
+      "SURG-FULL-C0744",
+      "SURG-CSV-SURG1SE2F-934e598f671e",
+      "SURG-FULL-C0782",
+      "SURG-FULL-C0742",
+      "SURG-CSV-SURG1SE2F-7a29cf3454db"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-14",
+     "text": "Cervical spine immobilization is coupled with airway management, and the neck must not be hyperextended during chin-lift or jaw-thrust.",
+     "qids": [
+      "YL2-SURG-B2027-S2-CE4-057",
+      "SURG-SF-P00887_6d417d6ddcbe79",
+      "SURG-FULL-C0035",
+      "SURG-CSV-SURG1SE2F-ef9a6a8a48d4",
+      "SURG-CSV-SURG1CE4-bbcd9eab27a0",
+      "SURG-CSV-SURG1SE2F-6ed4b97331b7",
+      "SURG-FULL-C0023",
+      "SURG-CSV-SURG1SE2F-903adcae1d92"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-15",
+     "text": "Endotracheal intubation is indicated for inability to maintain a patent airway, such as an unconscious patient with irregular breathing, as well as apnea and aspiration risk.",
+     "qids": [
+      "SURG-SF-P01096_48bedb1bd9b108",
+      "SURG-SF-P01100_aa9a7a5072b2a6",
+      "SURG-CSV-SURG1SE2F-5b3338a52ef4",
+      "SURG-FULL-C0027",
+      "SURG-CSV-SURG1SE2F-ac9a8cc52291",
+      "SURG-FULL-C0037",
+      "YL2-SURG-B2027-S2-CE4-044",
+      "SURG-CSV-SURG1SE2F-baf99ea0c271"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-16",
+     "text": "Needle chest decompression is done at the 2nd ICS midclavicular line just above the third rib; in muscular adults the anterior axillary line is an alternative.",
+     "qids": [
+      "SURG-CSV-SURG1CE4-334db57180db",
+      "SURG-CSV-SURG1SE2F-35992869dcf5",
+      "SURG-CSV-SURG1CE4-76d62166b669",
+      "SURG-CSV-SURG1CE4-f4f20990dedb",
+      "SURG-SF-P01294_9d786a5e0530c2"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-17",
+     "text": "Long bone fractures can lose 750–1500 mL of blood, and pelvic fractures can harbor at least 2 liters of hematoma, enough to cause shock.",
+     "qids": [
+      "SURG-FULL-C0030",
+      "SURG-CSV-SURG1SE2F-994187b2fbdd",
+      "SURG-SF-P01098_a750642d94210d",
+      "SURG-FULL-C0786",
+      "SURG-FULL-C0659",
+      "SURG-CSV-SURG1SE2F-da803f22e337"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-18",
+     "text": "A palpable carotid pulse indicates a systolic BP of about 60 mmHg, a femoral pulse 70 mmHg, and a radial pulse 80 mmHg.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-9309635b0901",
+      "SURG-CSV-SURG1CE4-19e9a5db602b"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-19",
+     "text": "Circulatory resuscitation in trauma begins with rapid infusion of 2 L crystalloid (e.g., Ringer's lactate), 1 L per arm through two large-caliber IVs.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-5d3d75792799",
+      "SURG-CSV-SURG1SE2F-972a41625f40",
+      "SURG-CSV-SURG1SE2F-63e0255454b8",
+      "SURG-FULL-C0741",
+      "SURG-SF-P01294_40b051650bd8db",
+      "SURG-CSV-SURG1CE4-7d16a4ef2892",
+      "SURG-CSV-SURG1CE4-2422a2df46a6",
+      "SURG-CSV-SURG1SE2F-1f720d027be7",
+      "SURG-CSV-SURG1SE2F-63b02ba8f739",
+      "SURG-CSV-SURG1CE4-90d54e2f760a",
+      "SURG-CSV-SURG1CE4-4de7bc559d4b",
+      "SURG-CSV-SURG1CE4-fa952dfa0bac",
+      "SURG-CSV-SURG1CE4-b43f0326bdab"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-20",
+     "text": "If hemodynamic instability persists after crystalloids and type-specific blood is unavailable, type O-negative blood is given, especially in emergencies.",
+     "qids": [
+      "SURG-FULL-C0777",
+      "SURG-CSV-SURG1CE4-16e75e7ed4ef",
+      "SURG-CSV-SURG1CE4-facbff1cd321",
+      "SURG-CSV-SURG1CE3-1805ec840242",
+      "SURG-ROLI-MINI-026241ed-71af-41b4-a62e-c0e6a2d073b3",
+      "SURG-CSV-SURG1CE3-e28f50be926c"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-21",
+     "text": "In the primary survey, neurologic status is first assessed with AVPU (Alert, Voice, Pain, Unresponsive) as a substitute for the formal GCS.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-57413c647427",
+      "YL2-SURG-FINALPHOTO-Q069"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-22",
+     "text": "During exposure, the trauma patient is completely undressed to assess all injuries, including the back, then covered to prevent hypothermia.",
+     "qids": [
+      "SURG-FULL-C0026",
+      "SURG-CSV-SURG1SE2F-432eabf44020",
+      "SURG-CSV-SURG1SE2F-a5c03f03a5a1"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-23",
+     "text": "The secondary survey is a complete head-to-toe examination, begun only after the primary survey, initiated resuscitation and reassessment of ABCs.",
+     "qids": [
+      "SURG-FULL-C0033",
+      "SURG-CSV-SURG1SE2F-08e21f606565",
+      "SURG-CSV-SURG1SE2F-88725b31e08b",
+      "SURG-CSV-SURG1SE2F-51cf16cea963"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-24",
+     "text": "Secondary survey history uses AMPLE: Allergies, Medications currently taken, Past illnesses, Last meal, and Events/Environment related to the injury.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-720e40855051",
+      "SURG-FULL-C1176",
+      "SURG-CSV-SURG1SE2F-896dbb8ba64c",
+      "SURG-CSV-SURG1CE4-53e23358eac1",
+      "SURG-CSV-SURG1SE2F-68baf241352c",
+      "YL2-SURG-FINALPHOTO-Q017",
+      "SURG-CSV-SURG1SE2F-51cf16cea963"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS07-25",
+     "text": "With maxillofacial injury, examine the eyes immediately, because eyelid edema sets in quickly and prevents examination of the eyeball.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    }
+   ]
+  },
+  "SURG::S2::PS08": {
+   "label": "Surgical Oncology",
+   "points": [
+    {
+     "id": "SURG-PS08-01",
+     "text": "Worldwide in both sexes, lung cancer has the highest incidence and is the most common cause of cancer mortality.",
+     "qids": [
+      "SURG-FULL-C1211"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-02",
+     "text": "In the Philippines, breast cancer is the most common cancer, followed by lung, colorectal, liver and prostate cancer.",
+     "qids": [
+      "SURG-CSV-SURG1CE4-b8295079d007"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-03",
+     "text": "Cancer is fundamentally a loss of control of the cell cycle, driven by dysregulated cyclin/CDK activity.",
+     "qids": [
+      "SURG-CSV-SURG1CE4-c654c7f47664"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-04",
+     "text": "The G1 (restriction) checkpoint, at the end of G1 before S phase, checks DNA integrity and is tied to p53.",
+     "qids": [
+      "SURG-CSV-SURG1CE4-7ca65d593bbc",
+      "SURG-CSV-SURG1SE2F-c5e43c1cdd17",
+      "SURG-SF-P00892_872ba59fba9bf7",
+      "SURG-CSV-SURG1CE4-798c9daf15e8"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-05",
+     "text": "The G2 checkpoint, at the end of G2 before M phase, checks for chromosome duplication or incomplete DNA replication.",
+     "qids": [
+      "SURG-FULL-C1215",
+      "SURG-CSV-SURG1CE4-798c9daf15e8"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-06",
+     "text": "The M (spindle) checkpoint, within M phase, checks spindle attachment, ensuring kinetochores are attached to spindle fibers before division.",
+     "qids": [
+      "SURG-CSV-SURG1CE4-798c9daf15e8"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-07",
+     "text": "Hallmarks of cancer include evading growth suppressors, avoiding immune destruction, limitless replicative potential, tumor-promoting inflammation and self-sufficiency in growth signals.",
+     "qids": [
+      "SURG-SF-P01088_83d6c36e7fcc76",
+      "SURG-CSV-SURG1SE2F-dcaba5013549",
+      "YL2-SURG-B2027-S2-CE4-079",
+      "SURG-CSV-SURG1CE4-7a415415123b",
+      "SURG-FULL-C0694",
+      "YL2-SURG-B2027-S2-CE4-063",
+      "SURG-CSV-SURG1SE2F-4b7bce9c3dc0",
+      "SURG-SF-P00897_9ea85bd72eece0"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-08",
+     "text": "Further hallmarks of cancer are deregulated cellular energetics, resisting apoptosis, genome instability and mutation, angiogenesis, and invasion and metastasis.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-4b7bce9c3dc0",
+      "YL2-SURG-B2027-S2-CE4-067",
+      "SURG-CSV-SURG1SE2F-cf8129320731",
+      "SURG-SF-P01098_83646aa9595393"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-09",
+     "text": "Tumor suppressor genes (e.g., p53, Rb) are the most commonly affected genes in cancer; they act as the cell's brakes, and their mutations are loss-of-function.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-08c55ff6077f"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-10",
+     "text": "Per the two-hit hypothesis, both copies of a tumor suppressor gene must be mutated for cancer to develop; one functional copy can still prevent it.",
+     "qids": [
+      "SURG-SF-P01289_e701cf85b3a954",
+      "SURG-CSV-SURG1SE2F-bb5708cf2b70"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-11",
+     "text": "Proto-oncogenes are normal growth-promoting genes; when mutated or overexpressed they become oncogenes, gain-of-function genes driving non-stop growth (e.g., ras, abl, HER2/neu, c-myc).",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-2cf2289da8c0",
+      "SURG-CSV-SURG1CE4-35c930449063"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-12",
+     "text": "Growth of a tumor mass depends not only on increased cell proliferation but also on the cells' decreased ability to undergo apoptosis.",
+     "qids": [
+      "SURG-SF-P01098_83646aa9595393",
+      "SURG-CSV-SURG1CE4-606b299f26f2"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-13",
+     "text": "Cancer cells exceed Hayflick's limit because telomerase elongates their telomeres, giving them replicative immortality.",
+     "qids": [
+      "SURG-SF-P01298_25654666b888d3",
+      "SURG-CSV-SURG1CE4-c8a4935ee9fa",
+      "SURG-CSV-SURG1SE2F-3862d7073019",
+      "SURG-CSV-SURG1CE4-52447a8829ce"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-14",
+     "text": "Cancer cells 'refuse to die': the survival-advantage hallmarks are resisting apoptosis, genome instability and avoiding immune destruction.",
+     "qids": [
+      "SURG-SF-P01088_83d6c36e7fcc76",
+      "YL2-SURG-B2027-S2-CE4-079",
+      "SURG-SF-P00897_9ea85bd72eece0"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-15",
+     "text": "Tumor cells evade T cells by upregulating PD-L1, which binds PD-1 on activated T cells; PD-L1 is a major target for cancer immunotherapy.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-16",
+     "text": "In the tumor-support hallmarks, the tumor builds its own environment through angiogenesis, tumor-promoting inflammation and altered metabolism.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-dcaba5013549",
+      "SURG-CSV-SURG1CE4-7a415415123b",
+      "YL2-SURG-B2027-S2-CE4-063",
+      "YL2-SURG-B2027-S2-CE4-066"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-17",
+     "text": "Tumor angiogenesis is stimulated by growth factors such as VEGFs and PDGFs, producing leaky, poorly formed vessels that start the metastatic process.",
+     "qids": [
+      "SURG-SF-P01098_9c63925f6e3d09"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-18",
+     "text": "Invasion and metastasis is what makes cancer deadly; spread to other parts of the body means a poor prognosis.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-19",
+     "text": "Organ-specific (preferential) metastasis follows blood flow, as colon cancer to liver via the portal vein, or seed-and-soil, as breast cancer to bone.",
+     "qids": [
+      "SURG-CSV-SURG1CE4-3f411c021530",
+      "SURG-CSV-SURG1SE2F-4c2ff054da6d",
+      "SURG-FULL-C0053",
+      "SURG-CSV-SURG1SE2F-f0d9f0539000"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-20",
+     "text": "Chemical carcinogens include genotoxins (initiate carcinogenesis by mutation), carcinogens (enhance genotoxins) and tumor promoters; viruses cause about 15% of human tumors worldwide.",
+     "qids": [
+      "SURG-FULL-C0678",
+      "SURG-SF-P01091_ed1058ba378c5f",
+      "SURG-CSV-SURG1CE4-c3b1d193e4b8",
+      "SURG-CSV-SURG1CE4-f2ebd5b43c6a"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-21",
+     "text": "Common carcinogens: aflatoxin causes hepatocellular carcinoma, benzene acute non-lymphocytic leukemia, formaldehyde nasopharyngeal cancer and leukemia, asbestos and silica lung and mesothelial cancer.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-5fa73c0e2c90",
+      "SURG-CSV-SURG1CE4-829382eb37ad",
+      "SURG-CSV-SURG1CE4-6c7fff31b05b",
+      "SURG-CSV-SURG1SE2F-8e94b9f30524",
+      "SURG-CSV-SURG1SE2F-108ccbaf9eaf",
+      "SURG-CSV-SURG1CE4-a55920c1a0c2",
+      "SURG-SF-P01092_e72109927faa82",
+      "SURG-CSV-SURG1CE4-176fc792b4db",
+      "SURG-SF-P01289_5af69fe20319a2"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-22",
+     "text": "Infectious carcinogens: H. pylori causes gastric cancer, hepatitis B and C hepatocellular carcinoma, HPV 16/18 cervical and anogenital cancers, HIV-1 Kaposi's sarcoma and non-Hodgkin's lymphoma.",
+     "qids": [
+      "SURG-CSV-SURG1CE4-e878fa844793",
+      "SURG-CSV-SURG1SE2F-2e6341a1f903"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-23",
+     "text": "Hereditary cancer is suggested by unusually young onset, bilateral disease, cancer in the less-affected sex, multiple primaries, clustering in relatives, or association with other conditions.",
+     "qids": [
+      "SURG-SF-P01088_e87ae31963dade",
+      "SURG-SF-P00894_4211a074df276a",
+      "SURG-SF-P01286_e7b370c4deb006"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-24",
+     "text": "Hereditary cancer genes: p53 in Li-Fraumeni, BRCA1/2 in hereditary breast-ovarian cancer, RET in MEN2, APC in FAP, and mismatch repair genes in Lynch syndrome.",
+     "qids": [
+      "SURG-SF-P01089_74968273b81734",
+      "SURG-FULL-C0046",
+      "SURG-CSV-SURG1SE2F-c0104e556e52",
+      "SURG-CSV-SURG1SE2F-620c8d1eff4b",
+      "SURG-FULL-C0047",
+      "SURG-CSV-SURG1SE2F-a1cf10aa8ab4",
+      "SURG-CSV-SURG1SE2F-9cfdf9e7485f"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-25",
+     "text": "Definitive diagnosis of a solid tumor is achieved by biopsy, which gives the histology and grade and is the most important part of cancer diagnosis.",
+     "qids": [
+      "SURG-CSV-SURG1CE4-a8e6be7a0cc8"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-26",
+     "text": "Core needle biopsy obtains tissue (cells and stromal elements), preserving architecture, and is the preferred technique for diagnosing soft tissue lesions.",
+     "qids": [
+      "SURG-CSV-SURG1CE4-846757d1824f",
+      "SURG-CSV-SURG1SE2F-9e7f450f2efb",
+      "SURG-FULL-C1220",
+      "SURG-CSV-SURG1CE4-a8e6be7a0cc8",
+      "SURG-CSV-SURG1CE4-14734147e2cc",
+      "SURG-CSV-PMSCE2-58199f41f787",
+      "SURG-CSV-PMSCE2-7d22c6fbf277"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-27",
+     "text": "Fine needle aspiration cytology, aspirating cells with a small-bore needle, is used to tell whether a lesion such as a thyroid nodule is atypical or malignant.",
+     "qids": [
+      "SURG-SF-P01087_d0ed8cd92e52ed",
+      "SURG-CSV-SURG1SE2F-6076f592d23b",
+      "SURG-CSV-SURG1CE4-fa8843e92010",
+      "SURG-CSV-SURG1CE4-bf9899cb5314",
+      "SURG-CSV-SURG1CE4-14734147e2cc",
+      "SURG-CSV-SURG1CE4-10cbad712c2d"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-28",
+     "text": "PSA is used in prostate cancer to evaluate treatment and monitor recurrence, but it can also be elevated in prostatitis and benign prostatic hyperplasia.",
+     "qids": [
+      "SURG-SF-P01280_37b2df8b5c67ef",
+      "SURG-CSV-SURG1SE2F-80a10a99c0a1"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-29",
+     "text": "CEA is elevated in primary colorectal cancer and some benign conditions; preoperatively it is prognostic and postoperatively it detects recurrence.",
+     "qids": [
+      "SURG-CSV-SURG1CE4-ccb59f4816ae",
+      "SURG-FULL-C1212",
+      "SURG-CSV-SURG1SE2F-c6643518f6a1",
+      "SURG-SF-P01299_81534c080cceed",
+      "SURG-CSV-SURG1CE4-76312ae404cb"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-30",
+     "text": "AFP is elevated in primary liver cancer or germ cell tumors of the ovary or testis; elevated AFP with typical liver imaging is enough to diagnose HCC.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-07af8d30a8e7",
+      "SURG-SF-P01088_d22a8c4424492b",
+      "SURG-CSV-SURG1SE2F-62027af8a0e1",
+      "SURG-FULL-C0054"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-31",
+     "text": "CA 19-9 is the serum tumor marker for pancreatic cancer and is used to follow disease progression.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-efc6b707f48b",
+      "SURG-SF-P00897_8aeb47aaf8d16b",
+      "YL2-SURG-FINALPHOTO-Q027"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-32",
+     "text": "CA 15-3 is the serum tumor marker for advanced or metastatic breast cancer.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-372b7e3e2dd1",
+      "YL2-SURG-B2027-S2-CE4-075",
+      "SURG-CSV-SURG1CE4-3a7b0fd50be2"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-33",
+     "text": "Cancer stages 0 to III are operable with curative intent, while stage IV, with distant spread, is non-operable and managed with palliative intent.",
+     "qids": [
+      "SURG-SF-P00893_dee82df5869da6",
+      "SURG-FULL-C1188",
+      "SURG-CSV-SURG1SE2F-858df47454cc",
+      "SURG-CSV-SURG1SE2F-0df6812acfb0",
+      "SURG-CSV-SURG1SE2F-7aadb3a572af",
+      "YL2-SURG-B2027-S2-CE4-062",
+      "YL2-SURG-BBSE2-P143-Q001",
+      "SURG-SF-P01086_2578968e63f097",
+      "SURG-FULL-C0055",
+      "SURG-SF-P00893_9bf27d69069e9b",
+      "YL2-SURG-B2027-S2-CE4-077",
+      "SURG-CSV-SURG1SE2F-b4552b8cc98e"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-34",
+     "text": "Surgery is the definitive treatment for solid tumors; its goal is oncologic resection—en bloc removal of the primary tumor with negative margins and draining lymph nodes.",
+     "qids": [
+      "SURG-FULL-C1216",
+      "SURG-CSV-SURG1SE2F-90a3f55d75ba",
+      "YL2-SURG-BBSE2-P143-Q001",
+      "SURG-CSV-SURG1CE4-c93af82c5b1a",
+      "SURG-SF-P00892_91b8741567cbdd",
+      "SURG-CSV-SURG1CE4-3fbb151a2b0e",
+      "YL2-SURG-B2027-S2-CE4-073",
+      "SURG-SF-P01282_dd6de11ce91962"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-35",
+     "text": "Modified radical mastectomy removes the breast tumor en bloc with the regional lymph nodes and surrounding normal tissue to obtain negative margins.",
+     "qids": [
+      "SURG-FULL-C1216"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-36",
+     "text": "Radiation therapy should not be given at the same time as chemotherapy because of opposing mechanisms: radiation breaks DNA, while chemotherapy acts on dividing cells.",
+     "qids": [
+      "SURG-CSV-SURG1SE2F-2d20717d0cd5"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-37",
+     "text": "Hormonal therapy blocks naturally occurring hormones to inhibit tumor growth, e.g., tamoxifen for breast cancer and aromatase inhibitors (anastrozole, letrozole) for postmenopausal women.",
+     "qids": [
+      "YL2-SURG-BBSE2-P155-Q060",
+      "SURG-FULL-C0009",
+      "SURG-CSV-SURG1SE2F-a784f698f40e",
+      "SURG-CSV-SURG1CE4-868582e80439",
+      "SURG-CSV-SURG1SE2F-b84787ab0235",
+      "SURG-CSV-SURG1SE2F-6477f7587606",
+      "SURG-FULL-C0051",
+      "SURG-CSV-SURG1CE4-c139fbe73fbd"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-38",
+     "text": "Cancer prevention is the most important part of cancer management.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-39",
+     "text": "As primary prevention, medications can reduce the risk of breast and colon cancers in people at increased risk.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PS08-40",
+     "text": "A cancer is screened if common and recognizable early; the test must be sensitive, specific, safe, inexpensive and acceptable, with benefit outweighing physical and psychological harm.",
+     "qids": [
+      "SURG-CSV-SURG1CE4-9b58b32a4eaa",
+      "SURG-SF-P01105_ab5f0eb949eb23",
+      "SURG-CSV-SURG1SE2F-018ede7a09aa"
+     ],
+     "has2029": false,
+     "gen": []
+    }
+   ]
+  },
+  "SURG::PMS01": {
+   "label": "PMS 01: Surgical Asepsis & Antisepsis",
+   "points": [
+    {
+     "id": "SURG-PMS01-01",
+     "text": "Disinfectants are chemical agents applied to non-living objects, whereas antiseptics are applied to living tissue such as skin.",
+     "qids": [
+      "SURG-CSV-PMSCE1-eb59fbfe7f92",
+      "YL2-SURG-B2029-S1-PMS-CE1-A-26",
+      "YL2-SURG-B2029-S1-PMS-CE1-A-29",
+      "SURG-CSV-PMSCE1-33edcf5f5c9a",
+      "SURG-ROLI-MINI-128007f2-e5b6-499e-8646-9e039d23be57"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS01-02",
+     "text": "Alcohol, used as ethyl or isopropyl alcohol at an optimum bactericidal concentration of 60-90%, does NOT destroy bacterial spores.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS01-03",
+     "text": "Povidone-iodine (Betadine) is the representative iodophor disinfectant/antiseptic, and it can also be used as a mouthwash.",
+     "qids": [
+      "SURG-FULL-C1099"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS01-04",
+     "text": "Hydrogen peroxide, also known as agua oxigenada, can kill bacterial spores, unlike alcohol.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS01-05",
+     "text": "Lysol is the common example given of a phenolic-type chemical disinfectant.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS01-06",
+     "text": "Chlorhexidine, in different concentrations and combinations (e.g., 0.5% in 70% alcohol, with or without tint), is the agent commonly used for patient skin antisepsis.",
+     "qids": [
+      "SURG-CSV-PMSCE1-11adbe01130c",
+      "SURG-CSV-PMSCE1-84b65892da10",
+      "SURG-FULL-C1066"
+     ],
+     "has2029": true,
+     "gen": []
+    }
+   ]
+  },
+  "SURG::PMS02": {
+   "label": "PMS 02: Surgical Hand Preparation, Gloving & Gowning",
+   "points": [
+    {
+     "id": "SURG-PMS02-01",
+     "text": "The OR personal protective equipment checklist includes alcohol-based hand disinfectant, shoe covers, two pairs of gloves, water-repellent coveralls, an N95 or reusable respirator, goggles, a face shield and a head cap.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS02-02",
+     "text": "When donning an N95 mask, a seal check is done by inhaling deeply and exhaling sharply; no air must be able to escape around the mask.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS02-03",
+     "text": "The anesthesiologist wears an OR gown over the coveralls plus another pair of clean gloves whose cuffs cover the cuffs of the OR gown.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS02-04",
+     "text": "Once gowned and gloved, the hands should be kept above the waist and in sight at all times to maintain sterility.",
+     "qids": [
+      "SURG-FULL-C1069",
+      "SURG-CSV-PMSCE1-b1de5c370822"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS02-05",
+     "text": "Only the gown's sleeves (from 2 inches above the elbow to the cuff), its front from table/waist level to 2 inches below the neck, and the surgical gloves are considered sterile.",
+     "qids": [
+      "SURG-FULL-C1087",
+      "SURG-CSV-PMSCE1-ab366a19327a"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS02-06",
+     "text": "When gowning, step back from the table with no objects near the gown, hold it at the shoulders and let it unfold gently without shaking it.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS02-07",
+     "text": "A sterile surface is always required for sterile gloving, since gloves are opened and donned on it.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS02-08",
+     "text": "Wearing protective clothing alone does not guarantee protection; correct use of PPE with proper donning and doffing sequence is critical to prevent staff exposure.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    }
+   ]
+  },
+  "SURG::PMS03": {
+   "label": "PMS 03: Surgical Knot Tying",
+   "points": [
+    {
+     "id": "SURG-PMS03-01",
+     "text": "A surgical knot should not be loose, because a loose knot can result in thicker scar formation.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS03-02",
+     "text": "A surgical knot should not be too tight, because it can decrease or stop local blood circulation, slowing wound healing and leading to suture loosening or insufficiency.",
+     "qids": [
+      "SURG-FULL-C1095"
+     ],
+     "has2029": true,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS03-03",
+     "text": "A knot must be as small as possible to prevent tissue reaction to absorbable sutures and minimize foreign body reaction to nonabsorbable sutures.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS03-04",
+     "text": "Suture ears (the cut ends) should not be too long, because long ears may get infected with microorganisms or get caught in the next suture.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS03-05",
+     "text": "Suture ears should not be cut too short, because short ears carry the possibility of the knot unknotting.",
+     "qids": [
+      "SURG-FULL-C0133",
+      "SURG-CSV-PMSCE1-586753823a39"
+     ],
+     "has2029": false,
+     "gen": []
+    }
+   ]
+  },
+  "SURG::PMS04": {
+   "label": "PMS 04: Wound Care and Dressing",
+   "points": [
+    {
+     "id": "SURG-PMS04-01",
+     "text": "When evaluating a wound for underlying vascular, nerve, tendon, bone or deep organ injury, ancillary tests are used for further investigation.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS04-02",
+     "text": "Povidone-iodine is toxic to healthy tissues, so it is best used diluted (1 part to at least 3-4 parts saline or sterile water) for only a few days, then changed to a milder solution.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS04-03",
+     "text": "Saline and sterile water wound-care solutions (boiled at least 60 seconds, cooled and stored sterile) are safe to use anywhere on the body.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS04-04",
+     "text": "Dakin's solution (5-10 cc liquid bleach per liter of saline) is a better antibacterial than saline but harsher on normal tissue; never use it around the eyes, and it makes wounds smell better.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    }
+   ]
+  },
+  "SURG::PMS05": {
+   "label": "PMS 05: Surgical Instruments",
+   "points": [
+    {
+     "id": "SURG-PMS05-01",
+     "text": "For instrument placement, the instrument tray is positioned on the sterile table and sutures are handled in a sterile manner.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    }
+   ]
+  },
+  "SURG::PMS06": {
+   "label": "PMS 06: Drains, Tubes, and Urinary Catheterization",
+   "points": [
+    {
+     "id": "SURG-PMS06-01",
+     "text": "A fistula is a communication between two spaces; one indication for a drain is to form a controlled fistula (e.g., a T-tube after common bile duct exploration).",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS06-02",
+     "text": "Surgical drains do NOT result in faster wound healing or prevent infection; some types, such as open drains, actually make the wound more prone to infection.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS06-03",
+     "text": "Drain-related infection, especially with open drains, occurs because bacteria use the drain as a bridge to migrate into a body compartment.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS06-04",
+     "text": "Because a drain is a foreign body, the patient may complain of discomfort, pain or slight irritation at the drain.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS06-05",
+     "text": "Passive drains can drain inefficiently: if the fluid does not touch the tip of the tube inside the body, it will not drain.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS06-06",
+     "text": "A drain should not be placed very near an anastomosis or repair, since pressure from it can cause necrosis and anastomotic breakdown; keep distance between drain and anastomotic site.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS06-07",
+     "text": "To avoid erosion of firm drains into hollow organs, place them in the right or left gutter or other dependent areas where fluid accumulates, not adjacent to organs or between intestines.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS06-08",
+     "text": "The T-tube, whose cross-head sits in the common bile duct, is used as temporary postoperative drainage of the bile duct.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS06-09",
+     "text": "Chest tube insertion is done through an incision at the 4th intercostal space along the midaxillary or anterior axillary line.",
+     "qids": [
+      "SURG-SF-P01094_2731c8075b4006",
+      "SURG-CSV-SURG1SE2F-1921867cd526",
+      "SURG-CSV-SURG1CE4-53994529afa9"
+     ],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS06-10",
+     "text": "A chest tube is inserted over the upper border of the rib below to avoid injuring the intercostal vein, artery and nerve running along the rib's lower border.",
+     "qids": [
+      "SURG-FULL-C1007",
+      "SURG-CSV-PMSCE2-733549d52bfc",
+      "SURG-CSV-SURG1SE2F-048cb0a5d809",
+      "SURG-CSV-SURG1CE4-ea5525a71987",
+      "SURG-CSV-SURG1CE4-f6e0552084e4",
+      "SURG-SF-P01094_2731c8075b4006",
+      "SURG-CSV-SURG1CE4-53994529afa9"
+     ],
+     "has2029": false,
+     "gen": []
+    }
+   ]
+  },
+  "SURG::PMS07": {
+   "label": "PMS 07: Biopsy techniques",
+   "points": [
+    {
+     "id": "SURG-PMS07-01",
+     "text": "FNA technique: insert the needle into the tumor, aspirate, make 3-4 passes, then release the suction before pulling out the needle so the specimen stays in the needle, not the syringe barrel.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS07-02",
+     "text": "Fine needle aspiration biopsy uses 22- to 27-gauge needles with a 10 mL syringe, and each needle gauge has its own corresponding hub color.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS07-03",
+     "text": "A biopsy specimen is adequate tissue if it sinks in formalin; a specimen that floats is fat.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    },
+    {
+     "id": "SURG-PMS07-04",
+     "text": "Fine needle, core needle and incisional biopsies are done BEFORE definitive surgery, whereas excisional biopsy is done once you have decided to excise, usually when the impression is benign.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    }
+   ]
+  },
+  "SURG::PMS08": {
+   "label": "PMS 08: Bandaging and Splinting",
+   "points": [
+    {
+     "id": "SURG-PMS08-01",
+     "text": "When bandaging (e.g., the ear), avoid too much pressure to prevent necrosis, blisters and pressure sores, especially in infants and children with thin, delicate skin.",
+     "qids": [],
+     "has2029": false,
+     "gen": []
+    }
+   ]
+  }
+ }
+}

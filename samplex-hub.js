@@ -1646,7 +1646,7 @@
   }
   /* Dec 31: lecturer of each lesson, by batch, from the trans headers
      (samplex-lecturers.json). Shown under the lesson name, above its bar. */
-  var LEC_VER = '3', LECD = null, LECW = false;
+  var LEC_VER = '4', LECD = null, LECW = false;
   function lecHtml(name) {
     if (!LECD) {
       if (!LECW) {

@@ -3963,7 +3963,7 @@
     ],
     "MOCK-RECON-DA77AM-P456-Q141-151.F03-SULFONAMIDE-FOLATE-MECHANISM": [
       {
-        "src": "/usmle/figures/mock-recalls/p60456-3a.jpg",
+        "src": "/usmle/figures/mock-recalls/p60456-301.jpg",
         "phase": "rationale",
         "caption": "First mechanism fragment, cropped from grouped Arabic screenshot.",
         "page": 456,
@@ -3972,7 +3972,7 @@
     ],
     "MOCK-RECON-DA77AM-P456-Q141-151.F04-ISONIAZID-MYCOLIC-ACID": [
       {
-        "src": "/usmle/figures/mock-recalls/p60456-3b.jpg",
+        "src": "/usmle/figures/mock-recalls/p60456-302.jpg",
         "phase": "rationale",
         "caption": "Second mechanism fragment, cropped from grouped Arabic screenshot.",
         "page": 456,
@@ -3999,7 +3999,7 @@
     ],
     "MOCK-RECON-A2014-Q380": [
       {
-        "src": "/usmle/figures/mock-recalls/p60456-6a.jpg",
+        "src": "/usmle/figures/mock-recalls/p60456-601.jpg",
         "phase": "rationale",
         "caption": "Abciximab fragment separated from grouped source screenshot.",
         "page": 456,
@@ -4008,7 +4008,7 @@
     ],
     "MOCK-RECON-V1-Q571": [
       {
-        "src": "/usmle/figures/mock-recalls/p60456-6b.jpg",
+        "src": "/usmle/figures/mock-recalls/p60456-602.jpg",
         "phase": "rationale",
         "caption": "Colchicine mechanism fragment separated from grouped source screenshot.",
         "page": 456,
@@ -4017,7 +4017,7 @@
     ],
     "MOCK-RECON-A2014-Q371": [
       {
-        "src": "/usmle/figures/mock-recalls/p60456-6c.jpg",
+        "src": "/usmle/figures/mock-recalls/p60456-603.jpg",
         "phase": "rationale",
         "caption": "Chemotherapy adverse-effect fragment separated from grouped source screenshot.",
         "page": 456,
@@ -4026,7 +4026,7 @@
     ],
     "MOCK-RECON-DA77AM-P456-Q141-151.F10-GOUT-ALCOHOL-FLARE": [
       {
-        "src": "/usmle/figures/mock-recalls/p60456-7a.jpg",
+        "src": "/usmle/figures/mock-recalls/p60456-701.jpg",
         "phase": "rationale",
         "caption": "Gout fragment separated from grouped source screenshot.",
         "page": 456,
@@ -4035,7 +4035,7 @@
     ],
     "MOCK-RECON-DA77AM-P456-Q141-151.F11-UPJ-OBSTRUCTION-IMAGE": [
       {
-        "src": "/usmle/figures/mock-recalls/p60456-7b.jpg",
+        "src": "/usmle/figures/mock-recalls/p60456-702.jpg",
         "phase": "rationale",
         "caption": "Source urinary tract radiograph and Arabic context.",
         "page": 456,
@@ -4569,7 +4569,7 @@
     ],
     "MOCK-RECON-UNNAMED533-P534-Q23-ELISA-CONCENTRATION": [
       {
-        "src": "/usmle/figures/mock-recalls/unnamed533-p535-q23.png",
+        "src": "/usmle/figures/mock-recalls/p60535-53023.jpg",
         "phase": "question",
         "caption": "Illustrative ELISA calibration curve provided in the recall; not the original exam graph.",
         "page": 535,
@@ -4578,7 +4578,7 @@
     ],
     "MOCK-RECON-UNNAMED533-P537-Q62-RECTOCELE-SPLINTING": [
       {
-        "src": "/usmle/figures/mock-recalls/wood-p559-22229.jpeg",
+        "src": "/usmle/figures/mock-recalls/p60559-22229.jpg",
         "phase": "rationale",
         "caption": "Illustrative posterior vaginal wall bulge included in Wood recall; not the original exam photograph.",
         "page": 559,
@@ -4587,7 +4587,7 @@
     ],
     "MOCK-RECON-WOOD-P562-Q21b-PSOAS-ABSCESS-ACTIVE-FLEXION": [
       {
-        "src": "/usmle/figures/mock-recalls/wood-p563-22316.jpeg",
+        "src": "/usmle/figures/mock-recalls/p60563-22316.jpg",
         "phase": "question",
         "caption": "Source-provided illustrative coronal CT, not the original exam image.",
         "page": 563,
@@ -4596,7 +4596,7 @@
     ],
     "MOCK-RECON-WOOD-P566-Q29-CANDIDIASIS-DIABETES-RISK": [
       {
-        "src": "/usmle/figures/mock-recalls/wood-p566-22371.jpeg",
+        "src": "/usmle/figures/mock-recalls/p60566-22371.jpg",
         "phase": "question",
         "caption": "Source-provided representative Candida microscopy; not the original exam slide.",
         "page": 566,

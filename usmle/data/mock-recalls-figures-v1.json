@@ -4917,6 +4917,33 @@
         "page": 679,
         "sourceItem": "30 August 2017 Q102"
       }
+    ],
+    "MOCK-RECON-HANDWRITTEN692-P696-Q21-AFTERLOAD-PV": [
+      {
+        "src": "/usmle/figures/mock-recalls/p696-q21-pv.jpg",
+        "phase": "question",
+        "caption": "Source-drawn pressure–volume loop with end-systolic slope and numbered points.",
+        "page": 696,
+        "sourceItem": "Handwritten Q21"
+      }
+    ],
+    "MOCK-RECON-HANDWRITTEN692-P695-Q22-COMPETITIVE-ENZYME-TABLE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p696-q22-kinetics.jpg",
+        "phase": "rationale",
+        "caption": "Handwritten approximate kinetics table with annotated half-maximal and maximum velocities; source marks retained for explanation only.",
+        "page": 696,
+        "sourceItem": "Handwritten Q22"
+      }
+    ],
+    "MOCK-RECON-HANDWRITTEN692-P694-Q5-photo004-YOLK-SAC-ULTRASOUND": [
+      {
+        "src": "/usmle/figures/mock-recalls/p694-photo004-q5-us.jpg",
+        "phase": "question",
+        "caption": "Source-drawn ultrasound schematic; original arrow, written answer cropped out.",
+        "page": 694,
+        "sourceItem": "Photograph 004 Q5"
+      }
     ]
   },
   "displayCorrections": {

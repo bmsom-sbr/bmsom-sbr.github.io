@@ -2524,7 +2524,7 @@
      parts. Each part says what it tells you and how it leads to the answer,
      under a small clues → answer diagram. A hand-written breakdown in
      /usmle/breakdown.json replaces the automatic one for that question. */
-  var BD_VER = '9', BD = null, BD_ASKED = false;
+  var BD_VER = '10', BD = null, BD_ASKED = false;
   function bdLoad() {
     if (BD || BD_ASKED) return; BD_ASKED = true;
     try {
@@ -2619,7 +2619,7 @@
     var t = String(seg.t);
     if (/\b(?:biops|histolog|microscop|smear|stain|aspirat\w* shows|specimen|autopsy|gross examination|light microscopy|electron microscopy|immunofluoresc|cytolog|section of|Rosenthal|cells are mixed|cells show)/i.test(t)) return 'p';
     if (/\b(?:x-ray|radiograph|CT scan|\bCT\b|MRI|ultraso|sonograph|echocardiogra|angiogra|imaging|scan of|mammogra|endoscop|colonoscop|bronchoscop|ECG|electrocardiogra|EEG|EMG|doppler)/i.test(t)) return 'i';
-    if (/\b(?:serum|laborator|studies show|blood (?:count|test|culture)|hemoglobin|hematocrit|leukocyte count|platelet count|urinalysis|mg\/dL|mEq\/L|mmol\/L|U\/L|g\/dL|\/mm3|titer|antibod\w* (?:are|is) (?:positive|negative|detected)|arterial blood gas|PCO2|PO2|culture|assay|concentration of|serum concentration|level of|levels? (?:is|are)|PCR)/i.test(t)) return 'l';
+    if (/\b(?:serum|laborator|studies show|blood (?:count|test|culture)|hemoglobin|hematocrit|leukocyte count|platelet count|urinalysis|mg\/dL|mEq\/L|mmol\/L|U\/L|g\/dL|\/mm3|mm\/h|sedimentation|\/\u00b5L|\/\u03bcL|ng\/mL|pg\/mL|IU\/mL|mOsm|titer|antibod\w* (?:are|is) (?:positive|negative|detected)|arterial blood gas|PCO2|PO2|culture|assay|concentration of|serum concentration|(?:serum|plasma|blood) levels?|level of (?!the\b|consciousness)|levels? (?:is|are)|PCR)/i.test(t)) return 'l';
     if (/\b(?:temperature is|pulse is|respirations are|blood pressure is|BMI|examination shows|on examination|physical examination|exam(?:ination)? (?:shows|reveals)|palpat|auscultat|tender|murmur|rash|reflexes|on inspection|appears|is noted|are noted|there is|vital signs|febrile|afebrile|sign is|signs are|pupils?\b|proprioception|vibrat\w* sensation|Romberg|based gait|gait is|motor power|somnolent|oriented to|dysarthri|facial droop|hemiparesis|muscle strength|nystagmus|ptosis|pallor|jaundiced|cyanosis|clubbing|splenomegaly|hepatomegaly|lymphadenopathy|mental status examination|state examination)/i.test(t)) return 'e';
     return 'h';
   }

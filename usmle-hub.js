@@ -2557,7 +2557,9 @@
   }
   function bdAuto(q) {
     var r = q.raw, segs = bdSentences(plain(r.stem));
-    if (segs.length < 3) return null;
+    /* Dec 31: every question gets the annotated case, short ones too. */
+    if (segs.length < 2) return null;
+    var cr0 = r.choiceRationales || {}, ansK = bdKeys([r.choices[q.key], cr0[q.key]].join(' '));
     var parts = bdMainParts(r), rs = bdSentences(parts.main).filter(function (x) { return x.length > 25; });
     var df = {}; rs.forEach(function (x) { Object.keys(bdKeys(x)).forEach(function (k) { df[k] = (df[k] || 0) + 1; }); });
     var used = {}, out = [];
@@ -2574,9 +2576,11 @@
         var n = used[best] !== undefined ? '' : rs[best];
         if (used[best] === undefined) used[best] = i;
         out.push({ t: seg, k: 'clue', n: n, hit: bestHit });
-      } else out.push({ t: seg, k: 'bg', n: '' });
+      } else {
+        var ah = Object.keys(sk).filter(function (k) { return ansK[k] && (df[k] || 0) <= 3; }).slice(0, 4);
+        out.push({ t: seg, k: ah.length ? 'clue' : 'bg', n: '', hit: ah });
+      }
     });
-    if (!out.some(function (x) { return x.k === 'clue'; })) return null;
     return { segs: out, take: parts.edu, auto: true };
   }
   /* Hand-written: k is one letter per part of the stem (c clue, b case
@@ -2637,7 +2641,7 @@
      carries its note right under it, then the clues to answer diagram. */
   function bdData(q) {
     var r = q.raw;
-    if (q.open || plain(r.stem).length < 220) return null;
+    if (q.open || plain(r.stem).length < 80) return null;
     bdLoad();
     var hand = BD && BD[q.id], bd = hand ? bdHand(q, hand) : bdAuto(q);
     return bd && bd.segs.length ? bd : null;

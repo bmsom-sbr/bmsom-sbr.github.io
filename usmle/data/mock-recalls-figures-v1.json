@@ -749,6 +749,13 @@
         "caption": "Study follow-up diagram (approximate chart recreated by the source author).",
         "page": 202,
         "sourceItem": "Aleppo 2014 Q142"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60484-1.jpg",
+        "phase": "rationale",
+        "caption": "Incidence follow-up diagram from Faith occurrence",
+        "page": 484,
+        "sourceItem": "Faith Q6"
       }
     ],
     "MOCK-RECON-ALEP14-P204-HAND-EXTENSOR-FIG": [
@@ -1985,6 +1992,13 @@
         "phase": "rationale",
         "caption": "Labeled source hyperammonemia diagram showing glutamine accumulation in astrocytes",
         "sourceItem": "Unnamed section (p. 317) Q73"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60488-1.jpg",
+        "phase": "rationale",
+        "caption": "Arabic source hepatic encephalopathy fragment",
+        "page": 488,
+        "sourceItem": "Faith Q29"
       }
     ],
     "MOCK-RECON-V1-Q061": [
@@ -4086,6 +4100,121 @@
         "caption": "Original source calcium and PTH graph with reference interval.",
         "page": 479,
         "sourceItem": "Paracetamol 2015 Q61"
+      }
+    ],
+    "MOCK-RECON-FAITH-P483-Q3-READMISSION-ABSOLUTE-VS-RELATIVE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60483-1.jpg",
+        "phase": "question",
+        "caption": "Source readmission table",
+        "page": 483,
+        "sourceItem": "Faith Q3"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60483-2.jpg",
+        "phase": "rationale",
+        "caption": "Accompanying source discussion (not an authenticated key)",
+        "page": 483,
+        "sourceItem": "Faith Q3"
+      }
+    ],
+    "MOCK-RECON-FAITH-P484-Q7-CI-RR-PRECISION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60484-2.jpg",
+        "phase": "rationale",
+        "caption": "Arabic source confidence-interval fragment",
+        "page": 484,
+        "sourceItem": "Faith Q7"
+      }
+    ],
+    "MOCK-RECON-ANUSHA-P220-ALBINISM-TYROSINASE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60486-2.jpg",
+        "phase": "rationale",
+        "caption": "Additional source clinical photograph",
+        "page": 486,
+        "sourceItem": "Faith Q17"
+      }
+    ],
+    "MOCK-RECON-FAITH-P486-Q19-TELOMERASE-TRANSFECTION-GROWTH": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60487-1.jpg",
+        "phase": "question",
+        "caption": "Cell growth versus time",
+        "page": 487,
+        "sourceItem": "Faith Q19"
+      }
+    ],
+    "MOCK-RECON-FAITH-P489-Q34-ENERGY-MACRONUTRIENT-ETHANOL": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60489-1.jpg",
+        "phase": "rationale",
+        "caption": "Arabic numerical source fragment",
+        "page": 489,
+        "sourceItem": "Faith Q34"
+      }
+    ],
+    "MOCK-RECON-FAITH-P489-Q35-GLUCOSE-TOLERANCE-GRAPH": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60489-2.jpg",
+        "phase": "question",
+        "caption": "Glucose production, glycogen concentration, and tolerance curves",
+        "page": 489,
+        "sourceItem": "Faith Q35"
+      }
+    ],
+    "MOCK-RECON-FAITH-P490-Q40-STAPH-AUREUS-GRAM-STAIN-PNEUMONIA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60490-1.jpg",
+        "phase": "question",
+        "caption": "Source sputum Gram stain",
+        "page": 490,
+        "sourceItem": "Faith Q40"
+      }
+    ],
+    "MOCK-RECON-FAITH-P491-Q43-TINEA-CORPORIS-PHOTO": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60491-1.jpg",
+        "phase": "question",
+        "caption": "Source skin lesion photograph",
+        "page": 491,
+        "sourceItem": "Faith Q43"
+      }
+    ],
+    "MOCK-RECON-FAITH-P491-Q44-CHAGAS-ROMANA-VECTOR": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60491-2.jpg",
+        "phase": "question",
+        "caption": "Source peripheral blood smear",
+        "page": 491,
+        "sourceItem": "Faith Q44"
+      }
+    ],
+    "MOCK-RECON-FAITH-P491-Q45-HSV1-ORAL-LESIONS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60491-3.jpg",
+        "phase": "question",
+        "caption": "Representative oral lesion photograph",
+        "page": 491,
+        "sourceItem": "Faith Q45"
+      }
+    ],
+    "MOCK-RECON-FAITH-P492-Q46-EBV-MONONUCLEOSIS-SMEAR-DIAGNOSIS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60492-1.jpg",
+        "phase": "question",
+        "caption": "Source peripheral blood smear",
+        "page": 492,
+        "sourceItem": "Faith Q46"
+      }
+    ],
+    "MOCK-RECON-FAITH-P493-Q56-POTT-DISEASE-SPINAL-TB-EXHIBIT": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60493-1.jpg",
+        "phase": "question",
+        "caption": "Source vertebral gross pathology specimen",
+        "page": 493,
+        "sourceItem": "Faith Q56"
       }
     ]
   },

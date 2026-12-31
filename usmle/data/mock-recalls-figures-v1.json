@@ -1453,6 +1453,13 @@
         "caption": "Source saltatory conduction diagram of myelinated axon and sodium influx at nodes.",
         "page": 268,
         "sourceItem": "Unnamed recall set Q80"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60586-1.jpg",
+        "phase": "question",
+        "caption": "Source-provided neuron diagram with a node of Ranvier indicated; not an authenticated exam figure.",
+        "page": 586,
+        "sourceItem": "Wood Q87"
       }
     ],
     "MOCK-RECON-FA2018REF-P272-Q04-BEDBUG-SECONDARY-INFECTION": [
@@ -2312,6 +2319,13 @@
         "phase": "rationale",
         "caption": "Normal bone compared with Paget bone architecture",
         "sourceItem": "Unnamed section (p. 351) Q8"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p60589-1.jpg",
+        "phase": "rationale",
+        "caption": "Representative distal femoral gross specimen of the tumor discussed in the Wood recall; distinct from the pelvic example in the linked question.",
+        "page": 589,
+        "sourceItem": "Wood Q96"
       }
     ],
     "MOCK-RECON-UNNAMED7-P352-Q9-SEVEN-TRANSMEMBRANE-GPCR": [
@@ -4598,7 +4612,7 @@
         "phase": "question",
         "caption": "Source-provided illustrative coronal CT, not the original exam image.",
         "page": 563,
-        "sourceItem": "Wood Q21b"
+        "sourceItem": "Wood Q21"
       }
     ],
     "MOCK-RECON-WOOD-P566-Q29-CANDIDIASIS-DIABETES-RISK": [
@@ -4616,7 +4630,7 @@
         "phase": "question",
         "caption": "Source-provided illustrative abdominal CT, not the original examination image.",
         "page": 577,
-        "sourceItem": "Wood Q61b"
+        "sourceItem": "Wood Q61"
       }
     ],
     "MOCK-RECON-YELLOW-P301-Q162-CARDIOPULMONARY-SARCOID": [
@@ -4626,6 +4640,24 @@
         "caption": "Source-provided illustrative chest radiograph, not the original exam radiograph.",
         "page": 584,
         "sourceItem": "Wood Q83"
+      }
+    ],
+    "MOCK-RECON-WOOD-P588-Q95-SCAPHOLUNATE-LIGAMENT-INJURY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60588-1.jpg",
+        "phase": "question",
+        "caption": "Source-provided representative wrist radiograph.",
+        "page": 588,
+        "sourceItem": "Wood Q95"
+      }
+    ],
+    "MOCK-RECON-V1-Q514": [
+      {
+        "src": "/usmle/figures/mock-recalls/p60590-1.jpg",
+        "phase": "rationale",
+        "caption": "Representative coronary section with plaque disruption and occluding thrombus. Source annotations are illustrative and not the original recall question letters.",
+        "page": 590,
+        "sourceItem": "Wood Q98"
       }
     ]
   },

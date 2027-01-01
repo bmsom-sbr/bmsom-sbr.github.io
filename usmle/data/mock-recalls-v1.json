@@ -2185,6 +2185,966 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-097",
+   "edition": "MOCK-RECALLS",
+   "item": 97,
+   "discipline": "Pharmacology",
+   "topic": "Gastrointestinal drug effects",
+   "stem": "A researcher exposes gastric mucosal cells to a nonselective cyclooxygenase inhibitor. Which protective action of locally produced prostaglandins is most directly reduced?",
+   "choices": {
+    "A": "Stimulation of pepsinogen secretion",
+    "B": "Activation of parietal cell proton pumps",
+    "C": "Stimulation of mucus and bicarbonate secretion",
+    "D": "Increased secretion of gastrointestinal gastrin"
+   },
+   "key": "C",
+   "rationale": "Gastric prostaglandins promote **<u>mucus and bicarbonate secretion</u>** and help preserve mucosal blood flow. Cyclooxygenase inhibition reduces these protective effects.",
+   "perChoice": {
+    "A": "Pepsinogen contributes to protein digestion, not the principal protective action of mucosal prostaglandins.",
+    "B": "Prostaglandins generally inhibit rather than activate gastric acid secretion.",
+    "C": "Mucus and bicarbonate protect the epithelial surface from acid and pepsin.",
+    "D": "Gastrin promotes acid secretion and is not the main prostaglandin-mediated barrier mechanism."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-098",
+   "edition": "MOCK-RECALLS",
+   "item": 98,
+   "discipline": "Pharmacology",
+   "topic": "Drug metabolism",
+   "stem": "A patient has been stable on a medication that is eliminated almost entirely by hepatic CYP3A4 metabolism. A second drug induces CYP3A4, and the original medication dose is unchanged. Under otherwise unchanged conditions, which effect is expected after induction develops?",
+   "choices": {
+    "A": "Decreased steady-state concentration of the original drug",
+    "B": "Decreased hepatic clearance of the original drug",
+    "C": "Increased elimination half-life of the original drug",
+    "D": "Increased systemic exposure to the original drug"
+   },
+   "key": "A",
+   "rationale": "Enzyme induction increases metabolic clearance of a susceptible substrate. At a fixed dose, this usually **<u>lowers steady-state concentration</u>** and systemic exposure.",
+   "perChoice": {
+    "A": "Increased elimination lowers the concentration achieved with the unchanged dose.",
+    "B": "Induction increases rather than decreases CYP-mediated clearance.",
+    "C": "With unchanged volume of distribution, increased clearance shortens half-life.",
+    "D": "Systemic exposure generally falls when clearance increases."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-099",
+   "edition": "MOCK-RECALLS",
+   "item": 99,
+   "discipline": "Pharmacology",
+   "topic": "Autonomic pharmacology",
+   "stem": "In a laboratory preparation, a competitive antagonist selectively blocks muscarinic M3 receptors in the bladder detrusor muscle. Which physiological effect is expected?",
+   "choices": {
+    "A": "Increased detrusor contraction",
+    "B": "Reduced bladder outlet resistance",
+    "C": "Increased parasympathetic bladder emptying",
+    "D": "Reduced detrusor contraction"
+   },
+   "key": "D",
+   "rationale": "M3 receptors mediate parasympathetic contraction of the **<u>detrusor smooth muscle</u>**, facilitating bladder emptying. Blocking M3 reduces this contraction.",
+   "perChoice": {
+    "A": "M3 blockade inhibits rather than stimulates detrusor contraction.",
+    "B": "Bladder outlet tone is regulated by other pathways; this is not the direct detrusor effect.",
+    "C": "Reduced detrusor contraction impairs rather than enhances emptying.",
+    "D": "Inhibiting M3 signaling decreases contraction of the bladder wall."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-100",
+   "edition": "MOCK-RECALLS",
+   "item": 100,
+   "discipline": "Hematology & oncology",
+   "topic": "Thrombotic microangiopathy",
+   "stem": "A patient develops confusion, petechiae, anemia, and thrombocytopenia. Blood smear shows schistocytes, lactate dehydrogenase is elevated, and prothrombin and activated partial thromboplastin times are normal. Which molecular defect most directly explains platelet-rich microthrombus formation in thrombotic thrombocytopenic purpura?",
+   "choices": {
+    "A": "Reduced activity of factor VIII",
+    "B": "Reduced activity of ADAMTS13",
+    "C": "Increased degradation of fibrinogen by plasmin",
+    "D": "Increased activity of vitamin K epoxide reductase"
+   },
+   "key": "B",
+   "rationale": "Severe deficiency of **<u>ADAMTS13</u>** permits accumulation of ultralarge von Willebrand factor multimers, promoting platelet aggregation in small vessels.",
+   "perChoice": {
+    "A": "Factor VIII deficiency causes an intrinsic coagulation defect rather than platelet-rich microthrombi.",
+    "B": "ADAMTS13 normally cleaves large von Willebrand factor multimers.",
+    "C": "Plasmin-mediated fibrinogen degradation is not the primary pathological mechanism in TTP.",
+    "D": "Vitamin K epoxide reductase supports coagulation factor activation but does not cleave von Willebrand factor."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-101",
+   "edition": "MOCK-RECALLS",
+   "item": 101,
+   "discipline": "Renal",
+   "topic": "Water balance",
+   "stem": "An adult has hypotonic hyponatremia with inappropriately concentrated urine in the setting of inappropriate antidiuretic hormone secretion. Which collecting duct response contributes most directly to the dilutional hyponatremia?",
+   "choices": {
+    "A": "Insertion of aquaporin-2 water channels into the apical membrane",
+    "B": "Removal of aquaporin-2 channels from the apical membrane",
+    "C": "Inhibition of water reabsorption by principal cells",
+    "D": "Reduction of cyclic AMP signaling in principal cells"
+   },
+   "key": "A",
+   "rationale": "Vasopressin activates V2 receptors in renal principal cells, increasing intracellular cyclic AMP and promoting **<u>aquaporin-2 insertion</u>**. Water retention can dilute plasma sodium.",
+   "perChoice": {
+    "A": "Aquaporin-2 insertion increases collecting duct water permeability.",
+    "B": "Removing these channels would reduce water reabsorption.",
+    "C": "Inhibition of collecting duct water reabsorption would promote water loss.",
+    "D": "V2 receptor signaling increases cyclic AMP rather than reducing it."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-102",
+   "edition": "MOCK-RECALLS",
+   "item": 102,
+   "discipline": "Pathology",
+   "topic": "Thyroid disorders",
+   "stem": "A patient develops heat intolerance, weight loss, tremor, and diffuse thyroid enlargement. Laboratory testing shows elevated free thyroxine and suppressed TSH. Which immunologic mechanism most directly explains persistent thyroid stimulation in Graves disease?",
+   "choices": {
+    "A": "Cytotoxic T-cell destruction of thyroid follicles",
+    "B": "Immune complex deposition in thyroid capillaries",
+    "C": "Antibody activation of the TSH receptor",
+    "D": "Antibody blockade of thyroid peroxidase catalytic activity"
+   },
+   "key": "C",
+   "rationale": "In Graves disease, thyroid-stimulating immunoglobulins activate the **<u>TSH receptor</u>**, driving hormone production despite suppression of pituitary TSH.",
+   "perChoice": {
+    "A": "Destructive thyroiditis can temporarily release stored hormone but does not produce sustained receptor activation.",
+    "B": "Immune complex deposition is not the characteristic mechanism of Graves hyperthyroidism.",
+    "C": "Stimulating antibodies mimic TSH by activating its receptor.",
+    "D": "Blockade of hormone-synthetic enzymes would not explain increased synthesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-103",
+   "edition": "MOCK-RECALLS",
+   "item": 103,
+   "discipline": "Reproductive",
+   "topic": "Testicular physiology",
+   "stem": "In an experimental model, selective dysfunction of Sertoli cells causes a marked fall in serum inhibin B while Leydig cell testosterone secretion remains intact. Which pituitary hormone is expected to increase as a result of reduced feedback?",
+   "choices": {
+    "A": "Prolactin",
+    "B": "Adrenocorticotropic hormone",
+    "C": "Luteinizing hormone",
+    "D": "Follicle-stimulating hormone"
+   },
+   "key": "D",
+   "rationale": "**<u>Inhibin B</u>** produced by Sertoli cells selectively suppresses pituitary FSH secretion. Reduced inhibin B removes this negative feedback.",
+   "perChoice": {
+    "A": "Prolactin is not the principal pituitary target of inhibin B.",
+    "B": "ACTH is regulated primarily through the hypothalamic-pituitary-adrenal axis.",
+    "C": "LH is regulated by GnRH and sex steroid feedback; inhibin B primarily regulates FSH.",
+    "D": "FSH increases when inhibin-mediated suppression is lost."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-104",
+   "edition": "MOCK-RECALLS",
+   "item": 104,
+   "discipline": "Microbiology",
+   "topic": "Viral entry",
+   "stem": "A viral isolate infects CD4-positive T cells through the chemokine coreceptor CCR5. In cultured cells, an investigational compound prevents binding to CCR5 without altering reverse transcriptase. Which phase of viral replication is directly inhibited?",
+   "choices": {
+    "A": "Assembly of mature viral particles",
+    "B": "Entry into susceptible host cells",
+    "C": "Integration of viral DNA into host chromosomes",
+    "D": "Cleavage of viral precursor polyproteins"
+   },
+   "key": "B",
+   "rationale": "CCR5 functions as a coreceptor for entry of certain HIV strains. Blocking it interferes with **<u>viral entry</u>** before reverse transcription.",
+   "perChoice": {
+    "A": "Assembly occurs after viral gene expression.",
+    "B": "The interaction between viral envelope proteins and host receptor/coreceptor supports entry.",
+    "C": "Integration is mediated by integrase after reverse transcription.",
+    "D": "Polyprotein cleavage is mediated by the viral protease during maturation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-105",
+   "edition": "MOCK-RECALLS",
+   "item": 105,
+   "discipline": "Microbiology",
+   "topic": "Viral genome replication",
+   "stem": "A virology laboratory introduces purified genomic RNA from an enveloped negative-sense RNA virus into susceptible cells. No viral proteins are synthesized unless a virus-derived enzyme is introduced at the same time. Which activity must be supplied?",
+   "choices": {
+    "A": "Host DNA-dependent RNA polymerase",
+    "B": "Viral integrase",
+    "C": "Viral RNA-dependent RNA polymerase",
+    "D": "Host DNA polymerase"
+   },
+   "key": "C",
+   "rationale": "Negative-sense viral RNA cannot be translated directly. Virions must provide **<u>RNA-dependent RNA polymerase</u>** to synthesize complementary positive-sense messenger RNA.",
+   "perChoice": {
+    "A": "Host DNA-dependent RNA polymerase does not transcribe RNA templates.",
+    "B": "Integrase is used by retroviruses to insert viral DNA into host DNA.",
+    "C": "Viral RNA-dependent RNA polymerase transcribes negative-sense RNA into translatable messenger RNA.",
+    "D": "DNA polymerase synthesizes DNA, not positive-sense viral messenger RNA."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-106",
+   "edition": "MOCK-RECALLS",
+   "item": 106,
+   "discipline": "Immunology",
+   "topic": "Hypersensitivity",
+   "stem": "A sensitized individual develops local wheezing and urticaria within minutes of re-exposure to an allergen. Which molecular event is responsible for rapid release of preformed mast cell mediators?",
+   "choices": {
+    "A": "Cross-linking of FcεRI-bound IgE by allergen",
+    "B": "Binding of IgG immune complexes to neutrophils",
+    "C": "Recognition of antigen by cytotoxic T-cell receptors",
+    "D": "Deposition of complement-containing complexes in vessels"
+   },
+   "key": "A",
+   "rationale": "Immediate hypersensitivity results when allergen cross-links **<u>IgE bound to high-affinity FcεRI</u>** on mast cells, inducing degranulation.",
+   "perChoice": {
+    "A": "Cross-linking receptor-bound IgE rapidly triggers mast cell mediator release.",
+    "B": "IgG immune-complex mechanisms are associated with other inflammatory hypersensitivity processes.",
+    "C": "Cytotoxic T-cell responses generally require cellular activation rather than immediate IgE-dependent degranulation.",
+    "D": "Immune-complex deposition is characteristic of type III hypersensitivity."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-107",
+   "edition": "MOCK-RECALLS",
+   "item": 107,
+   "discipline": "Biochemistry & genetics",
+   "topic": "Glycogen metabolism",
+   "stem": "An adolescent has recurrent muscle pain and myoglobinuria during intense exercise. During a supervised metabolic assessment, skeletal muscle fails to produce the expected rise in lactate after brief anaerobic effort. Which enzyme defect best explains the inability to mobilize muscle glycogen?",
+   "choices": {
+    "A": "Glucose-6-phosphatase",
+    "B": "Muscle glycogen phosphorylase",
+    "C": "Lysosomal acid α-glucosidase",
+    "D": "Liver glycogen phosphorylase"
+   },
+   "key": "B",
+   "rationale": "McArdle disease results from deficiency of **<u>muscle glycogen phosphorylase</u>**, impairing skeletal muscle glycogen breakdown and glycolytic substrate availability during exercise.",
+   "perChoice": {
+    "A": "Glucose-6-phosphatase deficiency affects hepatic glucose release and fasting homeostasis.",
+    "B": "Muscle glycogen phosphorylase releases glucose-1-phosphate from glycogen.",
+    "C": "Acid α-glucosidase deficiency causes lysosomal glycogen accumulation in Pompe disease.",
+    "D": "Liver glycogen phosphorylase deficiency primarily affects hepatic glycogen mobilization."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-108",
+   "edition": "MOCK-RECALLS",
+   "item": 108,
+   "discipline": "Neurology & anatomy",
+   "topic": "Lower-limb innervation",
+   "stem": "A patient develops foot drop following a fracture near the fibular neck. Examination shows weakness of ankle dorsiflexion and eversion with preserved plantar flexion. Which nerve is most likely injured?",
+   "choices": {
+    "A": "Tibial nerve",
+    "B": "Femoral nerve",
+    "C": "Obturator nerve",
+    "D": "Common fibular nerve"
+   },
+   "key": "D",
+   "rationale": "The **<u>common fibular nerve</u>** winds around the fibular neck and supplies the deep and superficial fibular nerves, which mediate dorsiflexion and eversion.",
+   "perChoice": {
+    "A": "Tibial nerve injury primarily impairs plantar flexion and toe flexion.",
+    "B": "The femoral nerve supplies knee extension and sensation over parts of the anterior thigh and medial leg.",
+    "C": "The obturator nerve supplies thigh adduction.",
+    "D": "Common fibular nerve injury can impair both dorsiflexion and eversion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-109",
+   "edition": "MOCK-RECALLS",
+   "item": 109,
+   "discipline": "Physiology",
+   "topic": "Restrictive lung disease",
+   "stem": "A lung tissue sample from a patient with interstitial pulmonary fibrosis is studied in a pressure-volume experiment. Compared with healthy tissue, which relationship between the pressure needed for a given increase in volume and lung compliance is expected?",
+   "choices": {
+    "A": "Lower required pressure and lower compliance",
+    "B": "Lower required pressure and higher compliance",
+    "C": "Higher required pressure and lower compliance",
+    "D": "Higher required pressure and higher compliance"
+   },
+   "key": "C",
+   "rationale": "Fibrotic lungs are stiff. A given change in volume requires a larger change in distending pressure, indicating reduced **<u>compliance (ΔV/ΔP)</u>**.",
+   "perChoice": {
+    "A": "With fixed volume change, a smaller pressure change would indicate higher compliance.",
+    "B": "This pattern describes more easily distensible tissue, not fibrosis.",
+    "C": "A greater pressure change is needed to achieve the same volume increase in stiff lung tissue.",
+    "D": "At a fixed volume change, greater required pressure corresponds to lower compliance."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-110",
+   "edition": "MOCK-RECALLS",
+   "item": 110,
+   "discipline": "Neurology & anatomy",
+   "topic": "Thoracic outlet anatomy",
+   "stem": "While examining an anatomic model of the root of the neck, a student distinguishes structures that pass between the anterior and middle scalene muscles from those that travel in front of the anterior scalene muscle. Which vascular structure passes anterior to the anterior scalene?",
+   "choices": {
+    "A": "Subclavian artery",
+    "B": "Vertebral artery",
+    "C": "Common carotid artery",
+    "D": "Subclavian vein"
+   },
+   "key": "D",
+   "rationale": "The **<u>subclavian vein</u>** passes anterior to the anterior scalene muscle, whereas the subclavian artery passes posterior to it through the interscalene interval with the brachial plexus.",
+   "perChoice": {
+    "A": "The subclavian artery runs posterior to the anterior scalene in the interscalene interval.",
+    "B": "The vertebral artery arises from the subclavian artery and ascends toward the cervical transverse foramina.",
+    "C": "The common carotid artery ascends within the carotid sheath in the neck.",
+    "D": "The subclavian vein traverses the scalene region anterior to the anterior scalene muscle."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-111",
+   "edition": "MOCK-RECALLS",
+   "item": 111,
+   "discipline": "Pathology",
+   "topic": "Cell injury",
+   "stem": "A laboratory examiner samples a wedge-shaped renal infarct several days after occlusion of a segmental end artery. Histology shows eosinophilic anucleate cells with preserved outlines of the original tissue architecture. Which pattern of necrosis is present?",
+   "choices": {
+    "A": "Coagulative necrosis",
+    "B": "Liquefactive necrosis",
+    "C": "Fat necrosis",
+    "D": "Fibrinoid necrosis"
+   },
+   "key": "A",
+   "rationale": "Ischemic infarcts in solid organs other than the brain typically cause **<u>coagulative necrosis</u>**, initially preserving tissue architecture through protein denaturation.",
+   "perChoice": {
+    "A": "Coagulative necrosis produces preserved cellular outlines with loss of nuclei after ischemia.",
+    "B": "Liquefactive necrosis is characteristic of many brain infarcts and abscesses.",
+    "C": "Fat necrosis affects adipose tissue after trauma or pancreatic enzyme release.",
+    "D": "Fibrinoid necrosis is associated with immune-mediated vascular injury and severe hypertension."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-112",
+   "edition": "MOCK-RECALLS",
+   "item": 112,
+   "discipline": "Hematology & oncology",
+   "topic": "Colorectal tumorigenesis",
+   "stem": "A precancerous colonic adenoma contains biallelic loss of APC function. Which downstream signaling change is expected to promote inappropriate epithelial proliferation?",
+   "choices": {
+    "A": "Reduced nuclear accumulation of β-catenin",
+    "B": "Increased nuclear accumulation of β-catenin",
+    "C": "Suppressed transcription of Wnt-responsive genes",
+    "D": "Accelerated degradation of cytoplasmic β-catenin"
+   },
+   "key": "B",
+   "rationale": "APC participates in the β-catenin destruction complex. Loss of APC stabilizes β-catenin, increasing **<u>nuclear Wnt signaling</u>** and proliferation.",
+   "perChoice": {
+    "A": "APC loss allows β-catenin to accumulate rather than reducing it.",
+    "B": "Stabilized β-catenin enters the nucleus and activates Wnt target genes.",
+    "C": "Wnt-responsive transcription increases after loss of APC-mediated regulation.",
+    "D": "The destruction complex becomes less effective, reducing β-catenin degradation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-113",
+   "edition": "MOCK-RECALLS",
+   "item": 113,
+   "discipline": "Physiology",
+   "topic": "Metabolic alkalosis",
+   "stem": "A patient has sustained gastric fluid loss and develops extracellular volume contraction with hypokalemic metabolic alkalosis. Before saline replacement and in the absence of active diuretic use, which urinary laboratory finding most strongly supports chloride depletion?",
+   "choices": {
+    "A": "Markedly increased urinary glucose excretion",
+    "B": "Markedly increased urinary protein excretion",
+    "C": "Low urine chloride concentration",
+    "D": "High urine chloride concentration"
+   },
+   "key": "C",
+   "rationale": "With gastric chloride and volume loss, the kidneys conserve chloride. A **<u>low urine chloride</u>** supports chloride-responsive metabolic alkalosis in this clinical context.",
+   "perChoice": {
+    "A": "Glycosuria indicates abnormal glucose handling, not chloride depletion.",
+    "B": "Proteinuria indicates glomerular or tubular protein-handling abnormalities.",
+    "C": "The chloride-depleted kidney avidly reabsorbs available chloride, reducing urine chloride.",
+    "D": "High urine chloride suggests ongoing renal chloride loss or another cause, such as active diuretic use or mineralocorticoid excess."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-114",
+   "edition": "MOCK-RECALLS",
+   "item": 114,
+   "discipline": "Ethics & communication",
+   "topic": "Medical ethics",
+   "stem": "A fully informed adult with intact decision-making capacity declines an elective procedure after discussing its benefits, risks, and alternatives. The clinical team believes that the procedure would be beneficial. Which ethical principle supports respecting the patient's refusal?",
+   "choices": {
+    "A": "Respect for autonomy",
+    "B": "Distributive justice",
+    "C": "Confidentiality",
+    "D": "Nonmaleficence alone"
+   },
+   "key": "A",
+   "rationale": "A patient with decision-making capacity has the right to make informed decisions about their own treatment, reflecting **<u>respect for autonomy</u>**.",
+   "perChoice": {
+    "A": "Autonomy includes the right to accept or refuse recommended interventions after informed discussion.",
+    "B": "Justice concerns fairness in allocation and treatment.",
+    "C": "Confidentiality protects private information, not the decision itself.",
+    "D": "Nonmaleficence concerns avoiding harm but does not alone establish the right to refuse."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-115",
+   "edition": "MOCK-RECALLS",
+   "item": 115,
+   "discipline": "Biostatistics",
+   "topic": "Diagnostic test performance",
+   "stem": "A diagnostic test is positive in 72 of 90 people who have a disease and positive in 20 of 100 people who do not have the disease. What is the sensitivity of the test?",
+   "choices": {
+    "A": "20%",
+    "B": "72%",
+    "C": "78%",
+    "D": "80%"
+   },
+   "key": "D",
+   "rationale": "Sensitivity is the true-positive rate among affected individuals: **<u>72 ÷ 90 = 80%</u>**.",
+   "perChoice": {
+    "A": "Twenty percent is the false-positive rate among unaffected individuals.",
+    "B": "Seventy-two is the true-positive count, not the percentage of affected individuals.",
+    "C": "Approximately 78% is the positive predictive value in this sample: 72/(72+20).",
+    "D": "Eighty percent of those with disease test positive."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-116",
+   "edition": "MOCK-RECALLS",
+   "item": 116,
+   "discipline": "Pharmacology",
+   "topic": "Antimicrobial mechanisms",
+   "stem": "A bacterial strain acquires resistance to an antibiotic by methylating a site in its 23S ribosomal RNA, decreasing drug binding to the 50S subunit. Which drug class is affected by this classic mechanism?",
+   "choices": {
+    "A": "Fluoroquinolones",
+    "B": "Macrolides",
+    "C": "Sulfonamides",
+    "D": "Aminoglycosides"
+   },
+   "key": "B",
+   "rationale": "Methylation of the 23S rRNA target is a common mechanism of **<u>macrolide resistance</u>**, reducing binding at the bacterial 50S ribosomal subunit.",
+   "perChoice": {
+    "A": "Fluoroquinolones inhibit DNA gyrase and topoisomerase IV.",
+    "B": "Macrolides bind 23S rRNA in the 50S subunit and inhibit protein synthesis.",
+    "C": "Sulfonamides inhibit dihydropteroate synthase.",
+    "D": "Aminoglycosides bind the 30S subunit and affect protein synthesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-117",
+   "edition": "MOCK-RECALLS",
+   "item": 117,
+   "discipline": "Gastrointestinal",
+   "topic": "Bilirubin metabolism",
+   "stem": "A healthy adult has intermittent mild scleral icterus during fasting or illness. Laboratory testing shows a modest isolated increase in unconjugated bilirubin, normal aminotransferases, and no evidence of hemolysis. Which mechanism best explains this pattern?",
+   "choices": {
+    "A": "Failure of biliary copper excretion",
+    "B": "Reduced activity of bilirubin UDP-glucuronosyltransferase",
+    "C": "Complete obstruction of extrahepatic bile flow",
+    "D": "Increased hepatic uptake of unconjugated bilirubin"
+   },
+   "key": "B",
+   "rationale": "Gilbert syndrome reflects reduced bilirubin conjugation by **<u>UGT1A1</u>**, causing mild intermittent unconjugated hyperbilirubinemia.",
+   "perChoice": {
+    "A": "Impaired copper excretion is associated with Wilson disease.",
+    "B": "Reduced UGT1A1 activity limits bilirubin conjugation, particularly during physiologic stress.",
+    "C": "Biliary obstruction usually produces conjugated hyperbilirubinemia.",
+    "D": "Increased uptake would favor bilirubin clearance rather than cause this pattern."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-118",
+   "edition": "MOCK-RECALLS",
+   "item": 118,
+   "discipline": "Renal",
+   "topic": "Proximal tubular dysfunction",
+   "stem": "A patient has normal serum glucose but persistent glucose in the urine, low phosphate, and normal-anion-gap metabolic acidosis. Testing demonstrates excessive urinary loss of several amino acids. Which nephron segment has generalized transport dysfunction?",
+   "choices": {
+    "A": "Thin descending limb",
+    "B": "Macula densa",
+    "C": "Cortical collecting duct",
+    "D": "Proximal convoluted tubule"
+   },
+   "key": "D",
+   "rationale": "Fanconi syndrome is generalized dysfunction of the **<u>proximal tubule</u>**, causing urinary loss of glucose, phosphate, amino acids, and bicarbonate.",
+   "perChoice": {
+    "A": "The descending limb primarily permits water movement and is not the major site of these solute transport processes.",
+    "B": "The macula densa senses distal tubular sodium chloride delivery.",
+    "C": "The collecting duct regulates final water, potassium, and acid handling, not bulk filtered glucose and amino acid reclamation.",
+    "D": "The proximal tubule normally reabsorbs most filtered bicarbonate and nearly all filtered glucose and amino acids."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-119",
+   "edition": "MOCK-RECALLS",
+   "item": 119,
+   "discipline": "Immunology",
+   "topic": "Antibody diversification",
+   "stem": "In a lymph node germinal center, activated B cells repeatedly mutate immunoglobulin variable-region DNA and change the constant region of their heavy chain. Loss of which enzyme would directly impair both somatic hypermutation and class-switch recombination?",
+   "choices": {
+    "A": "Terminal deoxynucleotidyl transferase",
+    "B": "Myeloperoxidase",
+    "C": "Activation-induced cytidine deaminase",
+    "D": "Adenosine deaminase"
+   },
+   "key": "C",
+   "rationale": "**<u>Activation-induced cytidine deaminase (AID)</u>** introduces cytidine deamination events that initiate somatic hypermutation and class-switch recombination in activated B cells.",
+   "perChoice": {
+    "A": "TdT adds nucleotides at junctions during early antigen receptor gene rearrangement.",
+    "B": "Myeloperoxidase contributes to neutrophil microbial killing.",
+    "C": "AID initiates DNA changes required for both B-cell diversification processes.",
+    "D": "Adenosine deaminase is involved in purine metabolism; its deficiency can cause severe combined immunodeficiency."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-120",
+   "edition": "MOCK-RECALLS",
+   "item": 120,
+   "discipline": "Microbiology",
+   "topic": "Bacterial virulence",
+   "stem": "A microbiology laboratory isolates an encapsulated, α-hemolytic gram-positive diplococcus that is optochin-sensitive. Which virulence factor most directly allows the organism to resist uptake by phagocytes?",
+   "choices": {
+    "A": "Polysaccharide capsule",
+    "B": "Lipopolysaccharide lipid A",
+    "C": "Endospore formation",
+    "D": "Intracellular actin polymerization"
+   },
+   "key": "A",
+   "rationale": "The polysaccharide capsule of **<u>Streptococcus pneumoniae</u>** impairs opsonophagocytosis and is an important virulence determinant.",
+   "perChoice": {
+    "A": "The capsule interferes with efficient phagocytic clearance.",
+    "B": "Gram-positive organisms lack lipopolysaccharide lipid A.",
+    "C": "S. pneumoniae does not form endospores.",
+    "D": "Actin-based intracellular motility is associated with certain other pathogens, such as Listeria."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-121",
+   "edition": "MOCK-RECALLS",
+   "item": 121,
+   "discipline": "Microbiology",
+   "topic": "Parasitic infections",
+   "stem": "A patient who lived for years in a tropical region develops a severe disseminated helminth infection during immunosuppressive therapy. Larvae are detected in stool and respiratory specimens. Which feature allows Strongyloides stercoralis infection to persist for decades without repeated outside exposure?",
+   "choices": {
+    "A": "Obligate replication within erythrocytes",
+    "B": "Persistent division of adult worms in the bloodstream",
+    "C": "Long-term dormancy of eggs in skeletal muscle",
+    "D": "An autoinfection cycle within the host"
+   },
+   "key": "D",
+   "rationale": "**<u>Strongyloides autoinfection</u>** occurs when infective larvae develop within or near the intestinal tract and penetrate host tissues, permitting persistent infection without new environmental exposure.",
+   "perChoice": {
+    "A": "Replication in erythrocytes is characteristic of malaria parasites, not Strongyloides.",
+    "B": "The adult parasitic worms inhabit intestinal mucosa rather than multiplying in the bloodstream.",
+    "C": "Encysted muscle larvae are characteristic of other helminths, not the main persistence mechanism here.",
+    "D": "Autoinfection enables chronic infection and can accelerate during immunosuppression."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-122",
+   "edition": "MOCK-RECALLS",
+   "item": 122,
+   "discipline": "Reproductive",
+   "topic": "Adrenal steroid synthesis",
+   "stem": "A newborn with an adrenal steroid synthesis disorder has low cortisol, low aldosterone, increased androgen production, and markedly elevated 17-hydroxyprogesterone. Deficiency of which enzyme best accounts for this biochemical profile?",
+   "choices": {
+    "A": "11β-hydroxylase",
+    "B": "21-hydroxylase",
+    "C": "17α-hydroxylase",
+    "D": "Aromatase"
+   },
+   "key": "B",
+   "rationale": "Classical salt-wasting congenital adrenal hyperplasia due to **<u>21-hydroxylase deficiency</u>** reduces cortisol and aldosterone synthesis and increases androgen precursors, including 17-hydroxyprogesterone.",
+   "perChoice": {
+    "A": "11β-hydroxylase deficiency causes accumulation of deoxycorticosterone, often causing hypertension.",
+    "B": "21-hydroxylase deficiency impairs cortisol and mineralocorticoid synthesis and increases androgen production.",
+    "C": "17α-hydroxylase deficiency reduces sex steroid synthesis rather than increasing androgens.",
+    "D": "Aromatase converts androgens into estrogens and does not directly cause this cortisol and aldosterone pattern."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-123",
+   "edition": "MOCK-RECALLS",
+   "item": 123,
+   "discipline": "Physiology",
+   "topic": "Valvular hemodynamics",
+   "stem": "A patient with chronic severe aortic regurgitation develops a wide arterial pulse pressure. Which hemodynamic change most directly contributes to the reduction in aortic diastolic pressure?",
+   "choices": {
+    "A": "Backward flow from the aorta into the left ventricle during diastole",
+    "B": "Increased resistance to flow across the aortic valve during systole",
+    "C": "Reduced ventricular end-diastolic volume from impaired filling",
+    "D": "Backward flow from the left ventricle into the left atrium during systole"
+   },
+   "key": "A",
+   "rationale": "In aortic regurgitation, blood returns from the aorta into the left ventricle during **<u>diastole</u>**, accelerating the fall in aortic diastolic pressure.",
+   "perChoice": {
+    "A": "An incompetent aortic valve allows diastolic runoff into the ventricle.",
+    "B": "Systolic outflow resistance is characteristic of aortic stenosis.",
+    "C": "Regurgitation generally increases left ventricular volume loading.",
+    "D": "Systolic flow into the left atrium describes mitral regurgitation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-124",
+   "edition": "MOCK-RECALLS",
+   "item": 124,
+   "discipline": "Neurology & anatomy",
+   "topic": "Synaptic transmission",
+   "stem": "In an isolated neuromuscular preparation, a toxin reduces the amplitude of evoked end-plate potentials. However, the amplitude of individual spontaneous miniature end-plate potentials and postsynaptic responsiveness to applied acetylcholine remain unchanged. Which alteration best explains these findings?",
+   "choices": {
+    "A": "Reduced sensitivity of postsynaptic acetylcholine receptors",
+    "B": "Reduced acetylcholine content per synaptic vesicle",
+    "C": "Reduced number of vesicles released by each nerve impulse",
+    "D": "Increased acetylcholine receptor desensitization"
+   },
+   "key": "C",
+   "rationale": "Preserved miniature end-plate potential amplitude indicates that the response to an individual quantum of transmitter is intact. Smaller evoked responses indicate reduced **<u>quantal content</u>**, consistent with fewer vesicles released.",
+   "perChoice": {
+    "A": "Reduced postsynaptic receptor sensitivity would decrease miniature potential amplitude and responses to applied acetylcholine.",
+    "B": "Reduced transmitter per vesicle would be expected to decrease individual miniature responses.",
+    "C": "Fewer vesicles released per action potential reduce the summed evoked response despite preserved quantal amplitude.",
+    "D": "Postsynaptic desensitization would alter responses to applied acetylcholine."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-125",
+   "edition": "MOCK-RECALLS",
+   "item": 125,
+   "discipline": "Pharmacology",
+   "topic": "Opioid receptor pharmacology",
+   "stem": "A researcher studies a receptor antagonist that promptly displaces a μ-opioid receptor agonist and reverses its signaling without activating the receptor itself. Which drug best exemplifies this property?",
+   "choices": {
+    "A": "Morphine",
+    "B": "Fentanyl",
+    "C": "Buprenorphine",
+    "D": "Naloxone"
+   },
+   "key": "D",
+   "rationale": "**<u>Naloxone</u>** is an opioid receptor antagonist that competes with opioid agonists without activating opioid receptors.",
+   "perChoice": {
+    "A": "Morphine is a μ-opioid receptor agonist.",
+    "B": "Fentanyl is a potent μ-opioid receptor agonist.",
+    "C": "Buprenorphine has partial μ-opioid agonist activity.",
+    "D": "Naloxone antagonizes opioid receptors and reverses agonist signaling."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-126",
+   "edition": "MOCK-RECALLS",
+   "item": 126,
+   "discipline": "Hematology & oncology",
+   "topic": "Coagulation pathway",
+   "stem": "A child has recurrent spontaneous bleeding into large joints. Laboratory testing shows normal platelet count and prothrombin time but prolonged activated partial thromboplastin time that corrects on mixing with normal plasma. Factor VIII activity is markedly decreased. Which coagulation step is directly impaired?",
+   "choices": {
+    "A": "Conversion of plasminogen to plasmin",
+    "B": "Activation of factor X by factors VIIIa and IXa",
+    "C": "Activation of factor X by tissue factor and VIIa",
+    "D": "Cross-linking of fibrin by activated factor XIII"
+   },
+   "key": "B",
+   "rationale": "Factor VIII is a cofactor for activated factor IX in the **<u>intrinsic tenase complex</u>**, which activates factor X. Deficiency causes hemophilia A.",
+   "perChoice": {
+    "A": "Plasminogen activation is part of fibrinolysis.",
+    "B": "Factor VIIIa supports factor IXa-mediated activation of factor X.",
+    "C": "Tissue factor–VIIa activates factor X through the extrinsic pathway, which remains functional in isolated factor VIII deficiency.",
+    "D": "Factor XIII cross-links fibrin after thrombin-mediated fibrin formation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-127",
+   "edition": "MOCK-RECALLS",
+   "item": 127,
+   "discipline": "Biochemistry & genetics",
+   "topic": "Amino acid metabolism",
+   "stem": "An infant with persistent hyperphenylalaninemia is found to have normal phenylalanine hydroxylase protein but defective regeneration of its required pterin cofactor. Which additional biochemical process may be impaired by this cofactor deficiency?",
+   "choices": {
+    "A": "Conversion of glucose to glucose-6-phosphate",
+    "B": "Conversion of methylmalonyl-CoA to succinyl-CoA",
+    "C": "Hydroxylation of tyrosine during dopamine synthesis",
+    "D": "Conversion of homocysteine to cystathionine"
+   },
+   "key": "C",
+   "rationale": "Tetrahydrobiopterin (BH4) is required by phenylalanine hydroxylase as well as **<u>tyrosine and tryptophan hydroxylases</u>** in neurotransmitter synthesis.",
+   "perChoice": {
+    "A": "Hexokinase uses ATP, not BH4.",
+    "B": "Methylmalonyl-CoA mutase requires adenosylcobalamin.",
+    "C": "Tyrosine hydroxylase requires BH4 to produce L-DOPA, a precursor of dopamine.",
+    "D": "Cystathionine β-synthase requires pyridoxal phosphate."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-128",
+   "edition": "MOCK-RECALLS",
+   "item": 128,
+   "discipline": "Hematology & oncology",
+   "topic": "Tumor angiogenesis",
+   "stem": "A growing experimental tumor develops regions of reduced oxygen tension. Tumor cells in these regions stabilize hypoxia-inducible transcription factors and stimulate endothelial sprouting in surrounding tissue. Which secreted mediator most directly promotes this vascular response?",
+   "choices": {
+    "A": "Vascular endothelial growth factor",
+    "B": "Granulocyte colony-stimulating factor",
+    "C": "Platelet factor 4 (CXCL4 chemokine)",
+    "D": "Interferon-α (type I interferon)"
+   },
+   "key": "A",
+   "rationale": "Hypoxia stabilizes HIF-dependent transcription and increases production of **<u>vascular endothelial growth factor (VEGF)</u>**, which promotes new blood vessel growth.",
+   "perChoice": {
+    "A": "VEGF stimulates endothelial cell proliferation and angiogenesis.",
+    "B": "G-CSF primarily stimulates production and maturation of neutrophils, rather than driving the described endothelial sprouting.",
+    "C": "Platelet factor 4 may inhibit angiogenesis rather than serving as the principal hypoxia-induced proangiogenic factor.",
+    "D": "Interferon-α has immunomodulatory and antiproliferative activities and is not the principal signal described."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-129",
+   "edition": "MOCK-RECALLS",
+   "item": 129,
+   "discipline": "Biochemistry & genetics",
+   "topic": "Hormone signaling",
+   "stem": "In cultured adipocytes, insulin binding causes receptor autophosphorylation and downstream phosphorylation of intracellular insulin receptor substrates. Which type of receptor initiates this signaling cascade?",
+   "choices": {
+    "A": "Ligand-gated ion channel",
+    "B": "G protein-coupled receptor",
+    "C": "Intracellular nuclear receptor",
+    "D": "Receptor tyrosine kinase"
+   },
+   "key": "D",
+   "rationale": "The insulin receptor is a **<u>receptor tyrosine kinase</u>** whose intrinsic kinase activity triggers phosphorylation cascades following insulin binding.",
+   "perChoice": {
+    "A": "Ion channels generate signaling through ion movement rather than receptor tyrosine autophosphorylation.",
+    "B": "Many hormones use GPCRs, but the insulin receptor has intrinsic kinase activity.",
+    "C": "Nuclear receptors primarily regulate gene transcription after binding certain lipophilic hormones.",
+    "D": "Autophosphorylation of tyrosine residues is characteristic of the insulin receptor."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-130",
+   "edition": "MOCK-RECALLS",
+   "item": 130,
+   "discipline": "Microbiology",
+   "topic": "Foodborne illness",
+   "stem": "Several people develop abrupt nausea and vomiting shortly after eating a cooked rice dish that had been held at room temperature before reheating. Symptoms resolve quickly, and there is little fever. Which bacterial mechanism most directly explains this short incubation syndrome?",
+   "choices": {
+    "A": "Invasion of colonic epithelial cells",
+    "B": "Ingestion of a preformed emetic toxin",
+    "C": "Replication within gallbladder macrophages",
+    "D": "Production of a toxin only after intestinal colonization"
+   },
+   "key": "B",
+   "rationale": "The emetic form of Bacillus cereus food poisoning is caused by ingestion of a **<u>preformed heat-stable toxin</u>**, producing vomiting after a short incubation.",
+   "perChoice": {
+    "A": "Invasive colitis typically has a longer incubation and may cause fever or bloody diarrhea.",
+    "B": "Preformed toxin explains the rapid onset following contaminated food.",
+    "C": "Intracellular bacterial persistence is not the mechanism of abrupt foodborne emesis.",
+    "D": "Toxin production after intestinal colonization generally requires an incubation period longer than that associated with the preformed emetic toxin."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-131",
+   "edition": "MOCK-RECALLS",
+   "item": 131,
+   "discipline": "Physiology",
+   "topic": "Environmental respiratory physiology",
+   "stem": "A healthy volunteer ascends rapidly to an elevation where barometric pressure is markedly reduced. Arterial oxygen tension falls, but pulmonary gas exchange remains normal. Which mechanism explains the low arterial oxygen tension?",
+   "choices": {
+    "A": "Decreased inspired partial pressure of oxygen",
+    "B": "Increased anatomic dead space from vascular obstruction",
+    "C": "Right-to-left shunting through nonventilated lung units",
+    "D": "Impaired diffusion from thickened alveolar septa"
+   },
+   "key": "A",
+   "rationale": "At high altitude, the fraction of oxygen in air is essentially unchanged, but reduced barometric pressure lowers **<u>inspired oxygen partial pressure</u>**, reducing alveolar and arterial PO₂.",
+   "perChoice": {
+    "A": "Reduced inspired oxygen pressure explains hypoxemia despite normal pulmonary function.",
+    "B": "Vascular obstruction causes ventilation-perfusion mismatch rather than the described environmental reduction in inspired pressure.",
+    "C": "A right-to-left shunt bypasses oxygenation and is not necessary to explain the altitude finding.",
+    "D": "Thickened septa cause a diffusion impairment, which is not described."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-132",
+   "edition": "MOCK-RECALLS",
+   "item": 132,
+   "discipline": "Biostatistics",
+   "topic": "Likelihood ratios",
+   "stem": "A screening test has sensitivity of 90% and specificity of 80%. What is its positive likelihood ratio?",
+   "choices": {
+    "A": "0.125",
+    "B": "1.125",
+    "C": "4.5",
+    "D": "9.0"
+   },
+   "key": "C",
+   "rationale": "The positive likelihood ratio is **<u>sensitivity ÷ (1 − specificity)</u>**, giving 0.90 ÷ 0.20 = 4.5.",
+   "perChoice": {
+    "A": "0.125 is the negative likelihood ratio: (1 − sensitivity)/specificity.",
+    "B": "1.125 comes from dividing sensitivity directly by specificity, which is not LR+.",
+    "C": "A positive likelihood ratio of 4.5 follows from dividing 0.90 by the false-positive rate of 0.20.",
+    "D": "The denominator must be 0.20 rather than 0.10."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-133",
+   "edition": "MOCK-RECALLS",
+   "item": 133,
+   "discipline": "MSK & skin",
+   "topic": "Cutaneous neoplasms",
+   "stem": "An older adult has a slowly enlarging pearly papule with surface telangiectasias on a sun-exposed area of the face. Biopsy reveals nests of basaloid cells with peripheral palisading. Which diagnosis best fits these findings?",
+   "choices": {
+    "A": "Squamous cell carcinoma",
+    "B": "Basal cell carcinoma",
+    "C": "Seborrheic keratosis",
+    "D": "Malignant melanoma"
+   },
+   "key": "B",
+   "rationale": "**<u>Basal cell carcinoma</u>** commonly develops on sun-exposed skin and shows basaloid tumor nests with peripheral palisading.",
+   "perChoice": {
+    "A": "Squamous cell carcinoma more typically shows atypical squamous cells and keratinization.",
+    "B": "A pearly telangiectatic lesion with basaloid palisading is characteristic of basal cell carcinoma.",
+    "C": "Seborrheic keratosis is a benign epidermal lesion often showing horn cysts.",
+    "D": "Melanoma is a malignant melanocytic lesion and does not typically show basaloid palisading."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-134",
+   "edition": "MOCK-RECALLS",
+   "item": 134,
+   "discipline": "Neurology & anatomy",
+   "topic": "Muscular dystrophy",
+   "stem": "A boy has progressive proximal muscle weakness, elevated serum creatine kinase, and difficulty rising from the floor. Genetic testing demonstrates an out-of-frame deletion resulting in absence of a protein linking the muscle cytoskeleton to the cell membrane-associated complex. Which protein is absent?",
+   "choices": {
+    "A": "Desmin",
+    "B": "Titin",
+    "C": "Dystrophin",
+    "D": "Troponin I"
+   },
+   "key": "C",
+   "rationale": "Duchenne muscular dystrophy is usually caused by an out-of-frame mutation leading to absent functional **<u>dystrophin</u>**, making the sarcolemma vulnerable to contraction-induced injury.",
+   "perChoice": {
+    "A": "Desmin is an intermediate filament protein; it is not the protein classically absent in Duchenne muscular dystrophy.",
+    "B": "Titin contributes to sarcomere organization and elasticity.",
+    "C": "Dystrophin links the actin cytoskeleton to the dystrophin-associated glycoprotein complex.",
+    "D": "Troponin I regulates actin-myosin interactions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-135",
+   "edition": "MOCK-RECALLS",
+   "item": 135,
+   "discipline": "Hematology & oncology",
+   "topic": "Iron homeostasis",
+   "stem": "An adult has progressive iron overload due to a pathogenic HFE variant. Compared with the normal response to increased body iron stores, which regulatory change most directly contributes to continued intestinal absorption?",
+   "choices": {
+    "A": "Inappropriately low hepcidin activity",
+    "B": "Increased degradation of intestinal ferroportin",
+    "C": "Reduced export of iron from enterocytes",
+    "D": "Increased sequestration of iron in enterocytes"
+   },
+   "key": "A",
+   "rationale": "HFE-associated hereditary hemochromatosis involves inadequate **<u>hepcidin</u>** signaling relative to iron stores, allowing continued ferroportin-mediated iron export into the bloodstream.",
+   "perChoice": {
+    "A": "Hepcidin is inappropriately low relative to excess iron, promoting absorption.",
+    "B": "Hepcidin-induced ferroportin degradation would reduce iron export and oppose overload.",
+    "C": "Reduced enterocyte iron export would decrease systemic absorption.",
+    "D": "Retention of iron within enterocytes would limit transfer into circulation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-136",
+   "edition": "MOCK-RECALLS",
+   "item": 136,
+   "discipline": "Ethics & communication",
+   "topic": "Clinical research ethics",
+   "stem": "A research team plans a randomized trial comparing two accepted treatments. The available evidence does not establish that one treatment is superior, and qualified clinicians reasonably disagree about which to prefer. Which ethical concept most directly supports random assignment?",
+   "choices": {
+    "A": "Therapeutic misconception",
+    "B": "Undue influence",
+    "C": "Selection bias",
+    "D": "Clinical equipoise"
+   },
+   "key": "D",
+   "rationale": "**<u>Clinical equipoise</u>** is genuine uncertainty within the expert community about the comparative merits of interventions, supporting ethical randomization when other requirements are met.",
+   "perChoice": {
+    "A": "Therapeutic misconception occurs when participants misunderstand research as individualized treatment.",
+    "B": "Undue influence impairs voluntary choice rather than justifying randomized allocation.",
+    "C": "Selection bias is an unwanted systematic difference in enrolled or assigned groups.",
+    "D": "Genuine expert uncertainty provides an ethical basis for comparing accepted interventions in a trial."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
   }
  ]
 }

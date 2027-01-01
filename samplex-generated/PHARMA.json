@@ -7854,7 +7854,7 @@
           "topic": "Autonomic Nervous System",
           "lectureLabel": "Autonomic Nervous System",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 8-year-old male with cerebral palsy weighing 20 kg drools constantly, soaking his shirts. Recommended dose: 0.04 mg/kg/dose three times a day. Preparation: 1 mg/5 mL oral solution. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "stem": "PRESCRIPTION\n\nA 8-year-old male with cerebral palsy weighing 20 kg drools constantly, soaking his shirts. Choose the most appropriate drug and write a complete prescription good for one month.",
           "choices": {
             "A": "Glycopyrrolate 1 mg/5 mL oral solution, 4 mL three times a day",
             "B": "Pilocarpine 5 mg/tab one tablet three times a day",
@@ -7862,7 +7862,7 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Glycopyrrolate 1 mg/5 mL oral solution, 4 mL three times a day",
-          "rationale": "**<u>Glycopyrrolate 1 mg/5 mL oral solution, 4 mL three times a day</u>**. Glycopyrrolate does not cross the blood-brain barrier; watch for constipation and urinary retention. 4 mL x 3 x 30 days = 360 mL.",
+          "rationale": "**<u>Glycopyrrolate 1 mg/5 mL oral solution, 4 mL three times a day</u>**. Glycopyrrolate does not cross the blood-brain barrier; watch for constipation and urinary retention. 4 mL x 3 x 30 days = 360 mL. Dosing used: recommended dose: 0.04 mg/kg/dose three times a day. Preparation: 1 mg/5 mL oral solution.",
           "choiceRationales": {
             "A": "A quaternary antimuscarinic reduces salivation with little effect on the brain; 0.04 mg/kg x 20 kg = 0.8 mg = 4 mL.",
             "B": "A muscarinic agonist increases salivation.",
@@ -11853,7 +11853,7 @@
           "topic": "Autacoids",
           "lectureLabel": "Autacoids",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 10-year-old male weighing 30 kg has chronic urticaria with itching at night. Recommended dose: 0.25 mg/kg/day in 3 divided doses. Preparation: 2 mg/5 mL syrup. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "stem": "PRESCRIPTION\n\nA 10-year-old male weighing 30 kg has chronic urticaria with itching at night. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
           "choices": {
             "A": "Ondansetron 4 mg/5 mL syrup, 5 mL three times a day",
             "B": "Cyproheptadine 2 mg/5 mL syrup, 6.25 mL three times a day",
@@ -11861,7 +11861,7 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Cyproheptadine 2 mg/5 mL syrup, 6.25 mL three times a day",
-          "rationale": "**<u>Cyproheptadine 2 mg/5 mL syrup, 6.25 mL three times a day</u>**. Cyproheptadine also increases appetite and is used for serotonin syndrome; 6.25 mL x 3 x 14 days = 262.5 mL, so one 270 mL bottle is dispensed.",
+          "rationale": "**<u>Cyproheptadine 2 mg/5 mL syrup, 6.25 mL three times a day</u>**. Cyproheptadine also increases appetite and is used for serotonin syndrome; 6.25 mL x 3 x 14 days = 262.5 mL, so one 270 mL bottle is dispensed. Dosing used: recommended dose: 0.25 mg/kg/day in 3 divided doses. Preparation: 2 mg/5 mL syrup.",
           "choiceRationales": {
             "A": "A 5-HT3 blocker with no antihistamine effect.",
             "B": "An H1 and 5-HT2 blocker relieves itch; 0.25 mg/kg x 30 kg = 7.5 mg/day, 2.5 mg per dose = 6.25 mL.",
@@ -12028,7 +12028,7 @@
           "topic": "Autacoids",
           "lectureLabel": "Autacoids",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 6-year-old female weighing 20 kg has an itchy allergic rash from a new soap. Recommended dose: 0.35 mg/kg/day in 4 divided doses. Preparation: 2 mg/5 mL syrup. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "stem": "PRESCRIPTION\n\nA 6-year-old female weighing 20 kg has an itchy allergic rash from a new soap. Choose the most appropriate drug and write a complete prescription good for 5 days.",
           "choices": {
             "A": "Promethazine 5 mg/5 mL syrup, 5 mL four times a day",
             "B": "Ondansetron 4 mg/5 mL syrup, 5 mL four times a day",
@@ -12036,7 +12036,7 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Chlorpheniramine 2 mg/5 mL syrup, 4.4 mL four times a day",
-          "rationale": "**<u>Chlorpheniramine 2 mg/5 mL syrup, 4.4 mL four times a day</u>**. Chlorpheniramine is a mildly sedating alkylamine antihistamine; 4.4 mL x 4 x 5 days = 88 mL, so one 90 mL bottle is dispensed.",
+          "rationale": "**<u>Chlorpheniramine 2 mg/5 mL syrup, 4.4 mL four times a day</u>**. Chlorpheniramine is a mildly sedating alkylamine antihistamine; 4.4 mL x 4 x 5 days = 88 mL, so one 90 mL bottle is dispensed. Dosing used: recommended dose: 0.35 mg/kg/day in 4 divided doses. Preparation: 2 mg/5 mL syrup.",
           "choiceRationales": {
             "A": "A phenothiazine antihistamine with stronger sedation and respiratory risks in children.",
             "B": "A 5-HT3 blocker with no antihistamine effect.",
@@ -16064,7 +16064,7 @@
           "topic": "NSAIDs, Analgesia and Anesthesia",
           "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 7-year-old female weighing 20 kg has fever of 39 C and a sore ear from acute otitis media. Recommended dose: 10 mg/kg/dose every 6 to 8 hours. Preparation: 100 mg/5 mL suspension. Choose the most appropriate drug and write a complete prescription good for 3 days.",
+          "stem": "PRESCRIPTION\n\nA 7-year-old female weighing 20 kg has fever of 39 C and a sore ear from acute otitis media. Choose the most appropriate drug and write a complete prescription good for 3 days.",
           "choices": {
             "A": "Aspirin 80 mg/tab three tablets every 8 hours",
             "B": "Ibuprofen 100 mg/5 mL suspension, 10 mL every 8 hours as needed",
@@ -16072,7 +16072,7 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Ibuprofen 100 mg/5 mL suspension, 10 mL every 8 hours as needed",
-          "rationale": "**<u>Ibuprofen 100 mg/5 mL suspension, 10 mL every 8 hours as needed</u>**. Ibuprofen is a safe pediatric antipyretic; aspirin is avoided in children because of Reye syndrome.",
+          "rationale": "**<u>Ibuprofen 100 mg/5 mL suspension, 10 mL every 8 hours as needed</u>**. Ibuprofen is a safe pediatric antipyretic; aspirin is avoided in children because of Reye syndrome. Dosing used: recommended dose: 10 mg/kg/dose every 6 to 8 hours. Preparation: 100 mg/5 mL suspension.",
           "choiceRationales": {
             "A": "Aspirin in children with a viral illness can cause Reye syndrome.",
             "B": "A propionic acid NSAID reduces fever and pain; 10 mg/kg x 20 kg = 200 mg = 10 mL.",
@@ -18885,7 +18885,7 @@
           "topic": "Anticonvulsants",
           "lectureLabel": "Anticonvulsants",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 40-year-old male with focal seizures with secondary generalization has been seizure-free on phenytoin and needs a refill. He has no rash or gum problems. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "stem": "PRESCRIPTION\n\nA 40-year-old male with focal seizures with secondary generalization has been seizure-free for a year on an old hydantoin antiseizure drug taken once a day at bedtime and needs a refill. He has no rash or gum problems. Choose the most appropriate drug and write a complete prescription good for one month.",
           "choices": {
             "A": "Ethosuximide 250 mg/cap three capsules once a day",
             "B": "Phenytoin sodium 100 mg/cap three capsules once a day at bedtime",
@@ -18920,7 +18920,7 @@
           "topic": "Anticonvulsants",
           "lectureLabel": "Anticonvulsants",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 1-year-old female weighing 10 kg has recurrent seizures that started in the newborn period. Recommended maintenance dose: 5 mg/kg/day once a day. Preparation: 20 mg/5 mL elixir. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "stem": "PRESCRIPTION\n\nA 1-year-old female weighing 10 kg has recurrent seizures that started in the newborn period. Choose the most appropriate drug and write a complete prescription good for one month.",
           "choices": {
             "A": "Ethosuximide 250 mg/5 mL syrup, 5 mL once a day",
             "B": "Phenobarbital 20 mg/5 mL elixir, 12.5 mL once a day",
@@ -18928,7 +18928,7 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Phenobarbital 20 mg/5 mL elixir, 12.5 mL once a day",
-          "rationale": "**<u>Phenobarbital 20 mg/5 mL elixir, 12.5 mL once a day</u>**. Phenobarbital is a long-acting barbiturate and a strong CYP inducer; 12.5 mL x 30 days = 375 mL.",
+          "rationale": "**<u>Phenobarbital 20 mg/5 mL elixir, 12.5 mL once a day</u>**. Phenobarbital is a long-acting barbiturate and a strong CYP inducer; 12.5 mL x 30 days = 375 mL. Dosing used: recommended maintenance dose: 5 mg/kg/day once a day. Preparation: 20 mg/5 mL elixir.",
           "choiceRationales": {
             "A": "Treats only absence seizures, which infants do not have.",
             "B": "A barbiturate that prolongs GABA-A chloride channel opening; 5 mg/kg x 10 kg = 50 mg = 12.5 mL.",
@@ -19620,7 +19620,7 @@
           "topic": "Anticonvulsants",
           "lectureLabel": "Anticonvulsants",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 1-year-old male weighing 8 kg has infantile spasms from tuberous sclerosis. Recommended starting dose: 50 mg/kg/day in 2 divided doses. Preparation: 500 mg powder sachet dissolved in 10 mL water (50 mg/mL). Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "stem": "PRESCRIPTION\n\nA 1-year-old male weighing 8 kg has infantile spasms from tuberous sclerosis. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
           "choices": {
             "A": "Ethosuximide 250 mg/5 mL syrup, 2 mL twice a day",
             "B": "Carbamazepine 100 mg/5 mL suspension, 2 mL twice a day",
@@ -19628,7 +19628,7 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Vigabatrin 500 mg sachet, dissolve in 10 mL water and give 4 mL twice a day",
-          "rationale": "**<u>Vigabatrin 500 mg sachet, dissolve in 10 mL water and give 4 mL twice a day</u>**. Vigabatrin causes permanent visual field loss, so vision is monitored; a fresh sachet is mixed for each dose.",
+          "rationale": "**<u>Vigabatrin 500 mg sachet, dissolve in 10 mL water and give 4 mL twice a day</u>**. Vigabatrin causes permanent visual field loss, so vision is monitored; a fresh sachet is mixed for each dose. Dosing used: recommended starting dose: 50 mg/kg/day in 2 divided doses. Preparation: 500 mg powder sachet dissolved in 10 mL water (50 mg/mL).",
           "choiceRationales": {
             "A": "An absence seizure drug with no role in infantile spasms.",
             "B": "Can worsen infantile spasms.",
@@ -22413,7 +22413,7 @@
           "topic": "Psychopharmacology Drugs",
           "lectureLabel": "Psychopharmacology Drugs",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 40-year-old male with schizophrenia stops his tablets often and relapses. He responded well to fluphenazine before. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "stem": "PRESCRIPTION\n\nA 40-year-old male with schizophrenia stops his tablets often and relapses. He responded well before to a high-potency typical antipsychotic that also comes as a monthly long-acting injection. Choose the most appropriate drug and write a complete prescription good for one month.",
           "choices": {
             "A": "Chlorpromazine 25 mg/tab one tablet three times a day",
             "B": "Fluoxetine 20 mg/cap one capsule once a day",
@@ -26265,7 +26265,7 @@
           "topic": "Respiratory Drugs",
           "lectureLabel": "Respiratory Drugs",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 8-year-old female weighing 25 kg has acute bronchitis with thick phlegm. Recommended dose: 1.2 to 1.6 mg/kg/day in 3 divided doses. Preparation: 15 mg/5 mL syrup. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "stem": "PRESCRIPTION\n\nA 8-year-old female weighing 25 kg has acute bronchitis with thick phlegm. Choose the most appropriate drug and write a complete prescription good for 5 days.",
           "choices": {
             "A": "Dextromethorphan 15 mg/5 mL syrup, 4 mL three times a day",
             "B": "Theophylline 200 mg SR/tab one tablet twice a day",
@@ -26273,7 +26273,7 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Ambroxol 15 mg/5 mL syrup, 4 mL three times a day",
-          "rationale": "**<u>Ambroxol 15 mg/5 mL syrup, 4 mL three times a day</u>**. Ambroxol is the active metabolite of bromhexine.",
+          "rationale": "**<u>Ambroxol 15 mg/5 mL syrup, 4 mL three times a day</u>**. Ambroxol is the active metabolite of bromhexine. Dosing used: recommended dose: 1.2 to 1.6 mg/kg/day in 3 divided doses. Preparation: 15 mg/5 mL syrup.",
           "choiceRationales": {
             "A": "Suppressing a productive cough traps secretions.",
             "B": "Not used for bronchitis in children.",
@@ -28224,7 +28224,7 @@
           "topic": "Adrenocorticosteroids",
           "lectureLabel": "Adrenocorticosteroids",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 3-year-old male weighing 14 kg has croup with a barking cough and stridor only when crying. Recommended dose: 0.15 mg/kg once. Preparation: 0.5 mg/5 mL elixir. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "stem": "PRESCRIPTION\n\nA 3-year-old male weighing 14 kg has croup with a barking cough and stridor only when crying. Choose the most appropriate drug and write a complete prescription good for one day.",
           "choices": {
             "A": "Hydrocortisone 10 mg/tab one tablet three times a day for 5 days",
             "B": "Fludrocortisone 0.1 mg/tab one tablet once a day",
@@ -28232,7 +28232,7 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Dexamethasone 0.5 mg/5 mL elixir, 21 mL as a single dose",
-          "rationale": "**<u>Dexamethasone 0.5 mg/5 mL elixir, 21 mL as a single dose</u>**. Dexamethasone has no mineralocorticoid activity and a long biologic half-life, so one dose is enough for mild croup.",
+          "rationale": "**<u>Dexamethasone 0.5 mg/5 mL elixir, 21 mL as a single dose</u>**. Dexamethasone has no mineralocorticoid activity and a long biologic half-life, so one dose is enough for mild croup. Dosing used: recommended dose: 0.15 mg/kg once. Preparation: 0.5 mg/5 mL elixir.",
           "choiceRationales": {
             "A": "Short-acting and needs many doses; a single long-acting dose is standard.",
             "B": "A mineralocorticoid with almost no anti-inflammatory action.",
@@ -28329,7 +28329,7 @@
           "topic": "Adrenocorticosteroids",
           "lectureLabel": "Adrenocorticosteroids",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 6-year-old female weighing 20 kg has an acute asthma exacerbation that improved after salbutamol in the clinic. Recommended dose: 1 mg/kg/day once a day. Preparation: 15 mg/5 mL syrup. Choose the most appropriate drug and write a complete prescription good for 3 days.",
+          "stem": "PRESCRIPTION\n\nA 6-year-old female weighing 20 kg has an acute asthma exacerbation that improved after salbutamol in the clinic. Choose the most appropriate drug and write a complete prescription good for 3 days.",
           "choices": {
             "A": "Fludrocortisone 0.1 mg/tab one tablet once a day",
             "B": "Prednisolone 15 mg/5 mL syrup, 6.7 mL once a day",
@@ -28337,7 +28337,7 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Prednisolone 15 mg/5 mL syrup, 6.7 mL once a day",
-          "rationale": "**<u>Prednisolone 15 mg/5 mL syrup, 6.7 mL once a day</u>**. Prednisolone does not need liver activation, unlike prednisone, and is preferred in liver disease.",
+          "rationale": "**<u>Prednisolone 15 mg/5 mL syrup, 6.7 mL once a day</u>**. Prednisolone does not need liver activation, unlike prednisone, and is preferred in liver disease. Dosing used: recommended dose: 1 mg/kg/day once a day. Preparation: 15 mg/5 mL syrup.",
           "choiceRationales": {
             "A": "A mineralocorticoid with no effect on asthma inflammation.",
             "B": "The active form of prednisone, given as a syrup to children; 1 mg/kg x 20 kg = 20 mg.",
@@ -28469,7 +28469,7 @@
           "topic": "Adrenocorticosteroids",
           "lectureLabel": "Adrenocorticosteroids",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 35-year-old male has primary adrenal insufficiency. Hydrocortisone is out of stock and his doctor switches to cortisone acetate. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "stem": "PRESCRIPTION\n\nA 35-year-old male has primary adrenal insufficiency. Hydrocortisone is out of stock, and his doctor wants another short-acting oral glucocorticoid with mineralocorticoid activity, split into a morning and an afternoon dose. Choose the most appropriate drug and write a complete prescription good for one month.",
           "choices": {
             "A": "Cortisone acetate 25 mg/tab one tablet in the morning and half a tablet in the afternoon",
             "B": "Dexamethasone 0.5 mg/tab one tablet once a day",
@@ -34193,7 +34193,7 @@
           "topic": "Diuretics",
           "lectureLabel": "Diuretics",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 58-year-old female with hypertension is well controlled on hydrochlorothiazide 25 mg once a day, but her potassium has dropped to 3.2 mmol/L. Her kidney function is normal and she takes no ACE inhibitor. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "stem": "PRESCRIPTION\n\nA 58-year-old female with hypertension is well controlled on a thiazide, but her potassium has dropped to 3.2 mmol/L. Her kidney function is normal and she takes no ACE inhibitor. Choose the most appropriate drug and write a complete prescription good for one month.",
           "choices": {
             "A": "Furosemide 40 mg/tab one tablet once a day in the morning",
             "B": "Triamterene 37.5 mg + hydrochlorothiazide 25 mg/tab one tablet once a day",
@@ -37446,7 +37446,7 @@
           "topic": "Antihypertensives",
           "lectureLabel": "Antihypertensives",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 70-year-old male has hypertension and limited income. His doctor adds low-dose reserpine to his thiazide. He has no depression or peptic ulcer. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "stem": "PRESCRIPTION\n\nA 70-year-old male has hypertension and limited income. His doctor adds a very cheap once-daily drug that depletes stored norepinephrine to his thiazide. He has no depression or peptic ulcer. Choose the most appropriate drug and write a complete prescription good for one month.",
           "choices": {
             "A": "Minoxidil 5 mg/tab one tablet once a day",
             "B": "Reserpine 0.1 mg/tab one tablet once a day",
@@ -39860,7 +39860,7 @@
           "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
           "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 50-year-old male has very high triglycerides and low HDL and cannot take fibrates. His doctor adds extended-release niacin. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "stem": "PRESCRIPTION\n\nA 50-year-old male has very high triglycerides and low HDL and cannot take fibrates. His doctor adds a vitamin that lowers VLDL release and raises HDL, taken at bedtime to lessen flushing. Choose the most appropriate drug and write a complete prescription good for one month.",
           "choices": {
             "A": "Cholestyramine 4 g sachet, one sachet twice a day",
             "B": "Niacin 500 mg ER/tab one tablet at bedtime",
@@ -40315,7 +40315,7 @@
           "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
           "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 50-year-old female has triglycerides of 600 mg/dL. She takes no statin. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "stem": "PRESCRIPTION\n\nA 50-year-old female has triglycerides of 650 mg/dL. She takes no statin. Choose the most appropriate drug and write a complete prescription good for one month.",
           "choices": {
             "A": "Cholestyramine 4 g sachet, one sachet twice a day",
             "B": "Gemfibrozil 600 mg/tab one tablet twice a day 30 minutes before meals",
@@ -40560,7 +40560,7 @@
           "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
           "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 45-year-old male has familial hypercholesterolemia with LDL of 140 mg/dL despite a maximum statin and ezetimibe. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male has familial hypercholesterolemia with LDL of 160 mg/dL despite a maximum statin and ezetimibe. Choose the most appropriate drug and write a complete prescription good for one month.",
           "choices": {
             "A": "Evolocumab 140 mg/mL prefilled pen, inject subcutaneously every 2 weeks",
             "B": "Niacin 500 mg ER/tab one tablet at bedtime",
@@ -43680,7 +43680,7 @@
           "topic": "Anti-Arrythmic Drugs",
           "lectureLabel": "Anti-Arrythmic Drugs",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 40-year-old male has Brugada syndrome with recurrent shocks from his defibrillator. His cardiologist adds quinidine. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "stem": "PRESCRIPTION\n\nA 40-year-old male has Brugada syndrome with recurrent shocks from his defibrillator. His cardiologist adds an oral class IA drug that blocks the transient outward potassium current. Choose the most appropriate drug and write a complete prescription good for one month.",
           "choices": {
             "A": "Quinidine sulfate 200 mg/tab one tablet three times a day",
             "B": "Flecainide 100 mg/tab one tablet twice a day",
@@ -45047,7 +45047,7 @@
           "topic": "Generalities of Antibiotic Therapy",
           "lectureLabel": "Generalities of Antibiotic Therapy",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 25-year-old female has uncomplicated cystitis with dysuria and frequency. She is not pregnant, has no sulfa allergy, and local E. coli resistance to co-trimoxazole is below 20%. Choose the most appropriate drug and write a complete prescription good for 3 days.",
+          "stem": "PRESCRIPTION\n\nA 25-year-old female has uncomplicated cystitis with dysuria and frequency. She is not pregnant, has no sulfa allergy, and local E. coli resistance to the sulfonamide-trimethoprim combination is below 20%. Choose the most appropriate drug and write a complete prescription good for 3 days.",
           "choices": {
             "A": "Cloxacillin 500 mg/cap one capsule four times a day",
             "B": "Azithromycin 500 mg/tab one tablet once a day",
@@ -47769,7 +47769,7 @@
           "topic": "Specific Antimicrobials",
           "lectureLabel": "Specific Antimicrobials",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 30-year-old female is pregnant at 20 weeks with asymptomatic bacteriuria from an ampicillin-sensitive Enterococcus faecalis. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female is pregnant at 20 weeks with asymptomatic bacteriuria from Enterococcus faecalis sensitive to aminopenicillins. Choose the most appropriate drug and write a complete prescription good for one week.",
           "choices": {
             "A": "Ciprofloxacin 500 mg/tab one tablet twice a day",
             "B": "Ampicillin 500 mg/cap one capsule four times a day on an empty stomach",
@@ -47804,7 +47804,7 @@
           "topic": "Specific Antimicrobials",
           "lectureLabel": "Specific Antimicrobials",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 45-year-old male has H. pylori peptic ulcer disease. Local clarithromycin resistance is below 15% and he has no penicillin allergy. Choose the most appropriate drug and write a complete prescription good for 14 days.",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male has H. pylori peptic ulcer disease. Local macrolide resistance is below 15% and he has no penicillin allergy. You are writing the antibiotic that goes with amoxicillin and a PPI in standard triple therapy. Choose the most appropriate drug and write a complete prescription good for 14 days.",
           "choices": {
             "A": "Vancomycin 125 mg/cap one capsule four times a day",
             "B": "Doxycycline 100 mg/cap one capsule twice a day",
@@ -47874,7 +47874,7 @@
           "topic": "Specific Antimicrobials",
           "lectureLabel": "Specific Antimicrobials",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 1-year-old male weighing 6 kg has pertussis confirmed by PCR. Recommended dose: 40 mg/kg/day in 4 divided doses. Preparation: 200 mg/5 mL suspension. Choose the most appropriate drug and write a complete prescription good for 14 days.",
+          "stem": "PRESCRIPTION\n\nA 1-year-old male weighing 6 kg has pertussis confirmed by PCR. Choose the most appropriate drug and write a complete prescription good for 14 days.",
           "choices": {
             "A": "Erythromycin ethylsuccinate 200 mg/5 mL suspension, 1.5 mL four times a day",
             "B": "Tetracycline 250 mg/cap one capsule four times a day",
@@ -47882,7 +47882,7 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Erythromycin ethylsuccinate 200 mg/5 mL suspension, 1.5 mL four times a day",
-          "rationale": "**<u>Erythromycin ethylsuccinate 200 mg/5 mL suspension, 1.5 mL four times a day</u>**. Erythromycin in infants under 1 month is linked to pyloric stenosis, so azithromycin is preferred in neonates.",
+          "rationale": "**<u>Erythromycin ethylsuccinate 200 mg/5 mL suspension, 1.5 mL four times a day</u>**. Erythromycin in infants under 1 month is linked to pyloric stenosis, so azithromycin is preferred in neonates. Dosing used: recommended dose: 40 mg/kg/day in 4 divided doses. Preparation: 200 mg/5 mL suspension.",
           "choiceRationales": {
             "A": "A macrolide effective against Bordetella pertussis; 40 mg/kg x 6 kg = 240 mg/day.",
             "B": "Stains teeth in young children.",
@@ -47909,7 +47909,7 @@
           "topic": "Specific Antimicrobials",
           "lectureLabel": "Specific Antimicrobials",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 20-year-old male has moderate inflammatory acne on his face and back. He is not allergic to tetracyclines. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "stem": "PRESCRIPTION\n\nA 20-year-old male has moderate inflammatory acne on his face and back. He has no drug allergies and needs an oral antibiotic that also reduces inflammation in acne. Choose the most appropriate drug and write a complete prescription good for one month.",
           "choices": {
             "A": "Ampicillin 500 mg/cap one capsule four times a day",
             "B": "Tetracycline 250 mg/cap one capsule twice a day on an empty stomach",
@@ -47944,7 +47944,7 @@
           "topic": "Specific Antimicrobials",
           "lectureLabel": "Specific Antimicrobials",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 10-year-old female weighing 30 kg has impetigo over several areas. Recommended dose: 25 mg/kg/day in 4 divided doses. Preparation: 250 mg/5 mL suspension. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "stem": "PRESCRIPTION\n\nA 10-year-old female weighing 30 kg has impetigo over several areas. Choose the most appropriate drug and write a complete prescription good for one week.",
           "choices": {
             "A": "Ciprofloxacin 250 mg/tab one tablet twice a day",
             "B": "Nitrofurantoin 25 mg/5 mL suspension, 5 mL four times a day",
@@ -47952,7 +47952,7 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Cephalexin 250 mg/5 mL suspension, 3.75 mL four times a day",
-          "rationale": "**<u>Cephalexin 250 mg/5 mL suspension, 3.75 mL four times a day</u>**. Localized impetigo is treated with topical mupirocin; extensive cases need oral therapy.",
+          "rationale": "**<u>Cephalexin 250 mg/5 mL suspension, 3.75 mL four times a day</u>**. Localized impetigo is treated with topical mupirocin; extensive cases need oral therapy. Dosing used: recommended dose: 25 mg/kg/day in 4 divided doses. Preparation: 250 mg/5 mL suspension.",
           "choiceRationales": {
             "A": "Poor staphylococcal and streptococcal coverage and avoided in children.",
             "B": "Reaches useful levels only in the urine, not the skin.",
@@ -48014,7 +48014,7 @@
           "topic": "Specific Antimicrobials",
           "lectureLabel": "Specific Antimicrobials",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 4-year-old female weighing 15 kg has acute otitis media that failed amoxicillin. Recommended dose: 40 mg/kg/day in 2 divided doses. Preparation: 250 mg/5 mL suspension. Choose the most appropriate drug and write a complete prescription good for 10 days.",
+          "stem": "PRESCRIPTION\n\nA 4-year-old female weighing 15 kg has acute otitis media that failed amoxicillin. Choose the most appropriate drug and write a complete prescription good for 10 days.",
           "choices": {
             "A": "Amoxicillin 250 mg/5 mL suspension, 6 mL twice a day",
             "B": "Ciprofloxacin 250 mg/tab one tablet twice a day",
@@ -48022,7 +48022,7 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Cefaclor 250 mg/5 mL suspension, 6 mL twice a day",
-          "rationale": "**<u>Cefaclor 250 mg/5 mL suspension, 6 mL twice a day</u>**. Cefaclor is linked to serum sickness-like reactions in children.",
+          "rationale": "**<u>Cefaclor 250 mg/5 mL suspension, 6 mL twice a day</u>**. Cefaclor is linked to serum sickness-like reactions in children. Dosing used: recommended dose: 40 mg/kg/day in 2 divided doses. Preparation: 250 mg/5 mL suspension.",
           "choiceRationales": {
             "A": "The drug that already failed.",
             "B": "Weak against S. pneumoniae and avoided in young children.",
@@ -50758,7 +50758,7 @@
           "topic": "Anti-Mycobacterials, Anti-Fungals",
           "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 45-year-old female with TB meningitis finished intensive phase. Her physician continues ethambutol with the other first-line drugs and wants visual acuity monitored. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "stem": "PRESCRIPTION\n\nA 45-year-old female with TB meningitis finished intensive phase. Her physician continues the first-line drug that needs monthly visual acuity and red-green color checks. Choose the most appropriate drug and write a complete prescription good for one month.",
           "choices": {
             "A": "Griseofulvin 500 mg/tab one tablet once a day",
             "B": "Ethambutol 400 mg/tab three tablets once a day",
@@ -50863,7 +50863,7 @@
           "topic": "Anti-Mycobacterials, Anti-Fungals",
           "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 7-year-old male weighing 25 kg has tinea capitis with patchy hair loss. Recommended dose: 20 mg/kg/day once a day. Preparation: 125 mg/5 mL suspension. Choose the most appropriate drug and write a complete prescription good for 6 weeks.",
+          "stem": "PRESCRIPTION\n\nA 7-year-old male weighing 25 kg has tinea capitis with patchy hair loss. Choose the most appropriate drug and write a complete prescription good for 6 weeks.",
           "choices": {
             "A": "Clotrimazole 1% cream, apply twice a day",
             "B": "Griseofulvin microsize 125 mg/5 mL suspension, 20 mL once a day with a fatty meal",
@@ -50871,7 +50871,7 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Griseofulvin microsize 125 mg/5 mL suspension, 20 mL once a day with a fatty meal",
-          "rationale": "**<u>Griseofulvin microsize 125 mg/5 mL suspension, 20 mL once a day with a fatty meal</u>**. Fatty food increases griseofulvin absorption; it is a CYP inducer and teratogenic.",
+          "rationale": "**<u>Griseofulvin microsize 125 mg/5 mL suspension, 20 mL once a day with a fatty meal</u>**. Fatty food increases griseofulvin absorption; it is a CYP inducer and teratogenic. Dosing used: recommended dose: 20 mg/kg/day once a day. Preparation: 125 mg/5 mL suspension.",
           "choiceRationales": {
             "A": "Topical azoles cannot reach the hair shaft in tinea capitis.",
             "B": "It binds microtubules and deposits in keratin precursor cells; 20 mg/kg x 25 kg = 500 mg.",
@@ -51108,7 +51108,7 @@
           "topic": "Anti-Mycobacterials, Anti-Fungals",
           "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 38-year-old male has multidrug-resistant tuberculosis. His TB specialist includes ethionamide in the regimen. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "stem": "PRESCRIPTION\n\nA 38-year-old male has multidrug-resistant tuberculosis. His TB specialist adds an oral second-line drug related to isoniazid that can cause hypothyroidism and GI upset. Choose the most appropriate drug and write a complete prescription good for one month.",
           "choices": {
             "A": "Isoniazid 300 mg/tab one tablet once a day",
             "B": "Rifampicin 600 mg/cap one capsule once a day",
@@ -51143,7 +51143,7 @@
           "topic": "Anti-Mycobacterials, Anti-Fungals",
           "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 30-year-old female has multidrug-resistant tuberculosis with no psychiatric history. Her TB specialist adds cycloserine. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female has multidrug-resistant tuberculosis with no psychiatric history. Her TB specialist adds an oral second-line drug that blocks cell wall synthesis but can cause psychosis and seizures. Choose the most appropriate drug and write a complete prescription good for one month.",
           "choices": {
             "A": "Cycloserine 250 mg/cap one capsule twice a day",
             "B": "Isoniazid 300 mg/tab one tablet once a day",
@@ -51388,7 +51388,7 @@
           "topic": "Anti-Mycobacterials, Anti-Fungals",
           "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 30-year-old male has leprosy and cannot take dapsone because of hemolysis. His physician uses minocycline as an alternative. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male has leprosy and cannot take dapsone because of hemolysis. His physician uses an oral tetracycline active against M. leprae as an alternative. Choose the most appropriate drug and write a complete prescription good for one month.",
           "choices": {
             "A": "Isoniazid 300 mg/tab one tablet once a day",
             "B": "Ethambutol 400 mg/tab three tablets once a day",
@@ -52887,7 +52887,7 @@
           "topic": "Antivirals",
           "lectureLabel": "Antivirals",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 0-year-old male was born to a mother with HIV on treatment with a suppressed viral load. He weighs 3 kg. Recommended dose: 4 mg/kg every 12 hours. Preparation: 10 mg/mL syrup. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "stem": "PRESCRIPTION\n\nA 0-year-old male was born to a mother with HIV on treatment with a suppressed viral load. He weighs 3 kg. Choose the most appropriate drug and write a complete prescription good for one month.",
           "choices": {
             "A": "Zidovudine 10 mg/mL syrup, 1.2 mL every 12 hours",
             "B": "Efavirenz 50 mg/cap one capsule once a day",
@@ -52895,7 +52895,7 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Zidovudine 10 mg/mL syrup, 1.2 mL every 12 hours",
-          "rationale": "**<u>Zidovudine 10 mg/mL syrup, 1.2 mL every 12 hours</u>**. Zidovudine causes anemia and neutropenia.",
+          "rationale": "**<u>Zidovudine 10 mg/mL syrup, 1.2 mL every 12 hours</u>**. Zidovudine causes anemia and neutropenia. Dosing used: recommended dose: 4 mg/kg every 12 hours. Preparation: 10 mg/mL syrup.",
           "choiceRationales": {
             "A": "A thymidine analog NRTI prevents mother-to-child HIV transmission; 4 mg/kg x 3 kg = 12 mg.",
             "B": "An NNRTI not dosed or used in newborns.",
@@ -53132,7 +53132,7 @@
           "topic": "Antivirals",
           "lectureLabel": "Antivirals",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 0-year-old female was born to a mother with HIV. She weighs 3 kg. Recommended dose for birth weight above 2.5 kg: 15 mg once a day. Preparation: 10 mg/mL suspension. Choose the most appropriate drug and write a complete prescription good for 6 weeks.",
+          "stem": "PRESCRIPTION\n\nA 0-year-old female was born to a mother with HIV. She weighs 3 kg. Choose the most appropriate drug and write a complete prescription good for 6 weeks.",
           "choices": {
             "A": "Efavirenz 50 mg/cap one capsule once a day",
             "B": "Nevirapine 10 mg/mL suspension, 1.5 mL once a day",
@@ -53140,7 +53140,7 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Nevirapine 10 mg/mL suspension, 1.5 mL once a day",
-          "rationale": "**<u>Nevirapine 10 mg/mL suspension, 1.5 mL once a day</u>**. Nevirapine can cause severe rash and hepatotoxicity in adults.",
+          "rationale": "**<u>Nevirapine 10 mg/mL suspension, 1.5 mL once a day</u>**. Nevirapine can cause severe rash and hepatotoxicity in adults. Dosing used: recommended dose for birth weight above 2.5 kg: 15 mg once a day. Preparation: 10 mg/mL suspension.",
           "choiceRationales": {
             "A": "An NNRTI not dosed or used in newborns.",
             "B": "An NNRTI used as infant prophylaxis against HIV transmission.",
@@ -55443,7 +55443,7 @@
           "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
           "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 30-year-old male weighing 60 kg has uncomplicated Plasmodium vivax malaria acquired in an area with chloroquine-sensitive vivax. His G6PD test is normal. Choose the most appropriate drug and write a complete prescription good for 3 days.",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male weighing 60 kg has uncomplicated Plasmodium vivax malaria acquired in an area where vivax has no known drug resistance. His G6PD test is normal. Choose the most appropriate drug and write a complete prescription good for 3 days.",
           "choices": {
             "A": "Primaquine 15 mg base/tab one tablet once a day for 3 days",
             "B": "Chloroquine phosphate 250 mg/tab (150 mg base), 4 tablets on days 1 and 2, then 2 tablets on day 3",
@@ -55828,7 +55828,7 @@
           "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
           "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 4-year-old female weighing 16 kg has ascariasis. Recommended dose: 11 mg/kg once. Preparation: 125 mg/5 mL suspension. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "stem": "PRESCRIPTION\n\nA 4-year-old female weighing 16 kg has ascariasis. Choose the most appropriate drug and write a complete prescription good for one day.",
           "choices": {
             "A": "Praziquantel 600 mg/tab half a tablet once",
             "B": "Pyrantel pamoate 125 mg/5 mL suspension, 7 mL once",
@@ -55836,7 +55836,7 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Pyrantel pamoate 125 mg/5 mL suspension, 7 mL once",
-          "rationale": "**<u>Pyrantel pamoate 125 mg/5 mL suspension, 7 mL once</u>**. Piperazine antagonizes pyrantel and they are not combined.",
+          "rationale": "**<u>Pyrantel pamoate 125 mg/5 mL suspension, 7 mL once</u>**. Piperazine antagonizes pyrantel and they are not combined. Dosing used: recommended dose: 11 mg/kg once. Preparation: 125 mg/5 mL suspension.",
           "choiceRationales": {
             "A": "Works on flukes and tapeworms, not roundworms.",
             "B": "A depolarizing neuromuscular blocker that causes spastic paralysis of the worm; 11 mg/kg x 16 kg = 176 mg.",
@@ -56073,7 +56073,7 @@
           "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
           "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 10-year-old male weighing 30 kg has mixed Trichuris and Ascaris infection on stool exam. Recommended dose: 10 mg/kg of each drug once. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "stem": "PRESCRIPTION\n\nA 10-year-old male weighing 30 kg has mixed Trichuris and Ascaris infection on stool exam. Choose the most appropriate drug and write a complete prescription good for one day.",
           "choices": {
             "A": "Pyrantel pamoate 250 mg/tab one tablet once",
             "B": "Oxantel pamoate 100 mg + pyrantel pamoate 100 mg/tab, three tablets once",
@@ -56081,7 +56081,7 @@
           },
           "correctAnswer": "B",
           "correctAnswerText": "Oxantel pamoate 100 mg + pyrantel pamoate 100 mg/tab, three tablets once",
-          "rationale": "**<u>Oxantel pamoate 100 mg + pyrantel pamoate 100 mg/tab, three tablets once</u>**. Oxantel is active against Trichuris, which responds poorly to pyrantel alone.",
+          "rationale": "**<u>Oxantel pamoate 100 mg + pyrantel pamoate 100 mg/tab, three tablets once</u>**. Oxantel is active against Trichuris, which responds poorly to pyrantel alone. Dosing used: recommended dose: 10 mg/kg of each drug once.",
           "choiceRationales": {
             "A": "Pyrantel alone works poorly against whipworm.",
             "B": "Oxantel covers whipworm and pyrantel covers roundworm; 10 mg/kg x 30 kg = 300 mg of each.",
@@ -56108,7 +56108,7 @@
           "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
           "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 30-year-old male has uncomplicated falciparum malaria where artesunate-amodiaquine is the national first-line regimen. Choose the most appropriate drug and write a complete prescription good for 3 days.",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male has uncomplicated falciparum malaria in an area with chloroquine resistance, where an artemisinin-based combination is the national first-line regimen. Choose the most appropriate drug and write a complete prescription good for 3 days.",
           "choices": {
             "A": "Chloroquine 250 mg/tab four tablets once",
             "B": "Artesunate 100 mg + amodiaquine 270 mg/tab two tablets once a day",
@@ -58148,7 +58148,7 @@
           "topic": "Antineoplastic Agents",
           "lectureLabel": "Antineoplastic Agents",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 8-year-old male with acute lymphoblastic leukemia is in maintenance therapy. His body surface area is 1.0 m2 and his TPMT activity is normal. Recommended dose: 75 mg/m2/day. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "stem": "PRESCRIPTION\n\nA 8-year-old male with acute lymphoblastic leukemia is in maintenance therapy. His body surface area is 1.0 m2 and his TPMT activity is normal. Choose the most appropriate drug and write a complete prescription good for one month.",
           "choices": {
             "A": "Mercaptopurine 50 mg/tab one and a half tablets once a day at bedtime",
             "B": "Cyclophosphamide 50 mg/tab one tablet once a day",
@@ -58156,7 +58156,7 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Mercaptopurine 50 mg/tab one and a half tablets once a day at bedtime",
-          "rationale": "**<u>Mercaptopurine 50 mg/tab one and a half tablets once a day at bedtime</u>**. Allopurinol blocks mercaptopurine breakdown, so the dose is cut to a quarter if both are given.",
+          "rationale": "**<u>Mercaptopurine 50 mg/tab one and a half tablets once a day at bedtime</u>**. Allopurinol blocks mercaptopurine breakdown, so the dose is cut to a quarter if both are given. Dosing used: recommended dose: 75 mg/m2/day.",
           "choiceRationales": {
             "A": "A purine analog activated by HGPRT that blocks purine synthesis; 75 mg/m2 x 1.0 m2 = 75 mg.",
             "B": "An alkylating agent not part of standard ALL maintenance.",
@@ -58323,7 +58323,7 @@
           "topic": "Antineoplastic Agents",
           "lectureLabel": "Antineoplastic Agents",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 28-year-old male with Hodgkin lymphoma is on a regimen that includes oral procarbazine. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "stem": "PRESCRIPTION\n\nA 28-year-old male with Hodgkin lymphoma is on MOPP-type chemotherapy and needs the oral alkylating agent that also inhibits MAO. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
           "choices": {
             "A": "Procarbazine 50 mg/cap two capsules once a day for 14 days",
             "B": "Hydroxyurea 500 mg/cap one capsule once a day",
@@ -58463,7 +58463,7 @@
           "topic": "Antineoplastic Agents",
           "lectureLabel": "Antineoplastic Agents",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 30-year-old female has granulomatosis with polyangiitis with kidney involvement. Her team chose oral cyclophosphamide with steroids. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female has granulomatosis with polyangiitis with kidney involvement. Her team chose an oral alkylating agent with steroids, with mesna-free hydration and bladder monitoring. Choose the most appropriate drug and write a complete prescription good for one month.",
           "choices": {
             "A": "Cyclophosphamide 50 mg/tab two tablets once a day in the morning",
             "B": "Methotrexate 2.5 mg/tab six tablets once a week",
@@ -58498,7 +58498,7 @@
           "topic": "Antineoplastic Agents",
           "lectureLabel": "Antineoplastic Agents",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 6-year-old female with ALL in maintenance has a body surface area of 0.8 m2. Recommended dose: 20 mg/m2 once a week. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "stem": "PRESCRIPTION\n\nA 6-year-old female with ALL in maintenance has a body surface area of 0.8 m2. Choose the most appropriate drug and write a complete prescription good for one month.",
           "choices": {
             "A": "Methotrexate 2.5 mg/tab six and a half tablets once a week",
             "B": "Methotrexate 2.5 mg/tab six and a half tablets once a day",
@@ -58506,7 +58506,7 @@
           },
           "correctAnswer": "A",
           "correctAnswerText": "Methotrexate 2.5 mg/tab six and a half tablets once a week",
-          "rationale": "**<u>Methotrexate 2.5 mg/tab six and a half tablets once a week</u>**. Confusing weekly with daily methotrexate is a well-known cause of fatal toxicity.",
+          "rationale": "**<u>Methotrexate 2.5 mg/tab six and a half tablets once a week</u>**. Confusing weekly with daily methotrexate is a well-known cause of fatal toxicity. Dosing used: recommended dose: 20 mg/m2 once a week.",
           "choiceRationales": {
             "A": "An antifolate that inhibits DHFR; 20 mg/m2 x 0.8 m2 = 16 mg weekly.",
             "B": "Daily dosing of a weekly drug is a fatal medication error.",
@@ -58533,7 +58533,7 @@
           "topic": "Antineoplastic Agents",
           "lectureLabel": "Antineoplastic Agents",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 45-year-old male has chronic myeloid leukemia and cannot receive tyrosine kinase inhibitors. His hematologist prescribes busulfan. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male has chronic myeloid leukemia and cannot receive tyrosine kinase inhibitors. His hematologist prescribes an oral alkylating agent that can cause lung fibrosis and skin darkening. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
           "choices": {
             "A": "Mercaptopurine 50 mg/tab one tablet once a day",
             "B": "Busulfan 2 mg/tab two tablets once a day",
@@ -60889,7 +60889,7 @@
           "topic": "GI Drugs & Pharmaconutrition",
           "lectureLabel": "GI Drugs & Pharmaconutrition",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 40-year-old male has H. pylori infection with a penicillin allergy. His doctor uses bismuth quadruple therapy. Choose the most appropriate drug and write a complete prescription good for 14 days.",
+          "stem": "PRESCRIPTION\n\nA 40-year-old male has H. pylori infection with a penicillin allergy. His doctor uses the quadruple regimen that avoids penicillin. Choose the most appropriate drug and write a complete prescription good for 14 days.",
           "choices": {
             "A": "Bismuth subcitrate potassium 120 mg/tab two tablets four times a day, with tetracycline, metronidazole and a PPI",
             "B": "Amoxicillin 1 g + clarithromycin 500 mg + omeprazole, twice a day",
@@ -70631,7 +70631,7 @@
           "topic": "Developmental Pharmacology",
           "lectureLabel": "Developmental Pharmacology",
           "questionType": "MCQ",
-          "stem": "PRESCRIPTION\n\nA 3-year-old female weighing 14 kg needs sedation for an EEG tomorrow. Recommended dose: 50 mg/kg once. Preparation: 500 mg/5 mL syrup. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "stem": "PRESCRIPTION\n\nA 3-year-old female weighing 14 kg needs sedation for an EEG tomorrow. Choose the most appropriate drug and write a complete prescription good for one day.",
           "choices": {
             "A": "Diazepam 2 mg/tab one tablet before the EEG",
             "B": "Phenobarbital 20 mg/5 mL elixir, 5 mL before the EEG",
@@ -70639,7 +70639,7 @@
           },
           "correctAnswer": "C",
           "correctAnswerText": "Chloral hydrate 500 mg/5 mL syrup, 7 mL once 30 minutes before the EEG",
-          "rationale": "**<u>Chloral hydrate 500 mg/5 mL syrup, 7 mL once 30 minutes before the EEG</u>**. Chloral hydrate is given only where the child can be monitored for breathing.",
+          "rationale": "**<u>Chloral hydrate 500 mg/5 mL syrup, 7 mL once 30 minutes before the EEG</u>**. Chloral hydrate is given only where the child can be monitored for breathing. Dosing used: recommended dose: 50 mg/kg once. Preparation: 500 mg/5 mL syrup.",
           "choiceRationales": {
             "A": "Benzodiazepines alter the EEG with fast activity.",
             "B": "An antiseizure drug that changes the EEG.",

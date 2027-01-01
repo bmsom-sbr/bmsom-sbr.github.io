@@ -5146,6 +5146,24 @@
         "caption": "Representative squamous cell carcinoma histology from the recalled clinical example.",
         "sourceItem": "2016 Q28"
       }
+    ],
+    "MOCK-RECON-2016P778-P793-Q29-NEUROBLASTOMA-MYCN-PROGNOSIS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p794-2016-q29-small-cell.jpg",
+        "page": 794,
+        "phase": "question",
+        "caption": "Representative biopsy of a small round cell neoplasm.",
+        "sourceItem": "2016 Q29"
+      }
+    ],
+    "MOCK-RECON-2016P778-P794-Q30-CHF-PULMONARY-EDEMA-STARLING": [
+      {
+        "src": "/usmle/figures/mock-recalls/p795-2016-q30-cxr.jpg",
+        "page": 795,
+        "phase": "question",
+        "caption": "Representative chest radiograph from the recall review.",
+        "sourceItem": "2016 Q30"
+      }
     ]
   },
   "displayCorrections": {

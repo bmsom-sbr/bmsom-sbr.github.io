@@ -5067,6 +5067,33 @@
         "caption": "Relative luciferase reporter activity for upstream DNA fragments.",
         "sourceItem": "2016 Q10"
       }
+    ],
+    "MOCK-RECON-2016P778-P786-Q12-FRC-PRESSURE-EQUILIBRIUM": [
+      {
+        "src": "/usmle/figures/mock-recalls/p786-2016-q12-recoil-curves.jpg",
+        "page": 786,
+        "phase": "rationale",
+        "caption": "Pressure-volume curves; source marks the equilibrium lung volume.",
+        "sourceItem": "2016 Q12"
+      }
+    ],
+    "MOCK-RECON-2016P778-P786-Q13-FRONTAL-MENINGIOMA-GROSS": [
+      {
+        "src": "/usmle/figures/mock-recalls/p786-2016-q13-brain.jpg",
+        "page": 786,
+        "phase": "question",
+        "caption": "Illustrative gross brain specimen from the source.",
+        "sourceItem": "2016 Q13"
+      }
+    ],
+    "MOCK-RECON-2016P778-P786-Q15-SEVERE-FALCIPARUM-MALARIA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p787-2016-q15-smear.jpg",
+        "page": 787,
+        "phase": "question",
+        "caption": "Representative peripheral blood smear supplied by source.",
+        "sourceItem": "2016 Q15"
+      }
     ]
   },
   "displayCorrections": {

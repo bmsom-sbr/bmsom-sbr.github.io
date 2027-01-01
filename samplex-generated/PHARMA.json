@@ -36634,6 +36634,881 @@
             "sig": "Take 1 tablet once a day",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-001",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 62-year-old male has hypertension at 158/96 mm Hg on repeated readings. He has no diabetes, kidney disease or heart failure. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Hydralazine 25 mg/tab one tablet four times a day",
+            "B": "Minoxidil 5 mg/tab one tablet once a day",
+            "C": "Amlodipine 5 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Amlodipine 5 mg/tab one tablet once a day",
+          "rationale": "**<u>Amlodipine 5 mg/tab one tablet once a day</u>**. Amlodipine commonly causes ankle edema from precapillary dilation.",
+          "choiceRationales": {
+            "A": "A direct vasodilator with reflex tachycardia, not first-line.",
+            "B": "A potent vasodilator reserved for resistant hypertension.",
+            "C": "A long-acting dihydropyridine calcium channel blocker relaxes arterioles and is a first-line antihypertensive."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 62,
+            "sex": "Male",
+            "rx": "Amlodipine besilate 5 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "amlodipine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-002",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 58-year-old female has hypertension and stable angina with a resting pulse of 90/min. She has no asthma. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Metoprolol succinate 50 mg ER/tab one tablet once a day",
+            "B": "Hydralazine 25 mg/tab one tablet four times a day",
+            "C": "Nifedipine 10 mg immediate-release capsule three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Metoprolol succinate 50 mg ER/tab one tablet once a day",
+          "rationale": "**<u>Metoprolol succinate 50 mg ER/tab one tablet once a day</u>**. Abrupt beta blocker withdrawal can trigger angina or infarction.",
+          "choiceRationales": {
+            "A": "A beta-1 selective blocker lowers blood pressure, heart rate and angina.",
+            "B": "Reflex tachycardia worsens angina.",
+            "C": "Short-acting nifedipine causes reflex tachycardia and worsens ischemia."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 58,
+            "sex": "Female",
+            "rx": "Metoprolol succinate 50 mg extended-release tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day; do not stop suddenly",
+            "refill": "No refill"
+          },
+          "rxDrug": "metoprolol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-003",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female is 32 weeks pregnant with chronic hypertension at 160/105 mm Hg. Labetalol caused wheezing from her asthma. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Hydralazine 25 mg/tab one tablet four times a day",
+            "B": "Captopril 25 mg/tab one tablet twice a day",
+            "C": "Losartan 50 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Hydralazine 25 mg/tab one tablet four times a day",
+          "rationale": "**<u>Hydralazine 25 mg/tab one tablet four times a day</u>**. Hydralazine can cause a drug-induced lupus syndrome, especially in slow acetylators.",
+          "choiceRationales": {
+            "A": "A direct arteriolar vasodilator that is safe in pregnancy.",
+            "B": "ACE inhibitors are teratogenic and contraindicated in pregnancy.",
+            "C": "ARBs are teratogenic and contraindicated in pregnancy."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Hydralazine hydrochloride 25 mg/tablet",
+            "disp": "120 tablets",
+            "sig": "Take 1 tablet four times a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "hydralazine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-004",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old male is in opioid withdrawal with sweating, anxiety and a blood pressure of 150/95 mm Hg. He is enrolled in a detox program. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Clonidine 75 mcg/tab one tablet three times a day",
+            "B": "Minoxidil 5 mg/tab one tablet once a day",
+            "C": "Hydralazine 25 mg/tab one tablet four times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Clonidine 75 mcg/tab one tablet three times a day",
+          "rationale": "**<u>Clonidine 75 mcg/tab one tablet three times a day</u>**. Stopping clonidine suddenly causes rebound hypertension.",
+          "choiceRationales": {
+            "A": "A central alpha-2 agonist reduces sympathetic outflow and relieves withdrawal symptoms.",
+            "B": "A vasodilator that worsens tachycardia and sweating.",
+            "C": "A vasodilator whose reflex sympathetic activation worsens withdrawal symptoms."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Male",
+            "rx": "Clonidine hydrochloride 75 mcg/tablet",
+            "disp": "21 tablets",
+            "sig": "Take 1 tablet three times a day; hold if dizzy; do not stop suddenly",
+            "refill": "No refill"
+          },
+          "rxDrug": "clonidine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-005",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old female has hypertension with an urgent reading of 190/110 mm Hg without organ damage in the clinic. Her doctor wants a fast-acting oral drug to take now. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "choices": {
+            "A": "Nifedipine 10 mg capsule, bite and swallow now",
+            "B": "Captopril 25 mg/tab one tablet now",
+            "C": "Minoxidil 5 mg/tab one tablet now"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Captopril 25 mg/tab one tablet now",
+          "rationale": "**<u>Captopril 25 mg/tab one tablet now</u>**. Captopril has a sulfhydryl group causing rash and taste disturbance.",
+          "choiceRationales": {
+            "A": "Sublingual nifedipine causes abrupt hypotension and stroke.",
+            "B": "A short-acting ACE inhibitor with fast onset lowers blood pressure gradually in hypertensive urgency.",
+            "C": "A potent vasodilator with fluid retention, not for urgency."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Female",
+            "rx": "Captopril 25 mg/tablet",
+            "disp": "1 tablet",
+            "sig": "Take 1 tablet by mouth now; recheck blood pressure after 1 hour",
+            "refill": "No refill"
+          },
+          "rxDrug": "captopril"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-006",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old male has hypertension and type 2 diabetes with microalbuminuria. His potassium is 4.2 mmol/L. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Hydralazine 25 mg/tab one tablet four times a day",
+            "B": "Enalapril 10 mg/tab one tablet once a day",
+            "C": "Amlodipine 5 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Enalapril 10 mg/tab one tablet once a day",
+          "rationale": "**<u>Enalapril 10 mg/tab one tablet once a day</u>**. Enalapril is a prodrug converted to enalaprilat.",
+          "choiceRationales": {
+            "A": "A direct vasodilator that does not reduce albuminuria.",
+            "B": "An ACE inhibitor lowers intraglomerular pressure and albuminuria.",
+            "C": "Lowers pressure but dilates the afferent arteriole and does not reduce albuminuria."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Male",
+            "rx": "Enalapril maleate 10 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "enalapril"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-007",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old female has Raynaud phenomenon with painful white fingers in cold weather. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Metoprolol 50 mg/tab one tablet once a day",
+            "B": "Nifedipine 30 mg ER/tab one tablet once a day",
+            "C": "Clonidine 75 mcg/tab one tablet three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Nifedipine 30 mg ER/tab one tablet once a day",
+          "rationale": "**<u>Nifedipine 30 mg ER/tab one tablet once a day</u>**. Extended-release nifedipine avoids reflex tachycardia.",
+          "choiceRationales": {
+            "A": "Beta blockers can worsen Raynaud phenomenon by leaving alpha constriction unopposed.",
+            "B": "A dihydropyridine calcium channel blocker dilates digital arteries.",
+            "C": "A central agent that does not dilate the digital arteries."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Female",
+            "rx": "Nifedipine 30 mg extended-release tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day; swallow whole",
+            "refill": "No refill"
+          },
+          "rxDrug": "nifedipine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-008",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 65-year-old male has hypertension and heart failure with reduced ejection fraction, now euvolemic on an ACE inhibitor and a diuretic. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Carvedilol 3.125 mg/tab one tablet twice a day with food",
+            "B": "Nifedipine 10 mg capsule three times a day",
+            "C": "Minoxidil 5 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Carvedilol 3.125 mg/tab one tablet twice a day with food",
+          "rationale": "**<u>Carvedilol 3.125 mg/tab one tablet twice a day with food</u>**. Beta blockers in heart failure are started low and titrated slowly.",
+          "choiceRationales": {
+            "A": "A nonselective beta and alpha-1 blocker that reduces mortality in HFrEF.",
+            "B": "Negative inotrope that worsens heart failure.",
+            "C": "A potent vasodilator that causes salt and water retention and worsens heart failure."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 65,
+            "sex": "Male",
+            "rx": "Carvedilol 3.125 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day with food; the dose is doubled every 2 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "carvedilol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-009",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old female has performance anxiety with tremor and palpitations before presentations. She has no asthma. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Hydralazine 25 mg/tab one tablet before presentations",
+            "B": "Atenolol 25 mg/tab one tablet 1 hour before presentations",
+            "C": "Clonidine 75 mcg/tab one tablet before presentations"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Atenolol 25 mg/tab one tablet 1 hour before presentations",
+          "rationale": "**<u>Atenolol 25 mg/tab one tablet 1 hour before presentations</u>**. Atenolol is renally excreted, so the dose is lowered in kidney failure.",
+          "choiceRationales": {
+            "A": "A vasodilator whose reflex tachycardia would worsen her palpitations.",
+            "B": "A hydrophilic beta-1 blocker controls tachycardia with less central effects.",
+            "C": "Sedates and drops blood pressure without reliably stopping tremor."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Female",
+            "rx": "Atenolol 25 mg/tablet",
+            "disp": "10 tablets",
+            "sig": "Take 1 tablet 1 hour before the event as needed",
+            "refill": "No refill"
+          },
+          "rxDrug": "atenolol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-010",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old male had a stroke 2 months ago. His blood pressure is 145/90 mm Hg. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Nifedipine 10 mg capsule three times a day",
+            "B": "Perindopril 4 mg/tab one tablet once a day",
+            "C": "Minoxidil 5 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Perindopril 4 mg/tab one tablet once a day",
+          "rationale": "**<u>Perindopril 4 mg/tab one tablet once a day</u>**. Perindopril with indapamide reduced recurrent stroke in the PROGRESS trial.",
+          "choiceRationales": {
+            "A": "Short-acting nifedipine causes erratic falls in pressure.",
+            "B": "An ACE inhibitor lowers recurrent stroke risk.",
+            "C": "A last-line vasodilator, not a secondary stroke prevention drug."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Male",
+            "rx": "Perindopril erbumine 4 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day before breakfast",
+            "refill": "No refill"
+          },
+          "rxDrug": "perindopril"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-011",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old male has resistant hypertension despite 4 drugs including a diuretic and a beta blocker. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Minoxidil 5 mg/tab one tablet once a day",
+            "B": "Captopril 25 mg/tab one tablet now",
+            "C": "Atenolol 25 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Minoxidil 5 mg/tab one tablet once a day",
+          "rationale": "**<u>Minoxidil 5 mg/tab one tablet once a day</u>**. Minoxidil is given with a beta blocker and a loop diuretic because it causes tachycardia and fluid retention; it also causes hirsutism.",
+          "choiceRationales": {
+            "A": "A potent arteriolar vasodilator that opens potassium channels.",
+            "B": "A single short-acting dose does not treat resistant hypertension.",
+            "C": "Already on a beta blocker."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Male",
+            "rx": "Minoxidil 5 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day with his diuretic and beta blocker",
+            "refill": "No refill"
+          },
+          "rxDrug": "minoxidil"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-012",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 65-year-old female has hypertension and stable angina. She takes no grapefruit juice. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Hydralazine 25 mg/tab one tablet four times a day",
+            "B": "Minoxidil 5 mg/tab one tablet once a day",
+            "C": "Felodipine 5 mg ER/tab one tablet once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Felodipine 5 mg ER/tab one tablet once a day",
+          "rationale": "**<u>Felodipine 5 mg ER/tab one tablet once a day</u>**. Grapefruit juice sharply raises felodipine levels through CYP3A4 inhibition.",
+          "choiceRationales": {
+            "A": "A direct vasodilator whose reflex tachycardia worsens angina.",
+            "B": "A potent vasodilator with reflex tachycardia, reserved for resistant hypertension.",
+            "C": "A vascular-selective dihydropyridine for hypertension and angina."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 65,
+            "sex": "Female",
+            "rx": "Felodipine 5 mg extended-release tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day; do not drink grapefruit juice",
+            "refill": "No refill"
+          },
+          "rxDrug": "felodipine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-013",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 67-year-old male has diabetes and coronary artery disease with blood pressure at 138/86 mm Hg. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Nifedipine 10 mg capsule three times a day",
+            "B": "Hydralazine 25 mg/tab one tablet four times a day",
+            "C": "Ramipril 5 mg/cap one capsule once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Ramipril 5 mg/cap one capsule once a day",
+          "rationale": "**<u>Ramipril 5 mg/cap one capsule once a day</u>**. ACE inhibitors are monitored with potassium and creatinine.",
+          "choiceRationales": {
+            "A": "Short-acting nifedipine raises coronary risk.",
+            "B": "A vasodilator without the event reduction shown for ACE inhibitors.",
+            "C": "An ACE inhibitor that lowered cardiovascular events in high-risk patients in the HOPE trial."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 67,
+            "sex": "Male",
+            "rx": "Ramipril 5 mg/capsule",
+            "disp": "30 capsules",
+            "sig": "Take 1 capsule once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "ramipril"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-014",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 28-year-old female is 30 weeks pregnant with chronic hypertension at 155/100 mm Hg. She has no asthma. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Enalapril 10 mg/tab one tablet once a day",
+            "B": "Labetalol 100 mg/tab one tablet twice a day",
+            "C": "Losartan 50 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Labetalol 100 mg/tab one tablet twice a day",
+          "rationale": "**<u>Labetalol 100 mg/tab one tablet twice a day</u>**. Labetalol, methyldopa and nifedipine are the usual oral antihypertensives in pregnancy.",
+          "choiceRationales": {
+            "A": "ACE inhibitors are teratogenic.",
+            "B": "A combined alpha and beta blocker that is first-line in pregnancy.",
+            "C": "ARBs harm fetal kidneys and are contraindicated in pregnancy."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 28,
+            "sex": "Female",
+            "rx": "Labetalol hydrochloride 100 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "labetalol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-015",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old male has hypertension and metabolic syndrome. His doctor adds an imidazoline agonist. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Moxonidine 200 mcg/tab one tablet once a day",
+            "B": "Minoxidil 5 mg/tab one tablet once a day",
+            "C": "Clonidine 75 mcg/tab one tablet three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Moxonidine 200 mcg/tab one tablet once a day",
+          "rationale": "**<u>Moxonidine 200 mcg/tab one tablet once a day</u>**. Moxonidine is contraindicated in heart failure.",
+          "choiceRationales": {
+            "A": "An I1 imidazoline receptor agonist reduces sympathetic outflow with less sedation than clonidine.",
+            "B": "A potent vasodilator reserved for resistant hypertension.",
+            "C": "A central alpha-2 agonist with more sedation, dry mouth and rebound hypertension."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Male",
+            "rx": "Moxonidine 200 mcg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day in the morning",
+            "refill": "No refill"
+          },
+          "rxDrug": "moxonidine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-016",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old female has hypertension and developed angioedema on an ACE inhibitor 2 years ago. Her doctor wants an ARB with close watch. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Candesartan 8 mg/tab one tablet once a day",
+            "B": "Captopril 25 mg/tab one tablet twice a day",
+            "C": "Enalapril 10 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Candesartan 8 mg/tab one tablet once a day",
+          "rationale": "**<u>Candesartan 8 mg/tab one tablet once a day</u>**. Angioedema recurs with ARBs in a small fraction of patients with ACE inhibitor angioedema.",
+          "choiceRationales": {
+            "A": "An AT1 blocker does not raise bradykinin, though rare angioedema still occurs.",
+            "B": "Another ACE inhibitor is contraindicated after angioedema.",
+            "C": "Another ACE inhibitor is contraindicated after angioedema."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Female",
+            "rx": "Candesartan cilexetil 8 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day; stop and seek care if lips or tongue swell",
+            "refill": "No refill"
+          },
+          "rxDrug": "candesartan"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-017",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 58-year-old male has hypertension and type 2 diabetes. He had a dry cough on enalapril. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Enalapril 10 mg/tab one tablet once a day",
+            "B": "Captopril 25 mg/tab one tablet twice a day",
+            "C": "Telmisartan 40 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Telmisartan 40 mg/tab one tablet once a day",
+          "rationale": "**<u>Telmisartan 40 mg/tab one tablet once a day</u>**. Telmisartan has the longest half-life among the ARBs.",
+          "choiceRationales": {
+            "A": "The ACE inhibitor that already gave him a bradykinin cough.",
+            "B": "Another ACE inhibitor would bring the cough back.",
+            "C": "A long-acting ARB without cough."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 58,
+            "sex": "Male",
+            "rx": "Telmisartan 40 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "telmisartan"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-018",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old female has hypertension and cannot tolerate ACE inhibitors or ARBs. She is not diabetic. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Aliskiren 150 mg/tab one tablet once a day",
+            "B": "Hydralazine 25 mg/tab one tablet four times a day",
+            "C": "Lisinopril 10 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Aliskiren 150 mg/tab one tablet once a day",
+          "rationale": "**<u>Aliskiren 150 mg/tab one tablet once a day</u>**. Aliskiren is not combined with ACE inhibitors or ARBs in diabetes.",
+          "choiceRationales": {
+            "A": "A direct renin inhibitor blocks the first step of the renin-angiotensin system.",
+            "B": "A direct vasodilator with reflex tachycardia that is not a first-line drug.",
+            "C": "An ACE inhibitor, which she cannot tolerate."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Female",
+            "rx": "Aliskiren 150 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day, the same way each day with or without food",
+            "refill": "No refill"
+          },
+          "rxDrug": "aliskiren"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-019",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 52-year-old male has hypertension and wants a once-daily ACE inhibitor that does not need liver activation. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Enalapril 10 mg/tab one tablet once a day",
+            "B": "Ramipril 5 mg/cap one capsule once a day",
+            "C": "Lisinopril 10 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Lisinopril 10 mg/tab one tablet once a day",
+          "rationale": "**<u>Lisinopril 10 mg/tab one tablet once a day</u>**. Lisinopril and captopril are the ACE inhibitors that are not prodrugs.",
+          "choiceRationales": {
+            "A": "A prodrug needing liver activation.",
+            "B": "A prodrug needing liver activation.",
+            "C": "An active ACE inhibitor (not a prodrug) with once-daily dosing."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 52,
+            "sex": "Male",
+            "rx": "Lisinopril 10 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "lisinopril"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-020",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old female has hypertension and type 2 diabetic nephropathy with proteinuria of 1.5 g/day. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Irbesartan 150 mg/tab one tablet once a day",
+            "B": "Hydralazine 25 mg/tab one tablet four times a day",
+            "C": "Minoxidil 5 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Irbesartan 150 mg/tab one tablet once a day",
+          "rationale": "**<u>Irbesartan 150 mg/tab one tablet once a day</u>**. Potassium and creatinine are checked after starting an ARB.",
+          "choiceRationales": {
+            "A": "An ARB slows nephropathy progression, as shown in the IDNT trial.",
+            "B": "Lowers pressure but does not reduce proteinuria or slow nephropathy.",
+            "C": "A last-line vasodilator that causes fluid retention and gives no kidney protection."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Female",
+            "rx": "Irbesartan 150 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "irbesartan"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-021",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old male has hypertension and got bad ankle swelling from amlodipine. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Nifedipine 10 mg capsule three times a day",
+            "B": "Minoxidil 5 mg/tab one tablet once a day",
+            "C": "Lercanidipine 10 mg/tab one tablet once a day before breakfast"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Lercanidipine 10 mg/tab one tablet once a day before breakfast",
+          "rationale": "**<u>Lercanidipine 10 mg/tab one tablet once a day before breakfast</u>**. Lercanidipine is taken before meals because food raises its absorption.",
+          "choiceRationales": {
+            "A": "Short-acting nifedipine causes more edema and reflex tachycardia.",
+            "B": "A potent vasodilator that causes marked fluid retention.",
+            "C": "A lipophilic dihydropyridine with less ankle edema than amlodipine."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Male",
+            "rx": "Lercanidipine hydrochloride 10 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day at least 15 minutes before breakfast",
+            "refill": "No refill"
+          },
+          "rxDrug": "lercanidipine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-022",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old female has hypertension. Her doctor wants a central agent with less sedation than clonidine. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Rilmenidine 1 mg/tab one tablet once a day",
+            "B": "Clonidine 75 mcg/tab one tablet three times a day",
+            "C": "Methyldopa 250 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Rilmenidine 1 mg/tab one tablet once a day",
+          "rationale": "**<u>Rilmenidine 1 mg/tab one tablet once a day</u>**. Rilmenidine and moxonidine are selective I1 agonists.",
+          "choiceRationales": {
+            "A": "An imidazoline I1 agonist with less sedation.",
+            "B": "The central agent with the most sedation and rebound hypertension.",
+            "C": "A central alpha-2 agonist that sedates and can cause hemolytic anemia."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Female",
+            "rx": "Rilmenidine 1 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day in the morning",
+            "refill": "No refill"
+          },
+          "rxDrug": "rilmenidine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-023",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old female had a subarachnoid hemorrhage 2 days ago and is stable. Her neurosurgeon wants to prevent vasospasm. Choose the most appropriate drug and write a complete prescription good for 21 days.",
+          "choices": {
+            "A": "Amlodipine 5 mg/tab one tablet once a day",
+            "B": "Nimodipine 30 mg/tab two tablets every 4 hours",
+            "C": "Hydralazine 25 mg/tab one tablet four times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Nimodipine 30 mg/tab two tablets every 4 hours",
+          "rationale": "**<u>Nimodipine 30 mg/tab two tablets every 4 hours</u>**. Nimodipine improves outcome after SAH; hypotension is the main side effect.",
+          "choiceRationales": {
+            "A": "A dihydropyridine without proven benefit against delayed ischemia after SAH.",
+            "B": "A lipophilic dihydropyridine reduces ischemic deficit after subarachnoid hemorrhage.",
+            "C": "A vasodilator that lowers pressure but does not prevent vasospasm."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Female",
+            "rx": "Nimodipine 30 mg/tablet",
+            "disp": "252 tablets",
+            "sig": "Take 2 tablets every 4 hours for 21 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "nimodipine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-024",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old male has hypertension and limited income. His doctor adds low-dose reserpine to his thiazide. He has no depression or peptic ulcer. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Minoxidil 5 mg/tab one tablet once a day",
+            "B": "Reserpine 0.1 mg/tab one tablet once a day",
+            "C": "Clonidine 75 mcg/tab one tablet three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Reserpine 0.1 mg/tab one tablet once a day",
+          "rationale": "**<u>Reserpine 0.1 mg/tab one tablet once a day</u>**. Reserpine can cause depression and peptic ulcers.",
+          "choiceRationales": {
+            "A": "A potent vasodilator reserved for resistant hypertension.",
+            "B": "It blocks VMAT, depleting catecholamines from nerve terminals.",
+            "C": "Rebound hypertension if doses are missed, risky for an elderly man on his own."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Male",
+            "rx": "Reserpine 0.1 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day; report low mood",
+            "refill": "No refill"
+          },
+          "rxDrug": "reserpine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HTN-025",
+          "subject": "PHARMA",
+          "topic": "Antihypertensives",
+          "lectureLabel": "Antihypertensives",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 62-year-old male has open-angle glaucoma and a resting pulse of 56/min. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Timolol 0.5% eye drops, 1 drop to both eyes twice a day",
+            "B": "Atenolol 25 mg/tab one tablet once a day",
+            "C": "Carteolol 1% eye drops, 1 drop to both eyes twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Carteolol 1% eye drops, 1 drop to both eyes twice a day",
+          "rationale": "**<u>Carteolol 1% eye drops, 1 drop to both eyes twice a day</u>**. Carteolol has intrinsic sympathomimetic activity, so it causes less bradycardia than timolol; drops are still absorbed systemically.",
+          "choiceRationales": {
+            "A": "A beta blocker without ISA that can slow his already slow pulse further.",
+            "B": "An oral beta blocker does not lower eye pressure reliably and slows the heart.",
+            "C": "A beta blocker with intrinsic sympathomimetic activity lowers eye pressure with less bradycardia."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 62,
+            "sex": "Male",
+            "rx": "Carteolol hydrochloride 1% ophthalmic solution",
+            "disp": "1 bottle (5 mL)",
+            "sig": "Instill 1 drop into each eye twice a day; press on the inner corner of the eye",
+            "refill": "No refill"
+          },
+          "rxDrug": "carteolol"
         }
       ]
     },

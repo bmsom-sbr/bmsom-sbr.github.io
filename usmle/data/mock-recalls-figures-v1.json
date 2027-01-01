@@ -3734,6 +3734,13 @@
         "caption": "Gross renal specimen",
         "page": 428,
         "sourceItem": "Unnamed section (p. 415) Q156"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p801-2016-q47-kidney.jpg",
+        "page": 801,
+        "phase": "rationale",
+        "caption": "Gross renal specimen from related recalled question.",
+        "sourceItem": "2016 Q47"
       }
     ],
     "MOCK-RECON-ANUSHA-P230-HORSESHOE-BLASTEMA": [
@@ -5163,6 +5170,15 @@
         "phase": "question",
         "caption": "Representative chest radiograph from the recall review.",
         "sourceItem": "2016 Q30"
+      }
+    ],
+    "MOCK-RECON-2016P778-P801-Q48-LEFT-UPPER-LOBE-CT-CONSOLIDATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p802-2016-q48-ct.jpg",
+        "page": 802,
+        "phase": "question",
+        "caption": "Illustrative axial chest CT from the source.",
+        "sourceItem": "2016 Q48"
       }
     ]
   },

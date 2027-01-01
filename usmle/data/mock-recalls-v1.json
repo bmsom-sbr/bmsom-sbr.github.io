@@ -6985,6 +6985,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-297",
+   "edition": "MOCK-RECALLS",
+   "item": 297,
+   "discipline": "Physiology",
+   "topic": "Haldane effect in carbon dioxide transport",
+   "stem": "Two samples of blood are equilibrated at identical carbon dioxide partial pressures but different oxygen saturations. The deoxygenated sample carries more total carbon dioxide than the oxygenated sample. Which mechanism explains this difference?",
+   "choices": {
+    "A": "Increased oxygen affinity at low pH",
+    "B": "Reduced bicarbonate formation in deoxygenated blood",
+    "C": "Increased CO2 and proton binding by deoxyhemoglobin",
+    "D": "Decreased carbamino compound formation"
+   },
+   "key": "C",
+   "rationale": "The **<u>Haldane effect</u>** reflects greater carbon dioxide and hydrogen ion carrying capacity of deoxygenated hemoglobin, assisting CO2 uptake in tissues and release in lungs.",
+   "perChoice": {
+    "A": "Increased oxygen affinity at low pH is contrary to the Bohr effect and does not explain CO2 carriage.",
+    "B": "Deoxygenated hemoglobin buffers hydrogen ions, favoring bicarbonate formation.",
+    "C": "Deoxygenated hemoglobin forms carbamino compounds and buffers protons more effectively.",
+    "D": "Deoxygenation favors rather than reduces carbamino compound formation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-298",
+   "edition": "MOCK-RECALLS",
+   "item": 298,
+   "discipline": "Renal Physiology",
+   "topic": "Chronic respiratory alkalosis compensation",
+   "stem": "During several days of sustained hypocapnia, arterial pH moves toward normal despite persistence of the primary reduction in PaCO2. Which renal response contributes to the compensatory change?",
+   "choices": {
+    "A": "Increased ammonium excretion",
+    "B": "Reduced net bicarbonate reabsorption",
+    "C": "Increased net acid excretion",
+    "D": "Enhanced generation of new bicarbonate"
+   },
+   "key": "B",
+   "rationale": "In chronic respiratory alkalosis, kidneys decrease **<u>bicarbonate reabsorption and net acid excretion</u>**, lowering plasma bicarbonate and partially compensating for low PaCO2.",
+   "perChoice": {
+    "A": "Ammonium excretion would increase new bicarbonate generation, worsening alkalemia.",
+    "B": "Reduced bicarbonate recovery allows plasma bicarbonate to fall.",
+    "C": "Increased net acid excretion would generate bicarbonate rather than compensate for alkalosis.",
+    "D": "Generating additional bicarbonate worsens the primary alkalemia."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-299",
+   "edition": "MOCK-RECALLS",
+   "item": 299,
+   "discipline": "Microbiology",
+   "topic": "Clostridioides difficile toxin action",
+   "stem": "A bacterial toxin applied to cultured colonic epithelial cells glucosylates small GTP-binding proteins. The actin cytoskeleton collapses, junctional integrity is lost, and epithelial cells round up. Which signaling protein family is the direct substrate?",
+   "choices": {
+    "A": "Rab GTPases",
+    "B": "Ras GTPases",
+    "C": "G-protein alpha subunits",
+    "D": "Rho-family GTPases"
+   },
+   "key": "D",
+   "rationale": "C. difficile toxins A and B glucosylate and inactivate **<u>Rho-family GTPases</u>**, disrupting cytoskeletal organization and epithelial barrier function.",
+   "perChoice": {
+    "A": "Rab proteins regulate vesicular trafficking but are not the principal toxin target.",
+    "B": "Ras generally regulates cell growth signaling.",
+    "C": "Heterotrimeric G-protein alpha subunits are targets of other enterotoxins through different mechanisms.",
+    "D": "Rho-family proteins regulate actin architecture and are inactivated by the glucosylating toxins."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-300",
+   "edition": "MOCK-RECALLS",
+   "item": 300,
+   "discipline": "Pharmacology",
+   "topic": "Bleomycin and DNA strand injury",
+   "stem": "An antineoplastic medication forms a complex with iron and oxygen, generating reactive species that damage DNA. Tissue cultures with little bleomycin hydrolase are particularly susceptible. Which primary molecular lesion is produced?",
+   "choices": {
+    "A": "DNA strand breaks",
+    "B": "Stabilized DNA topoisomerase I complexes",
+    "C": "Cross-linked tubulin dimers",
+    "D": "Purine synthesis inhibition"
+   },
+   "key": "A",
+   "rationale": "Bleomycin forms metal-oxygen complexes that generate reactive species, causing **<u>DNA strand breaks</u>**. Relative lack of inactivating hydrolase in lung and skin contributes to toxicity.",
+   "perChoice": {
+    "A": "Reactive species generated by bleomycin cleave DNA strands.",
+    "B": "Topoisomerase I inhibition is characteristic of agents such as irinotecan.",
+    "C": "Microtubule-directed agents alter polymerization dynamics, not this oxidative DNA injury.",
+    "D": "Purine synthesis inhibition is an antimetabolite mechanism."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-301",
+   "edition": "MOCK-RECALLS",
+   "item": 301,
+   "discipline": "Anatomy",
+   "topic": "Subclavian steal vascular pathway",
+   "stem": "In a patient with a proximal left subclavian artery stenosis, exercising the left arm increases blood flow demand distal to the stenosis. Doppler shows reversal of flow in a vessel ascending through the cervical transverse foramina. Which artery is supplying the arm through this collateral route?",
+   "choices": {
+    "A": "Internal carotid artery",
+    "B": "Vertebral artery",
+    "C": "External carotid artery",
+    "D": "Superior thyroid artery"
+   },
+   "key": "B",
+   "rationale": "Proximal subclavian stenosis can cause **<u>retrograde flow in the ipsilateral vertebral artery</u>**, supplying the distal subclavian circulation.",
+   "perChoice": {
+    "A": "The internal carotid artery ascends outside the transverse foramina and supplies anterior cerebral circulation.",
+    "B": "The vertebral artery courses through cervical transverse foramina and may reverse direction in subclavian steal.",
+    "C": "The external carotid supplies extracranial head and neck structures.",
+    "D": "The superior thyroid artery supplies the thyroid and surrounding tissues."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-302",
+   "edition": "MOCK-RECALLS",
+   "item": 302,
+   "discipline": "Genetics",
+   "topic": "Histone acetylation",
+   "stem": "A chromatin-remodeling experiment increases acetylation of lysine residues on histone tails without changing the DNA sequence. The target chromatin becomes more accessible to transcription factors. Which molecular change most directly facilitates this accessibility?",
+   "choices": {
+    "A": "Reduced positive charge on histones",
+    "B": "Increased methylation of CpG islands",
+    "C": "Increased DNA backbone charge",
+    "D": "Enhanced histone-DNA electrostatic binding"
+   },
+   "key": "A",
+   "rationale": "Histone acetylation neutralizes the positive charge of lysine side chains, weakening electrostatic interactions with negatively charged DNA and generally promoting **<u>open, transcription-permissive chromatin</u>**.",
+   "perChoice": {
+    "A": "Neutralization of lysine charge reduces attraction to DNA.",
+    "B": "Promoter CpG methylation is often associated with transcriptional repression.",
+    "C": "Histone modification does not change the number of DNA backbone phosphate groups.",
+    "D": "Stronger histone-DNA binding would generally oppose greater chromatin accessibility."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-303",
+   "edition": "MOCK-RECALLS",
+   "item": 303,
+   "discipline": "Endocrinology",
+   "topic": "C-peptide and endogenous insulin",
+   "stem": "During a controlled evaluation of inappropriate insulin activity, investigators find markedly elevated insulin accompanied by low C-peptide. The insulin assay reliably detects the insulin present, and renal clearance is normal. Which source best accounts for this discordance?",
+   "choices": {
+    "A": "Increased secretion from pancreatic beta cells",
+    "B": "Decreased hepatic insulin uptake",
+    "C": "Exogenous insulin administration",
+    "D": "Stimulation of proinsulin synthesis"
+   },
+   "key": "C",
+   "rationale": "Pancreatic proinsulin cleavage releases insulin and **<u>C-peptide in equimolar amounts</u>**. Exogenous insulin can elevate insulin without an accompanying rise in C-peptide.",
+   "perChoice": {
+    "A": "Endogenous beta-cell secretion releases insulin together with C-peptide.",
+    "B": "Decreased hepatic clearance may relatively elevate insulin but does not best explain suppressed C-peptide under inappropriate insulin activity.",
+    "C": "Exogenous insulin contains no C-peptide and suppresses endogenous secretion.",
+    "D": "Proinsulin synthesis increases the substrate for generation of both insulin and C-peptide."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-304",
+   "edition": "MOCK-RECALLS",
+   "item": 304,
+   "discipline": "Pathology",
+   "topic": "Enzymatic fat necrosis",
+   "stem": "An inflammatory injury of the pancreas is accompanied by scattered opaque white deposits in adjacent visceral adipose tissue. Microscopy shows anucleate adipocytes bordered by basophilic mineral deposits. Which chemical process produces the deposits?",
+   "choices": {
+    "A": "Fibrin polymerization",
+    "B": "Oxidation of hemoglobin iron",
+    "C": "Aggregation of amyloid fibrils",
+    "D": "Calcium soap formation"
+   },
+   "key": "D",
+   "rationale": "Pancreatic lipases release fatty acids from triglycerides. Their combination with calcium produces **<u>insoluble calcium soaps (saponification)</u>**, characteristic of enzymatic fat necrosis.",
+   "perChoice": {
+    "A": "Fibrin polymerization forms coagulation products rather than fatty acid mineral deposits.",
+    "B": "Oxidized hemoglobin iron does not produce this lesion in peripancreatic fat.",
+    "C": "Amyloid fibrils are misfolded proteins with different staining properties.",
+    "D": "Liberated fatty acids bind calcium and precipitate as soaps."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-305",
+   "edition": "MOCK-RECALLS",
+   "item": 305,
+   "discipline": "Microbiology",
+   "topic": "Hookworm-associated hematologic effects",
+   "stem": "An agricultural worker develops intestinal infection after exposure to contaminated soil. Adult worms attach to small-bowel mucosa and repeatedly feed at their attachment sites. Which physiological consequence most directly explains the progressive anemia associated with a heavy infection?",
+   "choices": {
+    "A": "Chronic intestinal blood loss",
+    "B": "Complement-mediated red cell lysis",
+    "C": "Suppressed renal erythropoietin production",
+    "D": "Impaired vitamin B12 absorption"
+   },
+   "key": "A",
+   "rationale": "Adult hookworms attach to intestinal mucosa and cause **<u>chronic blood loss</u>**, leading to iron deficiency when infection burden is sufficient.",
+   "perChoice": {
+    "A": "Blood feeding and mucosal bleeding cause progressive iron depletion.",
+    "B": "Complement-mediated hemolysis is not the principal mechanism.",
+    "C": "Erythropoietin deficiency is a mechanism of renal anemia, not hookworm infection.",
+    "D": "Vitamin B12 malabsorption does not explain the blood-feeding mechanism."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-306",
+   "edition": "MOCK-RECALLS",
+   "item": 306,
+   "discipline": "Biostatistics",
+   "topic": "Time-to-event censoring",
+   "stem": "In a time-to-event study, a participant remains event-free at the final recorded visit and is then lost to follow-up. The event status after that date is unknown. How should this observation be handled in a standard Kaplan–Meier analysis?",
+   "choices": {
+    "A": "Count an event at the final visit",
+    "B": "Exclude all participant observation time",
+    "C": "Classify as permanently event-free",
+    "D": "Right-censor at the final known event-free time"
+   },
+   "key": "D",
+   "rationale": "**<u>Right-censoring</u>** preserves the known event-free observation period while acknowledging that later event time is unknown.",
+   "perChoice": {
+    "A": "Counting the final visit as an event would invent an outcome.",
+    "B": "Excluding all follow-up discards valid observation time.",
+    "C": "Permanent event-free status cannot be assumed.",
+    "D": "Right-censoring includes the person in risk sets until the last known event-free time, assuming appropriate censoring conditions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-307",
+   "edition": "MOCK-RECALLS",
+   "item": 307,
+   "discipline": "Physiology",
+   "topic": "Atrioventricular nodal conduction",
+   "stem": "A preparation of atrioventricular nodal cells exhibits slow phase 0 depolarization. An experimental channel blocker reduces the upstroke velocity and prolongs atrioventricular conduction. Which current is chiefly responsible for the nodal upstroke?",
+   "choices": {
+    "A": "Fast outward potassium current",
+    "B": "L-type calcium inward current",
+    "C": "Rapid voltage-gated sodium current",
+    "D": "Chloride inward current"
+   },
+   "key": "B",
+   "rationale": "The action potential upstroke of AV nodal tissue depends substantially on **<u>L-type calcium entry</u>**, rather than the fast sodium upstroke typical of working myocardium.",
+   "perChoice": {
+    "A": "Outward potassium currents contribute mainly to repolarization.",
+    "B": "L-type calcium influx mediates the slow nodal depolarizing upstroke.",
+    "C": "Fast sodium channels mediate the rapid phase 0 of many myocardial and His-Purkinje cells.",
+    "D": "Chloride current is not the principal AV nodal phase 0 current."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-308",
+   "edition": "MOCK-RECALLS",
+   "item": 308,
+   "discipline": "Immunology",
+   "topic": "FOXP3 and regulatory T cells",
+   "stem": "In an experimental immune system, thymically derived CD4-positive lymphocytes cannot express a transcription factor needed for regulatory T-cell differentiation. Effector lymphocytes consequently react against multiple self-antigens. Which transcription factor is absent?",
+   "choices": {
+    "A": "T-bet",
+    "B": "GATA3",
+    "C": "FOXP3",
+    "D": "RORγt"
+   },
+   "key": "C",
+   "rationale": "**<u>FOXP3</u>** is critical for regulatory T-cell differentiation and suppressive function; loss of functional Tregs compromises peripheral tolerance.",
+   "perChoice": {
+    "A": "T-bet promotes Th1 differentiation.",
+    "B": "GATA3 promotes Th2 differentiation.",
+    "C": "FOXP3 is fundamental to Treg lineage and function.",
+    "D": "RORγt promotes Th17 differentiation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-309",
+   "edition": "MOCK-RECALLS",
+   "item": 309,
+   "discipline": "Biochemistry",
+   "topic": "Glucose-alanine cycle",
+   "stem": "During sustained skeletal muscle proteolysis, amino nitrogen is transferred to pyruvate, producing a molecule that circulates to the liver. Hepatic metabolism converts it back to pyruvate for glucose synthesis and routes nitrogen toward urea. Which molecule is transported?",
+   "choices": {
+    "A": "Aspartate",
+    "B": "Glutamate",
+    "C": "Glycine",
+    "D": "Alanine"
+   },
+   "key": "D",
+   "rationale": "The **<u>glucose-alanine cycle</u>** transfers nitrogen from muscle to liver as alanine while providing pyruvate for hepatic gluconeogenesis.",
+   "perChoice": {
+    "A": "Aspartate participates in nitrogen transfer and the urea cycle but is not the specified pyruvate transamination product.",
+    "B": "Glutamate transfers amino groups to pyruvate, forming alanine.",
+    "C": "Glycine has distinct one-carbon and amino acid metabolic roles.",
+    "D": "Alanine carries both a pyruvate-derived carbon skeleton and amino nitrogen."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-310",
+   "edition": "MOCK-RECALLS",
+   "item": 310,
+   "discipline": "Pharmacology",
+   "topic": "Xanthine oxidase and thiopurine metabolism",
+   "stem": "A drug interaction study finds greatly increased exposure to active thiopurine metabolites when azathioprine is given with a medication that inhibits uric acid synthesis. Which enzyme inhibition accounts for the interaction?",
+   "choices": {
+    "A": "Dihydrofolate reductase",
+    "B": "Hypoxanthine-guanine phosphoribosyltransferase",
+    "C": "Xanthine oxidase",
+    "D": "Thiopurine S-methyltransferase"
+   },
+   "key": "C",
+   "rationale": "Allopurinol inhibits **<u>xanthine oxidase</u>**, which participates in thiopurine inactivation as well as uric acid formation. Coexposure can increase thiopurine toxicity.",
+   "perChoice": {
+    "A": "DHFR inhibition disrupts folate metabolism rather than the specified urate and thiopurine pathway.",
+    "B": "HGPRT participates in purine salvage and activation of 6-mercaptopurine.",
+    "C": "Xanthine oxidase inhibition reduces one pathway of thiopurine degradation.",
+    "D": "TPMT also participates in thiopurine metabolism but does not synthesize uric acid and is not the enzyme inhibited by allopurinol."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-311",
+   "edition": "MOCK-RECALLS",
+   "item": 311,
+   "discipline": "Pathology",
+   "topic": "Malignant osteoid production",
+   "stem": "A metaphyseal bone tumor in an adolescent contains malignant pleomorphic cells directly depositing irregular eosinophilic extracellular matrix. The neoplastic cells are closely associated with this newly produced unmineralized bone matrix. Which material establishes the defining lineage of the tumor?",
+   "choices": {
+    "A": "Osteoid",
+    "B": "Hyaline cartilage",
+    "C": "Dense fibrillar collagen",
+    "D": "Keratin"
+   },
+   "key": "A",
+   "rationale": "**<u>Malignant osteoid formation</u>** directly by tumor cells is the defining histologic feature of osteosarcoma.",
+   "perChoice": {
+    "A": "Osteoid is unmineralized organic bone matrix and defines osteosarcoma when produced by malignant cells.",
+    "B": "Malignant cartilage production supports chondrosarcoma differentiation.",
+    "C": "Collagen may be produced by various mesenchymal tumors without establishing osteosarcoma.",
+    "D": "Keratin supports epithelial differentiation rather than malignant bone production."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-312",
+   "edition": "MOCK-RECALLS",
+   "item": 312,
+   "discipline": "Neuroanatomy",
+   "topic": "Facial nerve and sound attenuation",
+   "stem": "A lesion of the facial nerve proximal to its branch to a small middle-ear muscle causes ipsilateral facial weakness and discomfort from ordinary loud sounds. The tympanic membrane is intact. Which muscle has lost innervation?",
+   "choices": {
+    "A": "Tensor tympani",
+    "B": "Stapedius",
+    "C": "Tensor veli palatini",
+    "D": "Levator veli palatini"
+   },
+   "key": "B",
+   "rationale": "The **<u>stapedius</u>**, supplied by CN VII, dampens stapes movement. Loss of its function can cause hyperacusis.",
+   "perChoice": {
+    "A": "Tensor tympani is innervated by CN V3.",
+    "B": "Stapedius receives facial nerve innervation and attenuates sound transmission.",
+    "C": "Tensor veli palatini is supplied by V3 and functions in palatal and auditory tube movement.",
+    "D": "Levator veli palatini is supplied primarily by the pharyngeal plexus via CN X."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-313",
+   "edition": "MOCK-RECALLS",
+   "item": 313,
+   "discipline": "Embryology",
+   "topic": "Nodal cilia and left-right asymmetry",
+   "stem": "In an embryonic model, motile cilia within the primitive node fail to create directional fluid flow. Some mutant embryos develop mirror-image positioning of their thoracic and abdominal organs. Which developmental process has been disrupted?",
+   "choices": {
+    "A": "Segmentation of paraxial mesoderm",
+    "B": "Migration of primordial germ cells",
+    "C": "Establishment of left-right body axis",
+    "D": "Closure of the rostral neuropore"
+   },
+   "key": "C",
+   "rationale": "Directional flow generated by motile **<u>nodal cilia establishes left-right asymmetry</u>** through asymmetric embryonic signaling. Ciliary dysfunction can randomize organ laterality.",
+   "perChoice": {
+    "A": "Paraxial mesoderm segmentation forms somites rather than determining organ sidedness.",
+    "B": "Germ cell migration directs germ cells toward gonadal ridges.",
+    "C": "Nodal cilia help establish asymmetric left-right signaling.",
+    "D": "Neuropore closure establishes neural tube integrity, not the directional nodal flow."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-314",
+   "edition": "MOCK-RECALLS",
+   "item": 314,
+   "discipline": "Hematology",
+   "topic": "PML-RARA and differentiation block",
+   "stem": "A myeloid malignancy harbors a fusion protein joining a nuclear receptor to a transcriptional regulatory partner. Malignant myeloid precursors accumulate at the promyelocyte stage. Retinoic acid treatment causes these cells to resume maturation. Which genetic alteration produces this mechanism?",
+   "choices": {
+    "A": "BCR::ABL1 fusion",
+    "B": "RUNX1::RUNX1T1 fusion",
+    "C": "MYC rearrangement",
+    "D": "PML::RARA fusion"
+   },
+   "key": "D",
+   "rationale": "Acute promyelocytic leukemia is characterized by **<u>PML::RARA</u>**, which blocks myeloid differentiation. All-trans retinoic acid can help overcome this block.",
+   "perChoice": {
+    "A": "BCR::ABL1 is associated with CML and a subset of ALL.",
+    "B": "RUNX1::RUNX1T1 occurs in a different AML subtype.",
+    "C": "MYC rearrangements are associated with Burkitt lymphoma and other cancers.",
+    "D": "PML::RARA is the canonical retinoic-acid-sensitive APL fusion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-315",
+   "edition": "MOCK-RECALLS",
+   "item": 315,
+   "discipline": "Biostatistics",
+   "topic": "Noninferiority margin",
+   "stem": "A noninferiority trial defines the difference as the experimental treatment minus the standard treatment on an outcome where higher values are better. The acceptable loss is prespecified as 5 points. The 95% confidence interval for the difference is −3 to +2 points. Which conclusion follows under the trial's analysis assumptions?",
+   "choices": {
+    "A": "The experimental treatment is superior",
+    "B": "The experimental treatment meets the noninferiority margin",
+    "C": "The experimental treatment is statistically inferior",
+    "D": "The treatments are proven equivalent"
+   },
+   "key": "B",
+   "rationale": "The lower confidence bound (−3) lies above the prespecified **<u>noninferiority margin (−5)</u>**, supporting noninferiority under the stated assumptions.",
+   "perChoice": {
+    "A": "Superiority is not established because the interval contains zero.",
+    "B": "The interval excludes losses of 5 points or more, satisfying the specified margin.",
+    "C": "The interval includes zero and positive differences.",
+    "D": "Equivalence requires a separately specified two-sided equivalence margin and suitable design."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-316",
+   "edition": "MOCK-RECALLS",
+   "item": 316,
+   "discipline": "Behavioral Science",
+   "topic": "Disclosure of medical error",
+   "stem": "After a medication administration error occurs, a patient experiences a transient adverse effect that is promptly treated. The responsible clinician has confirmed the facts and meets with the patient. Which communication best supports an ethical response?",
+   "choices": {
+    "A": "Explain the error, apologize, and discuss follow-up",
+    "B": "Discuss the outcome without mentioning the error",
+    "C": "Wait for the patient to independently identify the error",
+    "D": "Refer all explanations to other staff members"
+   },
+   "key": "A",
+   "rationale": "Ethical error disclosure includes **<u>truthful explanation, empathy, and discussion of remediation and follow-up</u>**, supporting trust and the patient's understanding.",
+   "perChoice": {
+    "A": "Transparent discussion acknowledges the error, its consequences, and subsequent care.",
+    "B": "Omitting the known error prevents an informed understanding of events.",
+    "C": "Waiting for discovery delays appropriate disclosure.",
+    "D": "Deferring the entire explanation does not substitute for clear communication from the responsible care team."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
   }
  ]
 }

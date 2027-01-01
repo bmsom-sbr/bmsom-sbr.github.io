@@ -25558,6 +25558,951 @@
             "sig": "Take 10 mL every 8 hours as needed for cough",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-001",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 20-year-old male has mild intermittent asthma with wheezing about once a week, usually after basketball. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Theophylline 200 mg SR/tab one tablet twice a day",
+            "B": "Salbutamol 100 mcg/dose metered-dose inhaler, 2 puffs as needed",
+            "C": "Montelukast 10 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Salbutamol 100 mcg/dose metered-dose inhaler, 2 puffs as needed",
+          "rationale": "**<u>Salbutamol 100 mcg/dose metered-dose inhaler, 2 puffs as needed</u>**. A reliever needing more than twice a week suggests poor control and the need for an inhaled corticosteroid.",
+          "choiceRationales": {
+            "A": "A narrow-therapeutic-index daily controller, not a reliever.",
+            "B": "A short-acting beta-2 agonist relaxes bronchial smooth muscle within minutes.",
+            "C": "A slow controller that cannot relieve acute wheeze."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 20,
+            "sex": "Male",
+            "rx": "Salbutamol 100 mcg/actuation metered-dose inhaler",
+            "disp": "1 inhaler (200 doses)",
+            "sig": "Inhale 2 puffs every 4 to 6 hours as needed for wheeze, and 2 puffs 15 minutes before exercise; use a spacer",
+            "refill": "No refill"
+          },
+          "rxDrug": "salbutamol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-002",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 65-year-old male with COPD still has breathlessness on tiotropium and a LABA. He cannot afford more inhalers. He does not smoke now and takes no ciprofloxacin. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Theophylline 200 mg SR/tab one tablet twice a day",
+            "B": "Salbutamol 2 mg/tab one tablet three times a day",
+            "C": "Dextromethorphan 15 mg/5 mL syrup, 10 mL three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Theophylline 200 mg SR/tab one tablet twice a day",
+          "rationale": "**<u>Theophylline 200 mg SR/tab one tablet twice a day</u>**. Theophylline has a narrow therapeutic range; CYP1A2 inhibitors like ciprofloxacin raise its level, and smoking lowers it.",
+          "choiceRationales": {
+            "A": "A methylxanthine that inhibits phosphodiesterase and blocks adenosine, causing bronchodilation.",
+            "B": "Short-acting oral beta agonist with more tremor and no advantage as maintenance.",
+            "C": "A cough suppressant that does not bronchodilate."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 65,
+            "sex": "Male",
+            "rx": "Theophylline 200 mg sustained-release tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day, swallowed whole; serum level checked after 1 week",
+            "refill": "No refill"
+          },
+          "rxDrug": "theophylline"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-003",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 5-year-old female has mild persistent asthma with nighttime cough and also has allergic rhinitis. Her parents prefer a chewable tablet. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Theophylline 200 mg SR/tab one tablet twice a day",
+            "B": "Ipratropium 20 mcg/dose inhaler, 2 puffs four times a day",
+            "C": "Montelukast 4 mg chewable tablet, one tablet at bedtime"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Montelukast 4 mg chewable tablet, one tablet at bedtime",
+          "rationale": "**<u>Montelukast 4 mg chewable tablet, one tablet at bedtime</u>**. Montelukast carries a warning about mood changes and nightmares.",
+          "choiceRationales": {
+            "A": "Narrow therapeutic index and not suitable as first-line in a child.",
+            "B": "A short-acting antimuscarinic reliever, not a controller in asthma.",
+            "C": "A CysLT1 receptor blocker controls mild asthma and allergic rhinitis."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 5,
+            "sex": "Female",
+            "rx": "Montelukast sodium 4 mg chewable tablet",
+            "disp": "30 tablets",
+            "sig": "Chew 1 tablet once a day in the evening",
+            "refill": "No refill"
+          },
+          "rxDrug": "montelukast"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-004",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old male with COPD uses salbutamol for relief, but his doctor wants to add a short-acting antimuscarinic for breathlessness. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Atropine 0.5 mg/tab one tablet four times a day",
+            "B": "Montelukast 10 mg/tab one tablet once a day",
+            "C": "Ipratropium 20 mcg/dose metered-dose inhaler, 2 puffs four times a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Ipratropium 20 mcg/dose metered-dose inhaler, 2 puffs four times a day",
+          "rationale": "**<u>Ipratropium 20 mcg/dose metered-dose inhaler, 2 puffs four times a day</u>**. Ipratropium is a quaternary amine, so it does not cross into the brain.",
+          "choiceRationales": {
+            "A": "A systemic antimuscarinic with many side effects.",
+            "B": "A leukotriene blocker with little benefit in COPD.",
+            "C": "A quaternary antimuscarinic blocks vagal bronchoconstriction with little systemic absorption."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Male",
+            "rx": "Ipratropium bromide 20 mcg/actuation metered-dose inhaler",
+            "disp": "1 inhaler (200 doses)",
+            "sig": "Inhale 2 puffs four times a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "ipratropium"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-005",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female has moderate persistent asthma with symptoms most days despite a low-dose inhaled steroid. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Salmeterol 50 mcg dry powder inhaler, 1 inhalation twice a day alone",
+            "B": "Fluticasone 250 mcg + salmeterol 50 mcg dry powder inhaler, 1 inhalation twice a day",
+            "C": "Salbutamol 100 mcg inhaler, 2 puffs four times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Fluticasone 250 mcg + salmeterol 50 mcg dry powder inhaler, 1 inhalation twice a day",
+          "rationale": "**<u>Fluticasone 250 mcg + salmeterol 50 mcg dry powder inhaler, 1 inhalation twice a day</u>**. A LABA is never used alone in asthma; rinsing after steroid inhalers prevents oral candidiasis.",
+          "choiceRationales": {
+            "A": "A LABA without an inhaled steroid raises the risk of asthma deaths.",
+            "B": "An inhaled steroid plus a long-acting beta-2 agonist steps up control.",
+            "C": "Only a reliever and does not control inflammation."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Fluticasone propionate 250 mcg + Salmeterol 50 mcg/dose dry powder inhaler",
+            "disp": "1 inhaler (60 doses)",
+            "sig": "Inhale 1 dose twice a day; rinse mouth and gargle after each use",
+            "refill": "No refill"
+          },
+          "rxDrug": "salmeterol-fluticasone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-006",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old male has severe allergic asthma with raised total IgE and house dust mite sensitization despite high-dose ICS-LABA. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Omalizumab 150 mg/mL prefilled syringe, 300 mg subcutaneously every 4 weeks",
+            "B": "Theophylline 200 mg SR/tab one tablet twice a day",
+            "C": "Dextromethorphan 15 mg/5 mL syrup, 10 mL three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Omalizumab 150 mg/mL prefilled syringe, 300 mg subcutaneously every 4 weeks",
+          "rationale": "**<u>Omalizumab 150 mg/mL prefilled syringe, 300 mg subcutaneously every 4 weeks</u>**. Omalizumab dose depends on IgE level and weight; anaphylaxis is rare, so patients are observed after doses.",
+          "choiceRationales": {
+            "A": "An anti-IgE monoclonal antibody blocks IgE binding to mast cells and reduces exacerbations.",
+            "B": "Adds little in severe allergic asthma already on high-dose ICS-LABA.",
+            "C": "A cough suppressant with no role in asthma."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Male",
+            "rx": "Omalizumab 150 mg/mL prefilled syringe",
+            "disp": "2 prefilled syringes",
+            "sig": "Inject 300 mg (2 syringes) under the skin every 4 weeks at the clinic",
+            "refill": "No refill"
+          },
+          "rxDrug": "omalizumab"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-007",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 25-year-old female has persistent allergic rhinitis with congestion most days. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Salbutamol 100 mcg inhaler, 2 puffs four times a day",
+            "B": "Theophylline 200 mg SR/tab one tablet twice a day",
+            "C": "Fluticasone propionate 50 mcg/dose nasal spray, 2 sprays each nostril once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Fluticasone propionate 50 mcg/dose nasal spray, 2 sprays each nostril once a day",
+          "rationale": "**<u>Fluticasone propionate 50 mcg/dose nasal spray, 2 sprays each nostril once a day</u>**. Intranasal steroids take several days for full effect; nosebleeds are reduced by aiming away from the septum.",
+          "choiceRationales": {
+            "A": "A bronchodilator with no role in rhinitis.",
+            "B": "A bronchodilator with no role in rhinitis.",
+            "C": "An intranasal steroid is the most effective treatment for persistent nasal congestion."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 25,
+            "sex": "Female",
+            "rx": "Fluticasone propionate 50 mcg/spray nasal spray",
+            "disp": "1 bottle (120 sprays)",
+            "sig": "Spray 2 sprays into each nostril once a day, aiming away from the septum",
+            "refill": "No refill"
+          },
+          "rxDrug": "fluticasone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-008",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 28-year-old female has severe eosinophilic asthma with blood eosinophils of 450/uL and frequent exacerbations despite high-dose ICS-LABA. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Montelukast 10 mg/tab one tablet once a day",
+            "B": "Ipratropium 20 mcg inhaler, 2 puffs four times a day",
+            "C": "Dupilumab 300 mg/2 mL prefilled pen, 300 mg subcutaneously every 2 weeks"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Dupilumab 300 mg/2 mL prefilled pen, 300 mg subcutaneously every 2 weeks",
+          "rationale": "**<u>Dupilumab 300 mg/2 mL prefilled pen, 300 mg subcutaneously every 2 weeks</u>**. Dupilumab can cause conjunctivitis and a transient rise in eosinophils.",
+          "choiceRationales": {
+            "A": "Adds little in severe eosinophilic asthma.",
+            "B": "A short-acting antimuscarinic that does not reduce exacerbations.",
+            "C": "An anti-IL-4 receptor alpha antibody blocks IL-4 and IL-13 signaling and reduces exacerbations."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 28,
+            "sex": "Female",
+            "rx": "Dupilumab 300 mg/2 mL prefilled pen",
+            "disp": "2 pens",
+            "sig": "Inject 300 mg under the skin every 2 weeks (first dose 600 mg at the clinic)",
+            "refill": "No refill"
+          },
+          "rxDrug": "dupilumab"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-009",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 68-year-old female with COPD has persistent breathlessness and wants a once-daily long-acting bronchodilator. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Olodaterol 2.5 mcg/dose soft mist inhaler, 2 puffs once a day",
+            "B": "Salbutamol 100 mcg inhaler, 2 puffs four times a day",
+            "C": "Dextromethorphan 15 mg/5 mL syrup, 10 mL three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Olodaterol 2.5 mcg/dose soft mist inhaler, 2 puffs once a day",
+          "rationale": "**<u>Olodaterol 2.5 mcg/dose soft mist inhaler, 2 puffs once a day</u>**. LABAs can be used alone in COPD, unlike in asthma.",
+          "choiceRationales": {
+            "A": "A once-daily LABA for COPD maintenance.",
+            "B": "A short-acting reliever, not a maintenance drug.",
+            "C": "A cough suppressant that does not open the airways in COPD."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 68,
+            "sex": "Female",
+            "rx": "Olodaterol 2.5 mcg/actuation soft mist inhaler",
+            "disp": "1 inhaler (60 puffs)",
+            "sig": "Inhale 2 puffs once a day at the same time each day",
+            "refill": "No refill"
+          },
+          "rxDrug": "olodaterol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-010",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old male with asthma is on oral theophylline maintenance. The theophylline brand is out of stock and his doctor switches him to the salt form. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Salbutamol 2 mg/tab one tablet three times a day",
+            "B": "Aminophylline 225 mg SR/tab one tablet twice a day",
+            "C": "Montelukast 10 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Aminophylline 225 mg SR/tab one tablet twice a day",
+          "rationale": "**<u>Aminophylline 225 mg SR/tab one tablet twice a day</u>**. Aminophylline doses are higher than theophylline because the salt is about 80% theophylline.",
+          "choiceRationales": {
+            "A": "A short-acting oral beta agonist, not a theophylline substitute.",
+            "B": "The ethylenediamine salt of theophylline, about 80% theophylline by weight, with the same action.",
+            "C": "A different class, not a substitute for theophylline."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Male",
+            "rx": "Aminophylline 225 mg sustained-release tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day, swallowed whole; serum level checked after 1 week",
+            "refill": "No refill"
+          },
+          "rxDrug": "aminophylline"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-011",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male has severe eosinophilic asthma with eosinophils of 600/uL and two oral steroid courses in 6 months. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Theophylline 200 mg SR/tab one tablet twice a day",
+            "B": "Mepolizumab 100 mg/mL prefilled pen, 100 mg subcutaneously every 4 weeks",
+            "C": "Dextromethorphan 15 mg/5 mL syrup, 10 mL three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Mepolizumab 100 mg/mL prefilled pen, 100 mg subcutaneously every 4 weeks",
+          "rationale": "**<u>Mepolizumab 100 mg/mL prefilled pen, 100 mg subcutaneously every 4 weeks</u>**. Mepolizumab is a fixed dose; herpes zoster vaccination is considered before starting.",
+          "choiceRationales": {
+            "A": "Adds little in severe eosinophilic asthma.",
+            "B": "An anti-IL-5 antibody reduces eosinophils and exacerbations.",
+            "C": "A cough suppressant that does not reduce asthma exacerbations."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Male",
+            "rx": "Mepolizumab 100 mg/mL prefilled pen",
+            "disp": "1 pen",
+            "sig": "Inject 100 mg under the skin every 4 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "mepolizumab"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-012",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old female has severe eosinophilic asthma and prefers fewer injections. Choose the most appropriate drug and write a complete prescription good for 3 months.",
+          "choices": {
+            "A": "Benralizumab 30 mg/mL prefilled pen, 30 mg subcutaneously every 8 weeks after 3 monthly doses",
+            "B": "Montelukast 10 mg/tab one tablet once a day",
+            "C": "Salbutamol 100 mcg inhaler, 2 puffs four times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Benralizumab 30 mg/mL prefilled pen, 30 mg subcutaneously every 8 weeks after 3 monthly doses",
+          "rationale": "**<u>Benralizumab 30 mg/mL prefilled pen, 30 mg subcutaneously every 8 weeks after 3 monthly doses</u>**. Benralizumab nearly removes blood eosinophils through antibody-dependent cytotoxicity.",
+          "choiceRationales": {
+            "A": "An anti-IL-5 receptor alpha antibody depletes eosinophils through cell-mediated killing.",
+            "B": "Adds little in severe eosinophilic asthma.",
+            "C": "A reliever that does not reduce exacerbations."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Female",
+            "rx": "Benralizumab 30 mg/mL prefilled pen",
+            "disp": "3 pens",
+            "sig": "Inject 30 mg under the skin every 4 weeks for 3 doses, then every 8 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "benralizumab"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-013",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 72-year-old male with COPD has breathlessness climbing stairs. He prefers a once-daily capsule inhaler. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Salbutamol 100 mcg inhaler, 2 puffs four times a day",
+            "B": "Zileuton 600 mg/tab one tablet four times a day",
+            "C": "Indacaterol 150 mcg inhalation capsule, inhale 1 capsule once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Indacaterol 150 mcg inhalation capsule, inhale 1 capsule once a day",
+          "rationale": "**<u>Indacaterol 150 mcg inhalation capsule, inhale 1 capsule once a day</u>**. Inhalation capsules are never swallowed.",
+          "choiceRationales": {
+            "A": "Short-acting and not a maintenance drug.",
+            "B": "A leukotriene inhibitor for asthma with no role in COPD.",
+            "C": "An ultra-long-acting beta-2 agonist for once-daily COPD maintenance."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 72,
+            "sex": "Male",
+            "rx": "Indacaterol 150 mcg inhalation capsule with inhaler device",
+            "disp": "30 capsules",
+            "sig": "Inhale the contents of 1 capsule once a day with the device; do not swallow the capsule",
+            "refill": "No refill"
+          },
+          "rxDrug": "indacaterol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-014",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old female has aspirin-exacerbated respiratory disease with asthma and nasal polyps. Her liver tests are normal. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Aspirin 325 mg/tab one tablet once a day",
+            "B": "Salbutamol 2 mg/tab one tablet three times a day",
+            "C": "Zileuton 600 mg ER/tab two tablets twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Zileuton 600 mg ER/tab two tablets twice a day",
+          "rationale": "**<u>Zileuton 600 mg ER/tab two tablets twice a day</u>**. Zileuton is hepatotoxic and inhibits CYP1A2, raising theophylline levels.",
+          "choiceRationales": {
+            "A": "Triggers her bronchospasm.",
+            "B": "A short-acting oral agonist that does not reduce leukotrienes.",
+            "C": "A 5-lipoxygenase inhibitor blocks leukotriene production, useful in aspirin-exacerbated disease."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Female",
+            "rx": "Zileuton 600 mg extended-release tablet",
+            "disp": "120 tablets",
+            "sig": "Take 2 tablets twice a day within 1 hour after breakfast and dinner; liver tests monthly for 3 months",
+            "refill": "No refill"
+          },
+          "rxDrug": "zileuton"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-015",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male has mild persistent asthma and prefers tablets over inhalers. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Salbutamol 2 mg/tab one tablet three times a day",
+            "B": "Zafirlukast 20 mg/tab one tablet twice a day",
+            "C": "Dextromethorphan 15 mg/5 mL syrup, 10 mL three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Zafirlukast 20 mg/tab one tablet twice a day",
+          "rationale": "**<u>Zafirlukast 20 mg/tab one tablet twice a day</u>**. Food reduces zafirlukast absorption; it inhibits CYP2C9 and raises warfarin levels.",
+          "choiceRationales": {
+            "A": "A short-acting agonist that does not control inflammation.",
+            "B": "A CysLT1 receptor blocker is an alternative controller in mild asthma.",
+            "C": "A cough suppressant that does not control asthma inflammation."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Male",
+            "rx": "Zafirlukast 20 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day, 1 hour before or 2 hours after meals",
+            "refill": "No refill"
+          },
+          "rxDrug": "zafirlukast"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-016",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old female has moderate asthma and wants a once-daily controller inhaler. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Salmeterol 50 mcg dry powder inhaler, 1 inhalation twice a day alone",
+            "B": "Ipratropium 20 mcg inhaler, 2 puffs four times a day",
+            "C": "Fluticasone furoate 100 mcg + vilanterol 25 mcg dry powder inhaler, 1 inhalation once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Fluticasone furoate 100 mcg + vilanterol 25 mcg dry powder inhaler, 1 inhalation once a day",
+          "rationale": "**<u>Fluticasone furoate 100 mcg + vilanterol 25 mcg dry powder inhaler, 1 inhalation once a day</u>**. Vilanterol is a once-daily LABA, never used without an inhaled steroid in asthma.",
+          "choiceRationales": {
+            "A": "A LABA alone is unsafe in asthma.",
+            "B": "Not a controller in asthma.",
+            "C": "A once-daily inhaled steroid and ultra-long-acting beta-2 agonist."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Female",
+            "rx": "Fluticasone furoate 100 mcg + Vilanterol 25 mcg/dose dry powder inhaler",
+            "disp": "1 inhaler (30 doses)",
+            "sig": "Inhale 1 dose once a day at the same time; rinse mouth after use",
+            "refill": "No refill"
+          },
+          "rxDrug": "fluticasone furoate-vilanterol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-017",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old male has a cold with thick sputum that is hard to cough up. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Dextromethorphan 15 mg/5 mL syrup, 10 mL every 4 hours",
+            "B": "Salbutamol 100 mcg inhaler, 2 puffs every 4 hours",
+            "C": "Guaifenesin 100 mg/5 mL syrup, 10 mL every 4 hours"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Guaifenesin 100 mg/5 mL syrup, 10 mL every 4 hours",
+          "rationale": "**<u>Guaifenesin 100 mg/5 mL syrup, 10 mL every 4 hours</u>**. Expectorants work best with good hydration.",
+          "choiceRationales": {
+            "A": "Suppressing a productive cough traps secretions.",
+            "B": "A bronchodilator with no effect on sputum.",
+            "C": "An expectorant that increases the volume and reduces the viscosity of secretions."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Male",
+            "rx": "Guaifenesin 100 mg/5 mL syrup",
+            "disp": "1 bottle (120 mL)",
+            "sig": "Take 10 mL every 4 hours as needed; drink plenty of water",
+            "refill": "No refill"
+          },
+          "rxDrug": "guaifenesin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-018",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old female has a dry irritating cough after a viral infection that keeps her awake. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Guaifenesin 100 mg/5 mL syrup, 10 mL every 4 hours",
+            "B": "Levodropropizine 30 mg/5 mL syrup, 10 mL three times a day",
+            "C": "Salbutamol 100 mcg inhaler, 2 puffs four times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Levodropropizine 30 mg/5 mL syrup, 10 mL three times a day",
+          "rationale": "**<u>Levodropropizine 30 mg/5 mL syrup, 10 mL three times a day</u>**. Levodropropizine is a peripheral antitussive with less sedation than codeine or dextromethorphan.",
+          "choiceRationales": {
+            "A": "An expectorant for productive cough.",
+            "B": "A peripheral cough suppressant that acts on airway sensory nerves without central sedation.",
+            "C": "A bronchodilator with no role in a dry cough without wheeze."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Female",
+            "rx": "Levodropropizine 30 mg/5 mL syrup",
+            "disp": "1 bottle (150 mL)",
+            "sig": "Take 10 mL three times a day, at least 6 hours apart",
+            "refill": "No refill"
+          },
+          "rxDrug": "levodropropizine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-019",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male has a mild cough from a cold and prefers a Philippine herbal medicine approved by the health department. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Lagundi (Vitex negundo) 600 mg/tab one tablet three times a day",
+            "B": "Theophylline 200 mg SR/tab one tablet twice a day",
+            "C": "Omalizumab 150 mg injection once"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Lagundi (Vitex negundo) 600 mg/tab one tablet three times a day",
+          "rationale": "**<u>Lagundi (Vitex negundo) 600 mg/tab one tablet three times a day</u>**. Lagundi is one of the ten herbal medicines endorsed by the Philippine DOH.",
+          "choiceRationales": {
+            "A": "A DOH-approved herbal medicine for cough and mild asthma.",
+            "B": "A narrow-range bronchodilator not used for simple cough.",
+            "C": "A biologic for severe allergic asthma."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Male",
+            "rx": "Lagundi (Vitex negundo) leaf 600 mg/tablet",
+            "disp": "21 tablets",
+            "sig": "Take 1 tablet three times a day for 7 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "lagundi"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-020",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old male with COPD has thick sputum and frequent exacerbations. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Dextromethorphan 15 mg/5 mL syrup, 10 mL three times a day",
+            "B": "Carbocisteine 500 mg/cap one capsule three times a day",
+            "C": "Montelukast 10 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Carbocisteine 500 mg/cap one capsule three times a day",
+          "rationale": "**<u>Carbocisteine 500 mg/cap one capsule three times a day</u>**. Mucolytics are avoided in active peptic ulcer.",
+          "choiceRationales": {
+            "A": "Suppressing a productive cough traps secretions.",
+            "B": "A mucolytic that changes mucin composition and may reduce COPD exacerbations.",
+            "C": "A leukotriene blocker with little role in COPD."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Male",
+            "rx": "Carbocisteine 500 mg/capsule",
+            "disp": "90 capsules",
+            "sig": "Take 1 capsule three times a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "carbocisteine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-021",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 8-year-old female weighing 25 kg has acute bronchitis with thick phlegm. Recommended dose: 1.2 to 1.6 mg/kg/day in 3 divided doses. Preparation: 15 mg/5 mL syrup. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Dextromethorphan 15 mg/5 mL syrup, 4 mL three times a day",
+            "B": "Theophylline 200 mg SR/tab one tablet twice a day",
+            "C": "Ambroxol 15 mg/5 mL syrup, 4 mL three times a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Ambroxol 15 mg/5 mL syrup, 4 mL three times a day",
+          "rationale": "**<u>Ambroxol 15 mg/5 mL syrup, 4 mL three times a day</u>**. Ambroxol is the active metabolite of bromhexine.",
+          "choiceRationales": {
+            "A": "Suppressing a productive cough traps secretions.",
+            "B": "Not used for bronchitis in children.",
+            "C": "A mucolytic that thins sputum; 1.2 to 1.6 mg/kg x 25 kg = 30 to 40 mg/day, so 12 mg (4 mL) three times a day gives 36 mg."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 8,
+            "sex": "Female",
+            "rx": "Ambroxol hydrochloride 15 mg/5 mL syrup",
+            "disp": "1 bottle (60 mL)",
+            "sig": "Give 4 mL (12 mg) three times a day after meals for 5 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "ambroxol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-022",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old female has chronic bronchitis with sticky sputum that is hard to clear. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Dextromethorphan 15 mg/5 mL syrup, 10 mL three times a day",
+            "B": "Ipratropium 20 mcg inhaler, 2 puffs four times a day",
+            "C": "Acetylcysteine 600 mg effervescent tablet, one tablet once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Acetylcysteine 600 mg effervescent tablet, one tablet once a day",
+          "rationale": "**<u>Acetylcysteine 600 mg effervescent tablet, one tablet once a day</u>**. Acetylcysteine is also the antidote for paracetamol poisoning; it smells of sulfur.",
+          "choiceRationales": {
+            "A": "Suppressing a productive cough traps secretions.",
+            "B": "Thickens secretions by reducing mucus secretion.",
+            "C": "A mucolytic that breaks disulfide bonds in mucus."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Female",
+            "rx": "Acetylcysteine 600 mg effervescent tablet",
+            "disp": "7 tablets",
+            "sig": "Dissolve 1 tablet in a glass of water and drink once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "acetylcysteine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-023",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 38-year-old male has severe asthma with low eosinophils and normal IgE, despite high-dose ICS-LABA. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Omalizumab 150 mg/mL injection, 300 mg every 4 weeks",
+            "B": "Tezepelumab 210 mg/1.91 mL prefilled pen, 210 mg subcutaneously every 4 weeks",
+            "C": "Mepolizumab 100 mg/mL injection, 100 mg every 4 weeks"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Tezepelumab 210 mg/1.91 mL prefilled pen, 210 mg subcutaneously every 4 weeks",
+          "rationale": "**<u>Tezepelumab 210 mg/1.91 mL prefilled pen, 210 mg subcutaneously every 4 weeks</u>**. Tezepelumab is the biologic option for severe asthma without an eosinophilic or allergic profile.",
+          "choiceRationales": {
+            "A": "Needs allergic asthma with raised IgE.",
+            "B": "An anti-TSLP antibody blocks an upstream epithelial cytokine and works regardless of eosinophil or IgE level.",
+            "C": "Needs eosinophilic asthma."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 38,
+            "sex": "Male",
+            "rx": "Tezepelumab 210 mg/1.91 mL prefilled pen",
+            "disp": "1 pen",
+            "sig": "Inject 210 mg under the skin every 4 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "tezepelumab"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-024",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male has acute bronchitis with thick sputum. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Bromhexine 8 mg/tab one tablet three times a day",
+            "B": "Dextromethorphan 15 mg/5 mL syrup, 10 mL three times a day",
+            "C": "Salmeterol 50 mcg dry powder inhaler, 1 inhalation twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Bromhexine 8 mg/tab one tablet three times a day",
+          "rationale": "**<u>Bromhexine 8 mg/tab one tablet three times a day</u>**. Bromhexine is metabolized to ambroxol.",
+          "choiceRationales": {
+            "A": "A mucolytic that breaks up mucopolysaccharide fibers in sputum.",
+            "B": "Suppressing a productive cough traps secretions.",
+            "C": "A long-acting bronchodilator with no effect on sputum."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Male",
+            "rx": "Bromhexine hydrochloride 8 mg/tablet",
+            "disp": "15 tablets",
+            "sig": "Take 1 tablet three times a day after meals for 5 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "bromhexine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-025",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 12-year-old male has mild persistent asthma with symptoms 3 times a week. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Salmeterol 50 mcg dry powder inhaler, 1 inhalation twice a day alone",
+            "B": "Beclomethasone dipropionate 100 mcg/dose inhaler, 1 puff twice a day with a spacer",
+            "C": "Theophylline 200 mg SR/tab one tablet twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Beclomethasone dipropionate 100 mcg/dose inhaler, 1 puff twice a day with a spacer",
+          "rationale": "**<u>Beclomethasone dipropionate 100 mcg/dose inhaler, 1 puff twice a day with a spacer</u>**. Inhaled steroids can cause oral thrush and hoarseness; a spacer and mouth rinsing reduce them.",
+          "choiceRationales": {
+            "A": "A LABA alone is unsafe in asthma.",
+            "B": "A low-dose inhaled corticosteroid controls airway inflammation.",
+            "C": "Not preferred as a first controller because of toxicity."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 12,
+            "sex": "Male",
+            "rx": "Beclomethasone dipropionate 100 mcg/actuation metered-dose inhaler",
+            "disp": "1 inhaler (200 doses)",
+            "sig": "Inhale 1 puff twice a day using a spacer; rinse mouth after use",
+            "refill": "No refill"
+          },
+          "rxDrug": "beclomethasone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-026",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 9-year-old female has allergic rhinitis with nasal congestion and snoring. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Salbutamol 100 mcg inhaler, 2 puffs four times a day",
+            "B": "Dextromethorphan 15 mg/5 mL syrup, 5 mL three times a day",
+            "C": "Mometasone furoate 50 mcg/dose nasal spray, 1 spray each nostril once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Mometasone furoate 50 mcg/dose nasal spray, 1 spray each nostril once a day",
+          "rationale": "**<u>Mometasone furoate 50 mcg/dose nasal spray, 1 spray each nostril once a day</u>**. Mometasone has very low bioavailability and little effect on growth at usual doses.",
+          "choiceRationales": {
+            "A": "A bronchodilator with no role in rhinitis.",
+            "B": "A cough suppressant that does not treat congestion.",
+            "C": "An intranasal steroid with low systemic absorption, safe for children."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 9,
+            "sex": "Female",
+            "rx": "Mometasone furoate 50 mcg/spray nasal spray",
+            "disp": "1 bottle (140 sprays)",
+            "sig": "Spray 1 spray into each nostril once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "mometasone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-RES-027",
+          "subject": "PHARMA",
+          "topic": "Respiratory Drugs",
+          "lectureLabel": "Respiratory Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old male has a dry cough from lung cancer that keeps him awake. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Guaifenesin 100 mg/5 mL syrup, 10 mL every 4 hours",
+            "B": "Benzonatate 100 mg/cap one capsule three times a day",
+            "C": "Carbocisteine 500 mg/cap one capsule three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Benzonatate 100 mg/cap one capsule three times a day",
+          "rationale": "**<u>Benzonatate 100 mg/cap one capsule three times a day</u>**. Chewing benzonatate numbs the mouth and throat and can cause choking; overdose in children is dangerous.",
+          "choiceRationales": {
+            "A": "An expectorant for productive cough.",
+            "B": "A peripheral antitussive that anesthetizes stretch receptors in the airways.",
+            "C": "A mucolytic for thick sputum."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Male",
+            "rx": "Benzonatate 100 mg/capsule",
+            "disp": "21 capsules",
+            "sig": "Swallow 1 capsule whole three times a day; do not chew or suck",
+            "refill": "No refill"
+          },
+          "rxDrug": "benzonatate"
         }
       ]
     },

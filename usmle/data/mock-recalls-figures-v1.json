@@ -1035,6 +1035,13 @@
         "caption": "Related source breast histology, not an authenticated original test image.",
         "page": 459,
         "sourceItem": "Da77am-257 Q168"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p785-2016-q11-breast.jpg",
+        "page": 785,
+        "phase": "rationale",
+        "caption": "Representative breast histology.",
+        "sourceItem": "2016 Q11"
       }
     ],
     "MOCK-RECON-HARSH-P224-LEWY-DEMENTIA": [
@@ -5041,6 +5048,24 @@
         "phase": "question",
         "caption": "Representative upper rhythm strip from source.",
         "sourceItem": "2016 Q8"
+      }
+    ],
+    "MOCK-RECON-2016P778-P784-Q9-SPIRONOLACTONE-HYPERKALEMIA-MECHANISM": [
+      {
+        "src": "/usmle/figures/mock-recalls/p784-2016-q09-ecg.jpg",
+        "page": 784,
+        "phase": "question",
+        "caption": "Illustrative ECG supplied in the bilingual review.",
+        "sourceItem": "2016 Q9"
+      }
+    ],
+    "MOCK-RECON-2016P778-P785-Q10-LUCIFERASE-PROMOTER-DELETION-ASSAY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p785-2016-q10-reporter.jpg",
+        "page": 785,
+        "phase": "question",
+        "caption": "Relative luciferase reporter activity for upstream DNA fragments.",
+        "sourceItem": "2016 Q10"
       }
     ]
   },

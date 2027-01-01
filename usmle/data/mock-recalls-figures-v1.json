@@ -4999,6 +4999,24 @@
         "page": 764,
         "sourceItem": "Unnamed tabulated section (p. 752) Q40 continuation"
       }
+    ],
+    "MOCK-RECON-UNNAMED752-P773-Q68-LIPOFUSCIN-AGING": [
+      {
+        "src": "/usmle/figures/mock-recalls/p773-1.jpg",
+        "page": 773,
+        "phase": "question",
+        "caption": "Cardiac muscle histology",
+        "sourceItem": "Undated tabulated recall review (p. 752) Q68"
+      }
+    ],
+    "MOCK-RECON-V1-Q183": [
+      {
+        "src": "/usmle/figures/mock-recalls/p777-1.jpg",
+        "page": 777,
+        "phase": "rationale",
+        "caption": "Labeled alveolar septum diagram",
+        "sourceItem": "Undated tabulated recall review (p. 752) Q79"
+      }
     ]
   },
   "displayCorrections": {

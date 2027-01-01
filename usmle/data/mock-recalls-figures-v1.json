@@ -5298,6 +5298,33 @@
         "caption": "Illustrative diabetic retinopathy fundus photograph with source annotations, not an authenticated original examination exhibit.",
         "sourceItem": "2016 Q107"
       }
+    ],
+    "MOCK-RECON-2016P778-P825-Q110-CLUE-CELLS-BACTERIAL-ETIOLOGY": [
+      {
+        "src": "/usmle/figures/mock-recalls/p825-1.jpg",
+        "page": 825,
+        "phase": "question",
+        "caption": "Representative vaginal wet-mount micrograph.",
+        "sourceItem": "2016 Q110"
+      }
+    ],
+    "MOCK-RECON-2016P778-P825-Q113-MEGALOBLASTIC-B12-IRON-PATTERN": [
+      {
+        "src": "/usmle/figures/mock-recalls/p826-1.jpg",
+        "page": 826,
+        "phase": "question",
+        "caption": "Representative peripheral blood smear.",
+        "sourceItem": "2016 Q113"
+      }
+    ],
+    "MOCK-RECON-2016P778-P827-Q118-TINEA-CAPITIS-KOH-PREPARATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p827-1.jpg",
+        "page": 827,
+        "phase": "question",
+        "caption": "Representative scalp photograph; cropped to exclude source answer text.",
+        "sourceItem": "2016 Q118"
+      }
     ]
   },
   "displayCorrections": {

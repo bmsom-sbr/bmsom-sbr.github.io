@@ -5545,6 +5545,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-237",
+   "edition": "MOCK-RECALLS",
+   "item": 237,
+   "discipline": "Physiology",
+   "topic": "Fick principle and cardiac output",
+   "stem": "During a steady-state exercise study, oxygen consumption is 300 mL/min. Arterial oxygen content is 200 mL/L of blood and mixed venous oxygen content is 150 mL/L of blood. What is the calculated cardiac output?",
+   "choices": {
+    "A": "4 L/min",
+    "B": "6 L/min",
+    "C": "8 L/min",
+    "D": "10 L/min"
+   },
+   "key": "B",
+   "rationale": "By the Fick principle, cardiac output equals oxygen consumption divided by the arteriovenous oxygen content difference: 300/(200−150) = **<u>6 L/min</u>**.",
+   "perChoice": {
+    "A": "4 L/min would deliver 200 mL/min of oxygen to the tissues at this extraction.",
+    "B": "6 L/min supplies 300 mL/min at an extraction of 50 mL/L.",
+    "C": "8 L/min would deliver 400 mL/min at the stated extraction.",
+    "D": "10 L/min would deliver 500 mL/min at the stated extraction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-238",
+   "edition": "MOCK-RECALLS",
+   "item": 238,
+   "discipline": "Pharmacology",
+   "topic": "Selective bacterial folate inhibition",
+   "stem": "A compound interferes with bacterial production of reduced folate after dihydrofolate has already been formed. It complements a second drug that competes with para-aminobenzoic acid earlier in the same biosynthetic pathway. Which enzyme is inhibited by the first compound?",
+   "choices": {
+    "A": "Dihydropteroate synthase",
+    "B": "Thymidylate synthase",
+    "C": "DNA gyrase",
+    "D": "Dihydrofolate reductase"
+   },
+   "key": "D",
+   "rationale": "Trimethoprim inhibits bacterial **<u>dihydrofolate reductase</u>**, preventing conversion of dihydrofolate to tetrahydrofolate. Sulfonamides act upstream.",
+   "perChoice": {
+    "A": "Sulfonamides inhibit bacterial dihydropteroate synthase.",
+    "B": "Thymidylate synthase uses reduced folate but does not reduce dihydrofolate.",
+    "C": "DNA gyrase is a fluoroquinolone target.",
+    "D": "Dihydrofolate reductase generates tetrahydrofolate."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-239",
+   "edition": "MOCK-RECALLS",
+   "item": 239,
+   "discipline": "Pathology",
+   "topic": "Osteoclast-mediated acidification",
+   "stem": "In functional studies of multinucleated cells on a mineralized bone surface, an inhibitor of vacuolar ATPase prevents formation of an acidic resorption lacuna. The cells attach normally but cannot dissolve mineral. Which structure normally delivers protons into this compartment?",
+   "choices": {
+    "A": "Ruffled border",
+    "B": "Podosome belt",
+    "C": "Nuclear envelope",
+    "D": "Golgi cisternae"
+   },
+   "key": "A",
+   "rationale": "Osteoclasts secrete protons via vacuolar H+-ATPase at the **<u>ruffled border</u>**, dissolving mineral in the sealed resorption lacuna.",
+   "perChoice": {
+    "A": "The ruffled border contains proton pumps and directs acid secretion toward bone.",
+    "B": "The podosome-rich sealing zone anchors the cell and isolates the resorption lacuna.",
+    "C": "The nuclear envelope surrounds the nucleus and does not interface with bone.",
+    "D": "The Golgi participates in protein processing, not direct lacunar proton secretion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-240",
+   "edition": "MOCK-RECALLS",
+   "item": 240,
+   "discipline": "Anatomy",
+   "topic": "Spinal accessory nerve after cervical surgery",
+   "stem": "After excision of a lymph node in the posterior cervical triangle, a patient has depression of the affected shoulder and difficulty elevating the scapula against resistance. Glenohumeral motor function is otherwise preserved. Which nerve has most likely been injured?",
+   "choices": {
+    "A": "Long thoracic nerve",
+    "B": "Dorsal scapular nerve",
+    "C": "Spinal accessory nerve",
+    "D": "Suprascapular nerve"
+   },
+   "key": "C",
+   "rationale": "The **<u>spinal accessory nerve (CN XI)</u>** travels across the posterior cervical triangle to supply trapezius. Injury weakens shoulder shrug and scapular upward rotation.",
+   "perChoice": {
+    "A": "The long thoracic nerve supplies serratus anterior, causing medial scapular winging when injured.",
+    "B": "The dorsal scapular nerve supplies rhomboids and levator scapulae, contributing to scapular retraction and positioning.",
+    "C": "CN XI supplies trapezius and is vulnerable in the posterior triangle.",
+    "D": "The suprascapular nerve supplies supraspinatus and infraspinatus."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-241",
+   "edition": "MOCK-RECALLS",
+   "item": 241,
+   "discipline": "Immunology",
+   "topic": "Secretory immunoglobulin transport",
+   "stem": "An epithelial monolayer is cultured with polymeric immunoglobulin A on its basolateral side. IgA appears at the luminal surface with an attached fragment from a transmembrane protein. Which receptor mediates this transport?",
+   "choices": {
+    "A": "Polymeric immunoglobulin receptor",
+    "B": "Neonatal Fc receptor",
+    "C": "High-affinity IgE receptor",
+    "D": "Low-affinity IgG receptor"
+   },
+   "key": "A",
+   "rationale": "The **<u>polymeric immunoglobulin receptor (pIgR)</u>** transports J-chain-containing dimeric IgA across epithelial cells; cleavage leaves the secretory component attached.",
+   "perChoice": {
+    "A": "pIgR mediates transcytosis of polymeric IgA.",
+    "B": "FcRn recycles IgG and mediates maternal IgG transport.",
+    "C": "FcεRI binds IgE on mast cells and basophils.",
+    "D": "Fcγ receptors bind IgG and participate in immune effector functions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-242",
+   "edition": "MOCK-RECALLS",
+   "item": 242,
+   "discipline": "Genetics",
+   "topic": "RNA toxicity in repeat expansion disorders",
+   "stem": "RNA extracted from skeletal muscle cells contains expanded CUG repeats that form nuclear inclusions and bind splicing regulators. Several unrelated transcripts consequently show abnormal alternative splicing. Which disease mechanism is illustrated?",
+   "choices": {
+    "A": "Loss of transcription from promoter methylation",
+    "B": "Toxic gain of function of an expanded protein",
+    "C": "Toxic gain of function of an expanded RNA",
+    "D": "Deletion of one tumor suppressor allele"
+   },
+   "key": "C",
+   "rationale": "In myotonic dystrophy type 1, expanded CTG DNA repeats yield **<u>toxic CUG-repeat RNA</u>** that sequesters splicing factors and disrupts RNA processing.",
+   "perChoice": {
+    "A": "Promoter methylation can silence genes, as in fragile X syndrome, but does not explain the observed RNA inclusions.",
+    "B": "Protein aggregation occurs in polyglutamine disorders; here the expanded RNA directly binds splicing regulators.",
+    "C": "Expanded CUG RNA alters normal splicing factor availability.",
+    "D": "Loss of a tumor suppressor allele is unrelated to repeat RNA sequestration."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-243",
+   "edition": "MOCK-RECALLS",
+   "item": 243,
+   "discipline": "Renal Physiology",
+   "topic": "Alpha-intercalated cell acid secretion",
+   "stem": "A genetic defect abolishes the apical proton pump of acid-secreting cells in the late distal nephron. Even during systemic acidemia, the kidney cannot appropriately reduce urine pH. Which cell type is dysfunctional?",
+   "choices": {
+    "A": "Collecting duct principal cell",
+    "B": "Proximal tubular brush-border cell",
+    "C": "Macula densa cell",
+    "D": "Alpha-intercalated cell"
+   },
+   "key": "D",
+   "rationale": "**<u>Alpha-intercalated cells</u>** secrete hydrogen ions through apical proton pumps and return bicarbonate to blood, allowing urinary acidification.",
+   "perChoice": {
+    "A": "Principal cells primarily regulate sodium, potassium and water balance.",
+    "B": "Proximal tubule cells recover filtered bicarbonate but do not mediate the described distal acidification defect.",
+    "C": "Macula densa cells detect distal NaCl delivery.",
+    "D": "Alpha-intercalated cells are specialized for distal hydrogen secretion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-244",
+   "edition": "MOCK-RECALLS",
+   "item": 244,
+   "discipline": "Microbiology",
+   "topic": "Respiratory syncytial virus fusion",
+   "stem": "A cultured respiratory virus causes infected epithelial cells to fuse with neighboring uninfected cells, producing multinucleated giant cells. A neutralizing antibody directed against the viral fusion glycoprotein prevents them from forming. Which step is directly inhibited?",
+   "choices": {
+    "A": "Viral genome transcription",
+    "B": "Fusion of cellular membranes",
+    "C": "Cleavage of host immunoglobulin",
+    "D": "Release from the nuclear compartment"
+   },
+   "key": "B",
+   "rationale": "The RSV F protein promotes **<u>membrane fusion</u>**, allowing viral entry and cell-to-cell fusion producing syncytia.",
+   "perChoice": {
+    "A": "The F protein is not the viral RNA polymerase.",
+    "B": "Neutralizing the fusion protein prevents viral and cell membrane fusion.",
+    "C": "IgA cleavage is a mechanism used by particular bacteria, not RSV F protein.",
+    "D": "RSV replicates predominantly in the cytoplasm; nuclear release is not the step described."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-245",
+   "edition": "MOCK-RECALLS",
+   "item": 245,
+   "discipline": "Endocrinology",
+   "topic": "Adrenal cortical zonation",
+   "stem": "A selectively isolated region of the adrenal gland responds to angiotensin II with increased mineralocorticoid production and high activity of aldosterone synthase. Which region was isolated?",
+   "choices": {
+    "A": "Zona fasciculata",
+    "B": "Zona reticularis",
+    "C": "Zona glomerulosa",
+    "D": "Adrenal medulla"
+   },
+   "key": "C",
+   "rationale": "The **<u>zona glomerulosa</u>** expresses aldosterone synthase and responds to angiotensin II and potassium to regulate aldosterone production.",
+   "perChoice": {
+    "A": "Zona fasciculata principally secretes cortisol.",
+    "B": "Zona reticularis principally produces adrenal androgens.",
+    "C": "Zona glomerulosa synthesizes aldosterone.",
+    "D": "The medulla is a distinct region containing catecholamine-secreting chromaffin cells, not an adrenal cortical layer."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-246",
+   "edition": "MOCK-RECALLS",
+   "item": 246,
+   "discipline": "Biostatistics",
+   "topic": "Hazard ratio interpretation",
+   "stem": "A randomized study uses a proportional hazards model to compare time to a study outcome. The estimated hazard ratio for intervention versus control is 0.70. Assuming proportional hazards, which interpretation is appropriate?",
+   "choices": {
+    "A": "30% lower instantaneous event rate",
+    "B": "30 percentage points fewer total events",
+    "C": "70% reduction in cumulative incidence",
+    "D": "70% longer median event-free time"
+   },
+   "key": "A",
+   "rationale": "A hazard ratio of 0.70 indicates **<u>30% lower instantaneous event hazard</u>** in the intervention group, conditional on remaining event-free.",
+   "perChoice": {
+    "A": "Relative hazard is 0.70, corresponding to a 30% reduction.",
+    "B": "Absolute risk reduction cannot be inferred without baseline outcome risk and follow-up.",
+    "C": "A 0.70 hazard ratio does not imply a 70% reduction in cumulative incidence.",
+    "D": "Median event-free time is not directly determined by the hazard ratio alone."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-247",
+   "edition": "MOCK-RECALLS",
+   "item": 247,
+   "discipline": "Pathology",
+   "topic": "Dystrophic calcification",
+   "stem": "A previously damaged heart valve develops deposits of calcium phosphate within areas of scar, despite consistently normal serum calcium and phosphate concentrations. Which process most directly accounts for the deposition?",
+   "choices": {
+    "A": "Metastatic calcification",
+    "B": "Dystrophic calcification",
+    "C": "Amyloid deposition",
+    "D": "Heterotopic ossification"
+   },
+   "key": "B",
+   "rationale": "**<u>Dystrophic calcification</u>** occurs in damaged or necrotic tissues with normal systemic mineral concentrations.",
+   "perChoice": {
+    "A": "Metastatic calcification occurs in relatively normal tissues in the setting of disturbed systemic mineral metabolism.",
+    "B": "Local tissue damage provides a nidus for calcium salt deposition despite normal mineral concentrations.",
+    "C": "Amyloid deposition involves extracellular misfolded protein fibrils.",
+    "D": "Heterotopic ossification produces organized bone tissue, not simple calcium salt deposition."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-248",
+   "edition": "MOCK-RECALLS",
+   "item": 248,
+   "discipline": "Pharmacology",
+   "topic": "Maintenance infusion and clearance",
+   "stem": "In a pharmacokinetic experiment, a drug is eliminated linearly. A constant intravenous infusion of 60 mg/h maintains a plasma concentration of 12 mg/L at steady state. If systemic clearance decreases by half, which new infusion rate maintains the same steady-state concentration?",
+   "choices": {
+    "A": "15 mg/h",
+    "B": "45 mg/h",
+    "C": "60 mg/h",
+    "D": "30 mg/h"
+   },
+   "key": "D",
+   "rationale": "At steady state, infusion rate = clearance × target concentration. Halving clearance while maintaining the same concentration requires **<u>30 mg/h</u>**.",
+   "perChoice": {
+    "A": "15 mg/h would be a fourfold reduction and yield half the target concentration.",
+    "B": "45 mg/h would not sufficiently reduce the infusion rate.",
+    "C": "Continuing 60 mg/h doubles steady-state concentration at half the clearance.",
+    "D": "30 mg/h exactly compensates for the halved clearance."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-249",
+   "edition": "MOCK-RECALLS",
+   "item": 249,
+   "discipline": "Biochemistry",
+   "topic": "Malate-aspartate shuttle",
+   "stem": "In isolated cells, glycolytic NADH is produced normally but its reducing equivalents can no longer efficiently enter hepatic mitochondria. A defect prevents cytosolic oxaloacetate reduction and subsequent transport of the reduced product into the matrix. Which metabolite would normally cross the inner membrane?",
+   "choices": {
+    "A": "Pyruvate",
+    "B": "Citrate",
+    "C": "Succinyl-CoA",
+    "D": "Malate"
+   },
+   "key": "D",
+   "rationale": "The **<u>malate-aspartate shuttle</u>** reduces cytosolic oxaloacetate to malate using NADH. Malate enters the matrix and is oxidized back to oxaloacetate to generate mitochondrial NADH.",
+   "perChoice": {
+    "A": "Pyruvate enters mitochondria for conversion to acetyl-CoA or oxaloacetate, not as the reduced shuttle substrate described.",
+    "B": "Citrate exports acetyl units for lipid synthesis in a distinct shuttle.",
+    "C": "Succinyl-CoA is a citric acid cycle intermediate not transported by this shuttle.",
+    "D": "Malate carries reducing equivalents across the inner membrane in this pathway."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-250",
+   "edition": "MOCK-RECALLS",
+   "item": 250,
+   "discipline": "Anatomy",
+   "topic": "Pancreatic tail and spleen",
+   "stem": "A surgical team removes the spleen after vascular injury. While ligating vessels at its hilum, they identify a nearby glandular structure within the splenorenal ligament. Which portion of the adjacent organ is most vulnerable?",
+   "choices": {
+    "A": "Tail of pancreas",
+    "B": "Head of pancreas",
+    "C": "Uncinate process of pancreas",
+    "D": "Neck of pancreas"
+   },
+   "key": "A",
+   "rationale": "The **<u>pancreatic tail</u>** extends to the splenic hilum within the splenorenal ligament and may be injured during splenectomy.",
+   "perChoice": {
+    "A": "The tail projects toward the spleen with the splenic vessels.",
+    "B": "The pancreatic head lies within the duodenal C-loop.",
+    "C": "The uncinate process extends posteriorly near superior mesenteric vessels.",
+    "D": "The neck lies anterior to the formation of the portal vein."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-251",
+   "edition": "MOCK-RECALLS",
+   "item": 251,
+   "discipline": "Hematology",
+   "topic": "Platelet aggregation receptor",
+   "stem": "Platelets obtained from an individual with mucocutaneous bleeding adhere normally to exposed subendothelium. After activation, however, they fail to cross-link through fibrinogen. Which surface receptor is defective?",
+   "choices": {
+    "A": "Glycoprotein Ib",
+    "B": "P2Y12 receptor",
+    "C": "Glycoprotein IIb/IIIa",
+    "D": "Thromboxane A2 receptor"
+   },
+   "key": "C",
+   "rationale": "**<u>Glycoprotein IIb/IIIa</u>** (integrin αIIbβ3) binds fibrinogen to bridge activated platelets. Deficiency causes Glanzmann thrombasthenia.",
+   "perChoice": {
+    "A": "GPIb mediates vWF-dependent platelet adhesion, which is preserved.",
+    "B": "P2Y12 mediates ADP-dependent amplification of platelet activation.",
+    "C": "GPIIb/IIIa directly binds fibrinogen for platelet aggregation.",
+    "D": "Thromboxane receptor signaling promotes activation, not direct fibrinogen-mediated bridging."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-252",
+   "edition": "MOCK-RECALLS",
+   "item": 252,
+   "discipline": "Microbiology",
+   "topic": "Candida morphological transition",
+   "stem": "A yeast isolated from an oral lesion is incubated in serum at 37°C. Within hours, cells form elongated outgrowths without a constriction where they emerge from the parent yeast. Which structure is being observed?",
+   "choices": {
+    "A": "Pseudohyphae",
+    "B": "Germ tubes",
+    "C": "Arthroconidia",
+    "D": "Sporangiospores"
+   },
+   "key": "B",
+   "rationale": "**<u>Germ tubes</u>** are early true hyphal extensions, classically demonstrated by the serum germ-tube test in Candida albicans and Candida dubliniensis.",
+   "perChoice": {
+    "A": "Pseudohyphae consist of elongated buds with constrictions at junctions.",
+    "B": "Germ tubes originate from yeast cells without basal constriction.",
+    "C": "Arthroconidia are produced by fragmentation of hyphae.",
+    "D": "Sporangiospores develop inside sporangia of certain molds."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-253",
+   "edition": "MOCK-RECALLS",
+   "item": 253,
+   "discipline": "Physiology",
+   "topic": "Pacemaker funny current",
+   "stem": "In sinoatrial nodal cells, a membrane current activates during hyperpolarization after repolarization and helps drive spontaneous phase 4 depolarization. Which channel family mediates this current?",
+   "choices": {
+    "A": "HCN channels",
+    "B": "Fast voltage-gated Na+ channels",
+    "C": "Inward rectifier K+ channels",
+    "D": "Ryanodine receptors"
+   },
+   "key": "A",
+   "rationale": "The **<u>HCN channel family</u>** conducts the funny current (If), a net inward mixed cation current activated at hyperpolarized potentials.",
+   "perChoice": {
+    "A": "HCN channels contribute to spontaneous diastolic depolarization.",
+    "B": "Fast voltage-gated sodium channels generate rapid upstrokes in many nonnodal cardiomyocytes.",
+    "C": "Inward rectifier potassium channels stabilize resting potential in working myocardium.",
+    "D": "Ryanodine receptors regulate intracellular calcium release rather than the membrane If current."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-254",
+   "edition": "MOCK-RECALLS",
+   "item": 254,
+   "discipline": "Embryology",
+   "topic": "Vitelline duct remnant",
+   "stem": "A child undergoes surgery for painless gastrointestinal bleeding. A blind-ending pouch arises from the antimesenteric border of the ileum and contains ectopic gastric mucosa. Persistence of which embryonic structure accounts for this anomaly?",
+   "choices": {
+    "A": "Allantois",
+    "B": "Urachus",
+    "C": "Dorsal pancreatic duct",
+    "D": "Vitelline duct"
+   },
+   "key": "D",
+   "rationale": "Meckel diverticulum results from incomplete obliteration of the **<u>vitelline (omphalomesenteric) duct</u>** connecting the fetal midgut to the yolk sac.",
+   "perChoice": {
+    "A": "The allantois is associated with development of the urachus.",
+    "B": "The urachus connects the fetal bladder to the umbilicus.",
+    "C": "The dorsal pancreatic duct contributes to the pancreatic ductal system.",
+    "D": "A persistent vitelline duct can form an ileal diverticulum with ectopic mucosa."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-255",
+   "edition": "MOCK-RECALLS",
+   "item": 255,
+   "discipline": "Behavioral Science",
+   "topic": "Delirium and inattention",
+   "stem": "An older hospitalized patient who was previously oriented develops variable levels of alertness over one day. During interviews, the patient cannot sustain attention, and the apparent confusion improves briefly before recurring. Which clinical feature most strongly favors delirium rather than a chronic neurocognitive disorder?",
+   "choices": {
+    "A": "Progressive loss of remote memory",
+    "B": "Persistence of stable executive dysfunction",
+    "C": "Acute fluctuation in attention",
+    "D": "Gradual decline in verbal fluency"
+   },
+   "key": "C",
+   "rationale": "**<u>Acute onset and fluctuating inattention</u>** are defining features of delirium, often triggered by acute medical illness or other physiologic stressors.",
+   "perChoice": {
+    "A": "Progressive memory loss is more typical of chronic neurocognitive decline.",
+    "B": "Stable executive dysfunction does not establish the acute fluctuating course.",
+    "C": "Rapid fluctuations in attention support delirium.",
+    "D": "Gradual decline in language function suggests a chronic process."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-256",
+   "edition": "MOCK-RECALLS",
+   "item": 256,
+   "discipline": "Biostatistics",
+   "topic": "Lead-time bias",
+   "stem": "A screening program identifies tumors several years earlier than symptom-based diagnosis. Measured survival from diagnosis increases, but age at death and disease-specific mortality in the population remain unchanged. Which bias accounts for the longer measured survival?",
+   "choices": {
+    "A": "Length-time bias",
+    "B": "Lead-time bias",
+    "C": "Recall bias",
+    "D": "Attrition bias"
+   },
+   "key": "B",
+   "rationale": "**<u>Lead-time bias</u>** increases the measured interval from diagnosis to death through earlier detection, without necessarily changing the actual time of death.",
+   "perChoice": {
+    "A": "Length-time bias favors detection of slower-progressing disease at screening.",
+    "B": "Lead time added by earlier diagnosis can increase measured survival without mortality improvement.",
+    "C": "Recall bias involves differential accuracy of remembered information.",
+    "D": "Attrition bias arises from differential loss during follow-up."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
   }
  ]
 }

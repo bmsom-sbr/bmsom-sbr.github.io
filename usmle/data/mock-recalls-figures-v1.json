@@ -2257,6 +2257,13 @@
         "phase": "rationale",
         "caption": "Source microscopy showing gram-positive pleomorphic rods",
         "sourceItem": "Unnamed section (p. 317) Q164"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p806-2016-q54-acne-reference.jpg",
+        "page": 806,
+        "phase": "question",
+        "caption": "Representative facial skin findings.",
+        "sourceItem": "2016 Q54"
       }
     ],
     "MOCK-RECON-UNNAMED6-P345-Q165-MELANOMA-BRESLOW-THICKNESS": [
@@ -5195,6 +5202,24 @@
         "phase": "question",
         "caption": "Representative colonic biopsy findings.",
         "sourceItem": "2016 Q50"
+      }
+    ],
+    "MOCK-RECON-2016P778-P804-Q52-RA-EROSIVE-FOOT-RADIOGRAPH": [
+      {
+        "src": "/usmle/figures/mock-recalls/p805-2016-q52-foot-radiograph.jpg",
+        "page": 805,
+        "phase": "question",
+        "caption": "Representative bilateral foot radiograph.",
+        "sourceItem": "2016 Q52"
+      }
+    ],
+    "MOCK-RECON-2016P778-P806-Q55-REFRACTORY-ACNE-ISOTRETINOIN": [
+      {
+        "src": "/usmle/figures/mock-recalls/p806-2016-q55-acne-reference.jpg",
+        "page": 806,
+        "phase": "question",
+        "caption": "Facial skin lesions; same source photograph as Q54.",
+        "sourceItem": "2016 Q55"
       }
     ]
   },

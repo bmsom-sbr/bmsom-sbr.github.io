@@ -50716,6 +50716,706 @@
             "sig": "Take 1 tablet once a day on an empty stomach",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-MYC-001",
+          "subject": "PHARMA",
+          "topic": "Anti-Mycobacterials, Anti-Fungals",
+          "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old male weighing 55 kg has new smear-positive drug-susceptible pulmonary tuberculosis. He has normal liver tests and vision. Choose the most appropriate drug and write a complete prescription good for 2 months.",
+          "choices": {
+            "A": "Isoniazid 300 mg/tab one tablet once a day for 2 months",
+            "B": "Rifampicin 150 mg + isoniazid 75 mg + pyrazinamide 400 mg + ethambutol 275 mg (4FDC) tablet, 4 tablets once a day",
+            "C": "Fluconazole 150 mg/cap one capsule once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Rifampicin 150 mg + isoniazid 75 mg + pyrazinamide 400 mg + ethambutol 275 mg (4FDC) tablet, 4 tablets once a day",
+          "rationale": "**<u>Rifampicin 150 mg + isoniazid 75 mg + pyrazinamide 400 mg + ethambutol 275 mg (4FDC) tablet, 4 tablets once a day</u>**. Rifampicin is a strong CYP inducer that reduces oral contraceptives, warfarin and many antiretrovirals.",
+          "choiceRationales": {
+            "A": "Monotherapy breeds resistance in active tuberculosis.",
+            "B": "The four-drug intensive phase kills actively dividing and intracellular bacilli and prevents resistance; 4 tablets suits a 55 to 70 kg adult.",
+            "C": "An antifungal with no antimycobacterial activity."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Male",
+            "rx": "Rifampicin 150 mg + Isoniazid 75 mg + Pyrazinamide 400 mg + Ethambutol 275 mg fixed-dose tablet",
+            "disp": "224 tablets",
+            "sig": "Take 4 tablets once a day on an empty stomach for 2 months (intensive phase); urine and tears turn orange",
+            "refill": "No refill"
+          },
+          "rxDrug": "rifampicin-isoniazid-pyrazinamide-ethambutol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-MYC-002",
+          "subject": "PHARMA",
+          "topic": "Anti-Mycobacterials, Anti-Fungals",
+          "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old female with TB meningitis finished intensive phase. Her physician continues ethambutol with the other first-line drugs and wants visual acuity monitored. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Griseofulvin 500 mg/tab one tablet once a day",
+            "B": "Ethambutol 400 mg/tab three tablets once a day",
+            "C": "Nystatin 100,000 units/mL suspension, 5 mL four times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Ethambutol 400 mg/tab three tablets once a day",
+          "rationale": "**<u>Ethambutol 400 mg/tab three tablets once a day</u>**. Ethambutol causes optic neuritis with red-green color blindness; it is renally excreted.",
+          "choiceRationales": {
+            "A": "An antifungal for dermatophytes with no TB activity.",
+            "B": "It inhibits arabinosyl transferase, blocking arabinogalactan in the mycobacterial cell wall.",
+            "C": "A topical polyene antifungal."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Female",
+            "rx": "Ethambutol hydrochloride 400 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 3 tablets (1,200 mg, about 20 mg/kg) once a day; report any blurred vision or color change",
+            "refill": "No refill"
+          },
+          "rxDrug": "ethambutol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-MYC-003",
+          "subject": "PHARMA",
+          "topic": "Anti-Mycobacterials, Anti-Fungals",
+          "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old male is in the intensive phase of TB treatment but had a skin rash on the fixed-dose combination. His doctor now gives each drug separately. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Pyrazinamide 500 mg/tab three tablets once a day",
+            "B": "Ketoconazole 200 mg/tab one tablet once a day",
+            "C": "Dapsone 100 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Pyrazinamide 500 mg/tab three tablets once a day",
+          "rationale": "**<u>Pyrazinamide 500 mg/tab three tablets once a day</u>**. Pyrazinamide raises uric acid and can precipitate gout; it is the most hepatotoxic of the first-line drugs.",
+          "choiceRationales": {
+            "A": "A prodrug converted to pyrazinoic acid that kills semidormant bacilli in acidic macrophages.",
+            "B": "A hepatotoxic antifungal with no TB activity.",
+            "C": "A leprosy drug, not part of TB treatment."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Male",
+            "rx": "Pyrazinamide 500 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 3 tablets once a day; drink plenty of water; report joint pain or yellow eyes",
+            "refill": "No refill"
+          },
+          "rxDrug": "pyrazinamide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-MYC-004",
+          "subject": "PHARMA",
+          "topic": "Anti-Mycobacterials, Anti-Fungals",
+          "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male has seborrheic dermatitis with flaky scalp and eyebrows. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ketoconazole 2% shampoo, apply twice a week",
+            "B": "Ketoconazole 200 mg/tab one tablet once a day",
+            "C": "Griseofulvin 500 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Ketoconazole 2% shampoo, apply twice a week",
+          "rationale": "**<u>Ketoconazole 2% shampoo, apply twice a week</u>**. Oral ketoconazole inhibits steroid synthesis and CYP3A4 and can cause severe liver injury.",
+          "choiceRationales": {
+            "A": "A topical azole reduces Malassezia yeast that drives seborrheic dermatitis.",
+            "B": "Oral ketoconazole is hepatotoxic and no longer used for skin disease.",
+            "C": "Works on dermatophytes, not Malassezia."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Male",
+            "rx": "Ketoconazole 2% shampoo",
+            "disp": "1 bottle (100 mL)",
+            "sig": "Lather into wet scalp and affected skin, leave for 5 minutes, then rinse; twice a week for 4 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "ketoconazole"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-MYC-005",
+          "subject": "PHARMA",
+          "topic": "Anti-Mycobacterials, Anti-Fungals",
+          "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 7-year-old male weighing 25 kg has tinea capitis with patchy hair loss. Recommended dose: 20 mg/kg/day once a day. Preparation: 125 mg/5 mL suspension. Choose the most appropriate drug and write a complete prescription good for 6 weeks.",
+          "choices": {
+            "A": "Clotrimazole 1% cream, apply twice a day",
+            "B": "Griseofulvin microsize 125 mg/5 mL suspension, 20 mL once a day with a fatty meal",
+            "C": "Nystatin 100,000 units/mL suspension, 5 mL four times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Griseofulvin microsize 125 mg/5 mL suspension, 20 mL once a day with a fatty meal",
+          "rationale": "**<u>Griseofulvin microsize 125 mg/5 mL suspension, 20 mL once a day with a fatty meal</u>**. Fatty food increases griseofulvin absorption; it is a CYP inducer and teratogenic.",
+          "choiceRationales": {
+            "A": "Topical azoles cannot reach the hair shaft in tinea capitis.",
+            "B": "It binds microtubules and deposits in keratin precursor cells; 20 mg/kg x 25 kg = 500 mg.",
+            "C": "Has no activity against dermatophytes."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 7,
+            "sex": "Male",
+            "rx": "Griseofulvin microsize 125 mg/5 mL suspension",
+            "disp": "7 bottles (120 mL each)",
+            "sig": "Give 20 mL (500 mg) once a day with milk or a fatty meal for 6 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "griseofulvin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-MYC-006",
+          "subject": "PHARMA",
+          "topic": "Anti-Mycobacterials, Anti-Fungals",
+          "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old female has onychomycosis of several toenails confirmed by KOH. Her liver tests are normal and she has no heart failure. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Nystatin 100,000 units/mL suspension, 5 mL four times a day",
+            "B": "Griseofulvin 500 mg/tab one tablet once a day",
+            "C": "Itraconazole 100 mg/cap two capsules twice a day for 1 week each month (pulse)"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Itraconazole 100 mg/cap two capsules twice a day for 1 week each month (pulse)",
+          "rationale": "**<u>Itraconazole 100 mg/cap two capsules twice a day for 1 week each month (pulse)</u>**. Itraconazole needs acid and food for absorption and is avoided in heart failure because of negative inotropy.",
+          "choiceRationales": {
+            "A": "Not absorbed and inactive against dermatophytes.",
+            "B": "Much less effective for toenail infection.",
+            "C": "A triazole inhibits fungal 14-alpha-demethylase and concentrates in the nail."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Female",
+            "rx": "Itraconazole 100 mg/capsule",
+            "disp": "28 capsules",
+            "sig": "Take 2 capsules twice a day with a full meal for 7 days, then stop for 3 weeks; repeat for 3 pulses",
+            "refill": "No refill"
+          },
+          "rxDrug": "itraconazole"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-MYC-007",
+          "subject": "PHARMA",
+          "topic": "Anti-Mycobacterials, Anti-Fungals",
+          "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old male has paucibacillary leprosy with 3 skin patches. His G6PD test is normal. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Isoniazid 300 mg/tab one tablet once a day",
+            "B": "Pyrazinamide 500 mg/tab three tablets once a day",
+            "C": "Dapsone 100 mg/tab one tablet once a day, with monthly rifampicin"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Dapsone 100 mg/tab one tablet once a day, with monthly rifampicin",
+          "rationale": "**<u>Dapsone 100 mg/tab one tablet once a day, with monthly rifampicin</u>**. Dapsone causes hemolysis in G6PD deficiency and methemoglobinemia.",
+          "choiceRationales": {
+            "A": "Not active against M. leprae.",
+            "B": "Not active against M. leprae.",
+            "C": "A sulfone that inhibits folate synthesis in M. leprae."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Male",
+            "rx": "Dapsone 100 mg/tablet",
+            "disp": "28 tablets",
+            "sig": "Take 1 tablet once a day; take the supervised monthly rifampicin dose at the clinic",
+            "refill": "No refill"
+          },
+          "rxDrug": "dapsone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-MYC-008",
+          "subject": "PHARMA",
+          "topic": "Anti-Mycobacterials, Anti-Fungals",
+          "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old female has multibacillary leprosy and starts WHO multidrug therapy. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ethambutol 400 mg/tab three tablets once a day",
+            "B": "Clofazimine 50 mg/cap one capsule once a day, with dapsone and monthly rifampicin",
+            "C": "Isoniazid 300 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Clofazimine 50 mg/cap one capsule once a day, with dapsone and monthly rifampicin",
+          "rationale": "**<u>Clofazimine 50 mg/cap one capsule once a day, with dapsone and monthly rifampicin</u>**. Clofazimine causes reddish-brown skin discoloration that fades slowly after stopping.",
+          "choiceRationales": {
+            "A": "Not active against M. leprae.",
+            "B": "A riminophenazine that binds mycobacterial DNA and also reduces erythema nodosum leprosum.",
+            "C": "A TB drug with no useful activity against M. leprae."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Female",
+            "rx": "Clofazimine 50 mg/capsule",
+            "disp": "28 capsules",
+            "sig": "Take 1 capsule once a day with food; take the monthly supervised 300 mg dose at the clinic; skin may turn reddish-brown",
+            "refill": "No refill"
+          },
+          "rxDrug": "clofazimine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-MYC-009",
+          "subject": "PHARMA",
+          "topic": "Anti-Mycobacterials, Anti-Fungals",
+          "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old male is being discharged after treatment for invasive aspergillosis and needs to continue oral therapy. His liver tests are normal. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Fluconazole 150 mg/cap one capsule once a day",
+            "B": "Nystatin 100,000 units/mL suspension, 5 mL four times a day",
+            "C": "Voriconazole 200 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Voriconazole 200 mg/tab one tablet twice a day",
+          "rationale": "**<u>Voriconazole 200 mg/tab one tablet twice a day</u>**. Voriconazole causes visual disturbances, photosensitivity and hepatotoxicity.",
+          "choiceRationales": {
+            "A": "Inactive against Aspergillus.",
+            "B": "Not absorbed from the gut, so it cannot treat lung infection.",
+            "C": "The triazole of choice for invasive aspergillosis."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Male",
+            "rx": "Voriconazole 200 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day, 1 hour before or after meals; avoid strong sunlight",
+            "refill": "No refill"
+          },
+          "rxDrug": "voriconazole"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-MYC-010",
+          "subject": "PHARMA",
+          "topic": "Anti-Mycobacterials, Anti-Fungals",
+          "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 1-year-old female has oral thrush with white patches on her tongue and cheeks. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Nystatin 100,000 units/mL oral suspension, 1 mL to each side of the mouth four times a day",
+            "B": "Ketoconazole 200 mg/tab one quarter tablet once a day",
+            "C": "Griseofulvin 125 mg/5 mL suspension, 2 mL once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Nystatin 100,000 units/mL oral suspension, 1 mL to each side of the mouth four times a day",
+          "rationale": "**<u>Nystatin 100,000 units/mL oral suspension, 1 mL to each side of the mouth four times a day</u>**. Nystatin is too toxic for systemic use but safe in the gut because it is not absorbed.",
+          "choiceRationales": {
+            "A": "A polyene that binds ergosterol and forms pores; it is not absorbed so it acts only in the mouth.",
+            "B": "Systemic ketoconazole is hepatotoxic and not used in infants.",
+            "C": "Inactive against Candida."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 1,
+            "sex": "Female",
+            "rx": "Nystatin 100,000 units/mL oral suspension",
+            "disp": "1 bottle (30 mL)",
+            "sig": "Apply 1 mL to each side of the mouth four times a day after feeds for 7 days and 2 days after clearing",
+            "refill": "No refill"
+          },
+          "rxDrug": "nystatin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-MYC-011",
+          "subject": "PHARMA",
+          "topic": "Anti-Mycobacterials, Anti-Fungals",
+          "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old female has acute myeloid leukemia with prolonged neutropenia after chemotherapy and needs antifungal prophylaxis. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Fluconazole 150 mg/cap one capsule once a day",
+            "B": "Nystatin 100,000 units/mL suspension, 5 mL four times a day",
+            "C": "Posaconazole 100 mg DR/tab three tablets once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Posaconazole 100 mg DR/tab three tablets once a day",
+          "rationale": "**<u>Posaconazole 100 mg DR/tab three tablets once a day</u>**. Posaconazole also covers Mucorales.",
+          "choiceRationales": {
+            "A": "Does not prevent mold infections.",
+            "B": "Not absorbed and does not prevent invasive fungal disease.",
+            "C": "A broad-spectrum triazole that prevents invasive mold infections, including Aspergillus."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Female",
+            "rx": "Posaconazole 100 mg delayed-release tablet",
+            "disp": "90 tablets",
+            "sig": "Take 3 tablets twice on day 1, then 3 tablets once a day with food",
+            "refill": "No refill"
+          },
+          "rxDrug": "posaconazole"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-MYC-012",
+          "subject": "PHARMA",
+          "topic": "Anti-Mycobacterials, Anti-Fungals",
+          "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 38-year-old male has multidrug-resistant tuberculosis. His TB specialist includes ethionamide in the regimen. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Isoniazid 300 mg/tab one tablet once a day",
+            "B": "Rifampicin 600 mg/cap one capsule once a day",
+            "C": "Ethionamide 250 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Ethionamide 250 mg/tab one tablet three times a day",
+          "rationale": "**<u>Ethionamide 250 mg/tab one tablet three times a day</u>**. Ethionamide causes GI upset, hypothyroidism and hepatotoxicity.",
+          "choiceRationales": {
+            "A": "MDR-TB is by definition resistant to isoniazid.",
+            "B": "MDR-TB is by definition resistant to rifampicin too.",
+            "C": "A second-line drug that inhibits mycolic acid synthesis like isoniazid."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 38,
+            "sex": "Male",
+            "rx": "Ethionamide 250 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet three times a day with meals; thyroid and liver tests checked",
+            "refill": "No refill"
+          },
+          "rxDrug": "ethionamide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-MYC-013",
+          "subject": "PHARMA",
+          "topic": "Anti-Mycobacterials, Anti-Fungals",
+          "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female has multidrug-resistant tuberculosis with no psychiatric history. Her TB specialist adds cycloserine. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Cycloserine 250 mg/cap one capsule twice a day",
+            "B": "Isoniazid 300 mg/tab one tablet once a day",
+            "C": "Rifampicin 600 mg/cap one capsule once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Cycloserine 250 mg/cap one capsule twice a day",
+          "rationale": "**<u>Cycloserine 250 mg/cap one capsule twice a day</u>**. Cycloserine causes psychosis, depression and seizures; pyridoxine helps prevent neurotoxicity.",
+          "choiceRationales": {
+            "A": "A D-alanine analog that blocks peptidoglycan synthesis.",
+            "B": "MDR-TB is resistant to isoniazid.",
+            "C": "MDR-TB is resistant to rifampicin."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Cycloserine 250 mg/capsule",
+            "disp": "60 capsules",
+            "sig": "Take 1 capsule twice a day with pyridoxine; report low mood or seizures",
+            "refill": "No refill"
+          },
+          "rxDrug": "cycloserine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-MYC-014",
+          "subject": "PHARMA",
+          "topic": "Anti-Mycobacterials, Anti-Fungals",
+          "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old male has rifampicin-resistant tuberculosis. His QTc is 420 ms. His TB specialist starts an all-oral regimen. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "choices": {
+            "A": "Rifampicin 600 mg/cap one capsule once a day",
+            "B": "Bedaquiline 100 mg/tab four tablets once a day",
+            "C": "Isoniazid 300 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Bedaquiline 100 mg/tab four tablets once a day",
+          "rationale": "**<u>Bedaquiline 100 mg/tab four tablets once a day</u>**. Bedaquiline prolongs the QT interval and has a very long half-life.",
+          "choiceRationales": {
+            "A": "He has rifampicin-resistant disease.",
+            "B": "A diarylquinoline that inhibits mycobacterial ATP synthase.",
+            "C": "A first-line drug that cannot carry a regimen for resistant disease."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Male",
+            "rx": "Bedaquiline 100 mg/tablet",
+            "disp": "56 tablets",
+            "sig": "Take 4 tablets once a day with food for 2 weeks, then 2 tablets three times a week; ECG checked",
+            "refill": "No refill"
+          },
+          "rxDrug": "bedaquiline"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-MYC-015",
+          "subject": "PHARMA",
+          "topic": "Anti-Mycobacterials, Anti-Fungals",
+          "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female has latent TB infection found during contact tracing. She weighs 55 kg, is HIV-negative, and takes no oral contraceptive. Choose the most appropriate drug and write a complete prescription good for 12 weeks.",
+          "choices": {
+            "A": "Ethambutol 400 mg/tab three tablets once a day",
+            "B": "Pyrazinamide 500 mg/tab three tablets once a day",
+            "C": "Rifapentine 150 mg/tab six tablets plus isoniazid 300 mg/tab three tablets, once a week"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Rifapentine 150 mg/tab six tablets plus isoniazid 300 mg/tab three tablets, once a week",
+          "rationale": "**<u>Rifapentine 150 mg/tab six tablets plus isoniazid 300 mg/tab three tablets, once a week</u>**. Rifapentine is a long-acting rifamycin; like rifampicin it induces CYP enzymes.",
+          "choiceRationales": {
+            "A": "Not used alone for latent infection.",
+            "B": "Not used alone for latent infection.",
+            "C": "Once-weekly rifapentine and isoniazid for 12 weeks (3HP) clears latent infection with good adherence."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Rifapentine 150 mg/tablet and Isoniazid 300 mg/tablet",
+            "disp": "72 rifapentine tablets and 36 isoniazid tablets",
+            "sig": "Take 6 rifapentine tablets and 3 isoniazid tablets together once a week for 12 weeks (3HP) with pyridoxine",
+            "refill": "No refill"
+          },
+          "rxDrug": "rifapentine-isoniazid"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-MYC-016",
+          "subject": "PHARMA",
+          "topic": "Anti-Mycobacterials, Anti-Fungals",
+          "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old male with HIV on a protease inhibitor regimen has drug-susceptible tuberculosis. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Rifabutin 150 mg/cap one capsule once a day",
+            "B": "Rifampicin 600 mg/cap one capsule once a day",
+            "C": "Ethambutol 400 mg/tab three tablets once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Rifabutin 150 mg/cap one capsule once a day",
+          "rationale": "**<u>Rifabutin 150 mg/cap one capsule once a day</u>**. Protease inhibitors raise rifabutin levels, so its dose is reduced.",
+          "choiceRationales": {
+            "A": "A rifamycin with weaker CYP induction, preferred with protease inhibitors.",
+            "B": "A strong inducer that lowers protease inhibitor levels.",
+            "C": "Cannot replace the rifamycin, the key sterilizing drug of the regimen."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Male",
+            "rx": "Rifabutin 150 mg/capsule",
+            "disp": "30 capsules",
+            "sig": "Take 1 capsule once a day with his other TB drugs",
+            "refill": "No refill"
+          },
+          "rxDrug": "rifabutin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-MYC-017",
+          "subject": "PHARMA",
+          "topic": "Anti-Mycobacterials, Anti-Fungals",
+          "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 25-year-old female has vulvovaginal candidiasis with itching and curdy discharge. She is pregnant at 20 weeks. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Fluconazole 150 mg/cap one capsule once",
+            "B": "Clotrimazole 100 mg vaginal tablet, insert one at bedtime",
+            "C": "Ketoconazole 200 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Clotrimazole 100 mg vaginal tablet, insert one at bedtime",
+          "rationale": "**<u>Clotrimazole 100 mg vaginal tablet, insert one at bedtime</u>**. Topical azoles for 7 days are preferred for vaginal candidiasis in pregnancy.",
+          "choiceRationales": {
+            "A": "Oral azoles are avoided in pregnancy.",
+            "B": "A topical imidazole treats vaginal candidiasis and is safe in pregnancy.",
+            "C": "Hepatotoxic and avoided in pregnancy."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 25,
+            "sex": "Female",
+            "rx": "Clotrimazole 100 mg vaginal tablet",
+            "disp": "7 tablets",
+            "sig": "Insert 1 tablet deep into the vagina at bedtime for 7 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "clotrimazole"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-MYC-018",
+          "subject": "PHARMA",
+          "topic": "Anti-Mycobacterials, Anti-Fungals",
+          "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male has tinea cruris with a red scaly rash in the groin. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "choices": {
+            "A": "Nystatin 100,000 units/g cream, apply twice a day",
+            "B": "Griseofulvin 500 mg/tab one tablet once a day",
+            "C": "Miconazole nitrate 2% cream, apply twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Miconazole nitrate 2% cream, apply twice a day",
+          "rationale": "**<u>Miconazole nitrate 2% cream, apply twice a day</u>**. Treatment continues 1 to 2 weeks after the rash clears.",
+          "choiceRationales": {
+            "A": "Inactive against dermatophytes.",
+            "B": "Oral therapy is not needed for localized tinea cruris.",
+            "C": "A topical imidazole inhibits ergosterol synthesis in dermatophytes."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Male",
+            "rx": "Miconazole nitrate 2% cream",
+            "disp": "1 tube (15 g)",
+            "sig": "Apply a thin layer to the rash and 2 cm beyond twice a day for 2 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "miconazole"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-MYC-019",
+          "subject": "PHARMA",
+          "topic": "Anti-Mycobacterials, Anti-Fungals",
+          "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old female with diabetes had mucormycosis treated with amphotericin B and needs oral step-down therapy. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Fluconazole 150 mg/cap one capsule once a day",
+            "B": "Isavuconazonium sulfate 186 mg/cap two capsules once a day",
+            "C": "Voriconazole 200 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Isavuconazonium sulfate 186 mg/cap two capsules once a day",
+          "rationale": "**<u>Isavuconazonium sulfate 186 mg/cap two capsules once a day</u>**. Isavuconazole shortens the QT interval.",
+          "choiceRationales": {
+            "A": "Inactive against Mucorales.",
+            "B": "A triazole active against Mucorales.",
+            "C": "Inactive against Mucorales."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Female",
+            "rx": "Isavuconazonium sulfate 186 mg capsule (isavuconazole 100 mg)",
+            "disp": "60 capsules",
+            "sig": "Take 2 capsules once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "isavuconazole"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-MYC-020",
+          "subject": "PHARMA",
+          "topic": "Anti-Mycobacterials, Anti-Fungals",
+          "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male has leprosy and cannot take dapsone because of hemolysis. His physician uses minocycline as an alternative. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Isoniazid 300 mg/tab one tablet once a day",
+            "B": "Ethambutol 400 mg/tab three tablets once a day",
+            "C": "Minocycline 100 mg/cap one capsule once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Minocycline 100 mg/cap one capsule once a day",
+          "rationale": "**<u>Minocycline 100 mg/cap one capsule once a day</u>**. Minocycline can cause vestibular dizziness and blue-gray skin pigmentation.",
+          "choiceRationales": {
+            "A": "Inactive against M. leprae.",
+            "B": "Inactive against M. leprae.",
+            "C": "A lipophilic tetracycline with bactericidal activity against M. leprae."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Male",
+            "rx": "Minocycline 100 mg/capsule",
+            "disp": "30 capsules",
+            "sig": "Take 1 capsule once a day with water",
+            "refill": "No refill"
+          },
+          "rxDrug": "minocycline"
         }
       ]
     },

@@ -5094,6 +5094,33 @@
         "caption": "Representative peripheral blood smear supplied by source.",
         "sourceItem": "2016 Q15"
       }
+    ],
+    "MOCK-RECON-PARA2015Q3-P473-Q29-FASCICULUS-GRACILIS-VIBRATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p788-2016-q17-mri.jpg",
+        "page": 788,
+        "phase": "rationale",
+        "caption": "Related cervical MRI illustrating a spinal cord lesion; not the original question exhibit.",
+        "sourceItem": "2016 Q17"
+      }
+    ],
+    "MOCK-RECON-2016P778-P790-Q23-VARICELLA-INCIDENCE-GRAPH": [
+      {
+        "src": "/usmle/figures/mock-recalls/p790-2016-q23-measles-reference.jpg",
+        "page": 790,
+        "phase": "rationale",
+        "caption": "Source provided this measles trend only as an analogous example of interpreting new case counts; it is not the original chickenpox graph.",
+        "sourceItem": "2016 Q23"
+      }
+    ],
+    "MOCK-RECON-YELLOW-P303-Q177-LEFT-CNVI": [
+      {
+        "src": "/usmle/figures/mock-recalls/p791-2016-q24-brainstem.jpg",
+        "page": 791,
+        "phase": "rationale",
+        "caption": "Gross brainstem reference from the source.",
+        "sourceItem": "2016 Q24"
+      }
     ]
   },
   "displayCorrections": {

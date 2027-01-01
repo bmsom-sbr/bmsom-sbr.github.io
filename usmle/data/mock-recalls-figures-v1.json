@@ -1037,7 +1037,7 @@
         "sourceItem": "Da77am-257 Q168"
       },
       {
-        "src": "/usmle/figures/mock-recalls/p785-2016-q11-breast.jpg",
+        "src": "/usmle/figures/mock-recalls/p785-11.jpg",
         "page": 785,
         "phase": "rationale",
         "caption": "Representative breast histology.",
@@ -2259,7 +2259,7 @@
         "sourceItem": "Unnamed section (p. 317) Q164"
       },
       {
-        "src": "/usmle/figures/mock-recalls/p806-2016-q54-acne-reference.jpg",
+        "src": "/usmle/figures/mock-recalls/p806-54.jpg",
         "page": 806,
         "phase": "question",
         "caption": "Representative facial skin findings.",
@@ -3743,7 +3743,7 @@
         "sourceItem": "Unnamed section (p. 415) Q156"
       },
       {
-        "src": "/usmle/figures/mock-recalls/p801-2016-q47-kidney.jpg",
+        "src": "/usmle/figures/mock-recalls/p801-47.jpg",
         "page": 801,
         "phase": "rationale",
         "caption": "Gross renal specimen from related recalled question.",
@@ -4250,7 +4250,7 @@
         "sourceItem": "Faith Q19"
       },
       {
-        "src": "/usmle/figures/mock-recalls/p792-2016-q26-growth-graph.jpg",
+        "src": "/usmle/figures/mock-recalls/p792-26.jpg",
         "page": 792,
         "phase": "rationale",
         "caption": "Source sketch of relative cell growth over time.",
@@ -4562,7 +4562,7 @@
         "sourceItem": "Faith Q154"
       },
       {
-        "src": "/usmle/figures/mock-recalls/p783-2016-q06-renal-histology.jpg",
+        "src": "/usmle/figures/mock-recalls/p783-6.jpg",
         "page": 783,
         "phase": "rationale",
         "caption": "Reference renal biopsy showing interstitial inflammation; not the original recalled case specimen.",
@@ -5055,7 +5055,7 @@
     ],
     "MOCK-RECON-2016P778-P781-Q5-HIV-REACTIVE-FOLLICULAR-HYPERPLASIA": [
       {
-        "src": "/usmle/figures/mock-recalls/p782-2016-q05-lymph-node.jpg",
+        "src": "/usmle/figures/mock-recalls/p782-5.jpg",
         "page": 782,
         "phase": "question",
         "caption": "Representative lymph node biopsy from the source.",
@@ -5064,7 +5064,7 @@
     ],
     "MOCK-RECON-2016P778-P783-Q8-PREMATURE-ATRIAL-CONTRACTION-ECG": [
       {
-        "src": "/usmle/figures/mock-recalls/p784-2016-q08-rhythm.jpg",
+        "src": "/usmle/figures/mock-recalls/p784-8.jpg",
         "page": 784,
         "phase": "question",
         "caption": "Representative upper rhythm strip from source.",
@@ -5073,7 +5073,7 @@
     ],
     "MOCK-RECON-2016P778-P784-Q9-SPIRONOLACTONE-HYPERKALEMIA-MECHANISM": [
       {
-        "src": "/usmle/figures/mock-recalls/p784-2016-q09-ecg.jpg",
+        "src": "/usmle/figures/mock-recalls/p784-9.jpg",
         "page": 784,
         "phase": "question",
         "caption": "Illustrative ECG supplied in the bilingual review.",
@@ -5082,7 +5082,7 @@
     ],
     "MOCK-RECON-2016P778-P785-Q10-LUCIFERASE-PROMOTER-DELETION-ASSAY": [
       {
-        "src": "/usmle/figures/mock-recalls/p785-2016-q10-reporter.jpg",
+        "src": "/usmle/figures/mock-recalls/p785-10.jpg",
         "page": 785,
         "phase": "question",
         "caption": "Relative luciferase reporter activity for upstream DNA fragments.",
@@ -5091,7 +5091,7 @@
     ],
     "MOCK-RECON-2016P778-P786-Q12-FRC-PRESSURE-EQUILIBRIUM": [
       {
-        "src": "/usmle/figures/mock-recalls/p786-2016-q12-recoil-curves.jpg",
+        "src": "/usmle/figures/mock-recalls/p786-12.jpg",
         "page": 786,
         "phase": "rationale",
         "caption": "Pressure-volume curves; source marks the equilibrium lung volume.",
@@ -5100,7 +5100,7 @@
     ],
     "MOCK-RECON-2016P778-P786-Q13-FRONTAL-MENINGIOMA-GROSS": [
       {
-        "src": "/usmle/figures/mock-recalls/p786-2016-q13-brain.jpg",
+        "src": "/usmle/figures/mock-recalls/p786-13.jpg",
         "page": 786,
         "phase": "question",
         "caption": "Illustrative gross brain specimen from the source.",
@@ -5109,7 +5109,7 @@
     ],
     "MOCK-RECON-2016P778-P786-Q15-SEVERE-FALCIPARUM-MALARIA": [
       {
-        "src": "/usmle/figures/mock-recalls/p787-2016-q15-smear.jpg",
+        "src": "/usmle/figures/mock-recalls/p787-15.jpg",
         "page": 787,
         "phase": "question",
         "caption": "Representative peripheral blood smear supplied by source.",
@@ -5118,7 +5118,7 @@
     ],
     "MOCK-RECON-PARA2015Q3-P473-Q29-FASCICULUS-GRACILIS-VIBRATION": [
       {
-        "src": "/usmle/figures/mock-recalls/p788-2016-q17-mri.jpg",
+        "src": "/usmle/figures/mock-recalls/p788-17.jpg",
         "page": 788,
         "phase": "rationale",
         "caption": "Related cervical MRI illustrating a spinal cord lesion; not the original question exhibit.",
@@ -5127,7 +5127,7 @@
     ],
     "MOCK-RECON-2016P778-P790-Q23-VARICELLA-INCIDENCE-GRAPH": [
       {
-        "src": "/usmle/figures/mock-recalls/p790-2016-q23-measles-reference.jpg",
+        "src": "/usmle/figures/mock-recalls/p790-23.jpg",
         "page": 790,
         "phase": "rationale",
         "caption": "Source provided this measles trend only as an analogous example of interpreting new case counts; it is not the original chickenpox graph.",
@@ -5136,7 +5136,7 @@
     ],
     "MOCK-RECON-YELLOW-P303-Q177-LEFT-CNVI": [
       {
-        "src": "/usmle/figures/mock-recalls/p791-2016-q24-brainstem.jpg",
+        "src": "/usmle/figures/mock-recalls/p791-24.jpg",
         "page": 791,
         "phase": "rationale",
         "caption": "Gross brainstem reference from the source.",
@@ -5145,7 +5145,7 @@
     ],
     "MOCK-RECON-2016P778-P791-Q25-COCCIDIOIDES-DUST-TRANSMISSION": [
       {
-        "src": "/usmle/figures/mock-recalls/p791-2016-q25-spherule.jpg",
+        "src": "/usmle/figures/mock-recalls/p791-25.jpg",
         "page": 791,
         "phase": "question",
         "caption": "Representative pulmonary tissue micrograph.",
@@ -5154,7 +5154,7 @@
     ],
     "MOCK-RECON-ANUSHA-P220-TUMOR-SPECIFIC": [
       {
-        "src": "/usmle/figures/mock-recalls/p793-2016-q28-scc.jpg",
+        "src": "/usmle/figures/mock-recalls/p793-28.jpg",
         "page": 793,
         "phase": "rationale",
         "caption": "Representative squamous cell carcinoma histology from the recalled clinical example.",
@@ -5163,7 +5163,7 @@
     ],
     "MOCK-RECON-2016P778-P793-Q29-NEUROBLASTOMA-MYCN-PROGNOSIS": [
       {
-        "src": "/usmle/figures/mock-recalls/p794-2016-q29-small-cell.jpg",
+        "src": "/usmle/figures/mock-recalls/p794-29.jpg",
         "page": 794,
         "phase": "question",
         "caption": "Representative biopsy of a small round cell neoplasm.",
@@ -5172,7 +5172,7 @@
     ],
     "MOCK-RECON-2016P778-P794-Q30-CHF-PULMONARY-EDEMA-STARLING": [
       {
-        "src": "/usmle/figures/mock-recalls/p795-2016-q30-cxr.jpg",
+        "src": "/usmle/figures/mock-recalls/p795-30.jpg",
         "page": 795,
         "phase": "question",
         "caption": "Representative chest radiograph from the recall review.",
@@ -5181,7 +5181,7 @@
     ],
     "MOCK-RECON-2016P778-P801-Q48-LEFT-UPPER-LOBE-CT-CONSOLIDATION": [
       {
-        "src": "/usmle/figures/mock-recalls/p802-2016-q48-ct.jpg",
+        "src": "/usmle/figures/mock-recalls/p802-48.jpg",
         "page": 802,
         "phase": "question",
         "caption": "Illustrative axial chest CT from the source.",
@@ -5190,14 +5190,14 @@
     ],
     "MOCK-RECON-2016P778-P802-Q50-ULCERATIVE-COLITIS-PSC-COMPLICATION": [
       {
-        "src": "/usmle/figures/mock-recalls/p803-2016-q50-colonoscopy.jpg",
+        "src": "/usmle/figures/mock-recalls/p803-50.jpg",
         "page": 803,
         "phase": "question",
         "caption": "Representative colonoscopy image.",
         "sourceItem": "2016 Q50"
       },
       {
-        "src": "/usmle/figures/mock-recalls/p804-2016-q50-histology.jpg",
+        "src": "/usmle/figures/mock-recalls/p804-50.jpg",
         "page": 804,
         "phase": "question",
         "caption": "Representative colonic biopsy findings.",
@@ -5206,7 +5206,7 @@
     ],
     "MOCK-RECON-2016P778-P804-Q52-RA-EROSIVE-FOOT-RADIOGRAPH": [
       {
-        "src": "/usmle/figures/mock-recalls/p805-2016-q52-foot-radiograph.jpg",
+        "src": "/usmle/figures/mock-recalls/p805-52.jpg",
         "page": 805,
         "phase": "question",
         "caption": "Representative bilateral foot radiograph.",
@@ -5215,7 +5215,7 @@
     ],
     "MOCK-RECON-2016P778-P806-Q55-REFRACTORY-ACNE-ISOTRETINOIN": [
       {
-        "src": "/usmle/figures/mock-recalls/p806-2016-q55-acne-reference.jpg",
+        "src": "/usmle/figures/mock-recalls/p806-55.jpg",
         "page": 806,
         "phase": "question",
         "caption": "Facial skin lesions; same source photograph as Q54.",
@@ -5224,7 +5224,7 @@
     ],
     "MOCK-RECON-2016P778-P809-Q62-LEFT-GASTRIC-ARTERY-LESSER-CURVATURE": [
       {
-        "src": "/usmle/figures/mock-recalls/p809-2016-q62-stomach.jpg",
+        "src": "/usmle/figures/mock-recalls/p809-62.jpg",
         "page": 809,
         "phase": "question",
         "caption": "Stomach diagram with site of bleeding marked X.",
@@ -5233,14 +5233,14 @@
     ],
     "MOCK-RECON-2016P778-P810-Q65-ACHONDROPLASIA-GONADAL-MOSAICISM": [
       {
-        "src": "/usmle/figures/mock-recalls/p810-2016-q65-pedigree.jpg",
+        "src": "/usmle/figures/mock-recalls/p810-65.jpg",
         "page": 810,
         "phase": "rationale",
         "caption": "Analogous pedigree illustrating paternal gonadal mosaicism; the reconstructed clinical question concerns maternal gonadal mosaicism.",
         "sourceItem": "2016 Q65"
       },
       {
-        "src": "/usmle/figures/mock-recalls/p811-2016-q65-mosaicism.jpg",
+        "src": "/usmle/figures/mock-recalls/p811-65.jpg",
         "page": 811,
         "phase": "rationale",
         "caption": "Illustrative germline and somatic cell mosaicism diagram supplied by the source.",

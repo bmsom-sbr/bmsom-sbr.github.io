@@ -4532,6 +4532,13 @@
         "caption": "Source renal histology",
         "page": 512,
         "sourceItem": "Faith Q154"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p783-2016-q06-renal-histology.jpg",
+        "page": 783,
+        "phase": "rationale",
+        "caption": "Reference renal biopsy showing interstitial inflammation; not the original recalled case specimen.",
+        "sourceItem": "2016 Q6"
       }
     ],
     "MOCK-RECON-FAITH-P513-Q158-PREGNANCY-UNILATERAL-LEG-DVT": [
@@ -5016,6 +5023,24 @@
         "phase": "rationale",
         "caption": "Labeled alveolar septum diagram",
         "sourceItem": "Undated tabulated recall review (p. 752) Q79"
+      }
+    ],
+    "MOCK-RECON-2016P778-P781-Q5-HIV-REACTIVE-FOLLICULAR-HYPERPLASIA": [
+      {
+        "src": "/usmle/figures/mock-recalls/p782-2016-q05-lymph-node.jpg",
+        "page": 782,
+        "phase": "question",
+        "caption": "Representative lymph node biopsy from the source.",
+        "sourceItem": "2016 Q5"
+      }
+    ],
+    "MOCK-RECON-2016P778-P783-Q8-PREMATURE-ATRIAL-CONTRACTION-ECG": [
+      {
+        "src": "/usmle/figures/mock-recalls/p784-2016-q08-rhythm.jpg",
+        "page": 784,
+        "phase": "question",
+        "caption": "Representative upper rhythm strip from source.",
+        "sourceItem": "2016 Q8"
       }
     ]
   },

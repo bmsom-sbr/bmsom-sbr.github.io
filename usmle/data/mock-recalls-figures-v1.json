@@ -5121,6 +5121,15 @@
         "caption": "Gross brainstem reference from the source.",
         "sourceItem": "2016 Q24"
       }
+    ],
+    "MOCK-RECON-2016P778-P791-Q25-COCCIDIOIDES-DUST-TRANSMISSION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p791-2016-q25-spherule.jpg",
+        "page": 791,
+        "phase": "question",
+        "caption": "Representative pulmonary tissue micrograph.",
+        "sourceItem": "2016 Q25"
+      }
     ]
   },
   "displayCorrections": {

@@ -5180,6 +5180,22 @@
         "caption": "Illustrative axial chest CT from the source.",
         "sourceItem": "2016 Q48"
       }
+    ],
+    "MOCK-RECON-2016P778-P802-Q50-ULCERATIVE-COLITIS-PSC-COMPLICATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p803-2016-q50-colonoscopy.jpg",
+        "page": 803,
+        "phase": "question",
+        "caption": "Representative colonoscopy image.",
+        "sourceItem": "2016 Q50"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p804-2016-q50-histology.jpg",
+        "page": 804,
+        "phase": "question",
+        "caption": "Representative colonic biopsy findings.",
+        "sourceItem": "2016 Q50"
+      }
     ]
   },
   "displayCorrections": {

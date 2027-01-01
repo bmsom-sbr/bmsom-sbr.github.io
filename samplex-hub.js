@@ -4445,8 +4445,10 @@
       if(x){
         var fullImgs=(r.rationaleImages||[]).filter(Boolean), ratioPlan=sxChoiceRatioPlan(r,g.ls,v.cut,v.key);
         var why=plain(ratioPlan.main)||fullImgs.length?'<div class="sxXp rBlocks">'+rationaleRich(ratioPlan.main||'')+fullImgs.map(function(f){return img(f,'Rationale figure');}).join('')+'</div>':'';
-        g.ls.forEach(function(l){
+        /* Jan 1: per item, not the whole set: only the keyed choice's reason, not every choice's. */
+        g.ls.filter(function(l){return l===v.key||(ratioPlan.labels[l]&&ratioPlan.labels[l].indexOf(v.key)>=0);}).slice(0,1).forEach(function(l){
           var rt=ratioPlan.texts[l], tied=ratioPlan.labels[l], cl=ratioPlan.cuts[l]||[];
+          if(plain(ratioPlan.main)&&plain(rt)&&plain(ratioPlan.main).toLowerCase().indexOf(plain(rt).toLowerCase().slice(0,40))>=0)return;
           if(!tied)rt=sxNoChoiceLead(rt,r.choices&&r.choices[l]);
           if(plain(rt)||cl.length)why+='<div class="sxWhy rBlocks"><strong>'+(tied?'Choices '+esc(tied.join(', ')):l+'.')+'</strong> '+rationaleRich(rt||'')+cl.map(function(c){return '<div class="sxCut">'+img(c,'Reference for choice '+l)+'</div>';}).join('')+'</div>';
         });
@@ -4646,6 +4648,35 @@
     var v = sxNoDisclaimer(t || '').replace(/^\s*(?:\*\*)?\(?[A-E][.)](?:\*\*)?\s+/, '').trim();
     return plain(v) ? v : '';
   }
+  /* Jan 1: "Fix the matching type ratio it should be per item not whole ratio repeated".
+     A matching item's explanation is its own: the item's rationale, then the keyed choice's reason
+     when it adds something. The other choices' reasons (the same under every item of the set) are
+     left out. A rationale that set mates share word for word, or one that walks through the whole
+     set, is cut to the sentences that name this item; failing that, the keyed choice's reason stands in. */
+  function sxgSplit(t) {
+    return String(t || '').replace(/([.!?])\s+(?=(?:\*\*|<u>|[A-Z(]))/g, '$1\u0001').split(/\u0001|\n+/).map(function (x) { return x.trim(); }).filter(Boolean);
+  }
+  function sxgMainOf(w) { var p = sxChoiceRatioPlan(w.raw, w.letters || Object.keys(w.raw.choices || {}), null, w.key); return p ? p.main : w.raw.rationale; }
+  function sxgItemWhy(rows, items, i, v) {
+    var r = v.raw, key = v.key, ls = v.letters || Object.keys(r.choices || {}), plan = sxChoiceRatioPlan(r, ls, null, key);
+    var norm = function (t) { return plain(t).replace(/\s+/g, ' ').trim().toLowerCase(); };
+    var its = (items || []).map(function (t) { return norm(t).replace(/[.:;,]+$/, '').trim(); }), me = its[i] || '';
+    var main = plan ? plan.main : r.rationale, mp = norm(main);
+    var shared = !!mp && rows.some(function (w, j) { return j !== i && norm(sxgMainOf(w)) === mp; });
+    var others = its.filter(function (t, j) { return j !== i && t && t !== me && t.length > 2 && t.length < 60 && mp.indexOf(t) >= 0; });
+    var tied = plan && plan.labels && plan.labels[key], keyT = sxgWhyText(plan ? plan.texts[key] : r.choiceRationales && r.choiceRationales[key]);
+    if (keyT && !tied) keyT = sxNoChoiceLead(withoutRepeatedChoiceHeading(keyT, key, r.choices[key]), r.choices[key]);
+    var lead = main;
+    if (mp && (shared || others.length >= 2)) {
+      var own = me ? sxgSplit(main).filter(function (x) { return norm(x).indexOf(me) >= 0; }) : [];
+      lead = own.length && !(shared && own.join(' ') === String(main).trim()) ? own.join(' ') : (plain(keyT) ? keyT : main);
+    }
+    if (!plain(lead)) lead = keyT;
+    var out = plain(lead) ? '<div class="sxGLead">' + rationaleRich(lead) + '</div>' : '';
+    if (plain(keyT) && lead !== keyT && plain(keyT).length > 12 && norm(lead).indexOf(norm(keyT).slice(0, 40)) < 0)
+      out += '<div class="sxGP s-key"><b>' + esc(tied ? tied.slice().sort().join(', ') : key) + '.</b><div>' + rationaleRich(keyT) + '</div></div>';
+    return out ? '<div class="sxXp sxKeep rBlocks sxGOne">' + out + '</div>' : '';
+  }
   function sxgRender(el, g) {
     var done = g.rows.filter(function (v) { return !!S.ans[v.id]; }).length, right = g.rows.filter(function (v) { return S.ans[v.id] && S.ans[v.id].ok; }).length;
     var q0 = g.rows[0], r0 = q0.raw;
@@ -4678,25 +4709,9 @@
         }).join('') + '</div>';
       if (x) {
         row += '<p class="sxGVerdict">' + (x.ok ? '✔ Correct · ' + esc(v.key) + '. ' + esc(plain(r.choices[v.key])) : '✘ You picked ' + esc(x.p) + '. Answer: ' + esc(v.key) + '. ' + esc(plain(r.choices[v.key]))) + '</p>';
-        var plan = sxChoiceRatioPlan(r, g.ls, null, v.key), main = plan ? plan.main : r.rationale;
-        /* Dec 25: one explanation for the item, the same whatever was picked: the full explanation
-           first, then each other choice's reason, marked only by its letter (no choice names repeated). */
-        var seenWhy = {}, parts = [], keyT = '';
-        g.ls.forEach(function (l) {
-          var t = plan ? plan.texts[l] : r.choiceRationales && r.choiceRationales[l], tied = plan && plan.labels && plan.labels[l];
-          t = sxgWhyText(t);
-          if (!t) return;
-          if (!tied) { var cw = withoutRepeatedChoiceHeading(t, l, r.choices[l]); t = sxNoChoiceLead(cw, r.choices[l]); }
-          var k = plain(t).toLowerCase(); if (seenWhy[k]) return; seenWhy[k] = 1;
-          var isKey = l === v.key || (tied && tied.indexOf(v.key) >= 0);
-          if (isKey) { keyT = t; return; }
-          parts.push('<div class="sxGP"><b>' + esc(tied ? tied.slice().sort().join(', ') : l) + '.</b><div>' + rationaleRich(t) + '</div></div>');
-        });
-        var lead = plain(main) ? main : keyT;
-        var body = (plain(lead) || parts.length) ? '<div class="sxXp sxKeep rBlocks sxGOne">' +
-          (plain(lead) ? '<div class="sxGLead">' + rationaleRich(lead) + '</div>' : '') +
-          (plain(main) && plain(keyT) && plain(keyT).length > 12 && plain(main).toLowerCase().indexOf(plain(keyT).toLowerCase().slice(0, 40)) < 0 ? '<div class="sxGP s-key"><b>' + esc(v.key) + '.</b><div>' + rationaleRich(keyT) + '</div></div>' : '') +
-          parts.join('') + '</div>' : '';
+        /* Jan 1: "the matching type rationale should be per item, not the whole rationale repeated":
+           each item shows only its own explanation (see sxgItemWhy). */
+        var body = sxgItemWhy(g.rows, g.parts.items, i, v);
         /* Dec 27: "make the explanation exposed instead of drop down": always open, no toggle */
         if (body) row += '<div class="sxGWhy s-open"><div class="sxGWhyH">Explanation</div>' + body + '</div>';
       }

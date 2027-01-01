@@ -1587,8 +1587,14 @@
   /* Dec 30: the version picked for each question is kept with the subject's
      progress, so a refresh shows the same version of the same question. */
   function VS() { return S ? (S.vsel || (S.vsel = {})) : {}; }
+  /* Jan 1 (Peaches: a missed question did not come back in the mistakes round):
+     a question with copies is shown under one copy, and its variations may
+     point at another copy, so the version picked for the next round is kept
+     under every copy's id and read from any of them. */
+  function vsIds(o) { var ids = o ? [o.id] : []; if (o) D.forEach(function (x) { if (!x.vof && x !== o && o.dg && x.dg === o.dg) ids.push(x.id); }); (o && o.dm || []).forEach(function (m) { if (m && ids.indexOf(m.id) < 0) ids.push(m.id); }); return ids; }
+  function vsSet(o, v) { vsIds(o).forEach(function (id) { if (v) VS()[id] = v; else delete VS()[id]; }); }
   function vmPick(vs) {
-    var want = VS()[vs[0].id]; if (want) for (var w = 0; w < vs.length; w++) if (vs[w].id === want) return vs[w];
+    var want = VS()[vs[0].id]; if (!want) { var alt = vsIds(vs[0]); for (var a = 0; a < alt.length && !want; a++) want = VS()[alt[a]]; } if (want) for (var w = 0; w < vs.length; w++) if (vs[w].id === want) return vs[w];
     for (var i = 0; i < vs.length; i++) if (visibleRecorded(vs[i])) return vs[i];
     var best = vs[0], bt = Infinity;
     vs.forEach(function (v) { var h = S.h[v.id], t = h && h.n ? Number(h.at || 1) : 0; if (t < bt) { bt = t; best = v; } });
@@ -1843,16 +1849,29 @@
            back while some version is still not right since its last miss. */
         if (!wrong && !mv) return;
         var nk = vmNext(vs, q, key); if (!nk) return;
-        VS()[base.id] = nk.v.id; reopenQuestion(nk.v.id, now); ids.push(nk.v.id); ord[nk.v.id] = nk.r; if (!first) first = nk.v.id; return;
+        vsSet(base, nk.v.id); reopenQuestion(nk.v.id, now); ids.push(nk.v.id); ord[nk.v.id] = nk.r; if (!first) first = nk.v.id; return;
       }
       if (onlyWrong && !wrong) return;
       ids.push(q.id); reopenQuestion(q.id, now); ord[q.id] = 1; if (!first) first = q.id;
       if (vs) {
-        if (onlyWrong) VS()[base.id] = q.id;
-        else { var nn = vmNext(vs, q, key); if (nn) VS()[base.id] = nn.v.id; else delete VS()[base.id]; vs.forEach(function (v) { if (v !== q) reopenQuestion(v.id, now); }); }
+        if (onlyWrong) vsSet(base, q.id);
+        else { var nn = vmNext(vs, q, key); if (nn) vsSet(base, nn.v.id); else vsSet(base, null); vs.forEach(function (v) { if (v !== q) reopenQuestion(v.id, now); }); }
       }
     });
-    if (vmOn) { S.cra[cid] = { k: onlyWrong ? 'm' : 'r', t: now, ids: onlyWrong ? ids : null, ord: mv ? ord : null, logged: false }; computeView(); first = null; for (var f2 = 0; f2 < view.length; f2++) if (view[f2].cl && view[f2].cl.id === cid && (!onlyWrong || ids.indexOf(view[f2].id) >= 0)) { first = view[f2].id; break; } if (!first) return; }
+    if (vmOn) {
+      var craWas = S.cra[cid];
+      S.cra[cid] = { k: onlyWrong ? 'm' : 'r', t: now, ids: onlyWrong ? ids : null, ord: mv ? ord : null, logged: false }; computeView();
+      /* Jan 1: a brought-back version that is not the one in view still counts:
+         the version of that question that is in view is reopened in its place. */
+      if (onlyWrong) view.forEach(function (q) {
+        if (!q.cl || q.cl.id !== cid || ids.indexOf(q.id) >= 0) return;
+        var k2 = vmKey(q); if (!k2) return;
+        var miss = ids.some(function (id) { for (var z = 0; z < D.length; z++) if (D[z].id === id) return vmKey(D[z]) === k2; return false; });
+        if (miss && !view.some(function (w) { return w !== q && ids.indexOf(w.id) >= 0 && vmKey(w) === k2; })) { ids.push(q.id); reopenQuestion(q.id, now); }
+      });
+      first = null; for (var f2 = 0; f2 < view.length; f2++) if (view[f2].cl && view[f2].cl.id === cid && (!onlyWrong || ids.indexOf(view[f2].id) >= 0)) { first = view[f2].id; break; }
+      if (!first) { if (craWas) S.cra[cid] = craWas; else delete S.cra[cid]; return; }
+    }
     if (!first) return;
     S.cra[cid] = { k: onlyWrong ? 'm' : 'r', t: now, ids: onlyWrong ? ids : null, ord: mv ? ord : null, logged: false };
     S.pos[posKey()] = first; liveCancel(); asking = false; shownAt = now; touch(); all();
@@ -6025,7 +6044,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (t.dataset.sbol) { sbOutline = !sbOutline; try { localStorage.setItem('sxSbOutlineM', sbOutline ? '1' : '0'); } catch (e2) {} soft(); var tg = $('.sxOlTog'); if (tg) tg.focus({ preventScroll: true }); return; }
     if (t.dataset.sbles != null) { var lk = +t.dataset.sbles, isOpen = $('[data-sbles="' + lk + '"]').getAttribute('aria-expanded') === 'true'; sbOpen[lk] = !isOpen; soft(); var lb = $('[data-sbles="' + lk + '"]'); if (lb) lb.focus({ preventScroll: true }); return; }
     if (t.dataset.sxvm) { S.vm = !S.vm; touch(); all(); return; }
-    if (t.dataset.sxvv) { var pv = t.dataset.sxvv.split('|'); VS()[pv[0]] = pv[1]; var at = idx; all(); if (view[at] && SB.vbase && SB.vbase[view[at].id] && SB.vbase[view[at].id].id === pv[0]) idx = at; else for (var vi = 0; vi < view.length; vi++) if (view[vi].id === pv[1]) { idx = vi; break; } soft(); return; }
+    if (t.dataset.sxvv) { var pv = t.dataset.sxvv.split('|'), pvo = null; for (var pz = 0; pz < D.length; pz++) if (D[pz].id === pv[0]) { pvo = D[pz]; break; } if (pvo) vsSet(pvo, pv[1]); else VS()[pv[0]] = pv[1]; var at = idx; all(); if (view[at] && SB.vbase && SB.vbase[view[at].id] && SB.vbase[view[at].id].id === pv[0]) idx = at; else for (var vi = 0; vi < view.length; vi++) if (view[vi].id === pv[1]) { idx = vi; break; } soft(); return; }
     if (t.dataset.sxumix) { S.umix = S.umix ? 0 : 1; touch(); all(); return; }
     if (t.dataset.sxqsh) { S.qsh = S.qsh ? 0 : (Date.now() % 100000) + 1; touch(); all(); return; }
     if (t.dataset.crmv) { crStart(t.dataset.crmv, 'mv'); return; }

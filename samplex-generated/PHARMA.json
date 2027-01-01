@@ -42042,6 +42042,216 @@
             "sig": "Take 1 tablet twice a day",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HF-001",
+          "subject": "PHARMA",
+          "topic": "Drugs for Heart Failure",
+          "lectureLabel": "Drugs for Heart Failure",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 75-year-old female has heart failure with reduced ejection fraction and atrial fibrillation with a fast ventricular rate despite a beta blocker. Her creatinine clearance is 45 mL/min and potassium is 4.2 mmol/L. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Verapamil 80 mg/tab one tablet three times a day",
+            "B": "Digoxin 0.125 mg/tab one tablet once a day",
+            "C": "Milrinone 10 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Digoxin 0.125 mg/tab one tablet once a day",
+          "rationale": "**<u>Digoxin 0.125 mg/tab one tablet once a day</u>**. Hypokalemia, renal failure and drugs like amiodarone and verapamil raise digoxin toxicity.",
+          "choiceRationales": {
+            "A": "A negative inotrope that worsens HFrEF.",
+            "B": "It inhibits Na+/K+ ATPase, raising contractility, and slows AV conduction through vagal effects; the low dose suits her age and kidney function.",
+            "C": "Oral PDE3 inhibitors raised mortality in heart failure and are not used."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 75,
+            "sex": "Female",
+            "rx": "Digoxin 0.125 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day; report nausea, poor appetite or yellow-green vision",
+            "refill": "No refill"
+          },
+          "rxDrug": "digoxin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HF-002",
+          "subject": "PHARMA",
+          "topic": "Drugs for Heart Failure",
+          "lectureLabel": "Drugs for Heart Failure",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old male is a Black patient with HFrEF who stays symptomatic despite an ACE inhibitor, a beta blocker and spironolactone. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Minoxidil 5 mg/tab one tablet once a day",
+            "B": "Isosorbide dinitrate 20 mg + hydralazine 37.5 mg/tab one tablet three times a day",
+            "C": "Diltiazem 60 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Isosorbide dinitrate 20 mg + hydralazine 37.5 mg/tab one tablet three times a day",
+          "rationale": "**<u>Isosorbide dinitrate 20 mg + hydralazine 37.5 mg/tab one tablet three times a day</u>**. Hydralazine-nitrate is also used when ACE inhibitors, ARBs and ARNIs cannot be given because of kidney failure or hyperkalemia.",
+          "choiceRationales": {
+            "A": "Causes fluid retention and worsens heart failure.",
+            "B": "A combined venodilator and arteriolar dilator that lowered mortality in Black patients with HFrEF (A-HeFT).",
+            "C": "A negative inotrope that worsens HFrEF."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Male",
+            "rx": "Isosorbide dinitrate 20 mg + Hydralazine hydrochloride 37.5 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet three times a day; never with sildenafil",
+            "refill": "No refill"
+          },
+          "rxDrug": "hydralazine-isosorbide dinitrate"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HF-003",
+          "subject": "PHARMA",
+          "topic": "Drugs for Heart Failure",
+          "lectureLabel": "Drugs for Heart Failure",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 72-year-old male with HFrEF has leg edema up to the knees and orthopnea but is stable enough for outpatient care. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Furosemide 40 mg/tab one tablet once a day in the morning",
+            "B": "Digoxin 0.125 mg/tab one tablet once a day",
+            "C": "Hydralazine 25 mg/tab one tablet four times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Furosemide 40 mg/tab one tablet once a day in the morning",
+          "rationale": "**<u>Furosemide 40 mg/tab one tablet once a day in the morning</u>**. Loop diuretics relieve symptoms but do not lower mortality.",
+          "choiceRationales": {
+            "A": "A loop diuretic relieves congestion by blocking the NKCC2 cotransporter.",
+            "B": "Improves symptoms but does not remove fluid.",
+            "C": "Reduces afterload but does not relieve congestion."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 72,
+            "sex": "Male",
+            "rx": "Furosemide 40 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet every morning; weigh yourself daily and report a gain of 2 kg in 3 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "furosemide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HF-004",
+          "subject": "PHARMA",
+          "topic": "Drugs for Heart Failure",
+          "lectureLabel": "Drugs for Heart Failure",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 65-year-old female has HFrEF with an ejection fraction of 30%, without diabetes. Her eGFR is 55 mL/min. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Digoxin 0.125 mg/tab one tablet once a day",
+            "B": "Dapagliflozin 10 mg/tab one tablet once a day",
+            "C": "Milrinone 10 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Dapagliflozin 10 mg/tab one tablet once a day",
+          "rationale": "**<u>Dapagliflozin 10 mg/tab one tablet once a day</u>**. SGLT2 inhibitors are one of the four pillars of HFrEF therapy; genital infections are common.",
+          "choiceRationales": {
+            "A": "Reduces hospitalization but not death.",
+            "B": "An SGLT2 inhibitor reduced death and hospitalization in HFrEF, with or without diabetes (DAPA-HF).",
+            "C": "Oral PDE3 inhibitors raised mortality."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 65,
+            "sex": "Female",
+            "rx": "Dapagliflozin 10 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day; keep genital area clean; hold on days of poor intake",
+            "refill": "No refill"
+          },
+          "rxDrug": "dapagliflozin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HF-005",
+          "subject": "PHARMA",
+          "topic": "Drugs for Heart Failure",
+          "lectureLabel": "Drugs for Heart Failure",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old male with heart failure with preserved ejection fraction (55%) remains symptomatic on a diuretic. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Digoxin 0.125 mg/tab one tablet once a day",
+            "B": "Hydralazine-isosorbide dinitrate one tablet three times a day",
+            "C": "Empagliflozin 10 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Empagliflozin 10 mg/tab one tablet once a day",
+          "rationale": "**<u>Empagliflozin 10 mg/tab one tablet once a day</u>**. SGLT2 inhibitors are the first drug class with outcome benefit in HFpEF.",
+          "choiceRationales": {
+            "A": "No proven benefit in HFpEF.",
+            "B": "Studied in HFrEF, not HFpEF.",
+            "C": "An SGLT2 inhibitor reduced heart failure hospitalization in HFpEF (EMPEROR-Preserved)."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Male",
+            "rx": "Empagliflozin 10 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "empagliflozin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-HF-006",
+          "subject": "PHARMA",
+          "topic": "Drugs for Heart Failure",
+          "lectureLabel": "Drugs for Heart Failure",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 58-year-old male has stable HFrEF with an ejection fraction of 30% and is now euvolemic on an ACE inhibitor and furosemide. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Atenolol 50 mg/tab one tablet once a day",
+            "B": "Metoprolol succinate 25 mg ER/tab half a tablet once a day",
+            "C": "Metoprolol tartrate 50 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Metoprolol succinate 25 mg ER/tab half a tablet once a day",
+          "rationale": "**<u>Metoprolol succinate 25 mg ER/tab half a tablet once a day</u>**. Only carvedilol, bisoprolol and metoprolol succinate are proven in HFrEF.",
+          "choiceRationales": {
+            "A": "Not proven to reduce mortality in heart failure.",
+            "B": "A beta-1 blocker that reduces mortality in HFrEF, started at a low dose.",
+            "C": "The short-acting salt was not the form proven in HFrEF trials."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 58,
+            "sex": "Male",
+            "rx": "Metoprolol succinate 25 mg extended-release tablet",
+            "disp": "15 tablets",
+            "sig": "Take half a tablet (12.5 mg) once a day; the dose is doubled every 2 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "metoprolol succinate"
         }
       ]
     },
@@ -43358,6 +43568,251 @@
             "sig": "Take 1 tablet once a day",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ARR-001",
+          "subject": "PHARMA",
+          "topic": "Anti-Arrythmic Drugs",
+          "lectureLabel": "Anti-Arrythmic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female has recurrent paroxysmal supraventricular tachycardia. She has no accessory pathway on ECG and no heart failure. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Flecainide 100 mg/tab one tablet twice a day",
+            "B": "Quinidine 200 mg/tab one tablet three times a day",
+            "C": "Verapamil 80 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Verapamil 80 mg/tab one tablet three times a day",
+          "rationale": "**<u>Verapamil 80 mg/tab one tablet three times a day</u>**. Verapamil is avoided in WPW with atrial fibrillation and in heart failure.",
+          "choiceRationales": {
+            "A": "A class IC drug not first-line for simple AV nodal re-entry.",
+            "B": "A toxic class IA drug with proarrhythmic risk.",
+            "C": "A class IV calcium channel blocker slows AV nodal conduction and prevents re-entrant SVT."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Verapamil hydrochloride 80 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet three times a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "verapamil"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ARR-002",
+          "subject": "PHARMA",
+          "topic": "Anti-Arrythmic Drugs",
+          "lectureLabel": "Anti-Arrythmic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male has paroxysmal atrial fibrillation with a structurally normal heart and no coronary disease. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Digoxin 0.125 mg/tab one tablet once a day",
+            "B": "Flecainide 100 mg/tab one tablet twice a day",
+            "C": "Disopyramide 150 mg/cap one capsule three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Flecainide 100 mg/tab one tablet twice a day",
+          "rationale": "**<u>Flecainide 100 mg/tab one tablet twice a day</u>**. Flecainide raised mortality after MI (CAST) and is contraindicated in structural heart disease.",
+          "choiceRationales": {
+            "A": "Controls only the rate and does not keep him in sinus rhythm.",
+            "B": "A class IC sodium channel blocker maintains sinus rhythm in a structurally normal heart.",
+            "C": "A strongly anticholinergic class IA drug."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Male",
+            "rx": "Flecainide acetate 100 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day with his beta blocker",
+            "refill": "No refill"
+          },
+          "rxDrug": "flecainide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ARR-003",
+          "subject": "PHARMA",
+          "topic": "Anti-Arrythmic Drugs",
+          "lectureLabel": "Anti-Arrythmic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old female has atrial fibrillation and coronary disease. Her QTc is 420 ms and creatinine clearance is 80 mL/min. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Flecainide 100 mg/tab one tablet twice a day",
+            "B": "Sotalol 80 mg/tab one tablet twice a day",
+            "C": "Quinidine 200 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Sotalol 80 mg/tab one tablet twice a day",
+          "rationale": "**<u>Sotalol 80 mg/tab one tablet twice a day</u>**. Sotalol causes torsades de pointes, so it is started with ECG monitoring; dose depends on kidney function.",
+          "choiceRationales": {
+            "A": "Contraindicated in coronary disease.",
+            "B": "A beta blocker with class III potassium channel blockade maintains sinus rhythm.",
+            "C": "A class IA drug with more side effects and proarrhythmia than sotalol."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Female",
+            "rx": "Sotalol hydrochloride 80 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day; ECG after starting",
+            "refill": "No refill"
+          },
+          "rxDrug": "sotalol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ARR-004",
+          "subject": "PHARMA",
+          "topic": "Anti-Arrythmic Drugs",
+          "lectureLabel": "Anti-Arrythmic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old male has Brugada syndrome with recurrent shocks from his defibrillator. His cardiologist adds quinidine. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Quinidine sulfate 200 mg/tab one tablet three times a day",
+            "B": "Flecainide 100 mg/tab one tablet twice a day",
+            "C": "Verapamil 80 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Quinidine sulfate 200 mg/tab one tablet three times a day",
+          "rationale": "**<u>Quinidine sulfate 200 mg/tab one tablet three times a day</u>**. Quinidine causes cinchonism, diarrhea and torsades, and raises digoxin levels.",
+          "choiceRationales": {
+            "A": "A class IA drug that blocks Ito current and suppresses ventricular fibrillation in Brugada syndrome.",
+            "B": "A sodium channel blocker that worsens Brugada syndrome.",
+            "C": "No role in Brugada syndrome."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Male",
+            "rx": "Quinidine sulfate 200 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet three times a day; ECG and blood count checked regularly",
+            "refill": "No refill"
+          },
+          "rxDrug": "quinidine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ARR-005",
+          "subject": "PHARMA",
+          "topic": "Anti-Arrythmic Drugs",
+          "lectureLabel": "Anti-Arrythmic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old male has hypertrophic obstructive cardiomyopathy with a high outflow gradient despite a beta blocker. He has no glaucoma or prostate problems. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Digoxin 0.125 mg/tab one tablet once a day",
+            "B": "Nitroglycerin 0.4 mg sublingual tablet as needed",
+            "C": "Disopyramide 150 mg/cap one capsule three times a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Disopyramide 150 mg/cap one capsule three times a day",
+          "rationale": "**<u>Disopyramide 150 mg/cap one capsule three times a day</u>**. Disopyramide has strong anticholinergic effects like dry mouth and urinary retention.",
+          "choiceRationales": {
+            "A": "A positive inotrope that worsens obstruction.",
+            "B": "Lowers preload and worsens obstruction.",
+            "C": "A class IA drug with strong negative inotropy reduces the outflow gradient."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Male",
+            "rx": "Disopyramide phosphate 150 mg/capsule",
+            "disp": "90 capsules",
+            "sig": "Take 1 capsule three times a day with his beta blocker",
+            "refill": "No refill"
+          },
+          "rxDrug": "disopyramide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ARR-006",
+          "subject": "PHARMA",
+          "topic": "Anti-Arrythmic Drugs",
+          "lectureLabel": "Anti-Arrythmic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 65-year-old female has paroxysmal atrial fibrillation with no heart failure. Her doctor wants an amiodarone-like drug without iodine. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Dronedarone 400 mg/tab one tablet twice a day with meals",
+            "B": "Flecainide 100 mg/tab one tablet twice a day",
+            "C": "Digoxin 0.125 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Dronedarone 400 mg/tab one tablet twice a day with meals",
+          "rationale": "**<u>Dronedarone 400 mg/tab one tablet twice a day with meals</u>**. Dronedarone raised mortality in severe heart failure and permanent AF.",
+          "choiceRationales": {
+            "A": "A noniodinated benzofuran related to amiodarone with less thyroid and lung toxicity.",
+            "B": "A class IC option, but amiodarone-like therapy was what her doctor asked for.",
+            "C": "Controls only the rate and does not keep her in sinus rhythm."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 65,
+            "sex": "Female",
+            "rx": "Dronedarone 400 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day with breakfast and dinner; liver tests checked",
+            "refill": "No refill"
+          },
+          "rxDrug": "dronedarone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ARR-007",
+          "subject": "PHARMA",
+          "topic": "Anti-Arrythmic Drugs",
+          "lectureLabel": "Anti-Arrythmic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old male has persistent atrial fibrillation and heart failure. His QTc is 410 ms and creatinine clearance is 70 mL/min. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Dofetilide 500 mcg/cap one capsule twice a day",
+            "B": "Flecainide 100 mg/tab one tablet twice a day",
+            "C": "Dronedarone 400 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Dofetilide 500 mcg/cap one capsule twice a day",
+          "rationale": "**<u>Dofetilide 500 mcg/cap one capsule twice a day</u>**. Dofetilide is started in hospital because of torsades risk; the dose depends on creatinine clearance.",
+          "choiceRationales": {
+            "A": "A pure class IIIb potassium channel blocker that is safe in heart failure.",
+            "B": "Contraindicated in structural heart disease.",
+            "C": "Raises mortality in heart failure."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Male",
+            "rx": "Dofetilide 500 mcg/capsule",
+            "disp": "60 capsules",
+            "sig": "Take 1 capsule twice a day; started in hospital with ECG monitoring for 3 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "dofetilide"
         }
       ]
     },

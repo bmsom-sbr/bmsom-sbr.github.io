@@ -7945,6 +7945,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-337",
+   "edition": "MOCK-RECALLS",
+   "item": 337,
+   "discipline": "Physiology",
+   "topic": "Mean systemic filling pressure",
+   "stem": "In a mechanical circulatory preparation, cardiac pumping is stopped briefly while arterial and venous pressures equilibrate. Adding fluid to the closed vascular system increases the final equilibrium pressure without changing vascular compliance. Which variable has increased?",
+   "choices": {
+    "A": "Left ventricular end-systolic pressure",
+    "B": "Pulmonary capillary wedge pressure",
+    "C": "Mean systemic filling pressure",
+    "D": "Systemic arterial pulse pressure"
+   },
+   "key": "C",
+   "rationale": "**<u>Mean systemic filling pressure</u>** reflects the pressure throughout the systemic vasculature when flow ceases and depends on stressed volume and vascular compliance.",
+   "perChoice": {
+    "A": "End-systolic ventricular pressure is a dynamic cardiac measure rather than the static systemic equilibrium pressure.",
+    "B": "Wedge pressure estimates left atrial pressure during circulation.",
+    "C": "Increasing stressed vascular volume increases mean systemic filling pressure at fixed compliance.",
+    "D": "Pulse pressure requires pulsatile cardiac ejection and is absent once flow equilibrates."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-338",
+   "edition": "MOCK-RECALLS",
+   "item": 338,
+   "discipline": "Pharmacology",
+   "topic": "Carbonic anhydrase inhibition",
+   "stem": "A diuretic reduces recovery of filtered bicarbonate in the proximal tubule by inhibiting the enzyme that catalyzes carbon dioxide hydration. Urinary pH increases soon after administration. Which drug has this mechanism?",
+   "choices": {
+    "A": "Hydrochlorothiazide",
+    "B": "Acetazolamide",
+    "C": "Amiloride",
+    "D": "Furosemide"
+   },
+   "key": "B",
+   "rationale": "**<u>Acetazolamide</u>** inhibits carbonic anhydrase, reducing proximal bicarbonate reabsorption and initially producing alkaline urine with bicarbonaturia.",
+   "perChoice": {
+    "A": "Hydrochlorothiazide inhibits the distal convoluted tubular NaCl cotransporter.",
+    "B": "Acetazolamide impairs carbonic anhydrase-mediated bicarbonate reclamation.",
+    "C": "Amiloride inhibits epithelial sodium channels in the late distal nephron.",
+    "D": "Furosemide inhibits NKCC2 in the thick ascending limb."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-339",
+   "edition": "MOCK-RECALLS",
+   "item": 339,
+   "discipline": "Microbiology",
+   "topic": "Herpes simplex viral latency",
+   "stem": "After a mucocutaneous viral infection resolves, viral DNA persists as an episome in sensory neurons without continuous production of infectious virions. A later episode of physiological stress leads to renewed replication in the same innervated region. Which viral strategy accounts for the persistence?",
+   "choices": {
+    "A": "Chronic productive infection",
+    "B": "Integration into germline DNA",
+    "C": "Antigenic reassortment",
+    "D": "Latent neuronal infection"
+   },
+   "key": "D",
+   "rationale": "Herpes simplex viruses establish **<u>latency in sensory ganglia</u>**, with persistent viral genomes and restricted gene expression, followed by possible reactivation.",
+   "perChoice": {
+    "A": "Chronic productive infection involves ongoing virion production, which is absent during latency.",
+    "B": "HSV latency ordinarily involves episomal genomes rather than germline integration.",
+    "C": "Reassortment exchanges viral genome segments and does not account for recurrent neuronal latency.",
+    "D": "Latent neuronal genomes can reactivate and travel along sensory pathways to peripheral sites."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-340",
+   "edition": "MOCK-RECALLS",
+   "item": 340,
+   "discipline": "Neuroanatomy",
+   "topic": "Subthalamic nucleus motor regulation",
+   "stem": "A patient suddenly develops involuntary, high-amplitude flinging movements of the right arm and leg. Imaging identifies a small lesion interrupting excitatory projections to the internal globus pallidus. Which structure is affected?",
+   "choices": {
+    "A": "Left subthalamic nucleus",
+    "B": "Right subthalamic nucleus",
+    "C": "Left substantia nigra pars compacta",
+    "D": "Right cerebellar dentate nucleus"
+   },
+   "key": "A",
+   "rationale": "A lesion of the **<u>contralateral subthalamic nucleus</u>** reduces excitation of basal ganglia output nuclei, leading to excessive thalamocortical motor activity and hemiballismus.",
+   "perChoice": {
+    "A": "Left-sided subthalamic damage can produce right-sided hemiballismus.",
+    "B": "Right subthalamic lesions would preferentially produce left-sided hyperkinetic movements.",
+    "C": "Nigrostriatal dopaminergic neuron loss is associated with parkinsonian hypokinesia.",
+    "D": "Dentate injury produces cerebellar coordination deficits rather than the described pallidal disinhibition."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-341",
+   "edition": "MOCK-RECALLS",
+   "item": 341,
+   "discipline": "Biochemistry",
+   "topic": "N-linked protein glycosylation",
+   "stem": "A secretory protein enters the lumen of the rough endoplasmic reticulum. An oligosaccharide is transferred en bloc from a dolichol-linked precursor to an amino acid side chain before further processing in the Golgi. Which amino acid accepts the oligosaccharide?",
+   "choices": {
+    "A": "Serine",
+    "B": "Asparagine",
+    "C": "Tyrosine",
+    "D": "Lysine"
+   },
+   "key": "B",
+   "rationale": "**<u>N-linked glycosylation attaches glycans to the amide nitrogen of asparagine</u>**, commonly within an Asn-X-Ser/Thr sequon.",
+   "perChoice": {
+    "A": "Serine can undergo O-linked glycosylation rather than the described transfer to asparagine.",
+    "B": "Asparagine receives the preassembled oligosaccharide during canonical N-linked glycosylation.",
+    "C": "Tyrosine can undergo phosphorylation and other modifications but is not the canonical N-linked glycan acceptor.",
+    "D": "Lysine commonly undergoes acetylation, methylation, and ubiquitin-related modifications."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-342",
+   "edition": "MOCK-RECALLS",
+   "item": 342,
+   "discipline": "Immunology",
+   "topic": "IL-2 receptor and activated lymphocyte expansion",
+   "stem": "Antigen-stimulated T cells upregulate a receptor alpha chain that increases affinity for a cytokine secreted by activated T cells. Blocking this receptor reduces clonal expansion after antigen recognition. Which cytokine normally drives the response?",
+   "choices": {
+    "A": "IL-2",
+    "B": "IL-5",
+    "C": "IL-10",
+    "D": "IL-17"
+   },
+   "key": "A",
+   "rationale": "Activated T cells express CD25, the alpha chain of the high-affinity **<u>IL-2 receptor</u>**. IL-2 supports activated T-cell proliferation and survival.",
+   "perChoice": {
+    "A": "IL-2 drives antigen-induced T-cell clonal expansion and supports regulatory T-cell homeostasis.",
+    "B": "IL-5 promotes eosinophil development and activation.",
+    "C": "IL-10 is an immunoregulatory cytokine that generally suppresses inflammatory responses.",
+    "D": "IL-17 promotes epithelial inflammatory signals and neutrophil recruitment."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-343",
+   "edition": "MOCK-RECALLS",
+   "item": 343,
+   "discipline": "Endocrine Physiology",
+   "topic": "Atrial natriuretic peptide signaling",
+   "stem": "A model of acute extracellular volume expansion increases atrial wall stretch and releases a circulating peptide. Target renal cells respond through a membrane receptor with intrinsic guanylyl cyclase activity. Which intracellular second messenger increases?",
+   "choices": {
+    "A": "Cyclic AMP",
+    "B": "Inositol trisphosphate",
+    "C": "Cyclic GMP",
+    "D": "Diacylglycerol"
+   },
+   "key": "C",
+   "rationale": "Atrial natriuretic peptide binds particulate guanylyl cyclase receptors, increasing **<u>cGMP</u>** and promoting natriuretic and vasodilatory effects.",
+   "perChoice": {
+    "A": "cAMP is generated by adenylyl cyclase, not guanylyl cyclase.",
+    "B": "Inositol trisphosphate is generated by phospholipase C signaling.",
+    "C": "Guanylyl cyclase converts GTP to cyclic GMP.",
+    "D": "Diacylglycerol is another product of phospholipase C activity."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-344",
+   "edition": "MOCK-RECALLS",
+   "item": 344,
+   "discipline": "Pathology",
+   "topic": "Membranous nephropathy immune deposits",
+   "stem": "A renal biopsy from an adult with heavy proteinuria demonstrates diffuse glomerular capillary wall thickening and granular IgG staining. Electron microscopy localizes electron-dense immune deposits on the outer aspect of the glomerular basement membrane, beneath podocytes. Which location is described?",
+   "choices": {
+    "A": "Subendothelial",
+    "B": "Mesangial",
+    "C": "Intramembranous",
+    "D": "Subepithelial"
+   },
+   "key": "D",
+   "rationale": "**<u>Subepithelial immune deposits</u>** between the basement membrane and podocyte layer are characteristic of membranous nephropathy.",
+   "perChoice": {
+    "A": "Subendothelial deposits are located on the capillary luminal side of the basement membrane.",
+    "B": "Mesangial deposits accumulate between capillary loops in mesangial regions.",
+    "C": "Intramembranous deposits are located within the basement membrane.",
+    "D": "Subepithelial deposits lie beneath podocytes on the urinary-space side of the basement membrane."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-345",
+   "edition": "MOCK-RECALLS",
+   "item": 345,
+   "discipline": "Microbiology",
+   "topic": "Pertussis toxin and Gi inhibition",
+   "stem": "A toxin modifies an inhibitory heterotrimeric G protein, preventing its normal receptor-mediated activation. In target cells this removes inhibition of adenylyl cyclase and increases cAMP. Which regulatory subunit is modified?",
+   "choices": {
+    "A": "Gi alpha",
+    "B": "Gs alpha",
+    "C": "Gq alpha",
+    "D": "G12 alpha"
+   },
+   "key": "A",
+   "rationale": "Pertussis toxin ADP-ribosylates **<u>Gi alpha</u>**, preventing receptor-dependent activation of inhibitory G proteins and thereby altering adenylyl cyclase regulation.",
+   "perChoice": {
+    "A": "Gi normally inhibits adenylyl cyclase when activated; its inactivation removes the inhibitory signal.",
+    "B": "Cholera toxin persistently activates Gs, a distinct mechanism.",
+    "C": "Gq activates phospholipase C in many pathways.",
+    "D": "G12 family proteins regulate Rho-related signaling rather than the classic pertussis-sensitive pathway."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-346",
+   "edition": "MOCK-RECALLS",
+   "item": 346,
+   "discipline": "Biostatistics",
+   "topic": "Nested case-control study",
+   "stem": "A long-running prospective cohort stores blood samples from all participants. Years later, investigators assay the stored samples of participants who developed a rare outcome and a sample of controls selected from individuals still at risk when each case occurred. Which study design is being used?",
+   "choices": {
+    "A": "Cross-sectional study",
+    "B": "Cluster randomized trial",
+    "C": "Ecological comparison",
+    "D": "Nested case-control study"
+   },
+   "key": "D",
+   "rationale": "A **<u>nested case-control study</u>** selects cases and controls within an established cohort. Risk-set sampling can efficiently evaluate previously collected exposures.",
+   "perChoice": {
+    "A": "A cross-sectional design measures exposure and outcome around a single time point.",
+    "B": "Cluster trials randomly allocate groups to interventions.",
+    "C": "Ecological studies analyze aggregate population-level data.",
+    "D": "Cases and risk-set controls are sampled from the original longitudinal cohort."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-347",
+   "edition": "MOCK-RECALLS",
+   "item": 347,
+   "discipline": "Embryology",
+   "topic": "Third pharyngeal pouch derivatives",
+   "stem": "An embryological tracing study follows cells emerging from a pharyngeal pouch. One derivative migrates inferiorly into the anterior mediastinum; another ultimately forms the inferior parathyroid glands. Which organ arises from the same pouch as the inferior parathyroids?",
+   "choices": {
+    "A": "Thyroid follicular tissue",
+    "B": "Thymus",
+    "C": "Middle ear cavity",
+    "D": "Palatine tonsil"
+   },
+   "key": "B",
+   "rationale": "The **<u>third pharyngeal pouch</u>** contributes to the thymus and inferior parathyroid glands; the thymic descent brings the parathyroid primordia inferiorly.",
+   "perChoice": {
+    "A": "Thyroid follicular epithelium develops from a midline endodermal primordium.",
+    "B": "The thymus derives from the ventral third pouch.",
+    "C": "The first pouch contributes to the middle ear cavity and auditory tube.",
+    "D": "The second pouch contributes to the epithelial component of palatine tonsils."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-348",
+   "edition": "MOCK-RECALLS",
+   "item": 348,
+   "discipline": "Hematology",
+   "topic": "Paroxysmal nocturnal hemoglobinuria",
+   "stem": "Peripheral blood cells from a patient with episodic intravascular hemolysis lack surface CD55 and CD59. The same deficiency is found in several hematopoietic lineages because the affected clone originated in a stem cell. Which cellular modification is impaired?",
+   "choices": {
+    "A": "N-linked glycosylation of lysosomal enzymes",
+    "B": "Phosphorylation of membrane spectrin",
+    "C": "Glycosylphosphatidylinositol anchor synthesis",
+    "D": "Acetylation of globin chains"
+   },
+   "key": "C",
+   "rationale": "Paroxysmal nocturnal hemoglobinuria results from acquired impairment of **<u>GPI anchor synthesis</u>**, typically due to a PIGA mutation, reducing surface expression of complement regulatory proteins CD55 and CD59.",
+   "perChoice": {
+    "A": "Lysosomal enzyme glycosylation and targeting do not explain selective absence of GPI-anchored complement regulators.",
+    "B": "Spectrin abnormalities alter red-cell membrane structure rather than CD55/CD59 anchoring.",
+    "C": "Loss of GPI anchor synthesis prevents normal display of complement-protective proteins.",
+    "D": "Globin acetylation does not explain deficiency of these membrane proteins."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-349",
+   "edition": "MOCK-RECALLS",
+   "item": 349,
+   "discipline": "Pharmacology",
+   "topic": "Isoniazid and cell-wall lipids",
+   "stem": "A mycobacterial culture is exposed to a prodrug activated by bacterial catalase-peroxidase. Susceptible cells show impaired synthesis of long-chain fatty acids needed for the waxy cell envelope. Which medication was added?",
+   "choices": {
+    "A": "Ethambutol",
+    "B": "Pyrazinamide",
+    "C": "Rifampin",
+    "D": "Isoniazid"
+   },
+   "key": "D",
+   "rationale": "**<u>Isoniazid</u>** is activated by mycobacterial KatG and inhibits synthesis of mycolic acids, notably through interference with the InhA-dependent pathway.",
+   "perChoice": {
+    "A": "Ethambutol inhibits arabinosyltransferases and affects arabinogalactan-containing cell wall polymers.",
+    "B": "Pyrazinamide is converted to pyrazinoic acid and has distinct activity under certain metabolic conditions.",
+    "C": "Rifampin inhibits bacterial DNA-dependent RNA polymerase.",
+    "D": "Isoniazid inhibits mycolic acid synthesis after activation by KatG."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-350",
+   "edition": "MOCK-RECALLS",
+   "item": 350,
+   "discipline": "Gastrointestinal Physiology",
+   "topic": "Enterohepatic bile acid recovery",
+   "stem": "An intestinal absorption experiment finds that most conjugated bile salts are reclaimed before reaching the colon by a sodium-dependent apical transporter. Removal of this specific absorptive region increases fecal bile salt loss. Which site is responsible for the majority of active bile acid uptake?",
+   "choices": {
+    "A": "Duodenal bulb",
+    "B": "Proximal jejunum",
+    "C": "Terminal ileum",
+    "D": "Ascending colon"
+   },
+   "key": "C",
+   "rationale": "Conjugated bile acids undergo active reclamation primarily in the **<u>terminal ileum</u>**, allowing return through portal blood for enterohepatic recycling.",
+   "perChoice": {
+    "A": "The duodenum receives bile and participates in fat digestion but is not the major active bile acid recovery site.",
+    "B": "The jejunum absorbs many nutrients, but active bile salt uptake is concentrated distally.",
+    "C": "The terminal ileum expresses the apical sodium-dependent bile acid transporter.",
+    "D": "Colonic bacteria modify bile acids, but the colon is not the principal active recovery site for conjugated bile salts."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-351",
+   "edition": "MOCK-RECALLS",
+   "item": 351,
+   "discipline": "Anatomy",
+   "topic": "Esophageal hiatus contents",
+   "stem": "During dissection of the diaphragm, an opening within the right crus is identified. The esophagus passes through this muscular opening along with paired parasympathetic nerve trunks. Which neural structures accompany it?",
+   "choices": {
+    "A": "Anterior and posterior vagal trunks",
+    "B": "Greater and lesser splanchnic nerves",
+    "C": "Right and left phrenic nerves",
+    "D": "Thoracic sympathetic chains"
+   },
+   "key": "A",
+   "rationale": "The esophageal hiatus, conventionally at T10, transmits the **<u>anterior and posterior vagal trunks</u>** with the esophagus.",
+   "perChoice": {
+    "A": "Vagal trunks accompany the esophagus into the abdomen.",
+    "B": "Thoracic splanchnic nerves generally pierce diaphragmatic crura independently.",
+    "C": "Phrenic nerves reach the diaphragm along other courses and do not accompany the esophagus through its hiatus.",
+    "D": "The sympathetic trunks enter the abdomen posterior to the medial arcuate ligaments."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-352",
+   "edition": "MOCK-RECALLS",
+   "item": 352,
+   "discipline": "Genetics",
+   "topic": "Base excision repair",
+   "stem": "Cultured cells develop spontaneous deamination of cytosine, generating uracil in DNA. A normal repair enzyme removes the abnormal base without initially cleaving the phosphodiester backbone, leaving an abasic site. Which enzyme class performs the first step?",
+   "choices": {
+    "A": "DNA ligase",
+    "B": "DNA glycosylase",
+    "C": "DNA helicase",
+    "D": "DNA polymerase"
+   },
+   "key": "B",
+   "rationale": "Base excision repair begins with a **<u>DNA glycosylase</u>** that cleaves the bond linking the abnormal base to its sugar, generating an apurinic/apyrimidinic site.",
+   "perChoice": {
+    "A": "DNA ligase seals remaining backbone nicks after processing and synthesis.",
+    "B": "A DNA glycosylase removes a damaged or inappropriate base.",
+    "C": "Helicases unwind nucleic acids rather than excising an individual base from its sugar.",
+    "D": "DNA polymerase fills the repair gap after removal and processing of the damaged site."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-353",
+   "edition": "MOCK-RECALLS",
+   "item": 353,
+   "discipline": "Microbiology",
+   "topic": "Antibody-dependent enhancement of viral entry",
+   "stem": "In an experimental dengue infection model, antibodies raised against a related viral serotype bind the new virions but do not neutralize them effectively. Viral entry into Fc-receptor-bearing cells increases in the presence of these antibodies. Which phenomenon explains this observation?",
+   "choices": {
+    "A": "Antigenic reassortment",
+    "B": "Complement-mediated neutralization",
+    "C": "Antibody-dependent enhancement",
+    "D": "T-cell receptor cross-presentation"
+   },
+   "key": "C",
+   "rationale": "**<u>Antibody-dependent enhancement</u>** can occur when cross-reactive nonneutralizing antibodies facilitate uptake of dengue virions into Fc receptor-bearing cells.",
+   "perChoice": {
+    "A": "Reassortment exchanges genome segments and is not the antibody-mediated entry mechanism here.",
+    "B": "Complement-mediated neutralization would impair rather than promote infectivity.",
+    "C": "Fc-mediated uptake of antibody-bound virions explains increased viral entry.",
+    "D": "Cross-presentation is the display of extracellular antigens on MHC class I, not antibody-mediated viral entry."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-354",
+   "edition": "MOCK-RECALLS",
+   "item": 354,
+   "discipline": "Pathology",
+   "topic": "Pressure-overload myocardial hypertrophy",
+   "stem": "In a cardiac pressure-overload model, left ventricular wall thickness increases while chamber radius initially remains relatively unchanged. Individual cardiomyocytes become wider. Which structural adaptation produces this change?",
+   "choices": {
+    "A": "Addition of sarcomeres in series",
+    "B": "Loss of myofibrils from the cell periphery",
+    "C": "Replacement of myocytes by adipocytes",
+    "D": "Addition of sarcomeres in parallel"
+   },
+   "key": "D",
+   "rationale": "Chronic pressure overload tends to produce concentric hypertrophy with **<u>sarcomeres added in parallel</u>**, increasing myocyte width and ventricular wall thickness.",
+   "perChoice": {
+    "A": "Sarcomeres added in series contribute to lengthening and eccentric remodeling.",
+    "B": "Myofibril loss does not explain adaptive myocyte hypertrophy.",
+    "C": "Adipocyte replacement represents tissue alteration rather than cardiomyocyte hypertrophy.",
+    "D": "Parallel addition enlarges myocyte cross-sectional area under pressure overload."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-355",
+   "edition": "MOCK-RECALLS",
+   "item": 355,
+   "discipline": "Biostatistics",
+   "topic": "Interobserver agreement beyond chance",
+   "stem": "Two pathologists independently assign biopsies to one of three unordered diagnostic categories. Investigators want a statistic quantifying agreement beyond the level expected by chance from the observers' marginal category distributions. Which measure is appropriate?",
+   "choices": {
+    "A": "Pearson correlation coefficient",
+    "B": "Cohen kappa coefficient",
+    "C": "Relative risk",
+    "D": "Standardized mean difference"
+   },
+   "key": "B",
+   "rationale": "For two observers rating nominal categories, **<u>Cohen kappa</u>** measures observed agreement adjusted for agreement expected by chance.",
+   "perChoice": {
+    "A": "Pearson correlation measures linear association between numeric variables.",
+    "B": "Kappa adjusts categorical agreement for chance expectations.",
+    "C": "Relative risk compares outcome probabilities between groups.",
+    "D": "Standardized mean difference compares continuous outcome means in scale-independent units."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-356",
+   "edition": "MOCK-RECALLS",
+   "item": 356,
+   "discipline": "Behavioral Science",
+   "topic": "Motivational interviewing",
+   "stem": "A patient is ambivalent about changing a health-related behavior. Rather than instructing the patient to act, the clinician asks open questions about personal goals, reflects both sides of the ambivalence, and elicits the patient's own reasons for change. Which approach is being used?",
+   "choices": {
+    "A": "Motivational interviewing",
+    "B": "Systematic desensitization",
+    "C": "Contingency management",
+    "D": "Interpretive psychoanalysis"
+   },
+   "key": "A",
+   "rationale": "**<u>Motivational interviewing</u>** is a collaborative communication approach that explores ambivalence and elicits personally meaningful motivation for change.",
+   "perChoice": {
+    "A": "Reflective listening and eliciting the patient's own reasons for change are core techniques.",
+    "B": "Systematic desensitization involves graded exposure with strategies to reduce conditioned fear.",
+    "C": "Contingency management uses explicit consequences or rewards for target behavior.",
+    "D": "Interpretive psychoanalysis examines unconscious conflict and relationship patterns."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

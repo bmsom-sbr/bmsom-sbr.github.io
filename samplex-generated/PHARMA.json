@@ -58141,6 +58141,426 @@
             "sig": "Take 1 tablet once a day with a meal and a full glass of water",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ONC-001",
+          "subject": "PHARMA",
+          "topic": "Antineoplastic Agents",
+          "lectureLabel": "Antineoplastic Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 8-year-old male with acute lymphoblastic leukemia is in maintenance therapy. His body surface area is 1.0 m2 and his TPMT activity is normal. Recommended dose: 75 mg/m2/day. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Mercaptopurine 50 mg/tab one and a half tablets once a day at bedtime",
+            "B": "Cyclophosphamide 50 mg/tab one tablet once a day",
+            "C": "Hydroxyurea 500 mg/cap one capsule once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Mercaptopurine 50 mg/tab one and a half tablets once a day at bedtime",
+          "rationale": "**<u>Mercaptopurine 50 mg/tab one and a half tablets once a day at bedtime</u>**. Allopurinol blocks mercaptopurine breakdown, so the dose is cut to a quarter if both are given.",
+          "choiceRationales": {
+            "A": "A purine analog activated by HGPRT that blocks purine synthesis; 75 mg/m2 x 1.0 m2 = 75 mg.",
+            "B": "An alkylating agent not part of standard ALL maintenance.",
+            "C": "Used for CML and sickle cell disease, not ALL maintenance."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 8,
+            "sex": "Male",
+            "rx": "Mercaptopurine 50 mg/tablet",
+            "disp": "45 tablets",
+            "sig": "Give 1.5 tablets (75 mg) once a day at bedtime on an empty stomach, not with milk",
+            "refill": "No refill"
+          },
+          "rxDrug": "mercaptopurine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ONC-002",
+          "subject": "PHARMA",
+          "topic": "Antineoplastic Agents",
+          "lectureLabel": "Antineoplastic Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 25-year-old female has sickle cell anemia with three painful crises this year. She uses contraception. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Hydroxyurea 500 mg/cap two capsules once a day",
+            "B": "Mercaptopurine 50 mg/tab one tablet once a day",
+            "C": "Imatinib 400 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Hydroxyurea 500 mg/cap two capsules once a day",
+          "rationale": "**<u>Hydroxyurea 500 mg/cap two capsules once a day</u>**. Hydroxyurea is also used in polycythemia vera and CML; it is teratogenic.",
+          "choiceRationales": {
+            "A": "A ribonucleotide reductase inhibitor that raises fetal hemoglobin and reduces crises.",
+            "B": "A purine analog that does not raise fetal hemoglobin.",
+            "C": "A BCR-ABL inhibitor for CML, with no role in sickle cell disease."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 25,
+            "sex": "Female",
+            "rx": "Hydroxyurea 500 mg/capsule",
+            "disp": "60 capsules",
+            "sig": "Take 2 capsules (about 15 mg/kg) once a day; blood counts every 2 to 4 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "hydroxyurea"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ONC-003",
+          "subject": "PHARMA",
+          "topic": "Antineoplastic Agents",
+          "lectureLabel": "Antineoplastic Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old male received high-dose methotrexate yesterday for osteosarcoma and is now well enough for oral rescue at home. Choose the most appropriate drug and write a complete prescription good for 3 days.",
+          "choices": {
+            "A": "Leucovorin calcium 15 mg/tab one tablet every 6 hours",
+            "B": "Folic acid 5 mg/tab one tablet every 6 hours",
+            "C": "Mesna 400 mg/tab one tablet every 6 hours"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Leucovorin calcium 15 mg/tab one tablet every 6 hours",
+          "rationale": "**<u>Leucovorin calcium 15 mg/tab one tablet every 6 hours</u>**. Leucovorin also enhances 5-fluorouracil by stabilizing its binding to thymidylate synthase.",
+          "choiceRationales": {
+            "A": "Reduced folate bypasses dihydrofolate reductase and rescues normal cells from methotrexate.",
+            "B": "Needs DHFR for activation, which methotrexate blocks.",
+            "C": "Protects the bladder from acrolein, not from methotrexate."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Male",
+            "rx": "Leucovorin calcium (folinic acid) 15 mg/tablet",
+            "disp": "12 tablets",
+            "sig": "Take 1 tablet every 6 hours for 3 days until methotrexate level is safe",
+            "refill": "No refill"
+          },
+          "rxDrug": "leucovorin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ONC-004",
+          "subject": "PHARMA",
+          "topic": "Antineoplastic Agents",
+          "lectureLabel": "Antineoplastic Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 75-year-old female has chronic lymphocytic leukemia needing treatment but is frail and cannot tolerate intensive chemotherapy. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Cyclophosphamide 50 mg/tab one tablet once a day",
+            "B": "Imatinib 400 mg/tab one tablet once a day",
+            "C": "Chlorambucil 2 mg/tab five tablets once a day for 7 days every 28 days"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Chlorambucil 2 mg/tab five tablets once a day for 7 days every 28 days",
+          "rationale": "**<u>Chlorambucil 2 mg/tab five tablets once a day for 7 days every 28 days</u>**. Chlorambucil is the slowest-acting nitrogen mustard.",
+          "choiceRationales": {
+            "A": "Causes hemorrhagic cystitis and is less suited here.",
+            "B": "Only for BCR-ABL positive disease.",
+            "C": "An oral nitrogen mustard alkylating agent used in frail elderly CLL patients."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 75,
+            "sex": "Female",
+            "rx": "Chlorambucil 2 mg/tablet",
+            "disp": "35 tablets",
+            "sig": "Take 5 tablets once a day for 7 days, then rest for 21 days; blood counts checked",
+            "refill": "No refill"
+          },
+          "rxDrug": "chlorambucil"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ONC-005",
+          "subject": "PHARMA",
+          "topic": "Antineoplastic Agents",
+          "lectureLabel": "Antineoplastic Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male with acute myeloid leukemia needs an oral purine analog in maintenance per his hematologist. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Hydroxyurea 500 mg/cap one capsule once a day",
+            "B": "Chlorambucil 2 mg/tab one tablet once a day",
+            "C": "Thioguanine 40 mg/tab two tablets once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Thioguanine 40 mg/tab two tablets once a day",
+          "rationale": "**<u>Thioguanine 40 mg/tab two tablets once a day</u>**. Unlike mercaptopurine, thioguanine is not affected by allopurinol.",
+          "choiceRationales": {
+            "A": "Used to lower counts in CML, not AML maintenance.",
+            "B": "An alkylating agent for CLL, not AML.",
+            "C": "A purine analog that is incorporated into DNA and RNA."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Male",
+            "rx": "Thioguanine 40 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 2 tablets once a day; blood counts and liver tests checked",
+            "refill": "No refill"
+          },
+          "rxDrug": "thioguanine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ONC-006",
+          "subject": "PHARMA",
+          "topic": "Antineoplastic Agents",
+          "lectureLabel": "Antineoplastic Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 28-year-old male with Hodgkin lymphoma is on a regimen that includes oral procarbazine. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "choices": {
+            "A": "Procarbazine 50 mg/cap two capsules once a day for 14 days",
+            "B": "Hydroxyurea 500 mg/cap one capsule once a day",
+            "C": "Chlorambucil 2 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Procarbazine 50 mg/cap two capsules once a day for 14 days",
+          "rationale": "**<u>Procarbazine 50 mg/cap two capsules once a day for 14 days</u>**. Procarbazine causes a disulfiram-like reaction with alcohol.",
+          "choiceRationales": {
+            "A": "An alkylating agent that is a weak MAO inhibitor.",
+            "B": "Not part of Hodgkin regimens.",
+            "C": "A CLL drug not used in standard Hodgkin regimens."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 28,
+            "sex": "Male",
+            "rx": "Procarbazine hydrochloride 50 mg/capsule",
+            "disp": "28 capsules",
+            "sig": "Take 2 capsules once a day for 14 days; avoid alcohol and aged cheese",
+            "refill": "No refill"
+          },
+          "rxDrug": "procarbazine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ONC-007",
+          "subject": "PHARMA",
+          "topic": "Antineoplastic Agents",
+          "lectureLabel": "Antineoplastic Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old male has multiple myeloma and is not a candidate for stem cell transplant. Choose the most appropriate drug and write a complete prescription good for 4 days.",
+          "choices": {
+            "A": "Melphalan 2 mg/tab eight tablets once a day for 4 days every 6 weeks",
+            "B": "Chlorambucil 2 mg/tab one tablet once a day",
+            "C": "Mercaptopurine 50 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Melphalan 2 mg/tab eight tablets once a day for 4 days every 6 weeks",
+          "rationale": "**<u>Melphalan 2 mg/tab eight tablets once a day for 4 days every 6 weeks</u>**. Melphalan causes marrow suppression and secondary leukemia.",
+          "choiceRationales": {
+            "A": "An oral nitrogen mustard alkylating agent used in myeloma.",
+            "B": "A CLL alkylating agent, not the standard myeloma drug.",
+            "C": "An ALL maintenance drug with no role in myeloma."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Male",
+            "rx": "Melphalan 2 mg/tablet",
+            "disp": "32 tablets",
+            "sig": "Take 8 tablets once a day on an empty stomach for 4 days with prednisone",
+            "refill": "No refill"
+          },
+          "rxDrug": "melphalan"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ONC-008",
+          "subject": "PHARMA",
+          "topic": "Antineoplastic Agents",
+          "lectureLabel": "Antineoplastic Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old female with small cell lung cancer is on palliative oral chemotherapy. Choose the most appropriate drug and write a complete prescription good for 3 weeks.",
+          "choices": {
+            "A": "Etoposide 50 mg/cap one capsule once a day for 21 days",
+            "B": "Imatinib 400 mg/tab one tablet once a day",
+            "C": "Tamoxifen 20 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Etoposide 50 mg/cap one capsule once a day for 21 days",
+          "rationale": "**<u>Etoposide 50 mg/cap one capsule once a day for 21 days</u>**. Etoposide can cause secondary leukemia with 11q23 rearrangements.",
+          "choiceRationales": {
+            "A": "A topoisomerase II inhibitor that causes DNA strand breaks.",
+            "B": "A BCR-ABL inhibitor with no role in small cell lung cancer.",
+            "C": "A hormonal drug for breast cancer."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Female",
+            "rx": "Etoposide 50 mg/capsule",
+            "disp": "21 capsules",
+            "sig": "Take 1 capsule once a day on an empty stomach for 21 days, then rest",
+            "refill": "No refill"
+          },
+          "rxDrug": "etoposide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ONC-009",
+          "subject": "PHARMA",
+          "topic": "Antineoplastic Agents",
+          "lectureLabel": "Antineoplastic Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old female has metastatic non-small cell lung cancer with an EGFR exon 19 deletion. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Imatinib 400 mg/tab one tablet once a day",
+            "B": "Hydroxyurea 500 mg/cap one capsule once a day",
+            "C": "Afatinib 40 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Afatinib 40 mg/tab one tablet once a day",
+          "rationale": "**<u>Afatinib 40 mg/tab one tablet once a day</u>**. Afatinib causes diarrhea and acneiform rash.",
+          "choiceRationales": {
+            "A": "Inhibits BCR-ABL and KIT, not EGFR.",
+            "B": "A cytoreductive drug with no targeted EGFR action.",
+            "C": "An irreversible ErbB family tyrosine kinase inhibitor."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Female",
+            "rx": "Afatinib 40 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day at least 1 hour before or 3 hours after food",
+            "refill": "No refill"
+          },
+          "rxDrug": "afatinib"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ONC-010",
+          "subject": "PHARMA",
+          "topic": "Antineoplastic Agents",
+          "lectureLabel": "Antineoplastic Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female has granulomatosis with polyangiitis with kidney involvement. Her team chose oral cyclophosphamide with steroids. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Cyclophosphamide 50 mg/tab two tablets once a day in the morning",
+            "B": "Methotrexate 2.5 mg/tab six tablets once a week",
+            "C": "Hydroxyurea 500 mg/cap one capsule once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Cyclophosphamide 50 mg/tab two tablets once a day in the morning",
+          "rationale": "**<u>Cyclophosphamide 50 mg/tab two tablets once a day in the morning</u>**. Cyclophosphamide causes hemorrhagic cystitis from acrolein; mesna and hydration protect the bladder.",
+          "choiceRationales": {
+            "A": "A prodrug alkylating agent activated in the liver; morning dosing and fluids limit bladder exposure to acrolein.",
+            "B": "Used for milder disease without organ-threatening kidney involvement.",
+            "C": "A cytoreductive drug with no role in vasculitis."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Cyclophosphamide 50 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 2 tablets every morning with plenty of fluids; empty the bladder often",
+            "refill": "No refill"
+          },
+          "rxDrug": "cyclophosphamide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ONC-011",
+          "subject": "PHARMA",
+          "topic": "Antineoplastic Agents",
+          "lectureLabel": "Antineoplastic Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 6-year-old female with ALL in maintenance has a body surface area of 0.8 m2. Recommended dose: 20 mg/m2 once a week. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Methotrexate 2.5 mg/tab six and a half tablets once a week",
+            "B": "Methotrexate 2.5 mg/tab six and a half tablets once a day",
+            "C": "Leucovorin 15 mg/tab one tablet once a week"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Methotrexate 2.5 mg/tab six and a half tablets once a week",
+          "rationale": "**<u>Methotrexate 2.5 mg/tab six and a half tablets once a week</u>**. Confusing weekly with daily methotrexate is a well-known cause of fatal toxicity.",
+          "choiceRationales": {
+            "A": "An antifolate that inhibits DHFR; 20 mg/m2 x 0.8 m2 = 16 mg weekly.",
+            "B": "Daily dosing of a weekly drug is a fatal medication error.",
+            "C": "A rescue agent, not chemotherapy."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 6,
+            "sex": "Female",
+            "rx": "Methotrexate 2.5 mg/tablet",
+            "disp": "26 tablets",
+            "sig": "Give 6.5 tablets (16 mg) once a week on the same day, never daily",
+            "refill": "No refill"
+          },
+          "rxDrug": "methotrexate"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ONC-012",
+          "subject": "PHARMA",
+          "topic": "Antineoplastic Agents",
+          "lectureLabel": "Antineoplastic Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male has chronic myeloid leukemia and cannot receive tyrosine kinase inhibitors. His hematologist prescribes busulfan. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "choices": {
+            "A": "Mercaptopurine 50 mg/tab one tablet once a day",
+            "B": "Busulfan 2 mg/tab two tablets once a day",
+            "C": "Chlorambucil 2 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Busulfan 2 mg/tab two tablets once a day",
+          "rationale": "**<u>Busulfan 2 mg/tab two tablets once a day</u>**. Busulfan causes pulmonary fibrosis and hyperpigmentation.",
+          "choiceRationales": {
+            "A": "A purine analog for ALL maintenance, not CML.",
+            "B": "An alkylating agent that is selectively toxic to myeloid stem cells.",
+            "C": "An alkylating agent for CLL, not CML."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Male",
+            "rx": "Busulfan 2 mg/tablet",
+            "disp": "28 tablets",
+            "sig": "Take 2 tablets once a day; blood counts weekly",
+            "refill": "No refill"
+          },
+          "rxDrug": "busulfan"
         }
       ]
     },

@@ -11391,6 +11391,951 @@
             "sig": "Take 1 tablet 1 hour before travel, once a day as needed",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-001",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 34-year-old female has had itchy hives over her trunk for 2 days after eating shrimp. She has no throat swelling or wheezing. The itch keeps her awake at night. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Ondansetron 8 mg/tab one tablet at bedtime",
+            "B": "Diphenhydramine 50 mg/cap one capsule at bedtime",
+            "C": "Sumatriptan 50 mg/tab one tablet at bedtime"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Diphenhydramine 50 mg/cap one capsule at bedtime",
+          "rationale": "**<u>Diphenhydramine 50 mg/cap one capsule at bedtime</u>**. First-generation H1 blockers cross the blood-brain barrier and sedate; they also have antimuscarinic effects.",
+          "choiceRationales": {
+            "A": "A 5-HT3 blocker for nausea with no effect on histamine-driven hives.",
+            "B": "A sedating first-generation H1 blocker relieves the itch and helps her sleep through the night.",
+            "C": "A 5-HT1B/1D agonist for migraine, not for urticaria."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 34,
+            "sex": "Female",
+            "rx": "Diphenhydramine hydrochloride 50 mg/capsule",
+            "disp": "5 capsules",
+            "sig": "Take 1 capsule at bedtime; do not drive or drink alcohol after taking",
+            "refill": "No refill"
+          },
+          "rxDrug": "diphenhydramine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-002",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male is starting moderately emetogenic chemotherapy tomorrow. His oncologist wants a drug to prevent nausea on the day of treatment and the 2 days after. Choose the most appropriate drug and write a complete prescription good for 3 days.",
+          "choices": {
+            "A": "Ondansetron 8 mg/tab one tablet twice a day",
+            "B": "Cetirizine 10 mg/tab one tablet twice a day",
+            "C": "Bromocriptine 2.5 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Ondansetron 8 mg/tab one tablet twice a day",
+          "rationale": "**<u>Ondansetron 8 mg/tab one tablet twice a day</u>**. Ondansetron can cause headache and constipation and can prolong the QT interval.",
+          "choiceRationales": {
+            "A": "A 5-HT3 blocker in the gut and the chemoreceptor trigger zone prevents chemotherapy-induced vomiting.",
+            "B": "An H1 blocker with no role in chemotherapy-induced vomiting.",
+            "C": "A dopamine agonist that can cause nausea rather than prevent it."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Male",
+            "rx": "Ondansetron 8 mg/tablet",
+            "disp": "6 tablets",
+            "sig": "Take 1 tablet 30 minutes before chemotherapy, then 1 tablet every 12 hours for 3 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "ondansetron"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-003",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 22-year-old male has sneezing, runny nose and itchy eyes every summer from grass pollen. He is a student who drives to school and wants a non-drowsy once-daily tablet. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Diphenhydramine 50 mg/cap one capsule three times a day",
+            "B": "Ondansetron 8 mg/tab one tablet once a day",
+            "C": "Cetirizine 10 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Cetirizine 10 mg/tab one tablet once a day",
+          "rationale": "**<u>Cetirizine 10 mg/tab one tablet once a day</u>**. Cetirizine is the most sedating of the second-generation H1 blockers but still far less than diphenhydramine.",
+          "choiceRationales": {
+            "A": "A first-generation antihistamine that sedates and impairs driving.",
+            "B": "A 5-HT3 blocker for nausea, not allergy.",
+            "C": "A second-generation H1 blocker controls allergic rhinitis with little sedation."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 22,
+            "sex": "Male",
+            "rx": "Cetirizine hydrochloride 10 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "cetirizine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-004",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 28-year-old female has amenorrhea, galactorrhea and a prolactin of 95 ng/mL from a 6-mm pituitary microadenoma. She wants to conceive soon. Cabergoline is not available. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ondansetron 8 mg/tab one tablet twice a day",
+            "B": "Bromocriptine 2.5 mg/tab one tablet twice a day with meals",
+            "C": "Cyproheptadine 4 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Bromocriptine 2.5 mg/tab one tablet twice a day with meals",
+          "rationale": "**<u>Bromocriptine 2.5 mg/tab one tablet twice a day with meals</u>**. Bromocriptine is started low and taken with food to reduce nausea and orthostatic hypotension; it has the longest safety record in pregnancy.",
+          "choiceRationales": {
+            "A": "A 5-HT3 blocker with no effect on prolactin.",
+            "B": "A D2 agonist suppresses prolactin release, shrinks the adenoma and restores ovulation.",
+            "C": "A serotonin and histamine blocker that does not lower prolactin."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 28,
+            "sex": "Female",
+            "rx": "Bromocriptine mesylate 2.5 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day with food; start with half a tablet at bedtime for the first week",
+            "refill": "No refill"
+          },
+          "rxDrug": "bromocriptine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-005",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old female with atopic dermatitis scratches all night from itching despite emollients and a topical steroid. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "choices": {
+            "A": "Fexofenadine 180 mg/tab one tablet at bedtime",
+            "B": "Hydroxyzine 25 mg/tab one tablet at bedtime",
+            "C": "Ondansetron 8 mg/tab one tablet at bedtime"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Hydroxyzine 25 mg/tab one tablet at bedtime",
+          "rationale": "**<u>Hydroxyzine 25 mg/tab one tablet at bedtime</u>**. Hydroxyzine is a first-generation H1 blocker also used for anxiety; it can prolong the QT interval.",
+          "choiceRationales": {
+            "A": "Non-sedating, so it does little for nighttime scratching in eczema.",
+            "B": "A sedating H1 blocker reduces itch and breaks the itch-scratch cycle at night.",
+            "C": "A 5-HT3 blocker with no antipruritic role."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Female",
+            "rx": "Hydroxyzine hydrochloride 25 mg/tablet",
+            "disp": "14 tablets",
+            "sig": "Take 1 tablet at bedtime; avoid driving the next morning if drowsy",
+            "refill": "No refill"
+          },
+          "rxDrug": "hydroxyzine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-006",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 29-year-old female delivered vaginally 2 days ago and has a boggy uterus with heavier than expected lochia. Her blood pressure is 110/70 mm Hg and she has no preeclampsia. Choose the most appropriate drug and write a complete prescription good for 3 days.",
+          "choices": {
+            "A": "Bromocriptine 2.5 mg/tab one tablet twice a day",
+            "B": "Methylergonovine 0.2 mg/tab one tablet three times a day",
+            "C": "Sumatriptan 50 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Methylergonovine 0.2 mg/tab one tablet three times a day",
+          "rationale": "**<u>Methylergonovine 0.2 mg/tab one tablet three times a day</u>**. Ergonovine derivatives are avoided in hypertension and preeclampsia because they cause vasoconstriction.",
+          "choiceRationales": {
+            "A": "A dopamine agonist with no uterotonic action.",
+            "B": "An ergot alkaloid causes sustained uterine contraction and reduces postpartum bleeding from atony.",
+            "C": "A triptan for migraine with no use in uterine atony."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 29,
+            "sex": "Female",
+            "rx": "Methylergonovine maleate 0.2 mg/tablet",
+            "disp": "9 tablets",
+            "sig": "Take 1 tablet three times a day for 3 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "methylergonovine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-007",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 38-year-old female has migraine attacks that do not respond to NSAIDs. She cannot take sumatriptan because of severe chest tightness. She has no heart disease and is not pregnant. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ergotamine 1 mg + caffeine 100 mg/tab two tablets at migraine onset",
+            "B": "Ondansetron 8 mg/tab one tablet at migraine onset",
+            "C": "Cetirizine 10 mg/tab one tablet at migraine onset"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Ergotamine 1 mg + caffeine 100 mg/tab two tablets at migraine onset",
+          "rationale": "**<u>Ergotamine 1 mg + caffeine 100 mg/tab two tablets at migraine onset</u>**. Ergotamine is never combined with a triptan within 24 hours and is contraindicated in pregnancy and vascular disease.",
+          "choiceRationales": {
+            "A": "An ergot alkaloid constricts cranial vessels through 5-HT1 and alpha receptors, and caffeine improves its absorption.",
+            "B": "Treats nausea but not the migraine headache.",
+            "C": "An H1 blocker with no role in migraine."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 38,
+            "sex": "Female",
+            "rx": "Ergotamine tartrate 1 mg + Caffeine 100 mg/tablet",
+            "disp": "12 tablets",
+            "sig": "Take 2 tablets at the start of a migraine, then 1 tablet every 30 minutes if needed; no more than 6 tablets per attack",
+            "refill": "No refill"
+          },
+          "rxDrug": "ergotamine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-008",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male has vomiting from viral gastroenteritis, can keep fluids down between episodes, and is not dehydrated. Choose the most appropriate drug and write a complete prescription good for 3 days.",
+          "choices": {
+            "A": "Loratadine 10 mg/tab one tablet once a day",
+            "B": "Bromocriptine 2.5 mg/tab one tablet twice a day",
+            "C": "Promethazine 25 mg/tab one tablet every 6 hours as needed"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Promethazine 25 mg/tab one tablet every 6 hours as needed",
+          "rationale": "**<u>Promethazine 25 mg/tab one tablet every 6 hours as needed</u>**. Promethazine causes marked sedation and is contraindicated in children under 2 because of respiratory depression.",
+          "choiceRationales": {
+            "A": "A non-sedating H1 blocker with no antiemetic effect.",
+            "B": "A dopamine agonist that causes nausea.",
+            "C": "A phenothiazine H1 blocker with antidopaminergic and antimuscarinic effects controls nausea and vomiting."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Male",
+            "rx": "Promethazine hydrochloride 25 mg/tablet",
+            "disp": "12 tablets",
+            "sig": "Take 1 tablet every 6 hours as needed for nausea; may cause drowsiness",
+            "refill": "No refill"
+          },
+          "rxDrug": "promethazine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-009",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old female is a commercial pilot with seasonal allergic rhinitis. Her aviation doctor requires an antihistamine with no sedation. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Hydroxyzine 25 mg/tab one tablet once a day",
+            "B": "Fexofenadine 180 mg/tab one tablet once a day",
+            "C": "Promethazine 25 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Fexofenadine 180 mg/tab one tablet once a day",
+          "rationale": "**<u>Fexofenadine 180 mg/tab one tablet once a day</u>**. Fruit juices reduce fexofenadine absorption by inhibiting OATP transporters.",
+          "choiceRationales": {
+            "A": "A first-generation antihistamine that sedates and impairs performance.",
+            "B": "The least sedating second-generation H1 blocker because it does not cross the blood-brain barrier.",
+            "C": "A strongly sedating phenothiazine antihistamine."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Female",
+            "rx": "Fexofenadine hydrochloride 180 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day with water, not with fruit juice",
+            "refill": "No refill"
+          },
+          "rxDrug": "fexofenadine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-010",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old male with hypertension and diabetic kidney disease developed a dry cough on lisinopril. His potassium is 4.5 mmol/L. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Captopril 25 mg/tab one tablet twice a day",
+            "B": "Icatibant 30 mg prefilled syringe, inject once",
+            "C": "Valsartan 80 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Valsartan 80 mg/tab one tablet once a day",
+          "rationale": "**<u>Valsartan 80 mg/tab one tablet once a day</u>**. ARBs do not block bradykinin breakdown, so cough is rare; potassium and creatinine are checked after starting.",
+          "choiceRationales": {
+            "A": "Another ACE inhibitor would bring back the bradykinin cough.",
+            "B": "A bradykinin B2 blocker for hereditary angioedema, not hypertension.",
+            "C": "An angiotensin II AT1 blocker protects the kidney without raising bradykinin, so it does not cause the ACE inhibitor cough."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Male",
+            "rx": "Valsartan 80 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "valsartan"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-011",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 42-year-old female has generalized anxiety disorder. She had dependence on a benzodiazepine before and wants a drug that is not habit-forming and does not sedate. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Buspirone 10 mg/tab one tablet twice a day",
+            "B": "Diphenhydramine 50 mg/cap one capsule twice a day",
+            "C": "Sumatriptan 50 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Buspirone 10 mg/tab one tablet twice a day",
+          "rationale": "**<u>Buspirone 10 mg/tab one tablet twice a day</u>**. Buspirone has a slow onset, so it is not useful for acute panic; it does not interact with alcohol like benzodiazepines.",
+          "choiceRationales": {
+            "A": "A 5-HT1A partial agonist treats generalized anxiety without sedation, dependence or withdrawal.",
+            "B": "Sedates and does not treat generalized anxiety.",
+            "C": "A 5-HT1B/1D agonist for migraine only."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 42,
+            "sex": "Female",
+            "rx": "Buspirone hydrochloride 10 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day; the full effect takes 2 to 4 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "buspirone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-012",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 62-year-old male has erectile dysfunction after prostatectomy. Sildenafil does not work for him and he is willing to self-inject. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Bromocriptine 2.5 mg/tab one tablet before intercourse",
+            "B": "Ergotamine 1 mg/tab one tablet before intercourse",
+            "C": "Alprostadil 10 mcg intracavernosal injection, 1 injection before intercourse"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Alprostadil 10 mcg intracavernosal injection, 1 injection before intercourse",
+          "rationale": "**<u>Alprostadil 10 mcg intracavernosal injection, 1 injection before intercourse</u>**. An erection lasting over 4 hours (priapism) is an emergency; the first injection is done in the clinic.",
+          "choiceRationales": {
+            "A": "A dopamine agonist with no role in erectile dysfunction.",
+            "B": "A vasoconstrictor that would oppose erection.",
+            "C": "A PGE1 analog relaxes cavernosal smooth muscle through cAMP, producing an erection even after nerve injury."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 62,
+            "sex": "Male",
+            "rx": "Alprostadil 10 mcg vial for intracavernosal injection",
+            "disp": "4 vials with syringes",
+            "sig": "Inject into the side of the penis 5 to 20 minutes before intercourse; no more than once a day or 3 times a week",
+            "refill": "No refill"
+          },
+          "rxDrug": "alprostadil"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-013",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old female has primary open-angle glaucoma with an intraocular pressure of 27 mm Hg. She has asthma, so beta blocker drops are avoided. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Alprostadil 10 mcg injection once a day",
+            "B": "Cromolyn 4% eye drops, 1 drop to both eyes four times a day",
+            "C": "Latanoprost 0.005% eye drops, 1 drop to both eyes at bedtime"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Latanoprost 0.005% eye drops, 1 drop to both eyes at bedtime",
+          "rationale": "**<u>Latanoprost 0.005% eye drops, 1 drop to both eyes at bedtime</u>**. Latanoprost can darken the iris and lengthen eyelashes; once-daily dosing is as effective as more frequent use.",
+          "choiceRationales": {
+            "A": "A PGE1 analog for erectile dysfunction and ductus patency, not glaucoma.",
+            "B": "A mast cell stabilizer for allergic conjunctivitis.",
+            "C": "A PGF2-alpha analog increases uveoscleral outflow of aqueous humor and lowers eye pressure without bronchospasm."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Female",
+            "rx": "Latanoprost 0.005% ophthalmic solution",
+            "disp": "1 bottle (2.5 mL)",
+            "sig": "Instill 1 drop into each eye once a day at bedtime; keep the bottle in the refrigerator before opening",
+            "refill": "No refill"
+          },
+          "rxDrug": "latanoprost"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-014",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 10-year-old male weighing 30 kg has chronic urticaria with itching at night. Recommended dose: 0.25 mg/kg/day in 3 divided doses. Preparation: 2 mg/5 mL syrup. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "choices": {
+            "A": "Ondansetron 4 mg/5 mL syrup, 5 mL three times a day",
+            "B": "Cyproheptadine 2 mg/5 mL syrup, 6.25 mL three times a day",
+            "C": "Bromocriptine 2.5 mg/tab half a tablet three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Cyproheptadine 2 mg/5 mL syrup, 6.25 mL three times a day",
+          "rationale": "**<u>Cyproheptadine 2 mg/5 mL syrup, 6.25 mL three times a day</u>**. Cyproheptadine also increases appetite and is used for serotonin syndrome; 6.25 mL x 3 x 14 days = 262.5 mL, so one 270 mL bottle is dispensed.",
+          "choiceRationales": {
+            "A": "A 5-HT3 blocker with no antihistamine effect.",
+            "B": "An H1 and 5-HT2 blocker relieves itch; 0.25 mg/kg x 30 kg = 7.5 mg/day, 2.5 mg per dose = 6.25 mL.",
+            "C": "A dopamine agonist with no role in urticaria."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 10,
+            "sex": "Male",
+            "rx": "Cyproheptadine hydrochloride 2 mg/5 mL syrup",
+            "disp": "1 bottle (270 mL)",
+            "sig": "Give 6.25 mL (2.5 mg) by mouth three times a day for 2 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "cyproheptadine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-015",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 26-year-old female has chronic idiopathic urticaria with daily wheals for 3 months. She wants a once-daily non-sedating tablet. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Diphenhydramine 50 mg/cap one capsule once a day",
+            "B": "Desloratadine 5 mg/tab one tablet once a day",
+            "C": "Ondansetron 8 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Desloratadine 5 mg/tab one tablet once a day",
+          "rationale": "**<u>Desloratadine 5 mg/tab one tablet once a day</u>**. Second-generation antihistamines are first-line for chronic urticaria and can be increased up to 4 times the standard dose.",
+          "choiceRationales": {
+            "A": "Sedating and too short-acting for daily control.",
+            "B": "The active metabolite of loratadine is a long-acting, non-sedating H1 blocker for chronic hives.",
+            "C": "A 5-HT3 blocker with no effect on urticaria."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 26,
+            "sex": "Female",
+            "rx": "Desloratadine 5 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "desloratadine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-016",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male has allergic conjunctivitis every spring with itchy red eyes. He wants a preventive eye drop he can use through the season. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Latanoprost 0.005% eye drops, 1 drop to both eyes at bedtime",
+            "B": "Phenylephrine 2.5% eye drops, 1 drop to both eyes four times a day",
+            "C": "Cromolyn sodium 4% eye drops, 1 drop to both eyes four times a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Cromolyn sodium 4% eye drops, 1 drop to both eyes four times a day",
+          "rationale": "**<u>Cromolyn sodium 4% eye drops, 1 drop to both eyes four times a day</u>**. Cromolyn does not relieve symptoms already present; it must be used regularly for several days to work.",
+          "choiceRationales": {
+            "A": "A prostaglandin analog for glaucoma.",
+            "B": "Dilates the pupil and gives no allergy prevention.",
+            "C": "A mast cell stabilizer prevents histamine release when used regularly before exposure."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Male",
+            "rx": "Cromolyn sodium 4% ophthalmic solution",
+            "disp": "1 bottle (10 mL)",
+            "sig": "Instill 1 drop into each eye four times a day throughout the pollen season",
+            "refill": "No refill"
+          },
+          "rxDrug": "cromolyn"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-017",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 19-year-old female has itchy, watery red eyes during the pollen season and needs fast relief that also prevents further attacks. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Cromolyn 4% eye drops, 1 drop to both eyes four times a day",
+            "B": "Timolol 0.5% eye drops, 1 drop to both eyes twice a day",
+            "C": "Olopatadine 0.1% eye drops, 1 drop to both eyes twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Olopatadine 0.1% eye drops, 1 drop to both eyes twice a day",
+          "rationale": "**<u>Olopatadine 0.1% eye drops, 1 drop to both eyes twice a day</u>**. Olopatadine and ketotifen drops combine H1 blockade with mast cell stabilization.",
+          "choiceRationales": {
+            "A": "A pure mast cell stabilizer that does not relieve itching already present.",
+            "B": "A glaucoma drug with no antiallergic effect.",
+            "C": "A dual-action H1 blocker and mast cell stabilizer gives fast relief and prevents further attacks."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 19,
+            "sex": "Female",
+            "rx": "Olopatadine hydrochloride 0.1% ophthalmic solution",
+            "disp": "1 bottle (5 mL)",
+            "sig": "Instill 1 drop into each eye twice a day, 6 to 8 hours apart",
+            "refill": "No refill"
+          },
+          "rxDrug": "olopatadine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-018",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 38-year-old male has perennial allergic rhinitis from house dust mites with symptoms worse at night. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ondansetron 8 mg/tab one tablet once a day",
+            "B": "Bromocriptine 2.5 mg/tab one tablet once a day",
+            "C": "Levocetirizine 5 mg/tab one tablet once a day in the evening"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Levocetirizine 5 mg/tab one tablet once a day in the evening",
+          "rationale": "**<u>Levocetirizine 5 mg/tab one tablet once a day in the evening</u>**. Levocetirizine is the R-enantiomer of cetirizine and is given at half the dose.",
+          "choiceRationales": {
+            "A": "A 5-HT3 blocker for vomiting that does not treat rhinitis.",
+            "B": "A dopamine agonist with no role in rhinitis.",
+            "C": "The active enantiomer of cetirizine is a potent non-sedating H1 blocker; evening dosing covers nighttime symptoms."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 38,
+            "sex": "Male",
+            "rx": "Levocetirizine dihydrochloride 5 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day in the evening",
+            "refill": "No refill"
+          },
+          "rxDrug": "levocetirizine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-019",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 6-year-old female weighing 20 kg has an itchy allergic rash from a new soap. Recommended dose: 0.35 mg/kg/day in 4 divided doses. Preparation: 2 mg/5 mL syrup. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Promethazine 5 mg/5 mL syrup, 5 mL four times a day",
+            "B": "Ondansetron 4 mg/5 mL syrup, 5 mL four times a day",
+            "C": "Chlorpheniramine 2 mg/5 mL syrup, 4.4 mL four times a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Chlorpheniramine 2 mg/5 mL syrup, 4.4 mL four times a day",
+          "rationale": "**<u>Chlorpheniramine 2 mg/5 mL syrup, 4.4 mL four times a day</u>**. Chlorpheniramine is a mildly sedating alkylamine antihistamine; 4.4 mL x 4 x 5 days = 88 mL, so one 90 mL bottle is dispensed.",
+          "choiceRationales": {
+            "A": "A phenothiazine antihistamine with stronger sedation and respiratory risks in children.",
+            "B": "A 5-HT3 blocker with no antihistamine effect.",
+            "C": "A first-generation H1 blocker relieves itching; 0.35 mg/kg x 20 kg = 7 mg/day, 1.75 mg per dose = 4.4 mL."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 6,
+            "sex": "Female",
+            "rx": "Chlorphenamine maleate 2 mg/5 mL syrup",
+            "disp": "1 bottle (90 mL)",
+            "sig": "Give 4.4 mL (1.75 mg) by mouth every 6 hours for 5 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "chlorpheniramine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-020",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 8-year-old male still wets the bed most nights despite alarm training. He has no daytime symptoms and a normal urinalysis. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Desmopressin 0.2 mg/tab one tablet at bedtime",
+            "B": "Tolvaptan 15 mg/tab one tablet at bedtime",
+            "C": "Diphenhydramine 25 mg/cap one capsule at bedtime"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Desmopressin 0.2 mg/tab one tablet at bedtime",
+          "rationale": "**<u>Desmopressin 0.2 mg/tab one tablet at bedtime</u>**. Fluid restriction around the dose prevents water intoxication and hyponatremia.",
+          "choiceRationales": {
+            "A": "A V2 agonist concentrates urine overnight, reducing urine volume and bedwetting.",
+            "B": "A V2 blocker that increases urine output.",
+            "C": "Sedation makes waking to void harder."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 8,
+            "sex": "Male",
+            "rx": "Desmopressin acetate 0.2 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet 1 hour before bedtime; limit fluids from 1 hour before until 8 hours after the dose",
+            "refill": "No refill"
+          },
+          "rxDrug": "desmopressin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-021",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 32-year-old female has a prolactinoma with galactorrhea and irregular periods. She had severe nausea on bromocriptine. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ondansetron 8 mg/tab one tablet twice a day",
+            "B": "Cabergoline 0.5 mg/tab half a tablet twice a week",
+            "C": "Promethazine 25 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Cabergoline 0.5 mg/tab half a tablet twice a week",
+          "rationale": "**<u>Cabergoline 0.5 mg/tab half a tablet twice a week</u>**. Cabergoline is the preferred dopamine agonist for prolactinoma; high doses used in Parkinson disease cause valvular fibrosis.",
+          "choiceRationales": {
+            "A": "Treats nausea but not the prolactinoma.",
+            "B": "A long-acting D2 agonist lowers prolactin with less nausea and only twice-weekly dosing.",
+            "C": "A dopamine blocker that would raise prolactin."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 32,
+            "sex": "Female",
+            "rx": "Cabergoline 0.5 mg/tablet",
+            "disp": "4 tablets",
+            "sig": "Take half a tablet (0.25 mg) twice a week, for example Monday and Thursday, with food",
+            "refill": "No refill"
+          },
+          "rxDrug": "cabergoline"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-022",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male has seasonal allergic rhinitis with sneezing and runny nose. He prefers a nasal spray that works within minutes. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Phenylephrine 0.5% nasal spray, 2 sprays each nostril every 4 hours",
+            "B": "Latanoprost 0.005% eye drops, 1 drop at bedtime",
+            "C": "Azelastine 0.1% nasal spray, 1 spray each nostril twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Azelastine 0.1% nasal spray, 1 spray each nostril twice a day",
+          "rationale": "**<u>Azelastine 0.1% nasal spray, 1 spray each nostril twice a day</u>**. Azelastine often leaves a bitter taste; tilting the head down while spraying reduces this.",
+          "choiceRationales": {
+            "A": "A decongestant limited to 3 days and does not treat sneezing or itch.",
+            "B": "A prostaglandin eye drop for glaucoma that does nothing for the nose.",
+            "C": "A topical H1 blocker relieves nasal symptoms within 15 minutes."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Male",
+            "rx": "Azelastine hydrochloride 0.1% nasal spray",
+            "disp": "1 bottle (30 mL)",
+            "sig": "Spray 1 spray into each nostril twice a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "azelastine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-023",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 52-year-old female is receiving chemotherapy and cannot swallow tablets well. Her oncologist wants a once-a-week patch to prevent nausea. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Granisetron 3.1 mg/24 h transdermal patch, 1 patch 24 hours before chemotherapy",
+            "B": "Diphenhydramine 50 mg/cap one capsule every 6 hours",
+            "C": "Bromocriptine 2.5 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Granisetron 3.1 mg/24 h transdermal patch, 1 patch 24 hours before chemotherapy",
+          "rationale": "**<u>Granisetron 3.1 mg/24 h transdermal patch, 1 patch 24 hours before chemotherapy</u>**. Granisetron, like ondansetron, causes constipation and headache; the patch is kept out of direct sunlight.",
+          "choiceRationales": {
+            "A": "A 5-HT3 blocker given through the skin covers several days of chemotherapy without tablets.",
+            "B": "An H1 blocker that is weak against chemotherapy-induced nausea.",
+            "C": "A dopamine agonist that causes nausea."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 52,
+            "sex": "Female",
+            "rx": "Granisetron 3.1 mg/24 hour transdermal patch (34.3 mg)",
+            "disp": "1 patch",
+            "sig": "Apply 1 patch to the upper arm 24 to 48 hours before chemotherapy and keep it on for up to 7 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "granisetron"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-024",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old female has pulmonary arterial hypertension in WHO functional class III. Her pregnancy test is negative and she uses two forms of contraception. Her liver tests are normal. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ergotamine 1 mg/tab one tablet twice a day",
+            "B": "Bosentan 62.5 mg/tab one tablet twice a day",
+            "C": "Sumatriptan 50 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Bosentan 62.5 mg/tab one tablet twice a day",
+          "rationale": "**<u>Bosentan 62.5 mg/tab one tablet twice a day</u>**. Bosentan is teratogenic and hepatotoxic, so monthly liver and pregnancy tests are required.",
+          "choiceRationales": {
+            "A": "A vasoconstrictor that would worsen pulmonary hypertension.",
+            "B": "An endothelin ETA and ETB receptor blocker lowers pulmonary vascular resistance.",
+            "C": "A vasoconstricting 5-HT1 agonist with no role in PAH."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Female",
+            "rx": "Bosentan 62.5 mg/tablet",
+            "disp": "56 tablets",
+            "sig": "Take 1 tablet twice a day for 4 weeks, then the dose is raised to 125 mg twice a day; monthly liver tests and pregnancy tests",
+            "refill": "No refill"
+          },
+          "rxDrug": "bosentan"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-025",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 27-year-old male has hereditary angioedema from C1 inhibitor deficiency with recurrent swelling of the face and abdomen. He needs a drug he can inject at home at the start of an attack. Choose the most appropriate drug and write a complete prescription good for 3 months.",
+          "choices": {
+            "A": "Icatibant 30 mg/3 mL prefilled syringe, inject subcutaneously at attack onset",
+            "B": "Diphenhydramine 50 mg/cap one capsule at attack onset",
+            "C": "Valsartan 80 mg/tab one tablet at attack onset"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Icatibant 30 mg/3 mL prefilled syringe, inject subcutaneously at attack onset",
+          "rationale": "**<u>Icatibant 30 mg/3 mL prefilled syringe, inject subcutaneously at attack onset</u>**. Hereditary angioedema does not respond to antihistamines, steroids or epinephrine; icatibant blocks bradykinin.",
+          "choiceRationales": {
+            "A": "A bradykinin B2 receptor blocker stops the bradykinin-driven swelling of hereditary angioedema.",
+            "B": "Antihistamines do not work because the swelling is caused by bradykinin, not histamine.",
+            "C": "An ARB with no role in hereditary angioedema."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 27,
+            "sex": "Male",
+            "rx": "Icatibant 30 mg/3 mL prefilled syringe",
+            "disp": "3 prefilled syringes",
+            "sig": "Inject 30 mg under the skin of the abdomen at the start of an attack; may repeat after 6 hours, no more than 3 doses in 24 hours",
+            "refill": "No refill"
+          },
+          "rxDrug": "icatibant"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-026",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 31-year-old female gets carsick on long bus rides and is travelling by bus for 6 hours tomorrow. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "choices": {
+            "A": "Dimenhydrinate 50 mg/tab one tablet 30 minutes before travel",
+            "B": "Fexofenadine 180 mg/tab one tablet before travel",
+            "C": "Ondansetron 8 mg/tab one tablet before travel"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Dimenhydrinate 50 mg/tab one tablet 30 minutes before travel",
+          "rationale": "**<u>Dimenhydrinate 50 mg/tab one tablet 30 minutes before travel</u>**. Dimenhydrinate is diphenhydramine combined with a theophylline salt; drowsiness is common.",
+          "choiceRationales": {
+            "A": "An H1 blocker with antimuscarinic action suppresses vestibular input and prevents motion sickness.",
+            "B": "A non-sedating antihistamine that does not enter the brain and does not prevent motion sickness.",
+            "C": "A 5-HT3 blocker that works poorly for motion sickness."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 31,
+            "sex": "Female",
+            "rx": "Dimenhydrinate 50 mg/tablet",
+            "disp": "4 tablets",
+            "sig": "Take 1 tablet 30 minutes before the trip, then every 6 hours if needed",
+            "refill": "No refill"
+          },
+          "rxDrug": "dimenhydrinate"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-AUT-027",
+          "subject": "PHARMA",
+          "topic": "Autacoids",
+          "lectureLabel": "Autacoids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 27-year-old female is 10 weeks pregnant with nausea and vomiting that does not respond to small frequent meals. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "choices": {
+            "A": "Ergotamine 1 mg/tab two tablets at bedtime",
+            "B": "Bromocriptine 2.5 mg/tab one tablet at bedtime",
+            "C": "Doxylamine 10 mg + pyridoxine 10 mg/tab two tablets at bedtime"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Doxylamine 10 mg + pyridoxine 10 mg/tab two tablets at bedtime",
+          "rationale": "**<u>Doxylamine 10 mg + pyridoxine 10 mg/tab two tablets at bedtime</u>**. Doxylamine-pyridoxine is a first-line therapy for nausea of pregnancy; the dose can be increased to 4 tablets a day.",
+          "choiceRationales": {
+            "A": "Ergots are contraindicated in pregnancy because they contract the uterus.",
+            "B": "A dopamine agonist that causes nausea and has no role here.",
+            "C": "An H1 blocker combined with vitamin B6 is first-line for nausea and vomiting of pregnancy."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 27,
+            "sex": "Female",
+            "rx": "Doxylamine succinate 10 mg + Pyridoxine hydrochloride 10 mg delayed-release tablet",
+            "disp": "28 tablets",
+            "sig": "Take 2 tablets at bedtime on an empty stomach; do not crush",
+            "refill": "No refill"
+          },
+          "rxDrug": "doxylamine"
         }
       ]
     },

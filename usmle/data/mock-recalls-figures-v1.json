@@ -983,6 +983,13 @@
         "caption": "Spinal MRI showing lesions",
         "page": 425,
         "sourceItem": "Unnamed section (p. 415) Q129"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p849-1.jpg",
+        "page": 849,
+        "phase": "rationale",
+        "caption": "Related representative axial brain MRI from the source; the question tests CSF findings.",
+        "sourceItem": "Peroxisome-pride Q19"
       }
     ],
     "MOCK-RECON-NOTES-P243-Q40-DERMATOMYOSITIS": [
@@ -5390,6 +5397,15 @@
         "phase": "rationale",
         "caption": "Lateral cortical diagram supplied in the related thalamic relay recall; yellow highlight is approximate. Original question options were not recovered.",
         "sourceItem": "2016 Q145"
+      }
+    ],
+    "MOCK-RECON-PEROXISOME841-P848-Q18-ASBESTOSIS-PLEURAL-PLAQUES-CXR": [
+      {
+        "src": "/usmle/figures/mock-recalls/p848-1.jpg",
+        "page": 848,
+        "phase": "question",
+        "caption": "Representative chest radiograph with source arrows marking abnormal structures.",
+        "sourceItem": "Peroxisome-pride Q18"
       }
     ]
   },

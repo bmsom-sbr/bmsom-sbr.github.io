@@ -60217,6 +60217,846 @@
             "sig": "Take 15 mL once a day at bedtime",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-001",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old female with long-standing diabetes has gastroparesis with early fullness and vomiting after meals. She has no Parkinson disease. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Loperamide 2 mg/cap one capsule three times a day",
+            "B": "Metoclopramide 10 mg/tab one tablet three times a day 30 minutes before meals",
+            "C": "Diphenoxylate-atropine one tablet three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Metoclopramide 10 mg/tab one tablet three times a day 30 minutes before meals",
+          "rationale": "**<u>Metoclopramide 10 mg/tab one tablet three times a day 30 minutes before meals</u>**. Long-term metoclopramide can cause tardive dyskinesia.",
+          "choiceRationales": {
+            "A": "Slows gut motility and worsens gastroparesis.",
+            "B": "A D2 blocker and 5-HT4 agonist speeds gastric emptying and reduces nausea.",
+            "C": "An antidiarrheal that slows gut transit."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Female",
+            "rx": "Metoclopramide 10 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet 30 minutes before meals three times a day; do not use for more than 12 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "metoclopramide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-002",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old male with Parkinson disease has nausea from his levodopa dose. His QTc is normal. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Metoclopramide 10 mg/tab one tablet three times a day",
+            "B": "Prochlorperazine 5 mg/tab one tablet three times a day",
+            "C": "Domperidone 10 mg/tab one tablet three times a day before meals"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Domperidone 10 mg/tab one tablet three times a day before meals",
+          "rationale": "**<u>Domperidone 10 mg/tab one tablet three times a day before meals</u>**. Domperidone can prolong the QT interval.",
+          "choiceRationales": {
+            "A": "Crosses into the brain and worsens parkinsonism.",
+            "B": "A central D2 blocker that worsens parkinsonism.",
+            "C": "A peripheral D2 blocker that does not cross the blood-brain barrier, so it does not worsen parkinsonism."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Male",
+            "rx": "Domperidone 10 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet 15 to 30 minutes before meals three times a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "domperidone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-003",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old female has a duodenal ulcer and cannot take proton pump inhibitors because of a drug interaction. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Aluminum hydroxide + magnesium hydroxide suspension, 10 mL four times a day",
+            "B": "Metoclopramide 10 mg/tab one tablet three times a day",
+            "C": "Sucralfate 1 g/tab one tablet four times a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Sucralfate 1 g/tab one tablet four times a day",
+          "rationale": "**<u>Sucralfate 1 g/tab one tablet four times a day</u>**. Sucralfate needs acid to work, so it is not given with antacids at the same time.",
+          "choiceRationales": {
+            "A": "Neutralizes acid briefly but does not heal the ulcer as well.",
+            "B": "A prokinetic with no ulcer-healing action.",
+            "C": "In acid it forms a sticky paste that coats the ulcer base."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Female",
+            "rx": "Sucralfate 1 g/tablet",
+            "disp": "120 tablets",
+            "sig": "Take 1 tablet 1 hour before meals and at bedtime; separate from other drugs by 2 hours",
+            "refill": "No refill"
+          },
+          "rxDrug": "sucralfate"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-004",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 65-year-old female has occasional constipation not helped by more fiber and water. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Loperamide 2 mg/cap two capsules at bedtime",
+            "B": "Bisacodyl 5 mg/tab two tablets at bedtime",
+            "C": "Diphenoxylate-atropine one tablet at bedtime"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Bisacodyl 5 mg/tab two tablets at bedtime",
+          "rationale": "**<u>Bisacodyl 5 mg/tab two tablets at bedtime</u>**. Milk or antacids dissolve the enteric coating and cause stomach cramps.",
+          "choiceRationales": {
+            "A": "An opioid antidiarrheal that worsens constipation.",
+            "B": "A stimulant laxative acts on the colon to produce a bowel movement overnight.",
+            "C": "An antidiarrheal that slows the colon further."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 65,
+            "sex": "Female",
+            "rx": "Bisacodyl 5 mg enteric-coated tablet",
+            "disp": "14 tablets",
+            "sig": "Take 2 tablets at bedtime; swallow whole, not with milk or antacids",
+            "refill": "No refill"
+          },
+          "rxDrug": "bisacodyl"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-005",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male has acute watery traveler's diarrhea without fever or blood. Choose the most appropriate drug and write a complete prescription good for 2 days.",
+          "choices": {
+            "A": "Bisacodyl 5 mg/tab two tablets at bedtime",
+            "B": "Lactulose 3.3 g/5 mL syrup, 15 mL twice a day",
+            "C": "Loperamide 2 mg/cap two capsules after the first loose stool, then one after each loose stool"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Loperamide 2 mg/cap two capsules after the first loose stool, then one after each loose stool",
+          "rationale": "**<u>Loperamide 2 mg/cap two capsules after the first loose stool, then one after each loose stool</u>**. Loperamide is avoided in bloody diarrhea or fever.",
+          "choiceRationales": {
+            "A": "A stimulant laxative that worsens diarrhea.",
+            "B": "An osmotic laxative that draws water into the stool.",
+            "C": "A peripheral mu-opioid agonist slows gut transit and reduces stool frequency."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Male",
+            "rx": "Loperamide hydrochloride 2 mg/capsule",
+            "disp": "8 capsules",
+            "sig": "Take 2 capsules after the first loose stool, then 1 after each loose stool, no more than 8 a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "loperamide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-006",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old female has chronic functional constipation with low fiber intake. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Psyllium husk 3.4 g sachet, one sachet once a day in a full glass of water",
+            "B": "Loperamide 2 mg/cap one capsule once a day",
+            "C": "Bisacodyl 5 mg/tab two tablets every night"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Psyllium husk 3.4 g sachet, one sachet once a day in a full glass of water",
+          "rationale": "**<u>Psyllium husk 3.4 g sachet, one sachet once a day in a full glass of water</u>**. Psyllium must be taken with enough water to avoid choking and bowel obstruction.",
+          "choiceRationales": {
+            "A": "A bulk-forming fiber that holds water and softens stool.",
+            "B": "An antidiarrheal that slows transit and worsens constipation.",
+            "C": "A stimulant laxative not meant for daily long-term use as first step."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Female",
+            "rx": "Psyllium husk 3.4 g powder sachet",
+            "disp": "30 sachets",
+            "sig": "Mix 1 sachet in a full glass of water and drink right away once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "psyllium"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-007",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old male has erosive reflux esophagitis (LA grade C) that did not heal on omeprazole. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Famotidine 20 mg/tab one tablet twice a day",
+            "B": "Vonoprazan 20 mg/tab one tablet once a day",
+            "C": "Metoclopramide 10 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Vonoprazan 20 mg/tab one tablet once a day",
+          "rationale": "**<u>Vonoprazan 20 mg/tab one tablet once a day</u>**. Vonoprazan does not need acid activation, unlike proton pump inhibitors.",
+          "choiceRationales": {
+            "A": "An H2 blocker weaker than the PPI that already failed.",
+            "B": "A potassium-competitive acid blocker inhibits the proton pump quickly, without acid activation.",
+            "C": "A prokinetic that does not suppress acid or heal esophagitis."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Male",
+            "rx": "Vonoprazan 20 mg/tablet",
+            "disp": "28 tablets",
+            "sig": "Take 1 tablet once a day, with or without food, for 4 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "vonoprazan"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-008",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old female has chronic diarrhea after bowel surgery. Infection has been excluded. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Bisacodyl 5 mg/tab one tablet once a day",
+            "B": "Diphenoxylate 2.5 mg + atropine 0.025 mg/tab two tablets four times a day",
+            "C": "Prucalopride 2 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Diphenoxylate 2.5 mg + atropine 0.025 mg/tab two tablets four times a day",
+          "rationale": "**<u>Diphenoxylate 2.5 mg + atropine 0.025 mg/tab two tablets four times a day</u>**. Atropine is added below therapeutic doses to cause unpleasant effects if overdosed.",
+          "choiceRationales": {
+            "A": "A stimulant laxative that worsens diarrhea.",
+            "B": "An opioid antidiarrheal; the small atropine dose discourages abuse.",
+            "C": "A 5-HT4 agonist that speeds the colon and worsens diarrhea."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Female",
+            "rx": "Diphenoxylate hydrochloride 2.5 mg + Atropine sulfate 0.025 mg/tablet",
+            "disp": "56 tablets",
+            "sig": "Take 2 tablets four times a day, then reduce as diarrhea improves",
+            "refill": "No refill"
+          },
+          "rxDrug": "diphenoxylate-atropine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-009",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old male has heartburn at night a few times a week. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "choices": {
+            "A": "Famotidine 20 mg/tab one tablet twice a day",
+            "B": "Sucralfate 1 g/tab one tablet four times a day",
+            "C": "Metoclopramide 10 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Famotidine 20 mg/tab one tablet twice a day",
+          "rationale": "**<u>Famotidine 20 mg/tab one tablet twice a day</u>**. Famotidine does not inhibit CYP enzymes, unlike cimetidine.",
+          "choiceRationales": {
+            "A": "An H2 blocker reduces nighttime acid secretion.",
+            "B": "Coats ulcers but does little for reflux symptoms.",
+            "C": "A prokinetic not used first for simple heartburn."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Male",
+            "rx": "Famotidine 20 mg/tablet",
+            "disp": "28 tablets",
+            "sig": "Take 1 tablet twice a day, one in the morning and one at bedtime",
+            "refill": "No refill"
+          },
+          "rxDrug": "famotidine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-010",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old female takes daily low-dose aspirin after a stroke and had a bleeding gastric ulcer before. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Esomeprazole 20 mg/tab one tablet once a day before breakfast",
+            "B": "Aluminum hydroxide + magnesium hydroxide suspension, 10 mL as needed",
+            "C": "Famotidine 20 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Esomeprazole 20 mg/tab one tablet once a day before breakfast",
+          "rationale": "**<u>Esomeprazole 20 mg/tab one tablet once a day before breakfast</u>**. PPIs work best 30 minutes before a meal, when pumps are being activated.",
+          "choiceRationales": {
+            "A": "A proton pump inhibitor prevents ulcer recurrence in aspirin users.",
+            "B": "Brief neutralization that does not prevent ulcer recurrence.",
+            "C": "Less protective than a PPI against aspirin ulcers."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Female",
+            "rx": "Esomeprazole 20 mg delayed-release tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet 30 minutes before breakfast",
+            "refill": "No refill"
+          },
+          "rxDrug": "esomeprazole"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-011",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old female has chronic idiopathic constipation despite two laxatives. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Prucalopride 2 mg/tab one tablet once a day",
+            "B": "Loperamide 2 mg/cap one capsule once a day",
+            "C": "Diphenoxylate-atropine one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Prucalopride 2 mg/tab one tablet once a day",
+          "rationale": "**<u>Prucalopride 2 mg/tab one tablet once a day</u>**. Prucalopride is highly selective and, unlike cisapride, does not cause QT prolongation.",
+          "choiceRationales": {
+            "A": "A selective 5-HT4 agonist that increases colonic motility.",
+            "B": "An antidiarrheal that worsens constipation.",
+            "C": "An antidiarrheal that slows the colon."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Female",
+            "rx": "Prucalopride 2 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "prucalopride"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-012",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old male takes clopidogrel after a stent and needs stomach protection. His doctor avoids omeprazole. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Omeprazole 40 mg/cap one capsule once a day",
+            "B": "Pantoprazole 40 mg/tab one tablet once a day before breakfast",
+            "C": "Esomeprazole 40 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Pantoprazole 40 mg/tab one tablet once a day before breakfast",
+          "rationale": "**<u>Pantoprazole 40 mg/tab one tablet once a day before breakfast</u>**. Omeprazole and esomeprazole reduce clopidogrel activation.",
+          "choiceRationales": {
+            "A": "Inhibits CYP2C19 and reduces clopidogrel activation.",
+            "B": "A PPI with little CYP2C19 inhibition, so it interferes less with clopidogrel.",
+            "C": "Shares omeprazole interference with clopidogrel through CYP2C19."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Male",
+            "rx": "Pantoprazole 40 mg delayed-release tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet 30 minutes before breakfast",
+            "refill": "No refill"
+          },
+          "rxDrug": "pantoprazole"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-013",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male has mild dyspepsia. His doctor chooses an inexpensive H2 blocker. He takes no warfarin or theophylline. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "choices": {
+            "A": "Cimetidine 400 mg/tab one tablet twice a day",
+            "B": "Sucralfate 1 g/tab one tablet four times a day",
+            "C": "Bisacodyl 5 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Cimetidine 400 mg/tab one tablet twice a day",
+          "rationale": "**<u>Cimetidine 400 mg/tab one tablet twice a day</u>**. Cimetidine inhibits CYP enzymes and has antiandrogen effects like gynecomastia.",
+          "choiceRationales": {
+            "A": "An H2 blocker reduces acid secretion.",
+            "B": "A coating agent that needs four doses and interferes with other drugs.",
+            "C": "A stimulant laxative with no effect on acid."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Male",
+            "rx": "Cimetidine 400 mg/tablet",
+            "disp": "28 tablets",
+            "sig": "Take 1 tablet twice a day with breakfast and at bedtime",
+            "refill": "No refill"
+          },
+          "rxDrug": "cimetidine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-014",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old female has primary biliary cholangitis with raised alkaline phosphatase. She weighs 60 kg. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Cholestyramine 4 g sachet, one sachet twice a day",
+            "B": "Ursodeoxycholic acid 250 mg/cap two capsules twice a day",
+            "C": "Octreotide LAR 20 mg injection every 4 weeks"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Ursodeoxycholic acid 250 mg/cap two capsules twice a day",
+          "rationale": "**<u>Ursodeoxycholic acid 250 mg/cap two capsules twice a day</u>**. Ursodiol also dissolves small cholesterol gallstones.",
+          "choiceRationales": {
+            "A": "Relieves itch but does not slow the disease.",
+            "B": "A hydrophilic bile acid that improves bile flow and protects bile duct cells.",
+            "C": "A somatostatin analog that can cause gallstones."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Female",
+            "rx": "Ursodeoxycholic acid 250 mg/capsule",
+            "disp": "120 capsules",
+            "sig": "Take 2 capsules twice a day with meals (about 15 mg/kg/day)",
+            "refill": "No refill"
+          },
+          "rxDrug": "ursodeoxycholic acid"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-015",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old male takes NSAIDs for arthritis and has mild gastritis. His doctor adds a mucosal protective agent. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Bisacodyl 5 mg/tab one tablet once a day",
+            "B": "Metoclopramide 10 mg/tab one tablet three times a day",
+            "C": "Rebamipide 100 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Rebamipide 100 mg/tab one tablet three times a day",
+          "rationale": "**<u>Rebamipide 100 mg/tab one tablet three times a day</u>**. Rebamipide is a mucoprotective agent widely used in Asia.",
+          "choiceRationales": {
+            "A": "A stimulant laxative with no mucosal protective action.",
+            "B": "A prokinetic that does not protect the gastric mucosa.",
+            "C": "It increases gastric prostaglandins and mucus."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Male",
+            "rx": "Rebamipide 100 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet three times a day after meals",
+            "refill": "No refill"
+          },
+          "rxDrug": "rebamipide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-016",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old female is starting highly emetogenic cisplatin chemotherapy tomorrow. Choose the most appropriate drug and write a complete prescription good for 3 days.",
+          "choices": {
+            "A": "Metoclopramide 10 mg/tab one tablet three times a day",
+            "B": "Aprepitant 125 mg cap on day 1, then 80 mg cap on days 2 and 3",
+            "C": "Loperamide 2 mg/cap one capsule once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Aprepitant 125 mg cap on day 1, then 80 mg cap on days 2 and 3",
+          "rationale": "**<u>Aprepitant 125 mg cap on day 1, then 80 mg cap on days 2 and 3</u>**. Aprepitant is a CYP3A4 inhibitor, so the dexamethasone dose is reduced.",
+          "choiceRationales": {
+            "A": "Too weak to prevent cisplatin-induced vomiting.",
+            "B": "An NK1 receptor blocker prevents acute and delayed chemotherapy vomiting.",
+            "C": "An antidiarrheal with no antiemetic effect."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Female",
+            "rx": "Aprepitant 125 mg capsule and 80 mg capsule (tri-pack)",
+            "disp": "1 pack (3 capsules)",
+            "sig": "Take 125 mg 1 hour before chemotherapy on day 1, then 80 mg each morning on days 2 and 3, with dexamethasone and ondansetron",
+            "refill": "No refill"
+          },
+          "rxDrug": "aprepitant"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-017",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female has irritable bowel syndrome with cramping pain. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "choices": {
+            "A": "Hyoscyamine 0.125 mg/tab one tablet every 4 hours as needed",
+            "B": "Bisacodyl 5 mg/tab one tablet once a day",
+            "C": "Metoclopramide 10 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Hyoscyamine 0.125 mg/tab one tablet every 4 hours as needed",
+          "rationale": "**<u>Hyoscyamine 0.125 mg/tab one tablet every 4 hours as needed</u>**. Hyoscyamine causes dry mouth and urinary retention.",
+          "choiceRationales": {
+            "A": "An antimuscarinic relaxes intestinal smooth muscle.",
+            "B": "A stimulant laxative that can worsen cramps.",
+            "C": "Increases gut contractions and cramps."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Hyoscyamine sulfate 0.125 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet every 4 hours as needed for cramps, no more than 12 a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "hyoscyamine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-018",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 10-year-old male weighing 30 kg has reflux esophagitis and cannot swallow capsules. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Lansoprazole 15 mg orally disintegrating tablet, one tablet once a day",
+            "B": "Famotidine 20 mg/tab one tablet twice a day",
+            "C": "Metoclopramide 10 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Lansoprazole 15 mg orally disintegrating tablet, one tablet once a day",
+          "rationale": "**<u>Lansoprazole 15 mg orally disintegrating tablet, one tablet once a day</u>**. Children 30 kg or less usually receive 15 mg.",
+          "choiceRationales": {
+            "A": "A PPI in a melt tablet for children who cannot swallow capsules.",
+            "B": "Less effective than a PPI for healing esophagitis.",
+            "C": "Risk of dystonia in children and no acid suppression."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 10,
+            "sex": "Male",
+            "rx": "Lansoprazole 15 mg orally disintegrating tablet",
+            "disp": "30 tablets",
+            "sig": "Place 1 tablet on the tongue to dissolve once a day before breakfast",
+            "refill": "No refill"
+          },
+          "rxDrug": "lansoprazole"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-019",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old female has chronic idiopathic constipation despite fiber and osmotic laxatives. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Lubiprostone 24 mcg/cap one capsule twice a day with food",
+            "B": "Loperamide 2 mg/cap one capsule twice a day",
+            "C": "Diphenoxylate-atropine one tablet twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Lubiprostone 24 mcg/cap one capsule twice a day with food",
+          "rationale": "**<u>Lubiprostone 24 mcg/cap one capsule twice a day with food</u>**. Lubiprostone commonly causes nausea, which food reduces.",
+          "choiceRationales": {
+            "A": "A chloride channel activator increases intestinal fluid secretion.",
+            "B": "An antidiarrheal that worsens constipation.",
+            "C": "An antidiarrheal that slows the colon."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Female",
+            "rx": "Lubiprostone 24 mcg/capsule",
+            "disp": "60 capsules",
+            "sig": "Take 1 capsule twice a day with food and water",
+            "refill": "No refill"
+          },
+          "rxDrug": "lubiprostone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-020",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old male has H. pylori infection with a penicillin allergy. His doctor uses bismuth quadruple therapy. Choose the most appropriate drug and write a complete prescription good for 14 days.",
+          "choices": {
+            "A": "Bismuth subcitrate potassium 120 mg/tab two tablets four times a day, with tetracycline, metronidazole and a PPI",
+            "B": "Amoxicillin 1 g + clarithromycin 500 mg + omeprazole, twice a day",
+            "C": "Sucralfate 1 g/tab one tablet four times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Bismuth subcitrate potassium 120 mg/tab two tablets four times a day, with tetracycline, metronidazole and a PPI",
+          "rationale": "**<u>Bismuth subcitrate potassium 120 mg/tab two tablets four times a day, with tetracycline, metronidazole and a PPI</u>**. Bismuth darkens the tongue and stools.",
+          "choiceRationales": {
+            "A": "Bismuth disrupts the H. pylori cell wall and is not affected by antibiotic resistance.",
+            "B": "Contains a penicillin, which he is allergic to.",
+            "C": "Has no anti-H. pylori action."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Male",
+            "rx": "Bismuth subcitrate potassium 120 mg/tablet",
+            "disp": "112 tablets",
+            "sig": "Take 2 tablets four times a day for 14 days; stools will turn black",
+            "refill": "No refill"
+          },
+          "rxDrug": "bismuth subcitrate"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-021",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female has occasional heartburn after spicy meals. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "choices": {
+            "A": "Omeprazole 40 mg/cap one capsule once a day",
+            "B": "Loperamide 2 mg/cap one capsule once a day",
+            "C": "Aluminum hydroxide 200 mg + magnesium hydroxide 200 mg/5 mL suspension, 10 mL after meals as needed"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Aluminum hydroxide 200 mg + magnesium hydroxide 200 mg/5 mL suspension, 10 mL after meals as needed",
+          "rationale": "**<u>Aluminum hydroxide 200 mg + magnesium hydroxide 200 mg/5 mL suspension, 10 mL after meals as needed</u>**. Aluminum causes constipation and magnesium causes diarrhea, so the two are combined.",
+          "choiceRationales": {
+            "A": "Daily acid suppression is more than occasional heartburn needs.",
+            "B": "An antidiarrheal with no effect on acid.",
+            "C": "Neutralizes stomach acid quickly."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Aluminum hydroxide 200 mg + Magnesium hydroxide 200 mg/5 mL suspension",
+            "disp": "1 bottle (200 mL)",
+            "sig": "Take 10 mL 1 hour after meals and at bedtime as needed",
+            "refill": "No refill"
+          },
+          "rxDrug": "antacid"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-022",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old male has metastatic carcinoid tumor with flushing and diarrhea. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Loperamide 2 mg/cap one capsule four times a day",
+            "B": "Metoclopramide 10 mg/tab one tablet three times a day",
+            "C": "Octreotide LAR 20 mg injection, IM every 4 weeks"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Octreotide LAR 20 mg injection, IM every 4 weeks",
+          "rationale": "**<u>Octreotide LAR 20 mg injection, IM every 4 weeks</u>**. Octreotide causes gallstones with long-term use.",
+          "choiceRationales": {
+            "A": "Slows diarrhea but does not control flushing or hormone release.",
+            "B": "Speeds the gut and worsens diarrhea.",
+            "C": "A somatostatin analog reduces hormone secretion from carcinoid tumors."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Male",
+            "rx": "Octreotide acetate 20 mg long-acting release vial",
+            "disp": "1 vial",
+            "sig": "Inject 20 mg into the buttock every 4 weeks at the clinic",
+            "refill": "No refill"
+          },
+          "rxDrug": "octreotide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-023",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male has mild gastroesophageal reflux. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Sucralfate 1 g/tab one tablet four times a day",
+            "B": "Bisacodyl 5 mg/tab one tablet once a day",
+            "C": "Nizatidine 150 mg/cap one capsule twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Nizatidine 150 mg/cap one capsule twice a day",
+          "rationale": "**<u>Nizatidine 150 mg/cap one capsule twice a day</u>**. Nizatidine has almost no first-pass metabolism.",
+          "choiceRationales": {
+            "A": "A coating agent that does little for reflux.",
+            "B": "A stimulant laxative with no effect on acid.",
+            "C": "An H2 blocker with high oral bioavailability."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Male",
+            "rx": "Nizatidine 150 mg/capsule",
+            "disp": "60 capsules",
+            "sig": "Take 1 capsule twice a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "nizatidine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GI-024",
+          "subject": "PHARMA",
+          "topic": "GI Drugs & Pharmaconutrition",
+          "lectureLabel": "GI Drugs & Pharmaconutrition",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old male with AIDS has anorexia and weight loss. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Metoclopramide 10 mg/tab one tablet three times a day",
+            "B": "Loperamide 2 mg/cap one capsule once a day",
+            "C": "Dronabinol 2.5 mg/cap one capsule twice a day before lunch and dinner"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Dronabinol 2.5 mg/cap one capsule twice a day before lunch and dinner",
+          "rationale": "**<u>Dronabinol 2.5 mg/cap one capsule twice a day before lunch and dinner</u>**. Dronabinol is a controlled drug.",
+          "choiceRationales": {
+            "A": "A prokinetic that does not stimulate appetite.",
+            "B": "An antidiarrheal with no effect on appetite.",
+            "C": "A cannabinoid stimulates appetite."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Male",
+            "rx": "Dronabinol 2.5 mg/capsule",
+            "disp": "60 capsules",
+            "sig": "Take 1 capsule before lunch and 1 before dinner",
+            "refill": "No refill"
+          },
+          "rxDrug": "dronabinol"
         }
       ]
     },

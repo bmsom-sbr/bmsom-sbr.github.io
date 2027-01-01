@@ -21811,6 +21811,1021 @@
             "sig": "Take 1 tablet once a day at bedtime",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-001",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old male with no dementia has delirium with agitation after surgery that does not respond to reorientation. He has no Parkinson disease and a normal QTc. Choose the most appropriate drug and write a complete prescription good for 3 days.",
+          "choices": {
+            "A": "Lorazepam 1 mg/tab one tablet twice a day",
+            "B": "Haloperidol 0.5 mg/tab one tablet twice a day as needed for agitation",
+            "C": "Amitriptyline 25 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Haloperidol 0.5 mg/tab one tablet twice a day as needed for agitation",
+          "rationale": "**<u>Haloperidol 0.5 mg/tab one tablet twice a day as needed for agitation</u>**. High-potency typical antipsychotics cause more extrapyramidal symptoms and less sedation than low-potency ones.",
+          "choiceRationales": {
+            "A": "Benzodiazepines can worsen delirium in the elderly.",
+            "B": "A high-potency D2 blocker calms agitation with little sedation or hypotension.",
+            "C": "A strongly anticholinergic drug that worsens delirium."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Male",
+            "rx": "Haloperidol 0.5 mg/tablet",
+            "disp": "6 tablets",
+            "sig": "Take 1 tablet twice a day as needed for agitation for up to 3 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "haloperidol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-002",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old male has intractable hiccups for 3 days that did not stop with simple measures. His blood pressure is normal. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Chlorpromazine 25 mg/tab one tablet three times a day",
+            "B": "Fluoxetine 20 mg/cap one capsule once a day",
+            "C": "Bupropion 150 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Chlorpromazine 25 mg/tab one tablet three times a day",
+          "rationale": "**<u>Chlorpromazine 25 mg/tab one tablet three times a day</u>**. Low-potency antipsychotics cause sedation, orthostatic hypotension and anticholinergic effects.",
+          "choiceRationales": {
+            "A": "A low-potency phenothiazine D2 blocker is an approved treatment for intractable hiccups.",
+            "B": "An SSRI with no effect on hiccups.",
+            "C": "Lowers the seizure threshold and does not treat hiccups."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Male",
+            "rx": "Chlorpromazine hydrochloride 25 mg/tablet",
+            "disp": "21 tablets",
+            "sig": "Take 1 tablet three times a day for up to 7 days; rise slowly to avoid dizziness",
+            "refill": "No refill"
+          },
+          "rxDrug": "chlorpromazine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-003",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old female has bipolar depression with low mood for 3 weeks. She had manic episodes in the past. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Imipramine 25 mg/tab one tablet three times a day",
+            "B": "Quetiapine 50 mg/tab one tablet at bedtime",
+            "C": "Venlafaxine 75 mg/cap one capsule once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Quetiapine 50 mg/tab one tablet at bedtime",
+          "rationale": "**<u>Quetiapine 50 mg/tab one tablet at bedtime</u>**. Quetiapine is sedating and causes weight gain; it has a low risk of extrapyramidal symptoms.",
+          "choiceRationales": {
+            "A": "A tricyclic used alone can trigger mania in bipolar disorder.",
+            "B": "An atypical antipsychotic approved for bipolar depression with a low risk of switching to mania.",
+            "C": "An SNRI used alone can trigger mania in bipolar disorder."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Female",
+            "rx": "Quetiapine fumarate 50 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet at bedtime; the dose is raised over a week to 300 mg",
+            "refill": "No refill"
+          },
+          "rxDrug": "quetiapine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-004",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 28-year-old male has schizophrenia that did not respond to two antipsychotics at full dose. His absolute neutrophil count is 2,500/uL. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Clozapine 25 mg/tab half a tablet once a day, then raised by the doctor",
+            "B": "Haloperidol 5 mg/tab one tablet twice a day",
+            "C": "Fluoxetine 20 mg/cap one capsule once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Clozapine 25 mg/tab half a tablet once a day, then raised by the doctor",
+          "rationale": "**<u>Clozapine 25 mg/tab half a tablet once a day, then raised by the doctor</u>**. Clozapine can cause agranulocytosis, seizures and myocarditis, so absolute neutrophil counts are monitored weekly at first.",
+          "choiceRationales": {
+            "A": "The only antipsychotic proven for treatment-resistant schizophrenia; it blocks D4 and 5-HT2A more than D2.",
+            "B": "A typical antipsychotic that already failed as a class option.",
+            "C": "An antidepressant that does not treat psychosis."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 28,
+            "sex": "Male",
+            "rx": "Clozapine 25 mg/tablet",
+            "disp": "7 tablets",
+            "sig": "Take half a tablet on day 1, then as directed; weekly blood counts are required",
+            "refill": "No refill"
+          },
+          "rxDrug": "clozapine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-005",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 24-year-old female has first-episode schizophrenia. She worries about weight gain and irregular periods. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Olanzapine 10 mg/tab one tablet once a day",
+            "B": "Risperidone 2 mg/tab one tablet once a day",
+            "C": "Aripiprazole 10 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Aripiprazole 10 mg/tab one tablet once a day",
+          "rationale": "**<u>Aripiprazole 10 mg/tab one tablet once a day</u>**. Aripiprazole can cause akathisia; it is a partial agonist so it can lower prolactin.",
+          "choiceRationales": {
+            "A": "Causes marked weight gain and metabolic effects.",
+            "B": "Raises prolactin and can cause amenorrhea.",
+            "C": "A D2 partial agonist controls psychosis with little weight gain and no rise in prolactin."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 24,
+            "sex": "Female",
+            "rx": "Aripiprazole 10 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "aripiprazole"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-006",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male has acute mania with little sleep and racing thoughts. He is thin and has no diabetes. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "choices": {
+            "A": "Fluoxetine 20 mg/cap one capsule once a day",
+            "B": "Olanzapine 10 mg/tab one tablet at bedtime",
+            "C": "Bupropion 150 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Olanzapine 10 mg/tab one tablet at bedtime",
+          "rationale": "**<u>Olanzapine 10 mg/tab one tablet at bedtime</u>**. Olanzapine causes the most weight gain and metabolic effects among the atypicals, along with clozapine.",
+          "choiceRationales": {
+            "A": "An antidepressant can worsen mania.",
+            "B": "An atypical antipsychotic with fast antimanic and sedating action.",
+            "C": "An activating antidepressant that can worsen mania."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Male",
+            "rx": "Olanzapine 10 mg/tablet",
+            "disp": "14 tablets",
+            "sig": "Take 1 tablet at bedtime",
+            "refill": "No refill"
+          },
+          "rxDrug": "olanzapine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-007",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 16-year-old female has moderate major depression that did not improve with 8 weeks of psychotherapy. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Fluoxetine 20 mg/cap one capsule once a day in the morning",
+            "B": "Imipramine 25 mg/tab one tablet three times a day",
+            "C": "Paroxetine 20 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Fluoxetine 20 mg/cap one capsule once a day in the morning",
+          "rationale": "**<u>Fluoxetine 20 mg/cap one capsule once a day in the morning</u>**. Fluoxetine has a long half-life with an active metabolite, so withdrawal is mild; adolescents are watched for suicidality early on.",
+          "choiceRationales": {
+            "A": "The SSRI with the best evidence in adolescent depression.",
+            "B": "Tricyclics are not effective in adolescents and are dangerous in overdose.",
+            "C": "Has poor evidence and more activation in adolescents."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 16,
+            "sex": "Female",
+            "rx": "Fluoxetine 20 mg/capsule",
+            "disp": "30 capsules",
+            "sig": "Take 1 capsule once a day in the morning; report any thoughts of self-harm",
+            "refill": "No refill"
+          },
+          "rxDrug": "fluoxetine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-008",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 38-year-old female has generalized anxiety disorder with daily worry for 8 months. She takes no other medications. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Alprazolam 0.5 mg/tab one tablet three times a day",
+            "B": "Escitalopram 10 mg/tab one tablet once a day",
+            "C": "Haloperidol 5 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Escitalopram 10 mg/tab one tablet once a day",
+          "rationale": "**<u>Escitalopram 10 mg/tab one tablet once a day</u>**. Escitalopram can prolong the QT interval at high doses; it has the fewest CYP interactions among SSRIs.",
+          "choiceRationales": {
+            "A": "A short-acting benzodiazepine with dependence risk, not first-line long term.",
+            "B": "A selective SSRI with few interactions, first-line for generalized anxiety.",
+            "C": "An antipsychotic with no role in anxiety."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 38,
+            "sex": "Female",
+            "rx": "Escitalopram oxalate 10 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day; the effect takes 2 to 4 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "escitalopram"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-009",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 78-year-old male has major depression with poor appetite, weight loss and insomnia. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Bupropion 150 mg/tab one tablet once a day",
+            "B": "Amitriptyline 25 mg/tab one tablet at bedtime",
+            "C": "Mirtazapine 15 mg/tab one tablet at bedtime"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Mirtazapine 15 mg/tab one tablet at bedtime",
+          "rationale": "**<u>Mirtazapine 15 mg/tab one tablet at bedtime</u>**. Mirtazapine causes sedation and weight gain, which can help in depressed elderly patients with poor appetite.",
+          "choiceRationales": {
+            "A": "An activating antidepressant that worsens insomnia and reduces appetite.",
+            "B": "A strongly anticholinergic drug that is unsafe in the elderly.",
+            "C": "An alpha-2 blocker that also blocks 5-HT2, 5-HT3 and H1 receptors, improving sleep and appetite."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 78,
+            "sex": "Male",
+            "rx": "Mirtazapine 15 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet at bedtime",
+            "refill": "No refill"
+          },
+          "rxDrug": "mirtazapine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-010",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old female has major depression with marked fatigue and body pains. She has normal blood pressure. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Haloperidol 5 mg/tab one tablet once a day",
+            "B": "Lorazepam 1 mg/tab one tablet twice a day",
+            "C": "Venlafaxine 75 mg XR/cap one capsule once a day with food"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Venlafaxine 75 mg XR/cap one capsule once a day with food",
+          "rationale": "**<u>Venlafaxine 75 mg XR/cap one capsule once a day with food</u>**. Venlafaxine raises blood pressure at higher doses and causes withdrawal if stopped suddenly.",
+          "choiceRationales": {
+            "A": "An antipsychotic with no antidepressant effect.",
+            "B": "A benzodiazepine that does not treat depression.",
+            "C": "A serotonin and norepinephrine reuptake inhibitor treats depression and related pain symptoms."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Female",
+            "rx": "Venlafaxine 75 mg extended-release capsule",
+            "disp": "30 capsules",
+            "sig": "Take 1 capsule once a day with food; do not stop suddenly",
+            "refill": "No refill"
+          },
+          "rxDrug": "venlafaxine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-011",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old male has depression with social anxiety. His psychiatrist wants a reversible MAO inhibitor with fewer dietary restrictions. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Moclobemide 150 mg/tab one tablet twice a day after meals",
+            "B": "Phenelzine 15 mg/tab one tablet three times a day",
+            "C": "Fluoxetine 20 mg/cap one capsule once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Moclobemide 150 mg/tab one tablet twice a day after meals",
+          "rationale": "**<u>Moclobemide 150 mg/tab one tablet twice a day after meals</u>**. Moclobemide is a RIMA; it still cannot be combined with SSRIs because of serotonin syndrome.",
+          "choiceRationales": {
+            "A": "A reversible MAO-A inhibitor whose enzyme blockade is displaced by tyramine, lowering hypertensive crisis risk.",
+            "B": "An irreversible MAO inhibitor that needs strict tyramine restriction.",
+            "C": "Cannot be combined with an MAO inhibitor."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Male",
+            "rx": "Moclobemide 150 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day after meals",
+            "refill": "No refill"
+          },
+          "rxDrug": "moclobemide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-012",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old female with liver cirrhosis has severe anxiety before a dental procedure tomorrow. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "choices": {
+            "A": "Alprazolam 0.5 mg/tab one tablet before the procedure",
+            "B": "Flurazepam 15 mg/cap one capsule before the procedure",
+            "C": "Lorazepam 1 mg/tab one tablet 1 hour before the procedure"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Lorazepam 1 mg/tab one tablet 1 hour before the procedure",
+          "rationale": "**<u>Lorazepam 1 mg/tab one tablet 1 hour before the procedure</u>**. Lorazepam, oxazepam and temazepam (LOT) are safe in liver disease because they undergo glucuronidation only.",
+          "choiceRationales": {
+            "A": "Oxidized by CYP3A4 and accumulates in liver disease.",
+            "B": "A long-acting benzodiazepine with active metabolites that accumulate in liver disease.",
+            "C": "A benzodiazepine that is conjugated without CYP oxidation and has no active metabolites, safer in liver disease."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Female",
+            "rx": "Lorazepam 1 mg/tablet",
+            "disp": "1 tablet",
+            "sig": "Take 1 tablet 1 hour before the procedure; someone else must drive",
+            "refill": "No refill"
+          },
+          "rxDrug": "lorazepam"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-013",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 7-year-old male weighing 25 kg has nocturnal enuresis that did not respond to an alarm or desmopressin. His ECG is normal. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Fluoxetine 20 mg/cap one capsule at bedtime",
+            "B": "Lorazepam 1 mg/tab one tablet at bedtime",
+            "C": "Imipramine 25 mg/tab one tablet at bedtime"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Imipramine 25 mg/tab one tablet at bedtime",
+          "rationale": "**<u>Imipramine 25 mg/tab one tablet at bedtime</u>**. Tricyclics are cardiotoxic in overdose, so the medicine is kept out of reach of children.",
+          "choiceRationales": {
+            "A": "An SSRI has no role in enuresis.",
+            "B": "A benzodiazepine deepens sleep and can worsen enuresis.",
+            "C": "A tricyclic with anticholinergic action reduces bedwetting."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 7,
+            "sex": "Male",
+            "rx": "Imipramine hydrochloride 25 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Give 1 tablet 1 hour before bedtime; keep the bottle locked away",
+            "refill": "No refill"
+          },
+          "rxDrug": "imipramine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-014",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 32-year-old female has panic disorder and is afraid of a flight next week. She takes no other sedatives. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Fluoxetine 20 mg/cap one capsule before the flight",
+            "B": "Alprazolam 0.25 mg/tab one tablet 1 hour before the flight as needed",
+            "C": "Bupropion 150 mg/tab one tablet before the flight"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Alprazolam 0.25 mg/tab one tablet 1 hour before the flight as needed",
+          "rationale": "**<u>Alprazolam 0.25 mg/tab one tablet 1 hour before the flight as needed</u>**. Alprazolam has a short half-life and causes marked rebound anxiety and dependence; it is a controlled drug.",
+          "choiceRationales": {
+            "A": "An SSRI takes weeks to work.",
+            "B": "A high-potency short-acting benzodiazepine for situational panic.",
+            "C": "Not an anxiolytic and can increase anxiety."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 32,
+            "sex": "Female",
+            "rx": "Alprazolam 0.25 mg/tablet",
+            "disp": "2 tablets",
+            "sig": "Take 1 tablet 1 hour before the flight; do not take with alcohol",
+            "refill": "No refill"
+          },
+          "rxDrug": "alprazolam"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-015",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old female has major depression and painful diabetic neuropathy. Her liver tests are normal and she does not drink alcohol. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Lorazepam 1 mg/tab one tablet twice a day",
+            "B": "Haloperidol 5 mg/tab one tablet once a day",
+            "C": "Duloxetine 60 mg/cap one capsule once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Duloxetine 60 mg/cap one capsule once a day",
+          "rationale": "**<u>Duloxetine 60 mg/cap one capsule once a day</u>**. Duloxetine is avoided in liver disease and heavy alcohol use.",
+          "choiceRationales": {
+            "A": "Does not treat depression or neuropathic pain.",
+            "B": "An antipsychotic with no role here.",
+            "C": "An SNRI treats both depression and neuropathic pain."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Female",
+            "rx": "Duloxetine 60 mg delayed-release capsule",
+            "disp": "30 capsules",
+            "sig": "Take 1 capsule once a day; swallow whole",
+            "refill": "No refill"
+          },
+          "rxDrug": "duloxetine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-016",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old male has depression with poor concentration. He had sexual dysfunction on sertraline. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Paroxetine 20 mg/tab one tablet once a day",
+            "B": "Chlorpromazine 25 mg/tab one tablet three times a day",
+            "C": "Vortioxetine 10 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Vortioxetine 10 mg/tab one tablet once a day",
+          "rationale": "**<u>Vortioxetine 10 mg/tab one tablet once a day</u>**. Vortioxetine commonly causes nausea.",
+          "choiceRationales": {
+            "A": "Causes the most sexual dysfunction among SSRIs.",
+            "B": "An antipsychotic that worsens cognition.",
+            "C": "A multimodal antidepressant that inhibits serotonin reuptake and acts on several serotonin receptors, with less sexual dysfunction."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Male",
+            "rx": "Vortioxetine 10 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "vortioxetine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-017",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old female has chronic tension-type headaches on most days. She has no heart disease. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Alprazolam 0.25 mg/tab one tablet at bedtime",
+            "B": "Amitriptyline 10 mg/tab one tablet at bedtime",
+            "C": "Haloperidol 5 mg/tab one tablet at bedtime"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Amitriptyline 10 mg/tab one tablet at bedtime",
+          "rationale": "**<u>Amitriptyline 10 mg/tab one tablet at bedtime</u>**. Amitriptyline is lethal in overdose due to sodium channel blockade.",
+          "choiceRationales": {
+            "A": "A benzodiazepine with no preventive effect on headache.",
+            "B": "A tricyclic at low dose prevents chronic tension-type headache and helps sleep.",
+            "C": "An antipsychotic with no role in headache."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Female",
+            "rx": "Amitriptyline hydrochloride 10 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet at bedtime; may cause dry mouth and drowsiness",
+            "refill": "No refill"
+          },
+          "rxDrug": "amitriptyline"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-018",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old male with schizophrenia stops his tablets often and relapses. He responded well to fluphenazine before. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Chlorpromazine 25 mg/tab one tablet three times a day",
+            "B": "Fluoxetine 20 mg/cap one capsule once a day",
+            "C": "Fluphenazine decanoate 25 mg/mL injection, 1 mL IM every 4 weeks"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Fluphenazine decanoate 25 mg/mL injection, 1 mL IM every 4 weeks",
+          "rationale": "**<u>Fluphenazine decanoate 25 mg/mL injection, 1 mL IM every 4 weeks</u>**. Fluphenazine is a high-potency phenothiazine; depot forms cause extrapyramidal symptoms.",
+          "choiceRationales": {
+            "A": "Oral tablets do not solve his nonadherence.",
+            "B": "An antidepressant that does not treat psychosis.",
+            "C": "A long-acting depot typical antipsychotic ensures adherence."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Male",
+            "rx": "Fluphenazine decanoate 25 mg/mL ampule",
+            "disp": "1 ampule",
+            "sig": "Inject 1 mL (25 mg) deep intramuscularly every 4 weeks at the clinic",
+            "refill": "No refill"
+          },
+          "rxDrug": "fluphenazine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-019",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old female has severe nausea from a migraine. Her doctor wants an antiemetic phenothiazine. Choose the most appropriate drug and write a complete prescription good for 3 days.",
+          "choices": {
+            "A": "Perphenazine 4 mg/tab one tablet three times a day as needed",
+            "B": "Fluoxetine 20 mg/cap one capsule once a day",
+            "C": "Bupropion 150 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Perphenazine 4 mg/tab one tablet three times a day as needed",
+          "rationale": "**<u>Perphenazine 4 mg/tab one tablet three times a day as needed</u>**. Perphenazine can cause acute dystonia, especially in young patients.",
+          "choiceRationales": {
+            "A": "A mid-potency phenothiazine D2 blocker acts at the chemoreceptor trigger zone.",
+            "B": "An SSRI can cause nausea.",
+            "C": "An antidepressant with no antiemetic action."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Female",
+            "rx": "Perphenazine 4 mg/tablet",
+            "disp": "9 tablets",
+            "sig": "Take 1 tablet three times a day as needed for nausea",
+            "refill": "No refill"
+          },
+          "rxDrug": "perphenazine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-020",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old male smokes 20 cigarettes a day and wants to quit. He has no seizure disorder or eating disorder. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Bupropion 150 mg SR/tab one tablet once a day for 3 days, then twice a day",
+            "B": "Alprazolam 0.5 mg/tab one tablet three times a day",
+            "C": "Haloperidol 5 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Bupropion 150 mg SR/tab one tablet once a day for 3 days, then twice a day",
+          "rationale": "**<u>Bupropion 150 mg SR/tab one tablet once a day for 3 days, then twice a day</u>**. Bupropion lowers the seizure threshold and is contraindicated in bulimia and anorexia; it does not cause sexual dysfunction.",
+          "choiceRationales": {
+            "A": "A norepinephrine and dopamine reuptake inhibitor that reduces nicotine craving.",
+            "B": "A benzodiazepine that does not help smoking cessation.",
+            "C": "An antipsychotic with no role in smoking cessation."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Male",
+            "rx": "Bupropion hydrochloride 150 mg sustained-release tablet",
+            "disp": "57 tablets",
+            "sig": "Take 1 tablet each morning for 3 days, then 1 tablet twice a day 8 hours apart; set a quit date in the second week",
+            "refill": "No refill"
+          },
+          "rxDrug": "bupropion"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-021",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 48-year-old female has menopausal hot flashes and cannot take hormones because of a previous breast cancer. She does not take tamoxifen. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Chlorpromazine 25 mg/tab one tablet at bedtime",
+            "B": "Paroxetine 7.5 mg/cap one capsule at bedtime",
+            "C": "Lorazepam 1 mg/tab one tablet at bedtime"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Paroxetine 7.5 mg/cap one capsule at bedtime",
+          "rationale": "**<u>Paroxetine 7.5 mg/cap one capsule at bedtime</u>**. Paroxetine strongly inhibits CYP2D6 and reduces tamoxifen activation, so it is avoided with tamoxifen.",
+          "choiceRationales": {
+            "A": "An antipsychotic with no role in hot flashes.",
+            "B": "A low-dose SSRI is a nonhormonal treatment for hot flashes.",
+            "C": "A benzodiazepine that does not reduce hot flashes."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 48,
+            "sex": "Female",
+            "rx": "Paroxetine mesylate 7.5 mg/capsule",
+            "disp": "30 capsules",
+            "sig": "Take 1 capsule at bedtime",
+            "refill": "No refill"
+          },
+          "rxDrug": "paroxetine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-022",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old male has atypical depression that did not respond to two SSRIs. He understands the diet restrictions. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Fluoxetine 20 mg/cap one capsule once a day",
+            "B": "Phenelzine 15 mg/tab one tablet three times a day",
+            "C": "Haloperidol 5 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Phenelzine 15 mg/tab one tablet three times a day",
+          "rationale": "**<u>Phenelzine 15 mg/tab one tablet three times a day</u>**. A 2-week washout is needed between an MAO inhibitor and an SSRI, and 5 weeks after fluoxetine.",
+          "choiceRationales": {
+            "A": "Already failed, and combining it with an MAO inhibitor causes serotonin syndrome.",
+            "B": "An irreversible MAO inhibitor effective in atypical depression.",
+            "C": "An antipsychotic that does not treat depression."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Male",
+            "rx": "Phenelzine sulfate 15 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet three times a day; avoid aged cheese, cured meats, soy sauce and tap beer",
+            "refill": "No refill"
+          },
+          "rxDrug": "phenelzine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-023",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 65-year-old female has depression with insomnia. She wants to avoid benzodiazepines. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Bupropion 150 mg/tab one tablet at bedtime",
+            "B": "Trazodone 50 mg/tab one tablet at bedtime",
+            "C": "Triazolam 0.25 mg/tab one tablet at bedtime"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Trazodone 50 mg/tab one tablet at bedtime",
+          "rationale": "**<u>Trazodone 50 mg/tab one tablet at bedtime</u>**. Trazodone can cause priapism and orthostatic hypotension.",
+          "choiceRationales": {
+            "A": "An activating antidepressant that worsens insomnia.",
+            "B": "A 5-HT2A blocker and weak serotonin reuptake inhibitor with sedating H1 action helps sleep.",
+            "C": "A benzodiazepine she wants to avoid."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 65,
+            "sex": "Female",
+            "rx": "Trazodone hydrochloride 50 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet at bedtime",
+            "refill": "No refill"
+          },
+          "rxDrug": "trazodone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-024",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old male has an adjustment disorder with marked anxiety after losing his job. His doctor wants short-term anxiolytic cover. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "choices": {
+            "A": "Bromazepam 3 mg/tab one tablet twice a day",
+            "B": "Haloperidol 5 mg/tab one tablet twice a day",
+            "C": "Imipramine 25 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Bromazepam 3 mg/tab one tablet twice a day",
+          "rationale": "**<u>Bromazepam 3 mg/tab one tablet twice a day</u>**. Benzodiazepines are limited to short courses because of tolerance and dependence.",
+          "choiceRationales": {
+            "A": "An intermediate-acting benzodiazepine for short-term anxiety.",
+            "B": "An antipsychotic with no role in anxiety.",
+            "C": "A tricyclic that takes weeks to work and is toxic in overdose."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Male",
+            "rx": "Bromazepam 3 mg/tablet",
+            "disp": "28 tablets",
+            "sig": "Take 1 tablet twice a day for up to 2 weeks; avoid alcohol and driving",
+            "refill": "No refill"
+          },
+          "rxDrug": "bromazepam"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-025",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male has trouble falling asleep for a few nights while adjusting to a new job shift. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Flurazepam 15 mg/cap one capsule at bedtime",
+            "B": "Bupropion 150 mg/tab one tablet at bedtime",
+            "C": "Triazolam 0.125 mg/tab one tablet at bedtime"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Triazolam 0.125 mg/tab one tablet at bedtime",
+          "rationale": "**<u>Triazolam 0.125 mg/tab one tablet at bedtime</u>**. Triazolam can cause rebound insomnia and anterograde amnesia.",
+          "choiceRationales": {
+            "A": "A long-acting benzodiazepine that causes morning hangover.",
+            "B": "An activating drug that worsens insomnia.",
+            "C": "An ultra-short-acting benzodiazepine for sleep-onset insomnia with little morning hangover."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Male",
+            "rx": "Triazolam 0.125 mg/tablet",
+            "disp": "7 tablets",
+            "sig": "Take 1 tablet at bedtime only when in bed and ready to sleep",
+            "refill": "No refill"
+          },
+          "rxDrug": "triazolam"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-026",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old female has schizophrenia and gained 15 kg on olanzapine. Her QTc is normal. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ziprasidone 40 mg/cap one capsule twice a day with meals",
+            "B": "Clozapine 25 mg/tab one tablet twice a day",
+            "C": "Fluoxetine 20 mg/cap one capsule once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Ziprasidone 40 mg/cap one capsule twice a day with meals",
+          "rationale": "**<u>Ziprasidone 40 mg/cap one capsule twice a day with meals</u>**. Ziprasidone prolongs the QT interval and is taken with food.",
+          "choiceRationales": {
+            "A": "An atypical antipsychotic with little weight gain; food doubles its absorption.",
+            "B": "Causes the most weight gain and needs blood monitoring.",
+            "C": "An antidepressant with no antipsychotic effect."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Female",
+            "rx": "Ziprasidone 40 mg/capsule",
+            "disp": "60 capsules",
+            "sig": "Take 1 capsule twice a day with meals",
+            "refill": "No refill"
+          },
+          "rxDrug": "ziprasidone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-027",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male has bipolar mania and has trouble swallowing tablets. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "choices": {
+            "A": "Asenapine 5 mg sublingual tablet, one tablet twice a day",
+            "B": "Fluoxetine 20 mg/cap one capsule once a day",
+            "C": "Venlafaxine 75 mg/cap one capsule once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Asenapine 5 mg sublingual tablet, one tablet twice a day",
+          "rationale": "**<u>Asenapine 5 mg sublingual tablet, one tablet twice a day</u>**. Asenapine has very low oral bioavailability, so it must dissolve under the tongue; it can numb the mouth.",
+          "choiceRationales": {
+            "A": "A sublingual atypical antipsychotic; swallowing destroys it through first-pass metabolism.",
+            "B": "An antidepressant can worsen mania.",
+            "C": "An antidepressant can worsen mania."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Male",
+            "rx": "Asenapine 5 mg sublingual tablet",
+            "disp": "28 tablets",
+            "sig": "Place 1 tablet under the tongue twice a day; do not eat or drink for 10 minutes after",
+            "refill": "No refill"
+          },
+          "rxDrug": "asenapine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-028",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male has chronic insomnia with early morning waking and daytime anxiety. His doctor wants a long-acting hypnotic for a short course. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Triazolam 0.125 mg/tab one tablet at bedtime",
+            "B": "Flurazepam 15 mg/cap one capsule at bedtime",
+            "C": "Bupropion 150 mg/tab one tablet at bedtime"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Flurazepam 15 mg/cap one capsule at bedtime",
+          "rationale": "**<u>Flurazepam 15 mg/cap one capsule at bedtime</u>**. Flurazepam is avoided in the elderly because of daytime sedation and falls.",
+          "choiceRationales": {
+            "A": "Ultra-short acting and does not prevent early waking.",
+            "B": "A long-acting benzodiazepine with active metabolites helps sleep maintenance and daytime anxiety.",
+            "C": "An activating drug that worsens insomnia."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Male",
+            "rx": "Flurazepam hydrochloride 15 mg/capsule",
+            "disp": "7 capsules",
+            "sig": "Take 1 capsule at bedtime; avoid driving the next morning",
+            "refill": "No refill"
+          },
+          "rxDrug": "flurazepam"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PSY-029",
+          "subject": "PHARMA",
+          "topic": "Psychopharmacology Drugs",
+          "lectureLabel": "Psychopharmacology Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 75-year-old male with Parkinson disease has visual hallucinations. His motor symptoms worsened on risperidone. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Pimavanserin 34 mg/cap one capsule once a day",
+            "B": "Haloperidol 5 mg/tab one tablet once a day",
+            "C": "Chlorpromazine 25 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Pimavanserin 34 mg/cap one capsule once a day",
+          "rationale": "**<u>Pimavanserin 34 mg/cap one capsule once a day</u>**. Pimavanserin has no dopamine blockade; quetiapine and clozapine are other options in Parkinson disease psychosis.",
+          "choiceRationales": {
+            "A": "A 5-HT2A inverse agonist treats Parkinson disease psychosis without blocking dopamine.",
+            "B": "A strong D2 blocker that worsens parkinsonism.",
+            "C": "A D2 blocker that worsens parkinsonism."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 75,
+            "sex": "Male",
+            "rx": "Pimavanserin 34 mg/capsule",
+            "disp": "30 capsules",
+            "sig": "Take 1 capsule once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "pimavanserin"
         }
       ]
     },

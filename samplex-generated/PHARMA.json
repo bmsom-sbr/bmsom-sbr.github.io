@@ -18878,6 +18878,1091 @@
             "sig": "Take 1 tablet twice a day",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-001",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old male with focal seizures with secondary generalization has been seizure-free on phenytoin and needs a refill. He has no rash or gum problems. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ethosuximide 250 mg/cap three capsules once a day",
+            "B": "Phenytoin sodium 100 mg/cap three capsules once a day at bedtime",
+            "C": "Donepezil 10 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Phenytoin sodium 100 mg/cap three capsules once a day at bedtime",
+          "rationale": "**<u>Phenytoin sodium 100 mg/cap three capsules once a day at bedtime</u>**. Phenytoin has zero-order kinetics at higher levels, so small dose changes cause large level changes; gingival hyperplasia and hirsutism are common.",
+          "choiceRationales": {
+            "A": "A T-type calcium channel blocker for absence seizures only.",
+            "B": "It blocks voltage-gated sodium channels in their inactive state and controls focal and generalized tonic-clonic seizures.",
+            "C": "A cholinesterase inhibitor for dementia, not epilepsy."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Male",
+            "rx": "Phenytoin sodium 100 mg extended-release capsule",
+            "disp": "90 capsules",
+            "sig": "Take 3 capsules once a day at bedtime; do not switch brands; keep good dental care",
+            "refill": "No refill"
+          },
+          "rxDrug": "phenytoin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-002",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 1-year-old female weighing 10 kg has recurrent seizures that started in the newborn period. Recommended maintenance dose: 5 mg/kg/day once a day. Preparation: 20 mg/5 mL elixir. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ethosuximide 250 mg/5 mL syrup, 5 mL once a day",
+            "B": "Phenobarbital 20 mg/5 mL elixir, 12.5 mL once a day",
+            "C": "Carbidopa-levodopa 25/100 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Phenobarbital 20 mg/5 mL elixir, 12.5 mL once a day",
+          "rationale": "**<u>Phenobarbital 20 mg/5 mL elixir, 12.5 mL once a day</u>**. Phenobarbital is a long-acting barbiturate and a strong CYP inducer; 12.5 mL x 30 days = 375 mL.",
+          "choiceRationales": {
+            "A": "Treats only absence seizures, which infants do not have.",
+            "B": "A barbiturate that prolongs GABA-A chloride channel opening; 5 mg/kg x 10 kg = 50 mg = 12.5 mL.",
+            "C": "A dopamine precursor for Parkinson disease with no antiseizure action."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 1,
+            "sex": "Female",
+            "rx": "Phenobarbital 20 mg/5 mL elixir",
+            "disp": "1 bottle (375 mL)",
+            "sig": "Give 12.5 mL (50 mg) by mouth once a day at bedtime",
+            "refill": "No refill"
+          },
+          "rxDrug": "phenobarbital"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-003",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 16-year-old male has juvenile myoclonic epilepsy with morning jerks and occasional generalized tonic-clonic seizures. His liver tests are normal. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Valproic acid 500 mg/tab one tablet twice a day",
+            "B": "Carbamazepine 200 mg/tab one tablet twice a day",
+            "C": "Phenytoin 100 mg/cap one capsule twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Valproic acid 500 mg/tab one tablet twice a day",
+          "rationale": "**<u>Valproic acid 500 mg/tab one tablet twice a day</u>**. Valproate is avoided in women who may become pregnant because it causes neural tube defects; it can cause hepatotoxicity and pancreatitis.",
+          "choiceRationales": {
+            "A": "A broad-spectrum antiseizure drug that blocks sodium and T-type calcium channels and raises GABA, first-line for generalized epilepsy in males.",
+            "B": "Can worsen myoclonic and absence seizures.",
+            "C": "Can worsen myoclonic seizures."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 16,
+            "sex": "Male",
+            "rx": "Sodium valproate 500 mg delayed-release tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day with food; swallow whole",
+            "refill": "No refill"
+          },
+          "rxDrug": "valproic acid"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-004",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female has migraine headaches on 10 days a month despite lifestyle changes. She is overweight and not planning pregnancy. She has no kidney stones. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Valproic acid 500 mg/tab one tablet twice a day",
+            "B": "Ethosuximide 250 mg/cap one capsule twice a day",
+            "C": "Topiramate 25 mg/tab one tablet at bedtime"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Topiramate 25 mg/tab one tablet at bedtime",
+          "rationale": "**<u>Topiramate 25 mg/tab one tablet at bedtime</u>**. Topiramate causes word-finding difficulty, paresthesia, kidney stones and weight loss; it can reduce the effect of oral contraceptives.",
+          "choiceRationales": {
+            "A": "Causes weight gain and is risky in a woman of childbearing age.",
+            "B": "Treats absence seizures and does not prevent migraine.",
+            "C": "A sodium channel blocker that also enhances GABA and blocks AMPA/kainate receptors, used for migraine prevention; it tends to cause weight loss."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Topiramate 25 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet at bedtime; drink plenty of water; the dose is raised weekly by the doctor",
+            "refill": "No refill"
+          },
+          "rxDrug": "topiramate"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-005",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 68-year-old male has Parkinson disease with bradykinesia and rigidity that now interfere with dressing and walking. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Carbidopa 25 mg + levodopa 100 mg/tab one tablet three times a day",
+            "B": "Haloperidol 5 mg/tab one tablet three times a day",
+            "C": "Donepezil 10 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Carbidopa 25 mg + levodopa 100 mg/tab one tablet three times a day",
+          "rationale": "**<u>Carbidopa 25 mg + levodopa 100 mg/tab one tablet three times a day</u>**. Dietary protein competes with levodopa for absorption; long-term use causes dyskinesia and wearing-off.",
+          "choiceRationales": {
+            "A": "Levodopa is converted to dopamine in the brain, and carbidopa blocks peripheral decarboxylation to reduce nausea.",
+            "B": "A dopamine blocker that worsens parkinsonism.",
+            "C": "Treats dementia, not motor symptoms."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 68,
+            "sex": "Male",
+            "rx": "Carbidopa 25 mg + Levodopa 100 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet three times a day, 30 minutes before meals; avoid large protein meals near doses",
+            "refill": "No refill"
+          },
+          "rxDrug": "carbidopa-levodopa"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-006",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 25-year-old female has panic disorder with frequent attacks while sertraline is being started. Her psychiatrist wants short-term benzodiazepine cover. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "choices": {
+            "A": "Clonazepam 0.5 mg/tab one tablet twice a day",
+            "B": "Phenobarbital 30 mg/tab one tablet twice a day",
+            "C": "Carbamazepine 200 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Clonazepam 0.5 mg/tab one tablet twice a day",
+          "rationale": "**<u>Clonazepam 0.5 mg/tab one tablet twice a day</u>**. Clonazepam is also used for absence and myoclonic seizures; it is a controlled drug and causes dependence.",
+          "choiceRationales": {
+            "A": "A long-acting benzodiazepine increases GABA-A chloride channel opening frequency and controls panic while the SSRI starts working.",
+            "B": "A barbiturate with more sedation and overdose risk.",
+            "C": "Has no role in panic disorder."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 25,
+            "sex": "Female",
+            "rx": "Clonazepam 0.5 mg/tablet",
+            "disp": "28 tablets",
+            "sig": "Take 1 tablet twice a day for 2 weeks; do not drive or drink alcohol; do not stop suddenly",
+            "refill": "No refill"
+          },
+          "rxDrug": "clonazepam"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-007",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 76-year-old female has mild Alzheimer dementia and cannot tolerate oral cholinesterase inhibitors because of nausea. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Benztropine 1 mg/tab one tablet once a day",
+            "B": "Rivastigmine 4.6 mg/24 h transdermal patch, 1 patch a day",
+            "C": "Haloperidol 0.5 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Rivastigmine 4.6 mg/24 h transdermal patch, 1 patch a day",
+          "rationale": "**<u>Rivastigmine 4.6 mg/24 h transdermal patch, 1 patch a day</u>**. Rivastigmine is also approved for Parkinson disease dementia.",
+          "choiceRationales": {
+            "A": "An antimuscarinic that worsens memory.",
+            "B": "A cholinesterase and butyrylcholinesterase inhibitor raises brain acetylcholine; the patch causes less nausea than capsules.",
+            "C": "An antipsychotic with no benefit on cognition."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 76,
+            "sex": "Female",
+            "rx": "Rivastigmine 4.6 mg/24 hour transdermal patch",
+            "disp": "30 patches",
+            "sig": "Apply 1 new patch each day to the back, chest or upper arm and remove the old one; rotate sites",
+            "refill": "No refill"
+          },
+          "rxDrug": "rivastigmine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-008",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 74-year-old male has mild to moderate Alzheimer dementia confirmed by his neurologist. His pulse is 76/min with no heart block. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Trihexyphenidyl 2 mg/tab one tablet at bedtime",
+            "B": "Phenytoin 100 mg/cap one capsule at bedtime",
+            "C": "Donepezil 5 mg/tab one tablet at bedtime"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Donepezil 5 mg/tab one tablet at bedtime",
+          "rationale": "**<u>Donepezil 5 mg/tab one tablet at bedtime</u>**. Donepezil can cause bradycardia, vivid dreams and diarrhea; once-daily bedtime dosing suits its long half-life.",
+          "choiceRationales": {
+            "A": "An antimuscarinic that worsens cognition in the elderly.",
+            "B": "An antiseizure drug with no role in dementia.",
+            "C": "A reversible acetylcholinesterase inhibitor raises brain acetylcholine and modestly improves cognition."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 74,
+            "sex": "Male",
+            "rx": "Donepezil hydrochloride 5 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day at bedtime",
+            "refill": "No refill"
+          },
+          "rxDrug": "donepezil"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-009",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 80-year-old female has moderate to severe Alzheimer dementia already on donepezil. Her creatinine clearance is 60 mL/min. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Biperiden 2 mg/tab one tablet twice a day",
+            "B": "Phenobarbital 30 mg/tab one tablet twice a day",
+            "C": "Memantine 10 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Memantine 10 mg/tab one tablet twice a day",
+          "rationale": "**<u>Memantine 10 mg/tab one tablet twice a day</u>**. Memantine is an uncompetitive NMDA antagonist; it is started at 5 mg and raised weekly to 10 mg twice a day.",
+          "choiceRationales": {
+            "A": "An antimuscarinic that worsens confusion.",
+            "B": "A sedative barbiturate that worsens cognition.",
+            "C": "An NMDA receptor blocker limits glutamate excitotoxicity and is added to a cholinesterase inhibitor in moderate to severe disease."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 80,
+            "sex": "Female",
+            "rx": "Memantine hydrochloride 10 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "memantine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-010",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 26-year-old female with generalized tonic-clonic epilepsy is planning pregnancy. Her neurologist wants a drug with a lower risk of birth defects than valproate. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Valproic acid 500 mg/tab one tablet twice a day",
+            "B": "Lamotrigine 25 mg/tab one tablet once a day",
+            "C": "Phenytoin 100 mg/cap three capsules at bedtime"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Lamotrigine 25 mg/tab one tablet once a day",
+          "rationale": "**<u>Lamotrigine 25 mg/tab one tablet once a day</u>**. Lamotrigine must be titrated slowly because fast titration raises the risk of Stevens-Johnson syndrome.",
+          "choiceRationales": {
+            "A": "Carries the highest risk of neural tube defects.",
+            "B": "A sodium channel blocker with a lower teratogenic risk, suitable for women planning pregnancy.",
+            "C": "Causes fetal hydantoin syndrome."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 26,
+            "sex": "Female",
+            "rx": "Lamotrigine 25 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day for 2 weeks, then the dose is raised slowly by the doctor; report any rash at once",
+            "refill": "No refill"
+          },
+          "rxDrug": "lamotrigine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-011",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 72-year-old male has mild Alzheimer dementia. His neurologist wants a cholinesterase inhibitor that also modulates nicotinic receptors. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Memantine 10 mg/tab one tablet twice a day",
+            "B": "Trihexyphenidyl 2 mg/tab one tablet once a day",
+            "C": "Galantamine 8 mg/cap one capsule once a day with breakfast"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Galantamine 8 mg/cap one capsule once a day with breakfast",
+          "rationale": "**<u>Galantamine 8 mg/cap one capsule once a day with breakfast</u>**. Galantamine is a plant alkaloid; nausea and weight loss are common.",
+          "choiceRationales": {
+            "A": "An NMDA blocker used mostly in moderate to severe disease.",
+            "B": "An antimuscarinic that worsens memory.",
+            "C": "A reversible cholinesterase inhibitor and allosteric nicotinic modulator that improves cognition."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 72,
+            "sex": "Male",
+            "rx": "Galantamine 8 mg extended-release capsule",
+            "disp": "30 capsules",
+            "sig": "Take 1 capsule once a day with breakfast; drink plenty of fluids",
+            "refill": "No refill"
+          },
+          "rxDrug": "galantamine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-012",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 58-year-old female with type 2 diabetes has painful burning feet from diabetic neuropathy. Her creatinine clearance is 80 mL/min. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Phenytoin 100 mg/cap three capsules once a day",
+            "B": "Pregabalin 75 mg/cap one capsule twice a day",
+            "C": "Ethosuximide 250 mg/cap one capsule twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Pregabalin 75 mg/cap one capsule twice a day",
+          "rationale": "**<u>Pregabalin 75 mg/cap one capsule twice a day</u>**. Pregabalin and gabapentin are renally excreted, so doses are reduced in kidney failure; weight gain and edema can occur.",
+          "choiceRationales": {
+            "A": "Not a first-line agent for neuropathic pain.",
+            "B": "It binds the alpha-2-delta subunit of calcium channels, reducing neurotransmitter release in neuropathic pain.",
+            "C": "Treats absence seizures only."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 58,
+            "sex": "Female",
+            "rx": "Pregabalin 75 mg/capsule",
+            "disp": "60 capsules",
+            "sig": "Take 1 capsule twice a day; may cause dizziness and drowsiness",
+            "refill": "No refill"
+          },
+          "rxDrug": "pregabalin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-013",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old male has postherpetic neuralgia on his chest wall 3 months after shingles. His creatinine clearance is 65 mL/min. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Carbidopa-levodopa 25/100 mg/tab one tablet three times a day",
+            "B": "Donepezil 5 mg/tab one tablet once a day",
+            "C": "Gabapentin 300 mg/cap one capsule three times a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Gabapentin 300 mg/cap one capsule three times a day",
+          "rationale": "**<u>Gabapentin 300 mg/cap one capsule three times a day</u>**. Gabapentin is not metabolized by the liver and has few drug interactions; dizziness and sedation are common.",
+          "choiceRationales": {
+            "A": "An antiparkinson drug with no role in neuralgia.",
+            "B": "A cholinesterase inhibitor for dementia with no effect on nerve pain.",
+            "C": "It binds the alpha-2-delta calcium channel subunit and reduces the pain of postherpetic neuralgia."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Male",
+            "rx": "Gabapentin 300 mg/capsule",
+            "disp": "90 capsules",
+            "sig": "Take 1 capsule three times a day; start with 1 capsule at bedtime and increase over 3 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "gabapentin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-014",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 62-year-old female has early Parkinson disease with mild tremor that does not yet limit her activities. She takes no SSRI or meperidine. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Rasagiline 1 mg/tab one tablet once a day",
+            "B": "Haloperidol 5 mg/tab one tablet once a day",
+            "C": "Memantine 10 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Rasagiline 1 mg/tab one tablet once a day",
+          "rationale": "**<u>Rasagiline 1 mg/tab one tablet once a day</u>**. Rasagiline is not metabolized to amphetamine, unlike selegiline; serotonin syndrome can occur with SSRIs.",
+          "choiceRationales": {
+            "A": "An irreversible MAO-B inhibitor slows dopamine breakdown and gives mild symptom relief in early disease.",
+            "B": "A dopamine blocker that worsens parkinsonism.",
+            "C": "An NMDA blocker for dementia with no effect on parkinsonian tremor."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 62,
+            "sex": "Female",
+            "rx": "Rasagiline 1 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day; avoid large amounts of aged cheese and cured meats",
+            "refill": "No refill"
+          },
+          "rxDrug": "rasagiline"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-015",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old male with Parkinson disease has wearing-off before each carbidopa-levodopa dose. Entacapone did not help. His liver tests are normal. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Tolcapone 100 mg/tab one tablet three times a day",
+            "B": "Haloperidol 5 mg/tab one tablet three times a day",
+            "C": "Donepezil 5 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Tolcapone 100 mg/tab one tablet three times a day",
+          "rationale": "**<u>Tolcapone 100 mg/tab one tablet three times a day</u>**. Tolcapone can cause fatal liver failure, so liver tests are monitored closely.",
+          "choiceRationales": {
+            "A": "A central and peripheral COMT inhibitor prolongs levodopa action and reduces wearing-off.",
+            "B": "A dopamine blocker that worsens parkinsonism.",
+            "C": "A dementia drug with no effect on wearing-off."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Male",
+            "rx": "Tolcapone 100 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet three times a day with carbidopa-levodopa; liver tests every 2 weeks for the first year",
+            "refill": "No refill"
+          },
+          "rxDrug": "tolcapone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-016",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 66-year-old female with Parkinson disease has end-of-dose wearing-off on carbidopa-levodopa. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Haloperidol 5 mg/tab one tablet three times a day",
+            "B": "Entacapone 200 mg/tab one tablet with each levodopa dose",
+            "C": "Phenytoin 100 mg/cap one capsule three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Entacapone 200 mg/tab one tablet with each levodopa dose",
+          "rationale": "**<u>Entacapone 200 mg/tab one tablet with each levodopa dose</u>**. Entacapone acts only peripherally and is safer for the liver than tolcapone; it discolors urine.",
+          "choiceRationales": {
+            "A": "A dopamine blocker that worsens parkinsonism.",
+            "B": "A peripheral COMT inhibitor slows levodopa breakdown, prolonging its effect.",
+            "C": "An antiseizure drug with no role in Parkinson disease."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 66,
+            "sex": "Female",
+            "rx": "Entacapone 200 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet with each carbidopa-levodopa dose, three times a day; urine may turn orange",
+            "refill": "No refill"
+          },
+          "rxDrug": "entacapone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-017",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old male has early Parkinson disease with mild symptoms. He takes no antidepressants. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Selegiline 5 mg/tab one tablet twice a day with breakfast and lunch",
+            "B": "Chlorpromazine 50 mg/tab one tablet twice a day",
+            "C": "Donepezil 5 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Selegiline 5 mg/tab one tablet twice a day with breakfast and lunch",
+          "rationale": "**<u>Selegiline 5 mg/tab one tablet twice a day with breakfast and lunch</u>**. Selegiline is metabolized to amphetamine derivatives and causes insomnia if taken late in the day.",
+          "choiceRationales": {
+            "A": "An irreversible MAO-B inhibitor slows dopamine breakdown.",
+            "B": "A dopamine blocker that worsens parkinsonism.",
+            "C": "A cholinesterase inhibitor that can worsen parkinsonian tremor."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Male",
+            "rx": "Selegiline hydrochloride 5 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet with breakfast and 1 with lunch; avoid evening doses",
+            "refill": "No refill"
+          },
+          "rxDrug": "selegiline"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-018",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old female has restless legs syndrome with an urge to move her legs every night. Her ferritin is normal. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Pramipexole 0.125 mg/tab one tablet 2 hours before bedtime",
+            "B": "Haloperidol 5 mg/tab one tablet at bedtime",
+            "C": "Donepezil 5 mg/tab one tablet at bedtime"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Pramipexole 0.125 mg/tab one tablet 2 hours before bedtime",
+          "rationale": "**<u>Pramipexole 0.125 mg/tab one tablet 2 hours before bedtime</u>**. Dopamine agonists can cause impulse control problems like gambling and sudden sleep attacks.",
+          "choiceRationales": {
+            "A": "A D2/D3 dopamine agonist relieves restless legs symptoms.",
+            "B": "A dopamine blocker that worsens restless legs.",
+            "C": "A cholinesterase inhibitor for dementia with no effect on restless legs."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Female",
+            "rx": "Pramipexole dihydrochloride 0.125 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet 2 to 3 hours before bedtime",
+            "refill": "No refill"
+          },
+          "rxDrug": "pramipexole"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-019",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old male has focal epilepsy not controlled on levetiracetam alone. He has no sulfonamide allergy or kidney stones. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ethosuximide 250 mg/cap one capsule once a day",
+            "B": "Zonisamide 100 mg/cap one capsule once a day",
+            "C": "Pramipexole 0.125 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Zonisamide 100 mg/cap one capsule once a day",
+          "rationale": "**<u>Zonisamide 100 mg/cap one capsule once a day</u>**. Zonisamide causes kidney stones and reduced sweating; it is avoided in sulfonamide allergy.",
+          "choiceRationales": {
+            "A": "Treats absence seizures only.",
+            "B": "A sulfonamide antiseizure drug that blocks sodium and T-type calcium channels, used as add-on therapy.",
+            "C": "A dopamine agonist, not an antiseizure drug."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Male",
+            "rx": "Zonisamide 100 mg/capsule",
+            "disp": "30 capsules",
+            "sig": "Take 1 capsule once a day; drink plenty of fluids",
+            "refill": "No refill"
+          },
+          "rxDrug": "zonisamide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-020",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 22-year-old female has focal seizures. Her neurologist wants a drug like carbamazepine with fewer interactions. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ethosuximide 250 mg/cap one capsule twice a day",
+            "B": "Oxcarbazepine 300 mg/tab one tablet twice a day",
+            "C": "Memantine 10 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Oxcarbazepine 300 mg/tab one tablet twice a day",
+          "rationale": "**<u>Oxcarbazepine 300 mg/tab one tablet twice a day</u>**. Oxcarbazepine causes hyponatremia more often than carbamazepine and still reduces oral contraceptive effect.",
+          "choiceRationales": {
+            "A": "A T-type calcium blocker that treats absence seizures only, not focal seizures.",
+            "B": "A keto analog of carbamazepine that blocks sodium channels with less enzyme induction.",
+            "C": "An NMDA blocker for dementia that does not control focal seizures."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 22,
+            "sex": "Female",
+            "rx": "Oxcarbazepine 300 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day; sodium is checked after a few weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "oxcarbazepine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-021",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male has focal seizures not controlled by levetiracetam. His ECG shows a normal PR interval. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Lacosamide 50 mg/tab one tablet twice a day",
+            "B": "Ethosuximide 250 mg/cap one capsule twice a day",
+            "C": "Rivastigmine 4.6 mg patch once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Lacosamide 50 mg/tab one tablet twice a day",
+          "rationale": "**<u>Lacosamide 50 mg/tab one tablet twice a day</u>**. Lacosamide can prolong the PR interval, so an ECG is checked in patients with conduction problems.",
+          "choiceRationales": {
+            "A": "It enhances slow inactivation of sodium channels, a mechanism distinct from older sodium channel blockers.",
+            "B": "Treats absence seizures only.",
+            "C": "A cholinesterase inhibitor for dementia that does not control seizures."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Male",
+            "rx": "Lacosamide 50 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day; the dose is raised weekly by the doctor",
+            "refill": "No refill"
+          },
+          "rxDrug": "lacosamide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-022",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 1-year-old male weighing 8 kg has infantile spasms from tuberous sclerosis. Recommended starting dose: 50 mg/kg/day in 2 divided doses. Preparation: 500 mg powder sachet dissolved in 10 mL water (50 mg/mL). Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "choices": {
+            "A": "Ethosuximide 250 mg/5 mL syrup, 2 mL twice a day",
+            "B": "Carbamazepine 100 mg/5 mL suspension, 2 mL twice a day",
+            "C": "Vigabatrin 500 mg sachet, dissolve in 10 mL water and give 4 mL twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Vigabatrin 500 mg sachet, dissolve in 10 mL water and give 4 mL twice a day",
+          "rationale": "**<u>Vigabatrin 500 mg sachet, dissolve in 10 mL water and give 4 mL twice a day</u>**. Vigabatrin causes permanent visual field loss, so vision is monitored; a fresh sachet is mixed for each dose.",
+          "choiceRationales": {
+            "A": "An absence seizure drug with no role in infantile spasms.",
+            "B": "Can worsen infantile spasms.",
+            "C": "An irreversible GABA transaminase inhibitor, first-line for infantile spasms in tuberous sclerosis; 50 mg/kg x 8 kg = 400 mg/day."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 1,
+            "sex": "Male",
+            "rx": "Vigabatrin 500 mg powder for oral solution",
+            "disp": "23 sachets",
+            "sig": "Dissolve 1 sachet in 10 mL water and give 4 mL (200 mg) twice a day; discard the rest",
+            "refill": "No refill"
+          },
+          "rxDrug": "vigabatrin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-023",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old male on haloperidol developed stiffness and tremor from drug-induced parkinsonism. The antipsychotic must continue. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "choices": {
+            "A": "Carbidopa-levodopa 25/100 mg/tab one tablet three times a day",
+            "B": "Donepezil 5 mg/tab one tablet once a day",
+            "C": "Benztropine 1 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Benztropine 1 mg/tab one tablet twice a day",
+          "rationale": "**<u>Benztropine 1 mg/tab one tablet twice a day</u>**. Antimuscarinics cause dry mouth, constipation, urinary retention and confusion.",
+          "choiceRationales": {
+            "A": "Levodopa can worsen psychosis.",
+            "B": "Raising acetylcholine worsens extrapyramidal symptoms.",
+            "C": "A central antimuscarinic restores the dopamine-acetylcholine balance and relieves drug-induced parkinsonism."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Male",
+            "rx": "Benztropine mesylate 1 mg/tablet",
+            "disp": "28 tablets",
+            "sig": "Take 1 tablet twice a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "benztropine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-024",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 42-year-old female on fluphenazine has mild parkinsonian tremor. Her psychiatrist wants an oral anticholinergic. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "choices": {
+            "A": "Rivastigmine 4.6 mg patch once a day",
+            "B": "Biperiden 2 mg/tab one tablet twice a day",
+            "C": "Pramipexole 0.125 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Biperiden 2 mg/tab one tablet twice a day",
+          "rationale": "**<u>Biperiden 2 mg/tab one tablet twice a day</u>**. Biperiden is available in the Philippines as the usual oral anticholinergic for extrapyramidal symptoms.",
+          "choiceRationales": {
+            "A": "A cholinesterase inhibitor that worsens extrapyramidal symptoms.",
+            "B": "A central antimuscarinic reduces drug-induced parkinsonism.",
+            "C": "A dopamine agonist that can worsen psychosis."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 42,
+            "sex": "Female",
+            "rx": "Biperiden hydrochloride 2 mg/tablet",
+            "disp": "28 tablets",
+            "sig": "Take 1 tablet twice a day after meals",
+            "refill": "No refill"
+          },
+          "rxDrug": "biperiden"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-025",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old male has Parkinson disease with tremor as the main symptom. He has no glaucoma, urinary retention or memory problems. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Trihexyphenidyl 2 mg/tab one tablet three times a day",
+            "B": "Haloperidol 5 mg/tab one tablet three times a day",
+            "C": "Donepezil 5 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Trihexyphenidyl 2 mg/tab one tablet three times a day",
+          "rationale": "**<u>Trihexyphenidyl 2 mg/tab one tablet three times a day</u>**. Anticholinergics are avoided in the elderly because of confusion and urinary retention.",
+          "choiceRationales": {
+            "A": "A central antimuscarinic reduces tremor in younger patients with tremor-dominant disease.",
+            "B": "A dopamine blocker that worsens parkinsonism.",
+            "C": "Increases acetylcholine and worsens tremor."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Male",
+            "rx": "Trihexyphenidyl hydrochloride 2 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet three times a day with meals",
+            "refill": "No refill"
+          },
+          "rxDrug": "trihexyphenidyl"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-026",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 64-year-old female has early Parkinson disease. Her neurologist wants a dopamine agonist that is available locally. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Chlorpromazine 50 mg/tab one tablet three times a day",
+            "B": "Piribedil 50 mg SR/tab one tablet three times a day",
+            "C": "Lacosamide 50 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Piribedil 50 mg SR/tab one tablet three times a day",
+          "rationale": "**<u>Piribedil 50 mg SR/tab one tablet three times a day</u>**. Piribedil, like other dopamine agonists, can cause sudden sleep episodes and impulse control problems.",
+          "choiceRationales": {
+            "A": "A dopamine blocker that worsens parkinsonism.",
+            "B": "A nonergot D2/D3 agonist with alpha-2 blocking action used in early Parkinson disease.",
+            "C": "A sodium channel antiseizure drug with no dopaminergic action."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 64,
+            "sex": "Female",
+            "rx": "Piribedil 50 mg sustained-release tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet three times a day after meals; swallow whole",
+            "refill": "No refill"
+          },
+          "rxDrug": "piribedil"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-027",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old male has early Parkinson disease and his neurologist wants to delay levodopa because he is still working. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Haloperidol 5 mg/tab one tablet three times a day",
+            "B": "Donepezil 5 mg/tab one tablet once a day",
+            "C": "Ropinirole 0.25 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Ropinirole 0.25 mg/tab one tablet three times a day",
+          "rationale": "**<u>Ropinirole 0.25 mg/tab one tablet three times a day</u>**. Ropinirole is metabolized by CYP1A2, so ciprofloxacin raises its levels.",
+          "choiceRationales": {
+            "A": "A dopamine blocker that worsens parkinsonism.",
+            "B": "A cholinesterase inhibitor that can worsen parkinsonian symptoms.",
+            "C": "A nonergot D2/D3 agonist controls early symptoms and delays levodopa-related dyskinesia."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Male",
+            "rx": "Ropinirole 0.25 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet three times a day; the dose is raised weekly by the doctor",
+            "refill": "No refill"
+          },
+          "rxDrug": "ropinirole"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-028",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 67-year-old female has essential tremor of both hands that makes writing hard. Propranolol is contraindicated because of asthma. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Carbidopa-levodopa 25/100 mg/tab one tablet three times a day",
+            "B": "Ethosuximide 250 mg/cap one capsule at bedtime",
+            "C": "Primidone 50 mg/tab one tablet at bedtime"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Primidone 50 mg/tab one tablet at bedtime",
+          "rationale": "**<u>Primidone 50 mg/tab one tablet at bedtime</u>**. Primidone causes sedation and unsteadiness, so it is started at a low dose at bedtime.",
+          "choiceRationales": {
+            "A": "Treats Parkinson disease, not essential tremor.",
+            "B": "A T-type calcium blocker for absence seizures with no effect on tremor.",
+            "C": "A barbiturate-related drug metabolized to phenobarbital and PEMA, first-line for essential tremor when beta blockers cannot be used."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 67,
+            "sex": "Female",
+            "rx": "Primidone 50 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet at bedtime; the dose is raised slowly by the doctor",
+            "refill": "No refill"
+          },
+          "rxDrug": "primidone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-029",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 10-year-old female weighing 30 kg has Lennox-Gastaut syndrome with frequent drop attacks despite valproate. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Carbamazepine 200 mg/tab one tablet twice a day",
+            "B": "Clobazam 10 mg/tab half a tablet twice a day",
+            "C": "Ethosuximide 250 mg/cap one capsule twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Clobazam 10 mg/tab half a tablet twice a day",
+          "rationale": "**<u>Clobazam 10 mg/tab half a tablet twice a day</u>**. Clobazam causes less sedation than 1,4-benzodiazepines but still causes tolerance and dependence.",
+          "choiceRationales": {
+            "A": "Can worsen atonic and absence seizures.",
+            "B": "A 1,5-benzodiazepine that enhances GABA-A and reduces drop attacks in Lennox-Gastaut syndrome.",
+            "C": "Treats absence seizures only."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 10,
+            "sex": "Female",
+            "rx": "Clobazam 10 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Give half a tablet (5 mg) twice a day; do not stop suddenly",
+            "refill": "No refill"
+          },
+          "rxDrug": "clobazam"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-030",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 14-year-old male has Lennox-Gastaut syndrome that failed several antiseizure drugs. His parents have signed consent about its risks. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Felbamate 400 mg/tab one tablet three times a day",
+            "B": "Ethosuximide 250 mg/cap one capsule three times a day",
+            "C": "Donepezil 5 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Felbamate 400 mg/tab one tablet three times a day",
+          "rationale": "**<u>Felbamate 400 mg/tab one tablet three times a day</u>**. Felbamate can cause aplastic anemia and liver failure, so it is reserved for refractory cases with monitoring.",
+          "choiceRationales": {
+            "A": "An NMDA receptor blocker and GABA enhancer reserved for refractory epilepsy.",
+            "B": "Treats absence seizures only.",
+            "C": "A cholinesterase inhibitor for dementia that does not control seizures."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 14,
+            "sex": "Male",
+            "rx": "Felbamate 400 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet three times a day; blood counts and liver tests every 2 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "felbamate"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ACV-031",
+          "subject": "PHARMA",
+          "topic": "Anticonvulsants",
+          "lectureLabel": "Anticonvulsants",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old female has focal seizures not controlled on two drugs. Her neurologist wants to add a GABA reuptake inhibitor. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Tiagabine 4 mg/tab one tablet once a day with food",
+            "B": "Ethosuximide 250 mg/cap one capsule once a day",
+            "C": "Pramipexole 0.125 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Tiagabine 4 mg/tab one tablet once a day with food",
+          "rationale": "**<u>Tiagabine 4 mg/tab one tablet once a day with food</u>**. Tiagabine can paradoxically cause seizures in patients without epilepsy.",
+          "choiceRationales": {
+            "A": "It blocks the GAT-1 transporter, raising synaptic GABA, as add-on therapy for focal seizures.",
+            "B": "Treats absence seizures only.",
+            "C": "A dopamine agonist for Parkinson disease that does not control seizures."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Female",
+            "rx": "Tiagabine hydrochloride 4 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day with food; the dose is raised weekly by the doctor",
+            "refill": "No refill"
+          },
+          "rxDrug": "tiagabine"
         }
       ]
     },

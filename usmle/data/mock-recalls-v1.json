@@ -6505,6 +6505,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-277",
+   "edition": "MOCK-RECALLS",
+   "item": 277,
+   "discipline": "Pharmacology",
+   "topic": "Methemoglobin reduction",
+   "stem": "After exposure to an oxidizing local anesthetic, erythrocytes accumulate hemoglobin containing ferric rather than ferrous iron. In normal erythrocytes, an NADH-dependent enzyme continuously reverses this oxidation. Which enzyme performs this protective function?",
+   "choices": {
+    "A": "Glutathione peroxidase",
+    "B": "Cytochrome b5 reductase",
+    "C": "Superoxide dismutase",
+    "D": "Glucose-6-phosphate dehydrogenase"
+   },
+   "key": "B",
+   "rationale": "NADH-dependent **<u>cytochrome b5 reductase</u>** is the predominant physiologic pathway for reducing methemoglobin iron (Fe3+) to the oxygen-binding ferrous form.",
+   "perChoice": {
+    "A": "Glutathione peroxidase reduces peroxides but does not constitute the main methemoglobin reduction pathway.",
+    "B": "Cytochrome b5 reductase transfers reducing equivalents to restore ferrous hemoglobin.",
+    "C": "Superoxide dismutase converts superoxide to hydrogen peroxide and oxygen.",
+    "D": "G6PD generates NADPH for antioxidant defense, but NADH-dependent cytochrome b5 reductase is the principal normal methemoglobin-reducing system."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-278",
+   "edition": "MOCK-RECALLS",
+   "item": 278,
+   "discipline": "Neuroanatomy",
+   "topic": "Cerebellar midline function",
+   "stem": "A patient has marked difficulty maintaining a seated posture and walks with a wide base. Finger-to-nose movement in each arm is relatively accurate, and strength is preserved. Imaging shows a focal cerebellar lesion. Which region best explains the predominant axial incoordination?",
+   "choices": {
+    "A": "Dentate nucleus",
+    "B": "Lateral cerebellar hemisphere",
+    "C": "Intermediate cerebellar hemisphere",
+    "D": "Cerebellar vermis"
+   },
+   "key": "D",
+   "rationale": "The **<u>cerebellar vermis</u>** preferentially coordinates axial and proximal musculature, posture, and gait. Midline dysfunction causes truncal ataxia.",
+   "perChoice": {
+    "A": "The dentate nucleus participates chiefly in coordination and planning of skilled movement.",
+    "B": "Lateral hemispheric lesions often cause ipsilateral limb dysmetria.",
+    "C": "Intermediate regions contribute to correction of ongoing limb movements.",
+    "D": "The vermis is important for axial posture and gait stability."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-279",
+   "edition": "MOCK-RECALLS",
+   "item": 279,
+   "discipline": "Microbiology",
+   "topic": "Tetanus toxin synaptic disinhibition",
+   "stem": "A neurotoxin transported retrogradely along peripheral motor axons reaches spinal interneurons, where it cleaves a vesicle-associated SNARE protein. Excitatory motor neurons then fire without normal restraint. Release of which neurotransmitters is reduced?",
+   "choices": {
+    "A": "Glycine and GABA",
+    "B": "Acetylcholine and dopamine",
+    "C": "Glutamate and aspartate",
+    "D": "Norepinephrine and serotonin"
+   },
+   "key": "A",
+   "rationale": "Tetanospasmin blocks vesicular release of **<u>glycine and GABA from inhibitory interneurons</u>**, causing disinhibition of motor neurons and spasticity.",
+   "perChoice": {
+    "A": "Glycine and GABA are major inhibitory neurotransmitters in the spinal cord.",
+    "B": "Acetylcholine is released at neuromuscular junctions; loss of inhibitory interneuron signaling is the key effect.",
+    "C": "Glutamate and aspartate are excitatory rather than the deficient inhibitory signals.",
+    "D": "Norepinephrine and serotonin are modulatory transmitters, not the principal affected interneuron pair."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-280",
+   "edition": "MOCK-RECALLS",
+   "item": 280,
+   "discipline": "Renal Physiology",
+   "topic": "Divalent cation transport in thick ascending limb",
+   "stem": "A substance selectively blocks NKCC2 in an isolated thick ascending limb. Sodium chloride reabsorption decreases and the normally lumen-positive transepithelial voltage dissipates. Which additional change occurs in this segment?",
+   "choices": {
+    "A": "Increased paracellular calcium reabsorption",
+    "B": "Increased transcellular glucose reabsorption",
+    "C": "Decreased paracellular magnesium reabsorption",
+    "D": "Decreased bicarbonate secretion by intercalated cells"
+   },
+   "key": "C",
+   "rationale": "NKCC2-dependent transport and potassium recycling generate a lumen-positive potential that drives **<u>paracellular calcium and magnesium reabsorption</u>**. Blocking this mechanism reduces divalent cation uptake.",
+   "perChoice": {
+    "A": "The positive lumen voltage drives passive calcium reabsorption; reducing it lowers rather than increases uptake.",
+    "B": "Glucose is principally reabsorbed in the proximal tubule.",
+    "C": "Loss of the positive voltage reduces paracellular magnesium reabsorption.",
+    "D": "Intercalated cells are in the distal nephron and collecting duct, not the thick ascending limb."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-281",
+   "edition": "MOCK-RECALLS",
+   "item": 281,
+   "discipline": "Immunology",
+   "topic": "Natural killer cell missing-self recognition",
+   "stem": "Two tumor cell lines express the same stress-induced activating ligands. A natural killer cell preferentially kills the line with markedly reduced surface MHC class I expression. Which change in NK-cell signaling accounts for this selectivity?",
+   "choices": {
+    "A": "Reduced inhibitory receptor signaling",
+    "B": "Reduced activating receptor signaling",
+    "C": "Increased T-cell receptor signaling",
+    "D": "Increased antigen-specific antibody production"
+   },
+   "key": "A",
+   "rationale": "Normal MHC I engages inhibitory NK-cell receptors. Reduced MHC I removes **<u>inhibitory signaling</u>**, permitting killing when activating signals are present.",
+   "perChoice": {
+    "A": "Loss of MHC I engagement reduces inhibitory signals and favors cytotoxicity.",
+    "B": "Reduced activating signaling would generally reduce killing.",
+    "C": "NK cells lack rearranged antigen-specific T-cell receptors.",
+    "D": "NK-cell cytotoxicity does not require antibody production in this experiment."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-282",
+   "edition": "MOCK-RECALLS",
+   "item": 282,
+   "discipline": "Pathology",
+   "topic": "CFTR in sweat duct epithelium",
+   "stem": "Epithelial cells from a patient's sweat ducts have a defect in apical chloride conductance. Secretory coils produce sweat normally, but subsequent ductal electrolyte recovery is impaired. Which sweat composition is expected?",
+   "choices": {
+    "A": "Decreased chloride concentration",
+    "B": "Increased glucose concentration",
+    "C": "Increased chloride concentration",
+    "D": "Decreased protein concentration"
+   },
+   "key": "C",
+   "rationale": "In sweat ducts, CFTR normally permits chloride reabsorption and facilitates sodium recovery. Dysfunction produces **<u>elevated sweat chloride</u>**.",
+   "perChoice": {
+    "A": "Impaired ductal chloride recovery increases rather than decreases final sweat chloride.",
+    "B": "Glucose concentration is not the defining consequence of CFTR dysfunction.",
+    "C": "Reduced salt reabsorption raises sweat chloride concentration.",
+    "D": "Sweat protein concentration does not directly reflect the chloride channel defect."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-283",
+   "edition": "MOCK-RECALLS",
+   "item": 283,
+   "discipline": "Biostatistics",
+   "topic": "Paired continuous outcomes",
+   "stem": "Investigators measure systolic blood pressure in the same 65 volunteers before and after an experimental intervention. The within-person differences are approximately normally distributed, and the goal is to test whether their mean differs from zero. Which statistical test is most appropriate?",
+   "choices": {
+    "A": "Chi-square test of independence",
+    "B": "Independent two-sample t test",
+    "C": "One-way independent ANOVA",
+    "D": "Paired t test"
+   },
+   "key": "D",
+   "rationale": "A **<u>paired t test</u>** evaluates the mean of within-subject differences for paired continuous measurements when relevant assumptions are met.",
+   "perChoice": {
+    "A": "Chi-square tests compare categorical counts rather than mean continuous changes.",
+    "B": "An independent t test ignores the pairing between measurements.",
+    "C": "Independent one-way ANOVA compares group means without accounting for repeated measurements in this design.",
+    "D": "The paired t test uses each participant's change as the observation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-284",
+   "edition": "MOCK-RECALLS",
+   "item": 284,
+   "discipline": "Genetics",
+   "topic": "Skewed X-chromosome inactivation",
+   "stem": "A woman heterozygous for an X-linked enzyme defect expresses unexpectedly low enzyme activity. Single-cell analysis demonstrates that most cells have transcriptionally silenced the X chromosome carrying the normal allele. Which mechanism accounts for the phenotype?",
+   "choices": {
+    "A": "Genomic anticipation",
+    "B": "Skewed X inactivation",
+    "C": "Paternal genomic imprinting",
+    "D": "Loss of heterozygosity"
+   },
+   "key": "B",
+   "rationale": "**<u>Skewed X-chromosome inactivation</u>** can cause a heterozygous individual to express an X-linked condition when the normal allele is inactive in most relevant cells.",
+   "perChoice": {
+    "A": "Anticipation describes increased severity or earlier onset across generations, often due to repeat expansion.",
+    "B": "Unequal inactivation of the two X chromosomes explains the predominance of mutant allele expression.",
+    "C": "Imprinting regulates expression based on parental origin, rather than random X silencing.",
+    "D": "Loss of heterozygosity entails loss or replacement of one allele, not the transcriptional silencing described."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-285",
+   "edition": "MOCK-RECALLS",
+   "item": 285,
+   "discipline": "Physiology",
+   "topic": "Alveolar ventilation calculation",
+   "stem": "During quiet breathing, a volunteer has a tidal volume of 500 mL, an anatomic dead-space volume of 150 mL, and a respiratory rate of 16/min. Assuming negligible additional alveolar dead space, what is the alveolar ventilation?",
+   "choices": {
+    "A": "2.4 L/min",
+    "B": "8.0 L/min",
+    "C": "5.6 L/min",
+    "D": "6.4 L/min"
+   },
+   "key": "C",
+   "rationale": "Alveolar ventilation = (tidal volume − dead space) × respiratory rate = 350 × 16 mL/min = **<u>5.6 L/min</u>**.",
+   "perChoice": {
+    "A": "2.4 L/min is dead-space ventilation (150 × 16).",
+    "B": "8.0 L/min is total minute ventilation (500 × 16).",
+    "C": "5.6 L/min is the volume reaching gas-exchanging alveoli per minute.",
+    "D": "6.4 L/min does not follow from the stated tidal and dead-space volumes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-286",
+   "edition": "MOCK-RECALLS",
+   "item": 286,
+   "discipline": "Pharmacology",
+   "topic": "Clopidogrel metabolic activation",
+   "stem": "An antiplatelet prodrug requires hepatic oxidation before its active metabolite inhibits a platelet ADP receptor. Inhibition of CYP2C19 markedly reduces active metabolite generation in a pharmacokinetic experiment. Which drug is affected?",
+   "choices": {
+    "A": "Clopidogrel",
+    "B": "Aspirin",
+    "C": "Ticagrelor",
+    "D": "Eptifibatide"
+   },
+   "key": "A",
+   "rationale": "**<u>Clopidogrel</u>** is a prodrug whose bioactivation involves CYP2C19; its active metabolite irreversibly inhibits platelet P2Y12 receptors.",
+   "perChoice": {
+    "A": "Clopidogrel requires metabolic activation before inhibiting P2Y12.",
+    "B": "Aspirin inhibits cyclooxygenase directly by acetylation.",
+    "C": "Ticagrelor directly inhibits P2Y12 and does not require bioactivation to exhibit activity.",
+    "D": "Eptifibatide directly inhibits GPIIb/IIIa."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-287",
+   "edition": "MOCK-RECALLS",
+   "item": 287,
+   "discipline": "Anatomy",
+   "topic": "Posterior duodenal ulcer vascular relation",
+   "stem": "An endoscopic examination reveals an ulcer penetrating the posterior wall of the proximal duodenum. During surgical control of the bleeding, the vessel normally passing posterior to the first duodenal segment is identified. Which artery is most likely involved?",
+   "choices": {
+    "A": "Right gastric artery",
+    "B": "Gastroduodenal artery",
+    "C": "Left gastroepiploic artery",
+    "D": "Inferior pancreaticoduodenal artery"
+   },
+   "key": "B",
+   "rationale": "The **<u>gastroduodenal artery</u>** passes posterior to the first part of the duodenum and can be eroded by a posterior duodenal ulcer.",
+   "perChoice": {
+    "A": "The right gastric artery runs mainly along the lesser gastric curvature.",
+    "B": "The gastroduodenal artery descends posterior to the first duodenal portion.",
+    "C": "The left gastroepiploic artery courses along the greater curvature near the spleen.",
+    "D": "The inferior pancreaticoduodenal artery supplies the distal duodenum and pancreatic head."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-288",
+   "edition": "MOCK-RECALLS",
+   "item": 288,
+   "discipline": "Endocrinology",
+   "topic": "Autonomous ACTH secretion",
+   "stem": "A patient has elevated cortisol and ACTH concentrations. A tumor outside the pituitary continues to express large quantities of proopiomelanocortin despite glucocorticoid exposure. Which physiological regulatory feature has been lost in the tumor?",
+   "choices": {
+    "A": "Mineralocorticoid stimulation by angiotensin II",
+    "B": "Positive feedback of estradiol on gonadotropins",
+    "C": "Osmotic regulation of vasopressin",
+    "D": "Glucocorticoid negative feedback on ACTH"
+   },
+   "key": "D",
+   "rationale": "An ectopic ACTH-producing tumor can secrete ACTH autonomously, escaping normal **<u>glucocorticoid negative feedback</u>** on hypothalamic CRH and pituitary ACTH.",
+   "perChoice": {
+    "A": "Angiotensin II regulates aldosterone rather than ACTH-producing tumor feedback.",
+    "B": "Estradiol-induced positive feedback is involved in the midcycle LH surge.",
+    "C": "Vasopressin is regulated by osmolality and effective circulating volume.",
+    "D": "Normal elevated cortisol suppresses ACTH, but autonomous tumor production is inadequately suppressed."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-289",
+   "edition": "MOCK-RECALLS",
+   "item": 289,
+   "discipline": "Microbiology",
+   "topic": "Gonococcal antigenic variation",
+   "stem": "Sequential isolates of a mucosal pathogen from the same host express different pilin structures, despite retaining the capacity to form adhesive pili. Genetic analysis demonstrates recombination between silent pilin gene segments and an expressed locus. Which bacterial strategy accounts for this finding?",
+   "choices": {
+    "A": "Quorum sensing",
+    "B": "Lysogenic conversion",
+    "C": "Efflux pump amplification",
+    "D": "Antigenic variation"
+   },
+   "key": "D",
+   "rationale": "Neisseria gonorrhoeae uses **<u>antigenic variation</u>** through pil gene conversion, altering pilus epitopes and evading previously generated adaptive immune responses.",
+   "perChoice": {
+    "A": "Quorum sensing regulates population-density-dependent gene expression.",
+    "B": "Lysogenic conversion introduces traits encoded by prophages.",
+    "C": "Efflux pump amplification enhances removal of antimicrobials.",
+    "D": "Recombination changes the pilin antigen without eliminating pilus formation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-290",
+   "edition": "MOCK-RECALLS",
+   "item": 290,
+   "discipline": "Biochemistry",
+   "topic": "Nonoxidative pentose phosphate pathway",
+   "stem": "Proliferating cells require large quantities of ribose-5-phosphate but relatively little additional NADPH. Isotope tracing shows that carbon from fructose-6-phosphate and glyceraldehyde-3-phosphate enters ribose-containing nucleotides. Which pathway allows this conversion?",
+   "choices": {
+    "A": "Nonoxidative pentose phosphate pathway",
+    "B": "Mitochondrial beta-oxidation",
+    "C": "Urea cycle",
+    "D": "Glycogenolysis"
+   },
+   "key": "A",
+   "rationale": "Reversible reactions of the **<u>nonoxidative pentose phosphate pathway</u>** interconvert glycolytic intermediates and pentose phosphates without requiring NADPH generation.",
+   "perChoice": {
+    "A": "Transketolase and transaldolase can generate pentose phosphates from glycolytic intermediates.",
+    "B": "Beta-oxidation degrades fatty acyl-CoA to acetyl-CoA.",
+    "C": "The urea cycle eliminates excess nitrogen.",
+    "D": "Glycogenolysis mobilizes glucose residues from glycogen, not the specified carbon rearrangements."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-291",
+   "edition": "MOCK-RECALLS",
+   "item": 291,
+   "discipline": "Pathology",
+   "topic": "Repair of ischemic myocardial injury",
+   "stem": "A region of myocardium is examined during healing after an ischemic infarct. Histology shows numerous nascent capillaries together with proliferating spindle cells depositing a loose extracellular matrix between residual inflammatory cells. Which repair process is occurring?",
+   "choices": {
+    "A": "Coagulative necrosis",
+    "B": "Dystrophic calcification",
+    "C": "Granulation tissue formation",
+    "D": "Mature scar remodeling"
+   },
+   "key": "C",
+   "rationale": "**<u>Granulation tissue</u>** consists of new vessels, fibroblasts, and loose provisional matrix, which develop before maturation into a collagenous scar.",
+   "perChoice": {
+    "A": "Coagulative necrosis is the initial ischemic injury rather than the vascularized repair phase.",
+    "B": "Dystrophic calcification forms mineral deposits in damaged tissues.",
+    "C": "Angiogenesis and proliferating fibroblasts are characteristic of granulation tissue.",
+    "D": "A mature dense scar has fewer vessels and more organized collagen."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-292",
+   "edition": "MOCK-RECALLS",
+   "item": 292,
+   "discipline": "Biostatistics",
+   "topic": "Type I error",
+   "stem": "A study evaluates a therapy whose true treatment effect is zero. The prespecified statistical decision rule nonetheless rejects the null hypothesis. Which statistical error has occurred?",
+   "choices": {
+    "A": "Type II error",
+    "B": "Type I error",
+    "C": "Sampling frame error",
+    "D": "Measurement error"
+   },
+   "key": "B",
+   "rationale": "A **<u>Type I error</u>** is rejection of a true null hypothesis, corresponding to a false-positive statistical conclusion.",
+   "perChoice": {
+    "A": "A Type II error is failure to reject a false null hypothesis.",
+    "B": "Rejecting a true null is a Type I error.",
+    "C": "Sampling frame error concerns the population available for recruitment.",
+    "D": "Measurement error concerns inaccurate or imprecise observations."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-293",
+   "edition": "MOCK-RECALLS",
+   "item": 293,
+   "discipline": "Anatomy",
+   "topic": "Pudendal nerve sensory and motor supply",
+   "stem": "A regional nerve lesion affects perineal cutaneous sensation and voluntary contraction of the external anal sphincter. Parasympathetically mediated bladder emptying is relatively preserved. Which nerve is injured?",
+   "choices": {
+    "A": "Pudendal nerve",
+    "B": "Pelvic splanchnic nerve",
+    "C": "Hypogastric nerve",
+    "D": "Obturator nerve"
+   },
+   "key": "A",
+   "rationale": "The **<u>pudendal nerve (S2–S4)</u>** carries somatic sensory fibers from the perineum and somatic motor fibers to external urethral and anal sphincters.",
+   "perChoice": {
+    "A": "Pudendal injury can impair perineal sensation and voluntary sphincter control.",
+    "B": "Pelvic splanchnic nerves provide parasympathetic pelvic innervation, including detrusor contraction.",
+    "C": "Hypogastric nerves convey predominantly sympathetic pelvic pathways.",
+    "D": "The obturator nerve supplies medial thigh muscles and sensation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-294",
+   "edition": "MOCK-RECALLS",
+   "item": 294,
+   "discipline": "Hematology",
+   "topic": "Beta-thalassemia trait and hemoglobin fractions",
+   "stem": "A young adult has microcytosis out of proportion to mild anemia, with normal ferritin and a relatively high red cell count. Hemoglobin fractionation demonstrates reduced beta-globin production. Which hemoglobin fraction is characteristically elevated in uncomplicated beta-thalassemia trait?",
+   "choices": {
+    "A": "Hb Bart's",
+    "B": "HbH",
+    "C": "HbS",
+    "D": "HbA2"
+   },
+   "key": "D",
+   "rationale": "Beta-thalassemia trait commonly shows **<u>increased HbA2 (α2δ2)</u>** with microcytosis and mild or absent anemia.",
+   "perChoice": {
+    "A": "Hb Bart's consists of gamma-chain tetramers, associated with alpha-thalassemia.",
+    "B": "HbH consists of beta-chain tetramers in alpha-thalassemia.",
+    "C": "HbS contains a beta-globin structural variant and is not the characteristic fraction here.",
+    "D": "HbA2 is typically elevated in beta-thalassemia trait."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-295",
+   "edition": "MOCK-RECALLS",
+   "item": 295,
+   "discipline": "Pharmacology",
+   "topic": "Sucralfate mucosal barrier",
+   "stem": "In an experimental gastric ulcer model, a medication forms a viscous adherent complex in an acidic environment. It localizes to the ulcer base and reduces contact with acid and pepsin without substantially suppressing gastric acid secretion. Which medication has this action?",
+   "choices": {
+    "A": "Famotidine",
+    "B": "Omeprazole",
+    "C": "Sucralfate",
+    "D": "Misoprostol"
+   },
+   "key": "C",
+   "rationale": "**<u>Sucralfate</u>** forms a protective adherent barrier over damaged mucosa in acidic conditions, limiting exposure to luminal acid and pepsin.",
+   "perChoice": {
+    "A": "Famotidine reduces histamine-mediated gastric acid secretion.",
+    "B": "Omeprazole inhibits the parietal cell H+/K+ ATPase.",
+    "C": "Sucralfate adheres to ulcerated tissue and provides localized physical protection.",
+    "D": "Misoprostol is a prostaglandin analogue that promotes mucosal defense and reduces acid secretion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-296",
+   "edition": "MOCK-RECALLS",
+   "item": 296,
+   "discipline": "Behavioral Science",
+   "topic": "Exposure and extinction",
+   "stem": "In a supervised behavioral intervention, a person repeatedly encounters a previously feared but currently safe cue without the anticipated adverse event. The conditioned fear response progressively diminishes. Which learning process best accounts for this change?",
+   "choices": {
+    "A": "Stimulus generalization",
+    "B": "Extinction learning",
+    "C": "Sensitization",
+    "D": "Positive punishment"
+   },
+   "key": "B",
+   "rationale": "**<u>Extinction learning</u>** weakens a previously conditioned response through repeated presentation of the conditioned stimulus without the anticipated unconditioned stimulus.",
+   "perChoice": {
+    "A": "Generalization extends a learned response to similar stimuli.",
+    "B": "Repeated safe encounters without the feared consequence support extinction learning.",
+    "C": "Sensitization increases responsiveness to stimulation.",
+    "D": "Positive punishment reduces a behavior by adding an aversive consequence."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
   }
  ]
 }

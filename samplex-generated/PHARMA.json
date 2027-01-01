@@ -39538,6 +39538,1196 @@
             "sig": "Take 1 tablet once a day",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-001",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 64-year-old male has stable angina on exertion twice a week despite a beta blocker. He takes no sildenafil. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Nitroglycerin 0.4 mg sublingual tablet, one tablet three times a day",
+            "B": "Dipyridamole 75 mg/tab one tablet three times a day",
+            "C": "Isosorbide mononitrate 30 mg ER/tab one tablet once a day in the morning"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Isosorbide mononitrate 30 mg ER/tab one tablet once a day in the morning",
+          "rationale": "**<u>Isosorbide mononitrate 30 mg ER/tab one tablet once a day in the morning</u>**. A daily nitrate-free period prevents nitrate tolerance; headache is the most common side effect.",
+          "choiceRationales": {
+            "A": "Sublingual nitroglycerin is for relief of attacks, not regular prevention.",
+            "B": "Can cause coronary steal and worsen exertional angina.",
+            "C": "A long-acting nitrate releases nitric oxide, dilating veins to cut preload; once-daily morning dosing leaves a nitrate-free interval at night."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 64,
+            "sex": "Male",
+            "rx": "Isosorbide mononitrate 30 mg extended-release tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet every morning; do not crush; never take with sildenafil or tadalafil",
+            "refill": "No refill"
+          },
+          "rxDrug": "isosorbide mononitrate"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-002",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old female has stable angina and wants a tablet to put under her tongue when chest pain starts. She takes no PDE-5 inhibitors. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Trimetazidine 35 mg MR/tab one tablet at onset of chest pain",
+            "B": "Isosorbide dinitrate 5 mg sublingual tablet, one tablet under the tongue at onset of chest pain",
+            "C": "Clopidogrel 75 mg/tab one tablet at onset of chest pain"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Isosorbide dinitrate 5 mg sublingual tablet, one tablet under the tongue at onset of chest pain",
+          "rationale": "**<u>Isosorbide dinitrate 5 mg sublingual tablet, one tablet under the tongue at onset of chest pain</u>**. Patients sit when taking sublingual nitrates because of dizziness from hypotension.",
+          "choiceRationales": {
+            "A": "A metabolic agent that works over weeks, not for acute relief.",
+            "B": "A sublingual nitrate avoids first-pass metabolism and relieves angina within minutes.",
+            "C": "An antiplatelet that does not relieve an attack."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Female",
+            "rx": "Isosorbide dinitrate 5 mg sublingual tablet",
+            "disp": "10 tablets",
+            "sig": "Place 1 tablet under the tongue at the start of chest pain while seated; if pain persists after 5 minutes, call for emergency help",
+            "refill": "No refill"
+          },
+          "rxDrug": "isosorbide dinitrate"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-003",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old male was just diagnosed with stable angina and needs a reliever to carry at all times. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Nitroglycerin 0.4 mg sublingual tablet, one tablet every 5 minutes as needed, up to 3",
+            "B": "Isosorbide mononitrate 30 mg ER/tab one tablet as needed",
+            "C": "Ranolazine 500 mg ER/tab one tablet as needed"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Nitroglycerin 0.4 mg sublingual tablet, one tablet every 5 minutes as needed, up to 3",
+          "rationale": "**<u>Nitroglycerin 0.4 mg sublingual tablet, one tablet every 5 minutes as needed, up to 3</u>**. Nitroglycerin tablets lose potency with light and air, so they are kept in the original glass bottle.",
+          "choiceRationales": {
+            "A": "Fast venodilation lowers preload and relieves angina in 1 to 3 minutes.",
+            "B": "A slow extended-release prophylactic, useless for an acute attack.",
+            "C": "A chronic antianginal that does not relieve an acute attack."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Male",
+            "rx": "Nitroglycerin 0.4 mg sublingual tablet",
+            "disp": "25 tablets (in original glass bottle)",
+            "sig": "Place 1 tablet under the tongue at the start of chest pain; may repeat every 5 minutes up to 3 tablets; call emergency help if pain persists after the first",
+            "refill": "No refill"
+          },
+          "rxDrug": "nitroglycerin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-004",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 58-year-old male had a drug-eluting stent placed for NSTEMI and is on aspirin. He has no bleeding history. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Clopidogrel 75 mg/tab one tablet once a day",
+            "B": "Warfarin 5 mg/tab one tablet once a day",
+            "C": "Ezetimibe 10 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Clopidogrel 75 mg/tab one tablet once a day",
+          "rationale": "**<u>Clopidogrel 75 mg/tab one tablet once a day</u>**. Clopidogrel is a prodrug activated by CYP2C19; poor metabolizers and omeprazole reduce its effect.",
+          "choiceRationales": {
+            "A": "A P2Y12 ADP receptor blocker, with aspirin, prevents stent thrombosis.",
+            "B": "An anticoagulant that does not prevent platelet-rich stent thrombosis.",
+            "C": "A lipid drug with no antiplatelet action."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 58,
+            "sex": "Male",
+            "rx": "Clopidogrel bisulfate 75 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day with aspirin for 12 months; do not stop without asking the cardiologist",
+            "refill": "No refill"
+          },
+          "rxDrug": "clopidogrel"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-005",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 72-year-old female has stable angina still limiting her despite a beta blocker and a nitrate. Her blood pressure is already low at 100/60 mm Hg. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Diltiazem 60 mg/tab one tablet three times a day",
+            "B": "Trimetazidine 35 mg MR/tab one tablet twice a day with meals",
+            "C": "Nicorandil 10 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Trimetazidine 35 mg MR/tab one tablet twice a day with meals",
+          "rationale": "**<u>Trimetazidine 35 mg MR/tab one tablet twice a day with meals</u>**. Trimetazidine can cause or worsen parkinsonism and is avoided in Parkinson disease.",
+          "choiceRationales": {
+            "A": "Lowers blood pressure further and adds to beta blocker bradycardia.",
+            "B": "A metabolic agent that shifts heart metabolism from fatty acid to glucose oxidation, easing angina without lowering blood pressure.",
+            "C": "A vasodilator that lowers her already low blood pressure."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 72,
+            "sex": "Female",
+            "rx": "Trimetazidine dihydrochloride 35 mg modified-release tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day with breakfast and dinner",
+            "refill": "No refill"
+          },
+          "rxDrug": "trimetazidine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-006",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old male with coronary disease has LDL of 95 mg/dL on maximum-dose atorvastatin. His target is below 55 mg/dL. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Niacin 500 mg ER/tab one tablet at bedtime",
+            "B": "Ezetimibe 10 mg/tab one tablet once a day",
+            "C": "Gemfibrozil 600 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Ezetimibe 10 mg/tab one tablet once a day",
+          "rationale": "**<u>Ezetimibe 10 mg/tab one tablet once a day</u>**. Ezetimibe added to a statin reduced cardiovascular events in IMPROVE-IT.",
+          "choiceRationales": {
+            "A": "Raises HDL but did not reduce events on top of a statin.",
+            "B": "It blocks NPC1L1 in the intestine, lowering cholesterol absorption and adding about 20% LDL lowering.",
+            "C": "Mainly lowers triglycerides and raises myopathy risk with statins."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Male",
+            "rx": "Ezetimibe 10 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day with his statin",
+            "refill": "No refill"
+          },
+          "rxDrug": "ezetimibe"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-007",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 62-year-old male has heart failure with reduced ejection fraction in sinus rhythm with a resting heart rate of 80/min despite maximum tolerated beta blocker. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ivabradine 5 mg/tab one tablet twice a day with meals",
+            "B": "Verapamil 80 mg/tab one tablet three times a day",
+            "C": "Diltiazem 60 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Ivabradine 5 mg/tab one tablet twice a day with meals",
+          "rationale": "**<u>Ivabradine 5 mg/tab one tablet twice a day with meals</u>**. Ivabradine needs sinus rhythm and commonly causes phosphenes (luminous flashes).",
+          "choiceRationales": {
+            "A": "It blocks the If (funny) current in the SA node, lowering heart rate without affecting contractility.",
+            "B": "A negative inotrope that worsens heart failure.",
+            "C": "A negative inotrope that worsens heart failure."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 62,
+            "sex": "Male",
+            "rx": "Ivabradine 5 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day with meals; report flashes of light in vision",
+            "refill": "No refill"
+          },
+          "rxDrug": "ivabradine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-008",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old female has nonvalvular atrial fibrillation with a CHA2DS2-VASc score of 4. Her creatinine clearance is 60 mL/min. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Dabigatran 150 mg/cap one capsule twice a day",
+            "B": "Clopidogrel 75 mg/tab one tablet once a day",
+            "C": "Cilostazol 100 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Dabigatran 150 mg/cap one capsule twice a day",
+          "rationale": "**<u>Dabigatran 150 mg/cap one capsule twice a day</u>**. Idarucizumab reverses dabigatran; opening the capsule raises absorption and bleeding.",
+          "choiceRationales": {
+            "A": "A direct thrombin inhibitor prevents stroke in atrial fibrillation.",
+            "B": "Antiplatelets are much weaker than anticoagulants for AF stroke prevention.",
+            "C": "A PDE3 inhibitor for claudication with no role in AF."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Female",
+            "rx": "Dabigatran etexilate 150 mg/capsule",
+            "disp": "60 capsules",
+            "sig": "Take 1 capsule twice a day with water; swallow whole, do not open",
+            "refill": "No refill"
+          },
+          "rxDrug": "dabigatran"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-009",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old female has vasospastic (Prinzmetal) angina with chest pain at rest in the early morning. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Propranolol 40 mg/tab one tablet twice a day",
+            "B": "Diltiazem 60 mg/tab one tablet three times a day",
+            "C": "Clopidogrel 75 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Diltiazem 60 mg/tab one tablet three times a day",
+          "rationale": "**<u>Diltiazem 60 mg/tab one tablet three times a day</u>**. Calcium channel blockers are first-line for vasospastic angina; beta blockers are avoided.",
+          "choiceRationales": {
+            "A": "A nonselective beta blocker can worsen coronary spasm.",
+            "B": "A nondihydropyridine calcium channel blocker relieves coronary vasospasm.",
+            "C": "An antiplatelet that does not prevent spasm."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Female",
+            "rx": "Diltiazem hydrochloride 60 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet three times a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "diltiazem"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-010",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old male has very high triglycerides and low HDL and cannot take fibrates. His doctor adds extended-release niacin. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Cholestyramine 4 g sachet, one sachet twice a day",
+            "B": "Niacin 500 mg ER/tab one tablet at bedtime",
+            "C": "Ezetimibe 10 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Niacin 500 mg ER/tab one tablet at bedtime",
+          "rationale": "**<u>Niacin 500 mg ER/tab one tablet at bedtime</u>**. Niacin flushing is prostaglandin-mediated and reduced by aspirin; it can raise glucose and uric acid.",
+          "choiceRationales": {
+            "A": "Bile acid resins can raise triglycerides.",
+            "B": "It inhibits lipolysis in fat tissue, reducing VLDL and raising HDL.",
+            "C": "Lowers LDL with little effect on triglycerides or HDL."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Male",
+            "rx": "Niacin 500 mg extended-release tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet at bedtime after a low-fat snack; take aspirin 30 minutes before to reduce flushing",
+            "refill": "No refill"
+          },
+          "rxDrug": "niacin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-011",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 48-year-old male has triglycerides of 700 mg/dL with a risk of pancreatitis. His kidney function is normal. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Fenofibrate 160 mg/tab one tablet once a day with a meal",
+            "B": "Cholestyramine 4 g sachet, one sachet twice a day",
+            "C": "Ezetimibe 10 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Fenofibrate 160 mg/tab one tablet once a day with a meal",
+          "rationale": "**<u>Fenofibrate 160 mg/tab one tablet once a day with a meal</u>**. Fibrates raise gallstone risk; fenofibrate interacts less with statins than gemfibrozil.",
+          "choiceRationales": {
+            "A": "A PPAR-alpha agonist increases lipoprotein lipase and lowers triglycerides.",
+            "B": "Can raise triglycerides and worsen pancreatitis risk.",
+            "C": "Has little effect on triglycerides."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 48,
+            "sex": "Male",
+            "rx": "Fenofibrate 160 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day with a meal; avoid alcohol",
+            "refill": "No refill"
+          },
+          "rxDrug": "fenofibrate"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-012",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old female has a deep vein thrombosis of the calf. She will start warfarin and needs bridging anticoagulation at home. She weighs 60 kg and has normal kidney function. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Enoxaparin 60 mg/0.6 mL prefilled syringe, inject subcutaneously every 12 hours",
+            "B": "Aspirin 80 mg/tab one tablet once a day",
+            "C": "Clopidogrel 75 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Enoxaparin 60 mg/0.6 mL prefilled syringe, inject subcutaneously every 12 hours",
+          "rationale": "**<u>Enoxaparin 60 mg/0.6 mL prefilled syringe, inject subcutaneously every 12 hours</u>**. Warfarin takes days to work and is initially procoagulant (protein C falls first), so heparin overlaps it.",
+          "choiceRationales": {
+            "A": "A low molecular weight heparin inhibits factor Xa; 1 mg/kg every 12 hours covers the days before warfarin works.",
+            "B": "An antiplatelet is inadequate for DVT treatment.",
+            "C": "An antiplatelet is inadequate for DVT treatment."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Female",
+            "rx": "Enoxaparin sodium 60 mg/0.6 mL prefilled syringe",
+            "disp": "10 syringes",
+            "sig": "Inject 60 mg under the skin of the abdomen every 12 hours until the INR is 2 to 3 for 24 hours",
+            "refill": "No refill"
+          },
+          "rxDrug": "enoxaparin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-013",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old male had a STEMI treated with a stent. He is 75 kg and has never had a stroke or TIA. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Warfarin 5 mg/tab one tablet once a day",
+            "B": "Prasugrel 10 mg/tab one tablet once a day",
+            "C": "Dipyridamole 75 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Prasugrel 10 mg/tab one tablet once a day",
+          "rationale": "**<u>Prasugrel 10 mg/tab one tablet once a day</u>**. Prasugrel is contraindicated after stroke or TIA and used cautiously above 75 years or below 60 kg.",
+          "choiceRationales": {
+            "A": "Does not prevent stent thrombosis.",
+            "B": "An irreversible P2Y12 blocker with faster and more consistent activation than clopidogrel.",
+            "C": "A weak antiplatelet not used after stenting."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Male",
+            "rx": "Prasugrel 10 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day with aspirin; do not stop without asking the cardiologist",
+            "refill": "No refill"
+          },
+          "rxDrug": "prasugrel"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-014",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old female has type 2 diabetes with LDL of 160 mg/dL. She takes no other lipid drugs. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Rosuvastatin 20 mg/tab one tablet once a day",
+            "B": "Niacin 500 mg ER/tab one tablet at bedtime",
+            "C": "Gemfibrozil 600 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Rosuvastatin 20 mg/tab one tablet once a day",
+          "rationale": "**<u>Rosuvastatin 20 mg/tab one tablet once a day</u>**. Rosuvastatin has a long half-life so it can be taken any time; it is hydrophilic and not CYP3A4 metabolized.",
+          "choiceRationales": {
+            "A": "A high-intensity statin blocks HMG-CoA reductase and lowers LDL by about 50%.",
+            "B": "Worsens glucose control and adds no event benefit.",
+            "C": "Mainly lowers triglycerides."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Female",
+            "rx": "Rosuvastatin calcium 20 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day at any time of day",
+            "refill": "No refill"
+          },
+          "rxDrug": "rosuvastatin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-015",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 68-year-old male has chronic stable angina despite a beta blocker and a nitrate. His QTc is normal and he takes no clarithromycin. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ranolazine 500 mg ER/tab one tablet twice a day",
+            "B": "Isosorbide dinitrate 5 mg sublingual tablet, one tablet twice a day",
+            "C": "Dipyridamole 75 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Ranolazine 500 mg ER/tab one tablet twice a day",
+          "rationale": "**<u>Ranolazine 500 mg ER/tab one tablet twice a day</u>**. Ranolazine prolongs the QT interval and is a CYP3A4 substrate.",
+          "choiceRationales": {
+            "A": "It blocks the late sodium current, reducing calcium overload and diastolic wall tension.",
+            "B": "A reliever, not a maintenance add-on.",
+            "C": "Can cause coronary steal."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 68,
+            "sex": "Male",
+            "rx": "Ranolazine 500 mg extended-release tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day; swallow whole",
+            "refill": "No refill"
+          },
+          "rxDrug": "ranolazine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-016",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 63-year-old female has an NSTEMI treated medically. She has no bleeding history or prior intracranial bleed. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Warfarin 5 mg/tab one tablet once a day",
+            "B": "Cilostazol 100 mg/tab one tablet twice a day",
+            "C": "Ticagrelor 90 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Ticagrelor 90 mg/tab one tablet twice a day",
+          "rationale": "**<u>Ticagrelor 90 mg/tab one tablet twice a day</u>**. Ticagrelor causes dyspnea through adenosine; aspirin above 100 mg reduces its effect.",
+          "choiceRationales": {
+            "A": "An anticoagulant that does not replace antiplatelet therapy in ACS.",
+            "B": "A claudication drug with no role in ACS.",
+            "C": "A reversible P2Y12 blocker that does not need activation and reduced death more than clopidogrel."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 63,
+            "sex": "Female",
+            "rx": "Ticagrelor 90 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day with low-dose aspirin (not above 100 mg)",
+            "refill": "No refill"
+          },
+          "rxDrug": "ticagrelor"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-017",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male has a provoked deep vein thrombosis after a long flight. His kidney function is normal. Choose the most appropriate drug and write a complete prescription good for 3 weeks.",
+          "choices": {
+            "A": "Aspirin 80 mg/tab one tablet once a day",
+            "B": "Clopidogrel 75 mg/tab one tablet once a day",
+            "C": "Rivaroxaban 15 mg/tab one tablet twice a day with food"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Rivaroxaban 15 mg/tab one tablet twice a day with food",
+          "rationale": "**<u>Rivaroxaban 15 mg/tab one tablet twice a day with food</u>**. Rivaroxaban 15 and 20 mg tablets are taken with food for full absorption.",
+          "choiceRationales": {
+            "A": "Too weak for DVT treatment.",
+            "B": "Too weak for DVT treatment.",
+            "C": "A direct factor Xa inhibitor treats DVT without injections or INR monitoring."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Male",
+            "rx": "Rivaroxaban 15 mg/tablet",
+            "disp": "42 tablets",
+            "sig": "Take 1 tablet twice a day with food for 21 days, then 20 mg once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "rivaroxaban"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-018",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old female has high LDL and is planning pregnancy. Her doctor avoids statins. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Rosuvastatin 20 mg/tab one tablet once a day",
+            "B": "Niacin 500 mg ER/tab one tablet at bedtime",
+            "C": "Cholestyramine 4 g sachet, one sachet twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Cholestyramine 4 g sachet, one sachet twice a day",
+          "rationale": "**<u>Cholestyramine 4 g sachet, one sachet twice a day</u>**. Bile acid resins bind other drugs and fat-soluble vitamins; they can raise triglycerides.",
+          "choiceRationales": {
+            "A": "Statins are avoided in pregnancy.",
+            "B": "Not preferred in pregnancy.",
+            "C": "A bile acid resin is not absorbed and is safe in pregnancy; it binds bile acids so the liver uses cholesterol to make more."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Female",
+            "rx": "Cholestyramine 4 g powder sachet",
+            "disp": "60 sachets",
+            "sig": "Mix 1 sachet in water and drink twice a day with meals; take other drugs 1 hour before or 4 hours after",
+            "refill": "No refill"
+          },
+          "rxDrug": "cholestyramine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-019",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old male has stable angina and COPD with mild airflow limitation. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Propranolol 40 mg/tab one tablet twice a day",
+            "B": "Bisoprolol 5 mg/tab one tablet once a day",
+            "C": "Nitroglycerin 0.4 mg sublingual tablet three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Bisoprolol 5 mg/tab one tablet once a day",
+          "rationale": "**<u>Bisoprolol 5 mg/tab one tablet once a day</u>**. Cardioselective beta blockers are acceptable in COPD.",
+          "choiceRationales": {
+            "A": "A nonselective beta blocker can cause bronchospasm.",
+            "B": "A highly beta-1 selective blocker reduces angina with little effect on the airways.",
+            "C": "A reliever, not a regular preventive."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Male",
+            "rx": "Bisoprolol fumarate 5 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day; do not stop suddenly",
+            "refill": "No refill"
+          },
+          "rxDrug": "bisoprolol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-020",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old female has borderline high LDL and moderate cardiovascular risk. She takes no CYP3A4 inhibitors. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Gemfibrozil 600 mg/tab one tablet twice a day",
+            "B": "Niacin 500 mg ER/tab one tablet at bedtime",
+            "C": "Simvastatin 20 mg/tab one tablet at night"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Simvastatin 20 mg/tab one tablet at night",
+          "rationale": "**<u>Simvastatin 20 mg/tab one tablet at night</u>**. Short half-life statins like simvastatin are taken at night; CYP3A4 inhibitors raise myopathy risk.",
+          "choiceRationales": {
+            "A": "A fibrate that mainly lowers triglycerides, not LDL.",
+            "B": "Adds flushing and no outcome benefit.",
+            "C": "A moderate-intensity statin taken at night, when cholesterol synthesis peaks."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Female",
+            "rx": "Simvastatin 20 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet every evening; avoid grapefruit juice",
+            "refill": "No refill"
+          },
+          "rxDrug": "simvastatin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-021",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 68-year-old male had a noncardioembolic ischemic stroke and cannot take clopidogrel. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Warfarin 5 mg/tab one tablet once a day",
+            "B": "Aspirin 25 mg + dipyridamole 200 mg ER/cap one capsule twice a day",
+            "C": "Cilostazol 100 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Aspirin 25 mg + dipyridamole 200 mg ER/cap one capsule twice a day",
+          "rationale": "**<u>Aspirin 25 mg + dipyridamole 200 mg ER/cap one capsule twice a day</u>**. Dipyridamole often causes headache at the start.",
+          "choiceRationales": {
+            "A": "An anticoagulant reserved for cardioembolic stroke.",
+            "B": "Dipyridamole inhibits PDE and adenosine uptake, adding to aspirin for secondary stroke prevention.",
+            "C": "A claudication drug, not a standard stroke prevention option here."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 68,
+            "sex": "Male",
+            "rx": "Aspirin 25 mg + Dipyridamole 200 mg extended-release capsule",
+            "disp": "60 capsules",
+            "sig": "Take 1 capsule twice a day; swallow whole",
+            "refill": "No refill"
+          },
+          "rxDrug": "dipyridamole-aspirin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-022",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 65-year-old male has intermittent claudication at 200 meters. He has no heart failure. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Isosorbide mononitrate 30 mg ER/tab one tablet once a day",
+            "B": "Nitroglycerin 0.4 mg sublingual tablet as needed",
+            "C": "Cilostazol 100 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Cilostazol 100 mg/tab one tablet twice a day",
+          "rationale": "**<u>Cilostazol 100 mg/tab one tablet twice a day</u>**. Cilostazol is contraindicated in heart failure, like other PDE3 inhibitors.",
+          "choiceRationales": {
+            "A": "An antianginal with no proven effect on claudication.",
+            "B": "A sublingual angina reliever with no effect on leg claudication.",
+            "C": "A PDE3 inhibitor dilates vessels and inhibits platelets, improving walking distance."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 65,
+            "sex": "Male",
+            "rx": "Cilostazol 100 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day, 30 minutes before or 2 hours after breakfast and dinner",
+            "refill": "No refill"
+          },
+          "rxDrug": "cilostazol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-023",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old female has triglycerides of 600 mg/dL. She takes no statin. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Cholestyramine 4 g sachet, one sachet twice a day",
+            "B": "Gemfibrozil 600 mg/tab one tablet twice a day 30 minutes before meals",
+            "C": "Ezetimibe 10 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Gemfibrozil 600 mg/tab one tablet twice a day 30 minutes before meals",
+          "rationale": "**<u>Gemfibrozil 600 mg/tab one tablet twice a day 30 minutes before meals</u>**. Gemfibrozil inhibits statin glucuronidation and raises myopathy risk when combined.",
+          "choiceRationales": {
+            "A": "A bile acid resin that can raise triglycerides further.",
+            "B": "A fibrate that activates PPAR-alpha and lipoprotein lipase.",
+            "C": "Lowers LDL but has little effect on triglycerides."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Female",
+            "rx": "Gemfibrozil 600 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day 30 minutes before breakfast and dinner",
+            "refill": "No refill"
+          },
+          "rxDrug": "gemfibrozil"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-024",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male has high LDL and cannot tolerate statins because of muscle pain. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Colestipol 1 g/tab two tablets twice a day",
+            "B": "Simvastatin 20 mg/tab one tablet at night",
+            "C": "Rosuvastatin 20 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Colestipol 1 g/tab two tablets twice a day",
+          "rationale": "**<u>Colestipol 1 g/tab two tablets twice a day</u>**. Colestipol tablets are swallowed whole with water and cause constipation.",
+          "choiceRationales": {
+            "A": "A bile acid sequestrant that is not absorbed lowers LDL.",
+            "B": "Statins cause his muscle pain.",
+            "C": "Statins cause his muscle pain."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Male",
+            "rx": "Colestipol hydrochloride 1 g/tablet",
+            "disp": "120 tablets",
+            "sig": "Take 2 tablets twice a day with plenty of water; take other drugs 1 hour before or 4 hours after",
+            "refill": "No refill"
+          },
+          "rxDrug": "colestipol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-025",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old female had a TIA and cannot take aspirin or clopidogrel. Her blood count is normal. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Warfarin 5 mg/tab one tablet once a day",
+            "B": "Cilostazol 100 mg/tab one tablet twice a day",
+            "C": "Ticlopidine 250 mg/tab one tablet twice a day with food"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Ticlopidine 250 mg/tab one tablet twice a day with food",
+          "rationale": "**<u>Ticlopidine 250 mg/tab one tablet twice a day with food</u>**. Ticlopidine can cause neutropenia, TTP and aplastic anemia, so blood counts are monitored.",
+          "choiceRationales": {
+            "A": "Not used for noncardioembolic TIA.",
+            "B": "A PDE3 inhibitor for claudication, not secondary stroke prevention.",
+            "C": "A P2Y12 blocker for stroke prevention when other antiplatelets cannot be used."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Female",
+            "rx": "Ticlopidine hydrochloride 250 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day with food; blood count every 2 weeks for 3 months",
+            "refill": "No refill"
+          },
+          "rxDrug": "ticlopidine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-026",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 80-year-old male has nonvalvular atrial fibrillation. He weighs 58 kg and his creatinine is 1.6 mg/dL. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Apixaban 5 mg/tab one tablet twice a day",
+            "B": "Apixaban 2.5 mg/tab one tablet twice a day",
+            "C": "Aspirin 80 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Apixaban 2.5 mg/tab one tablet twice a day",
+          "rationale": "**<u>Apixaban 2.5 mg/tab one tablet twice a day</u>**. Apixaban has the least renal clearance among the DOACs and the lowest bleeding rates.",
+          "choiceRationales": {
+            "A": "He meets all 3 criteria for the reduced dose.",
+            "B": "A factor Xa inhibitor; dose is reduced to 2.5 mg with 2 of: age 80 or more, weight 60 kg or less, creatinine 1.5 or more.",
+            "C": "Inadequate for AF stroke prevention."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 80,
+            "sex": "Male",
+            "rx": "Apixaban 2.5 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "apixaban"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-027",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 66-year-old male has stable angina not controlled with a beta blocker. He cannot take long-acting nitrates because of severe headaches. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Isosorbide mononitrate 30 mg ER/tab one tablet once a day",
+            "B": "Nicorandil 10 mg/tab one tablet twice a day",
+            "C": "Dipyridamole 75 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Nicorandil 10 mg/tab one tablet twice a day",
+          "rationale": "**<u>Nicorandil 10 mg/tab one tablet twice a day</u>**. Nicorandil can cause mouth, skin and GI ulcers.",
+          "choiceRationales": {
+            "A": "Gives him severe headaches.",
+            "B": "A potassium channel opener with nitrate action dilates arteries and veins.",
+            "C": "Can cause coronary steal."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 66,
+            "sex": "Male",
+            "rx": "Nicorandil 10 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day; never with sildenafil",
+            "refill": "No refill"
+          },
+          "rxDrug": "nicorandil"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-028",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old female had heparin-induced thrombocytopenia before and now needs DVT prophylaxis after hip surgery. She weighs 65 kg with normal kidney function. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Fondaparinux 2.5 mg/0.5 mL prefilled syringe, inject subcutaneously once a day",
+            "B": "Enoxaparin 40 mg/0.4 mL syringe, inject once a day",
+            "C": "Aspirin 80 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Fondaparinux 2.5 mg/0.5 mL prefilled syringe, inject subcutaneously once a day",
+          "rationale": "**<u>Fondaparinux 2.5 mg/0.5 mL prefilled syringe, inject subcutaneously once a day</u>**. Fondaparinux is renally cleared and contraindicated below a creatinine clearance of 30.",
+          "choiceRationales": {
+            "A": "A synthetic pentasaccharide inhibits factor Xa through antithrombin and does not cross-react with HIT antibodies.",
+            "B": "A heparin that can cross-react in HIT.",
+            "C": "Weaker prophylaxis after hip surgery."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Female",
+            "rx": "Fondaparinux sodium 2.5 mg/0.5 mL prefilled syringe",
+            "disp": "30 syringes",
+            "sig": "Inject 2.5 mg under the skin once a day for 4 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "fondaparinux"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-029",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 38-year-old female has heavy menstrual bleeding with no structural cause. She has no history of clots. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Tranexamic acid 500 mg/tab two tablets three times a day during menses",
+            "B": "Aspirin 80 mg/tab one tablet once a day",
+            "C": "Mefenamic acid 500 mg/cap one capsule three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Tranexamic acid 500 mg/tab two tablets three times a day during menses",
+          "rationale": "**<u>Tranexamic acid 500 mg/tab two tablets three times a day during menses</u>**. Tranexamic acid is avoided in women with a history of thrombosis.",
+          "choiceRationales": {
+            "A": "An antifibrinolytic blocks plasminogen binding to fibrin and reduces menstrual bleeding.",
+            "B": "An antiplatelet that would make her menstrual bleeding heavier.",
+            "C": "Reduces bleeding modestly but less than an antifibrinolytic."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 38,
+            "sex": "Female",
+            "rx": "Tranexamic acid 500 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 2 tablets three times a day for up to 5 days during each period",
+            "refill": "No refill"
+          },
+          "rxDrug": "tranexamic acid"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-030",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male has familial hypercholesterolemia with LDL of 140 mg/dL despite a maximum statin and ezetimibe. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Evolocumab 140 mg/mL prefilled pen, inject subcutaneously every 2 weeks",
+            "B": "Niacin 500 mg ER/tab one tablet at bedtime",
+            "C": "Fenofibrate 160 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Evolocumab 140 mg/mL prefilled pen, inject subcutaneously every 2 weeks",
+          "rationale": "**<u>Evolocumab 140 mg/mL prefilled pen, inject subcutaneously every 2 weeks</u>**. PCSK9 inhibitors add large LDL lowering on top of statins.",
+          "choiceRationales": {
+            "A": "A PCSK9 antibody prevents LDL receptor degradation and lowers LDL by about 60%.",
+            "B": "No outcome benefit on top of a statin.",
+            "C": "Mainly lowers triglycerides."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Male",
+            "rx": "Evolocumab 140 mg/mL prefilled pen",
+            "disp": "2 pens",
+            "sig": "Inject 140 mg under the skin every 2 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "evolocumab"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-031",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old female had an MI and cannot tolerate any statin because of myopathy. Her LDL is 150 mg/dL on ezetimibe. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Simvastatin 20 mg/tab one tablet at night",
+            "B": "Gemfibrozil 600 mg/tab one tablet twice a day",
+            "C": "Alirocumab 75 mg/mL prefilled pen, inject subcutaneously every 2 weeks"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Alirocumab 75 mg/mL prefilled pen, inject subcutaneously every 2 weeks",
+          "rationale": "**<u>Alirocumab 75 mg/mL prefilled pen, inject subcutaneously every 2 weeks</u>**. PCSK9 inhibitors are useful in true statin intolerance.",
+          "choiceRationales": {
+            "A": "She cannot tolerate statins.",
+            "B": "Also causes myopathy and mainly lowers triglycerides.",
+            "C": "A PCSK9 antibody lowers LDL without causing statin myopathy."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Female",
+            "rx": "Alirocumab 75 mg/mL prefilled pen",
+            "disp": "2 pens",
+            "sig": "Inject 75 mg under the skin every 2 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "alirocumab"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-032",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old male on warfarin has an INR of 9 with no bleeding. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "choices": {
+            "A": "Protamine 50 mg IV once",
+            "B": "Phytonadione 10 mg/tab 2.5 mg (one quarter tablet) once",
+            "C": "Tranexamic acid 500 mg/tab two tablets once"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Phytonadione 10 mg/tab 2.5 mg (one quarter tablet) once",
+          "rationale": "**<u>Phytonadione 10 mg/tab 2.5 mg (one quarter tablet) once</u>**. For INR above 9 without bleeding, warfarin is held and low-dose oral vitamin K is given.",
+          "choiceRationales": {
+            "A": "Reverses heparin, not warfarin.",
+            "B": "Oral vitamin K restores factors II, VII, IX and X synthesis and lowers the INR within a day.",
+            "C": "Does not reverse the warfarin effect."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Male",
+            "rx": "Phytonadione (vitamin K1) 10 mg/tablet",
+            "disp": "1 tablet",
+            "sig": "Take one quarter tablet (2.5 mg) once; hold warfarin; INR rechecked in 24 hours",
+            "refill": "No refill"
+          },
+          "rxDrug": "phytonadione"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-033",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old female has a mechanical mitral valve. Her target INR is 2.5 to 3.5. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Warfarin 5 mg/tab one tablet once a day in the evening",
+            "B": "Dabigatran 150 mg/cap one capsule twice a day",
+            "C": "Rivaroxaban 20 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Warfarin 5 mg/tab one tablet once a day in the evening",
+          "rationale": "**<u>Warfarin 5 mg/tab one tablet once a day in the evening</u>**. Warfarin has many drug and food interactions; CYP2C9 inhibitors raise the INR.",
+          "choiceRationales": {
+            "A": "A vitamin K antagonist is the only oral anticoagulant for mechanical heart valves.",
+            "B": "DOACs caused more clots and bleeds with mechanical valves.",
+            "C": "DOACs are contraindicated with mechanical valves."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Female",
+            "rx": "Warfarin sodium 5 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet every evening; INR checked weekly at first; keep vitamin K intake steady",
+            "refill": "No refill"
+          },
+          "rxDrug": "warfarin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ANG-034",
+          "subject": "PHARMA",
+          "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old male has mildly high LDL and low cardiovascular risk. His doctor chooses an inexpensive statin taken with the evening meal. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Cholestyramine 4 g sachet, one sachet twice a day",
+            "B": "Lovastatin 20 mg/tab one tablet with the evening meal",
+            "C": "Gemfibrozil 600 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Lovastatin 20 mg/tab one tablet with the evening meal",
+          "rationale": "**<u>Lovastatin 20 mg/tab one tablet with the evening meal</u>**. Lovastatin, like simvastatin, is a CYP3A4 substrate.",
+          "choiceRationales": {
+            "A": "A resin that lowers LDL less than a statin and causes bloating and constipation.",
+            "B": "A statin from fungi, taken with food at night for best absorption.",
+            "C": "A fibrate for high triglycerides that lowers LDL only slightly."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Male",
+            "rx": "Lovastatin 20 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet with the evening meal; avoid grapefruit juice",
+            "refill": "No refill"
+          },
+          "rxDrug": "lovastatin"
         }
       ]
     },

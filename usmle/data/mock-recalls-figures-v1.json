@@ -5325,6 +5325,33 @@
         "caption": "Representative scalp photograph; cropped to exclude source answer text.",
         "sourceItem": "2016 Q118"
       }
+    ],
+    "MOCK-RECON-2016P778-P829-Q128-IRON-DEFICIENCY-COLON-CANCER-TIBC": [
+      {
+        "src": "/usmle/figures/mock-recalls/p829-1.jpg",
+        "page": 829,
+        "phase": "question",
+        "caption": "Representative peripheral blood smear.",
+        "sourceItem": "2016 Q128"
+      }
+    ],
+    "MOCK-RECON-2016P778-P830-Q132-RECURRENT-ZOSTER-HIV": [
+      {
+        "src": "/usmle/figures/mock-recalls/p831-1.jpg",
+        "page": 831,
+        "phase": "question",
+        "caption": "Representative truncal skin eruption; not the original recalled exam photograph.",
+        "sourceItem": "2016 Q132"
+      }
+    ],
+    "MOCK-RECON-UNNAMED5-P315-Q86-KIT-GIST": [
+      {
+        "src": "/usmle/figures/mock-recalls/p832-1.jpg",
+        "page": 832,
+        "phase": "rationale",
+        "caption": "Source's left-hand spindle-cell histology panel; diagnostic heading excluded.",
+        "sourceItem": "2016 Q134"
+      }
     ]
   },
   "displayCorrections": {

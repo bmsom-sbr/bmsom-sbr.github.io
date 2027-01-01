@@ -7465,6 +7465,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-317",
+   "edition": "MOCK-RECALLS",
+   "item": 317,
+   "discipline": "Biochemistry",
+   "topic": "Ubiquitin-dependent proteolysis",
+   "stem": "A cytosolic regulatory protein accumulates after inhibition of an ATP-dependent cylindrical protease complex. Before inhibition, the protein underwent covalent attachment of chains of a small polypeptide to its lysine residues. Which modification directed it toward degradation?",
+   "choices": {
+    "A": "Sumoylation",
+    "B": "Polyubiquitination",
+    "C": "N-linked glycosylation",
+    "D": "Protein palmitoylation"
+   },
+   "key": "B",
+   "rationale": "**<u>Polyubiquitin chains</u>**, particularly K48-linked chains, commonly target soluble intracellular proteins for degradation by the 26S proteasome.",
+   "perChoice": {
+    "A": "SUMO modification often regulates localization, stability, or interactions rather than serving as the canonical proteasomal degradation signal.",
+    "B": "Polyubiquitin tags are recognized by the proteasomal regulatory complex.",
+    "C": "N-linked glycosylation occurs largely in the secretory pathway and is not this cytosolic targeting signal.",
+    "D": "Palmitoylation attaches a fatty acid to proteins and can regulate membrane association."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-318",
+   "edition": "MOCK-RECALLS",
+   "item": 318,
+   "discipline": "Pharmacology",
+   "topic": "Digoxin and intracellular calcium",
+   "stem": "Ventricular myocytes exposed to a cardiac glycoside show increased intracellular sodium and greater calcium-dependent contractile force. Which membrane transporter is inhibited initially, causing the subsequent reduction in calcium extrusion?",
+   "choices": {
+    "A": "Sarcoplasmic reticulum calcium ATPase",
+    "B": "Sodium-calcium exchanger",
+    "C": "L-type calcium channel",
+    "D": "Sodium-potassium ATPase"
+   },
+   "key": "D",
+   "rationale": "Digoxin inhibits **<u>Na+/K+ ATPase</u>**, raising intracellular sodium and reducing the driving force for calcium extrusion via the sodium-calcium exchanger. Intracellular calcium available for contraction increases.",
+   "perChoice": {
+    "A": "SERCA inhibition would impair storage of calcium in the sarcoplasmic reticulum and is not the initial digoxin target.",
+    "B": "Sodium-calcium exchange is altered indirectly by the altered sodium gradient.",
+    "C": "L-type channels mediate calcium entry but are not the primary digoxin target.",
+    "D": "Na+/K+ ATPase inhibition increases intracellular sodium."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-319",
+   "edition": "MOCK-RECALLS",
+   "item": 319,
+   "discipline": "Neuroanatomy",
+   "topic": "Anterior cerebral artery territory",
+   "stem": "Following a cerebral infarct, a patient has marked weakness of the contralateral leg with relatively preserved hand and facial strength. Imaging shows medial frontal motor cortex involvement. Occlusion of which artery best explains the pattern?",
+   "choices": {
+    "A": "Anterior cerebral artery",
+    "B": "Middle cerebral artery",
+    "C": "Posterior cerebral artery",
+    "D": "Superior cerebellar artery"
+   },
+   "key": "A",
+   "rationale": "The **<u>anterior cerebral artery</u>** supplies much of the medial frontal and parietal cortex, including the lower-limb representation of the motor and sensory homunculus.",
+   "perChoice": {
+    "A": "ACA infarction preferentially affects contralateral leg motor and sensory function.",
+    "B": "MCA territory includes the lateral cortical face and upper-limb representation.",
+    "C": "PCA territory predominantly includes occipital and inferomedial temporal areas.",
+    "D": "The superior cerebellar artery supplies cerebellar and related brainstem structures."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-320",
+   "edition": "MOCK-RECALLS",
+   "item": 320,
+   "discipline": "Physiology",
+   "topic": "Arterial compliance and pulse pressure",
+   "stem": "Two arterial models receive the same stroke volume and have equivalent peripheral resistance. In the second model, the proximal arteries are markedly less distensible. Which pressure measurement changes most directly as a consequence of reduced compliance?",
+   "choices": {
+    "A": "Decreased systolic pressure",
+    "B": "Decreased pulse pressure",
+    "C": "Increased pulse pressure",
+    "D": "Increased venous pressure"
+   },
+   "key": "C",
+   "rationale": "For a given stroke volume, lower arterial compliance increases the systolic pressure rise. Thus **<u>pulse pressure widens</u>**, approximately reflecting stroke volume divided by effective arterial compliance.",
+   "perChoice": {
+    "A": "Reduced compliance increases rather than reduces the pressure excursion for a given volume increment.",
+    "B": "Pulse pressure generally rises with decreased proximal arterial compliance.",
+    "C": "Stiff arteries demonstrate a larger pressure change during ventricular ejection.",
+    "D": "Venous pressure is not the principal direct consequence of the stated arterial property."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-321",
+   "edition": "MOCK-RECALLS",
+   "item": 321,
+   "discipline": "Microbiology",
+   "topic": "IgA protease mucosal immune evasion",
+   "stem": "A human respiratory mucosal pathogen secretes an enzyme that cleaves the hinge region of secretory immunoglobulin A1. Its colonization improves despite similar production of antigen-specific antibody by the host. Which host defense is most directly impaired?",
+   "choices": {
+    "A": "Antibody-mediated exclusion at epithelial surfaces",
+    "B": "Complement membrane attack complex formation",
+    "C": "Natural killer cell recognition of MHC deficiency",
+    "D": "Macrophage intracellular oxidative killing"
+   },
+   "key": "A",
+   "rationale": "Bacterial **<u>IgA protease</u>** can disrupt secretory IgA function, weakening mucosal immune exclusion and facilitating adherence or persistence at epithelial surfaces.",
+   "perChoice": {
+    "A": "Secretory IgA neutralizes microbes and helps prevent attachment to mucosal epithelium.",
+    "B": "Membrane attack complex formation is a complement-mediated process not directly dependent on IgA1 integrity.",
+    "C": "NK-cell recognition of missing self depends on activating and inhibitory receptor signaling.",
+    "D": "Oxidative killing relies on phagocyte respiratory burst machinery."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-322",
+   "edition": "MOCK-RECALLS",
+   "item": 322,
+   "discipline": "Renal Physiology",
+   "topic": "Filtration fraction",
+   "stem": "Renal clearance measurements in a physiologic study estimate a glomerular filtration rate of 108 mL/min and effective renal plasma flow of 540 mL/min. Assuming effective plasma flow approximates total renal plasma flow, what fraction of delivered plasma is filtered?",
+   "choices": {
+    "A": "10%",
+    "B": "15%",
+    "C": "20%",
+    "D": "25%"
+   },
+   "key": "C",
+   "rationale": "Filtration fraction = GFR/RPF = 108/540 = **<u>20%</u>**.",
+   "perChoice": {
+    "A": "10% would correspond to a GFR of 54 mL/min at the given plasma flow.",
+    "B": "15% would correspond to 81 mL/min.",
+    "C": "One fifth of 540 mL/min equals the measured 108 mL/min.",
+    "D": "25% would correspond to 135 mL/min."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-323",
+   "edition": "MOCK-RECALLS",
+   "item": 323,
+   "discipline": "Endocrinology",
+   "topic": "Thyroid iodide trapping",
+   "stem": "A thyroid follicular cell culture cannot concentrate iodide from the bloodstream despite normal activity of the apical enzyme that organifies iodide. Which basolateral membrane transporter is most directly defective?",
+   "choices": {
+    "A": "Sodium-potassium-chloride cotransporter",
+    "B": "Hydrogen-potassium ATPase",
+    "C": "Pendrin chloride-iodide exchanger",
+    "D": "Sodium-iodide symporter"
+   },
+   "key": "D",
+   "rationale": "The basolateral **<u>sodium-iodide symporter (NIS)</u>** uses the sodium gradient to accumulate iodide within thyroid follicular cells before apical transport and organification.",
+   "perChoice": {
+    "A": "NKCC transporters move sodium, potassium and chloride rather than mediating thyroid iodide trapping.",
+    "B": "H+/K+ ATPase is involved in gastric acid secretion and other ion transport processes.",
+    "C": "Pendrin contributes to apical iodide movement toward follicular colloid.",
+    "D": "NIS imports iodide from the bloodstream across the basolateral membrane."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-324",
+   "edition": "MOCK-RECALLS",
+   "item": 324,
+   "discipline": "Pathology",
+   "topic": "Diffuse alveolar damage",
+   "stem": "An experimental endothelial and epithelial injury of the lung increases permeability of the alveolar capillary barrier. Several hours later the airspaces contain protein-rich fluid, and eosinophilic material lines the damaged alveoli. What material principally forms the lining?",
+   "choices": {
+    "A": "Aggregated immunoglobulin light chains",
+    "B": "Fibrin-rich exudate and cellular debris",
+    "C": "Mature collagen and elastic fibers",
+    "D": "Accumulated surfactant phospholipid"
+   },
+   "key": "B",
+   "rationale": "In diffuse alveolar damage, **<u>hyaline membranes consist of fibrin-rich proteinaceous exudate and necrotic epithelial debris</u>**, reflecting injury to the alveolar-capillary barrier.",
+   "perChoice": {
+    "A": "Aggregated light chains can form amyloid deposits rather than the acute alveolar lining described.",
+    "B": "Plasma proteins and injured epithelial remnants form hyaline membranes.",
+    "C": "Mature collagen deposition occurs in later organizing or fibrotic phases.",
+    "D": "Surfactant-rich intra-alveolar material characterizes pulmonary alveolar proteinosis, not acute injury-related hyaline membranes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-325",
+   "edition": "MOCK-RECALLS",
+   "item": 325,
+   "discipline": "Biostatistics",
+   "topic": "Ecological inference",
+   "stem": "An investigator compares average dietary exposure and disease mortality across 30 countries. Countries with higher average exposure have lower mortality, so the investigator concludes that individuals with high exposure have lower mortality. Which limitation most directly undermines that conclusion?",
+   "choices": {
+    "A": "Inability to calculate a country-level correlation",
+    "B": "Failure to measure the mortality outcome",
+    "C": "Ecological fallacy from group-level associations",
+    "D": "Randomization imbalance between treatment arms"
+   },
+   "key": "C",
+   "rationale": "The **<u>ecological fallacy</u>** occurs when relationships observed in aggregated groups are assumed to apply to individual people. Individual-level exposure and outcome relationships require appropriate individual data.",
+   "perChoice": {
+    "A": "Country-level correlations can be calculated but do not establish individual-level relationships.",
+    "B": "Mortality was measured at the group level; the inference is the main problem.",
+    "C": "Group averages cannot necessarily establish individual-level associations.",
+    "D": "This is an ecological observational comparison rather than a randomized trial."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-326",
+   "edition": "MOCK-RECALLS",
+   "item": 326,
+   "discipline": "Immunology",
+   "topic": "B-cell receptor editing",
+   "stem": "An immature B lymphocyte in the bone marrow binds a self-antigen through its newly formed surface immunoglobulin. Instead of dying, the cell reactivates antigen receptor gene rearrangement and replaces its immunoglobulin light chain. What tolerance mechanism has occurred?",
+   "choices": {
+    "A": "Receptor editing",
+    "B": "Isotype switching",
+    "C": "Somatic hypermutation",
+    "D": "Affinity maturation"
+   },
+   "key": "A",
+   "rationale": "**<u>Receptor editing</u>** enables autoreactive immature B cells to rearrange light-chain genes again, potentially producing a non-self-reactive receptor.",
+   "perChoice": {
+    "A": "Reactivation of light-chain rearrangement can change antigen specificity before the B cell matures.",
+    "B": "Isotype switching changes immunoglobulin heavy-chain constant regions and effector function.",
+    "C": "Somatic hypermutation introduces mutations in activated B-cell variable regions in germinal centers.",
+    "D": "Affinity maturation selects higher-affinity antigen-binding B cells during an immune response."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-327",
+   "edition": "MOCK-RECALLS",
+   "item": 327,
+   "discipline": "Microbiology",
+   "topic": "Cryptococcal polysaccharide capsule",
+   "stem": "An encapsulated budding yeast recovered from cerebrospinal fluid evades uptake by phagocytes. The major soluble capsular antigen can be detected in the fluid. Which constituent is principally responsible for this virulence property?",
+   "choices": {
+    "A": "Chitin-containing septum",
+    "B": "Polysaccharide capsule",
+    "C": "Ergosterol membrane",
+    "D": "Melanin-containing spore"
+   },
+   "key": "B",
+   "rationale": "Cryptococcus has a prominent **<u>polysaccharide capsule</u>**, including glucuronoxylomannan, that reduces phagocytic clearance and provides a diagnostically useful capsular antigen.",
+   "perChoice": {
+    "A": "Chitin is a structural cell-wall component rather than the described capsule.",
+    "B": "The capsule is rich in antiphagocytic polysaccharide and releases soluble antigen.",
+    "C": "Ergosterol is a membrane sterol and antifungal target.",
+    "D": "Melanin contributes to cryptococcal virulence but is not the principal capsular antigen."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-328",
+   "edition": "MOCK-RECALLS",
+   "item": 328,
+   "discipline": "Biochemistry",
+   "topic": "Classic galactosemia",
+   "stem": "After beginning milk feeding, an infant develops hepatic dysfunction and cataracts. Cellular metabolite analysis shows accumulation of galactose-1-phosphate. Which enzymatic reaction is impaired?",
+   "choices": {
+    "A": "Phosphorylation of galactose to galactose-1-phosphate",
+    "B": "Conversion of glucose-6-phosphate to glucose-1-phosphate",
+    "C": "Hydrolysis of lactose to glucose and galactose",
+    "D": "Transfer of a uridyl group from UDP-glucose"
+   },
+   "key": "D",
+   "rationale": "Classic galactosemia results from deficient **<u>galactose-1-phosphate uridyltransferase</u>** (GALT), which transfers a uridyl group from UDP-glucose to galactose-1-phosphate.",
+   "perChoice": {
+    "A": "Galactokinase catalyzes galactose phosphorylation; its deficiency does not cause the same galactose-1-phosphate accumulation.",
+    "B": "Phosphoglucomutase interconverts glucose phosphates in glycogen and related pathways.",
+    "C": "Lactase cleaves lactose in the intestinal brush border.",
+    "D": "GALT normally converts galactose-1-phosphate and UDP-glucose to UDP-galactose and glucose-1-phosphate."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-329",
+   "edition": "MOCK-RECALLS",
+   "item": 329,
+   "discipline": "Anatomy",
+   "topic": "Esophageal portal-systemic venous connection",
+   "stem": "A patient with portal hypertension develops dilated submucosal veins in the distal esophagus. At this site, portal venous blood can reach systemic thoracic veins through connections involving which portal tributary?",
+   "choices": {
+    "A": "Inferior mesenteric vein",
+    "B": "Splenic vein proper",
+    "C": "Superior mesenteric vein",
+    "D": "Left gastric vein"
+   },
+   "key": "D",
+   "rationale": "Distal esophageal portosystemic anastomoses connect the **<u>left gastric vein</u>** (portal system) with esophageal veins draining toward the azygos system.",
+   "perChoice": {
+    "A": "Inferior mesenteric tributaries contribute to other collateral pathways.",
+    "B": "The splenic vein receives pancreatic and gastric tributaries but the classic distal esophageal connection involves the left gastric vein.",
+    "C": "Superior mesenteric drainage does not form the specified distal esophageal collateral.",
+    "D": "The left gastric vein connects via esophageal venous plexuses to systemic drainage."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-330",
+   "edition": "MOCK-RECALLS",
+   "item": 330,
+   "discipline": "Genetics",
+   "topic": "Uniparental isodisomy",
+   "stem": "An affected child has two copies of a particular chromosome, but genotyping across the entire chromosome reveals that both copies are identical to a single maternal homolog. The father lacks the recessive disease variant present on that maternal homolog. Which inheritance mechanism explains the homozygous genotype?",
+   "choices": {
+    "A": "Uniparental isodisomy",
+    "B": "Balanced reciprocal translocation",
+    "C": "Somatic point mutation",
+    "D": "Paternal genomic imprinting"
+   },
+   "key": "A",
+   "rationale": "**<u>Uniparental isodisomy</u>** refers to inheritance of two copies of one parental chromosome homolog. It can unmask a recessive variant carried by just one parent.",
+   "perChoice": {
+    "A": "Two copies of one maternal homolog can create homozygosity for the maternal variant.",
+    "B": "Balanced reciprocal translocation changes chromosomal structure without necessarily changing parental allele identity.",
+    "C": "A somatic mutation after fertilization does not account for the whole-chromosome identical maternal genotype.",
+    "D": "Imprinting alters allele expression, unlike the demonstrated inheritance of both chromosome copies from one parent."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-331",
+   "edition": "MOCK-RECALLS",
+   "item": 331,
+   "discipline": "Pharmacology",
+   "topic": "Phenytoin sodium channel inactivation",
+   "stem": "In an experimental neuronal network, an antiseizure medication preferentially suppresses sustained high-frequency firing. Voltage-clamp studies demonstrate prolonged recovery of voltage-gated sodium channels from inactivation. Which drug has this characteristic action?",
+   "choices": {
+    "A": "Ethosuximide",
+    "B": "Vigabatrin",
+    "C": "Phenytoin",
+    "D": "Levetiracetam"
+   },
+   "key": "C",
+   "rationale": "**<u>Phenytoin</u>** stabilizes the inactivated state of voltage-gated sodium channels, limiting repetitive high-frequency neuronal firing.",
+   "perChoice": {
+    "A": "Ethosuximide inhibits T-type calcium currents in thalamic circuits.",
+    "B": "Vigabatrin inhibits GABA transaminase, increasing GABA availability.",
+    "C": "Phenytoin reduces availability of sodium channels during repetitive depolarization.",
+    "D": "Levetiracetam binds synaptic vesicle protein SV2A."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-332",
+   "edition": "MOCK-RECALLS",
+   "item": 332,
+   "discipline": "Endocrinology",
+   "topic": "Follicular depletion and gonadotropins",
+   "stem": "A reproductive aging study finds progressive depletion of ovarian follicles. Circulating estradiol and inhibin decline, while the pituitary remains responsive to hypothalamic stimulation. Which gonadotropin pattern is expected after ovarian failure?",
+   "choices": {
+    "A": "Reduced FSH and reduced LH",
+    "B": "Increased FSH and increased LH",
+    "C": "Increased FSH and reduced LH",
+    "D": "Reduced FSH and increased LH"
+   },
+   "key": "B",
+   "rationale": "Loss of ovarian estradiol and inhibin feedback produces **<u>elevated FSH and LH</u>**, with FSH generally rising more prominently.",
+   "perChoice": {
+    "A": "Loss of ovarian feedback increases, rather than suppresses, gonadotropins.",
+    "B": "Both gonadotropins rise when ovarian negative feedback declines.",
+    "C": "LH also rises after ovarian failure rather than consistently falling.",
+    "D": "FSH increases because of reduced negative feedback from inhibin and estradiol."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-333",
+   "edition": "MOCK-RECALLS",
+   "item": 333,
+   "discipline": "Hematology",
+   "topic": "Disseminated intravascular coagulation",
+   "stem": "Widespread systemic coagulation activation produces simultaneous microvascular thrombosis and bleeding from puncture sites. Along with thrombocytopenia and elevated fibrin degradation products, which laboratory change most directly reflects consumption of a soluble clotting substrate?",
+   "choices": {
+    "A": "Decreased fibrinogen concentration",
+    "B": "Increased antithrombin activity",
+    "C": "Decreased D-dimer concentration",
+    "D": "Increased factor V activity"
+   },
+   "key": "A",
+   "rationale": "In disseminated intravascular coagulation, excessive thrombin generation consumes platelets and coagulation factors, often causing **<u>decreased fibrinogen</u>** and increased fibrin breakdown products.",
+   "perChoice": {
+    "A": "Fibrinogen is consumed during extensive fibrin formation.",
+    "B": "Natural anticoagulant activity may be reduced in DIC, not predictably increased.",
+    "C": "D-dimer generally increases because cross-linked fibrin is degraded.",
+    "D": "Coagulation factors such as factor V can be consumed."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-334",
+   "edition": "MOCK-RECALLS",
+   "item": 334,
+   "discipline": "Anatomy",
+   "topic": "Membranous urethral injury",
+   "stem": "A patient sustains a major pelvic ring fracture. Imaging demonstrates disruption of the short urethral segment that traverses the deep perineal pouch and external urethral sphincter complex, immediately distal to the prostate. Which segment is injured?",
+   "choices": {
+    "A": "Preprostatic urethra",
+    "B": "Prostatic urethra",
+    "C": "Spongy urethra",
+    "D": "Membranous urethra"
+   },
+   "key": "D",
+   "rationale": "The **<u>membranous urethra</u>** traverses the external urethral sphincter region between the prostate and penile bulb and is vulnerable in pelvic fracture-related urethral injury.",
+   "perChoice": {
+    "A": "The preprostatic segment is near the bladder neck.",
+    "B": "The prostatic urethra courses through prostate gland tissue.",
+    "C": "The spongy urethra runs within corpus spongiosum.",
+    "D": "The membranous urethra occupies the region described, distal to the prostate."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-335",
+   "edition": "MOCK-RECALLS",
+   "item": 335,
+   "discipline": "Pathology",
+   "topic": "Glomerular crescent formation",
+   "stem": "In a rapidly progressive glomerular injury model, defects in capillary walls allow fibrin-rich material to escape into Bowman's space. A crescent-shaped cellular proliferation develops outside the capillary tuft and compresses it. Which cells contribute most directly to formation of the crescent?",
+   "choices": {
+    "A": "Mesangial cells and endothelial cells",
+    "B": "Collecting duct principal cells",
+    "C": "Parietal epithelial cells and macrophages",
+    "D": "Juxtaglomerular cells and podocyte foot processes"
+   },
+   "key": "C",
+   "rationale": "Severe glomerular capillary injury allows fibrin and inflammatory mediators into urinary space, stimulating **<u>parietal epithelial cell proliferation and macrophage accumulation</u>** to form crescents.",
+   "perChoice": {
+    "A": "Mesangial and endothelial proliferation occurs within the glomerular tuft rather than forming the extracapillary crescent.",
+    "B": "Collecting duct principal cells are distant from Bowman's space.",
+    "C": "Parietal epithelial cells lining Bowman's capsule and infiltrating macrophages contribute to crescent formation.",
+    "D": "Juxtaglomerular cells regulate renin; podocyte processes form part of the filtration barrier."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-336",
+   "edition": "MOCK-RECALLS",
+   "item": 336,
+   "discipline": "Behavioral Science",
+   "topic": "Transference in therapeutic relationships",
+   "stem": "During psychotherapy, a patient repeatedly reacts to the clinician as though the clinician were a critical parent, even when the clinician's behavior is neutral. Which psychological process best describes the pattern?",
+   "choices": {
+    "A": "Projection",
+    "B": "Transference",
+    "C": "Reaction formation",
+    "D": "Countertransference"
+   },
+   "key": "B",
+   "rationale": "**<u>Transference</u>** involves redirecting feelings and expectations rooted in prior important relationships toward the clinician or another present-day figure.",
+   "perChoice": {
+    "A": "Projection attributes one's own unacceptable feelings or impulses to others.",
+    "B": "The patient applies relationship patterns from childhood to the clinician.",
+    "C": "Reaction formation involves expressing behavior opposite to an unacceptable impulse.",
+    "D": "Countertransference concerns the clinician's emotional reactions to the patient."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

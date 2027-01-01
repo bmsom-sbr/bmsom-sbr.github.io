@@ -3625,6 +3625,966 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-157",
+   "edition": "MOCK-RECALLS",
+   "item": 157,
+   "discipline": "Pharmacology",
+   "topic": "Partial agonism",
+   "stem": "A full agonist produces a maximal response in cultured cells. Investigators add a second ligand that occupies the same receptors and activates them less efficiently. As the concentration of the second ligand rises, the response falls despite increasing total receptor occupancy. Which property explains this effect?",
+   "choices": {
+    "A": "Lower affinity alone",
+    "B": "Lower intrinsic efficacy",
+    "C": "Irreversible receptor binding",
+    "D": "Inhibition of receptor synthesis"
+   },
+   "key": "B",
+   "rationale": "A partial agonist has **<u>lower intrinsic efficacy</u>** than a full agonist. By competing for the same receptors, it reduces the net response even while occupying them.",
+   "perChoice": {
+    "A": "Affinity describes binding, not the response per occupied receptor.",
+    "B": "Lower efficacy permits activation but produces less signaling than the full agonist.",
+    "C": "Irreversibility is not required for competitive displacement by a partial agonist.",
+    "D": "The experiment shows competition at existing receptors, not reduced synthesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-158",
+   "edition": "MOCK-RECALLS",
+   "item": 158,
+   "discipline": "Genetics",
+   "topic": "DNA mismatch repair",
+   "stem": "A colorectal tumor contains expanded and contracted short repetitive DNA sequences compared with normal tissue from the same patient. Sequencing reveals loss of both functional copies of a gene that ordinarily corrects replication errors. Which repair process is defective?",
+   "choices": {
+    "A": "Removal of UV-induced bulky adducts",
+    "B": "Repair of double-stranded DNA breaks",
+    "C": "Removal of oxidized individual bases",
+    "D": "Correction of insertion-deletion loops"
+   },
+   "key": "D",
+   "rationale": "Mismatch repair recognizes incorrectly paired bases and **<u>insertion-deletion loops</u>** generated during replication. Loss of this pathway produces microsatellite instability.",
+   "perChoice": {
+    "A": "Nucleotide excision repair removes bulky lesions such as pyrimidine dimers.",
+    "B": "Homologous recombination and nonhomologous end joining repair double-strand breaks.",
+    "C": "Base excision repair removes damaged individual bases.",
+    "D": "Mismatch repair corrects slipped-strand insertion-deletion loops at repetitive loci."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-159",
+   "edition": "MOCK-RECALLS",
+   "item": 159,
+   "discipline": "Physiology",
+   "topic": "Pulmonary surfactant",
+   "stem": "Two model alveoli of different radii communicate through an open tube. Without a surface-active substance, the smaller one empties into the larger one. Adding a substance secreted by type II pneumocytes stabilizes both. Which change best accounts for this stabilization?",
+   "choices": {
+    "A": "Decreased air-liquid surface tension",
+    "B": "Increased alveolar fluid viscosity",
+    "C": "Increased pulmonary vascular pressure",
+    "D": "Decreased alveolar elastic fiber content"
+   },
+   "key": "A",
+   "rationale": "Surfactant reduces **<u>surface tension</u>**, particularly in smaller alveoli, reducing the collapsing pressure described by the law of Laplace.",
+   "perChoice": {
+    "A": "Lower surface tension reduces the pressure required to keep an alveolus open.",
+    "B": "Viscosity changes resistance to flow, not the equilibrium collapsing pressure.",
+    "C": "Vascular pressure is unrelated to the stabilization of these communicating airspaces.",
+    "D": "Alveolar elastic fibers are not altered by adding surfactant."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-160",
+   "edition": "MOCK-RECALLS",
+   "item": 160,
+   "discipline": "Anatomy",
+   "topic": "Ureter and uterine artery",
+   "stem": "During a total hysterectomy, a surgeon isolates a vessel running toward the lateral aspect of the cervix. Before placing a ligature, the surgeon identifies a tubular structure passing immediately inferior to the vessel. Which structure must be protected?",
+   "choices": {
+    "A": "Round ligament",
+    "B": "Ovarian vein",
+    "C": "Ureter",
+    "D": "External iliac artery"
+   },
+   "key": "C",
+   "rationale": "The **<u>ureter passes inferior to the uterine artery</u>** near the cervix. Accidental ligation or transection can occur during pelvic surgery.",
+   "perChoice": {
+    "A": "The round ligament travels anteriorly toward the inguinal canal.",
+    "B": "The ovarian vein drains from the ovary and is not the structure crossing beneath the uterine artery.",
+    "C": "The ureter runs under the uterine artery near the lateral cervix.",
+    "D": "The external iliac artery follows the pelvic brim rather than this crossing."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-161",
+   "edition": "MOCK-RECALLS",
+   "item": 161,
+   "discipline": "Immunology",
+   "topic": "Complement-mediated opsonization",
+   "stem": "A bacterial strain survives normally in serum but is poorly ingested by neutrophils when serum lacks a particular complement fragment. Adding purified fragment restores phagocytosis without causing direct bacterial lysis. Which fragment was missing?",
+   "choices": {
+    "A": "C3b",
+    "B": "C3a",
+    "C": "C5a",
+    "D": "C5b"
+   },
+   "key": "A",
+   "rationale": "**<u>C3b</u>** deposited on microbial surfaces binds complement receptors on phagocytes and promotes opsonization.",
+   "perChoice": {
+    "A": "C3b tags microbes for recognition and engulfment.",
+    "B": "C3a primarily promotes inflammatory signaling and mast-cell activation.",
+    "C": "C5a is a potent chemoattractant and inflammatory mediator.",
+    "D": "C5b initiates membrane attack complex assembly."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-162",
+   "edition": "MOCK-RECALLS",
+   "item": 162,
+   "discipline": "Microbiology",
+   "topic": "Listeria intracellular spread",
+   "stem": "Fluorescence microscopy of infected epithelial cells shows bacteria moving through the cytoplasm with comet-shaped tails of host protein. Some protrude into adjacent cells and avoid exposure to extracellular antibodies. Which host component drives this movement?",
+   "choices": {
+    "A": "Intermediate filaments",
+    "B": "Microtubules",
+    "C": "Actin filaments",
+    "D": "Clathrin coats"
+   },
+   "key": "C",
+   "rationale": "Listeria monocytogenes uses a bacterial surface protein to induce **<u>actin polymerization</u>**, enabling intracellular movement and cell-to-cell spread.",
+   "perChoice": {
+    "A": "Intermediate filaments provide structural support and do not generate these tails.",
+    "B": "Microtubules support motor-based transport but do not form Listeria comet tails.",
+    "C": "Actin polymerization propels Listeria within and between host cells.",
+    "D": "Clathrin mediates coated-vesicle formation, not bacterial propulsion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-163",
+   "edition": "MOCK-RECALLS",
+   "item": 163,
+   "discipline": "Endocrinology",
+   "topic": "Prolactin regulation",
+   "stem": "After a lesion interrupts the hypothalamic-pituitary stalk, a patient's serum cortisol and thyroid hormone levels fall. One anterior pituitary hormone, however, increases because its usual inhibitory input has been removed. Which hormone increases?",
+   "choices": {
+    "A": "Corticotropin",
+    "B": "Thyrotropin",
+    "C": "Growth hormone",
+    "D": "Prolactin"
+   },
+   "key": "D",
+   "rationale": "Hypothalamic dopamine normally exerts tonic inhibition of **<u>prolactin</u>** secretion. Stalk interruption removes that inhibition.",
+   "perChoice": {
+    "A": "ACTH ordinarily depends on hypothalamic CRH stimulation.",
+    "B": "TSH secretion depends in part on hypothalamic TRH.",
+    "C": "Growth hormone regulation includes stimulatory GHRH as well as somatostatin; it does not characteristically rise from stalk interruption.",
+    "D": "Prolactin rises when hypothalamic dopamine delivery is disrupted."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-164",
+   "edition": "MOCK-RECALLS",
+   "item": 164,
+   "discipline": "Pharmacology",
+   "topic": "Warfarin early anticoagulation",
+   "stem": "A patient with an acute venous thrombosis begins warfarin while receiving a rapidly acting anticoagulant. The initial overlap helps prevent a transient prothrombotic state caused by early depletion of an endogenous vitamin K-dependent anticoagulant. Which protein declines rapidly?",
+   "choices": {
+    "A": "Factor VIII",
+    "B": "Protein C",
+    "C": "Antithrombin",
+    "D": "Plasminogen"
+   },
+   "key": "B",
+   "rationale": "**<u>Protein C</u>** has a short half-life and falls rapidly after warfarin initiation. This can briefly favor coagulation before adequate depletion of procoagulant factors.",
+   "perChoice": {
+    "A": "Factor VIII is not vitamin K-dependent and promotes rather than inhibits coagulation.",
+    "B": "Protein C normally inactivates factors Va and VIIIa after activation.",
+    "C": "Antithrombin inhibits thrombin and factor Xa but is not vitamin K-dependent.",
+    "D": "Plasminogen participates in fibrinolysis and is not vitamin K-dependent."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-165",
+   "edition": "MOCK-RECALLS",
+   "item": 165,
+   "discipline": "Pathology",
+   "topic": "Amyloid protein deposition",
+   "stem": "A biopsy from a patient with chronic inflammatory disease reveals extracellular eosinophilic deposits that distort normal glomerular architecture. The deposits show apple-green birefringence under polarized light after staining. Which structural property produces this staining characteristic?",
+   "choices": {
+    "A": "Parallel collagen triple helices",
+    "B": "Intracellular lipid droplets",
+    "C": "Ordered beta-pleated sheets",
+    "D": "Cross-linked fibrin strands"
+   },
+   "key": "C",
+   "rationale": "Amyloid consists of misfolded proteins arranged in **<u>beta-pleated sheets</u>**, accounting for Congo red binding and characteristic birefringence.",
+   "perChoice": {
+    "A": "Collagen has a triple-helical structure, not the diagnostic amyloid arrangement.",
+    "B": "Lipid droplets have different histochemical properties.",
+    "C": "Ordered beta-sheet fibrils are characteristic of amyloid deposits.",
+    "D": "Fibrin is a coagulation product and lacks this characteristic Congo red pattern."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-166",
+   "edition": "MOCK-RECALLS",
+   "item": 166,
+   "discipline": "Biostatistics",
+   "topic": "Specificity calculation",
+   "stem": "A laboratory evaluates a screening assay in 240 participants. A definitive reference test identifies 90 participants as having the disease. The screening assay is positive in 72 diseased participants and 30 participants without disease. What is the specificity of the screening assay?",
+   "choices": {
+    "A": "80%",
+    "B": "70%",
+    "C": "75%",
+    "D": "90%"
+   },
+   "key": "A",
+   "rationale": "Specificity = true negatives / all nondiseased individuals = (150 − 30)/150 = **<u>80%</u>**.",
+   "perChoice": {
+    "A": "120 of 150 nondiseased participants test negative.",
+    "B": "70% is not obtained from the true-negative denominator.",
+    "C": "75% would require a different number of true negatives.",
+    "D": "90% overestimates the assay's ability to exclude nondiseased participants."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-167",
+   "edition": "MOCK-RECALLS",
+   "item": 167,
+   "discipline": "Neuroanatomy",
+   "topic": "Dorsal column pathways",
+   "stem": "A small right-sided lesion of the spinal cord at T8 interrupts fibers carrying vibration and conscious proprioception from the right foot. Pain and temperature sensation from the same foot remain intact. Which tract was damaged?",
+   "choices": {
+    "A": "Anterior spinothalamic tract",
+    "B": "Fasciculus gracilis",
+    "C": "Lateral corticospinal tract",
+    "D": "Fasciculus cuneatus"
+   },
+   "key": "B",
+   "rationale": "The **<u>fasciculus gracilis</u>** carries ipsilateral lower-body vibration and conscious proprioception until the fibers decussate in the medulla.",
+   "perChoice": {
+    "A": "The anterior spinothalamic tract primarily transmits crude touch and pressure.",
+    "B": "The gracile fasciculus conveys lower-limb dorsal-column sensory input.",
+    "C": "The lateral corticospinal tract is a descending motor pathway.",
+    "D": "The cuneate fasciculus carries upper-body sensory input and is present above approximately T6."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-168",
+   "edition": "MOCK-RECALLS",
+   "item": 168,
+   "discipline": "Biochemistry",
+   "topic": "Fatty acid synthesis regulation",
+   "stem": "Hepatocytes are incubated in a high-glucose, insulin-rich medium. A cytosolic enzyme becomes dephosphorylated and increases production of the activated two-carbon donor used for fatty acid elongation during de novo lipogenesis. Which enzyme is activated?",
+   "choices": {
+    "A": "Carnitine palmitoyltransferase I",
+    "B": "Hormone-sensitive lipase",
+    "C": "Acyl-CoA dehydrogenase",
+    "D": "Acetyl-CoA carboxylase"
+   },
+   "key": "D",
+   "rationale": "Insulin promotes activation of **<u>acetyl-CoA carboxylase</u>**, which catalyzes formation of malonyl-CoA from acetyl-CoA.",
+   "perChoice": {
+    "A": "CPT I transports long-chain fatty acyl groups into mitochondria and is inhibited by malonyl-CoA.",
+    "B": "Hormone-sensitive lipase mobilizes stored triglycerides and is inhibited by insulin.",
+    "C": "Acyl-CoA dehydrogenase participates in mitochondrial beta-oxidation.",
+    "D": "Acetyl-CoA carboxylase produces malonyl-CoA, the donor for fatty acid synthesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-169",
+   "edition": "MOCK-RECALLS",
+   "item": 169,
+   "discipline": "Renal Physiology",
+   "topic": "Estimation of renal plasma flow",
+   "stem": "At a low plasma concentration, an infused organic anion is freely filtered in the glomerulus and extensively secreted into the proximal tubule. Almost all of the substance entering the kidney in arterial plasma is excreted in the urine. Its clearance approximates which measurement?",
+   "choices": {
+    "A": "Glomerular filtrate formation rate",
+    "B": "Ratio of filtration to plasma flow",
+    "C": "Renal arterial blood flow",
+    "D": "Effective renal plasma flow"
+   },
+   "key": "D",
+   "rationale": "Para-aminohippurate has high renal extraction at low plasma concentrations, so its clearance estimates **<u>effective renal plasma flow</u>**.",
+   "perChoice": {
+    "A": "GFR is estimated with a substance that is filtered but neither secreted nor reabsorbed, such as inulin.",
+    "B": "Filtration fraction is GFR divided by renal plasma flow.",
+    "C": "Blood flow includes cells as well as plasma; hematocrit correction is necessary.",
+    "D": "High extraction means clearance approximates effective plasma delivery to the kidneys."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-170",
+   "edition": "MOCK-RECALLS",
+   "item": 170,
+   "discipline": "Immunology",
+   "topic": "MHC class II peptide loading",
+   "stem": "Antigen-presenting cells from an experimental mouse accumulate MHC class II molecules containing the CLIP peptide. Endosomal proteins have been processed normally, but antigenic peptides cannot efficiently replace CLIP. Which protein is most directly defective?",
+   "choices": {
+    "A": "HLA-DM homolog",
+    "B": "Beta-2 microglobulin",
+    "C": "TAP transporter",
+    "D": "Proteasome subunit"
+   },
+   "key": "A",
+   "rationale": "**<u>HLA-DM</u>** facilitates removal of CLIP and loading of processed peptides onto MHC class II molecules in endosomal compartments.",
+   "perChoice": {
+    "A": "HLA-DM promotes exchange of CLIP for antigenic peptides.",
+    "B": "Beta-2 microglobulin associates with MHC class I molecules.",
+    "C": "TAP transports cytosolic peptides to the ER for MHC class I loading.",
+    "D": "The proteasome generates many cytosolic peptides for class I presentation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-171",
+   "edition": "MOCK-RECALLS",
+   "item": 171,
+   "discipline": "Microbiology",
+   "topic": "Hepatitis B replication",
+   "stem": "An antiviral drug prevents conversion of pregenomic RNA into DNA within newly assembled viral nucleocapsids. Despite suppression of serum viral DNA, stable nuclear viral DNA persists in infected hepatocytes. Which viral enzyme is the drug targeting?",
+   "choices": {
+    "A": "RNA-dependent RNA polymerase",
+    "B": "Integrase",
+    "C": "Reverse transcriptase",
+    "D": "Viral neuraminidase"
+   },
+   "key": "C",
+   "rationale": "Hepatitis B virus uses **<u>reverse transcriptase</u>** to synthesize DNA from a pregenomic RNA intermediate. Nuclear covalently closed circular DNA can persist.",
+   "perChoice": {
+    "A": "RNA-dependent RNA polymerase copies RNA from an RNA template.",
+    "B": "Integrase inserts retroviral DNA into the host genome but is not the HBV replication target described.",
+    "C": "HBV polymerase has reverse transcriptase activity and is targeted by nucleos(t)ide analogues.",
+    "D": "Neuraminidase facilitates release of influenza virions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-172",
+   "edition": "MOCK-RECALLS",
+   "item": 172,
+   "discipline": "Pathology",
+   "topic": "Nephrotic hypercoagulability",
+   "stem": "A patient with marked proteinuria, hypoalbuminemia, and generalized edema develops flank pain. Imaging reveals thrombosis of a renal vein. Urinary loss of which circulating protein most directly contributes to this complication?",
+   "choices": {
+    "A": "Transferrin",
+    "B": "Antithrombin",
+    "C": "Haptoglobin",
+    "D": "Ceruloplasmin"
+   },
+   "key": "B",
+   "rationale": "Loss of endogenous anticoagulants, including **<u>antithrombin</u>**, contributes to hypercoagulability in nephrotic syndrome.",
+   "perChoice": {
+    "A": "Transferrin binds iron; its loss does not directly explain thrombosis.",
+    "B": "Antithrombin inhibits activated coagulation factors, notably thrombin and Xa.",
+    "C": "Haptoglobin binds free hemoglobin.",
+    "D": "Ceruloplasmin transports copper and participates in iron metabolism."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-173",
+   "edition": "MOCK-RECALLS",
+   "item": 173,
+   "discipline": "Endocrinology",
+   "topic": "Glucagon and hepatic glycogenolysis",
+   "stem": "A perfused adult liver receives glucagon while insulin remains low. Within minutes its glucose output increases, without a change in the abundance of metabolic enzymes. Which signaling event is most directly responsible?",
+   "choices": {
+    "A": "Activation of protein kinase A",
+    "B": "Activation of receptor tyrosine kinase",
+    "C": "Inhibition of adenylate cyclase",
+    "D": "Activation of nuclear steroid receptors"
+   },
+   "key": "A",
+   "rationale": "Glucagon activates a Gs-coupled receptor, increasing cAMP and activating **<u>protein kinase A</u>**. The ensuing phosphorylation cascade promotes glycogen breakdown.",
+   "perChoice": {
+    "A": "PKA initiates a phosphorylation cascade that activates glycogen phosphorylase.",
+    "B": "Insulin, rather than glucagon, signals through a receptor tyrosine kinase.",
+    "C": "Glucagon stimulates rather than inhibits adenylate cyclase.",
+    "D": "The rapid response is mediated by phosphorylation, not transcription through steroid receptors."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-174",
+   "edition": "MOCK-RECALLS",
+   "item": 174,
+   "discipline": "Pathology",
+   "topic": "Alpha-1 antitrypsin deficiency",
+   "stem": "A 35-year-old nonsmoker develops progressive exertional dyspnea. CT shows emphysematous destruction throughout the pulmonary acini, most prominent at the lung bases. A liver biopsy reveals periodic acid-Schiff-positive, diastase-resistant globules. Which mechanism explains the lung findings?",
+   "choices": {
+    "A": "Excess alveolar surfactant degradation",
+    "B": "Accumulation of pulmonary collagen",
+    "C": "Antibody-mediated basement membrane injury",
+    "D": "Unopposed neutrophil elastase activity"
+   },
+   "key": "D",
+   "rationale": "Alpha-1 antitrypsin deficiency leaves **<u>neutrophil elastase</u>** insufficiently inhibited, causing panacinar emphysema. Misfolded protein retention can injure hepatocytes.",
+   "perChoice": {
+    "A": "Surfactant dysfunction causes alveolar instability, not the described elastin destruction.",
+    "B": "Collagen accumulation is characteristic of fibrosis, not emphysema.",
+    "C": "Anti-basement membrane antibodies cause pulmonary hemorrhage and glomerulonephritis.",
+    "D": "Unopposed elastase degrades alveolar septal tissue in this deficiency."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-175",
+   "edition": "MOCK-RECALLS",
+   "item": 175,
+   "discipline": "Biostatistics",
+   "topic": "Intention-to-treat analysis",
+   "stem": "In a randomized trial of two exercise programs, some participants assigned to the supervised program switch to home exercise. Investigators wish to preserve the comparability created by random allocation when estimating the effect of assignment. Which approach is most appropriate?",
+   "choices": {
+    "A": "Exclude participants who switched",
+    "B": "Analyze by treatment actually received",
+    "C": "Analyze by original randomized group",
+    "D": "Exclude participants with poor adherence"
+   },
+   "key": "C",
+   "rationale": "**<u>Intention-to-treat analysis</u>** analyzes participants according to the groups to which they were randomized, regardless of treatment changes or adherence.",
+   "perChoice": {
+    "A": "Excluding switchers may introduce post-randomization selection bias.",
+    "B": "An as-treated analysis can lose the balance achieved by randomization.",
+    "C": "Original allocation is retained in intention-to-treat analysis.",
+    "D": "Excluding nonadherent participants can bias estimates if adherence relates to prognosis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-176",
+   "edition": "MOCK-RECALLS",
+   "item": 176,
+   "discipline": "Genetics",
+   "topic": "Premature termination codons",
+   "stem": "Sequencing of a gene encoding a 420-amino-acid enzyme reveals a single nucleotide substitution in coding exon 3. A codon normally specifying tryptophan now reads UGA in the mature messenger RNA. Which consequence is most likely?",
+   "choices": {
+    "A": "Insertion of an extra amino acid",
+    "B": "Premature termination of translation",
+    "C": "Replacement with a different amino acid",
+    "D": "No change in primary protein sequence"
+   },
+   "key": "B",
+   "rationale": "UGA is ordinarily a termination codon. Conversion of a sense codon to a stop codon is a **<u>nonsense mutation</u>**, which can truncate translation or trigger nonsense-mediated mRNA decay.",
+   "perChoice": {
+    "A": "A substitution does not insert an additional codon.",
+    "B": "A new stop codon causes premature translational termination.",
+    "C": "A missense substitution changes one amino acid to another; UGA ordinarily terminates translation.",
+    "D": "A synonymous mutation would retain the same encoded amino acid."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-177",
+   "edition": "MOCK-RECALLS",
+   "item": 177,
+   "discipline": "Pharmacology",
+   "topic": "Statin-mediated LDL clearance",
+   "stem": "Hepatocytes treated with an inhibitor of cholesterol biosynthesis initially show a fall in intracellular cholesterol. Over the following day, surface expression of a receptor increases, accelerating clearance of a circulating lipoprotein. Which receptor is upregulated?",
+   "choices": {
+    "A": "Scavenger receptor A",
+    "B": "VLDL receptor",
+    "C": "LDL receptor",
+    "D": "Scavenger receptor B1"
+   },
+   "key": "C",
+   "rationale": "Statins inhibit HMG-CoA reductase, lowering hepatic cholesterol and increasing **<u>LDL receptor</u>** expression through sterol-responsive transcriptional regulation.",
+   "perChoice": {
+    "A": "Scavenger receptors on macrophages take up modified LDL and are not the principal mechanism of statin-mediated LDL reduction.",
+    "B": "The VLDL receptor is not the main hepatic receptor responsible for the statin effect.",
+    "C": "Increased hepatic LDL receptors remove more circulating LDL particles.",
+    "D": "SR-B1 mediates selective uptake of HDL cholesterol rather than the increased particle clearance responsible for the LDL reduction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-178",
+   "edition": "MOCK-RECALLS",
+   "item": 178,
+   "discipline": "Anatomy",
+   "topic": "Axillary nerve injury",
+   "stem": "A humeral fracture disrupts a nerve as it travels through the quadrangular space with the posterior circumflex humeral artery. After healing, the patient has difficulty abducting the arm beyond the initial phase of movement. Which muscle is primarily denervated?",
+   "choices": {
+    "A": "Supraspinatus",
+    "B": "Deltoid",
+    "C": "Infraspinatus",
+    "D": "Serratus anterior"
+   },
+   "key": "B",
+   "rationale": "The **<u>axillary nerve</u>** supplies the deltoid and teres minor. The deltoid is the principal abductor after the initial approximately 15 degrees.",
+   "perChoice": {
+    "A": "Supraspinatus, supplied by the suprascapular nerve, initiates abduction.",
+    "B": "Deltoid is supplied by the axillary nerve around the surgical neck of the humerus.",
+    "C": "Infraspinatus is supplied by the suprascapular nerve and externally rotates the arm.",
+    "D": "Serratus anterior is supplied by the long thoracic nerve and rotates the scapula."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-179",
+   "edition": "MOCK-RECALLS",
+   "item": 179,
+   "discipline": "Physiology",
+   "topic": "Ventricular contractility",
+   "stem": "In an isolated beating heart, ventricular filling pressure and aortic pressure are held constant. A drug increases the slope of the end-systolic pressure-volume relationship. Which change is expected during the next steady state?",
+   "choices": {
+    "A": "Increased end-systolic volume",
+    "B": "Decreased stroke volume",
+    "C": "Decreased ejection fraction",
+    "D": "Decreased end-systolic volume"
+   },
+   "key": "D",
+   "rationale": "Increased slope of the end-systolic pressure-volume relationship indicates greater **<u>contractility</u>**. At fixed preload and afterload, more blood is ejected and end-systolic volume decreases.",
+   "perChoice": {
+    "A": "Increased residual volume suggests weaker rather than stronger contraction.",
+    "B": "Stroke volume increases with stronger contraction at otherwise fixed loading conditions.",
+    "C": "Ejection fraction increases when the ventricle ejects a larger proportion of its filled volume.",
+    "D": "More effective systolic emptying lowers end-systolic volume."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-180",
+   "edition": "MOCK-RECALLS",
+   "item": 180,
+   "discipline": "Immunology",
+   "topic": "Th17-mediated inflammation",
+   "stem": "An epithelial organoid is exposed to a cytokine released by activated CD4-positive lymphocytes. The epithelial cells increase secretion of CXCL8 and other mediators, leading to rapid neutrophil recruitment. Which lymphocyte-derived cytokine most directly drives this response?",
+   "choices": {
+    "A": "IL-17A",
+    "B": "IL-4",
+    "C": "IL-10",
+    "D": "IL-5"
+   },
+   "key": "A",
+   "rationale": "**<u>IL-17A</u>**, produced by Th17 cells, promotes epithelial chemokine production and recruitment of neutrophils, particularly during extracellular bacterial and fungal infection.",
+   "perChoice": {
+    "A": "IL-17 induces chemokines and granulopoietic signals involved in neutrophil recruitment.",
+    "B": "IL-4 promotes Th2 differentiation and IgE-associated responses.",
+    "C": "IL-10 generally suppresses inflammatory cytokine production.",
+    "D": "IL-5 is especially important for eosinophil differentiation and activation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-181",
+   "edition": "MOCK-RECALLS",
+   "item": 181,
+   "discipline": "Genetics",
+   "topic": "Nucleotide excision repair",
+   "stem": "Fibroblasts are irradiated with ultraviolet light. Control cells remove cyclobutane pyrimidine dimers, whereas mutant cells retain them despite intact proofreading and homologous recombination. Which DNA repair pathway is impaired?",
+   "choices": {
+    "A": "Mismatch repair",
+    "B": "Nucleotide excision repair",
+    "C": "Base excision repair",
+    "D": "Nonhomologous end joining"
+   },
+   "key": "B",
+   "rationale": "**<u>Nucleotide excision repair</u>** removes bulky, helix-distorting DNA lesions such as ultraviolet-induced pyrimidine dimers.",
+   "perChoice": {
+    "A": "Mismatch repair corrects replication-associated base mismatches and short insertion-deletion loops.",
+    "B": "Nucleotide excision repair excises an oligonucleotide containing the bulky lesion.",
+    "C": "Base excision repair typically removes small chemically altered bases.",
+    "D": "Nonhomologous end joining repairs DNA double-strand breaks."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-182",
+   "edition": "MOCK-RECALLS",
+   "item": 182,
+   "discipline": "Microbiology",
+   "topic": "Epstein-Barr virus cell entry",
+   "stem": "Investigators introduce a human complement receptor into a cell line that previously resisted infection by Epstein-Barr virus. The modified cells now bind the viral envelope glycoprotein gp350. Which receptor was introduced?",
+   "choices": {
+    "A": "CD21",
+    "B": "CD4",
+    "C": "CD14",
+    "D": "CD28"
+   },
+   "key": "A",
+   "rationale": "EBV gp350 binds **<u>CD21 (complement receptor 2)</u>**, a receptor expressed by B lymphocytes that facilitates viral attachment.",
+   "perChoice": {
+    "A": "CD21 binds the C3d complement fragment and serves as an EBV attachment receptor.",
+    "B": "CD4 is involved in helper T-cell recognition and HIV entry.",
+    "C": "CD14 recognizes bacterial lipopolysaccharide as part of innate immune signaling.",
+    "D": "CD28 provides T-cell costimulatory signals."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-183",
+   "edition": "MOCK-RECALLS",
+   "item": 183,
+   "discipline": "Reproductive Physiology",
+   "topic": "Milk ejection reflex",
+   "stem": "During breastfeeding, sensory input from the nipple triggers release of a hormone that contracts myoepithelial cells surrounding mammary alveoli. Milk synthesized earlier is expelled into the ducts. Which hormone mediates this acute response?",
+   "choices": {
+    "A": "Prolactin",
+    "B": "Estradiol",
+    "C": "Oxytocin",
+    "D": "Progesterone"
+   },
+   "key": "C",
+   "rationale": "**<u>Oxytocin</u>** released from the posterior pituitary causes myoepithelial contraction and milk ejection. Prolactin supports milk synthesis.",
+   "perChoice": {
+    "A": "Prolactin promotes milk production rather than the rapid let-down reflex.",
+    "B": "Estradiol contributes to mammary development.",
+    "C": "Oxytocin produces acute contraction of mammary myoepithelial cells.",
+    "D": "Progesterone supports lobuloalveolar development but does not mediate acute milk ejection."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-184",
+   "edition": "MOCK-RECALLS",
+   "item": 184,
+   "discipline": "Pathology",
+   "topic": "Hepatic fibrosis and portal hypertension",
+   "stem": "In chronic liver disease, activated perisinusoidal cells deposit extracellular matrix in the space of Disse. Progressive fibrosis increases resistance to sinusoidal blood flow. Which cell type is the principal source of the newly deposited fibrillar collagen?",
+   "choices": {
+    "A": "Kupffer cell",
+    "B": "Sinusoidal endothelial cell",
+    "C": "Cholangiocyte",
+    "D": "Hepatic stellate cell"
+   },
+   "key": "D",
+   "rationale": "Activated **<u>hepatic stellate cells</u>** become myofibroblast-like cells and produce collagen, contributing to hepatic fibrosis and elevated intrahepatic resistance.",
+   "perChoice": {
+    "A": "Kupffer cells are resident macrophages that can release profibrotic mediators but are not the main fibrillar collagen source.",
+    "B": "Sinusoidal endothelial cells regulate exchange and vascular tone.",
+    "C": "Cholangiocytes line bile ducts; they are not the principal perisinusoidal collagen-producing cell.",
+    "D": "Stellate cells normally store vitamin A and produce collagen when activated."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-185",
+   "edition": "MOCK-RECALLS",
+   "item": 185,
+   "discipline": "Biostatistics",
+   "topic": "Number needed to harm",
+   "stem": "A trial reports symptomatic adverse events in 12% of patients receiving an investigational medication and 7% of patients receiving placebo over one year. Assuming the difference is causal, how many patients would need to receive the medication for one additional adverse event during that year?",
+   "choices": {
+    "A": "20",
+    "B": "14",
+    "C": "25",
+    "D": "33"
+   },
+   "key": "A",
+   "rationale": "Absolute risk increase = 0.12 − 0.07 = 0.05. Number needed to harm = 1/0.05 = **<u>20</u>**.",
+   "perChoice": {
+    "A": "The inverse of the five-percentage-point absolute excess risk is 20.",
+    "B": "This is approximately the inverse of the placebo risk rather than the excess risk.",
+    "C": "25 corresponds to an absolute increase of 4%, not 5%.",
+    "D": "33 corresponds to an absolute increase near 3%, not 5%."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-186",
+   "edition": "MOCK-RECALLS",
+   "item": 186,
+   "discipline": "Anatomy",
+   "topic": "Superior gluteal nerve injury",
+   "stem": "After an injury involving the greater sciatic foramen above the piriformis, a patient stands on the left leg. The right side of the pelvis drops despite intact strength of knee extension and ankle plantarflexion. Which muscle on the left side is weak?",
+   "choices": {
+    "A": "Gluteus maximus",
+    "B": "Adductor longus",
+    "C": "Obturator internus",
+    "D": "Gluteus medius"
+   },
+   "key": "D",
+   "rationale": "The **<u>gluteus medius</u>** and minimus, innervated by the superior gluteal nerve, stabilize the pelvis during single-leg stance. Weakness causes contralateral pelvic drop.",
+   "perChoice": {
+    "A": "Gluteus maximus is supplied by the inferior gluteal nerve and extends the hip.",
+    "B": "Adductor longus is supplied by the obturator nerve and adducts the thigh.",
+    "C": "Obturator internus externally rotates the hip and has a separate nerve supply.",
+    "D": "Gluteus medius abducts the hip and stabilizes the contralateral hemipelvis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-187",
+   "edition": "MOCK-RECALLS",
+   "item": 187,
+   "discipline": "Pharmacology",
+   "topic": "Irreversible platelet inhibition",
+   "stem": "Platelets collected after a single exposure to a drug exhibit suppressed thromboxane production for several days, even after the drug disappears from plasma. Unlike vascular endothelial cells, platelets cannot synthesize enough replacement target protein. Which enzyme was inhibited?",
+   "choices": {
+    "A": "Thromboxane synthase",
+    "B": "Cyclooxygenase-1",
+    "C": "Phosphodiesterase-3",
+    "D": "5-Lipoxygenase"
+   },
+   "key": "B",
+   "rationale": "Aspirin irreversibly acetylates platelet **<u>cyclooxygenase-1</u>**, reducing thromboxane A2 production for much of the platelet's lifespan.",
+   "perChoice": {
+    "A": "Thromboxane synthase converts prostaglandin H2 to thromboxane A2, but aspirin acts upstream at cyclooxygenase.",
+    "B": "Cyclooxygenase-1 is irreversibly acetylated by aspirin in platelets.",
+    "C": "PDE3 inhibitors increase intracellular cAMP but do not irreversibly inhibit cyclooxygenase.",
+    "D": "5-Lipoxygenase produces leukotriene precursors and is not aspirin's platelet target."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-188",
+   "edition": "MOCK-RECALLS",
+   "item": 188,
+   "discipline": "Pathology",
+   "topic": "Multiple myeloma osteolysis",
+   "stem": "An older adult has anemia, a monoclonal serum immunoglobulin, and multiple sharply demarcated osteolytic lesions. Bone marrow studies show signals from the tumor microenvironment that increase differentiation of bone-resorbing cells. Which ligand most directly stimulates this differentiation?",
+   "choices": {
+    "A": "Erythropoietin",
+    "B": "Osteoprotegerin",
+    "C": "RANK ligand",
+    "D": "Fibroblast growth factor 23"
+   },
+   "key": "C",
+   "rationale": "**<u>RANK ligand</u>** promotes osteoclast differentiation and activation via RANK. Increased osteoclast activity contributes to myeloma-associated lytic lesions.",
+   "perChoice": {
+    "A": "Erythropoietin promotes erythroid cell production.",
+    "B": "Osteoprotegerin is a decoy receptor that inhibits RANK ligand signaling.",
+    "C": "RANK ligand promotes osteoclast development and bone resorption.",
+    "D": "FGF23 regulates phosphate and vitamin D metabolism."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-189",
+   "edition": "MOCK-RECALLS",
+   "item": 189,
+   "discipline": "Physiology",
+   "topic": "Bohr effect",
+   "stem": "Blood passes through actively contracting skeletal muscle where carbon dioxide production is increased and local pH is reduced. Compared with arterial blood at the same oxygen partial pressure, which change in hemoglobin behavior facilitates oxygen delivery in that tissue?",
+   "choices": {
+    "A": "Increased oxygen affinity",
+    "B": "Decreased oxygen unloading",
+    "C": "Reduced oxygen half-saturation pressure",
+    "D": "Increased oxygen half-saturation pressure"
+   },
+   "key": "D",
+   "rationale": "Increased CO2 and hydrogen ions stabilize deoxygenated hemoglobin, shifting its oxygen dissociation curve rightward. **<u>P50 increases</u>**, reflecting lower oxygen affinity and increased unloading.",
+   "perChoice": {
+    "A": "Oxygen affinity decreases in the Bohr effect.",
+    "B": "Lower affinity facilitates rather than impairs oxygen unloading.",
+    "C": "A lower P50 indicates greater oxygen affinity.",
+    "D": "An increased P50 is the oxygen pressure required for 50% saturation at reduced affinity."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-190",
+   "edition": "MOCK-RECALLS",
+   "item": 190,
+   "discipline": "Microbiology",
+   "topic": "Bacteriophage-mediated gene transfer",
+   "stem": "A donor bacterial culture is infected with a lytic bacteriophage. After cell lysis, the filtered lysate transfers a bacterial antibiotic-resistance gene to a recipient strain. Transfer persists after extracellular DNase treatment but fails when phage particles are inactivated. Which mechanism explains the transfer?",
+   "choices": {
+    "A": "Transformation",
+    "B": "Conjugation",
+    "C": "Transduction",
+    "D": "Transposition"
+   },
+   "key": "C",
+   "rationale": "**<u>Transduction</u>** transfers bacterial DNA through bacteriophage particles. DNA packaged within phage capsids is protected from extracellular DNase.",
+   "perChoice": {
+    "A": "Transformation involves uptake of naked extracellular DNA, which would be DNase-sensitive.",
+    "B": "Conjugation requires contact and transfer machinery between donor and recipient cells.",
+    "C": "Phage-mediated transfer explains DNase resistance and dependence on intact viral particles.",
+    "D": "Transposition moves genetic elements within or between DNA molecules, but does not by itself explain phage-mediated transfer."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-191",
+   "edition": "MOCK-RECALLS",
+   "item": 191,
+   "discipline": "Microbiology",
+   "topic": "Prion propagation",
+   "stem": "A tissue homogenate causes progressive spongiform change when introduced into a susceptible experimental animal. Infectivity persists after treatments that degrade nucleic acids. Newly formed aggregates contain a host-derived protein with an altered conformation. Which process permits propagation?",
+   "choices": {
+    "A": "Templated protein misfolding",
+    "B": "Reverse transcription of RNA",
+    "C": "Replication of circular DNA",
+    "D": "Assembly of viral capsids"
+   },
+   "key": "A",
+   "rationale": "Prions propagate when abnormal protein conformations induce **<u>misfolding of normal host prion protein</u>**. No nucleic acid genome is required.",
+   "perChoice": {
+    "A": "An abnormal prion protein can template conformational conversion of normal protein.",
+    "B": "Reverse transcription requires an RNA template and does not explain nucleic-acid-independent infectivity.",
+    "C": "Prions do not propagate through DNA replication.",
+    "D": "Prions are not viruses and do not have conventional capsids."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-192",
+   "edition": "MOCK-RECALLS",
+   "item": 192,
+   "discipline": "Embryology",
+   "topic": "Functional ductus arteriosus closure",
+   "stem": "Shortly after birth, pulmonary vascular resistance falls and arterial oxygen tension rises. Smooth muscle in a fetal vascular connection contracts, separating systemic from pulmonary arterial circulation. Which connection is undergoing functional closure?",
+   "choices": {
+    "A": "Umbilical vein to inferior vena cava",
+    "B": "Pulmonary artery to descending aorta",
+    "C": "Right atrium to left atrium",
+    "D": "Umbilical arteries to placenta"
+   },
+   "key": "B",
+   "rationale": "The **<u>ductus arteriosus</u>** connects the pulmonary artery to the descending aorta. Increased oxygen tension and reduced prostaglandin signaling promote postnatal constriction.",
+   "perChoice": {
+    "A": "The ductus venosus carries blood from the umbilical vein toward the inferior vena cava.",
+    "B": "The ductus arteriosus diverts fetal pulmonary arterial blood into the aorta.",
+    "C": "The foramen ovale connects the atria and closes functionally because left atrial pressure exceeds right atrial pressure.",
+    "D": "The umbilical arteries close after birth but are not the described systemic-pulmonary connection."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-193",
+   "edition": "MOCK-RECALLS",
+   "item": 193,
+   "discipline": "Renal Physiology",
+   "topic": "Medullary countercurrent multiplication",
+   "stem": "A drug inhibits sodium chloride transport in a nephron segment that is nearly impermeable to water. The medullary interstitial osmotic gradient falls, reducing the kidney's ability to concentrate urine despite high vasopressin levels. Which nephron segment is affected?",
+   "choices": {
+    "A": "Proximal convoluted tubule",
+    "B": "Thin descending limb",
+    "C": "Thick ascending limb",
+    "D": "Cortical collecting duct"
+   },
+   "key": "C",
+   "rationale": "The **<u>thick ascending limb</u>** reabsorbs NaCl via NKCC2 without water and is essential for generating the medullary concentration gradient.",
+   "perChoice": {
+    "A": "The proximal tubule reabsorbs solute and water approximately iso-osmotically.",
+    "B": "The thin descending limb is highly water-permeable.",
+    "C": "The thick ascending limb pumps out NaCl while remaining poorly permeable to water.",
+    "D": "The collecting duct's water permeability responds to vasopressin and relies on the existing gradient."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-194",
+   "edition": "MOCK-RECALLS",
+   "item": 194,
+   "discipline": "Biochemistry",
+   "topic": "Anaplerotic pyruvate carboxylation",
+   "stem": "A mitochondrial enzyme in hepatic cells incorporates bicarbonate into a three-carbon substrate using ATP. The resulting four-carbon intermediate supports gluconeogenesis and replenishes the citric acid cycle. Which cofactor carries the activated carbon dioxide?",
+   "choices": {
+    "A": "Pyridoxal phosphate",
+    "B": "FAD",
+    "C": "Tetrahydrofolate",
+    "D": "Biotin"
+   },
+   "key": "D",
+   "rationale": "Pyruvate carboxylase uses **<u>biotin</u>** to carry activated carbon dioxide during ATP-dependent conversion of pyruvate to oxaloacetate.",
+   "perChoice": {
+    "A": "Pyridoxal phosphate supports amino acid transformations.",
+    "B": "FAD commonly participates in oxidation-reduction reactions.",
+    "C": "Tetrahydrofolate transfers one-carbon units in reactions such as nucleotide synthesis.",
+    "D": "Biotin is a covalently bound carbon dioxide carrier in carboxylase reactions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-195",
+   "edition": "MOCK-RECALLS",
+   "item": 195,
+   "discipline": "Behavioral Science",
+   "topic": "Use of medical interpreters",
+   "stem": "A patient with limited proficiency in the clinician's language is being counseled about several treatment options. An adult companion offers to translate, but a trained medical interpreter is immediately available. Which communication approach best supports the patient's informed decision?",
+   "choices": {
+    "A": "Ask the companion to choose a treatment",
+    "B": "Speak to the patient through the interpreter",
+    "C": "Give the companion written instructions only",
+    "D": "Ask the interpreter to decide what to omit"
+   },
+   "key": "B",
+   "rationale": "A qualified medical interpreter supports accurate communication, privacy, and autonomy. The clinician should **<u>address the patient directly</u>** and confirm understanding.",
+   "perChoice": {
+    "A": "The patient should participate in the decision rather than delegate it by default.",
+    "B": "Direct communication with a trained interpreter supports informed consent and clarification.",
+    "C": "Written instructions alone do not establish understanding or permit questions.",
+    "D": "An interpreter should accurately convey the discussion rather than independently select information to omit."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-196",
+   "edition": "MOCK-RECALLS",
+   "item": 196,
+   "discipline": "Pharmacology",
+   "topic": "Ion trapping and drug excretion",
+   "stem": "A weak organic acid circulates in plasma in both protonated and deprotonated forms. In an experimental kidney preparation, investigators increase urine pH while holding glomerular filtration and urine flow constant. Which change in the handling of the drug is expected?",
+   "choices": {
+    "A": "Decreased passive tubular reabsorption",
+    "B": "Increased passive tubular reabsorption",
+    "C": "Decreased urinary ionized fraction",
+    "D": "Increased membrane lipid solubility"
+   },
+   "key": "A",
+   "rationale": "Alkaline urine favors deprotonation of a weak acid, producing a charged form that diffuses less readily across tubular epithelium. This results in **<u>decreased passive reabsorption</u>**.",
+   "perChoice": {
+    "A": "Ionized weak acid is less membrane-permeable, so passive reabsorption falls.",
+    "B": "Reabsorption would be promoted by the more lipid-soluble unionized form.",
+    "C": "Increasing pH increases rather than decreases the ionized fraction of a weak acid.",
+    "D": "The ionized form is generally less lipid-soluble than the neutral form."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
   }
  ]
 }

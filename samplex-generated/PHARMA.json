@@ -52740,6 +52740,811 @@
             "sig": "Take 1 tablet once a day",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-001",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old male has herpes zoster on his left chest that appeared 2 days ago. His kidney function is normal. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Valacyclovir 1 g/tab one tablet three times a day",
+            "B": "Oseltamivir 75 mg/cap one capsule twice a day",
+            "C": "Amantadine 100 mg/cap one capsule twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Valacyclovir 1 g/tab one tablet three times a day",
+          "rationale": "**<u>Valacyclovir 1 g/tab one tablet three times a day</u>**. Antivirals for zoster work best within 72 hours of the rash.",
+          "choiceRationales": {
+            "A": "A prodrug of acyclovir with better oral absorption, allowing fewer doses for zoster.",
+            "B": "A neuraminidase inhibitor for influenza.",
+            "C": "An M2 blocker with no activity against herpesviruses."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Male",
+            "rx": "Valacyclovir 1 g/tablet",
+            "disp": "21 tablets",
+            "sig": "Take 1 tablet three times a day for 7 days; drink plenty of water",
+            "refill": "No refill"
+          },
+          "rxDrug": "valacyclovir"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-002",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old female with HIV is starting antiretroviral therapy. Her doctor prescribes the national first-line regimen (TLD). Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Lamivudine 150 mg/tab one tablet twice a day alone",
+            "B": "Tenofovir 300 mg + lamivudine 300 mg + dolutegravir 50 mg/tab one tablet once a day",
+            "C": "Acyclovir 800 mg/tab one tablet five times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Tenofovir 300 mg + lamivudine 300 mg + dolutegravir 50 mg/tab one tablet once a day",
+          "rationale": "**<u>Tenofovir 300 mg + lamivudine 300 mg + dolutegravir 50 mg/tab one tablet once a day</u>**. Lamivudine resistance comes from the M184V mutation; it also suppresses hepatitis B.",
+          "choiceRationales": {
+            "A": "Monotherapy leads to rapid resistance.",
+            "B": "Two NRTIs with an integrase inhibitor in one daily pill suppresses HIV with a high barrier to resistance.",
+            "C": "Has no activity against HIV."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Female",
+            "rx": "Tenofovir disoproxil fumarate 300 mg + Lamivudine 300 mg + Dolutegravir 50 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day at the same time; do not take with antacids or iron within 2 hours",
+            "refill": "No refill"
+          },
+          "rxDrug": "lamivudine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-003",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male received a kidney transplant from a CMV-positive donor and is CMV-negative himself. His creatinine clearance is 70 mL/min. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Valganciclovir 450 mg/tab two tablets once a day with food",
+            "B": "Acyclovir 800 mg/tab one tablet five times a day",
+            "C": "Famciclovir 500 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Valganciclovir 450 mg/tab two tablets once a day with food",
+          "rationale": "**<u>Valganciclovir 450 mg/tab two tablets once a day with food</u>**. Valganciclovir causes neutropenia and is teratogenic.",
+          "choiceRationales": {
+            "A": "An oral prodrug of ganciclovir prevents CMV disease after transplant.",
+            "B": "Weak against CMV because CMV lacks the thymidine kinase that activates acyclovir.",
+            "C": "A penciclovir prodrug that also needs viral thymidine kinase, so it does not cover CMV."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Male",
+            "rx": "Valganciclovir 450 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 2 tablets once a day with food; blood counts checked",
+            "refill": "No refill"
+          },
+          "rxDrug": "valganciclovir"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-004",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old male has Parkinson disease with levodopa-induced dyskinesias. His creatinine clearance is 60 mL/min. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Amantadine 100 mg/cap one capsule twice a day",
+            "B": "Rimantadine 100 mg/tab one tablet twice a day",
+            "C": "Oseltamivir 75 mg/cap one capsule twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Amantadine 100 mg/cap one capsule twice a day",
+          "rationale": "**<u>Amantadine 100 mg/cap one capsule twice a day</u>**. Amantadine causes livedo reticularis and ankle edema.",
+          "choiceRationales": {
+            "A": "An NMDA antagonist that reduces levodopa dyskinesia; it was developed as an antiviral.",
+            "B": "A related M2 blocker for influenza with no proven effect on dyskinesia.",
+            "C": "A neuraminidase inhibitor with no action in the brain."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Male",
+            "rx": "Amantadine hydrochloride 100 mg/capsule",
+            "disp": "60 capsules",
+            "sig": "Take 1 capsule twice a day, morning and early afternoon",
+            "refill": "No refill"
+          },
+          "rxDrug": "amantadine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-005",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 0-year-old male was born to a mother with HIV on treatment with a suppressed viral load. He weighs 3 kg. Recommended dose: 4 mg/kg every 12 hours. Preparation: 10 mg/mL syrup. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Zidovudine 10 mg/mL syrup, 1.2 mL every 12 hours",
+            "B": "Efavirenz 50 mg/cap one capsule once a day",
+            "C": "Abacavir 20 mg/mL solution, 0.5 mL twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Zidovudine 10 mg/mL syrup, 1.2 mL every 12 hours",
+          "rationale": "**<u>Zidovudine 10 mg/mL syrup, 1.2 mL every 12 hours</u>**. Zidovudine causes anemia and neutropenia.",
+          "choiceRationales": {
+            "A": "A thymidine analog NRTI prevents mother-to-child HIV transmission; 4 mg/kg x 3 kg = 12 mg.",
+            "B": "An NNRTI not dosed or used in newborns.",
+            "C": "Not the standard prophylaxis drug for a newborn at low transmission risk."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 0,
+            "sex": "Male",
+            "rx": "Zidovudine 10 mg/mL oral syrup",
+            "disp": "1 bottle (100 mL)",
+            "sig": "Give 1.2 mL (12 mg) by mouth every 12 hours for 4 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "zidovudine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-006",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old male with HIV cannot take dolutegravir because of a drug interaction. He has no psychiatric history. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Efavirenz 600 mg/tab one tablet at bedtime alone",
+            "B": "Nevirapine 200 mg/tab one tablet twice a day with TDF-3TC",
+            "C": "Tenofovir 300 mg + lamivudine 300 mg + efavirenz 600 mg/tab one tablet at bedtime"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Tenofovir 300 mg + lamivudine 300 mg + efavirenz 600 mg/tab one tablet at bedtime",
+          "rationale": "**<u>Tenofovir 300 mg + lamivudine 300 mg + efavirenz 600 mg/tab one tablet at bedtime</u>**. Efavirenz causes vivid dreams and dizziness, so it is taken at bedtime.",
+          "choiceRationales": {
+            "A": "Single-drug therapy leads to rapid NNRTI resistance.",
+            "B": "More rash and liver toxicity than efavirenz in adults.",
+            "C": "An NNRTI binds reverse transcriptase at an allosteric site."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Male",
+            "rx": "Tenofovir disoproxil fumarate 300 mg + Lamivudine 300 mg + Efavirenz 600 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet at bedtime on an empty stomach",
+            "refill": "No refill"
+          },
+          "rxDrug": "efavirenz"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-007",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old male with HIV has chronic kidney disease. He tested negative for HLA-B*5701. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Tenofovir disoproxil 300 mg + lamivudine 300 mg/tab one tablet once a day",
+            "B": "Zidovudine 300 mg + lamivudine 150 mg/tab one tablet twice a day",
+            "C": "Abacavir 600 mg + lamivudine 300 mg/tab one tablet once a day, with dolutegravir"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Abacavir 600 mg + lamivudine 300 mg/tab one tablet once a day, with dolutegravir",
+          "rationale": "**<u>Abacavir 600 mg + lamivudine 300 mg/tab one tablet once a day, with dolutegravir</u>**. HLA-B*5701 testing prevents the abacavir hypersensitivity reaction.",
+          "choiceRationales": {
+            "A": "Tenofovir disoproxil is nephrotoxic in chronic kidney disease.",
+            "B": "Causes anemia and lipoatrophy and is no longer a preferred backbone.",
+            "C": "An NRTI backbone that avoids tenofovir kidney toxicity."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Male",
+            "rx": "Abacavir 600 mg + Lamivudine 300 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day with dolutegravir 50 mg; stop and seek care if fever and rash develop",
+            "refill": "No refill"
+          },
+          "rxDrug": "abacavir"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-008",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female has recurrent genital herpes with a new outbreak starting today. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "choices": {
+            "A": "Valganciclovir 450 mg/tab two tablets once a day",
+            "B": "Famciclovir 500 mg/tab two tablets twice a day for 1 day",
+            "C": "Amantadine 100 mg/cap one capsule twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Famciclovir 500 mg/tab two tablets twice a day for 1 day",
+          "rationale": "**<u>Famciclovir 500 mg/tab two tablets twice a day for 1 day</u>**. Episodic treatment works best if started within 6 hours of symptoms.",
+          "choiceRationales": {
+            "A": "A CMV drug with marrow toxicity, not for genital herpes.",
+            "B": "A prodrug of penciclovir allows one-day episodic therapy.",
+            "C": "An M2 blocker with no activity against herpes simplex."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Famciclovir 500 mg/tablet",
+            "disp": "4 tablets",
+            "sig": "Take 2 tablets twice a day for 1 day only",
+            "refill": "No refill"
+          },
+          "rxDrug": "famciclovir"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-009",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male has chronic hepatitis B with high viral load and raised ALT. He has never had antiviral therapy. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Lamivudine 100 mg/tab one tablet once a day",
+            "B": "Entecavir 0.5 mg/tab one tablet once a day on an empty stomach",
+            "C": "Acyclovir 800 mg/tab one tablet five times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Entecavir 0.5 mg/tab one tablet once a day on an empty stomach",
+          "rationale": "**<u>Entecavir 0.5 mg/tab one tablet once a day on an empty stomach</u>**. Stopping hepatitis B antivirals can cause a severe flare.",
+          "choiceRationales": {
+            "A": "Low barrier to resistance in hepatitis B.",
+            "B": "A guanosine analog with a high barrier to resistance in treatment-naive hepatitis B.",
+            "C": "No activity against hepatitis B."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Male",
+            "rx": "Entecavir 0.5 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day, 2 hours after or before a meal",
+            "refill": "No refill"
+          },
+          "rxDrug": "entecavir"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-010",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 28-year-old male is HIV-negative with a partner living with HIV who has detectable virus. His kidney function is normal and hepatitis B is negative. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Tenofovir disoproxil 300 mg + emtricitabine 200 mg/tab one tablet once a day",
+            "B": "Lamivudine 150 mg/tab one tablet twice a day",
+            "C": "Efavirenz 600 mg/tab one tablet at bedtime"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Tenofovir disoproxil 300 mg + emtricitabine 200 mg/tab one tablet once a day",
+          "rationale": "**<u>Tenofovir disoproxil 300 mg + emtricitabine 200 mg/tab one tablet once a day</u>**. PrEP needs about 7 days of daily dosing for protection in receptive anal sex.",
+          "choiceRationales": {
+            "A": "Daily oral pre-exposure prophylaxis prevents HIV infection.",
+            "B": "A single NRTI is not a PrEP regimen.",
+            "C": "Not used for prophylaxis and causes neuropsychiatric effects."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 28,
+            "sex": "Male",
+            "rx": "Tenofovir disoproxil fumarate 300 mg + Emtricitabine 200 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day; HIV test every 3 months",
+            "refill": "No refill"
+          },
+          "rxDrug": "emtricitabine-tenofovir"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-011",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female has influenza A confirmed within 24 hours of onset. She cannot swallow capsules and has no asthma. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Zanamivir 5 mg/blister inhalation powder, 2 inhalations twice a day",
+            "B": "Amantadine 100 mg/cap one capsule twice a day",
+            "C": "Acyclovir 800 mg/tab one tablet five times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Zanamivir 5 mg/blister inhalation powder, 2 inhalations twice a day",
+          "rationale": "**<u>Zanamivir 5 mg/blister inhalation powder, 2 inhalations twice a day</u>**. Zanamivir can cause bronchospasm and is avoided in asthma and COPD.",
+          "choiceRationales": {
+            "A": "An inhaled neuraminidase inhibitor blocks release of new virions.",
+            "B": "Current influenza A strains are resistant.",
+            "C": "No activity against influenza."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Zanamivir 5 mg/blister inhalation powder with inhaler",
+            "disp": "20 blisters",
+            "sig": "Inhale 2 blisters (10 mg) twice a day for 5 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "zanamivir"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-012",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 0-year-old female was born to a mother with HIV. She weighs 3 kg. Recommended dose for birth weight above 2.5 kg: 15 mg once a day. Preparation: 10 mg/mL suspension. Choose the most appropriate drug and write a complete prescription good for 6 weeks.",
+          "choices": {
+            "A": "Efavirenz 50 mg/cap one capsule once a day",
+            "B": "Nevirapine 10 mg/mL suspension, 1.5 mL once a day",
+            "C": "Lopinavir-ritonavir 80/20 mg/mL solution, 0.5 mL twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Nevirapine 10 mg/mL suspension, 1.5 mL once a day",
+          "rationale": "**<u>Nevirapine 10 mg/mL suspension, 1.5 mL once a day</u>**. Nevirapine can cause severe rash and hepatotoxicity in adults.",
+          "choiceRationales": {
+            "A": "An NNRTI not dosed or used in newborns.",
+            "B": "An NNRTI used as infant prophylaxis against HIV transmission.",
+            "C": "Toxic to preterm and very young newborns because of its alcohol and propylene glycol."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 0,
+            "sex": "Female",
+            "rx": "Nevirapine 10 mg/mL oral suspension",
+            "disp": "1 bottle (100 mL)",
+            "sig": "Give 1.5 mL (15 mg) by mouth once a day for 6 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "nevirapine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-013",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old female with HIV has virologic failure on a first-line regimen and needs a protease inhibitor based second line. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Efavirenz 600 mg/tab one tablet at bedtime alone",
+            "B": "Lopinavir 200 mg + ritonavir 50 mg/tab two tablets twice a day",
+            "C": "Nevirapine 200 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Lopinavir 200 mg + ritonavir 50 mg/tab two tablets twice a day",
+          "rationale": "**<u>Lopinavir 200 mg + ritonavir 50 mg/tab two tablets twice a day</u>**. Ritonavir boosting causes many drug interactions; lopinavir causes diarrhea and lipid rise.",
+          "choiceRationales": {
+            "A": "Single-drug therapy, and first-line failure often means NNRTI resistance.",
+            "B": "Low-dose ritonavir inhibits CYP3A4 and boosts lopinavir levels.",
+            "C": "An NNRTI likely affected by cross-resistance after first-line failure."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Female",
+            "rx": "Lopinavir 200 mg + Ritonavir 50 mg/tablet",
+            "disp": "120 tablets",
+            "sig": "Take 2 tablets twice a day with or without food",
+            "refill": "No refill"
+          },
+          "rxDrug": "lopinavir-ritonavir"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-014",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old male has mild COVID-19 for 2 days with diabetes. His eGFR is 75 mL/min. He takes no interacting drugs. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Nirmatrelvir 150 mg tab x2 + ritonavir 100 mg tab x1, twice a day",
+            "B": "Oseltamivir 75 mg/cap one capsule twice a day",
+            "C": "Lopinavir-ritonavir 200/50 mg/tab two tablets twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Nirmatrelvir 150 mg tab x2 + ritonavir 100 mg tab x1, twice a day",
+          "rationale": "**<u>Nirmatrelvir 150 mg tab x2 + ritonavir 100 mg tab x1, twice a day</u>**. Ritonavir boosting interacts with statins, anticoagulants and many other drugs.",
+          "choiceRationales": {
+            "A": "A SARS-CoV-2 main protease inhibitor boosted by ritonavir reduces hospitalization in high-risk patients.",
+            "B": "A neuraminidase inhibitor for influenza with no SARS-CoV-2 activity.",
+            "C": "Showed no benefit in COVID-19 trials."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Male",
+            "rx": "Nirmatrelvir 150 mg/tablet and Ritonavir 100 mg/tablet (co-packaged)",
+            "disp": "1 pack (30 tablets)",
+            "sig": "Take 2 nirmatrelvir tablets and 1 ritonavir tablet together twice a day for 5 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "nirmatrelvir-ritonavir"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-015",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 25-year-old female feels tingling on her lip, the usual start of her cold sores. Choose the most appropriate drug and write a complete prescription good for 10 days.",
+          "choices": {
+            "A": "Valganciclovir 450 mg/tab one tablet once a day",
+            "B": "Trifluridine 1% eye drops, apply to the lip",
+            "C": "Docosanol 10% cream, apply five times a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Docosanol 10% cream, apply five times a day",
+          "rationale": "**<u>Docosanol 10% cream, apply five times a day</u>**. Docosanol works best if applied at the earliest tingle.",
+          "choiceRationales": {
+            "A": "A systemic CMV drug with marrow toxicity, far too much for a cold sore.",
+            "B": "An ophthalmic drug not made for skin.",
+            "C": "It blocks fusion of the virus with the cell membrane and shortens cold sore healing."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 25,
+            "sex": "Female",
+            "rx": "Docosanol 10% cream",
+            "disp": "1 tube (2 g)",
+            "sig": "Apply to the lip five times a day at the first tingle until healed, up to 10 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "docosanol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-016",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male has recurrent herpes labialis starting today. Choose the most appropriate drug and write a complete prescription good for 4 days.",
+          "choices": {
+            "A": "Penciclovir 1% cream, apply every 2 hours while awake",
+            "B": "Valganciclovir 450 mg/tab one tablet once a day",
+            "C": "Zidovudine 300 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Penciclovir 1% cream, apply every 2 hours while awake",
+          "rationale": "**<u>Penciclovir 1% cream, apply every 2 hours while awake</u>**. Penciclovir has a longer intracellular half-life than acyclovir.",
+          "choiceRationales": {
+            "A": "A guanine analog activated by viral thymidine kinase.",
+            "B": "A systemic CMV drug with marrow toxicity.",
+            "C": "An HIV drug with no activity against herpes."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Male",
+            "rx": "Penciclovir 1% cream",
+            "disp": "1 tube (2 g)",
+            "sig": "Apply to the sore every 2 hours while awake for 4 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "penciclovir"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-017",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old female has chronic hepatitis C genotype 3 without cirrhosis. She takes no amiodarone. Choose the most appropriate drug and write a complete prescription good for 12 weeks.",
+          "choices": {
+            "A": "Entecavir 0.5 mg/tab one tablet once a day",
+            "B": "Sofosbuvir 400 mg + velpatasvir 100 mg/tab one tablet once a day",
+            "C": "Lamivudine 100 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Sofosbuvir 400 mg + velpatasvir 100 mg/tab one tablet once a day",
+          "rationale": "**<u>Sofosbuvir 400 mg + velpatasvir 100 mg/tab one tablet once a day</u>**. Sofosbuvir with amiodarone can cause severe bradycardia.",
+          "choiceRationales": {
+            "A": "A hepatitis B drug with no activity against hepatitis C.",
+            "B": "A pangenotypic NS5B polymerase and NS5A inhibitor combination cures hepatitis C.",
+            "C": "A hepatitis B drug with no activity against hepatitis C."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Female",
+            "rx": "Sofosbuvir 400 mg + Velpatasvir 100 mg/tablet",
+            "disp": "84 tablets",
+            "sig": "Take 1 tablet once a day for 12 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "sofosbuvir-velpatasvir"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-018",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female with HIV is 34 weeks pregnant and newly diagnosed with a high viral load. Her doctor wants a fast viral drop before delivery. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Efavirenz 600 mg/tab one tablet at bedtime",
+            "B": "Lopinavir-ritonavir 200/50 mg/tab two tablets twice a day",
+            "C": "Raltegravir 400 mg/tab one tablet twice a day, with tenofovir-lamivudine"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Raltegravir 400 mg/tab one tablet twice a day, with tenofovir-lamivudine",
+          "rationale": "**<u>Raltegravir 400 mg/tab one tablet twice a day, with tenofovir-lamivudine</u>**. Integrase inhibitors lower viral load faster than other classes.",
+          "choiceRationales": {
+            "A": "Lowers viral load more slowly than an integrase inhibitor.",
+            "B": "A protease inhibitor with slower viral decline and more GI effects.",
+            "C": "An integrase inhibitor that lowers viral load quickly."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Raltegravir 400 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day with her tenofovir-lamivudine",
+            "refill": "No refill"
+          },
+          "rxDrug": "raltegravir"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-019",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 65-year-old male has mild COVID-19 for 3 days. He takes drugs that interact with ritonavir and has severe kidney disease. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Oseltamivir 75 mg/cap one capsule twice a day",
+            "B": "Molnupiravir 200 mg/cap four capsules twice a day",
+            "C": "Nirmatrelvir-ritonavir twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Molnupiravir 200 mg/cap four capsules twice a day",
+          "rationale": "**<u>Molnupiravir 200 mg/cap four capsules twice a day</u>**. Molnupiravir is not used in pregnancy.",
+          "choiceRationales": {
+            "A": "An influenza drug with no SARS-CoV-2 activity.",
+            "B": "A ribonucleoside analog that causes lethal mutations in SARS-CoV-2; an option when nirmatrelvir cannot be used.",
+            "C": "Ruled out by his interacting drugs and severe kidney disease."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 65,
+            "sex": "Male",
+            "rx": "Molnupiravir 200 mg/capsule",
+            "disp": "40 capsules",
+            "sig": "Take 4 capsules twice a day for 5 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "molnupiravir"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-020",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old male has influenza B confirmed within 36 hours of onset. He weighs 70 kg. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "choices": {
+            "A": "Amantadine 100 mg/cap one capsule twice a day",
+            "B": "Baloxavir marboxil 40 mg/tab two tablets as a single dose",
+            "C": "Acyclovir 800 mg/tab one tablet five times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Baloxavir marboxil 40 mg/tab two tablets as a single dose",
+          "rationale": "**<u>Baloxavir marboxil 40 mg/tab two tablets as a single dose</u>**. Baloxavir is a single dose; polyvalent cations block its absorption.",
+          "choiceRationales": {
+            "A": "Inactive against influenza B.",
+            "B": "A cap-dependent endonuclease inhibitor given as a single dose.",
+            "C": "No activity against influenza."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Male",
+            "rx": "Baloxavir marboxil 40 mg/tablet",
+            "disp": "2 tablets",
+            "sig": "Take 2 tablets (80 mg) once; not with dairy or antacids",
+            "refill": "No refill"
+          },
+          "rxDrug": "baloxavir"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-021",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old female has herpes simplex dendritic keratitis of the right eye. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "choices": {
+            "A": "Trifluridine 1% eye drops, 1 drop to the right eye every 2 hours while awake",
+            "B": "Prednisolone 1% eye drops, 1 drop four times a day",
+            "C": "Chloramphenicol 0.5% eye drops, 1 drop four times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Trifluridine 1% eye drops, 1 drop to the right eye every 2 hours while awake",
+          "rationale": "**<u>Trifluridine 1% eye drops, 1 drop to the right eye every 2 hours while awake</u>**. Trifluridine is too toxic for systemic use.",
+          "choiceRationales": {
+            "A": "A pyrimidine analog that inhibits viral DNA synthesis in the cornea.",
+            "B": "Steroids alone worsen epithelial herpetic keratitis.",
+            "C": "An antibacterial with no antiviral action."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Female",
+            "rx": "Trifluridine 1% ophthalmic solution",
+            "disp": "1 bottle (7.5 mL)",
+            "sig": "Instill 1 drop every 2 hours while awake (up to 9 a day) until healed, then four times a day for 7 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "trifluridine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-022",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male with HIV has a suppressed viral load and wants a smaller pill. His stomach acid is normal and he takes no proton pump inhibitor. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Efavirenz 600 mg/tab one tablet at bedtime",
+            "B": "Rilpivirine 25 mg/tab one tablet once a day with a meal, with his NRTI backbone",
+            "C": "Nevirapine 200 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Rilpivirine 25 mg/tab one tablet once a day with a meal, with his NRTI backbone",
+          "rationale": "**<u>Rilpivirine 25 mg/tab one tablet once a day with a meal, with his NRTI backbone</u>**. Proton pump inhibitors are contraindicated with rilpivirine.",
+          "choiceRationales": {
+            "A": "Larger tablet with more neuropsychiatric effects.",
+            "B": "An NNRTI that needs food and stomach acid for absorption.",
+            "C": "Twice-daily dosing and more rash and liver toxicity."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Male",
+            "rx": "Rilpivirine 25 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day with a meal; do not take omeprazole",
+            "refill": "No refill"
+          },
+          "rxDrug": "rilpivirine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-VIR-023",
+          "subject": "PHARMA",
+          "topic": "Antivirals",
+          "lectureLabel": "Antivirals",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old female with HIV has failed a first-line regimen. Her doctor wants a protease inhibitor with a high barrier to resistance. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Darunavir 800 mg/tab one tablet + ritonavir 100 mg/tab one tablet once a day with food",
+            "B": "Efavirenz 600 mg/tab one tablet at bedtime",
+            "C": "Nevirapine 200 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Darunavir 800 mg/tab one tablet + ritonavir 100 mg/tab one tablet once a day with food",
+          "rationale": "**<u>Darunavir 800 mg/tab one tablet + ritonavir 100 mg/tab one tablet once a day with food</u>**. Darunavir has a sulfonamide group.",
+          "choiceRationales": {
+            "A": "A boosted protease inhibitor with a high genetic barrier.",
+            "B": "An NNRTI likely affected by resistance after first-line failure.",
+            "C": "Cross-resistant with efavirenz and has a low barrier to resistance."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Female",
+            "rx": "Darunavir 800 mg/tablet and Ritonavir 100 mg/tablet",
+            "disp": "30 of each",
+            "sig": "Take 1 darunavir and 1 ritonavir tablet together once a day with food",
+            "refill": "No refill"
+          },
+          "rxDrug": "darunavir-ritonavir"
         }
       ]
     },

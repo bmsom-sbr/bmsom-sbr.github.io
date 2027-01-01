@@ -5264,6 +5264,24 @@
         "caption": "Representative neck skin findings from the source.",
         "sourceItem": "2016 Q75b"
       }
+    ],
+    "MOCK-RECON-UNNAMED533-P537-Q59-SEPTIC-JOINT-GLUCOSE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p819-1.jpg",
+        "page": 819,
+        "phase": "rationale",
+        "caption": "Reference Gram stain with neutrophils and intracellular bacteria supplied as a comparison in an unresolved acute arthritis recall; not the original aspirate for that recall.",
+        "sourceItem": "2016 Q92"
+      }
+    ],
+    "MOCK-RECON-UNNAMED727-P730-QPATH19-GOUT-NEUTROPHIL-INFLAMMATION": [
+      {
+        "src": "/usmle/figures/mock-recalls/p819-2.jpg",
+        "page": 819,
+        "phase": "rationale",
+        "caption": "Comparison micrographs of cells and crystal-like structures supplied in an unresolved acute arthritis recall. The illustration is not the original aspirate; birefringence cannot be established from these images.",
+        "sourceItem": "2016 Q92"
+      }
     ]
   },
   "displayCorrections": {

@@ -5221,6 +5221,31 @@
         "caption": "Facial skin lesions; same source photograph as Q54.",
         "sourceItem": "2016 Q55"
       }
+    ],
+    "MOCK-RECON-2016P778-P809-Q62-LEFT-GASTRIC-ARTERY-LESSER-CURVATURE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p809-2016-q62-stomach.jpg",
+        "page": 809,
+        "phase": "question",
+        "caption": "Stomach diagram with site of bleeding marked X.",
+        "sourceItem": "2016 Q62"
+      }
+    ],
+    "MOCK-RECON-2016P778-P810-Q65-ACHONDROPLASIA-GONADAL-MOSAICISM": [
+      {
+        "src": "/usmle/figures/mock-recalls/p810-2016-q65-pedigree.jpg",
+        "page": 810,
+        "phase": "rationale",
+        "caption": "Analogous pedigree illustrating paternal gonadal mosaicism; the reconstructed clinical question concerns maternal gonadal mosaicism.",
+        "sourceItem": "2016 Q65"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p811-2016-q65-mosaicism.jpg",
+        "page": 811,
+        "phase": "rationale",
+        "caption": "Illustrative germline and somatic cell mosaicism diagram supplied by the source.",
+        "sourceItem": "2016 Q65"
+      }
     ]
   },
   "displayCorrections": {

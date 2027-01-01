@@ -27571,6 +27571,461 @@
             "sig": "Take 1 tablet once a day in the morning",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DIU-001",
+          "subject": "PHARMA",
+          "topic": "Diuretics",
+          "lectureLabel": "Diuretics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 28-year-old male is flying tomorrow to climb a 4,500-meter mountain in 3 days. He had headache, nausea and poor sleep at high altitude on a previous trip and has no sulfonamide allergy. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Furosemide 40 mg/tab one tablet once a day, start 1 day before ascent",
+            "B": "Acetazolamide 125 mg/tab one tablet twice a day, start 1 day before ascent",
+            "C": "Spironolactone 25 mg/tab one tablet once a day, start 1 day before ascent"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Acetazolamide 125 mg/tab one tablet twice a day, start 1 day before ascent",
+          "rationale": "**<u>Acetazolamide 125 mg/tab one tablet twice a day, start 1 day before ascent</u>**. Acetazolamide prevents acute mountain sickness by causing a bicarbonate diuresis; tingling of the fingers and a flat taste of carbonated drinks are expected effects.",
+          "choiceRationales": {
+            "A": "A loop diuretic causes volume loss and does nothing for acclimatization.",
+            "B": "Carbonic anhydrase inhibition causes bicarbonate loss and a mild metabolic acidosis that drives breathing, speeding acclimatization.",
+            "C": "Aldosterone blockade has no role in preventing altitude sickness."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 28,
+            "sex": "Male",
+            "rx": "Acetazolamide 125 mg/tablet",
+            "disp": "10 tablets",
+            "sig": "Take 1 tablet twice a day, starting 1 day before the climb and for 2 days at the highest altitude",
+            "refill": "No refill"
+          },
+          "rxDrug": "acetazolamide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DIU-002",
+          "subject": "PHARMA",
+          "topic": "Diuretics",
+          "lectureLabel": "Diuretics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 64-year-old male had an anterior myocardial infarction 3 weeks ago and now has an ejection fraction of 30% with mild dyspnea. He is on an ACE inhibitor and a beta blocker. He developed painful gynecomastia on spironolactone. Potassium is 4.3 mmol/L and eGFR is 70 mL/min. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Spironolactone 25 mg/tab one tablet once a day",
+            "B": "Triamterene 50 mg/tab one tablet once a day",
+            "C": "Eplerenone 50 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Eplerenone 50 mg/tab one tablet once a day",
+          "rationale": "**<u>Eplerenone 50 mg/tab one tablet once a day</u>**. Eplerenone blocks the mineralocorticoid receptor selectively, so gynecomastia is rare; potassium and creatinine are checked within the first week.",
+          "choiceRationales": {
+            "A": "It already caused painful gynecomastia through androgen and progesterone receptor effects.",
+            "B": "Blocks ENaC only and has no proven survival benefit in heart failure.",
+            "C": "A selective aldosterone blocker keeps the mortality benefit in HFrEF after MI without the antiandrogen effects that caused his gynecomastia."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 64,
+            "sex": "Male",
+            "rx": "Eplerenone 50 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "eplerenone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DIU-003",
+          "subject": "PHARMA",
+          "topic": "Diuretics",
+          "lectureLabel": "Diuretics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old female with bipolar disorder has been on lithium for 10 years and now passes 5 liters of dilute urine a day. Desmopressin does not concentrate her urine. Her psychiatrist wants to keep lithium. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Amiloride 5 mg/tab one tablet once a day",
+            "B": "Desmopressin 0.1 mg/tab one tablet twice a day",
+            "C": "Furosemide 40 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Amiloride 5 mg/tab one tablet once a day",
+          "rationale": "**<u>Amiloride 5 mg/tab one tablet once a day</u>**. Amiloride is the diuretic of choice for lithium-induced nephrogenic diabetes insipidus because it blocks lithium entry through ENaC.",
+          "choiceRationales": {
+            "A": "It blocks ENaC, the channel through which lithium enters collecting duct cells, so it treats lithium-induced nephrogenic diabetes insipidus.",
+            "B": "Her kidneys already failed to respond to desmopressin, which is the definition of nephrogenic DI.",
+            "C": "A loop diuretic worsens the concentrating defect and raises lithium levels through volume loss."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Female",
+            "rx": "Amiloride 5 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "amiloride"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DIU-004",
+          "subject": "PHARMA",
+          "topic": "Diuretics",
+          "lectureLabel": "Diuretics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 58-year-old female with hypertension is well controlled on hydrochlorothiazide 25 mg once a day, but her potassium has dropped to 3.2 mmol/L. Her kidney function is normal and she takes no ACE inhibitor. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Furosemide 40 mg/tab one tablet once a day in the morning",
+            "B": "Triamterene 37.5 mg + hydrochlorothiazide 25 mg/tab one tablet once a day",
+            "C": "Acetazolamide 250 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Triamterene 37.5 mg + hydrochlorothiazide 25 mg/tab one tablet once a day",
+          "rationale": "**<u>Triamterene 37.5 mg + hydrochlorothiazide 25 mg/tab one tablet once a day</u>**. Triamterene is a potassium-sparing diuretic given with a thiazide to prevent hypokalemia; it can cause kidney stones and folate antagonism.",
+          "choiceRationales": {
+            "A": "Another potassium-wasting diuretic would lower her potassium further.",
+            "B": "Adding an ENaC blocker to the thiazide holds potassium while keeping the blood pressure effect.",
+            "C": "Causes bicarbonate and potassium loss and is not an antihypertensive."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 58,
+            "sex": "Female",
+            "rx": "Triamterene 37.5 mg + Hydrochlorothiazide 25 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day in the morning",
+            "refill": "No refill"
+          },
+          "rxDrug": "triamterene"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DIU-005",
+          "subject": "PHARMA",
+          "topic": "Diuretics",
+          "lectureLabel": "Diuretics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old female with heart failure has leg edema and crackles. She had a severe rash with Stevens-Johnson features from co-trimoxazole and furosemide in the past. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ethacrynic acid 50 mg/tab one tablet once a day in the morning",
+            "B": "Bumetanide 1 mg/tab one tablet once a day in the morning",
+            "C": "Hydrochlorothiazide 25 mg/tab one tablet once a day in the morning"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Ethacrynic acid 50 mg/tab one tablet once a day in the morning",
+          "rationale": "**<u>Ethacrynic acid 50 mg/tab one tablet once a day in the morning</u>**. Ethacrynic acid is a phenoxyacetic acid loop diuretic used in sulfonamide allergy; it is the most ototoxic loop diuretic.",
+          "choiceRationales": {
+            "A": "The only loop diuretic that is not a sulfonamide, so it is used when there is a serious sulfa reaction.",
+            "B": "A sulfonamide loop diuretic like furosemide; it is avoided after a severe sulfa reaction.",
+            "C": "Also a sulfonamide, and too weak for heart failure congestion."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Female",
+            "rx": "Ethacrynic acid 50 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day in the morning",
+            "refill": "No refill"
+          },
+          "rxDrug": "ethacrynic acid"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DIU-006",
+          "subject": "PHARMA",
+          "topic": "Diuretics",
+          "lectureLabel": "Diuretics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 66-year-old male with heart failure and gut edema still has leg edema despite oral furosemide 80 mg twice a day; his doctor suspects poor and variable furosemide absorption. He has no sulfonamide allergy. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Acetazolamide 250 mg/tab one tablet twice a day",
+            "B": "Mannitol 20% solution 100 mL once a day",
+            "C": "Bumetanide 1 mg/tab two tablets twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Bumetanide 1 mg/tab two tablets twice a day",
+          "rationale": "**<u>Bumetanide 1 mg/tab two tablets twice a day</u>**. Bumetanide has near-complete oral bioavailability; 1 mg of bumetanide is about as strong as 40 mg of furosemide.",
+          "choiceRationales": {
+            "A": "A weak proximal diuretic that adds acidosis and does not treat congestion.",
+            "B": "An IV osmotic agent that expands blood volume and worsens heart failure.",
+            "C": "Bumetanide is absorbed almost completely and predictably by mouth, unlike furosemide, so it works when furosemide absorption is the problem."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 66,
+            "sex": "Male",
+            "rx": "Bumetanide 1 mg/tablet",
+            "disp": "120 tablets",
+            "sig": "Take 2 tablets twice a day, morning and early afternoon",
+            "refill": "No refill"
+          },
+          "rxDrug": "bumetanide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DIU-007",
+          "subject": "PHARMA",
+          "topic": "Diuretics",
+          "lectureLabel": "Diuretics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 67-year-old female has stage 1 hypertension (152/94 mm Hg) and osteopenia. She has no diabetes or gout. Her doctor wants a once-daily thiazide-like diuretic with long action. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Furosemide 40 mg/tab one tablet once a day in the morning",
+            "B": "Acetazolamide 250 mg/tab one tablet twice a day",
+            "C": "Indapamide 1.5 mg SR/tab one tablet once a day in the morning"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Indapamide 1.5 mg SR/tab one tablet once a day in the morning",
+          "rationale": "**<u>Indapamide 1.5 mg SR/tab one tablet once a day in the morning</u>**. Indapamide is a thiazide-like diuretic with long action; the sustained-release tablet is not crushed.",
+          "choiceRationales": {
+            "A": "Short-acting loop diuretics are not used for uncomplicated hypertension and increase calcium loss.",
+            "B": "Not an antihypertensive; it is used for glaucoma and altitude sickness.",
+            "C": "A long-acting thiazide-like diuretic that lowers blood pressure and, like thiazides, lowers urinary calcium, which suits her osteopenia."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 67,
+            "sex": "Female",
+            "rx": "Indapamide 1.5 mg sustained-release tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day in the morning, swallowed whole",
+            "refill": "No refill"
+          },
+          "rxDrug": "indapamide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DIU-008",
+          "subject": "PHARMA",
+          "topic": "Diuretics",
+          "lectureLabel": "Diuretics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 72-year-old male with heart failure is hospitalized often for fluid overload despite furosemide. His cardiologist wants a loop diuretic with reliable absorption and long action for once-daily dosing. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Indapamide 1.5 mg SR/tab one tablet once a day in the morning",
+            "B": "Amiloride 5 mg/tab one tablet once a day in the morning",
+            "C": "Torsemide 20 mg/tab one tablet once a day in the morning"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Torsemide 20 mg/tab one tablet once a day in the morning",
+          "rationale": "**<u>Torsemide 20 mg/tab one tablet once a day in the morning</u>**. Torsemide is a loop diuretic with about 80% bioavailability and a longer duration than furosemide.",
+          "choiceRationales": {
+            "A": "A thiazide-like drug that is too weak for heart failure congestion.",
+            "B": "A weak potassium-sparing diuretic that cannot control this fluid overload.",
+            "C": "Torsemide has high, predictable oral bioavailability and a longer half-life than furosemide, allowing once-daily dosing."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 72,
+            "sex": "Male",
+            "rx": "Torsemide 20 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day in the morning",
+            "refill": "No refill"
+          },
+          "rxDrug": "torsemide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DIU-009",
+          "subject": "PHARMA",
+          "topic": "Diuretics",
+          "lectureLabel": "Diuretics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 69-year-old female with heart failure remains edematous despite furosemide 80 mg twice a day (diuretic resistance). Her cardiologist wants to add a drug for sequential nephron blockade for a few days, with close electrolyte checks. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Ethacrynic acid 50 mg/tab one tablet once a day",
+            "B": "Acetazolamide 250 mg/tab one tablet twice a day",
+            "C": "Metolazone 2.5 mg/tab one tablet once a day, 30 minutes before furosemide"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Metolazone 2.5 mg/tab one tablet once a day, 30 minutes before furosemide",
+          "rationale": "**<u>Metolazone 2.5 mg/tab one tablet once a day, 30 minutes before furosemide</u>**. Metolazone plus a loop diuretic gives powerful sequential blockade; hypokalemia and hyponatremia can be severe, so electrolytes are watched.",
+          "choiceRationales": {
+            "A": "A second loop diuretic acts at the same site and does not overcome distal compensation.",
+            "B": "Proximal sodium that escapes is reabsorbed later; it is not the standard add-on for diuretic resistance.",
+            "C": "A thiazide-like diuretic that still works at low GFR; adding it to a loop diuretic blocks the distal sodium reabsorption that causes resistance."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 69,
+            "sex": "Female",
+            "rx": "Metolazone 2.5 mg/tablet",
+            "disp": "7 tablets",
+            "sig": "Take 1 tablet once a day, 30 minutes before the morning furosemide dose, for 7 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "metolazone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DIU-010",
+          "subject": "PHARMA",
+          "topic": "Diuretics",
+          "lectureLabel": "Diuretics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old male has hypertension at 150/95 mm Hg with no other illness. His doctor wants a long-acting thiazide-like diuretic with outcome trial evidence. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Bumetanide 1 mg/tab one tablet once a day in the morning",
+            "B": "Spironolactone 25 mg/tab one tablet once a day",
+            "C": "Chlorthalidone 25 mg/tab one tablet once a day in the morning"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Chlorthalidone 25 mg/tab one tablet once a day in the morning",
+          "rationale": "**<u>Chlorthalidone 25 mg/tab one tablet once a day in the morning</u>**. Chlorthalidone lasts 48 to 72 hours, giving smooth 24-hour control; watch potassium, sodium, glucose and uric acid.",
+          "choiceRationales": {
+            "A": "A short-acting loop diuretic is not first-line for uncomplicated hypertension.",
+            "B": "Reserved as an add-on for resistant hypertension or aldosteronism.",
+            "C": "A long half-life thiazide-like diuretic that lowered stroke and heart failure in the ALLHAT and SHEP trials."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Male",
+            "rx": "Chlorthalidone 25 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day in the morning",
+            "refill": "No refill"
+          },
+          "rxDrug": "chlorthalidone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DIU-011",
+          "subject": "PHARMA",
+          "topic": "Diuretics",
+          "lectureLabel": "Diuretics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 62-year-old male with small cell lung cancer has chronic SIADH with sodium of 126 mmol/L despite fluid restriction. He is not a candidate for vaptans. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Demeclocycline 300 mg/tab one tablet twice a day",
+            "B": "Desmopressin 0.1 mg/tab one tablet twice a day",
+            "C": "Hydrochlorothiazide 25 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Demeclocycline 300 mg/tab one tablet twice a day",
+          "rationale": "**<u>Demeclocycline 300 mg/tab one tablet twice a day</u>**. Demeclocycline is a tetracycline used off-label for SIADH; it causes photosensitivity and can be nephrotoxic in cirrhosis.",
+          "choiceRationales": {
+            "A": "It blocks the action of ADH in the collecting duct, creating a nephrogenic DI that raises serum sodium.",
+            "B": "A V2 agonist that would worsen water retention and hyponatremia.",
+            "C": "Thiazides impair urine dilution and worsen hyponatremia."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 62,
+            "sex": "Male",
+            "rx": "Demeclocycline 300 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day, 1 hour before or 2 hours after meals, not with milk or antacids",
+            "refill": "No refill"
+          },
+          "rxDrug": "demeclocycline"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DIU-012",
+          "subject": "PHARMA",
+          "topic": "Diuretics",
+          "lectureLabel": "Diuretics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old female with type 2 diabetes has CKD with eGFR 50 mL/min and a urine albumin-to-creatinine ratio of 450 mg/g despite a maximum dose ACE inhibitor. Potassium is 4.6 mmol/L. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Triamterene 50 mg/tab one tablet once a day",
+            "B": "Furosemide 40 mg/tab one tablet once a day",
+            "C": "Finerenone 10 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Finerenone 10 mg/tab one tablet once a day",
+          "rationale": "**<u>Finerenone 10 mg/tab one tablet once a day</u>**. Finerenone reduces albuminuria and CKD progression in type 2 diabetes; potassium is rechecked at 4 weeks and the dose raised to 20 mg if it stays below 4.8.",
+          "choiceRationales": {
+            "A": "An ENaC blocker with no proven kidney protection that adds hyperkalemia risk.",
+            "B": "She has no edema, and loop diuretics do not reduce albuminuria.",
+            "C": "A nonsteroidal mineralocorticoid receptor antagonist that slows kidney decline and lowers cardiovascular events in diabetic kidney disease."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Female",
+            "rx": "Finerenone 10 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "finerenone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DIU-013",
+          "subject": "PHARMA",
+          "topic": "Diuretics",
+          "lectureLabel": "Diuretics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 48-year-old female has autosomal dominant polycystic kidney disease with rapidly enlarging kidneys and eGFR of 65 mL/min. Her nephrologist wants to slow cyst growth. Her liver tests are normal. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Tolvaptan 45 mg/tab + 15 mg/tab: 45 mg on waking and 15 mg 8 hours later",
+            "B": "Desmopressin 0.1 mg/tab one tablet twice a day",
+            "C": "Hydrochlorothiazide 25 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Tolvaptan 45 mg/tab + 15 mg/tab: 45 mg on waking and 15 mg 8 hours later",
+          "rationale": "**<u>Tolvaptan 45 mg/tab + 15 mg/tab: 45 mg on waking and 15 mg 8 hours later</u>**. Tolvaptan causes a large water diuresis and can injure the liver, so liver tests are checked monthly for the first 18 months.",
+          "choiceRationales": {
+            "A": "A V2 receptor antagonist that lowers cAMP in cyst cells and slows kidney growth in ADPKD.",
+            "B": "A V2 agonist raises cAMP, which drives cyst growth.",
+            "C": "Has no effect on cyst growth in polycystic kidney disease."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 48,
+            "sex": "Female",
+            "rx": "Tolvaptan 45 mg/tablet and 15 mg/tablet",
+            "disp": "30 tablets of 45 mg and 30 tablets of 15 mg",
+            "sig": "Take 45 mg on waking and 15 mg 8 hours later every day; drink water whenever thirsty",
+            "refill": "No refill"
+          },
+          "rxDrug": "tolvaptan"
         }
       ]
     },

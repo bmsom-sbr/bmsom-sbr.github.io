@@ -68063,6 +68063,741 @@
             "sig": "Take 1 tablet once a day",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GON-001",
+          "subject": "PHARMA",
+          "topic": "Gonadal Pharmacology",
+          "lectureLabel": "Gonadal Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 28-year-old female with polycystic ovary syndrome wants to conceive. She has irregular cycles and anovulation, and her partner semen analysis is normal. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Clomiphene citrate 50 mg/tab one tablet once a day on cycle days 3 to 7",
+            "B": "Combined oral contraceptive one tablet once a day",
+            "C": "Danazol 200 mg/cap one capsule twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Clomiphene citrate 50 mg/tab one tablet once a day on cycle days 3 to 7",
+          "rationale": "**<u>Clomiphene citrate 50 mg/tab one tablet once a day on cycle days 3 to 7</u>**. Letrozole now gives higher live birth rates than clomiphene in PCOS.",
+          "choiceRationales": {
+            "A": "A SERM that blocks hypothalamic estrogen feedback, raising FSH and LH to induce ovulation.",
+            "B": "Suppresses ovulation, the opposite of what she wants.",
+            "C": "Suppresses gonadotropins and is teratogenic."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 28,
+            "sex": "Female",
+            "rx": "Clomiphene citrate 50 mg/tablet",
+            "disp": "5 tablets",
+            "sig": "Take 1 tablet once a day from day 3 to day 7 of the cycle; report visual changes",
+            "refill": "No refill"
+          },
+          "rxDrug": "clomiphene"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GON-002",
+          "subject": "PHARMA",
+          "topic": "Gonadal Pharmacology",
+          "lectureLabel": "Gonadal Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female with polycystic ovary syndrome and BMI 33 wants to conceive. Her doctor chooses an aromatase inhibitor for ovulation induction. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Letrozole 2.5 mg/tab one tablet once a day on cycle days 3 to 7",
+            "B": "Medroxyprogesterone acetate 150 mg IM every 3 months",
+            "C": "Finasteride 5 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Letrozole 2.5 mg/tab one tablet once a day on cycle days 3 to 7",
+          "rationale": "**<u>Letrozole 2.5 mg/tab one tablet once a day on cycle days 3 to 7</u>**. Letrozole gave more live births than clomiphene in PCOS trials.",
+          "choiceRationales": {
+            "A": "An aromatase inhibitor lowers estrogen briefly, raising FSH and inducing ovulation.",
+            "B": "A long-acting contraceptive that suppresses ovulation.",
+            "C": "A 5-alpha-reductase inhibitor that is teratogenic to male fetuses."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Letrozole 2.5 mg/tablet",
+            "disp": "5 tablets",
+            "sig": "Take 1 tablet once a day from day 3 to day 7 of the cycle",
+            "refill": "No refill"
+          },
+          "rxDrug": "letrozole"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GON-003",
+          "subject": "PHARMA",
+          "topic": "Gonadal Pharmacology",
+          "lectureLabel": "Gonadal Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 32-year-old female has endometriosis with pelvic pain not relieved by NSAIDs and progestins. She uses barrier contraception. Choose the most appropriate drug and write a complete prescription good for 3 months.",
+          "choices": {
+            "A": "Clomiphene 50 mg/tab one tablet once a day",
+            "B": "Danazol 200 mg/cap one capsule twice a day",
+            "C": "Estradiol valerate 2 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Danazol 200 mg/cap one capsule twice a day",
+          "rationale": "**<u>Danazol 200 mg/cap one capsule twice a day</u>**. Danazol causes acne, hirsutism and voice deepening; it is teratogenic.",
+          "choiceRationales": {
+            "A": "Stimulates ovulation and does not treat endometriosis.",
+            "B": "A synthetic androgen that suppresses the gonadotropin surge and shrinks endometrial implants.",
+            "C": "Unopposed estrogen stimulates endometriosis."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 32,
+            "sex": "Female",
+            "rx": "Danazol 200 mg/capsule",
+            "disp": "180 capsules",
+            "sig": "Take 1 capsule twice a day for 3 to 6 months; use nonhormonal contraception",
+            "refill": "No refill"
+          },
+          "rxDrug": "danazol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GON-004",
+          "subject": "PHARMA",
+          "topic": "Gonadal Pharmacology",
+          "lectureLabel": "Gonadal Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 42-year-old female is premenopausal and has had surgery for estrogen receptor-positive breast cancer. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Tamoxifen 20 mg/tab one tablet once a day",
+            "B": "Letrozole 2.5 mg/tab one tablet once a day",
+            "C": "Estradiol valerate 2 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Tamoxifen 20 mg/tab one tablet once a day",
+          "rationale": "**<u>Tamoxifen 20 mg/tab one tablet once a day</u>**. Tamoxifen raises the risk of endometrial cancer and blood clots.",
+          "choiceRationales": {
+            "A": "A SERM that blocks estrogen in breast tissue; it works in premenopausal women.",
+            "B": "An aromatase inhibitor alone does not work with functioning ovaries.",
+            "C": "Estrogen feeds a receptor-positive tumor."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 42,
+            "sex": "Female",
+            "rx": "Tamoxifen citrate 20 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day for 5 to 10 years; report abnormal vaginal bleeding or leg swelling",
+            "refill": "No refill"
+          },
+          "rxDrug": "tamoxifen"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GON-005",
+          "subject": "PHARMA",
+          "topic": "Gonadal Pharmacology",
+          "lectureLabel": "Gonadal Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 65-year-old male has benign prostatic hyperplasia with a prostate of 60 mL and moderate symptoms. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Finasteride 5 mg/tab one tablet once a day",
+            "B": "Testosterone undecanoate 40 mg/cap one capsule twice a day",
+            "C": "Flutamide 250 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Finasteride 5 mg/tab one tablet once a day",
+          "rationale": "**<u>Finasteride 5 mg/tab one tablet once a day</u>**. Finasteride halves PSA, which must be considered in screening.",
+          "choiceRationales": {
+            "A": "A 5-alpha-reductase type 2 inhibitor shrinks the prostate over 6 months.",
+            "B": "Adds androgen and enlarges the prostate.",
+            "C": "A liver-toxic antiandrogen reserved for prostate cancer."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 65,
+            "sex": "Male",
+            "rx": "Finasteride 5 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day; women who may become pregnant should not handle broken tablets",
+            "refill": "No refill"
+          },
+          "rxDrug": "finasteride"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GON-006",
+          "subject": "PHARMA",
+          "topic": "Gonadal Pharmacology",
+          "lectureLabel": "Gonadal Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 22-year-old female has PCOS with hirsutism and acne and needs contraception. She does not smoke. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Cyproterone acetate 2 mg + ethinylestradiol 35 mcg/tab one tablet once a day for 21 days",
+            "B": "Danazol 200 mg/cap one capsule twice a day",
+            "C": "Testosterone undecanoate 40 mg/cap one capsule twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Cyproterone acetate 2 mg + ethinylestradiol 35 mcg/tab one tablet once a day for 21 days",
+          "rationale": "**<u>Cyproterone acetate 2 mg + ethinylestradiol 35 mcg/tab one tablet once a day for 21 days</u>**. Cyproterone-containing pills carry a higher clot risk.",
+          "choiceRationales": {
+            "A": "An antiandrogen progestin with estrogen reduces androgen effects and gives contraception.",
+            "B": "An androgenic drug that worsens hirsutism and acne.",
+            "C": "Adds androgen and worsens hirsutism and acne."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 22,
+            "sex": "Female",
+            "rx": "Cyproterone acetate 2 mg + Ethinylestradiol 35 mcg/tablet",
+            "disp": "21 tablets",
+            "sig": "Take 1 tablet once a day for 21 days, then a 7-day break",
+            "refill": "No refill"
+          },
+          "rxDrug": "cyproterone-ethinylestradiol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GON-007",
+          "subject": "PHARMA",
+          "topic": "Gonadal Pharmacology",
+          "lectureLabel": "Gonadal Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old male has metastatic prostate cancer. An antiandrogen was started a week ago to block the flare. Choose the most appropriate drug and write a complete prescription good for 3 months.",
+          "choices": {
+            "A": "Testosterone undecanoate 40 mg/cap one capsule twice a day",
+            "B": "Leuprolide acetate 22.5 mg depot, IM every 3 months",
+            "C": "Finasteride 5 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Leuprolide acetate 22.5 mg depot, IM every 3 months",
+          "rationale": "**<u>Leuprolide acetate 22.5 mg depot, IM every 3 months</u>**. An antiandrogen is given at the start to block the testosterone flare.",
+          "choiceRationales": {
+            "A": "Adds testosterone that feeds the cancer.",
+            "B": "Continuous GnRH agonist exposure downregulates pituitary receptors and cuts testosterone.",
+            "C": "Lowers DHT but does not lower testosterone."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Male",
+            "rx": "Leuprolide acetate 22.5 mg depot injection kit",
+            "disp": "1 kit",
+            "sig": "Inject 22.5 mg IM every 3 months at the clinic",
+            "refill": "No refill"
+          },
+          "rxDrug": "leuprolide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GON-008",
+          "subject": "PHARMA",
+          "topic": "Gonadal Pharmacology",
+          "lectureLabel": "Gonadal Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 72-year-old male with metastatic prostate cancer is starting a GnRH agonist and needs flare protection. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Testosterone undecanoate 40 mg/cap one capsule twice a day",
+            "B": "Finasteride 5 mg/tab one tablet once a day",
+            "C": "Flutamide 250 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Flutamide 250 mg/tab one tablet three times a day",
+          "rationale": "**<u>Flutamide 250 mg/tab one tablet three times a day</u>**. Flutamide is hepatotoxic; bicalutamide is better tolerated.",
+          "choiceRationales": {
+            "A": "Adds testosterone that feeds the cancer.",
+            "B": "Does not block the androgen receptor during the flare.",
+            "C": "A nonsteroidal androgen receptor blocker prevents the flare."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 72,
+            "sex": "Male",
+            "rx": "Flutamide 250 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet three times a day; liver tests checked monthly",
+            "refill": "No refill"
+          },
+          "rxDrug": "flutamide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GON-009",
+          "subject": "PHARMA",
+          "topic": "Gonadal Pharmacology",
+          "lectureLabel": "Gonadal Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 68-year-old male with prostate cancer starting a GnRH agonist needs a once-daily antiandrogen. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Testosterone undecanoate 40 mg/cap one capsule twice a day",
+            "B": "Finasteride 5 mg/tab one tablet once a day",
+            "C": "Bicalutamide 50 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Bicalutamide 50 mg/tab one tablet once a day",
+          "rationale": "**<u>Bicalutamide 50 mg/tab one tablet once a day</u>**. Bicalutamide causes gynecomastia and breast pain.",
+          "choiceRationales": {
+            "A": "Adds testosterone that feeds the cancer.",
+            "B": "Lowers DHT but does not block the androgen receptor.",
+            "C": "A nonsteroidal androgen receptor blocker with once-daily dosing."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 68,
+            "sex": "Male",
+            "rx": "Bicalutamide 50 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "bicalutamide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GON-010",
+          "subject": "PHARMA",
+          "topic": "Gonadal Pharmacology",
+          "lectureLabel": "Gonadal Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female is 30 weeks pregnant with threatened preterm labor now settled after hospital tocolysis. Her obstetrician continues oral therapy briefly. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Methylergonovine 0.2 mg/tab one tablet three times a day",
+            "B": "Misoprostol 200 mcg/tab one tablet three times a day",
+            "C": "Isoxsuprine 10 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Isoxsuprine 10 mg/tab one tablet three times a day",
+          "rationale": "**<u>Isoxsuprine 10 mg/tab one tablet three times a day</u>**. Oral betamimetics have limited evidence as maintenance tocolysis.",
+          "choiceRationales": {
+            "A": "A uterotonic that triggers contractions.",
+            "B": "A prostaglandin that triggers contractions.",
+            "C": "A beta-adrenergic agonist relaxes the uterine muscle."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Isoxsuprine hydrochloride 10 mg/tablet",
+            "disp": "21 tablets",
+            "sig": "Take 1 tablet three times a day; report palpitations",
+            "refill": "No refill"
+          },
+          "rxDrug": "isoxsuprine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GON-011",
+          "subject": "PHARMA",
+          "topic": "Gonadal Pharmacology",
+          "lectureLabel": "Gonadal Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 65-year-old female has metastatic estrogen receptor-positive breast cancer that progressed on an aromatase inhibitor. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Estradiol valerate 2 mg/tab one tablet once a day",
+            "B": "Fulvestrant 250 mg/5 mL prefilled syringe, 500 mg IM on days 1, 15 and 29, then monthly",
+            "C": "Letrozole 2.5 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Fulvestrant 250 mg/5 mL prefilled syringe, 500 mg IM on days 1, 15 and 29, then monthly",
+          "rationale": "**<u>Fulvestrant 250 mg/5 mL prefilled syringe, 500 mg IM on days 1, 15 and 29, then monthly</u>**. Fulvestrant has no agonist activity, unlike tamoxifen.",
+          "choiceRationales": {
+            "A": "Estrogen feeds a receptor-positive tumor.",
+            "B": "A selective estrogen receptor degrader that destroys the receptor.",
+            "C": "An aromatase inhibitor, the class she just progressed on."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 65,
+            "sex": "Female",
+            "rx": "Fulvestrant 250 mg/5 mL prefilled syringe",
+            "disp": "2 syringes per dose",
+            "sig": "Inject 250 mg into each buttock (500 mg) on days 1, 15, 29 and then every month at the clinic",
+            "refill": "No refill"
+          },
+          "rxDrug": "fulvestrant"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GON-012",
+          "subject": "PHARMA",
+          "topic": "Gonadal Pharmacology",
+          "lectureLabel": "Gonadal Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 25-year-old female wants long-acting contraception that she does not need to remember daily. She has no plans for pregnancy in the next 2 years. Choose the most appropriate drug and write a complete prescription good for 3 months.",
+          "choices": {
+            "A": "Clomiphene 50 mg/tab one tablet once a day",
+            "B": "Danazol 200 mg/cap one capsule twice a day",
+            "C": "Medroxyprogesterone acetate 150 mg/mL injection, IM every 3 months"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Medroxyprogesterone acetate 150 mg/mL injection, IM every 3 months",
+          "rationale": "**<u>Medroxyprogesterone acetate 150 mg/mL injection, IM every 3 months</u>**. DMPA causes delayed return of fertility and bone loss.",
+          "choiceRationales": {
+            "A": "Induces ovulation rather than preventing it.",
+            "B": "An androgenic drug that is not a contraceptive.",
+            "C": "A long-acting progestin suppresses ovulation for 3 months."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 25,
+            "sex": "Female",
+            "rx": "Medroxyprogesterone acetate 150 mg/mL vial",
+            "disp": "1 vial",
+            "sig": "Inject 150 mg deep IM every 12 weeks at the clinic",
+            "refill": "No refill"
+          },
+          "rxDrug": "medroxyprogesterone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GON-013",
+          "subject": "PHARMA",
+          "topic": "Gonadal Pharmacology",
+          "lectureLabel": "Gonadal Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 62-year-old female is postmenopausal with estrogen receptor-positive early breast cancer after 2 years of tamoxifen. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Estradiol valerate 2 mg/tab one tablet once a day",
+            "B": "Clomiphene 50 mg/tab one tablet once a day",
+            "C": "Exemestane 25 mg/tab one tablet once a day after a meal"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Exemestane 25 mg/tab one tablet once a day after a meal",
+          "rationale": "**<u>Exemestane 25 mg/tab one tablet once a day after a meal</u>**. Aromatase inhibitors cause bone loss and joint pains.",
+          "choiceRationales": {
+            "A": "Estrogen feeds a receptor-positive tumor.",
+            "B": "An ovulation inducer with no role in breast cancer.",
+            "C": "A steroidal irreversible aromatase inhibitor lowers estrogen in postmenopausal women."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 62,
+            "sex": "Female",
+            "rx": "Exemestane 25 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day after a meal",
+            "refill": "No refill"
+          },
+          "rxDrug": "exemestane"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GON-014",
+          "subject": "PHARMA",
+          "topic": "Gonadal Pharmacology",
+          "lectureLabel": "Gonadal Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old female had a total hysterectomy with both ovaries removed for benign disease. She has hot flushes and no contraindication to estrogen. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Tamoxifen 20 mg/tab one tablet once a day",
+            "B": "Conjugated estrogens + medroxyprogesterone one tablet once a day",
+            "C": "Estradiol valerate 2 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Estradiol valerate 2 mg/tab one tablet once a day",
+          "rationale": "**<u>Estradiol valerate 2 mg/tab one tablet once a day</u>**. A progestin is added only when the uterus is present.",
+          "choiceRationales": {
+            "A": "An antiestrogen that worsens hot flushes.",
+            "B": "The progestin is unnecessary without a uterus.",
+            "C": "Estrogen replacement relieves vasomotor symptoms; without a uterus no progestin is needed."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Female",
+            "rx": "Estradiol valerate 2 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "estradiol valerate"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GON-015",
+          "subject": "PHARMA",
+          "topic": "Gonadal Pharmacology",
+          "lectureLabel": "Gonadal Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 24-year-old female had unprotected intercourse 96 hours ago and does not want to become pregnant. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "choices": {
+            "A": "Levonorgestrel 1.5 mg/tab one tablet once",
+            "B": "Ulipristal acetate 30 mg/tab one tablet once",
+            "C": "Clomiphene 50 mg/tab one tablet once"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Ulipristal acetate 30 mg/tab one tablet once",
+          "rationale": "**<u>Ulipristal acetate 30 mg/tab one tablet once</u>**. Ulipristal works up to 5 days after intercourse.",
+          "choiceRationales": {
+            "A": "Much less effective beyond 72 hours.",
+            "B": "A progesterone receptor modulator that delays ovulation up to 120 hours after sex.",
+            "C": "Induces ovulation, the opposite of the goal."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 24,
+            "sex": "Female",
+            "rx": "Ulipristal acetate 30 mg/tablet",
+            "disp": "1 tablet",
+            "sig": "Take 1 tablet as soon as possible; avoid hormonal contraception for 5 days after",
+            "refill": "No refill"
+          },
+          "rxDrug": "ulipristal"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GON-016",
+          "subject": "PHARMA",
+          "topic": "Gonadal Pharmacology",
+          "lectureLabel": "Gonadal Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old male has BPH with a large prostate and wants to reduce risk of urinary retention. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Dutasteride 0.5 mg/cap one capsule once a day",
+            "B": "Testosterone undecanoate 40 mg/cap one capsule twice a day",
+            "C": "Flutamide 250 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Dutasteride 0.5 mg/cap one capsule once a day",
+          "rationale": "**<u>Dutasteride 0.5 mg/cap one capsule once a day</u>**. Capsule contents should not be handled by pregnant women.",
+          "choiceRationales": {
+            "A": "A dual type 1 and type 2 5-alpha-reductase inhibitor shrinks the prostate.",
+            "B": "Adds androgen and enlarges the prostate.",
+            "C": "A liver-toxic antiandrogen reserved for prostate cancer."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Male",
+            "rx": "Dutasteride 0.5 mg soft capsule",
+            "disp": "30 capsules",
+            "sig": "Take 1 capsule once a day; swallow whole",
+            "refill": "No refill"
+          },
+          "rxDrug": "dutasteride"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GON-017",
+          "subject": "PHARMA",
+          "topic": "Gonadal Pharmacology",
+          "lectureLabel": "Gonadal Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female has endometriosis and prefers a nasal GnRH agonist. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Clomiphene 50 mg/tab one tablet once a day",
+            "B": "Nafarelin 200 mcg/spray nasal spray, one spray in one nostril twice a day",
+            "C": "Estradiol valerate 2 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Nafarelin 200 mcg/spray nasal spray, one spray in one nostril twice a day",
+          "rationale": "**<u>Nafarelin 200 mcg/spray nasal spray, one spray in one nostril twice a day</u>**. GnRH agonists cause menopausal symptoms and bone loss.",
+          "choiceRationales": {
+            "A": "Stimulates ovulation and estrogen production.",
+            "B": "Continuous GnRH agonist exposure suppresses ovarian estrogen.",
+            "C": "Estrogen stimulates endometriosis."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Nafarelin acetate 2 mg/mL nasal spray",
+            "disp": "1 bottle (60 sprays)",
+            "sig": "Spray once into one nostril in the morning and once into the other at night",
+            "refill": "No refill"
+          },
+          "rxDrug": "nafarelin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GON-018",
+          "subject": "PHARMA",
+          "topic": "Gonadal Pharmacology",
+          "lectureLabel": "Gonadal Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 72-year-old male has advanced prostate cancer with spinal metastasis; his oncologist wants to avoid any testosterone flare. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Degarelix 80 mg injection, subcutaneously every 28 days after a 240 mg loading dose",
+            "B": "Leuprolide 22.5 mg depot IM every 3 months alone",
+            "C": "Testosterone undecanoate 40 mg/cap one capsule twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Degarelix 80 mg injection, subcutaneously every 28 days after a 240 mg loading dose",
+          "rationale": "**<u>Degarelix 80 mg injection, subcutaneously every 28 days after a 240 mg loading dose</u>**. GnRH antagonists avoid the flare of agonists.",
+          "choiceRationales": {
+            "A": "A GnRH antagonist lowers testosterone at once without a flare.",
+            "B": "A GnRH agonist causes a flare that can compress the spinal cord.",
+            "C": "Adds testosterone that feeds the cancer."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 72,
+            "sex": "Male",
+            "rx": "Degarelix 80 mg vial",
+            "disp": "1 vial",
+            "sig": "Inject 80 mg under the skin of the abdomen every 28 days at the clinic",
+            "refill": "No refill"
+          },
+          "rxDrug": "degarelix"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GON-019",
+          "subject": "PHARMA",
+          "topic": "Gonadal Pharmacology",
+          "lectureLabel": "Gonadal Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 32-year-old female is breastfeeding a 2-month-old and wants oral contraception. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ethinylestradiol 30 mcg + levonorgestrel 150 mcg one tablet once a day",
+            "B": "Desogestrel 75 mcg/tab one tablet once a day continuously",
+            "C": "Medroxyprogesterone acetate 150 mg IM every 3 months"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Desogestrel 75 mcg/tab one tablet once a day continuously",
+          "rationale": "**<u>Desogestrel 75 mcg/tab one tablet once a day continuously</u>**. Desogestrel has a 12-hour window for a missed pill.",
+          "choiceRationales": {
+            "A": "Estrogen can reduce milk supply in early breastfeeding.",
+            "B": "A progestin-only pill that does not reduce milk supply.",
+            "C": "Works, but she asked for an oral method."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 32,
+            "sex": "Female",
+            "rx": "Desogestrel 75 mcg/tablet",
+            "disp": "28 tablets",
+            "sig": "Take 1 tablet every day at the same time without breaks",
+            "refill": "No refill"
+          },
+          "rxDrug": "desogestrel"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GON-020",
+          "subject": "PHARMA",
+          "topic": "Gonadal Pharmacology",
+          "lectureLabel": "Gonadal Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old male has hypogonadism from a pituitary lesion with low testosterone and symptoms. He does not want children soon. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Finasteride 5 mg/tab one tablet once a day",
+            "B": "Testosterone undecanoate 40 mg/cap two capsules twice a day with meals",
+            "C": "Flutamide 250 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Testosterone undecanoate 40 mg/cap two capsules twice a day with meals",
+          "rationale": "**<u>Testosterone undecanoate 40 mg/cap two capsules twice a day with meals</u>**. Testosterone suppresses sperm production and raises hematocrit.",
+          "choiceRationales": {
+            "A": "Blocks DHT production and worsens androgen deficiency.",
+            "B": "Oral testosterone undecanoate is absorbed through the lymphatics and restores androgen levels.",
+            "C": "Blocks androgen receptors and worsens hypogonadism."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Male",
+            "rx": "Testosterone undecanoate 40 mg/capsule",
+            "disp": "120 capsules",
+            "sig": "Take 2 capsules twice a day with a fatty meal",
+            "refill": "No refill"
+          },
+          "rxDrug": "testosterone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GON-021",
+          "subject": "PHARMA",
+          "topic": "Gonadal Pharmacology",
+          "lectureLabel": "Gonadal Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old female is premenopausal with ER-positive breast cancer needing ovarian suppression with an aromatase inhibitor. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Clomiphene 50 mg/tab one tablet once a day",
+            "B": "Estradiol valerate 2 mg/tab one tablet once a day",
+            "C": "Goserelin 3.6 mg implant, subcutaneously every 28 days"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Goserelin 3.6 mg implant, subcutaneously every 28 days",
+          "rationale": "**<u>Goserelin 3.6 mg implant, subcutaneously every 28 days</u>**. Aromatase inhibitors need ovarian suppression in premenopausal women.",
+          "choiceRationales": {
+            "A": "Stimulates the ovaries and raises estrogen.",
+            "B": "Estrogen feeds a receptor-positive tumor.",
+            "C": "A GnRH agonist implant suppresses ovarian estrogen."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Female",
+            "rx": "Goserelin acetate 3.6 mg implant in prefilled syringe",
+            "disp": "1 implant",
+            "sig": "Inject 3.6 mg under the skin of the abdomen every 28 days at the clinic",
+            "refill": "No refill"
+          },
+          "rxDrug": "goserelin"
         }
       ]
     },
@@ -69749,6 +70484,181 @@
             "sig": "Take 1 capsule every 6 hours for 7 days",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DEV-001",
+          "subject": "PHARMA",
+          "topic": "Developmental Pharmacology",
+          "lectureLabel": "Developmental Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old male with rheumatoid arthritis needs long-term diclofenac and had a gastric ulcer before. He cannot take proton pump inhibitors. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Sucralfate 1 g/tab one tablet four times a day",
+            "B": "Misoprostol 200 mcg/tab one tablet four times a day with meals",
+            "C": "Bisacodyl 5 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Misoprostol 200 mcg/tab one tablet four times a day with meals",
+          "rationale": "**<u>Misoprostol 200 mcg/tab one tablet four times a day with meals</u>**. Misoprostol is contraindicated in pregnancy because it causes uterine contractions and abortion.",
+          "choiceRationales": {
+            "A": "Does not prevent NSAID gastric ulcers well.",
+            "B": "A PGE1 analog replaces gastric prostaglandins blocked by NSAIDs and prevents ulcers.",
+            "C": "A laxative with no protective role."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Male",
+            "rx": "Misoprostol 200 mcg/tablet",
+            "disp": "120 tablets",
+            "sig": "Take 1 tablet four times a day with meals and at bedtime",
+            "refill": "No refill"
+          },
+          "rxDrug": "misoprostol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DEV-002",
+          "subject": "PHARMA",
+          "topic": "Developmental Pharmacology",
+          "lectureLabel": "Developmental Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 19-year-old female has severe nodulocystic acne that failed oral antibiotics. Her pregnancy test is negative and she agrees to two forms of contraception. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Tetracycline 250 mg/cap one capsule twice a day",
+            "B": "Tretinoin 0.05% cream, apply at night",
+            "C": "Isotretinoin 20 mg/cap one capsule twice a day with food"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Isotretinoin 20 mg/cap one capsule twice a day with food",
+          "rationale": "**<u>Isotretinoin 20 mg/cap one capsule twice a day with food</u>**. Isotretinoin is highly teratogenic, causing craniofacial, heart and CNS defects.",
+          "choiceRationales": {
+            "A": "Already failed and raises intracranial hypertension risk with isotretinoin.",
+            "B": "Too weak for severe nodulocystic acne.",
+            "C": "A retinoid shrinks sebaceous glands and normalizes follicular keratinization."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 19,
+            "sex": "Female",
+            "rx": "Isotretinoin 20 mg/capsule",
+            "disp": "60 capsules",
+            "sig": "Take 1 capsule twice a day with fatty food; monthly pregnancy test; no blood donation",
+            "refill": "No refill"
+          },
+          "rxDrug": "isotretinoin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DEV-003",
+          "subject": "PHARMA",
+          "topic": "Developmental Pharmacology",
+          "lectureLabel": "Developmental Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male with lepromatous leprosy has severe erythema nodosum leprosum that relapses when steroids are reduced. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Dapsone 100 mg/tab one tablet once a day",
+            "B": "Isoniazid 300 mg/tab one tablet once a day",
+            "C": "Thalidomide 100 mg/cap one capsule once a day at bedtime"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Thalidomide 100 mg/cap one capsule once a day at bedtime",
+          "rationale": "**<u>Thalidomide 100 mg/cap one capsule once a day at bedtime</u>**. Thalidomide causes phocomelia; strict pregnancy prevention programs are required.",
+          "choiceRationales": {
+            "A": "Treats the infection but not the immune reaction.",
+            "B": "Inactive against leprosy and its reactions.",
+            "C": "It suppresses TNF-alpha and controls erythema nodosum leprosum."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Male",
+            "rx": "Thalidomide 100 mg/capsule",
+            "disp": "30 capsules",
+            "sig": "Take 1 capsule at bedtime; use condoms with any partner who may become pregnant; do not share capsules",
+            "refill": "No refill"
+          },
+          "rxDrug": "thalidomide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DEV-004",
+          "subject": "PHARMA",
+          "topic": "Developmental Pharmacology",
+          "lectureLabel": "Developmental Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 25-year-old male has obsessive-compulsive disorder that did not respond to two SSRIs. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Bupropion 150 mg/tab one tablet once a day",
+            "B": "Alprazolam 0.5 mg/tab one tablet three times a day",
+            "C": "Clomipramine 25 mg/cap one capsule at bedtime"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Clomipramine 25 mg/cap one capsule at bedtime",
+          "rationale": "**<u>Clomipramine 25 mg/cap one capsule at bedtime</u>**. Clomipramine lowers the seizure threshold and is lethal in overdose.",
+          "choiceRationales": {
+            "A": "Has no serotonergic action for OCD.",
+            "B": "A benzodiazepine that does not treat OCD.",
+            "C": "A serotonergic tricyclic effective in OCD."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 25,
+            "sex": "Male",
+            "rx": "Clomipramine hydrochloride 25 mg/capsule",
+            "disp": "30 capsules",
+            "sig": "Take 1 capsule at bedtime; the dose is raised slowly by the doctor",
+            "refill": "No refill"
+          },
+          "rxDrug": "clomipramine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DEV-005",
+          "subject": "PHARMA",
+          "topic": "Developmental Pharmacology",
+          "lectureLabel": "Developmental Pharmacology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 3-year-old female weighing 14 kg needs sedation for an EEG tomorrow. Recommended dose: 50 mg/kg once. Preparation: 500 mg/5 mL syrup. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "choices": {
+            "A": "Diazepam 2 mg/tab one tablet before the EEG",
+            "B": "Phenobarbital 20 mg/5 mL elixir, 5 mL before the EEG",
+            "C": "Chloral hydrate 500 mg/5 mL syrup, 7 mL once 30 minutes before the EEG"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Chloral hydrate 500 mg/5 mL syrup, 7 mL once 30 minutes before the EEG",
+          "rationale": "**<u>Chloral hydrate 500 mg/5 mL syrup, 7 mL once 30 minutes before the EEG</u>**. Chloral hydrate is given only where the child can be monitored for breathing.",
+          "choiceRationales": {
+            "A": "Benzodiazepines alter the EEG with fast activity.",
+            "B": "An antiseizure drug that changes the EEG.",
+            "C": "A sedative-hypnotic that does not change the EEG much; 50 mg/kg x 14 kg = 700 mg."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 3,
+            "sex": "Female",
+            "rx": "Chloral hydrate 500 mg/5 mL syrup",
+            "disp": "1 bottle (10 mL)",
+            "sig": "Give 7 mL (700 mg) by mouth once 30 minutes before the EEG in the clinic, with monitoring",
+            "refill": "No refill"
+          },
+          "rxDrug": "chloral hydrate"
         }
       ]
     },
@@ -71794,6 +72704,181 @@
           "generationSource": "Written by Claude, patterned on the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
           "bookTitle": "Katzung's Basic & Clinical Pharmacology",
           "bookEdition": "16e"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-TOX-001",
+          "subject": "PHARMA",
+          "topic": "Toxicology",
+          "lectureLabel": "Toxicology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male is on methadone maintenance and his partner asks for a take-home antidote in case of overdose. Choose the most appropriate drug and write a complete prescription good for one year.",
+          "choices": {
+            "A": "Naloxone 4 mg/0.1 mL nasal spray, one spray into one nostril for suspected overdose",
+            "B": "Flumazenil 0.5 mg/5 mL injection",
+            "C": "Naltrexone 50 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Naloxone 4 mg/0.1 mL nasal spray, one spray into one nostril for suspected overdose",
+          "rationale": "**<u>Naloxone 4 mg/0.1 mL nasal spray, one spray into one nostril for suspected overdose</u>**. Naloxone wears off before many opioids, so emergency care is still needed.",
+          "choiceRationales": {
+            "A": "A mu-opioid antagonist reverses respiratory depression within minutes.",
+            "B": "Reverses benzodiazepines, not opioids.",
+            "C": "Precipitates withdrawal in a methadone patient and is not a rescue drug."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Male",
+            "rx": "Naloxone hydrochloride 4 mg/0.1 mL nasal spray",
+            "disp": "2 devices",
+            "sig": "Spray into one nostril if he cannot be woken or breathes slowly; call emergency help; repeat after 2 to 3 minutes in the other nostril if needed",
+            "refill": "No refill"
+          },
+          "rxDrug": "naloxone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-TOX-002",
+          "subject": "PHARMA",
+          "topic": "Toxicology",
+          "lectureLabel": "Toxicology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 20-year-old male has Wilson disease with liver involvement. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Deferoxamine 500 mg IM once a day",
+            "B": "Penicillamine 250 mg/cap one capsule four times a day before meals",
+            "C": "Succimer 100 mg/cap one capsule three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Penicillamine 250 mg/cap one capsule four times a day before meals",
+          "rationale": "**<u>Penicillamine 250 mg/cap one capsule four times a day before meals</u>**. Penicillamine causes nephrotic syndrome and pyridoxine deficiency.",
+          "choiceRationales": {
+            "A": "An iron chelator that does not bind copper.",
+            "B": "A copper chelator increases urinary copper excretion.",
+            "C": "A lead chelator that is not standard for Wilson disease."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 20,
+            "sex": "Male",
+            "rx": "D-Penicillamine 250 mg/capsule",
+            "disp": "120 capsules",
+            "sig": "Take 1 capsule four times a day on an empty stomach with pyridoxine 25 mg daily",
+            "refill": "No refill"
+          },
+          "rxDrug": "penicillamine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-TOX-003",
+          "subject": "PHARMA",
+          "topic": "Toxicology",
+          "lectureLabel": "Toxicology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 3-year-old male weighing 15 kg has a blood lead level of 50 mcg/dL from old house paint, without encephalopathy. Choose the most appropriate drug and write a complete prescription good for 19 days.",
+          "choices": {
+            "A": "Penicillamine 250 mg/cap one capsule four times a day",
+            "B": "Succimer 100 mg/cap one and a half capsules every 8 hours for 5 days, then every 12 hours for 14 days",
+            "C": "Deferoxamine 500 mg IM once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Succimer 100 mg/cap one and a half capsules every 8 hours for 5 days, then every 12 hours for 14 days",
+          "rationale": "**<u>Succimer 100 mg/cap one and a half capsules every 8 hours for 5 days, then every 12 hours for 14 days</u>**. Removing the lead source is as important as chelation.",
+          "choiceRationales": {
+            "A": "A copper chelator with more toxicity, a second-line option.",
+            "B": "An oral dithiol chelator binds lead for urinary excretion.",
+            "C": "An iron chelator that does not bind lead."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 3,
+            "sex": "Male",
+            "rx": "Succimer (DMSA) 100 mg/capsule",
+            "disp": "87 capsules",
+            "sig": "Give 1.5 capsules (150 mg, 10 mg/kg) every 8 hours for 5 days, then every 12 hours for 14 days; capsules may be opened onto food",
+            "refill": "No refill"
+          },
+          "rxDrug": "succimer"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-TOX-004",
+          "subject": "PHARMA",
+          "topic": "Toxicology",
+          "lectureLabel": "Toxicology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old male with alcohol use disorder is discharged after detoxification with poor nutrition. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Pyridoxine 25 mg/tab one tablet once a day",
+            "B": "Thiamine 100 mg/tab one tablet once a day",
+            "C": "Folic acid 5 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Thiamine 100 mg/tab one tablet once a day",
+          "rationale": "**<u>Thiamine 100 mg/tab one tablet once a day</u>**. Thiamine is given before glucose in alcoholic patients.",
+          "choiceRationales": {
+            "A": "Vitamin B6 does not prevent Wernicke encephalopathy.",
+            "B": "Replacing thiamine prevents Wernicke encephalopathy.",
+            "C": "Treats macrocytosis but not thiamine deficiency."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Male",
+            "rx": "Thiamine hydrochloride 100 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "thiamine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-TOX-005",
+          "subject": "PHARMA",
+          "topic": "Toxicology",
+          "lectureLabel": "Toxicology",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old male with diabetes is starting isoniazid-containing TB treatment. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Pyridoxine 25 mg/tab one tablet once a day",
+            "B": "Thiamine 100 mg/tab one tablet once a day",
+            "C": "Folic acid 5 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Pyridoxine 25 mg/tab one tablet once a day",
+          "rationale": "**<u>Pyridoxine 25 mg/tab one tablet once a day</u>**. High-dose IV pyridoxine is also the antidote for isoniazid seizures.",
+          "choiceRationales": {
+            "A": "Isoniazid depletes pyridoxine; replacing it prevents peripheral neuropathy.",
+            "B": "Does not prevent isoniazid neuropathy.",
+            "C": "Does not prevent isoniazid neuropathy."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Male",
+            "rx": "Pyridoxine hydrochloride 25 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day throughout isoniazid therapy",
+            "refill": "No refill"
+          },
+          "rxDrug": "pyridoxine"
         }
       ]
     },
@@ -72669,6 +73754,146 @@
             "sig": "Apply a thin layer to the rash and 2 cm around it twice a day for 4 weeks",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DER-001",
+          "subject": "PHARMA",
+          "topic": "Dermatologicals & ARDs",
+          "lectureLabel": "Dermatologicals & ARDs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old female has mild onychomycosis of two toenails and prefers a topical drug. Choose the most appropriate drug and write a complete prescription good for 3 months.",
+          "choices": {
+            "A": "Nystatin 100,000 units/g cream, apply twice a day",
+            "B": "Clotrimazole 1% cream, apply twice a day",
+            "C": "Ciclopirox 8% nail lacquer, apply once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Ciclopirox 8% nail lacquer, apply once a day",
+          "rationale": "**<u>Ciclopirox 8% nail lacquer, apply once a day</u>**. Topical treatment works only in mild disease and takes up to a year.",
+          "choiceRationales": {
+            "A": "Inactive against dermatophytes.",
+            "B": "Cannot penetrate the nail plate.",
+            "C": "A hydroxypyridone antifungal that penetrates the nail."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Female",
+            "rx": "Ciclopirox 8% topical solution (nail lacquer)",
+            "disp": "1 bottle (6.6 mL)",
+            "sig": "Apply a thin layer to the affected nails once a day; remove with alcohol every 7 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "ciclopirox"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DER-002",
+          "subject": "PHARMA",
+          "topic": "Dermatologicals & ARDs",
+          "lectureLabel": "Dermatologicals & ARDs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 8-year-old male has atopic dermatitis on the eyelids and face that needs long-term control. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Tacrolimus 0.03% ointment, apply twice a day",
+            "B": "Clobetasol 0.05% ointment, apply twice a day",
+            "C": "Betamethasone 0.05% cream, apply twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Tacrolimus 0.03% ointment, apply twice a day",
+          "rationale": "**<u>Tacrolimus 0.03% ointment, apply twice a day</u>**. Tacrolimus causes burning on first use.",
+          "choiceRationales": {
+            "A": "A topical calcineurin inhibitor that does not cause skin atrophy.",
+            "B": "A super-potent steroid that thins facial skin.",
+            "C": "A potent steroid too strong for the eyelids."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 8,
+            "sex": "Male",
+            "rx": "Tacrolimus 0.03% ointment",
+            "disp": "1 tube (30 g)",
+            "sig": "Apply a thin layer to the affected areas twice a day; avoid sun exposure",
+            "refill": "No refill"
+          },
+          "rxDrug": "tacrolimus"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DER-003",
+          "subject": "PHARMA",
+          "topic": "Dermatologicals & ARDs",
+          "lectureLabel": "Dermatologicals & ARDs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 18-year-old female has mild comedonal acne. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Isotretinoin 20 mg/cap one capsule twice a day",
+            "B": "Clobetasol 0.05% ointment, apply twice a day",
+            "C": "Tretinoin 0.025% cream, apply at night"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Tretinoin 0.025% cream, apply at night",
+          "rationale": "**<u>Tretinoin 0.025% cream, apply at night</u>**. Topical retinoids cause irritation and are avoided in pregnancy.",
+          "choiceRationales": {
+            "A": "Oral isotretinoin is reserved for severe acne.",
+            "B": "Topical steroids can cause steroid acne and worsen it.",
+            "C": "A topical retinoid normalizes follicular keratinization and clears comedones."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 18,
+            "sex": "Female",
+            "rx": "Tretinoin 0.025% cream",
+            "disp": "1 tube (20 g)",
+            "sig": "Apply a pea-sized amount to the whole face at night; use sunscreen by day",
+            "refill": "No refill"
+          },
+          "rxDrug": "tretinoin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DER-004",
+          "subject": "PHARMA",
+          "topic": "Dermatologicals & ARDs",
+          "lectureLabel": "Dermatologicals & ARDs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male has a common wart on his finger. Choose the most appropriate drug and write a complete prescription good for 3 months.",
+          "choices": {
+            "A": "Clotrimazole 1% cream, apply twice a day",
+            "B": "Salicylic acid 17% topical solution, apply once a day",
+            "C": "Tacrolimus 0.03% ointment, apply twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Salicylic acid 17% topical solution, apply once a day",
+          "rationale": "**<u>Salicylic acid 17% topical solution, apply once a day</u>**. Salicylic acid is avoided on the face and in diabetic feet.",
+          "choiceRationales": {
+            "A": "An antifungal with no effect on viral warts.",
+            "B": "A keratolytic gradually peels away the wart.",
+            "C": "An immunomodulator for eczema with no effect on warts."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Male",
+            "rx": "Salicylic acid 17% topical solution",
+            "disp": "1 bottle (10 mL)",
+            "sig": "Soak the wart, file it, then apply once a day; avoid normal skin",
+            "refill": "No refill"
+          },
+          "rxDrug": "salicylic acid"
         }
       ]
     },

@@ -4234,6 +4234,13 @@
         "caption": "Cell growth versus time",
         "page": 487,
         "sourceItem": "Faith Q19"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p792-2016-q26-growth-graph.jpg",
+        "page": 792,
+        "phase": "rationale",
+        "caption": "Source sketch of relative cell growth over time.",
+        "sourceItem": "2016 Q26"
       }
     ],
     "MOCK-RECON-FAITH-P489-Q34-ENERGY-MACRONUTRIENT-ETHANOL": [
@@ -5129,6 +5136,15 @@
         "phase": "question",
         "caption": "Representative pulmonary tissue micrograph.",
         "sourceItem": "2016 Q25"
+      }
+    ],
+    "MOCK-RECON-ANUSHA-P220-TUMOR-SPECIFIC": [
+      {
+        "src": "/usmle/figures/mock-recalls/p793-2016-q28-scc.jpg",
+        "page": 793,
+        "phase": "rationale",
+        "caption": "Representative squamous cell carcinoma histology from the recalled clinical example.",
+        "sourceItem": "2016 Q28"
       }
     ]
   },

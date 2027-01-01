@@ -15952,6 +15952,811 @@
             "note": "Dangerous drug: write on the DOH special prescription form and include the S-2 license number",
             "s2": 1
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-001",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old female has knee osteoarthritis with pain that paracetamol no longer controls. She had a bleeding duodenal ulcer 2 years ago. She has no heart disease. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Naproxen 500 mg/tab one tablet twice a day",
+            "B": "Celecoxib 200 mg/cap one capsule once a day",
+            "C": "Aspirin 325 mg/tab one tablet four times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Celecoxib 200 mg/cap one capsule once a day",
+          "rationale": "**<u>Celecoxib 200 mg/cap one capsule once a day</u>**. In a patient with a past ulcer bleed, a COX-2 inhibitor is often paired with a proton pump inhibitor; COX-2 inhibitors raise cardiovascular risk.",
+          "choiceRationales": {
+            "A": "A nonselective NSAID with a high ulcer risk after a bleed.",
+            "B": "A COX-2 selective inhibitor relieves pain with less gastric injury, since gastric COX-1 prostaglandins are spared.",
+            "C": "Irreversibly blocks COX-1 and platelets and raises bleeding risk."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Female",
+            "rx": "Celecoxib 200 mg/capsule",
+            "disp": "30 capsules",
+            "sig": "Take 1 capsule once a day with food",
+            "refill": "No refill"
+          },
+          "rxDrug": "celecoxib"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-002",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old male has an acute gout attack in the big toe. He has normal kidney function and no ulcer history. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Aspirin 325 mg/tab one tablet four times a day",
+            "B": "Paracetamol 500 mg/tab one tablet four times a day",
+            "C": "Naproxen 500 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Naproxen 500 mg/tab one tablet twice a day",
+          "rationale": "**<u>Naproxen 500 mg/tab one tablet twice a day</u>**. Aspirin is avoided in gout because low doses block uric acid secretion.",
+          "choiceRationales": {
+            "A": "Low and moderate aspirin doses raise uric acid and can worsen gout.",
+            "B": "Relieves pain but has no anti-inflammatory action for gout.",
+            "C": "A nonselective NSAID at full dose reduces the inflammation of acute gout quickly."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Male",
+            "rx": "Naproxen 500 mg/tablet",
+            "disp": "10 tablets",
+            "sig": "Take 1 tablet twice a day with food for 5 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "naproxen"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-003",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 58-year-old male had a non-cardioembolic ischemic stroke 1 week ago. He has no bleeding disorder or ulcer. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Celecoxib 200 mg/cap one capsule once a day",
+            "B": "Ibuprofen 400 mg/tab one tablet three times a day",
+            "C": "Aspirin 80 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Aspirin 80 mg/tab one tablet once a day",
+          "rationale": "**<u>Aspirin 80 mg/tab one tablet once a day</u>**. Low-dose aspirin is antiplatelet; anti-inflammatory action needs much higher doses.",
+          "choiceRationales": {
+            "A": "A COX-2 inhibitor has no antiplatelet effect and raises vascular risk.",
+            "B": "Reversible and short-acting; it can block aspirin from reaching platelet COX-1.",
+            "C": "Low-dose aspirin irreversibly acetylates platelet COX-1, blocking thromboxane A2 for the life of the platelet, and prevents recurrent stroke."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 58,
+            "sex": "Male",
+            "rx": "Aspirin 80 mg/tablet (enteric-coated)",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day after a meal",
+            "refill": "No refill"
+          },
+          "rxDrug": "aspirin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-004",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 7-year-old female weighing 20 kg has fever of 39 C and a sore ear from acute otitis media. Recommended dose: 10 mg/kg/dose every 6 to 8 hours. Preparation: 100 mg/5 mL suspension. Choose the most appropriate drug and write a complete prescription good for 3 days.",
+          "choices": {
+            "A": "Aspirin 80 mg/tab three tablets every 8 hours",
+            "B": "Ibuprofen 100 mg/5 mL suspension, 10 mL every 8 hours as needed",
+            "C": "Morphine 10 mg/tab one tablet every 8 hours"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Ibuprofen 100 mg/5 mL suspension, 10 mL every 8 hours as needed",
+          "rationale": "**<u>Ibuprofen 100 mg/5 mL suspension, 10 mL every 8 hours as needed</u>**. Ibuprofen is a safe pediatric antipyretic; aspirin is avoided in children because of Reye syndrome.",
+          "choiceRationales": {
+            "A": "Aspirin in children with a viral illness can cause Reye syndrome.",
+            "B": "A propionic acid NSAID reduces fever and pain; 10 mg/kg x 20 kg = 200 mg = 10 mL.",
+            "C": "An opioid is excessive for ear pain."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 7,
+            "sex": "Female",
+            "rx": "Ibuprofen 100 mg/5 mL oral suspension",
+            "disp": "1 bottle (60 mL)",
+            "sig": "Give 10 mL (200 mg) by mouth every 8 hours as needed for fever or pain, with food",
+            "refill": "No refill"
+          },
+          "rxDrug": "ibuprofen"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-005",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old male has chronic osteoarthritis pain of both knees and wants a once-a-day NSAID because he forgets doses. He has no ulcer history and is below 60 years old. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ibuprofen 400 mg/tab one tablet once a day",
+            "B": "Piroxicam 20 mg/cap one capsule once a day",
+            "C": "Ketorolac 10 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Piroxicam 20 mg/cap one capsule once a day",
+          "rationale": "**<u>Piroxicam 20 mg/cap one capsule once a day</u>**. Piroxicam has a long half-life but a higher risk of gastrointestinal bleeding and skin reactions.",
+          "choiceRationales": {
+            "A": "Short-acting; once-daily dosing leaves most of the day uncovered.",
+            "B": "An oxicam with a half-life of about 50 hours allows once-daily dosing.",
+            "C": "Limited to 5 days because of gastric and renal toxicity."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Male",
+            "rx": "Piroxicam 20 mg/capsule",
+            "disp": "30 capsules",
+            "sig": "Take 1 capsule once a day with food",
+            "refill": "No refill"
+          },
+          "rxDrug": "piroxicam"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-006",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female has acute low back strain after lifting. She prefers a topical product to avoid stomach upset. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Morphine 10 mg/tab one tablet every 4 hours",
+            "B": "Ketoprofen 2.5% gel, apply to the painful area three times a day",
+            "C": "Aspirin 325 mg/tab three tablets four times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Ketoprofen 2.5% gel, apply to the painful area three times a day",
+          "rationale": "**<u>Ketoprofen 2.5% gel, apply to the painful area three times a day</u>**. Topical ketoprofen can cause photosensitivity, so the treated skin is kept out of the sun.",
+          "choiceRationales": {
+            "A": "An opioid is excessive for simple back strain.",
+            "B": "A topical NSAID relieves local pain with low systemic absorption.",
+            "C": "High-dose oral aspirin causes stomach upset, which she wants to avoid."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Ketoprofen 2.5% gel",
+            "disp": "1 tube (30 g)",
+            "sig": "Apply a thin layer to the painful area three times a day for 7 days; avoid sunlight on the treated area",
+            "refill": "No refill"
+          },
+          "rxDrug": "ketoprofen"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-007",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 48-year-old male has ankylosing spondylitis with inflammatory back pain. He has dyspepsia on naproxen, no heart disease, and his blood pressure is controlled. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Aspirin 325 mg/tab three tablets four times a day",
+            "B": "Paracetamol 500 mg/tab two tablets four times a day",
+            "C": "Etoricoxib 90 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Etoricoxib 90 mg/tab one tablet once a day",
+          "rationale": "**<u>Etoricoxib 90 mg/tab one tablet once a day</u>**. Etoricoxib can raise blood pressure; it is avoided in uncontrolled hypertension and heart disease.",
+          "choiceRationales": {
+            "A": "Nonselective and causes more gastric symptoms.",
+            "B": "No anti-inflammatory effect for spondylitis.",
+            "C": "A COX-2 selective inhibitor controls inflammatory pain with less dyspepsia."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 48,
+            "sex": "Male",
+            "rx": "Etoricoxib 90 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "etoricoxib"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-008",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old female has primary dysmenorrhea that starts on the first day of her period. She has no ulcer history. Choose the most appropriate drug and write a complete prescription good for 3 days.",
+          "choices": {
+            "A": "Diclofenac sodium 50 mg/tab one tablet three times a day",
+            "B": "Morphine 10 mg/tab one tablet every 4 hours",
+            "C": "Aspirin 80 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Diclofenac sodium 50 mg/tab one tablet three times a day",
+          "rationale": "**<u>Diclofenac sodium 50 mg/tab one tablet three times a day</u>**. Diclofenac carries a higher cardiovascular risk than naproxen and can raise liver enzymes.",
+          "choiceRationales": {
+            "A": "An NSAID blocks uterine prostaglandin production that drives menstrual cramps.",
+            "B": "An opioid is not the treatment for primary dysmenorrhea.",
+            "C": "A low antiplatelet dose has little effect on menstrual pain."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Female",
+            "rx": "Diclofenac sodium 50 mg/tablet",
+            "disp": "9 tablets",
+            "sig": "Take 1 tablet three times a day with food, starting at the onset of pain, for up to 3 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "diclofenac"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-009",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 65-year-old male has moderate pain from a rib fracture that paracetamol alone does not control. He takes no SSRI and has no seizures. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Ketorolac 10 mg/tab one tablet every 6 hours for 2 weeks",
+            "B": "Tramadol 50 mg/cap one capsule every 6 hours as needed",
+            "C": "Aspirin 325 mg/tab one tablet every 6 hours"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Tramadol 50 mg/cap one capsule every 6 hours as needed",
+          "rationale": "**<u>Tramadol 50 mg/cap one capsule every 6 hours as needed</u>**. Tramadol lowers the seizure threshold and can cause serotonin syndrome with SSRIs; it is a controlled drug.",
+          "choiceRationales": {
+            "A": "Oral ketorolac is limited to 5 days in total.",
+            "B": "A weak mu agonist that also blocks serotonin and norepinephrine reuptake, for moderate pain.",
+            "C": "A weak analgesic for fracture pain."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 65,
+            "sex": "Male",
+            "rx": "Tramadol hydrochloride 50 mg/capsule",
+            "disp": "20 capsules",
+            "sig": "Take 1 capsule every 6 hours as needed for pain, for up to 5 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "tramadol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-010",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 67-year-old female has rheumatoid arthritis with morning stiffness. She wants a once-daily NSAID with less stomach upset than naproxen. Kidney function is normal. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ketorolac 10 mg/tab one tablet four times a day",
+            "B": "Paracetamol 500 mg/tab two tablets four times a day",
+            "C": "Meloxicam 15 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Meloxicam 15 mg/tab one tablet once a day",
+          "rationale": "**<u>Meloxicam 15 mg/tab one tablet once a day</u>**. Meloxicam is COX-2 preferential at 7.5 mg and less selective at 15 mg.",
+          "choiceRationales": {
+            "A": "Too toxic for long-term use; limited to 5 days.",
+            "B": "No anti-inflammatory effect for rheumatoid arthritis.",
+            "C": "An oxicam with preferential COX-2 inhibition at low dose, giving once-daily relief with less gastric upset."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 67,
+            "sex": "Female",
+            "rx": "Meloxicam 15 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day with food",
+            "refill": "No refill"
+          },
+          "rxDrug": "meloxicam"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-011",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 28-year-old male had a wisdom tooth extraction today and expects severe pain for a few days. He has no ulcer or kidney disease. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Aspirin 325 mg/tab two tablets every 6 hours",
+            "B": "Ketorolac 10 mg/tab one tablet every 6 hours as needed",
+            "C": "Morphine 10 mg/tab one tablet every 4 hours"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Ketorolac 10 mg/tab one tablet every 6 hours as needed",
+          "rationale": "**<u>Ketorolac 10 mg/tab one tablet every 6 hours as needed</u>**. Ketorolac, IV and oral combined, is limited to 5 days because of gastrointestinal bleeding and kidney injury.",
+          "choiceRationales": {
+            "A": "Prolongs bleeding after dental extraction.",
+            "B": "A potent NSAID analgesic for short-term moderate to severe pain.",
+            "C": "An opioid is not needed first when a strong NSAID works."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 28,
+            "sex": "Male",
+            "rx": "Ketorolac tromethamine 10 mg/tablet",
+            "disp": "20 tablets",
+            "sig": "Take 1 tablet every 6 hours as needed, no more than 4 tablets a day, for up to 5 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "ketorolac"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-012",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old male with chronic kidney disease stage 2 needs an NSAID for osteoarthritis. His doctor prefers one that is thought to spare renal prostaglandins. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ketorolac 10 mg/tab one tablet four times a day",
+            "B": "Aspirin 325 mg/tab three tablets four times a day",
+            "C": "Sulindac 200 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Sulindac 200 mg/tab one tablet twice a day",
+          "rationale": "**<u>Sulindac 200 mg/tab one tablet twice a day</u>**. Sulindac is a prodrug; it is also used in familial adenomatous polyposis to reduce polyps.",
+          "choiceRationales": {
+            "A": "Among the most nephrotoxic NSAIDs and limited to 5 days.",
+            "B": "High doses impair renal prostaglandins and kidney function.",
+            "C": "A prodrug whose active sulfide is inactivated in the kidney, so it is thought to spare renal prostaglandins."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Male",
+            "rx": "Sulindac 200 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day with food",
+            "refill": "No refill"
+          },
+          "rxDrug": "sulindac"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-013",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old female has osteoarthritis of the hands. She had gastritis on diclofenac and wants a once-daily nonacidic NSAID. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Aspirin 325 mg/tab three tablets four times a day",
+            "B": "Ketorolac 10 mg/tab one tablet four times a day",
+            "C": "Nabumetone 500 mg/tab two tablets once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Nabumetone 500 mg/tab two tablets once a day",
+          "rationale": "**<u>Nabumetone 500 mg/tab two tablets once a day</u>**. Nabumetone is a nonacidic prodrug with a long half-life that allows once-daily dosing.",
+          "choiceRationales": {
+            "A": "Acidic and very irritating to the stomach.",
+            "B": "Highly gastrotoxic and limited to 5 days.",
+            "C": "A nonacidic prodrug converted in the liver to its active form, causing less direct gastric injury."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Female",
+            "rx": "Nabumetone 500 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 2 tablets once a day with food",
+            "refill": "No refill"
+          },
+          "rxDrug": "nabumetone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-014",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old male with multiple sclerosis has painful spasticity of both legs that disturbs his sleep. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Celecoxib 200 mg/cap one capsule once a day",
+            "B": "Baclofen 10 mg/tab one tablet three times a day",
+            "C": "Tramadol 50 mg/cap one capsule three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Baclofen 10 mg/tab one tablet three times a day",
+          "rationale": "**<u>Baclofen 10 mg/tab one tablet three times a day</u>**. Stopping baclofen suddenly causes withdrawal with seizures and hallucinations.",
+          "choiceRationales": {
+            "A": "An NSAID does not treat spasticity.",
+            "B": "A GABA-B agonist in the spinal cord reduces spasticity.",
+            "C": "An analgesic with no antispastic effect."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Male",
+            "rx": "Baclofen 10 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet three times a day; do not stop suddenly",
+            "refill": "No refill"
+          },
+          "rxDrug": "baclofen"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-015",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old female has metastatic breast cancer with bone pain that is not controlled by paracetamol and tramadol. She has no kidney failure. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Oxycodone 5 mg/tab one tablet every 4 hours as needed",
+            "B": "Aspirin 80 mg/tab one tablet once a day",
+            "C": "Ketoprofen 2.5% gel, apply three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Oxycodone 5 mg/tab one tablet every 4 hours as needed",
+          "rationale": "**<u>Oxycodone 5 mg/tab one tablet every 4 hours as needed</u>**. Opioid prescriptions include a laxative; oxycodone is a controlled drug needing a special prescription form.",
+          "choiceRationales": {
+            "A": "A strong mu agonist for severe cancer pain.",
+            "B": "An antiplatelet dose gives almost no analgesia.",
+            "C": "A topical NSAID cannot control deep bone pain from metastases."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Female",
+            "rx": "Oxycodone hydrochloride 5 mg/tablet",
+            "disp": "42 tablets",
+            "sig": "Take 1 tablet every 4 hours as needed for pain; take a laxative daily",
+            "refill": "No refill"
+          },
+          "rxDrug": "oxycodone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-016",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 42-year-old female has acute neck muscle spasm after a whiplash injury. She takes no ciprofloxacin or fluvoxamine. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Celecoxib 200 mg/cap one capsule once a day",
+            "B": "Aspirin 80 mg/tab one tablet once a day",
+            "C": "Tizanidine 2 mg/tab one tablet every 8 hours as needed"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Tizanidine 2 mg/tab one tablet every 8 hours as needed",
+          "rationale": "**<u>Tizanidine 2 mg/tab one tablet every 8 hours as needed</u>**. Tizanidine causes hypotension and sedation; CYP1A2 inhibitors like ciprofloxacin raise its levels sharply.",
+          "choiceRationales": {
+            "A": "Reduces inflammation but does not relax the muscle spasm.",
+            "B": "A low antiplatelet dose with no effect on spasm.",
+            "C": "A central alpha-2 agonist reduces muscle spasm."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 42,
+            "sex": "Female",
+            "rx": "Tizanidine 2 mg/tablet",
+            "disp": "21 tablets",
+            "sig": "Take 1 tablet every 8 hours as needed for spasm; may cause drowsiness",
+            "refill": "No refill"
+          },
+          "rxDrug": "tizanidine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-017",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 72-year-old male has stable severe pain from pancreatic cancer and cannot swallow tablets. He is already taking the equivalent of 60 mg oral morphine a day. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Tramadol 50 mg/cap one capsule every 6 hours",
+            "B": "Ketoprofen 2.5% gel, apply three times a day",
+            "C": "Fentanyl 25 mcg/h transdermal patch, change every 72 hours"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Fentanyl 25 mcg/h transdermal patch, change every 72 hours",
+          "rationale": "**<u>Fentanyl 25 mcg/h transdermal patch, change every 72 hours</u>**. Fentanyl patches are for opioid-tolerant patients only; heat increases absorption and can cause overdose.",
+          "choiceRationales": {
+            "A": "A weak opioid that he cannot swallow and that is too weak.",
+            "B": "A topical NSAID cannot treat visceral cancer pain.",
+            "C": "A highly lipophilic mu agonist absorbed through the skin gives steady pain control without swallowing."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 72,
+            "sex": "Male",
+            "rx": "Fentanyl 25 mcg/hour transdermal patch",
+            "disp": "10 patches",
+            "sig": "Apply 1 patch to clean hairless skin and change every 72 hours; avoid heat over the patch",
+            "refill": "No refill"
+          },
+          "rxDrug": "fentanyl"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-018",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 5-year-old male needs a blood draw and vaccines tomorrow and is very afraid of needles. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "choices": {
+            "A": "Ketoprofen 2.5% gel, apply 1 hour before the procedure",
+            "B": "Morphine 10 mg/tab half a tablet before the procedure",
+            "C": "Lidocaine 2.5% + prilocaine 2.5% cream, apply 1 hour before the procedure"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Lidocaine 2.5% + prilocaine 2.5% cream, apply 1 hour before the procedure",
+          "rationale": "**<u>Lidocaine 2.5% + prilocaine 2.5% cream, apply 1 hour before the procedure</u>**. Prilocaine can cause methemoglobinemia, so the cream is not used over large areas in infants.",
+          "choiceRationales": {
+            "A": "A topical NSAID does not anesthetize the skin.",
+            "B": "An opioid is not appropriate for needle pain in a child.",
+            "C": "An amide local anesthetic cream numbs the skin before needle sticks."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 5,
+            "sex": "Male",
+            "rx": "Lidocaine 2.5% + Prilocaine 2.5% cream",
+            "disp": "1 tube (5 g)",
+            "sig": "Apply a thick layer to the needle site and cover with a dressing 60 minutes before the procedure",
+            "refill": "No refill"
+          },
+          "rxDrug": "lidocaine-prilocaine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-019",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 44-year-old female has migraine attacks that do not respond to triptans or ergots, which she cannot take because of vascular disease. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Aspirin 80 mg/tab one tablet at migraine onset",
+            "B": "Fentanyl 25 mcg/h patch, change every 72 hours",
+            "C": "Butorphanol 10 mg/mL nasal spray, 1 spray in one nostril at migraine onset"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Butorphanol 10 mg/mL nasal spray, 1 spray in one nostril at migraine onset",
+          "rationale": "**<u>Butorphanol 10 mg/mL nasal spray, 1 spray in one nostril at migraine onset</u>**. Butorphanol is a mixed agonist-antagonist and can cause withdrawal in patients on full opioid agonists.",
+          "choiceRationales": {
+            "A": "A low antiplatelet dose is too small to treat a migraine.",
+            "B": "A long-acting patch is for chronic pain in tolerant patients, not migraine attacks.",
+            "C": "A kappa agonist and partial mu agonist gives nasal analgesia where vasoconstrictors are contraindicated."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 44,
+            "sex": "Female",
+            "rx": "Butorphanol tartrate 10 mg/mL nasal spray",
+            "disp": "1 bottle (2.5 mL)",
+            "sig": "Spray 1 spray (1 mg) into one nostril at the onset of migraine; may repeat once after 60 to 90 minutes",
+            "refill": "No refill"
+          },
+          "rxDrug": "butorphanol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-020",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old male has chronic mild to moderate pain from osteoarthritis. He wants a twice-daily NSAID and has no ulcer history. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ketorolac 10 mg/tab one tablet twice a day for a month",
+            "B": "Aspirin 80 mg/tab one tablet twice a day",
+            "C": "Diflunisal 500 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Diflunisal 500 mg/tab one tablet twice a day",
+          "rationale": "**<u>Diflunisal 500 mg/tab one tablet twice a day</u>**. Diflunisal is a salicylate derivative that does not convert to salicylic acid and has little antipyretic effect.",
+          "choiceRationales": {
+            "A": "Ketorolac is limited to 5 days.",
+            "B": "An antiplatelet dose gives little analgesia.",
+            "C": "A salicylic acid derivative that is a reversible COX inhibitor with a long half-life, allowing twice-daily dosing."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Male",
+            "rx": "Diflunisal 500 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day with food",
+            "refill": "No refill"
+          },
+          "rxDrug": "diflunisal"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-021",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 62-year-old female with rheumatoid arthritis wants a single daily NSAID dose. She has normal kidney function and no ulcers. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ibuprofen 400 mg/tab one tablet once a day",
+            "B": "Paracetamol 500 mg/tab one tablet once a day",
+            "C": "Oxaprozin 600 mg/caplet two caplets once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Oxaprozin 600 mg/caplet two caplets once a day",
+          "rationale": "**<u>Oxaprozin 600 mg/caplet two caplets once a day</u>**. Oxaprozin has a half-life over 40 hours and is one of the few once-daily propionic acid NSAIDs.",
+          "choiceRationales": {
+            "A": "Too short-acting for once-daily control.",
+            "B": "No anti-inflammatory effect.",
+            "C": "A propionic acid NSAID with a long half-life allows once-daily dosing."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 62,
+            "sex": "Female",
+            "rx": "Oxaprozin 600 mg/caplet",
+            "disp": "60 caplets",
+            "sig": "Take 2 caplets once a day with food",
+            "refill": "No refill"
+          },
+          "rxDrug": "oxaprozin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-022",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male with a spinal cord injury has spasticity not controlled by baclofen. His liver tests are normal. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Dantrolene 25 mg/cap one capsule once a day",
+            "B": "Celecoxib 200 mg/cap one capsule once a day",
+            "C": "Tramadol 50 mg/cap one capsule once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Dantrolene 25 mg/cap one capsule once a day",
+          "rationale": "**<u>Dantrolene 25 mg/cap one capsule once a day</u>**. Dantrolene is also the antidote for malignant hyperthermia; long-term use can injure the liver.",
+          "choiceRationales": {
+            "A": "It blocks ryanodine receptor calcium release in skeletal muscle, reducing spasticity.",
+            "B": "An NSAID has no antispastic action.",
+            "C": "An analgesic that does not relax muscle."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Male",
+            "rx": "Dantrolene sodium 25 mg/capsule",
+            "disp": "30 capsules",
+            "sig": "Take 1 capsule once a day for 7 days, then the dose is raised weekly by the doctor; liver tests are checked",
+            "refill": "No refill"
+          },
+          "rxDrug": "dantrolene"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-NSA-023",
+          "subject": "PHARMA",
+          "topic": "NSAIDs, Analgesia and Anesthesia",
+          "lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female has a painful sore throat from viral pharyngitis that makes swallowing hard. Choose the most appropriate drug and write a complete prescription good for 3 days.",
+          "choices": {
+            "A": "Morphine 10 mg/tab one tablet every 4 hours",
+            "B": "Flurbiprofen 8.75 mg lozenge, 1 lozenge every 3 to 6 hours",
+            "C": "Aspirin 80 mg/tab one tablet every 4 hours"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Flurbiprofen 8.75 mg lozenge, 1 lozenge every 3 to 6 hours",
+          "rationale": "**<u>Flurbiprofen 8.75 mg lozenge, 1 lozenge every 3 to 6 hours</u>**. Flurbiprofen lozenges are moved around the mouth while dissolving and are not used for more than 3 days.",
+          "choiceRationales": {
+            "A": "An opioid for a viral sore throat is excessive.",
+            "B": "A propionic acid NSAID delivered locally relieves throat inflammation and pain.",
+            "C": "A low antiplatelet dose is too small for throat pain."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Flurbiprofen 8.75 mg lozenge",
+            "disp": "15 lozenges",
+            "sig": "Dissolve 1 lozenge slowly in the mouth every 3 to 6 hours as needed, no more than 5 in 24 hours, for up to 3 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "flurbiprofen"
         }
       ]
     },

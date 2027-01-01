@@ -5359,6 +5359,24 @@
         "caption": "Source's left-hand spindle-cell histology panel; diagnostic heading excluded.",
         "sourceItem": "2016 Q134"
       }
+    ],
+    "MOCK-RECON-AUG30-2017-P674-Q91-CHIARI-II-MYELOMENINGOCELE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p836-1.jpg",
+        "page": 836,
+        "phase": "rationale",
+        "caption": "Sagittal brain specimen from the source illustrating inferior hindbrain displacement. The original 2016 question was not recoverable.",
+        "sourceItem": "2016 Q144"
+      }
+    ],
+    "MOCK-RECON-V1-Q118": [
+      {
+        "src": "/usmle/figures/mock-recalls/p837-1.jpg",
+        "page": 837,
+        "phase": "rationale",
+        "caption": "Lateral cortical diagram supplied in the related thalamic relay recall; yellow highlight is approximate. Original question options were not recovered.",
+        "sourceItem": "2016 Q145"
+      }
     ]
   },
   "displayCorrections": {

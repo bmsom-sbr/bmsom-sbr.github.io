@@ -3145,6 +3145,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-137",
+   "edition": "MOCK-RECALLS",
+   "item": 137,
+   "discipline": "Biochemistry & genetics",
+   "topic": "Enzyme kinetics",
+   "stem": "An enzyme is studied at increasing substrate concentrations with and without a reversible competitive inhibitor. The inhibited enzyme reaches the same maximal velocity at sufficiently high substrate concentration. Which change is expected in the apparent Michaelis constant?",
+   "choices": {
+    "A": "Increased apparent Km",
+    "B": "Decreased apparent Km",
+    "C": "Unchanged apparent Km with reduced Vmax",
+    "D": "Unchanged apparent Km with increased Vmax"
+   },
+   "key": "A",
+   "rationale": "A reversible competitive inhibitor competes with substrate for enzyme binding. More substrate is required to achieve half-maximal velocity, increasing **<u>apparent Km</u>**, while Vmax is unchanged.",
+   "perChoice": {
+    "A": "Competitive inhibition raises apparent Km because a greater substrate concentration is needed.",
+    "B": "Reduced apparent Km is not the expected competitive-inhibition pattern.",
+    "C": "A reduced Vmax despite unchanged Km is characteristic of ideal pure noncompetitive inhibition.",
+    "D": "Vmax does not rise simply because a competitive inhibitor is present."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-138",
+   "edition": "MOCK-RECALLS",
+   "item": 138,
+   "discipline": "Microbiology",
+   "topic": "Bacterial gene transfer",
+   "stem": "A nonencapsulated bacterial isolate is cultured with cell-free DNA extracted from an encapsulated strain. Some recipient bacteria acquire a stable encapsulated phenotype. Pretreatment of the extracted material with DNase prevents this change. Which mechanism explains the acquisition?",
+   "choices": {
+    "A": "Bacteriophage-mediated transduction",
+    "B": "Conjugation through direct cell contact",
+    "C": "Spontaneous mutation caused by antibiotic selection",
+    "D": "Transformation by uptake of extracellular DNA"
+   },
+   "key": "D",
+   "rationale": "**<u>Transformation</u>** involves uptake of free extracellular DNA by competent bacteria. DNase destroys the donor DNA and prevents genetic acquisition.",
+   "perChoice": {
+    "A": "Transduction requires genetic transfer via bacteriophages.",
+    "B": "Conjugation requires direct transfer machinery and usually cell contact.",
+    "C": "A stable, DNase-sensitive change following addition of extracellular DNA is better explained by transformation.",
+    "D": "Uptake of extracellular genetic material is the defining mechanism of transformation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-139",
+   "edition": "MOCK-RECALLS",
+   "item": 139,
+   "discipline": "Renal",
+   "topic": "Glomerular filtration forces",
+   "stem": "In a simplified isolated glomerular preparation, capillary hydrostatic pressure, Bowman's space hydrostatic pressure, and filtration coefficient are held constant. Albumin concentration in the perfusate is then reduced. Which immediate change in filtration is expected?",
+   "choices": {
+    "A": "Reduced filtration from increased Bowman's space pressure",
+    "B": "Reduced filtration from increased plasma oncotic pressure",
+    "C": "Increased filtration from reduced capillary oncotic pressure",
+    "D": "Increased filtration from increased capillary hydrostatic pressure"
+   },
+   "key": "C",
+   "rationale": "Glomerular capillary oncotic pressure opposes filtration. Reducing plasma albumin lowers **<u>capillary oncotic pressure</u>**, increasing net filtration pressure when the other variables are fixed.",
+   "perChoice": {
+    "A": "Bowman's space hydrostatic pressure is held constant in this experiment.",
+    "B": "Lower albumin decreases rather than increases plasma oncotic pressure.",
+    "C": "Reducing an opposing Starling force increases the net pressure favoring filtration.",
+    "D": "Capillary hydrostatic pressure is explicitly held constant."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-140",
+   "edition": "MOCK-RECALLS",
+   "item": 140,
+   "discipline": "Immunology",
+   "topic": "Central tolerance",
+   "stem": "A mouse carries a deletion of a transcriptional regulator in medullary thymic epithelial cells. These cells fail to express a subset of proteins ordinarily restricted to peripheral endocrine organs. Which immune process is most directly impaired?",
+   "choices": {
+    "A": "V(D)J recombination in developing B cells",
+    "B": "Negative selection of self-reactive T cells",
+    "C": "IgE-mediated mast cell degranulation",
+    "D": "Formation of neutrophil extracellular traps"
+   },
+   "key": "B",
+   "rationale": "AIRE in medullary thymic epithelial cells promotes expression of tissue-restricted antigens, supporting **<u>central tolerance</u>** through negative selection of self-reactive T cells.",
+   "perChoice": {
+    "A": "V(D)J recombination is an antigen receptor gene rearrangement process, not dependent on thymic AIRE expression.",
+    "B": "Presentation of peripheral self antigens in the thymus helps eliminate strongly self-reactive T cells.",
+    "C": "Mast cell degranulation is a peripheral effector response.",
+    "D": "Neutrophil extracellular trap formation is an innate antimicrobial response."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-141",
+   "edition": "MOCK-RECALLS",
+   "item": 141,
+   "discipline": "Gastrointestinal",
+   "topic": "Pancreatic secretion",
+   "stem": "An experiment introduces acidic chyme into the proximal duodenum while keeping luminal fat and amino acid concentrations low. A circulating peptide stimulates bicarbonate-rich fluid secretion by pancreatic duct cells. Which peptide mediates this response?",
+   "choices": {
+    "A": "Gastrin",
+    "B": "Cholecystokinin",
+    "C": "Secretin",
+    "D": "Motilin"
+   },
+   "key": "C",
+   "rationale": "Duodenal S cells release **<u>secretin</u>** in response to acid, stimulating pancreatic ductal bicarbonate secretion to help neutralize the acidic chyme.",
+   "perChoice": {
+    "A": "Gastrin primarily stimulates gastric acid secretion.",
+    "B": "Cholecystokinin responds to fats and amino acids and promotes pancreatic enzyme secretion and gallbladder contraction.",
+    "C": "Secretin is released in response to duodenal acid and stimulates bicarbonate-rich fluid secretion.",
+    "D": "Motilin participates in regulation of fasting gastrointestinal motility."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-142",
+   "edition": "MOCK-RECALLS",
+   "item": 142,
+   "discipline": "Pharmacology",
+   "topic": "Bioavailability",
+   "stem": "A compound is studied after equivalent oral and intravenous doses. Gastrointestinal absorption is complete, but oral systemic exposure is only a small fraction of intravenous exposure because the liver extensively metabolizes the compound before it enters the systemic circulation. Which process accounts for the difference?",
+   "choices": {
+    "A": "Presystemic first-pass metabolism",
+    "B": "Increased renal tubular reabsorption after oral dosing",
+    "C": "Reduced plasma protein binding after intravenous dosing",
+    "D": "Delayed tissue redistribution after intravenous dosing"
+   },
+   "key": "A",
+   "rationale": "**<u>First-pass metabolism</u>** reduces the fraction of an orally administered drug reaching the systemic circulation unchanged, even if gastrointestinal absorption is complete.",
+   "perChoice": {
+    "A": "Hepatic metabolism before systemic entry reduces oral bioavailability.",
+    "B": "Tubular reabsorption would affect elimination after systemic entry, not explain presystemic loss.",
+    "C": "Changes in protein binding do not account for specified presystemic hepatic metabolism.",
+    "D": "Redistribution concerns movement of drug after systemic entry, not first-pass extraction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-143",
+   "edition": "MOCK-RECALLS",
+   "item": 143,
+   "discipline": "Physiology",
+   "topic": "Circulatory shock",
+   "stem": "A fluid-resuscitated patient with early distributive shock has warm extremities and abnormally low arterial pressure. A hemodynamic assessment demonstrates normal-to-elevated cardiac output. Which additional finding is most consistent with systemic vasodilation?",
+   "choices": {
+    "A": "Increased systemic vascular resistance",
+    "B": "Decreased systemic vascular resistance",
+    "C": "Increased pulmonary vascular resistance",
+    "D": "Elevated left ventricular end-diastolic pressure"
+   },
+   "key": "B",
+   "rationale": "Early distributive shock may produce **<u>low systemic vascular resistance</u>** and normal or elevated cardiac output due to diffuse vasodilation.",
+   "perChoice": {
+    "A": "High systemic vascular resistance suggests vasoconstriction rather than vasodilatory shock.",
+    "B": "Low systemic vascular resistance explains the low pressure despite preserved or increased output.",
+    "C": "Increased pulmonary vascular resistance reflects resistance in pulmonary circulation, not the systemic vasodilation described.",
+    "D": "Elevated left ventricular filling pressure can accompany cardiogenic shock but is not the defining hemodynamic change of systemic vasodilation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-144",
+   "edition": "MOCK-RECALLS",
+   "item": 144,
+   "discipline": "Neurology & anatomy",
+   "topic": "Visual pathways",
+   "stem": "A focal lesion interrupts the right optic tract after fibers from the two eyes have partially crossed at the optic chiasm. Assuming no other lesions, which visual field deficit is expected?",
+   "choices": {
+    "A": "Loss of vision in the right eye only",
+    "B": "Loss of both temporal visual fields",
+    "C": "Loss of the right visual field of both eyes",
+    "D": "Loss of the left visual field of both eyes"
+   },
+   "key": "D",
+   "rationale": "Each optic tract carries information from the opposite visual hemifield. A right optic tract lesion produces a **<u>left homonymous hemianopia</u>**.",
+   "perChoice": {
+    "A": "A monocular visual loss suggests an ipsilateral optic nerve lesion.",
+    "B": "Bitemporal hemianopia suggests damage to crossing nasal retinal fibers at the optic chiasm.",
+    "C": "The right hemifield is carried mainly by the left optic tract.",
+    "D": "The right optic tract carries the left visual hemifield from both eyes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-145",
+   "edition": "MOCK-RECALLS",
+   "item": 145,
+   "discipline": "Reproductive",
+   "topic": "Placental immunity",
+   "stem": "Investigators compare maternal immunoglobulin subclasses in fetal cord blood. Active transplacental transfer is observed for a maternal antibody class that binds the neonatal Fc receptor. Which immunoglobulin is transported by this mechanism?",
+   "choices": {
+    "A": "IgA",
+    "B": "IgG",
+    "C": "IgM",
+    "D": "IgE"
+   },
+   "key": "B",
+   "rationale": "Placental transfer of maternal **<u>IgG</u>** is mediated by the neonatal Fc receptor, providing passive systemic immunity to the fetus.",
+   "perChoice": {
+    "A": "IgA is important in mucosal immunity and secretory breast milk antibody protection.",
+    "B": "IgG is actively transported across the placenta through FcRn.",
+    "C": "The large pentameric structure of IgM does not undergo substantial placental transfer.",
+    "D": "IgE is not the main immunoglobulin transferred through FcRn."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-146",
+   "edition": "MOCK-RECALLS",
+   "item": 146,
+   "discipline": "Hematology & oncology",
+   "topic": "Erythropoiesis",
+   "stem": "Following an experimentally induced reduction in oxygen delivery, investigators measure increased circulating erythropoietin before a subsequent rise in reticulocyte production. In adults, which cell type is the principal source of the compensatory hormone?",
+   "choices": {
+    "A": "Hepatocytes around central veins",
+    "B": "Macrophages within splenic red pulp",
+    "C": "Renal peritubular interstitial cells",
+    "D": "Endothelial cells of bone marrow sinusoids"
+   },
+   "key": "C",
+   "rationale": "In adults, erythropoietin is produced mainly by renal **<u>peritubular interstitial fibroblast-like cells</u>** in response to hypoxia.",
+   "perChoice": {
+    "A": "The fetal liver is an important source of erythropoietin, but the kidney predominates in adults.",
+    "B": "Splenic macrophages recycle iron and remove abnormal erythrocytes.",
+    "C": "Renal interstitial cells respond to hypoxia and increase erythropoietin synthesis.",
+    "D": "Bone marrow responds to erythropoietin but sinusoidal endothelial cells are not its principal adult source."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-147",
+   "edition": "MOCK-RECALLS",
+   "item": 147,
+   "discipline": "MSK & skin",
+   "topic": "Melanin synthesis",
+   "stem": "In a cultured melanocyte preparation, a selective inhibitor of tyrosinase decreases incorporation of radiolabeled tyrosine into melanin. Which enzymatic reaction is directly affected?",
+   "choices": {
+    "A": "Conversion of tyrosine to fumarate",
+    "B": "Conversion of phenylalanine to tyrosine",
+    "C": "Conversion of L-DOPA to dopamine",
+    "D": "Conversion of tyrosine to L-DOPA"
+   },
+   "key": "D",
+   "rationale": "**<u>Tyrosinase</u>** catalyzes early steps of melanin synthesis, including oxidation/hydroxylation of tyrosine to L-DOPA and subsequent oxidation to dopaquinone.",
+   "perChoice": {
+    "A": "Tyrosine degradation involves other enzymes and ultimately produces fumarate and acetoacetate.",
+    "B": "Phenylalanine hydroxylase converts phenylalanine to tyrosine.",
+    "C": "Aromatic L-amino acid decarboxylase converts L-DOPA to dopamine.",
+    "D": "Tyrosinase catalyzes the initial tyrosine-to-L-DOPA step in melanogenesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-148",
+   "edition": "MOCK-RECALLS",
+   "item": 148,
+   "discipline": "Microbiology",
+   "topic": "Innate recognition of bacteria",
+   "stem": "A macrophage is exposed to purified endotoxin derived from the outer membrane of a gram-negative bacterium. Activation of which pattern-recognition receptor complex most directly initiates the corresponding inflammatory response?",
+   "choices": {
+    "A": "Toll-like receptor 4",
+    "B": "Toll-like receptor 3",
+    "C": "Toll-like receptor 5",
+    "D": "Toll-like receptor 9"
+   },
+   "key": "A",
+   "rationale": "Gram-negative lipopolysaccharide is recognized by **<u>TLR4</u>** in cooperation with accessory proteins, activating innate inflammatory signaling.",
+   "perChoice": {
+    "A": "TLR4 recognizes lipopolysaccharide.",
+    "B": "TLR3 recognizes double-stranded RNA.",
+    "C": "TLR5 recognizes bacterial flagellin.",
+    "D": "TLR9 recognizes unmethylated CpG DNA motifs."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-149",
+   "edition": "MOCK-RECALLS",
+   "item": 149,
+   "discipline": "Renal",
+   "topic": "Vasopressin disorders",
+   "stem": "A patient produces large volumes of dilute urine despite increased plasma osmolality. During a monitored diagnostic test, urine osmolality rises substantially after administration of desmopressin. Which underlying defect best explains this response?",
+   "choices": {
+    "A": "Renal resistance to vasopressin",
+    "B": "Excess endogenous vasopressin release",
+    "C": "Excess aquaporin-2 expression in collecting ducts",
+    "D": "Insufficient endogenous vasopressin release"
+   },
+   "key": "D",
+   "rationale": "A substantial concentrating response to desmopressin suggests **<u>central vasopressin deficiency</u>** because the kidney remains responsive to the hormone.",
+   "perChoice": {
+    "A": "Nephrogenic vasopressin resistance typically produces little or limited concentrating response to desmopressin.",
+    "B": "Excess vasopressin would generally produce concentrated urine rather than persistent water diuresis.",
+    "C": "Increased aquaporin-2 expression favors urine concentration.",
+    "D": "Insufficient endogenous vasopressin can be corrected during testing by an effective exogenous analogue."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-150",
+   "edition": "MOCK-RECALLS",
+   "item": 150,
+   "discipline": "Physiology",
+   "topic": "Skeletal muscle contraction",
+   "stem": "An isolated skeletal muscle fiber shortens in response to stimulation while electron microscopy confirms that individual thick and thin filaments retain their lengths. Which sarcomere measurement remains constant throughout the shortening?",
+   "choices": {
+    "A": "Width of the I band",
+    "B": "Width of the A band",
+    "C": "Width of the H zone",
+    "D": "Distance between consecutive Z discs"
+   },
+   "key": "B",
+   "rationale": "In the sliding-filament model, the **<u>A band</u>** corresponds to the full length of thick filaments and remains constant; the sarcomere shortens as filament overlap increases.",
+   "perChoice": {
+    "A": "The I band narrows as thin filaments move further into the thick-filament region.",
+    "B": "A-band width corresponds to thick filament length, which remains constant.",
+    "C": "The H zone narrows as thin-thick filament overlap increases.",
+    "D": "The distance between Z discs decreases as the sarcomere shortens."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-151",
+   "edition": "MOCK-RECALLS",
+   "item": 151,
+   "discipline": "Neurology & anatomy",
+   "topic": "Hand innervation",
+   "stem": "A patient with carpal tunnel syndrome reports nighttime tingling of the thumb, index, and middle fingers. Sensation over the central thenar eminence is relatively preserved. Which branch bypasses the carpal tunnel and accounts for this sensory sparing?",
+   "choices": {
+    "A": "Superficial radial sensory branch",
+    "B": "Recurrent motor branch of the median nerve",
+    "C": "Palmar cutaneous branch of the median nerve",
+    "D": "Deep motor branch of the ulnar nerve"
+   },
+   "key": "C",
+   "rationale": "The **<u>palmar cutaneous branch of the median nerve</u>** arises proximal to the carpal tunnel and courses superficial to the flexor retinaculum, sparing thenar skin sensation.",
+   "perChoice": {
+    "A": "The superficial radial branch supplies mainly dorsal radial hand sensation.",
+    "B": "The recurrent branch primarily provides motor innervation to thenar muscles and is not the sensory branch in question.",
+    "C": "The palmar cutaneous branch supplies central thenar skin without passing through the tunnel.",
+    "D": "The deep ulnar branch is principally motor to intrinsic hand muscles."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-152",
+   "edition": "MOCK-RECALLS",
+   "item": 152,
+   "discipline": "Biostatistics",
+   "topic": "Effect modification",
+   "stem": "In a large randomized trial, the intervention has a risk ratio of 0.55 in participants with a prespecified biomarker and 0.98 in participants without it. The subgroup estimates are precise, and a prespecified test of interaction supports a real difference between strata. Which epidemiologic concept describes the role of the biomarker?",
+   "choices": {
+    "A": "Effect modification",
+    "B": "Selection bias",
+    "C": "Recall bias",
+    "D": "Nondifferential misclassification"
+   },
+   "key": "A",
+   "rationale": "**<u>Effect modification</u>** occurs when the effect of an intervention or exposure differs across levels of a third variable. It is a meaningful finding rather than necessarily a bias.",
+   "perChoice": {
+    "A": "The different treatment effect estimates across biomarker strata support effect modification.",
+    "B": "Selection bias arises from systematic differences in selection or participation, not a genuine treatment-effect interaction.",
+    "C": "Recall bias is a differential error in recalling previous information.",
+    "D": "Nondifferential classification error describes similar measurement error across comparison groups, not genuine variation in effect."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-153",
+   "edition": "MOCK-RECALLS",
+   "item": 153,
+   "discipline": "Biochemistry & genetics",
+   "topic": "Genomic testing",
+   "stem": "A child has developmental delay and multiple congenital anomalies. Chromosomal microarray detects a small deletion of genomic material that was not visible on conventional karyotyping. Which category of genetic alteration does this technique directly identify in the described case?",
+   "choices": {
+    "A": "Balanced reciprocal translocation without dosage change",
+    "B": "Submicroscopic copy-number loss",
+    "C": "Single-nucleotide substitution without dosage change",
+    "D": "Abnormal histone acetylation at one promoter"
+   },
+   "key": "B",
+   "rationale": "Chromosomal microarray measures genomic dosage and can identify **<u>submicroscopic copy-number variations</u>**, including deletions and duplications.",
+   "perChoice": {
+    "A": "A balanced translocation typically preserves dosage and may not be detected by copy-number analysis alone.",
+    "B": "A small deletion reduces copy number and is a target of chromosomal microarray.",
+    "C": "Single-nucleotide substitutions generally require sequencing or targeted genotyping.",
+    "D": "Histone acetylation is an epigenetic modification rather than a DNA copy-number change."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-154",
+   "edition": "MOCK-RECALLS",
+   "item": 154,
+   "discipline": "Immunology",
+   "topic": "Vaccine immunology",
+   "stem": "A vaccine developer covalently links a bacterial capsular polysaccharide to an immunogenic protein carrier. Compared with the unconjugated polysaccharide, which immunologic property is enhanced by this design?",
+   "choices": {
+    "A": "Direct activation of cytotoxic T cells by polysaccharide on MHC I",
+    "B": "Preferential production of low-affinity IgM without memory",
+    "C": "Suppression of class-switched antibody production",
+    "D": "T-cell-dependent B-cell activation and immunologic memory"
+   },
+   "key": "D",
+   "rationale": "Protein-polysaccharide conjugation enables carrier peptide presentation to helper T cells, promoting **<u>class switching, affinity maturation, and memory</u>** in polysaccharide-specific B cells.",
+   "perChoice": {
+    "A": "Polysaccharides are not typically presented as peptides on MHC I for this purpose.",
+    "B": "Unconjugated polysaccharides often elicit relatively T-independent responses; conjugation improves memory.",
+    "C": "T-cell help favors, rather than suppresses, class switching.",
+    "D": "Carrier protein-specific T-cell help supports memory and stronger class-switched responses."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-155",
+   "edition": "MOCK-RECALLS",
+   "item": 155,
+   "discipline": "Pharmacology",
+   "topic": "Drug biotransformation",
+   "stem": "A toxicology laboratory evaluates the mechanism of acetaminophen-associated hepatocellular injury after excessive exposure. Normally a reactive oxidative metabolite is detoxified by conjugation with an intracellular antioxidant. Depletion of which antioxidant facilitates injury?",
+   "choices": {
+    "A": "Glutathione",
+    "B": "Carnosine",
+    "C": "Retinol",
+    "D": "Transferrin"
+   },
+   "key": "A",
+   "rationale": "The reactive acetaminophen metabolite NAPQI is normally conjugated and detoxified by **<u>glutathione</u>**. Glutathione depletion permits covalent binding and hepatocellular injury.",
+   "perChoice": {
+    "A": "Glutathione conjugates the reactive metabolite and supports antioxidant defense.",
+    "B": "Carnosine is a buffering dipeptide and is not the principal NAPQI detoxification substrate.",
+    "C": "Retinol is vitamin A and is not the direct conjugating antioxidant.",
+    "D": "Transferrin transports iron in plasma rather than detoxifying NAPQI."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-156",
+   "edition": "MOCK-RECALLS",
+   "item": 156,
+   "discipline": "Pathology",
+   "topic": "Programmed cell death",
+   "stem": "A cultured cell experiences severe DNA damage. Proapoptotic BCL-2 family proteins increase mitochondrial outer membrane permeability, leading to assembly of an apoptosome. Release of which mitochondrial protein initiates this downstream pathway?",
+   "choices": {
+    "A": "Catalase",
+    "B": "Pyruvate carboxylase",
+    "C": "Cytochrome c",
+    "D": "Glucose-6-phosphatase"
+   },
+   "key": "C",
+   "rationale": "In the intrinsic apoptotic pathway, mitochondrial release of **<u>cytochrome c</u>** enables apoptosome formation with Apaf-1 and activation of caspase-9.",
+   "perChoice": {
+    "A": "Catalase is primarily a peroxisomal enzyme involved in peroxide metabolism.",
+    "B": "Pyruvate carboxylase participates in mitochondrial metabolic reactions, not apoptosome formation.",
+    "C": "Cytochrome c release connects mitochondrial permeabilization with caspase activation.",
+    "D": "Glucose-6-phosphatase is associated with the endoplasmic reticulum and glucose homeostasis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
   }
  ]
 }

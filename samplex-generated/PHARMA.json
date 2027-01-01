@@ -62558,6 +62558,496 @@
             "sig": "Take 1 tablet once a week on waking, every Sunday, with a full glass of plain water. Stay upright and do not eat for 30 minutes",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-THY-001",
+          "subject": "PHARMA",
+          "topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 28-year-old female is 9 weeks pregnant and has Graves disease with a free T4 twice normal. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Methimazole 10 mg/tab one tablet three times a day",
+            "B": "Potassium iodide solution 5 drops three times a day",
+            "C": "Propylthiouracil 50 mg/tab two tablets three times a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Propylthiouracil 50 mg/tab two tablets three times a day",
+          "rationale": "**<u>Propylthiouracil 50 mg/tab two tablets three times a day</u>**. PTU is switched to methimazole after the first trimester because of its liver toxicity.",
+          "choiceRationales": {
+            "A": "Linked to aplasia cutis and embryopathy in the first trimester.",
+            "B": "Iodide crosses the placenta and can cause fetal goiter.",
+            "C": "A thioamide that blocks thyroid peroxidase and peripheral T4 to T3 conversion; preferred in the first trimester."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 28,
+            "sex": "Female",
+            "rx": "Propylthiouracil 50 mg/tablet",
+            "disp": "180 tablets",
+            "sig": "Take 2 tablets three times a day; report sore throat, fever or yellow skin at once",
+            "refill": "No refill"
+          },
+          "rxDrug": "propylthiouracil"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-THY-002",
+          "subject": "PHARMA",
+          "topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old female with Graves disease controlled on methimazole is scheduled for thyroidectomy in 10 days. Choose the most appropriate drug and write a complete prescription good for 10 days.",
+          "choices": {
+            "A": "Levothyroxine 100 mcg/tab one tablet once a day",
+            "B": "Potassium iodide saturated solution (SSKI) 1 g/mL, 1 drop three times a day",
+            "C": "Propranolol 40 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Potassium iodide saturated solution (SSKI) 1 g/mL, 1 drop three times a day",
+          "rationale": "**<u>Potassium iodide saturated solution (SSKI) 1 g/mL, 1 drop three times a day</u>**. Iodide is started only after a thioamide to avoid fueling more hormone synthesis.",
+          "choiceRationales": {
+            "A": "Adds thyroid hormone and worsens thyrotoxicosis.",
+            "B": "High-dose iodide inhibits hormone release (Wolff-Chaikoff effect) and reduces gland vascularity before surgery.",
+            "C": "Controls symptoms but does not reduce gland vascularity."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Female",
+            "rx": "Potassium iodide saturated solution 1 g/mL (50 mg iodide/drop)",
+            "disp": "1 bottle (15 mL)",
+            "sig": "Take 1 drop in a glass of water or juice three times a day for 10 days before surgery",
+            "refill": "No refill"
+          },
+          "rxDrug": "potassium iodide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-THY-003",
+          "subject": "PHARMA",
+          "topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 72-year-old female has severe osteoporosis with two vertebral fractures despite 5 years of alendronate. She has no Paget disease or prior radiation. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Calcitonin 200 IU nasal spray, one spray once a day",
+            "B": "Teriparatide 20 mcg/dose prefilled pen, inject subcutaneously once a day",
+            "C": "Raloxifene 60 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Teriparatide 20 mcg/dose prefilled pen, inject subcutaneously once a day",
+          "rationale": "**<u>Teriparatide 20 mcg/dose prefilled pen, inject subcutaneously once a day</u>**. Teriparatide is limited to 2 years because of osteosarcoma seen in rats.",
+          "choiceRationales": {
+            "A": "A weak antiresorptive with little effect on fracture risk.",
+            "B": "An intermittent PTH analog stimulates osteoblasts and builds new bone.",
+            "C": "A weaker antiresorptive that does not build new bone."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 72,
+            "sex": "Female",
+            "rx": "Teriparatide 250 mcg/mL prefilled pen (28 doses)",
+            "disp": "1 pen",
+            "sig": "Inject 20 mcg under the skin of the thigh or abdomen once a day; keep the pen refrigerated",
+            "refill": "No refill"
+          },
+          "rxDrug": "teriparatide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-THY-004",
+          "subject": "PHARMA",
+          "topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 58-year-old female has osteoporosis and a high risk of breast cancer. She has no history of blood clots. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Raloxifene 60 mg/tab one tablet once a day",
+            "B": "Conjugated estrogens 0.625 mg/tab one tablet once a day",
+            "C": "Tamoxifen 20 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Raloxifene 60 mg/tab one tablet once a day",
+          "rationale": "**<u>Raloxifene 60 mg/tab one tablet once a day</u>**. Raloxifene raises clot risk and worsens hot flashes.",
+          "choiceRationales": {
+            "A": "A SERM that is an estrogen agonist in bone and an antagonist in breast.",
+            "B": "Raises breast cancer risk with progestin.",
+            "C": "An estrogen agonist in the uterus that raises endometrial cancer risk."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 58,
+            "sex": "Female",
+            "rx": "Raloxifene hydrochloride 60 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day; stop 3 days before long immobilization",
+            "refill": "No refill"
+          },
+          "rxDrug": "raloxifene"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-THY-005",
+          "subject": "PHARMA",
+          "topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old female has Graves disease with palpitations, tremor and anxiety while methimazole takes effect. She has no asthma. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Methimazole 10 mg/tab one tablet three times a day",
+            "B": "Propranolol 40 mg/tab one tablet three times a day",
+            "C": "Metoprolol 50 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Propranolol 40 mg/tab one tablet three times a day",
+          "rationale": "**<u>Propranolol 40 mg/tab one tablet three times a day</u>**. Propranolol is tapered as the thioamide brings thyroid levels down.",
+          "choiceRationales": {
+            "A": "Already working, but takes weeks to relieve symptoms.",
+            "B": "A nonselective beta blocker controls adrenergic symptoms and reduces peripheral T4 to T3 conversion.",
+            "C": "Controls heart rate but does not block T4 to T3 conversion."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Female",
+            "rx": "Propranolol hydrochloride 40 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet three times a day; do not stop suddenly",
+            "refill": "No refill"
+          },
+          "rxDrug": "propranolol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-THY-006",
+          "subject": "PHARMA",
+          "topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 80-year-old female has an acute painful osteoporotic vertebral fracture. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Teriparatide 20 mcg pen once a day",
+            "B": "Calcitonin salmon 200 IU/dose nasal spray, one spray once a day",
+            "C": "Levothyroxine 100 mcg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Calcitonin salmon 200 IU/dose nasal spray, one spray once a day",
+          "rationale": "**<u>Calcitonin salmon 200 IU/dose nasal spray, one spray once a day</u>**. Calcitonin use is limited because of a possible cancer risk with long-term use.",
+          "choiceRationales": {
+            "A": "Builds bone over months and has no analgesic effect.",
+            "B": "It inhibits osteoclasts and has an analgesic effect on acute vertebral fracture pain.",
+            "C": "Thyroid hormone, with no role in fracture pain."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 80,
+            "sex": "Female",
+            "rx": "Calcitonin salmon 200 IU/actuation nasal spray",
+            "disp": "1 bottle (30 doses)",
+            "sig": "Spray once a day into one nostril, alternating nostrils daily",
+            "refill": "No refill"
+          },
+          "rxDrug": "calcitonin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-THY-007",
+          "subject": "PHARMA",
+          "topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 75-year-old female has osteoporosis and chronic kidney disease with creatinine clearance of 25 mL/min, so bisphosphonates are avoided. Her calcium and vitamin D are normal. Choose the most appropriate drug and write a complete prescription good for 6 months.",
+          "choices": {
+            "A": "Alendronate 70 mg/tab one tablet once a week",
+            "B": "Denosumab 60 mg/mL prefilled syringe, inject subcutaneously every 6 months",
+            "C": "Risedronate 35 mg/tab one tablet once a week"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Denosumab 60 mg/mL prefilled syringe, inject subcutaneously every 6 months",
+          "rationale": "**<u>Denosumab 60 mg/mL prefilled syringe, inject subcutaneously every 6 months</u>**. Stopping denosumab causes rebound vertebral fractures, so it needs a follow-on drug.",
+          "choiceRationales": {
+            "A": "Avoided when creatinine clearance is below 35.",
+            "B": "A RANKL antibody that blocks osteoclast formation and is not renally cleared.",
+            "C": "Avoided in severe kidney disease."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 75,
+            "sex": "Female",
+            "rx": "Denosumab 60 mg/mL prefilled syringe",
+            "disp": "1 syringe",
+            "sig": "Inject 60 mg under the skin once every 6 months; take calcium and vitamin D daily",
+            "refill": "No refill"
+          },
+          "rxDrug": "denosumab"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-THY-008",
+          "subject": "PHARMA",
+          "topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old female had thyroidectomy for thyroid cancer and needs short-term replacement before a radioiodine scan. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Liothyronine 25 mcg/tab one tablet twice a day",
+            "B": "Levothyroxine 100 mcg/tab one tablet once a day",
+            "C": "Methimazole 10 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Liothyronine 25 mcg/tab one tablet twice a day",
+          "rationale": "**<u>Liothyronine 25 mcg/tab one tablet twice a day</u>**. T3 has a short half-life, so TSH rises quickly when it is stopped.",
+          "choiceRationales": {
+            "A": "Short-acting T3 can be stopped briefly to raise TSH for the scan.",
+            "B": "Long half-life delays the TSH rise needed for the scan.",
+            "C": "An antithyroid drug for hyperthyroidism, not replacement."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Female",
+            "rx": "Liothyronine sodium 25 mcg/tablet",
+            "disp": "44 tablets",
+            "sig": "Take 1 tablet twice a day; stop 2 weeks before the scan",
+            "refill": "No refill"
+          },
+          "rxDrug": "liothyronine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-THY-009",
+          "subject": "PHARMA",
+          "topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old male has chronic kidney disease stage 4 with secondary hyperparathyroidism and low calcium. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Calcitriol 0.25 mcg/cap one capsule once a day",
+            "B": "Cholecalciferol 1,000 IU/tab one tablet once a day",
+            "C": "Alendronate 70 mg/tab one tablet once a week"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Calcitriol 0.25 mcg/cap one capsule once a day",
+          "rationale": "**<u>Calcitriol 0.25 mcg/cap one capsule once a day</u>**. Calcitriol can cause hypercalcemia and hyperphosphatemia.",
+          "choiceRationales": {
+            "A": "Active vitamin D does not need kidney activation and suppresses PTH.",
+            "B": "Needs kidney activation, which is impaired in CKD.",
+            "C": "Does not treat secondary hyperparathyroidism and is avoided in severe CKD."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Male",
+            "rx": "Calcitriol 0.25 mcg/capsule",
+            "disp": "30 capsules",
+            "sig": "Take 1 capsule once a day; calcium and phosphate checked",
+            "refill": "No refill"
+          },
+          "rxDrug": "calcitriol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-THY-010",
+          "subject": "PHARMA",
+          "topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 65-year-old female has postmenopausal osteoporosis and cannot remember weekly doses. She can stay upright for 30 minutes. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Calcitonin 200 IU nasal spray once a day",
+            "B": "Risedronate 150 mg/tab one tablet once a month",
+            "C": "Alendronate 70 mg/tab one tablet once a week"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Risedronate 150 mg/tab one tablet once a month",
+          "rationale": "**<u>Risedronate 150 mg/tab one tablet once a month</u>**. Bisphosphonates can cause esophagitis and, rarely, osteonecrosis of the jaw.",
+          "choiceRationales": {
+            "A": "A weak antiresorptive with little fracture benefit.",
+            "B": "A bisphosphonate that inhibits osteoclast farnesyl pyrophosphate synthase.",
+            "C": "Weekly dosing, which she has trouble remembering."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 65,
+            "sex": "Female",
+            "rx": "Risedronate sodium 150 mg/tablet",
+            "disp": "1 tablet",
+            "sig": "Take 1 tablet once a month with a full glass of water on an empty stomach, stay upright for 30 minutes",
+            "refill": "No refill"
+          },
+          "rxDrug": "risedronate"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-THY-011",
+          "subject": "PHARMA",
+          "topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 68-year-old female has osteoporosis and prefers a monthly pill. Her kidney function is normal. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ibandronate 150 mg/tab one tablet once a month",
+            "B": "Calcitonin 200 IU nasal spray once a day",
+            "C": "Alendronate 70 mg/tab one tablet once a week"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Ibandronate 150 mg/tab one tablet once a month",
+          "rationale": "**<u>Ibandronate 150 mg/tab one tablet once a month</u>**. Ibandronate needs a 60-minute fast after dosing, longer than other oral bisphosphonates.",
+          "choiceRationales": {
+            "A": "A nitrogen-containing bisphosphonate given once a month.",
+            "B": "A weak antiresorptive with little fracture benefit.",
+            "C": "A weekly pill rather than the monthly pill she prefers."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 68,
+            "sex": "Female",
+            "rx": "Ibandronate sodium 150 mg/tablet",
+            "disp": "1 tablet",
+            "sig": "Take 1 tablet on the same date each month, 60 minutes before food or drink, and stay upright",
+            "refill": "No refill"
+          },
+          "rxDrug": "ibandronate"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-THY-012",
+          "subject": "PHARMA",
+          "topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old female has very high fracture risk osteoporosis. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Abaloparatide 80 mcg/dose prefilled pen, inject subcutaneously once a day",
+            "B": "Calcitonin 200 IU nasal spray once a day",
+            "C": "Raloxifene 60 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Abaloparatide 80 mcg/dose prefilled pen, inject subcutaneously once a day",
+          "rationale": "**<u>Abaloparatide 80 mcg/dose prefilled pen, inject subcutaneously once a day</u>**. Abaloparatide is limited to 2 years of use.",
+          "choiceRationales": {
+            "A": "A PTHrP analog that builds bone.",
+            "B": "A weak antiresorptive with little fracture benefit.",
+            "C": "A weak antiresorptive unsuitable for very high risk."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Female",
+            "rx": "Abaloparatide 2 mg/mL prefilled pen (30 doses)",
+            "disp": "1 pen",
+            "sig": "Inject 80 mcg under the skin of the abdomen once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "abaloparatide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-THY-013",
+          "subject": "PHARMA",
+          "topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old male on hemodialysis has phosphate of 7.5 mg/dL and high-normal calcium. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Calcium carbonate 500 mg/tab one tablet three times a day",
+            "B": "Calcitriol 0.25 mcg/cap one capsule once a day",
+            "C": "Sevelamer carbonate 800 mg/tab one tablet three times a day with meals"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Sevelamer carbonate 800 mg/tab one tablet three times a day with meals",
+          "rationale": "**<u>Sevelamer carbonate 800 mg/tab one tablet three times a day with meals</u>**. Sevelamer also lowers LDL cholesterol.",
+          "choiceRationales": {
+            "A": "Adds calcium in a patient with high calcium.",
+            "B": "Raises phosphate and calcium.",
+            "C": "A nonabsorbed calcium-free phosphate binder."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Male",
+            "rx": "Sevelamer carbonate 800 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet three times a day with meals",
+            "refill": "No refill"
+          },
+          "rxDrug": "sevelamer"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-THY-014",
+          "subject": "PHARMA",
+          "topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old female has osteoporosis with vitamin D of 15 ng/mL and normal kidney function. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Calcitriol 0.25 mcg/cap one capsule once a day",
+            "B": "Calcitonin 200 IU nasal spray once a day",
+            "C": "Cholecalciferol 1,000 IU/tab two tablets once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Cholecalciferol 1,000 IU/tab two tablets once a day",
+          "rationale": "**<u>Cholecalciferol 1,000 IU/tab two tablets once a day</u>**. Vitamin D is fat-soluble and best absorbed with a meal.",
+          "choiceRationales": {
+            "A": "Active vitamin D does not refill stores and risks hypercalcemia.",
+            "B": "Does not correct vitamin D deficiency.",
+            "C": "Vitamin D3 restores stores and improves calcium absorption."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Female",
+            "rx": "Cholecalciferol (vitamin D3) 1,000 IU/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 2 tablets once a day with a meal",
+            "refill": "No refill"
+          },
+          "rxDrug": "cholecalciferol"
         }
       ]
     },

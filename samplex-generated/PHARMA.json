@@ -55436,6 +55436,706 @@
             "sig": "Take 3 tablets after breakfast and 3 tablets after dinner for one day",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PAR-001",
+          "subject": "PHARMA",
+          "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male weighing 60 kg has uncomplicated Plasmodium vivax malaria acquired in an area with chloroquine-sensitive vivax. His G6PD test is normal. Choose the most appropriate drug and write a complete prescription good for 3 days.",
+          "choices": {
+            "A": "Primaquine 15 mg base/tab one tablet once a day for 3 days",
+            "B": "Chloroquine phosphate 250 mg/tab (150 mg base), 4 tablets on days 1 and 2, then 2 tablets on day 3",
+            "C": "Praziquantel 600 mg/tab four tablets once"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Chloroquine phosphate 250 mg/tab (150 mg base), 4 tablets on days 1 and 2, then 2 tablets on day 3",
+          "rationale": "**<u>Chloroquine phosphate 250 mg/tab (150 mg base), 4 tablets on days 1 and 2, then 2 tablets on day 3</u>**. Chloroquine is followed by primaquine for 14 days to clear vivax hypnozoites.",
+          "choiceRationales": {
+            "A": "Kills liver hypnozoites but not blood-stage parasites.",
+            "B": "A blood schizonticide that blocks heme polymerization in the parasite food vacuole.",
+            "C": "An anthelmintic with no antimalarial action."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Male",
+            "rx": "Chloroquine phosphate 250 mg (150 mg base)/tablet",
+            "disp": "10 tablets",
+            "sig": "Take 4 tablets on day 1, 4 tablets on day 2 and 2 tablets on day 3 with food (25 mg base/kg total); primaquine follows",
+            "refill": "No refill"
+          },
+          "rxDrug": "chloroquine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PAR-002",
+          "subject": "PHARMA",
+          "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old female is travelling for 2 weeks to a chloroquine-resistant malaria area. She has no psychiatric history, seizures or cardiac conduction disease. Choose the most appropriate drug and write a complete prescription good for 6 weeks.",
+          "choices": {
+            "A": "Mefloquine 250 mg/tab one tablet once a week",
+            "B": "Chloroquine 250 mg/tab two tablets once a week",
+            "C": "Diloxanide furoate 500 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Mefloquine 250 mg/tab one tablet once a week",
+          "rationale": "**<u>Mefloquine 250 mg/tab one tablet once a week</u>**. Mefloquine can cause neuropsychiatric effects such as vivid dreams, anxiety and psychosis.",
+          "choiceRationales": {
+            "A": "A long-acting blood schizonticide for weekly prophylaxis against chloroquine-resistant falciparum.",
+            "B": "Ineffective in a chloroquine-resistant area.",
+            "C": "A luminal amebicide with no antimalarial action."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Female",
+            "rx": "Mefloquine hydrochloride 250 mg/tablet",
+            "disp": "6 tablets",
+            "sig": "Take 1 tablet once a week, starting 2 weeks before travel, during the trip, and for 4 weeks after leaving",
+            "refill": "No refill"
+          },
+          "rxDrug": "mefloquine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PAR-003",
+          "subject": "PHARMA",
+          "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 28-year-old male weighing 60 kg just finished chloroquine for P. vivax malaria. His G6PD activity is normal. Choose the most appropriate drug and write a complete prescription good for 14 days.",
+          "choices": {
+            "A": "Chloroquine 150 mg base/tab two tablets once a week",
+            "B": "Primaquine 15 mg base/tab one tablet once a day with food",
+            "C": "Mefloquine 250 mg/tab one tablet once a week"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Primaquine 15 mg base/tab one tablet once a day with food",
+          "rationale": "**<u>Primaquine 15 mg base/tab one tablet once a day with food</u>**. G6PD testing is done before primaquine because it causes hemolysis.",
+          "choiceRationales": {
+            "A": "Kills blood stages only and does not prevent relapse.",
+            "B": "A tissue schizonticide that kills dormant liver hypnozoites and prevents relapse.",
+            "C": "A blood schizonticide that does not clear hypnozoites."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 28,
+            "sex": "Male",
+            "rx": "Primaquine phosphate 15 mg base/tablet",
+            "disp": "14 tablets",
+            "sig": "Take 1 tablet once a day with food for 14 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "primaquine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PAR-004",
+          "subject": "PHARMA",
+          "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old female has uncomplicated falciparum malaria in the first trimester of pregnancy. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Primaquine 15 mg/tab one tablet once a day",
+            "B": "Mefloquine 250 mg/tab one tablet once a week",
+            "C": "Quinine sulfate 300 mg/tab two tablets three times a day, with clindamycin"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Quinine sulfate 300 mg/tab two tablets three times a day, with clindamycin",
+          "rationale": "**<u>Quinine sulfate 300 mg/tab two tablets three times a day, with clindamycin</u>**. Quinine causes cinchonism, hypoglycemia and QT prolongation.",
+          "choiceRationales": {
+            "A": "Contraindicated in pregnancy because fetal G6PD status is unknown.",
+            "B": "A prophylaxis dose that does not treat acute malaria.",
+            "C": "A blood schizonticide that is a traditional option in the first trimester."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Female",
+            "rx": "Quinine sulfate 300 mg/tablet",
+            "disp": "42 tablets",
+            "sig": "Take 2 tablets three times a day for 7 days with clindamycin; report ringing in the ears",
+            "refill": "No refill"
+          },
+          "rxDrug": "quinine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PAR-005",
+          "subject": "PHARMA",
+          "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male weighing 60 kg has strongyloidiasis with larvae on stool exam. He has never been to a Loa loa area. Choose the most appropriate drug and write a complete prescription good for 2 days.",
+          "choices": {
+            "A": "Praziquantel 600 mg/tab four tablets once",
+            "B": "Ivermectin 3 mg/tab four tablets once a day",
+            "C": "Pyrantel pamoate 250 mg/tab four tablets once"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Ivermectin 3 mg/tab four tablets once a day",
+          "rationale": "**<u>Ivermectin 3 mg/tab four tablets once a day</u>**. Ivermectin is the drug of choice for strongyloidiasis and scabies.",
+          "choiceRationales": {
+            "A": "Active against flukes and tapeworms, not Strongyloides.",
+            "B": "It opens glutamate-gated chloride channels, paralyzing the worm.",
+            "C": "Does not kill Strongyloides larvae in tissue."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Male",
+            "rx": "Ivermectin 3 mg/tablet",
+            "disp": "8 tablets",
+            "sig": "Take 4 tablets (200 mcg/kg) on an empty stomach once a day for 2 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "ivermectin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PAR-006",
+          "subject": "PHARMA",
+          "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old male weighing 60 kg has lymphatic filariasis from Wuchereria bancrofti. He has no onchocerciasis. Choose the most appropriate drug and write a complete prescription good for 12 days.",
+          "choices": {
+            "A": "Metronidazole 500 mg/tab one tablet three times a day",
+            "B": "Praziquantel 600 mg/tab four tablets once",
+            "C": "Diethylcarbamazine 50 mg/tab two tablets three times a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Diethylcarbamazine 50 mg/tab two tablets three times a day",
+          "rationale": "**<u>Diethylcarbamazine 50 mg/tab two tablets three times a day</u>**. DEC can trigger a Mazzotti-like reaction and is contraindicated in onchocerciasis.",
+          "choiceRationales": {
+            "A": "An antiprotozoal with no activity against filarial worms.",
+            "B": "Kills flukes and tapeworms but not filarial worms.",
+            "C": "It sensitizes microfilariae to host immune killing."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Male",
+            "rx": "Diethylcarbamazine citrate 50 mg/tablet",
+            "disp": "72 tablets",
+            "sig": "Take 2 tablets three times a day after meals for 12 days (6 mg/kg/day)",
+            "refill": "No refill"
+          },
+          "rxDrug": "diethylcarbamazine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PAR-007",
+          "subject": "PHARMA",
+          "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old female with HIV has cerebral toxoplasmosis and is stable enough for oral therapy. Choose the most appropriate drug and write a complete prescription good for 6 weeks.",
+          "choices": {
+            "A": "Metronidazole 500 mg/tab one tablet three times a day",
+            "B": "Primaquine 15 mg/tab one tablet once a day",
+            "C": "Pyrimethamine 25 mg/tab three tablets once a day, with sulfadiazine and folinic acid"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Pyrimethamine 25 mg/tab three tablets once a day, with sulfadiazine and folinic acid",
+          "rationale": "**<u>Pyrimethamine 25 mg/tab three tablets once a day, with sulfadiazine and folinic acid</u>**. Folinic acid (leucovorin) protects the bone marrow without helping the parasite.",
+          "choiceRationales": {
+            "A": "Has no activity against Toxoplasma cysts or tachyzoites.",
+            "B": "A liver-stage malaria drug with no role in toxoplasmosis.",
+            "C": "A dihydrofolate reductase inhibitor that synergizes with sulfadiazine against Toxoplasma."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Female",
+            "rx": "Pyrimethamine 25 mg/tablet",
+            "disp": "126 tablets",
+            "sig": "Take 3 tablets once a day for 6 weeks (after a 200 mg first dose) with sulfadiazine and folinic acid",
+            "refill": "No refill"
+          },
+          "rxDrug": "pyrimethamine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PAR-008",
+          "subject": "PHARMA",
+          "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female passes Entamoeba histolytica cysts in stool but has no symptoms. Choose the most appropriate drug and write a complete prescription good for 10 days.",
+          "choices": {
+            "A": "Metronidazole 500 mg/tab one tablet three times a day",
+            "B": "Diloxanide furoate 500 mg/tab one tablet three times a day",
+            "C": "Chloroquine 250 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Diloxanide furoate 500 mg/tab one tablet three times a day",
+          "rationale": "**<u>Diloxanide furoate 500 mg/tab one tablet three times a day</u>**. Asymptomatic cyst passers need only a luminal agent.",
+          "choiceRationales": {
+            "A": "A tissue amebicide that leaves cysts in the lumen.",
+            "B": "A luminal amebicide that kills cysts in the gut.",
+            "C": "Works only for liver abscess, not intestinal cysts."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Diloxanide furoate 500 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet three times a day for 10 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "diloxanide furoate"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PAR-009",
+          "subject": "PHARMA",
+          "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 6-year-old male has pinworm with nighttime anal itching. His sister has the same symptoms. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "choices": {
+            "A": "Metronidazole 250 mg/tab one tablet three times a day",
+            "B": "Mebendazole 100 mg/tab one chewable tablet once, repeat in 2 weeks",
+            "C": "Praziquantel 600 mg/tab one tablet once"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Mebendazole 100 mg/tab one chewable tablet once, repeat in 2 weeks",
+          "rationale": "**<u>Mebendazole 100 mg/tab one chewable tablet once, repeat in 2 weeks</u>**. The repeat dose kills worms that hatched from eggs after the first dose.",
+          "choiceRationales": {
+            "A": "An antiprotozoal with no action on pinworms.",
+            "B": "A benzimidazole that blocks worm microtubule assembly and glucose uptake.",
+            "C": "Works on flukes and tapeworms, not pinworms."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 6,
+            "sex": "Male",
+            "rx": "Mebendazole 100 mg chewable tablet",
+            "disp": "2 tablets",
+            "sig": "Chew 1 tablet once, then repeat after 2 weeks; treat the whole household",
+            "refill": "No refill"
+          },
+          "rxDrug": "mebendazole"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PAR-010",
+          "subject": "PHARMA",
+          "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 28-year-old male weighing 60 kg has uncomplicated falciparum malaria after a trip to Palawan. Choose the most appropriate drug and write a complete prescription good for 3 days.",
+          "choices": {
+            "A": "Chloroquine 250 mg/tab four tablets once",
+            "B": "Primaquine 15 mg/tab one tablet once a day",
+            "C": "Artemether 20 mg + lumefantrine 120 mg/tab four tablets twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Artemether 20 mg + lumefantrine 120 mg/tab four tablets twice a day",
+          "rationale": "**<u>Artemether 20 mg + lumefantrine 120 mg/tab four tablets twice a day</u>**. Lumefantrine needs fat for absorption; a single low dose of primaquine is added to block transmission.",
+          "choiceRationales": {
+            "A": "Falciparum in Palawan is chloroquine-resistant.",
+            "B": "A tissue schizonticide, not a treatment for the blood stage.",
+            "C": "An artemisinin combination clears parasites fast and the partner drug prevents recrudescence."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 28,
+            "sex": "Male",
+            "rx": "Artemether 20 mg + Lumefantrine 120 mg/tablet",
+            "disp": "24 tablets",
+            "sig": "Take 4 tablets at 0 and 8 hours on day 1, then 4 tablets twice a day on days 2 and 3, with a fatty meal",
+            "refill": "No refill"
+          },
+          "rxDrug": "artemether-lumefantrine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PAR-011",
+          "subject": "PHARMA",
+          "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female is 24 weeks pregnant and has Entamoeba histolytica cysts with mild diarrhea. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Metronidazole 500 mg/tab one tablet three times a day",
+            "B": "Paromomycin 250 mg/cap two capsules three times a day",
+            "C": "Iodoquinol 650 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Paromomycin 250 mg/cap two capsules three times a day",
+          "rationale": "**<u>Paromomycin 250 mg/cap two capsules three times a day</u>**. Paromomycin is not absorbed, so it is safe in pregnancy.",
+          "choiceRationales": {
+            "A": "A tissue amebicide that leaves cysts in the lumen.",
+            "B": "A nonabsorbed aminoglycoside luminal amebicide that is safe in pregnancy.",
+            "C": "Its iodine content is avoided in pregnancy."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Paromomycin sulfate 250 mg/capsule",
+            "disp": "42 capsules",
+            "sig": "Take 2 capsules three times a day with meals for 7 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "paromomycin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PAR-012",
+          "subject": "PHARMA",
+          "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 4-year-old female weighing 16 kg has ascariasis. Recommended dose: 11 mg/kg once. Preparation: 125 mg/5 mL suspension. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "choices": {
+            "A": "Praziquantel 600 mg/tab half a tablet once",
+            "B": "Pyrantel pamoate 125 mg/5 mL suspension, 7 mL once",
+            "C": "Metronidazole 125 mg/5 mL suspension, 5 mL three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Pyrantel pamoate 125 mg/5 mL suspension, 7 mL once",
+          "rationale": "**<u>Pyrantel pamoate 125 mg/5 mL suspension, 7 mL once</u>**. Piperazine antagonizes pyrantel and they are not combined.",
+          "choiceRationales": {
+            "A": "Works on flukes and tapeworms, not roundworms.",
+            "B": "A depolarizing neuromuscular blocker that causes spastic paralysis of the worm; 11 mg/kg x 16 kg = 176 mg.",
+            "C": "An antiprotozoal with no effect on Ascaris."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 4,
+            "sex": "Female",
+            "rx": "Pyrantel pamoate 125 mg/5 mL suspension",
+            "disp": "1 bottle (15 mL)",
+            "sig": "Give 7 mL (about 175 mg) once",
+            "refill": "No refill"
+          },
+          "rxDrug": "pyrantel pamoate"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PAR-013",
+          "subject": "PHARMA",
+          "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old male is travelling for 1 week to a chloroquine-resistant falciparum area. He has normal kidney function. Choose the most appropriate drug and write a complete prescription good for 5 weeks.",
+          "choices": {
+            "A": "Chloroquine 250 mg/tab two tablets once a week",
+            "B": "Atovaquone 250 mg + proguanil 100 mg/tab one tablet once a day",
+            "C": "Primaquine 15 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Atovaquone 250 mg + proguanil 100 mg/tab one tablet once a day",
+          "rationale": "**<u>Atovaquone 250 mg + proguanil 100 mg/tab one tablet once a day</u>**. Atovaquone-proguanil needs only 7 days after leaving because it kills liver stages.",
+          "choiceRationales": {
+            "A": "Ineffective in chloroquine-resistant areas.",
+            "B": "Atovaquone blocks mitochondrial electron transport and proguanil inhibits DHFR, giving causal and blood-stage prophylaxis.",
+            "C": "Needs G6PD testing first and is not the usual choice for short trips."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Male",
+            "rx": "Atovaquone 250 mg + Proguanil hydrochloride 100 mg/tablet",
+            "disp": "16 tablets",
+            "sig": "Take 1 tablet once a day with food, starting 1 to 2 days before travel, during the trip and for 7 days after",
+            "refill": "No refill"
+          },
+          "rxDrug": "atovaquone-proguanil"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PAR-014",
+          "subject": "PHARMA",
+          "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 25-year-old female is pregnant in her second trimester in a high-transmission malaria area. She is not on co-trimoxazole. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "choices": {
+            "A": "Sulfadoxine 500 mg + pyrimethamine 25 mg/tab three tablets once",
+            "B": "Primaquine 15 mg/tab one tablet once a day",
+            "C": "Quinine 300 mg/tab two tablets three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Sulfadoxine 500 mg + pyrimethamine 25 mg/tab three tablets once",
+          "rationale": "**<u>Sulfadoxine 500 mg + pyrimethamine 25 mg/tab three tablets once</u>**. Sulfadoxine-pyrimethamine is not given with co-trimoxazole because of additive folate blockade.",
+          "choiceRationales": {
+            "A": "Intermittent preventive treatment in pregnancy blocks folate synthesis in the parasite.",
+            "B": "Contraindicated in pregnancy.",
+            "C": "A treatment drug with toxicity, not used for routine prevention in pregnancy."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 25,
+            "sex": "Female",
+            "rx": "Sulfadoxine 500 mg + Pyrimethamine 25 mg/tablet",
+            "disp": "3 tablets",
+            "sig": "Take 3 tablets as a single supervised dose at the prenatal visit; repeat monthly",
+            "refill": "No refill"
+          },
+          "rxDrug": "sulfadoxine-pyrimethamine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PAR-015",
+          "subject": "PHARMA",
+          "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old male has finished metronidazole for amebic dysentery and needs a luminal agent. Choose the most appropriate drug and write a complete prescription good for 20 days.",
+          "choices": {
+            "A": "Chloroquine 250 mg/tab one tablet once a day",
+            "B": "Praziquantel 600 mg/tab four tablets once",
+            "C": "Iodoquinol 650 mg/tab one tablet three times a day after meals"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Iodoquinol 650 mg/tab one tablet three times a day after meals",
+          "rationale": "**<u>Iodoquinol 650 mg/tab one tablet three times a day after meals</u>**. Iodoquinol can cause optic neuritis with prolonged use.",
+          "choiceRationales": {
+            "A": "Reaches the liver but has no luminal amebicidal action.",
+            "B": "An anthelmintic with no effect on amebic cysts.",
+            "C": "A halogenated hydroxyquinoline luminal amebicide."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Male",
+            "rx": "Iodoquinol 650 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet three times a day after meals for 20 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "iodoquinol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PAR-016",
+          "subject": "PHARMA",
+          "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female has Taenia saginata infection with proglottids in her stool. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "choices": {
+            "A": "Metronidazole 500 mg/tab one tablet three times a day",
+            "B": "Niclosamide 500 mg/tab four tablets chewed once",
+            "C": "Diloxanide 500 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Niclosamide 500 mg/tab four tablets chewed once",
+          "rationale": "**<u>Niclosamide 500 mg/tab four tablets chewed once</u>**. Niclosamide is not absorbed; praziquantel is an alternative.",
+          "choiceRationales": {
+            "A": "An antiprotozoal with no activity against tapeworms.",
+            "B": "It uncouples oxidative phosphorylation in the tapeworm scolex.",
+            "C": "A luminal amebicide with no effect on tapeworms."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Niclosamide 500 mg chewable tablet",
+            "disp": "4 tablets",
+            "sig": "Chew 4 tablets (2 g) thoroughly on an empty stomach once",
+            "refill": "No refill"
+          },
+          "rxDrug": "niclosamide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PAR-017",
+          "subject": "PHARMA",
+          "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 28-year-old female has Trichomonas vaginitis with frothy discharge. She is not pregnant. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "choices": {
+            "A": "Clotrimazole 100 mg vaginal tablet at bedtime",
+            "B": "Tinidazole 500 mg/tab four tablets once",
+            "C": "Diloxanide 500 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Tinidazole 500 mg/tab four tablets once",
+          "rationale": "**<u>Tinidazole 500 mg/tab four tablets once</u>**. Partners are treated at the same time.",
+          "choiceRationales": {
+            "A": "An antifungal for candidiasis, not Trichomonas.",
+            "B": "A nitroimidazole with a longer half-life than metronidazole, allowing single-dose therapy.",
+            "C": "A luminal amebicide that is not active against Trichomonas."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 28,
+            "sex": "Female",
+            "rx": "Tinidazole 500 mg/tablet",
+            "disp": "4 tablets",
+            "sig": "Take 4 tablets (2 g) once with food; no alcohol for 3 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "tinidazole"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PAR-018",
+          "subject": "PHARMA",
+          "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old male finished chloroquine for P. vivax malaria. His G6PD activity is above 70% of normal. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "choices": {
+            "A": "Tafenoquine 150 mg/tab two tablets as a single dose",
+            "B": "Chloroquine 150 mg base/tab two tablets once a week",
+            "C": "Mefloquine 250 mg/tab one tablet once a week"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Tafenoquine 150 mg/tab two tablets as a single dose",
+          "rationale": "**<u>Tafenoquine 150 mg/tab two tablets as a single dose</u>**. Tafenoquine needs quantitative G6PD testing because its long half-life prolongs hemolysis.",
+          "choiceRationales": {
+            "A": "A long-acting 8-aminoquinoline that clears hypnozoites with a single dose.",
+            "B": "Kills blood stages only and does not clear hypnozoites.",
+            "C": "A blood schizonticide that does not prevent vivax relapse."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Male",
+            "rx": "Tafenoquine 150 mg/tablet",
+            "disp": "2 tablets",
+            "sig": "Take 2 tablets (300 mg) once with food",
+            "refill": "No refill"
+          },
+          "rxDrug": "tafenoquine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PAR-019",
+          "subject": "PHARMA",
+          "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 10-year-old male weighing 30 kg has mixed Trichuris and Ascaris infection on stool exam. Recommended dose: 10 mg/kg of each drug once. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "choices": {
+            "A": "Pyrantel pamoate 250 mg/tab one tablet once",
+            "B": "Oxantel pamoate 100 mg + pyrantel pamoate 100 mg/tab, three tablets once",
+            "C": "Praziquantel 600 mg/tab one tablet once"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Oxantel pamoate 100 mg + pyrantel pamoate 100 mg/tab, three tablets once",
+          "rationale": "**<u>Oxantel pamoate 100 mg + pyrantel pamoate 100 mg/tab, three tablets once</u>**. Oxantel is active against Trichuris, which responds poorly to pyrantel alone.",
+          "choiceRationales": {
+            "A": "Pyrantel alone works poorly against whipworm.",
+            "B": "Oxantel covers whipworm and pyrantel covers roundworm; 10 mg/kg x 30 kg = 300 mg of each.",
+            "C": "Works on flukes and tapeworms, not whipworm or roundworm."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 10,
+            "sex": "Male",
+            "rx": "Oxantel pamoate 100 mg + Pyrantel pamoate 100 mg/tablet",
+            "disp": "3 tablets",
+            "sig": "Take 3 tablets as a single dose",
+            "refill": "No refill"
+          },
+          "rxDrug": "oxantel-pyrantel"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-PAR-020",
+          "subject": "PHARMA",
+          "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male has uncomplicated falciparum malaria where artesunate-amodiaquine is the national first-line regimen. Choose the most appropriate drug and write a complete prescription good for 3 days.",
+          "choices": {
+            "A": "Chloroquine 250 mg/tab four tablets once",
+            "B": "Artesunate 100 mg + amodiaquine 270 mg/tab two tablets once a day",
+            "C": "Primaquine 15 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Artesunate 100 mg + amodiaquine 270 mg/tab two tablets once a day",
+          "rationale": "**<u>Artesunate 100 mg + amodiaquine 270 mg/tab two tablets once a day</u>**. Amodiaquine can cause agranulocytosis with long-term prophylactic use.",
+          "choiceRationales": {
+            "A": "Falciparum is widely resistant to chloroquine.",
+            "B": "An artemisinin combination with a 4-aminoquinoline partner.",
+            "C": "Kills liver stages and gametocytes, not the blood stage causing illness."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Male",
+            "rx": "Artesunate 100 mg + Amodiaquine 270 mg/tablet",
+            "disp": "6 tablets",
+            "sig": "Take 2 tablets once a day for 3 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "amodiaquine"
         }
       ]
     },

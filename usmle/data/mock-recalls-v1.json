@@ -1705,6 +1705,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-077",
+   "edition": "MOCK-RECALLS",
+   "item": 77,
+   "discipline": "Pharmacology",
+   "topic": "Pharmacodynamics",
+   "stem": "A laboratory investigator measures contraction of isolated smooth muscle in response to an agonist. After adding an experimental antagonist, even very high concentrations of the agonist cannot restore the previous maximum contraction. Which property of the agonist response is most directly decreased?",
+   "choices": {
+    "A": "Receptor-binding affinity",
+    "B": "Maximal efficacy",
+    "C": "Intrinsic elimination rate",
+    "D": "Apparent distribution volume"
+   },
+   "key": "B",
+   "rationale": "An insurmountable antagonist reduces the **<u>maximum attainable effect (Emax)</u>**. Increasing agonist concentration cannot overcome this loss of maximal response.",
+   "perChoice": {
+    "A": "A change in binding affinity alone does not necessarily reduce the maximum achievable response.",
+    "B": "Efficacy describes the maximal response produced in the system.",
+    "C": "Elimination kinetics are distinct from a concentration-response experiment.",
+    "D": "Volume of distribution is a pharmacokinetic parameter, not the maximum tissue response."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-078",
+   "edition": "MOCK-RECALLS",
+   "item": 78,
+   "discipline": "Gastrointestinal",
+   "topic": "Exocrine pancreatic function",
+   "stem": "An adult with chronic pancreatitis has weight loss and bulky, oily stools. A stool assay shows markedly reduced fecal elastase. Which digestive process is most directly impaired in the intestinal lumen?",
+   "choices": {
+    "A": "Hydrolysis of dietary triglycerides",
+    "B": "Activation of salivary amylase",
+    "C": "Transport of vitamin B12 across ileal cells",
+    "D": "Reabsorption of bile acids in the ileum"
+   },
+   "key": "A",
+   "rationale": "Exocrine pancreatic insufficiency reduces secretion of digestive enzymes, including **<u>pancreatic lipase</u>**, impairing triglyceride hydrolysis and contributing to steatorrhea.",
+   "perChoice": {
+    "A": "Pancreatic lipase hydrolyzes dietary triglycerides into absorbable products.",
+    "B": "Salivary amylase functions early in carbohydrate digestion; its activation is not the principal defect here.",
+    "C": "Receptor-mediated ileal B12 uptake is a separate absorptive process.",
+    "D": "The ileum reabsorbs bile acids; pancreatic enzyme deficiency does not primarily impair this transport."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-079",
+   "edition": "MOCK-RECALLS",
+   "item": 79,
+   "discipline": "Renal",
+   "topic": "Renal embryology",
+   "stem": "During a developmental experiment, a selective genetic alteration prevents branching of the ureteric bud while preserving the ability of metanephric mesenchymal cells to differentiate. Which adult renal structure normally derives directly from the affected embryonic tissue?",
+   "choices": {
+    "A": "Glomerular podocytes",
+    "B": "Proximal convoluted tubules",
+    "C": "Loops of Henle",
+    "D": "Collecting ducts"
+   },
+   "key": "D",
+   "rationale": "The **<u>ureteric bud</u>** forms the collecting system, including collecting ducts, calyces, renal pelvis, and ureter. Metanephric mesenchyme forms the nephron epithelium.",
+   "perChoice": {
+    "A": "Podocytes derive from metanephric mesenchyme.",
+    "B": "Proximal tubules arise from metanephric mesenchyme.",
+    "C": "Loops of Henle are nephron components derived from metanephric mesenchyme.",
+    "D": "Collecting ducts arise from branches of the ureteric bud."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-080",
+   "edition": "MOCK-RECALLS",
+   "item": 80,
+   "discipline": "Pathology",
+   "topic": "Adrenal disorders",
+   "stem": "A patient has months of fatigue, weight loss, orthostatic dizziness, and increased pigmentation of the buccal mucosa. Sodium is decreased, potassium is elevated, and serum cortisol is low. Which hormone profile is most likely?",
+   "choices": {
+    "A": "Low ACTH and high aldosterone",
+    "B": "Low ACTH and low renin",
+    "C": "High ACTH and high renin",
+    "D": "High ACTH and high aldosterone"
+   },
+   "key": "C",
+   "rationale": "Primary adrenal insufficiency decreases cortisol and aldosterone production. Loss of cortisol feedback raises **<u>ACTH</u>**, and sodium loss stimulates **<u>renin</u>** release.",
+   "perChoice": {
+    "A": "Primary adrenal failure increases ACTH and generally decreases aldosterone.",
+    "B": "Renin rises in response to volume depletion; ACTH rises because cortisol feedback is lost.",
+    "C": "Both ACTH and renin are increased in typical primary adrenal insufficiency with mineralocorticoid deficiency.",
+    "D": "Aldosterone production is reduced rather than increased in this setting."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-081",
+   "edition": "MOCK-RECALLS",
+   "item": 81,
+   "discipline": "Physiology",
+   "topic": "Respiratory physiology",
+   "stem": "A patient develops sudden dyspnea shortly after major orthopedic surgery. Pulmonary imaging demonstrates obstruction of a segmental pulmonary artery while ventilation to the affected alveoli is initially maintained. What happens to the ventilation-perfusion ratio in that region?",
+   "choices": {
+    "A": "It rises because perfusion decreases",
+    "B": "It falls because ventilation decreases",
+    "C": "It approaches zero because perfusion increases",
+    "D": "It remains unchanged because ventilation persists"
+   },
+   "key": "A",
+   "rationale": "Pulmonary arterial obstruction reduces local perfusion despite continued ventilation, producing **<u>high V/Q and alveolar dead space</u>**.",
+   "perChoice": {
+    "A": "Ventilation is present but perfusion is reduced, so the ratio increases.",
+    "B": "The vignette specifies preserved ventilation.",
+    "C": "A ratio near zero is associated with perfusion of nonventilated alveoli, not blocked blood flow.",
+    "D": "Perfusion is part of the ratio; decreasing it changes the ratio."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-082",
+   "edition": "MOCK-RECALLS",
+   "item": 82,
+   "discipline": "Hematology & oncology",
+   "topic": "Red cell membrane disorders",
+   "stem": "A young adult has recurrent anemia, jaundice, and splenomegaly. Peripheral smear shows dense round erythrocytes lacking central pallor, and testing shows reduced eosin-5-maleimide binding. Which cellular abnormality best accounts for the shortened red cell survival?",
+   "choices": {
+    "A": "Impaired synthesis of heme porphyrin rings",
+    "B": "Reduced capacity to maintain glutathione",
+    "C": "Abnormal polymerization of deoxygenated hemoglobin",
+    "D": "Defective membrane cytoskeletal anchoring"
+   },
+   "key": "D",
+   "rationale": "Hereditary spherocytosis is caused by defects in red cell **<u>membrane-cytoskeleton interactions</u>**, producing membrane loss, less deformable cells, and splenic destruction.",
+   "perChoice": {
+    "A": "Heme synthesis defects typically produce microcytic anemia, not characteristic spherocytes.",
+    "B": "Reduced glutathione protection is associated with G6PD deficiency and oxidative hemolysis.",
+    "C": "Deoxygenated hemoglobin S polymerization produces sickling.",
+    "D": "Abnormal spectrin, ankyrin, band 3, or related proteins disrupt membrane stability."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-083",
+   "edition": "MOCK-RECALLS",
+   "item": 83,
+   "discipline": "Pathology",
+   "topic": "Ischemic heart disease",
+   "stem": "Several days after an inferior myocardial infarction, an adult develops abrupt pulmonary edema and a new systolic murmur at the apex. Echocardiography shows a flail mitral leaflet without a ventricular septal defect. Which complication most directly explains these findings?",
+   "choices": {
+    "A": "Rupture of the left ventricular free wall",
+    "B": "Rupture of a mitral papillary muscle",
+    "C": "Formation of a true ventricular aneurysm",
+    "D": "Inflammation of the pericardial surfaces"
+   },
+   "key": "B",
+   "rationale": "A ruptured **<u>papillary muscle</u>** can cause abrupt severe mitral regurgitation, increasing left atrial and pulmonary venous pressures and causing pulmonary edema.",
+   "perChoice": {
+    "A": "Free-wall rupture generally causes hemopericardium and tamponade.",
+    "B": "Papillary muscle rupture removes support for a mitral leaflet, causing acute regurgitation.",
+    "C": "True ventricular aneurysm is a later structural complication and does not directly cause a flail leaflet.",
+    "D": "Pericardial inflammation may produce a friction rub rather than acute mitral regurgitation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-084",
+   "edition": "MOCK-RECALLS",
+   "item": 84,
+   "discipline": "Immunology",
+   "topic": "Cell-mediated immunity",
+   "stem": "A patient has disseminated infection with an intracellular mycobacterium despite normal circulating immunoglobulin concentrations. A functional study shows impaired macrophage activation in response to the cytokine normally released by Th1 cells. Which cytokine is most relevant?",
+   "choices": {
+    "A": "Interleukin-4",
+    "B": "Interleukin-5",
+    "C": "Interferon-γ",
+    "D": "Interleukin-10"
+   },
+   "key": "C",
+   "rationale": "Th1 and NK cells produce **<u>interferon-γ</u>**, an important signal for classical macrophage activation and intracellular pathogen control.",
+   "perChoice": {
+    "A": "IL-4 favors Th2 differentiation and alternative macrophage activation.",
+    "B": "IL-5 promotes eosinophil production and activation.",
+    "C": "Interferon-γ activates macrophages to improve killing of intracellular pathogens.",
+    "D": "IL-10 usually limits inflammatory responses."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-085",
+   "edition": "MOCK-RECALLS",
+   "item": 85,
+   "discipline": "Neurology & anatomy",
+   "topic": "Brainstem neuroanatomy",
+   "stem": "A patient suddenly develops vertigo, hoarseness, dysphagia, ipsilateral facial loss of pain and temperature sensation, and contralateral body loss of pain and temperature sensation. Limb strength is preserved. Which neuroanatomic region is most likely affected?",
+   "choices": {
+    "A": "Lateral medulla",
+    "B": "Medial medulla",
+    "C": "Medial pons",
+    "D": "Ventral midbrain"
+   },
+   "key": "A",
+   "rationale": "The combination of crossed sensory findings, vestibular symptoms, and nucleus ambiguus dysfunction localizes to the **<u>lateral medulla</u>**.",
+   "perChoice": {
+    "A": "The lateral medulla contains the spinal trigeminal nucleus, spinothalamic tract, vestibular nuclei, and nucleus ambiguus.",
+    "B": "Medial medullary lesions more often impair corticospinal and medial lemniscal function with ipsilateral tongue weakness.",
+    "C": "Medial pontine lesions can cause weakness and proprioceptive deficits but do not explain nucleus ambiguus findings.",
+    "D": "Ventral midbrain lesions typically affect descending motor fibers and oculomotor structures."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-086",
+   "edition": "MOCK-RECALLS",
+   "item": 86,
+   "discipline": "Reproductive",
+   "topic": "Ovarian physiology",
+   "stem": "During a monitored menstrual cycle, a dominant ovarian follicle produces sustained high estradiol levels followed by a sharp increase in circulating luteinizing hormone. Which event follows most directly from this hormonal surge?",
+   "choices": {
+    "A": "Recruitment of the primordial follicle pool",
+    "B": "Regression of the existing corpus luteum",
+    "C": "Resumption of endometrial menstrual shedding",
+    "D": "Ovulation and luteinization of follicular cells"
+   },
+   "key": "D",
+   "rationale": "Sustained high estradiol creates positive feedback, resulting in the **<u>LH surge</u>** that triggers ovulation and luteinization.",
+   "perChoice": {
+    "A": "Early follicular recruitment occurs before the midcycle LH surge.",
+    "B": "Corpus luteum regression occurs later if pregnancy does not occur.",
+    "C": "Menstrual shedding follows progesterone withdrawal at the end of the luteal phase.",
+    "D": "The LH surge promotes follicular rupture and formation of the corpus luteum."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-087",
+   "edition": "MOCK-RECALLS",
+   "item": 87,
+   "discipline": "Renal",
+   "topic": "Tubular physiology",
+   "stem": "In an experimental model, glucose delivery to the renal proximal tubule exceeds the transport capacity of apical sodium-glucose cotransporters. Urinary glucose and urine volume both increase. What is the most direct mechanism of the increased urine volume?",
+   "choices": {
+    "A": "Increased aquaporin insertion in collecting duct cells",
+    "B": "Retention of osmotically active solute in the tubular lumen",
+    "C": "Increased reabsorption of sodium and water by proximal tubules",
+    "D": "Reduced filtration of glucose at the glomerulus"
+   },
+   "key": "B",
+   "rationale": "Unreabsorbed glucose increases tubular fluid osmolality and retains water in the lumen, producing **<u>osmotic diuresis</u>**.",
+   "perChoice": {
+    "A": "Aquaporin insertion promotes collecting duct water reabsorption rather than causing this diuresis.",
+    "B": "Luminal glucose retains water when proximal tubular reabsorptive capacity is exceeded.",
+    "C": "Increased water reabsorption would counteract polyuria.",
+    "D": "Reduced filtration would decrease the filtered glucose load, not explain glucose-driven diuresis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-088",
+   "edition": "MOCK-RECALLS",
+   "item": 88,
+   "discipline": "Pharmacology",
+   "topic": "Antimetabolites",
+   "stem": "During high-dose methotrexate therapy in a cancer protocol, an additional agent is used to supply reduced folate to normal cells without requiring dihydrofolate reductase activity. Which agent has this property?",
+   "choices": {
+    "A": "Folic acid",
+    "B": "Cyanocobalamin",
+    "C": "Leucovorin",
+    "D": "Pyridoxine"
+   },
+   "key": "C",
+   "rationale": "Leucovorin (folinic acid) is a reduced folate that bypasses **<u>dihydrofolate reductase</u>**, providing usable folate cofactors during methotrexate rescue.",
+   "perChoice": {
+    "A": "Folic acid requires reduction before incorporation into active folate pools.",
+    "B": "Vitamin B12 participates in other metabolic reactions but does not directly bypass DHFR inhibition.",
+    "C": "Folinic acid supplies reduced folate downstream of the blocked enzyme.",
+    "D": "Vitamin B6 supports transamination and other reactions, not reduced folate rescue."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-089",
+   "edition": "MOCK-RECALLS",
+   "item": 89,
+   "discipline": "Physiology",
+   "topic": "Exercise physiology",
+   "stem": "During moderate steady-state exercise, a healthy person increases skeletal muscle oxygen consumption. Mixed venous oxygen saturation decreases while arterial oxygen saturation remains nearly constant. Which physiological change explains the lower mixed venous saturation?",
+   "choices": {
+    "A": "Reduced extraction of oxygen by active muscles",
+    "B": "Reduced affinity of myoglobin for oxygen alone",
+    "C": "Reduced systemic arteriovenous oxygen difference",
+    "D": "Increased tissue extraction of oxygen from blood"
+   },
+   "key": "D",
+   "rationale": "Active skeletal muscle extracts more oxygen from the circulation, widening the **<u>arteriovenous oxygen content difference</u>** and reducing mixed venous saturation.",
+   "perChoice": {
+    "A": "Reduced extraction would tend to raise venous oxygen saturation.",
+    "B": "Myoglobin facilitates intracellular oxygen handling, but the systemic fall reflects greater blood-to-tissue extraction.",
+    "C": "The arteriovenous oxygen difference increases during exercise as extraction rises.",
+    "D": "Greater extraction leaves less oxygen in venous blood returning to the circulation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-090",
+   "edition": "MOCK-RECALLS",
+   "item": 90,
+   "discipline": "Biochemistry & genetics",
+   "topic": "Mitochondrial genetics",
+   "stem": "Several siblings inherit a pathogenic mitochondrial DNA variant from their mother, yet their clinical severity differs substantially. Testing demonstrates different proportions of mutant and wild-type mitochondrial DNA in affected tissues. Which genetic concept accounts for this variability?",
+   "choices": {
+    "A": "Codominance",
+    "B": "Heteroplasmy",
+    "C": "Genomic imprinting",
+    "D": "Allelic exclusion"
+   },
+   "key": "B",
+   "rationale": "**<u>Heteroplasmy</u>** is the coexistence of mutant and wild-type mitochondrial genomes. Their differing proportions and tissue distribution can produce variable phenotypes.",
+   "perChoice": {
+    "A": "Codominance describes expression of both nuclear alleles at a locus.",
+    "B": "Different mitochondrial variant fractions explain the variable expression in this family.",
+    "C": "Imprinting involves parent-of-origin-dependent nuclear gene expression.",
+    "D": "Allelic exclusion restricts expression to one allele in certain contexts, such as immunoglobulin genes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-091",
+   "edition": "MOCK-RECALLS",
+   "item": 91,
+   "discipline": "Immunology",
+   "topic": "Antigen presentation",
+   "stem": "A dendritic cell takes up extracellular fragments from virus-infected host cells. Although the dendritic cell itself is not infected, it activates naive virus-specific CD8-positive T cells. Which process allows this activation?",
+   "choices": {
+    "A": "Cross-presentation on MHC class I molecules",
+    "B": "Presentation of intact antigen on B-cell receptors",
+    "C": "Presentation on MHC class II molecules to CD8 T cells",
+    "D": "Direct binding of viral peptides to circulating IgE"
+   },
+   "key": "A",
+   "rationale": "Dendritic cells can route exogenous antigens into the **<u>MHC class I presentation pathway</u>**, a process called cross-presentation that primes CD8-positive T cells.",
+   "perChoice": {
+    "A": "Cross-presentation allows an extracellular antigen to activate CD8-positive T cells through MHC I.",
+    "B": "B-cell receptors bind native antigen, but this does not prime naive CD8-positive T cells.",
+    "C": "MHC II normally presents antigen to CD4-positive T cells.",
+    "D": "IgE binding does not provide the antigen presentation required to prime CD8-positive T cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-092",
+   "edition": "MOCK-RECALLS",
+   "item": 92,
+   "discipline": "Hematology & oncology",
+   "topic": "Tumor suppressor genes",
+   "stem": "A child with an inherited nonfunctional allele of RB1 develops a retinal tumor in which the other allele has also become inactivated. Which principle best explains the biological effect of the second alteration?",
+   "choices": {
+    "A": "Activation of a growth-promoting proto-oncogene by increased expression",
+    "B": "Increased repair of DNA double-strand breaks",
+    "C": "Loss of both functional copies of a tumor suppressor gene",
+    "D": "Induction of terminal cell differentiation by the remaining allele"
+   },
+   "key": "C",
+   "rationale": "RB1 is a tumor suppressor. The **<u>two-hit model</u>** describes tumor formation after both functional alleles are lost in a susceptible cell.",
+   "perChoice": {
+    "A": "A dominant gain-of-function proto-oncogene mutation represents a different type of mechanism.",
+    "B": "Increased repair would not explain loss of RB1 cell-cycle control.",
+    "C": "Loss of both functional copies removes an important brake on the cell cycle.",
+    "D": "The remaining allele is inactivated rather than inducing terminal differentiation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-093",
+   "edition": "MOCK-RECALLS",
+   "item": 93,
+   "discipline": "Pathology",
+   "topic": "Hepatobiliary disease",
+   "stem": "A patient with obstruction of the common bile duct develops jaundice, dark urine, and pale stools. Which bilirubin-related laboratory pattern is most likely?",
+   "choices": {
+    "A": "Increased unconjugated bilirubin with absent urinary bilirubin",
+    "B": "Increased conjugated bilirubin with detectable urinary bilirubin",
+    "C": "Normal conjugated bilirubin with increased fecal stercobilin",
+    "D": "Decreased conjugated bilirubin with increased urinary urobilinogen"
+   },
+   "key": "B",
+   "rationale": "Biliary obstruction prevents excretion of conjugated bilirubin into bile. Water-soluble **<u>conjugated bilirubin</u>** can enter plasma and be excreted in urine.",
+   "perChoice": {
+    "A": "Unconjugated bilirubin is albumin-bound and is not normally filtered into urine; this pattern is more consistent with isolated unconjugated hyperbilirubinemia.",
+    "B": "Obstruction produces conjugated hyperbilirubinemia and bilirubinuria.",
+    "C": "Less bilirubin reaches the intestine, decreasing fecal pigment formation.",
+    "D": "Complete obstruction tends to decrease intestinal urobilinogen formation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-094",
+   "edition": "MOCK-RECALLS",
+   "item": 94,
+   "discipline": "MSK & skin",
+   "topic": "Cartilage matrix",
+   "stem": "A 64-year-old woman has gradually progressive knee pain that worsens with activity. Joint imaging shows narrowing of the joint space and marginal osteophytes. Degradation of which fibrillar protein directly compromises the tensile framework of the articular cartilage?",
+   "choices": {
+    "A": "Type I collagen",
+    "B": "Type III collagen",
+    "C": "Type II collagen",
+    "D": "Type IV collagen"
+   },
+   "key": "C",
+   "rationale": "Articular hyaline cartilage contains a framework of **<u>type II collagen</u>** fibrils that supports its tensile integrity. Osteoarthritis involves degeneration of this cartilage matrix.",
+   "perChoice": {
+    "A": "Type I collagen predominates in bone, tendon, and many other connective tissues.",
+    "B": "Type III collagen is prominent in reticular fibers.",
+    "C": "Type II collagen is the major fibrillar collagen of hyaline cartilage.",
+    "D": "Type IV collagen forms sheet-like networks in basement membranes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-095",
+   "edition": "MOCK-RECALLS",
+   "item": 95,
+   "discipline": "Biostatistics",
+   "topic": "Epidemiologic inference",
+   "stem": "A cohort study initially finds an association between a workplace exposure and respiratory disease. After adjustment for tobacco use, which is associated with both the workplace exposure and respiratory disease but is not caused by the exposure, the association becomes substantially weaker. Which concept best explains the initial estimate?",
+   "choices": {
+    "A": "Random sampling error",
+    "B": "Information bias",
+    "C": "Effect modification",
+    "D": "Confounding"
+   },
+   "key": "D",
+   "rationale": "A **<u>confounder</u>** is associated with both the exposure and outcome, and is not an intermediate caused by the exposure; controlling for it can change the effect estimate.",
+   "perChoice": {
+    "A": "Random error reflects chance variation and is not specifically explained by adjustment for a third variable.",
+    "B": "Information bias arises from systematic measurement or classification error.",
+    "C": "Effect modification refers to true variation in the effect across strata rather than distortion by a common cause.",
+    "D": "Tobacco use fulfills the described characteristics of a confounding variable."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-096",
+   "edition": "MOCK-RECALLS",
+   "item": 96,
+   "discipline": "Pathology",
+   "topic": "Endocrine signaling",
+   "stem": "In a cell culture experiment, a hormone crosses the plasma membrane and binds a receptor that regulates transcription through hormone response elements. Which hormone most commonly acts through this mechanism?",
+   "choices": {
+    "A": "Triiodothyronine",
+    "B": "Glucagon",
+    "C": "Parathyroid hormone",
+    "D": "Epinephrine"
+   },
+   "key": "A",
+   "rationale": "Thyroid hormone acts through **<u>nuclear thyroid hormone receptors</u>**, which regulate transcription at specific DNA response elements.",
+   "perChoice": {
+    "A": "T3 binds nuclear thyroid hormone receptors and alters gene expression.",
+    "B": "Glucagon activates a Gs-coupled cell-surface receptor.",
+    "C": "Parathyroid hormone primarily signals through cell-surface GPCR pathways.",
+    "D": "Epinephrine primarily acts through cell-surface adrenergic receptors."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
   }
  ]
 }

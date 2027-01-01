@@ -1321,6 +1321,390 @@
     "C": "This is **<u>chronic</u>** rejection.",
     "D": "They bind **<u>ABO or HLA</u>** antigens at once, so crossmatching is done first."
    }
+  },
+  {
+   "id": "mrc-061",
+   "edition": "MOCK-RECALLS",
+   "item": 61,
+   "discipline": "Microbiology",
+   "topic": "Medical mycology",
+   "stem": "A hospitalized patient with a central venous catheter develops fever. Blood cultures grow Candida species, and an echinocandin is selected. Which fungal structure is directly affected by this drug class?",
+   "choices": {
+    "A": "Ergosterol in the cell membrane",
+    "B": "β-(1,3)-D-glucan in the cell wall",
+    "C": "Microtubules of the mitotic spindle",
+    "D": "DNA synthesized by nuclear polymerases"
+   },
+   "key": "B",
+   "rationale": "Echinocandins inhibit **<u>β-(1,3)-D-glucan synthase</u>**, weakening the fungal cell wall.",
+   "perChoice": {
+    "A": "Azoles inhibit ergosterol synthesis; polyenes bind membrane ergosterol.",
+    "B": "Glucan is a structural wall polymer whose synthesis is inhibited by echinocandins.",
+    "C": "Griseofulvin interferes with fungal microtubules.",
+    "D": "Echinocandins do not directly inhibit fungal DNA polymerase."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-062",
+   "edition": "MOCK-RECALLS",
+   "item": 62,
+   "discipline": "Microbiology",
+   "topic": "Medical mycology",
+   "stem": "A patient receiving induction chemotherapy for acute leukemia has prolonged profound neutropenia. A lung biopsy obtained during evaluation of persistent fever shows narrow, septate hyphae branching at acute angles within blood vessels. Which organism best fits these findings?",
+   "choices": {
+    "A": "Candida albicans",
+    "B": "Cryptococcus neoformans",
+    "C": "Rhizopus species",
+    "D": "Aspergillus fumigatus"
+   },
+   "key": "D",
+   "rationale": "Angioinvasive **<u>Aspergillus</u>** infection is associated with prolonged neutropenia and septate, acute-angle branching hyphae.",
+   "perChoice": {
+    "A": "Candida often produces budding yeasts and pseudohyphae in tissue.",
+    "B": "Cryptococcus is an encapsulated yeast.",
+    "C": "Rhizopus typically has broad, sparsely septate hyphae with irregular, often wide-angle branching.",
+    "D": "Aspergillus has the morphology and angioinvasive behavior described."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-063",
+   "edition": "MOCK-RECALLS",
+   "item": 63,
+   "discipline": "Pharmacology",
+   "topic": "Pharmacokinetics",
+   "stem": "Two patients begin identical continuous intravenous infusions of a drug with linear elimination. Their clearance values are equal, but patient 2 has twice the apparent volume of distribution of patient 1. Compared with patient 1, which pharmacokinetic change is expected in patient 2?",
+   "choices": {
+    "A": "Longer time to reach steady state",
+    "B": "Higher steady-state concentration",
+    "C": "Greater total body clearance",
+    "D": "Shorter elimination half-life"
+   },
+   "key": "A",
+   "rationale": "For linear kinetics, half-life is proportional to volume of distribution when clearance is fixed. **<u>Time to steady state</u>** therefore increases, while steady-state concentration is unchanged.",
+   "perChoice": {
+    "A": "A larger distribution volume increases half-life at the same clearance; several half-lives are needed for steady state.",
+    "B": "Steady-state concentration equals infusion rate divided by clearance, both of which are equal.",
+    "C": "Clearance is specified as equal.",
+    "D": "Half-life increases rather than decreases."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-064",
+   "edition": "MOCK-RECALLS",
+   "item": 64,
+   "discipline": "Neurology & anatomy",
+   "topic": "Cardiac embryology",
+   "stem": "A newborn has cyanosis and a single large arterial vessel supplying the systemic, pulmonary, and coronary circulations. Failure of migration of which embryonic cell population most directly accounts for this structural defect?",
+   "choices": {
+    "A": "Otic placode cells",
+    "B": "Intermediate mesoderm cells",
+    "C": "Cardiac neural crest cells",
+    "D": "Paraxial mesoderm cells"
+   },
+   "key": "C",
+   "rationale": "Persistent truncus arteriosus results from failure of normal **<u>conotruncal septation</u>**, which depends on cardiac neural crest cells.",
+   "perChoice": {
+    "A": "Otic placode cells contribute to the inner ear.",
+    "B": "Intermediate mesoderm contributes to the urogenital system.",
+    "C": "Cardiac neural crest cells contribute to formation of the aorticopulmonary septum.",
+    "D": "Paraxial mesoderm forms somites and associated structures."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-065",
+   "edition": "MOCK-RECALLS",
+   "item": 65,
+   "discipline": "Biochemistry & genetics",
+   "topic": "Inheritance",
+   "stem": "A woman is heterozygous for a pathogenic X-linked recessive variant. Her partner does not carry the variant. Assuming an equal probability of male and female births and complete penetrance in hemizygous males, what is the probability that their next child is an affected son?",
+   "choices": {
+    "A": "0%",
+    "B": "12.5%",
+    "C": "50%",
+    "D": "25%"
+   },
+   "key": "D",
+   "rationale": "The probability of a son is 1/2, and the probability that a son inherits the maternal variant is 1/2. Multiplying gives **<u>1/4 (25%)</u>**.",
+   "perChoice": {
+    "A": "A carrier mother can transmit the variant to a son.",
+    "B": "There are only two independent one-half probabilities, not three.",
+    "C": "Half of sons are expected to be affected, not half of all children.",
+    "D": "One-half times one-half gives 25%."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-066",
+   "edition": "MOCK-RECALLS",
+   "item": 66,
+   "discipline": "Biochemistry & genetics",
+   "topic": "Chromosomal disorders",
+   "stem": "A phenotypically healthy adult has recurrent pregnancy losses with a partner. Karyotyping shows a balanced reciprocal translocation without detectable gain or loss of chromosomal material. Which mechanism best explains the increased risk of miscarriage?",
+   "choices": {
+    "A": "Failure of DNA mismatch repair in somatic tissues",
+    "B": "Production of gametes with segmental duplications or deletions",
+    "C": "Inactivation of every structurally rearranged chromosome",
+    "D": "Expansion of a trinucleotide repeat during translation"
+   },
+   "key": "B",
+   "rationale": "Balanced translocation carriers may be healthy, but meiotic segregation can yield **<u>unbalanced gametes</u>** with abnormal chromosomal dosage.",
+   "perChoice": {
+    "A": "Mismatch repair defects predispose to certain cancers rather than explaining translocation segregation.",
+    "B": "Unbalanced segregation can produce segmental monosomy or trisomy in an embryo.",
+    "C": "Chromosomal rearrangements are not universally silenced.",
+    "D": "Repeat expansion is a distinct mutational mechanism and occurs at the DNA level."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-067",
+   "edition": "MOCK-RECALLS",
+   "item": 67,
+   "discipline": "Pathology",
+   "topic": "Endocrine",
+   "stem": "A patient with an incidentally discovered lung mass has hypercalcemia, hypophosphatemia, and markedly suppressed intact parathyroid hormone. A circulating peptide that activates the PTH receptor is suspected. Which mechanism most directly explains the laboratory findings?",
+   "choices": {
+    "A": "Tumor secretion of parathyroid hormone-related protein",
+    "B": "Autonomous secretion of intact parathyroid hormone",
+    "C": "Reduced activity of renal phosphate transport inhibitors",
+    "D": "Loss of osteoclast differentiation signals"
+   },
+   "key": "A",
+   "rationale": "Some malignancies secrete **<u>PTH-related protein</u>**, activating PTH receptors, raising serum calcium, and increasing urinary phosphate loss while endogenous PTH is suppressed.",
+   "perChoice": {
+    "A": "PTHrP causes humoral hypercalcemia of malignancy through PTH-receptor signaling.",
+    "B": "Autonomous parathyroid secretion would cause an elevated or inappropriately normal intact PTH.",
+    "C": "Reduced phosphaturic signaling would tend to promote phosphate retention.",
+    "D": "Reduced osteoclast differentiation would tend to decrease bone resorption."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-068",
+   "edition": "MOCK-RECALLS",
+   "item": 68,
+   "discipline": "Pathology",
+   "topic": "Bone metabolism",
+   "stem": "An adult with limited sun exposure develops diffuse bone pain and proximal muscle weakness. Laboratory testing shows low 25-hydroxyvitamin D, increased alkaline phosphatase, and secondary hyperparathyroidism. Which skeletal abnormality is expected?",
+   "choices": {
+    "A": "Excessively dense bone caused by absent osteoclast activity",
+    "B": "Focal replacement of marrow by malignant plasma cells",
+    "C": "Accumulation of inadequately mineralized osteoid",
+    "D": "Disorganized woven bone from accelerated coupled remodeling"
+   },
+   "key": "C",
+   "rationale": "Vitamin D deficiency impairs calcium and phosphate availability for normal mineralization. In adults this produces **<u>osteomalacia</u>**, with excess unmineralized osteoid.",
+   "perChoice": {
+    "A": "Osteopetrosis reflects impaired bone resorption.",
+    "B": "Marrow replacement by plasma cells describes myeloma.",
+    "C": "Osteoid is produced but insufficiently mineralized.",
+    "D": "Disorganized remodeling is characteristic of Paget disease."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-069",
+   "edition": "MOCK-RECALLS",
+   "item": 69,
+   "discipline": "Immunology",
+   "topic": "Phagocyte disorders",
+   "stem": "A child has recurrent deep infections caused by Staphylococcus aureus and Serratia marcescens. Neutrophil numbers are normal, but a dihydrorhodamine flow cytometry assay demonstrates absent oxidative burst. Which functional defect is responsible?",
+   "choices": {
+    "A": "Failure of superoxide formation by NADPH oxidase",
+    "B": "Failure of lysosomal trafficking to phagosomes",
+    "C": "Failure of neutrophil adhesion through CD18",
+    "D": "Failure of antibody class switching through CD40 ligand"
+   },
+   "key": "A",
+   "rationale": "Chronic granulomatous disease results from defective **<u>phagocyte NADPH oxidase</u>**, impairing the respiratory burst used to kill certain organisms.",
+   "perChoice": {
+    "A": "NADPH oxidase generates superoxide during the oxidative burst.",
+    "B": "Abnormal lysosomal trafficking is characteristic of Chediak-Higashi syndrome.",
+    "C": "CD18 deficiency causes leukocyte adhesion deficiency, not an absent oxidative burst.",
+    "D": "CD40 ligand deficiency disrupts T-cell-dependent B-cell class switching."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-070",
+   "edition": "MOCK-RECALLS",
+   "item": 70,
+   "discipline": "Renal",
+   "topic": "Acid-base physiology",
+   "stem": "A patient with longstanding diabetes and chronic kidney disease has potassium 5.8 mEq/L, bicarbonate 17 mEq/L, a normal serum anion gap, and no diarrhea. Reduced mineralocorticoid activity is suspected. Which process explains the combination?",
+   "choices": {
+    "A": "Enhanced potassium secretion and reduced ammonium excretion",
+    "B": "Reduced potassium secretion and enhanced ammonium excretion",
+    "C": "Enhanced potassium secretion and enhanced ammonium excretion",
+    "D": "Reduced potassium secretion and reduced ammonium excretion"
+   },
+   "key": "D",
+   "rationale": "Type 4 renal tubular acidosis is associated with impaired aldosterone action. **<u>Hyperkalemia and reduced ammonium excretion</u>** contribute to normal-anion-gap metabolic acidosis.",
+   "perChoice": {
+    "A": "Enhanced potassium secretion would tend to lower serum potassium.",
+    "B": "Reduced potassium secretion explains hyperkalemia, but enhanced ammonium excretion would oppose acidosis.",
+    "C": "Increased potassium and ammonium excretion would oppose both laboratory abnormalities.",
+    "D": "Impaired aldosterone action reduces distal potassium secretion; hyperkalemia suppresses renal ammoniagenesis and impairs net acid excretion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-071",
+   "edition": "MOCK-RECALLS",
+   "item": 71,
+   "discipline": "Pharmacology",
+   "topic": "Receptor signaling",
+   "stem": "In an experiment, a selective β2-adrenergic receptor agonist is applied to cultured bronchial smooth muscle cells. Which immediate intracellular change mediates relaxation?",
+   "choices": {
+    "A": "Reduced cyclic AMP production",
+    "B": "Increased inositol trisphosphate generation",
+    "C": "Increased cyclic AMP production",
+    "D": "Reduced cyclic GMP breakdown"
+   },
+   "key": "C",
+   "rationale": "β2 receptors activate Gs, increasing adenylyl cyclase activity and **<u>cyclic AMP</u>** signaling, which promotes bronchial smooth muscle relaxation.",
+   "perChoice": {
+    "A": "Gi-coupled receptors inhibit adenylyl cyclase; β2 receptors activate Gs.",
+    "B": "IP3 generation is typical of Gq-linked receptors.",
+    "C": "Gs activates adenylyl cyclase and raises cAMP.",
+    "D": "Reduced cGMP breakdown is characteristic of phosphodiesterase-5 inhibition."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-072",
+   "edition": "MOCK-RECALLS",
+   "item": 72,
+   "discipline": "Hematology & oncology",
+   "topic": "Anemia",
+   "stem": "A patient with an inflammatory autoimmune disorder has fatigue, low serum iron, low total iron-binding capacity, and elevated ferritin. Which mediator contributes most directly to the reduction in iron available for erythropoiesis?",
+   "choices": {
+    "A": "Erythropoietin",
+    "B": "Hepcidin",
+    "C": "Thrombopoietin",
+    "D": "Intrinsic factor"
+   },
+   "key": "B",
+   "rationale": "Inflammation increases hepatic **<u>hepcidin</u>**, which promotes ferroportin internalization and decreases iron release from enterocytes and macrophages.",
+   "perChoice": {
+    "A": "Erythropoietin stimulates erythroid progenitors rather than directly retaining iron.",
+    "B": "Hepcidin reduces iron export through ferroportin.",
+    "C": "Thrombopoietin mainly regulates platelet production.",
+    "D": "Intrinsic factor is required for vitamin B12 absorption."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-073",
+   "edition": "MOCK-RECALLS",
+   "item": 73,
+   "discipline": "Physiology",
+   "topic": "Cardiovascular",
+   "stem": "A patient with hypertrophic obstructive cardiomyopathy has a systolic murmur that becomes louder when standing abruptly from a squat. Which hemodynamic change explains this response?",
+   "choices": {
+    "A": "Increased ventricular filling and reduced outflow obstruction",
+    "B": "Increased systemic resistance and reduced outflow obstruction",
+    "C": "Reduced septal contractility and widened outflow tract",
+    "D": "Reduced ventricular filling and increased outflow obstruction"
+   },
+   "key": "D",
+   "rationale": "Abrupt standing reduces venous return and ventricular cavity size, thereby worsening **<u>dynamic left ventricular outflow obstruction</u>** in obstructive hypertrophic cardiomyopathy.",
+   "perChoice": {
+    "A": "Greater ventricular filling generally decreases dynamic obstruction.",
+    "B": "Squatting increases preload and afterload; the question describes standing from that posture.",
+    "C": "Reduced contractility tends to reduce dynamic obstruction.",
+    "D": "Reduced filling narrows the outflow tract and intensifies the murmur."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-074",
+   "edition": "MOCK-RECALLS",
+   "item": 74,
+   "discipline": "Biostatistics",
+   "topic": "Treatment effects",
+   "stem": "In a randomized trial, a prespecified outcome occurs in 10% of the control group and 6% of the intervention group during one year. Approximately how many patients must receive the intervention for one year to prevent one additional outcome?",
+   "choices": {
+    "A": "25",
+    "B": "4",
+    "C": "17",
+    "D": "40"
+   },
+   "key": "A",
+   "rationale": "Absolute risk reduction is 0.10 − 0.06 = 0.04. **<u>Number needed to treat</u>** = 1/0.04 = 25.",
+   "perChoice": {
+    "A": "Reciprocal of the absolute risk reduction gives 25.",
+    "B": "Four is the absolute risk reduction in percentage points, not the NNT.",
+    "C": "Six percent is the intervention risk; its reciprocal is not NNT.",
+    "D": "Forty percent is the relative risk reduction, not the NNT."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-075",
+   "edition": "MOCK-RECALLS",
+   "item": 75,
+   "discipline": "Biochemistry & genetics",
+   "topic": "Metabolic disorders",
+   "stem": "A toddler has recurrent episodes of vomiting, lethargy, and metabolic acidosis. Organic acid testing shows markedly elevated methylmalonic acid, and serum homocysteine is normal. Which enzyme activity is most directly implicated?",
+   "choices": {
+    "A": "Methionine synthase",
+    "B": "Methylmalonyl-CoA mutase",
+    "C": "Phenylalanine hydroxylase",
+    "D": "Cystathionine β-synthase"
+   },
+   "key": "B",
+   "rationale": "Isolated methylmalonic acidemia with normal homocysteine suggests a defect in **<u>methylmalonyl-CoA mutase</u>** activity or its adenosylcobalamin cofactor pathway.",
+   "perChoice": {
+    "A": "Methionine synthase defects cause elevated homocysteine.",
+    "B": "Methylmalonyl-CoA mutase converts methylmalonyl-CoA to succinyl-CoA.",
+    "C": "Phenylalanine hydroxylase deficiency elevates phenylalanine.",
+    "D": "Cystathionine β-synthase deficiency causes homocystinuria."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-076",
+   "edition": "MOCK-RECALLS",
+   "item": 76,
+   "discipline": "Neurology & anatomy",
+   "topic": "Neuroanatomy",
+   "stem": "Following a stroke, a patient with right lower facial weakness and right arm weakness has difficulty speaking but follows complex spoken instructions. Which additional finding would most strongly support dysarthria rather than Broca aphasia?",
+   "choices": {
+    "A": "Impaired grammatical construction in written sentences",
+    "B": "Impaired naming of common objects despite intelligible articulation",
+    "C": "Preserved written language with distorted articulation",
+    "D": "Impaired comprehension of spoken commands"
+   },
+   "key": "C",
+   "rationale": "Dysarthria is a motor speech disorder in which articulation may be impaired while **<u>language formulation remains intact</u>**. Broca aphasia affects expressive language, including written expression.",
+   "perChoice": {
+    "A": "Impaired grammatical writing implicates language formulation, favoring aphasia.",
+    "B": "Impaired naming is a language deficit and favors aphasia.",
+    "C": "Preserved written language with impaired articulation supports dysarthria.",
+    "D": "Impaired comprehension is a language deficit rather than isolated dysarthria."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
   }
  ]
 }

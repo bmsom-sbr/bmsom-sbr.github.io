@@ -5246,6 +5246,24 @@
         "caption": "Illustrative germline and somatic cell mosaicism diagram supplied by the source.",
         "sourceItem": "2016 Q65"
       }
+    ],
+    "MOCK-RECON-2016P778-P812-Q69-OVARIAN-CARCINOMA-PARAAORTIC-NODES": [
+      {
+        "src": "/usmle/figures/mock-recalls/p812-69.jpg",
+        "page": 812,
+        "phase": "question",
+        "caption": "Representative abdominal CT from the source.",
+        "sourceItem": "2016 Q69"
+      }
+    ],
+    "MOCK-RECON-2016P778-P814-Q75b-PCOS-HIRSUTISM-TESTOSTERONE": [
+      {
+        "src": "/usmle/figures/mock-recalls/p814-75.jpg",
+        "page": 814,
+        "phase": "question",
+        "caption": "Representative neck skin findings from the source.",
+        "sourceItem": "2016 Q75b"
+      }
     ]
   },
   "displayCorrections": {

@@ -65146,6 +65146,986 @@
             "sig": "Take 1 tablet once a day",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-001",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old male with type 2 diabetes has HbA1c of 9.8% despite metformin and a DPP-4 inhibitor. He weighs 80 kg. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Insulin lispro 100 units/mL pen, 10 units before each meal",
+            "B": "Insulin glargine 100 units/mL prefilled pen, 10 units subcutaneously once a day at bedtime",
+            "C": "Glibenclamide 5 mg/tab two tablets twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Insulin glargine 100 units/mL prefilled pen, 10 units subcutaneously once a day at bedtime",
+          "rationale": "**<u>Insulin glargine 100 units/mL prefilled pen, 10 units subcutaneously once a day at bedtime</u>**. Basal insulin is started at 10 units or 0.1 to 0.2 units/kg and titrated to fasting glucose.",
+          "choiceRationales": {
+            "A": "Prandial insulin without basal coverage is not the usual first insulin step.",
+            "B": "A peakless long-acting basal insulin that forms microprecipitates at body pH.",
+            "C": "Adding another oral drug is unlikely to reach target at an HbA1c near 10%."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Male",
+            "rx": "Insulin glargine 100 units/mL prefilled pen (3 mL)",
+            "disp": "2 pens",
+            "sig": "Inject 10 units under the skin once a day at the same time; raise by 2 units every 3 days until fasting glucose is 80 to 130 mg/dL",
+            "refill": "No refill"
+          },
+          "rxDrug": "insulin glargine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-002",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 25-year-old female with type 1 diabetes on basal glargine needs mealtime insulin. She counts carbohydrates at 1 unit per 10 g. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Insulin lispro 100 units/mL prefilled pen, inject by carbohydrate ratio before meals",
+            "B": "Insulin glargine 100 units/mL pen, 10 units before each meal",
+            "C": "NPH insulin 100 units/mL, 10 units before each meal"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Insulin lispro 100 units/mL prefilled pen, inject by carbohydrate ratio before meals",
+          "rationale": "**<u>Insulin lispro 100 units/mL prefilled pen, inject by carbohydrate ratio before meals</u>**. Rapid-acting analogs are injected just before meals, unlike regular insulin.",
+          "choiceRationales": {
+            "A": "A rapid-acting analog that mimics the mealtime insulin peak.",
+            "B": "A basal insulin that does not match the meal peak.",
+            "C": "Intermediate-acting with a delayed peak, causing late lows."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 25,
+            "sex": "Female",
+            "rx": "Insulin lispro 100 units/mL prefilled pen (3 mL)",
+            "disp": "5 pens",
+            "sig": "Inject 1 unit per 10 g carbohydrate within 15 minutes before each meal",
+            "refill": "No refill"
+          },
+          "rxDrug": "insulin lispro"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-003",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male with type 1 diabetes wants a rapid-acting insulin he can inject right before eating. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "NPH insulin 100 units/mL, 6 units before each meal",
+            "B": "Glibenclamide 5 mg/tab one tablet before meals",
+            "C": "Insulin aspart 100 units/mL prefilled pen, 6 units before each meal"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Insulin aspart 100 units/mL prefilled pen, 6 units before each meal",
+          "rationale": "**<u>Insulin aspart 100 units/mL prefilled pen, 6 units before each meal</u>**. Aspart, lispro and glulisine are the rapid-acting analogs.",
+          "choiceRationales": {
+            "A": "Intermediate-acting with a delayed peak, causing late lows.",
+            "B": "Needs functioning beta cells, which type 1 diabetes lacks.",
+            "C": "A rapid-acting analog with an aspartic acid substitution that speeds absorption."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Male",
+            "rx": "Insulin aspart 100 units/mL prefilled pen (3 mL)",
+            "disp": "2 pens",
+            "sig": "Inject 6 units within 5 to 10 minutes before each meal",
+            "refill": "No refill"
+          },
+          "rxDrug": "insulin aspart"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-004",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old female with type 1 diabetes on basal-bolus therapy needs a rapid-acting insulin refill. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Insulin glulisine 100 units/mL prefilled pen, 5 units before each meal",
+            "B": "Insulin degludec 100 units/mL pen, 5 units before each meal",
+            "C": "Sitagliptin 100 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Insulin glulisine 100 units/mL prefilled pen, 5 units before each meal",
+          "rationale": "**<u>Insulin glulisine 100 units/mL prefilled pen, 5 units before each meal</u>**. Glulisine contains no zinc, allowing faster absorption.",
+          "choiceRationales": {
+            "A": "A rapid-acting analog for mealtime coverage.",
+            "B": "An ultra-long basal insulin that cannot cover meals.",
+            "C": "A DPP-4 inhibitor that cannot replace insulin in type 1 diabetes."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Female",
+            "rx": "Insulin glulisine 100 units/mL prefilled pen (3 mL)",
+            "disp": "2 pens",
+            "sig": "Inject 5 units within 15 minutes before or 20 minutes after starting a meal",
+            "refill": "No refill"
+          },
+          "rxDrug": "insulin glulisine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-005",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old male with type 2 diabetes on basal insulin has frequent night hypoglycemia on NPH. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "NPH insulin 100 units/mL, 20 units at bedtime",
+            "B": "Insulin degludec 100 units/mL prefilled pen, 20 units once a day",
+            "C": "Insulin lispro 100 units/mL pen, 20 units at bedtime"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Insulin degludec 100 units/mL prefilled pen, 20 units once a day",
+          "rationale": "**<u>Insulin degludec 100 units/mL prefilled pen, 20 units once a day</u>**. Degludec forms multihexamers and lasts over 42 hours.",
+          "choiceRationales": {
+            "A": "The insulin causing his nighttime lows.",
+            "B": "An ultra-long-acting insulin with a flat profile and less nocturnal hypoglycemia.",
+            "C": "A rapid-acting insulin at bedtime causes severe night lows."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Male",
+            "rx": "Insulin degludec 100 units/mL prefilled pen (3 mL)",
+            "disp": "2 pens",
+            "sig": "Inject 20 units under the skin once a day at any time, at least 8 hours between doses",
+            "refill": "No refill"
+          },
+          "rxDrug": "insulin degludec"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-006",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 28-year-old female with type 1 diabetes is planning pregnancy and needs a basal insulin. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Glibenclamide 5 mg/tab one tablet once a day",
+            "B": "Insulin detemir 100 units/mL prefilled pen, 10 units twice a day",
+            "C": "Metformin 500 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Insulin detemir 100 units/mL prefilled pen, 10 units twice a day",
+          "rationale": "**<u>Insulin detemir 100 units/mL prefilled pen, 10 units twice a day</u>**. Detemir binds albumin through a fatty acid chain.",
+          "choiceRationales": {
+            "A": "Needs beta cells and is useless in type 1 diabetes.",
+            "B": "A long-acting albumin-bound basal insulin with data in pregnancy.",
+            "C": "Cannot replace basal insulin in type 1 diabetes."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 28,
+            "sex": "Female",
+            "rx": "Insulin detemir 100 units/mL prefilled pen (3 mL)",
+            "disp": "2 pens",
+            "sig": "Inject 10 units twice a day, morning and bedtime",
+            "refill": "No refill"
+          },
+          "rxDrug": "insulin detemir"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-007",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old female with type 2 diabetes needs basal insulin at the lowest cost. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Regular insulin 100 units/mL, 10 units at bedtime",
+            "B": "NPH (isophane) insulin 100 units/mL, 10 units subcutaneously at bedtime",
+            "C": "Insulin lispro 100 units/mL pen, 10 units at bedtime"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "NPH (isophane) insulin 100 units/mL, 10 units subcutaneously at bedtime",
+          "rationale": "**<u>NPH (isophane) insulin 100 units/mL, 10 units subcutaneously at bedtime</u>**. NPH is cloudy and must be mixed gently before use.",
+          "choiceRationales": {
+            "A": "Short-acting and causes night lows without basal coverage.",
+            "B": "An intermediate-acting insulin suspension with protamine.",
+            "C": "Rapid-acting at bedtime with no food causes severe lows."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Female",
+            "rx": "Isophane (NPH) human insulin 100 units/mL vial (10 mL)",
+            "disp": "1 vial",
+            "sig": "Roll the vial gently, then inject 10 units under the skin at bedtime",
+            "refill": "No refill"
+          },
+          "rxDrug": "NPH insulin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-008",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 62-year-old male with type 2 diabetes cannot manage multiple daily injections and eats two regular meals a day. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Insulin glargine 100 units/mL pen, 30 units once a day",
+            "B": "Human insulin 70/30 (70% NPH + 30% regular) 100 units/mL, 20 units before breakfast and 10 units before dinner",
+            "C": "Glibenclamide 5 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Human insulin 70/30 (70% NPH + 30% regular) 100 units/mL, 20 units before breakfast and 10 units before dinner",
+          "rationale": "**<u>Human insulin 70/30 (70% NPH + 30% regular) 100 units/mL, 20 units before breakfast and 10 units before dinner</u>**. Two-thirds of the daily premixed dose is usually given before breakfast.",
+          "choiceRationales": {
+            "A": "Basal only, with no mealtime coverage for his two meals.",
+            "B": "A premixed insulin covers basal and mealtime needs with two injections.",
+            "C": "Insufficient once insulin therapy is needed."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 62,
+            "sex": "Male",
+            "rx": "Premixed human insulin 70/30 100 units/mL vial (10 mL)",
+            "disp": "1 vial",
+            "sig": "Roll the vial gently; inject 20 units 30 minutes before breakfast and 10 units 30 minutes before dinner",
+            "refill": "No refill"
+          },
+          "rxDrug": "premixed insulin 70/30"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-009",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old male with type 2 diabetes and fatty liver has HbA1c of 8% on metformin. He has no heart failure or bladder cancer. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Glibenclamide 5 mg/tab one tablet once a day",
+            "B": "Pioglitazone 15 mg/tab one tablet once a day",
+            "C": "Acarbose 50 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Pioglitazone 15 mg/tab one tablet once a day",
+          "rationale": "**<u>Pioglitazone 15 mg/tab one tablet once a day</u>**. Pioglitazone causes fluid retention and is contraindicated in heart failure.",
+          "choiceRationales": {
+            "A": "Causes hypoglycemia and weight gain without liver benefit.",
+            "B": "A PPAR-gamma agonist improves insulin sensitivity and liver fat.",
+            "C": "Weak with no effect on fatty liver."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Male",
+            "rx": "Pioglitazone 15 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day; report swelling or rapid weight gain",
+            "refill": "No refill"
+          },
+          "rxDrug": "pioglitazone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-010",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old female with type 2 diabetes has mainly high post-meal glucose on metformin. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Acarbose 50 mg/tab one tablet three times a day with the first bite of meals",
+            "B": "Insulin glargine 100 units/mL pen, 10 units once a day",
+            "C": "Pioglitazone 15 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Acarbose 50 mg/tab one tablet three times a day with the first bite of meals",
+          "rationale": "**<u>Acarbose 50 mg/tab one tablet three times a day with the first bite of meals</u>**. Hypoglycemia on acarbose is treated with glucose, not sucrose.",
+          "choiceRationales": {
+            "A": "An alpha-glucosidase inhibitor delays carbohydrate digestion and blunts post-meal glucose rises.",
+            "B": "Targets fasting, not post-meal, glucose.",
+            "C": "Works on insulin sensitivity over weeks, not meal spikes."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Female",
+            "rx": "Acarbose 50 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet with the first bite of each main meal",
+            "refill": "No refill"
+          },
+          "rxDrug": "acarbose"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-011",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old male with type 2 diabetes has HbA1c of 7.8% on metformin. He lives alone and fears hypoglycemia. His eGFR is 60 mL/min. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Glibenclamide 5 mg/tab one tablet twice a day",
+            "B": "Sitagliptin 100 mg/tab one tablet once a day",
+            "C": "Chlorpropamide 250 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Sitagliptin 100 mg/tab one tablet once a day",
+          "rationale": "**<u>Sitagliptin 100 mg/tab one tablet once a day</u>**. Sitagliptin dose is reduced below eGFR 45.",
+          "choiceRationales": {
+            "A": "A long-acting sulfonylurea with high hypoglycemia risk in the elderly.",
+            "B": "A DPP-4 inhibitor raises incretin levels, increasing glucose-dependent insulin release with low hypoglycemia risk.",
+            "C": "A very long-acting sulfonylurea with prolonged hypoglycemia."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Male",
+            "rx": "Sitagliptin phosphate 100 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "sitagliptin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-012",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old male with type 2 diabetes has HbA1c of 8.5% on metformin and limited funds. His kidney function is normal. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Glibenclamide 5 mg/tab one tablet once a day with breakfast",
+            "B": "Acarbose 50 mg/tab one tablet three times a day",
+            "C": "Insulin degludec 100 units/mL pen, 10 units once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Glibenclamide 5 mg/tab one tablet once a day with breakfast",
+          "rationale": "**<u>Glibenclamide 5 mg/tab one tablet once a day with breakfast</u>**. Glibenclamide causes hypoglycemia, especially in the elderly and kidney disease.",
+          "choiceRationales": {
+            "A": "A sulfonylurea that closes beta-cell K-ATP channels and stimulates insulin release.",
+            "B": "Weak HbA1c lowering for a gap of 1.5%.",
+            "C": "Costly for a patient with limited funds at this HbA1c."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Male",
+            "rx": "Glibenclamide (glyburide) 5 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet with breakfast; do not skip meals; carry sugar for low glucose",
+            "refill": "No refill"
+          },
+          "rxDrug": "glibenclamide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-013",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old female with type 2 diabetes needs a once-daily sulfonylurea added to metformin. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Glimepiride 2 mg/tab one tablet once a day with breakfast",
+            "B": "Glibenclamide 5 mg/tab one tablet twice a day",
+            "C": "Acarbose 50 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Glimepiride 2 mg/tab one tablet once a day with breakfast",
+          "rationale": "**<u>Glimepiride 2 mg/tab one tablet once a day with breakfast</u>**. Glimepiride has less hypoglycemia than glibenclamide.",
+          "choiceRationales": {
+            "A": "A second-generation sulfonylurea given once a day.",
+            "B": "Twice daily and more hypoglycemia.",
+            "C": "Three times daily and weaker."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Female",
+            "rx": "Glimepiride 2 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet with breakfast; do not skip meals",
+            "refill": "No refill"
+          },
+          "rxDrug": "glimepiride"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-014",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 75-year-old male with type 2 diabetes and eGFR of 40 mL/min needs a sulfonylurea. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Glipizide 5 mg/tab one tablet once a day 30 minutes before breakfast",
+            "B": "Glibenclamide 5 mg/tab one tablet once a day",
+            "C": "Chlorpropamide 250 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Glipizide 5 mg/tab one tablet once a day 30 minutes before breakfast",
+          "rationale": "**<u>Glipizide 5 mg/tab one tablet once a day 30 minutes before breakfast</u>**. Glipizide and gliclazide are preferred sulfonylureas in CKD.",
+          "choiceRationales": {
+            "A": "A short-acting sulfonylurea metabolized by the liver, safer in kidney disease.",
+            "B": "Active metabolites accumulate in kidney disease.",
+            "C": "Renally cleared and causes prolonged hypoglycemia."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 75,
+            "sex": "Male",
+            "rx": "Glipizide 5 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet 30 minutes before breakfast",
+            "refill": "No refill"
+          },
+          "rxDrug": "glipizide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-015",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old female with type 2 diabetes needs a sulfonylurea with a lower risk of hypoglycemia. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Glibenclamide 5 mg/tab one tablet once a day",
+            "B": "Gliclazide 60 mg MR/tab one tablet once a day with breakfast",
+            "C": "Chlorpropamide 250 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Gliclazide 60 mg MR/tab one tablet once a day with breakfast",
+          "rationale": "**<u>Gliclazide 60 mg MR/tab one tablet once a day with breakfast</u>**. Gliclazide MR is given once daily.",
+          "choiceRationales": {
+            "A": "Has a higher hypoglycemia risk.",
+            "B": "A sulfonylurea with lower hypoglycemia risk.",
+            "C": "Causes prolonged hypoglycemia."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Female",
+            "rx": "Gliclazide 60 mg modified-release tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet with breakfast; swallow whole",
+            "refill": "No refill"
+          },
+          "rxDrug": "gliclazide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-016",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 65-year-old male with type 2 diabetes eats irregular meals and has post-meal hyperglycemia. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Glibenclamide 5 mg/tab one tablet once a day",
+            "B": "Insulin glargine 100 units/mL pen, 10 units once a day",
+            "C": "Nateglinide 120 mg/tab one tablet before each meal"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Nateglinide 120 mg/tab one tablet before each meal",
+          "rationale": "**<u>Nateglinide 120 mg/tab one tablet before each meal</u>**. Meglitinides are skipped when the meal is skipped.",
+          "choiceRationales": {
+            "A": "Long-acting and risky with irregular meals.",
+            "B": "A basal insulin that does not target meals.",
+            "C": "A short-acting insulin secretagogue taken with meals."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 65,
+            "sex": "Male",
+            "rx": "Nateglinide 120 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet 1 to 30 minutes before each meal; skip the dose if skipping the meal",
+            "refill": "No refill"
+          },
+          "rxDrug": "nateglinide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-017",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 78-year-old female with type 2 diabetes and eGFR 30 mL/min needs a mealtime secretagogue. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Glibenclamide 5 mg/tab one tablet once a day",
+            "B": "Repaglinide 0.5 mg/tab one tablet before each meal",
+            "C": "Chlorpropamide 250 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Repaglinide 0.5 mg/tab one tablet before each meal",
+          "rationale": "**<u>Repaglinide 0.5 mg/tab one tablet before each meal</u>**. Gemfibrozil greatly raises repaglinide levels.",
+          "choiceRationales": {
+            "A": "Accumulates in kidney disease and causes lows.",
+            "B": "A meglitinide cleared mainly by the liver.",
+            "C": "Renally cleared with prolonged lows."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 78,
+            "sex": "Female",
+            "rx": "Repaglinide 0.5 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet 15 minutes before each meal; skip if skipping the meal",
+            "refill": "No refill"
+          },
+          "rxDrug": "repaglinide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-018",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 58-year-old male with type 2 diabetes has CKD with albuminuria and eGFR of 45 mL/min on metformin. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Glibenclamide 5 mg/tab one tablet once a day",
+            "B": "Dapagliflozin 10 mg/tab one tablet once a day",
+            "C": "Pioglitazone 15 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Dapagliflozin 10 mg/tab one tablet once a day",
+          "rationale": "**<u>Dapagliflozin 10 mg/tab one tablet once a day</u>**. SGLT2 inhibitors can cause euglycemic ketoacidosis.",
+          "choiceRationales": {
+            "A": "Gives no kidney protection.",
+            "B": "An SGLT2 inhibitor protects the kidney and heart in diabetic CKD.",
+            "C": "Has no proven kidney protection."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 58,
+            "sex": "Male",
+            "rx": "Dapagliflozin 10 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day; hold on sick days",
+            "refill": "No refill"
+          },
+          "rxDrug": "dapagliflozin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-019",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old female with type 2 diabetes and atherosclerotic disease needs an agent with cardiovascular benefit. She has no foot ulcers. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Canagliflozin 100 mg/tab one tablet once a day before breakfast",
+            "B": "Glibenclamide 5 mg/tab one tablet once a day",
+            "C": "Acarbose 50 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Canagliflozin 100 mg/tab one tablet once a day before breakfast",
+          "rationale": "**<u>Canagliflozin 100 mg/tab one tablet once a day before breakfast</u>**. Canagliflozin had a signal for amputations in one trial.",
+          "choiceRationales": {
+            "A": "An SGLT2 inhibitor with cardiovascular and kidney benefit.",
+            "B": "Has no cardiovascular benefit.",
+            "C": "Has no proven cardiovascular benefit."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Female",
+            "rx": "Canagliflozin 100 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet before breakfast; keep the genital area clean",
+            "refill": "No refill"
+          },
+          "rxDrug": "canagliflozin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-020",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old male with type 2 diabetes has post-meal glucose spikes. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Insulin glargine 100 units/mL pen, 10 units once a day",
+            "B": "Voglibose 0.2 mg/tab one tablet three times a day just before meals",
+            "C": "Pioglitazone 15 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Voglibose 0.2 mg/tab one tablet three times a day just before meals",
+          "rationale": "**<u>Voglibose 0.2 mg/tab one tablet three times a day just before meals</u>**. Voglibose causes flatulence.",
+          "choiceRationales": {
+            "A": "A basal insulin that targets fasting glucose.",
+            "B": "An alpha-glucosidase inhibitor delays carbohydrate absorption.",
+            "C": "Works over weeks on insulin sensitivity, not meal spikes."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Male",
+            "rx": "Voglibose 0.2 mg/tablet",
+            "disp": "90 tablets",
+            "sig": "Take 1 tablet just before each meal",
+            "refill": "No refill"
+          },
+          "rxDrug": "voglibose"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-021",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old female with type 2 diabetes on metformin needs a second drug with low hypoglycemia risk. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Glibenclamide 5 mg/tab one tablet twice a day",
+            "B": "Vildagliptin 50 mg/tab one tablet twice a day",
+            "C": "Chlorpropamide 250 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Vildagliptin 50 mg/tab one tablet twice a day",
+          "rationale": "**<u>Vildagliptin 50 mg/tab one tablet twice a day</u>**. Vildagliptin can raise liver enzymes.",
+          "choiceRationales": {
+            "A": "Has a high hypoglycemia risk.",
+            "B": "A DPP-4 inhibitor raises incretin levels.",
+            "C": "Causes prolonged hypoglycemia."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Female",
+            "rx": "Vildagliptin 50 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day; liver tests checked",
+            "refill": "No refill"
+          },
+          "rxDrug": "vildagliptin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-022",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old male with type 2 diabetes and high LDL cannot take statins. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Glibenclamide 5 mg/tab one tablet once a day",
+            "B": "Pioglitazone 15 mg/tab one tablet once a day",
+            "C": "Colesevelam 625 mg/tab three tablets twice a day with meals"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Colesevelam 625 mg/tab three tablets twice a day with meals",
+          "rationale": "**<u>Colesevelam 625 mg/tab three tablets twice a day with meals</u>**. Colesevelam can raise triglycerides.",
+          "choiceRationales": {
+            "A": "Lowers glucose but has no effect on LDL.",
+            "B": "Has no major LDL-lowering effect.",
+            "C": "A bile acid sequestrant that lowers LDL and modestly lowers glucose."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Male",
+            "rx": "Colesevelam hydrochloride 625 mg/tablet",
+            "disp": "180 tablets",
+            "sig": "Take 3 tablets twice a day with meals and water",
+            "refill": "No refill"
+          },
+          "rxDrug": "colesevelam"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-023",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old female with type 2 diabetes and obesity has HbA1c of 8.2% on metformin and wants weekly injections. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Exenatide extended-release 2 mg pen, inject subcutaneously once a week",
+            "B": "Glibenclamide 5 mg/tab one tablet once a day",
+            "C": "Insulin glargine 100 units/mL pen, 10 units once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Exenatide extended-release 2 mg pen, inject subcutaneously once a week",
+          "rationale": "**<u>Exenatide extended-release 2 mg pen, inject subcutaneously once a week</u>**. GLP-1 agonists are avoided with a history of medullary thyroid cancer or MEN2.",
+          "choiceRationales": {
+            "A": "A GLP-1 agonist increases glucose-dependent insulin release, slows gastric emptying and reduces appetite.",
+            "B": "Causes weight gain and is a daily pill.",
+            "C": "Causes weight gain and needs daily injections."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Female",
+            "rx": "Exenatide extended-release 2 mg single-dose pen",
+            "disp": "4 pens",
+            "sig": "Inject 2 mg under the skin once a week on the same day",
+            "refill": "No refill"
+          },
+          "rxDrug": "exenatide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-024",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old male with type 2 diabetes and a previous MI needs an agent with cardiovascular benefit. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Glibenclamide 5 mg/tab one tablet once a day",
+            "B": "Liraglutide 6 mg/mL prefilled pen, 0.6 mg subcutaneously once a day for 1 week, then 1.2 mg",
+            "C": "Acarbose 50 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Liraglutide 6 mg/mL prefilled pen, 0.6 mg subcutaneously once a day for 1 week, then 1.2 mg",
+          "rationale": "**<u>Liraglutide 6 mg/mL prefilled pen, 0.6 mg subcutaneously once a day for 1 week, then 1.2 mg</u>**. Liraglutide is started low to reduce nausea.",
+          "choiceRationales": {
+            "A": "Has no cardiovascular benefit.",
+            "B": "A GLP-1 agonist that reduced cardiovascular events (LEADER).",
+            "C": "Has no proven cardiovascular benefit."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Male",
+            "rx": "Liraglutide 6 mg/mL prefilled pen (3 mL)",
+            "disp": "2 pens",
+            "sig": "Inject 0.6 mg once a day for 1 week, then 1.2 mg once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "liraglutide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-025",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 48-year-old female with type 2 diabetes and obesity (BMI 36) needs weight loss and glucose control. She has no thyroid cancer history. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Glibenclamide 5 mg/tab one tablet once a day",
+            "B": "Pioglitazone 15 mg/tab one tablet once a day",
+            "C": "Semaglutide 0.25 mg/dose prefilled pen, inject subcutaneously once a week"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Semaglutide 0.25 mg/dose prefilled pen, inject subcutaneously once a week",
+          "rationale": "**<u>Semaglutide 0.25 mg/dose prefilled pen, inject subcutaneously once a week</u>**. Semaglutide is titrated monthly to reduce nausea.",
+          "choiceRationales": {
+            "A": "A sulfonylurea that causes weight gain.",
+            "B": "Causes weight gain and fluid retention.",
+            "C": "A long-acting GLP-1 agonist with strong glucose and weight lowering."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 48,
+            "sex": "Female",
+            "rx": "Semaglutide 0.25 mg/dose prefilled pen",
+            "disp": "1 pen (4 doses)",
+            "sig": "Inject 0.25 mg once a week for 4 weeks, then 0.5 mg once a week",
+            "refill": "No refill"
+          },
+          "rxDrug": "semaglutide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-026",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old male with type 2 diabetes wants a weekly injection. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Dulaglutide 1.5 mg/0.5 mL pen, inject subcutaneously once a week",
+            "B": "Insulin lispro 100 units/mL pen, 10 units once a week",
+            "C": "Glibenclamide 5 mg/tab one tablet once a week"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Dulaglutide 1.5 mg/0.5 mL pen, inject subcutaneously once a week",
+          "rationale": "**<u>Dulaglutide 1.5 mg/0.5 mL pen, inject subcutaneously once a week</u>**. Dulaglutide reduced cardiovascular events in REWIND.",
+          "choiceRationales": {
+            "A": "A long-acting GLP-1 agonist given once a week that also lowers cardiovascular events.",
+            "B": "A rapid-acting insulin cannot be given weekly.",
+            "C": "A daily drug that cannot be dosed weekly."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Male",
+            "rx": "Dulaglutide 1.5 mg/0.5 mL single-dose pen",
+            "disp": "4 pens",
+            "sig": "Inject 1.5 mg under the skin once a week on the same day",
+            "refill": "No refill"
+          },
+          "rxDrug": "dulaglutide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-027",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female with type 1 diabetes has high post-meal glucose despite optimal mealtime insulin. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Glibenclamide 5 mg/tab one tablet before meals",
+            "B": "Pramlintide 60 mcg pen, inject subcutaneously before major meals",
+            "C": "Sitagliptin 100 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Pramlintide 60 mcg pen, inject subcutaneously before major meals",
+          "rationale": "**<u>Pramlintide 60 mcg pen, inject subcutaneously before major meals</u>**. Pramlintide raises hypoglycemia risk, so mealtime insulin is reduced.",
+          "choiceRationales": {
+            "A": "Needs beta cells, which type 1 diabetes lacks.",
+            "B": "An amylin analog slows gastric emptying and suppresses glucagon.",
+            "C": "A DPP-4 inhibitor not approved in type 1 diabetes."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Pramlintide acetate 1,000 mcg/mL pen",
+            "disp": "2 pens",
+            "sig": "Inject 15 mcg before major meals, raise to 60 mcg; lower mealtime insulin by 50%",
+            "refill": "No refill"
+          },
+          "rxDrug": "pramlintide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DM-028",
+          "subject": "PHARMA",
+          "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 15-year-old male with type 1 diabetes had a severe hypoglycemic episode at school. Choose the most appropriate drug and write a complete prescription good for one year.",
+          "choices": {
+            "A": "Glucagon 1 mg emergency kit, inject 1 mg IM or SC for severe hypoglycemia",
+            "B": "Insulin lispro 100 units/mL pen, 5 units",
+            "C": "Sitagliptin 100 mg/tab one tablet once"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Glucagon 1 mg emergency kit, inject 1 mg IM or SC for severe hypoglycemia",
+          "rationale": "**<u>Glucagon 1 mg emergency kit, inject 1 mg IM or SC for severe hypoglycemia</u>**. Glucagon is also the antidote for beta blocker overdose.",
+          "choiceRationales": {
+            "A": "Glucagon raises glucose by stimulating hepatic glycogenolysis.",
+            "B": "Lowers glucose further and could be fatal.",
+            "C": "An oral diabetes drug with no role in a low-glucose emergency."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 15,
+            "sex": "Male",
+            "rx": "Glucagon 1 mg emergency kit (powder and diluent)",
+            "disp": "2 kits",
+            "sig": "Family or teachers inject 1 mg into the thigh if he is unconscious or cannot swallow; call emergency help",
+            "refill": "No refill"
+          },
+          "rxDrug": "glucagon"
         }
       ]
     },

@@ -6025,6 +6025,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-257",
+   "edition": "MOCK-RECALLS",
+   "item": 257,
+   "discipline": "Pharmacology",
+   "topic": "Use-dependent sodium channel block",
+   "stem": "An anesthetic reduces action potential conduction more strongly in a rapidly firing axon than in a resting axon at the same extracellular drug concentration. Recordings show that the channel recovers slowly after each depolarization. Preferential drug binding to which channel state explains the frequency-dependent effect?",
+   "choices": {
+    "A": "Closed potassium channels",
+    "B": "Open ligand-gated chloride channels",
+    "C": "Open or inactivated sodium channels",
+    "D": "Activated presynaptic calcium channels"
+   },
+   "key": "C",
+   "rationale": "Local anesthetics display use-dependent block because they bind preferentially to **<u>open or inactivated voltage-gated sodium channels</u>**, accumulating block during repetitive firing.",
+   "perChoice": {
+    "A": "Potassium-channel blockade is not the principal mechanism of conduction anesthesia.",
+    "B": "Ligand-gated chloride channel modulation does not explain axonal sodium-channel availability.",
+    "C": "Repeated opening and inactivation favor anesthetic access and binding to sodium channels.",
+    "D": "Presynaptic calcium activation would not produce use-dependent axonal conduction block."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-258",
+   "edition": "MOCK-RECALLS",
+   "item": 258,
+   "discipline": "Microbiology",
+   "topic": "Staphylococcal protein A",
+   "stem": "An abscess-forming bacterium expresses a surface molecule that binds antibodies with their antigen-binding arms oriented away from the bacterial surface. The molecule interferes with normal antibody-mediated phagocytosis by binding a constant immunoglobulin region. Which interaction occurs?",
+   "choices": {
+    "A": "Binding IgA light chain",
+    "B": "Binding IgG Fc region",
+    "C": "Binding IgM J chain",
+    "D": "Binding IgE Fab region"
+   },
+   "key": "B",
+   "rationale": "Staphylococcus aureus protein A binds the **<u>Fc portion of IgG</u>**, interfering with normal opsonization and recognition by phagocyte Fc receptors.",
+   "perChoice": {
+    "A": "An IgA light-chain interaction is not the characteristic activity of protein A.",
+    "B": "Protein A binds Fc of IgG rather than antigen-specific Fab regions.",
+    "C": "J chain participates in polymeric immunoglobulin formation.",
+    "D": "Binding IgE Fab is not the characteristic immune evasion mechanism."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-259",
+   "edition": "MOCK-RECALLS",
+   "item": 259,
+   "discipline": "Biochemistry",
+   "topic": "Branched-chain amino acid catabolism",
+   "stem": "A neonate develops feeding intolerance and encephalopathy. Plasma metabolomics demonstrates increased leucine, isoleucine and valine together with their corresponding alpha-ketoacids. The missing mitochondrial activity normally catalyzes oxidative decarboxylation. Which enzyme complex is deficient?",
+   "choices": {
+    "A": "Pyruvate dehydrogenase",
+    "B": "Alpha-ketoglutarate dehydrogenase",
+    "C": "Glycine cleavage system",
+    "D": "Branched-chain ketoacid dehydrogenase"
+   },
+   "key": "D",
+   "rationale": "Maple syrup urine disease results from deficiency of **<u>branched-chain alpha-ketoacid dehydrogenase</u>**, causing accumulation of branched-chain amino acids and their ketoacids.",
+   "perChoice": {
+    "A": "Pyruvate dehydrogenase deficiency impairs conversion of pyruvate to acetyl-CoA.",
+    "B": "Alpha-ketoglutarate dehydrogenase acts in the citric acid cycle.",
+    "C": "The glycine cleavage system metabolizes glycine.",
+    "D": "BCKD catalyzes oxidative decarboxylation of branched-chain alpha-ketoacids."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-260",
+   "edition": "MOCK-RECALLS",
+   "item": 260,
+   "discipline": "Immunology",
+   "topic": "Leukocyte rolling",
+   "stem": "Intravital microscopy during acute inflammation shows neutrophils flowing normally past activated venular endothelium but failing to transiently tether and roll. Their integrin-mediated firm adhesion machinery remains intact. Which class of endothelial adhesion molecules is dysfunctional?",
+   "choices": {
+    "A": "Selectins",
+    "B": "Cadherins",
+    "C": "Connexins",
+    "D": "Claudins"
+   },
+   "key": "A",
+   "rationale": "**<u>Selectins</u>** mediate initial leukocyte tethering and rolling along activated endothelial surfaces. Integrins subsequently mediate firm adhesion.",
+   "perChoice": {
+    "A": "P- and E-selectins bind carbohydrate ligands on leukocytes to promote rolling.",
+    "B": "Cadherins contribute to cell-cell junctions rather than leukocyte rolling.",
+    "C": "Connexins form gap junction channels.",
+    "D": "Claudins form tight junctions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-261",
+   "edition": "MOCK-RECALLS",
+   "item": 261,
+   "discipline": "Anatomy",
+   "topic": "Anterior interosseous nerve motor function",
+   "stem": "A patient cannot form a round pinch between the thumb and index finger, instead pressing their pads together. Sensation over the hand is preserved, and proximal wrist flexion remains largely intact. Which nerve branch is most likely affected?",
+   "choices": {
+    "A": "Recurrent median branch",
+    "B": "Anterior interosseous nerve",
+    "C": "Deep ulnar branch",
+    "D": "Superficial radial branch"
+   },
+   "key": "B",
+   "rationale": "The **<u>anterior interosseous nerve</u>** supplies flexor pollicis longus and the radial flexor digitorum profundus, enabling precision pinch. It is predominantly motor.",
+   "perChoice": {
+    "A": "The recurrent median branch supplies thenar muscles for thumb opposition, rather than both long finger flexors.",
+    "B": "AIN injury weakens flexion at the thumb interphalangeal and index distal interphalangeal joints.",
+    "C": "The deep ulnar branch supplies most hand intrinsic muscles, including adductor pollicis.",
+    "D": "The superficial radial branch supplies cutaneous sensation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-262",
+   "edition": "MOCK-RECALLS",
+   "item": 262,
+   "discipline": "Physiology",
+   "topic": "Regional pulmonary hypoxic vasoconstriction",
+   "stem": "In an isolated lung, ventilation of one lobe is reduced while ventilation of the remaining lobes is maintained. Blood flow through the underventilated lobe progressively decreases. Which local mechanism accounts for the redistribution?",
+   "choices": {
+    "A": "Contraction of pulmonary arteriolar smooth muscle",
+    "B": "Relaxation of pulmonary venous smooth muscle",
+    "C": "Inhibition of airway smooth muscle contraction",
+    "D": "Increased left atrial hydrostatic pressure"
+   },
+   "key": "A",
+   "rationale": "Low alveolar oxygen tension triggers **<u>pulmonary arteriolar vasoconstriction</u>**, diverting perfusion toward better-ventilated regions.",
+   "perChoice": {
+    "A": "Local precapillary vasoconstriction reduces perfusion of hypoxic alveoli.",
+    "B": "Venous relaxation is not the primary oxygen-sensing response.",
+    "C": "Airway smooth muscle tone affects ventilation rather than the direct vascular redistribution.",
+    "D": "A global increase in left atrial pressure would not selectively reduce flow to the hypoxic lobe."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-263",
+   "edition": "MOCK-RECALLS",
+   "item": 263,
+   "discipline": "Endocrinology",
+   "topic": "Growth hormone and IGF-1",
+   "stem": "In cultured growth plate chondrocytes, a hepatic peptide induced by growth hormone stimulates proliferation and synthesis of extracellular matrix. Loss of the peptide's receptor causes poor longitudinal bone growth despite increased circulating growth hormone. Which peptide is involved?",
+   "choices": {
+    "A": "Thyrotropin-releasing hormone",
+    "B": "Fibroblast growth factor 23",
+    "C": "Insulin-like growth factor 1",
+    "D": "Parathyroid hormone-related peptide"
+   },
+   "key": "C",
+   "rationale": "Many growth-promoting actions of GH are mediated by **<u>IGF-1</u>**, produced in liver and other tissues. IGF-1 promotes chondrocyte growth and participates in negative feedback.",
+   "perChoice": {
+    "A": "TRH regulates pituitary thyroid-stimulating hormone and prolactin.",
+    "B": "FGF23 regulates phosphate and vitamin D metabolism.",
+    "C": "IGF-1 mediates numerous anabolic effects of GH.",
+    "D": "PTHrP regulates growth plate chondrocyte differentiation locally but is not the principal hepatic GH-induced peptide."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-264",
+   "edition": "MOCK-RECALLS",
+   "item": 264,
+   "discipline": "Genetics",
+   "topic": "Nonallelic homologous recombination",
+   "stem": "Multiple unrelated individuals have the same genomic deletion with breakpoints within two highly similar low-copy repeats flanking a chromosomal interval. Analysis demonstrates that the repeats misalign during meiosis. Which mechanism most directly generates the recurrent deletion?",
+   "choices": {
+    "A": "Replication slippage at a short tandem repeat",
+    "B": "Nondisjunction of sister chromatids",
+    "C": "Random single-base substitution",
+    "D": "Nonallelic homologous recombination"
+   },
+   "key": "D",
+   "rationale": "Recurrent structural rearrangements may result from **<u>nonallelic homologous recombination</u>**, when similar repeated sequences at different genomic positions misalign and recombine.",
+   "perChoice": {
+    "A": "Replication slippage typically changes the length of short repetitive sequences.",
+    "B": "Nondisjunction changes chromosome copy number rather than generating the specified repeat-flanked deletion.",
+    "C": "A base substitution changes one nucleotide.",
+    "D": "Recombination between misaligned nonallelic repeats can delete an intervening region."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-265",
+   "edition": "MOCK-RECALLS",
+   "item": 265,
+   "discipline": "Microbiology",
+   "topic": "Giardia intestinal attachment",
+   "stem": "A parasite recovered from the proximal small intestine remains associated with the luminal epithelial surface without invading the mucosa. Video microscopy shows a motile trophozoite using a specialized ventral organelle to attach to enterocytes. Which structure mediates attachment?",
+   "choices": {
+    "A": "Ventral adhesive disc",
+    "B": "Polar filament",
+    "C": "Apical rhoptry",
+    "D": "Undulating membrane"
+   },
+   "key": "A",
+   "rationale": "Giardia trophozoites adhere to intestinal epithelium by means of a **<u>ventral adhesive disc</u>**, contributing to malabsorption without tissue invasion.",
+   "perChoice": {
+    "A": "The ventral disc supports attachment to the small intestinal surface.",
+    "B": "Polar filaments are associated with microsporidial invasion.",
+    "C": "Rhoptries are organelles involved in apicomplexan host cell invasion.",
+    "D": "An undulating membrane is characteristic of certain flagellated protozoa, not the Giardia attachment organelle."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-266",
+   "edition": "MOCK-RECALLS",
+   "item": 266,
+   "discipline": "Biostatistics",
+   "topic": "Incidence rate and person-time",
+   "stem": "A longitudinal cohort contributes 2,400 person-years of observation. During follow-up, 36 individuals develop the outcome of interest for the first time. What is the incidence rate per 1,000 person-years?",
+   "choices": {
+    "A": "6",
+    "B": "12",
+    "C": "24",
+    "D": "15"
+   },
+   "key": "D",
+   "rationale": "Incidence rate = incident cases/person-time = 36/2400 × 1000 = **<u>15 per 1,000 person-years</u>**.",
+   "perChoice": {
+    "A": "6 would correspond to approximately 14.4 events over 2,400 person-years.",
+    "B": "12 would correspond to approximately 28.8 events.",
+    "C": "24 would correspond to approximately 57.6 events.",
+    "D": "15 × 2.4 = 36 incident events."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-267",
+   "edition": "MOCK-RECALLS",
+   "item": 267,
+   "discipline": "Hematology",
+   "topic": "Ring sideroblast formation",
+   "stem": "A bone marrow aspirate contains erythroid precursors with iron-positive granules encircling the nucleus. The abnormality results from impaired incorporation of available iron into heme. In which organelles does the excess iron accumulate?",
+   "choices": {
+    "A": "Lysosomes",
+    "B": "Mitochondria",
+    "C": "Golgi apparatus",
+    "D": "Peroxisomes"
+   },
+   "key": "B",
+   "rationale": "Ring sideroblasts have perinuclear iron-laden **<u>mitochondria</u>** due to defective heme synthesis or mitochondrial iron handling.",
+   "perChoice": {
+    "A": "Lysosomes can contain iron degradation products but are not the characteristic ring sideroblast compartment.",
+    "B": "Mitochondrial iron accumulates around the erythroid precursor nucleus.",
+    "C": "The Golgi modifies and sorts proteins rather than forming ring sideroblast granules.",
+    "D": "Peroxisomes participate in lipid oxidation and other pathways, not the defining iron accumulation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-268",
+   "edition": "MOCK-RECALLS",
+   "item": 268,
+   "discipline": "Neuroanatomy",
+   "topic": "Internuclear ophthalmoplegia",
+   "stem": "On attempted gaze to the right, the left eye fails to adduct while the right eye abducts with nystagmus. Convergence is preserved. A lesion interrupts the pathway connecting the right abducens nucleus to the left oculomotor nucleus. Which tract is damaged?",
+   "choices": {
+    "A": "Left optic tract",
+    "B": "Right medial lemniscus",
+    "C": "Left medial longitudinal fasciculus",
+    "D": "Right lateral corticospinal tract"
+   },
+   "key": "C",
+   "rationale": "The **<u>medial longitudinal fasciculus</u>** coordinates conjugate gaze. A left MLF lesion impairs left eye adduction on right gaze, with relatively preserved convergence.",
+   "perChoice": {
+    "A": "The optic tract carries visual sensory input rather than coordinating gaze.",
+    "B": "The medial lemniscus transmits discriminative somatic sensation.",
+    "C": "The left MLF carries internuclear signals needed for left medial rectus activation during rightward gaze.",
+    "D": "The corticospinal tract mediates voluntary motor control, not internuclear horizontal gaze."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-269",
+   "edition": "MOCK-RECALLS",
+   "item": 269,
+   "discipline": "Pathology",
+   "topic": "Reactive lymph node architecture",
+   "stem": "An enlarged node draining an immunization site has numerous variably sized secondary follicles with preserved mantle zones and polarized germinal centers containing tingible-body macrophages. Germinal-center cells lack BCL2 expression. Which process best explains the findings?",
+   "choices": {
+    "A": "Follicular lymphoma",
+    "B": "Diffuse large B-cell lymphoma",
+    "C": "Mantle cell lymphoma",
+    "D": "Reactive follicular hyperplasia"
+   },
+   "key": "D",
+   "rationale": "**<u>Reactive follicular hyperplasia</u>** produces architecturally varied germinal centers with preserved zones, polarized proliferation, tingible-body macrophages, and typically absent germinal-center BCL2.",
+   "perChoice": {
+    "A": "Follicular lymphoma often shows monotonous closely packed follicles and aberrant BCL2 expression.",
+    "B": "Diffuse large B-cell lymphoma effaces nodal architecture with diffuse atypical large cells.",
+    "C": "Mantle cell lymphoma arises from mantle-zone B cells and typically expresses cyclin D1.",
+    "D": "Preserved reactive germinal center architecture supports an antigen-driven response."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-270",
+   "edition": "MOCK-RECALLS",
+   "item": 270,
+   "discipline": "Pharmacology",
+   "topic": "Calcineurin inhibitor mechanism",
+   "stem": "Activated T cells exposed to an immunosuppressant still recognize peptide-MHC complexes and experience intracellular calcium elevation. However, NFAT remains phosphorylated and fails to accumulate in the nucleus. Which enzyme activity is suppressed by the drug complex?",
+   "choices": {
+    "A": "Janus kinase",
+    "B": "Phosphoinositide 3-kinase",
+    "C": "Calcineurin phosphatase",
+    "D": "Ribosomal S6 kinase"
+   },
+   "key": "C",
+   "rationale": "Cyclosporine and tacrolimus form immunophilin complexes that inhibit **<u>calcineurin</u>**, preventing NFAT dephosphorylation and transcription of IL-2.",
+   "perChoice": {
+    "A": "JAKs mediate signaling downstream of many cytokine receptors.",
+    "B": "PI3K participates in growth, metabolism, and survival signaling.",
+    "C": "Calcineurin dephosphorylates NFAT, allowing nuclear translocation after calcium signaling.",
+    "D": "S6 kinase is a downstream mTOR-related kinase involved in growth and protein synthesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-271",
+   "edition": "MOCK-RECALLS",
+   "item": 271,
+   "discipline": "Biochemistry",
+   "topic": "Brush-border disaccharide hydrolysis",
+   "stem": "After ingestion of a disaccharide, a patient has increased breath hydrogen and a high stool osmotic gap. A test of small intestinal enterocytes demonstrates reduced cleavage of the glucose-galactose bond. Which enzyme activity is decreased?",
+   "choices": {
+    "A": "Lactase",
+    "B": "Maltase",
+    "C": "Sucrase",
+    "D": "Trehalase"
+   },
+   "key": "A",
+   "rationale": "**<u>Lactase</u>** hydrolyzes lactose to glucose and galactose. Undigested lactose retains water and is fermented by intestinal bacteria.",
+   "perChoice": {
+    "A": "Lactase cleaves lactose into glucose plus galactose.",
+    "B": "Maltase cleaves maltose into glucose molecules.",
+    "C": "Sucrase cleaves sucrose into glucose and fructose.",
+    "D": "Trehalase cleaves trehalose into glucose molecules."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-272",
+   "edition": "MOCK-RECALLS",
+   "item": 272,
+   "discipline": "Physiology",
+   "topic": "Skeletal muscle temporal summation",
+   "stem": "An isolated skeletal muscle is stimulated twice in rapid succession before tension returns to baseline. The second twitch produces greater developed tension than a single twitch, despite unchanged action potential amplitude. Which intracellular change mainly enables the summation?",
+   "choices": {
+    "A": "Accumulation of extracellular sodium",
+    "B": "Persistently elevated cytosolic calcium",
+    "C": "Reduced binding of calcium to troponin",
+    "D": "Depletion of sarcoplasmic reticulum calcium"
+   },
+   "key": "B",
+   "rationale": "Closely spaced stimuli permit **<u>cytosolic calcium to remain elevated</u>** before complete reuptake, sustaining troponin activation and increasing active cross-bridges.",
+   "perChoice": {
+    "A": "Extracellular sodium accumulation is not the main cause of twitch summation.",
+    "B": "Residual cytosolic calcium enhances force during the next stimulus.",
+    "C": "Reduced troponin calcium binding would decrease force.",
+    "D": "Depleted calcium stores would impair, not explain enhanced, contraction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-273",
+   "edition": "MOCK-RECALLS",
+   "item": 273,
+   "discipline": "Immunology",
+   "topic": "T-cell costimulation",
+   "stem": "A naive T lymphocyte recognizes its peptide-MHC ligand on an antigen-presenting cell but fails to proliferate and becomes functionally unresponsive. The antigen-presenting cell lacks CD80 and CD86. Which receptor on the T cell normally receives this costimulatory signal?",
+   "choices": {
+    "A": "CD3",
+    "B": "CD4",
+    "C": "CD28",
+    "D": "CD40 ligand"
+   },
+   "key": "C",
+   "rationale": "**<u>CD28</u>** on T cells binds B7 ligands CD80/CD86 on antigen-presenting cells, providing key costimulation. Antigen recognition without adequate costimulation can induce anergy.",
+   "perChoice": {
+    "A": "CD3 transmits signals from the T-cell receptor complex.",
+    "B": "CD4 is a coreceptor that associates with MHC class II.",
+    "C": "CD28 binds CD80/CD86.",
+    "D": "CD40 ligand binds CD40 and contributes to APC activation and B-cell help."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-274",
+   "edition": "MOCK-RECALLS",
+   "item": 274,
+   "discipline": "Genetics",
+   "topic": "Postzygotic mosaicism",
+   "stem": "A pathogenic genomic variant is found in 35% of fibroblasts sampled from one skin region but is undetectable in other sampled tissues. Parental germline testing is negative. Which process most likely accounts for the patchy distribution?",
+   "choices": {
+    "A": "Autosomal recessive inheritance",
+    "B": "Variable penetrance of a germline mutation",
+    "C": "Maternal uniparental disomy",
+    "D": "Postzygotic somatic mutation"
+   },
+   "key": "D",
+   "rationale": "A mutation arising **<u>after fertilization</u>** can give rise to a clone of variant-bearing cells alongside genetically normal cells, producing somatic mosaicism.",
+   "perChoice": {
+    "A": "A conventional recessive germline genotype would be present throughout nucleated somatic cells.",
+    "B": "Variable penetrance alters phenotype, not the measured presence of the variant in different cell populations.",
+    "C": "Maternal uniparental disomy involves inheritance of chromosome material from one parent.",
+    "D": "Postzygotic mutation accounts for genetically distinct cell populations in separate tissues."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-275",
+   "edition": "MOCK-RECALLS",
+   "item": 275,
+   "discipline": "Microbiology",
+   "topic": "Influenza viral release",
+   "stem": "An antiviral intervention inhibits a viral surface enzyme that normally cleaves terminal sialic acid from host glycoconjugates. In treated infected cells, newly produced virions remain attached to the surface and to one another. Which viral protein is inhibited?",
+   "choices": {
+    "A": "Hemagglutinin",
+    "B": "Neuraminidase",
+    "C": "RNA-dependent RNA polymerase",
+    "D": "M2 proton channel"
+   },
+   "key": "B",
+   "rationale": "Influenza **<u>neuraminidase</u>** cleaves sialic acid, facilitating release of progeny virions from infected cells.",
+   "perChoice": {
+    "A": "Hemagglutinin binds sialic acid and requires host protease cleavage to mediate fusion; it does not cleave sialic acid for release.",
+    "B": "Neuraminidase removes terminal sialic acid residues to facilitate release.",
+    "C": "The viral polymerase replicates and transcribes RNA.",
+    "D": "M2 conducts protons during uncoating of influenza A virions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-276",
+   "edition": "MOCK-RECALLS",
+   "item": 276,
+   "discipline": "Behavioral Science",
+   "topic": "Nocebo effect",
+   "stem": "In a blinded trial, participants receiving the same inert capsules are given either neutral counseling or an explanation emphasizing expected unpleasant symptoms. The latter group reports significantly more nausea despite identical capsule contents. Which phenomenon most directly explains the difference?",
+   "choices": {
+    "A": "Nocebo effect",
+    "B": "Extinction learning",
+    "C": "Positive reinforcement",
+    "D": "Hawthorne effect"
+   },
+   "key": "A",
+   "rationale": "The **<u>nocebo effect</u>** occurs when negative expectations contribute to symptoms or adverse experiences independent of the intervention's pharmacologic action.",
+   "perChoice": {
+    "A": "Negative expectations can increase perceived adverse symptoms despite identical inactive treatment.",
+    "B": "Extinction is the decline of a learned response after reinforcement or pairing is removed.",
+    "C": "Positive reinforcement increases a behavior through a rewarding consequence.",
+    "D": "The Hawthorne effect refers to behavior change attributable to awareness of being observed."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
   }
  ]
 }

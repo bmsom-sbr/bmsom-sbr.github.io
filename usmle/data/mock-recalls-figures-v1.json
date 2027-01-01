@@ -4853,6 +4853,13 @@
         "caption": "Source-provided representative back lesions; Q155 refers to the Q154 image.",
         "page": 610,
         "sourceItem": "Wood Q155"
+      },
+      {
+        "src": "/usmle/figures/mock-recalls/p821-1.jpg",
+        "page": 821,
+        "phase": "rationale",
+        "caption": "Illustrative skin photograph supplied in a terbinafine-mechanism recall; distribution and appearance are compatible with pityriasis versicolor. The image does not establish the drug's indication.",
+        "sourceItem": "2016 Q96"
       }
     ],
     "MOCK-RECON-WOOD-P613-Q164-RV-APICAL-PACEMAKER": [
@@ -5281,6 +5288,15 @@
         "phase": "rationale",
         "caption": "Comparison micrographs of cells and crystal-like structures supplied in an unresolved acute arthritis recall. The illustration is not the original aspirate; birefringence cannot be established from these images.",
         "sourceItem": "2016 Q92"
+      }
+    ],
+    "MOCK-RECON-2016P778-P824-Q107-DIABETIC-RETINOPATHY-VEGF": [
+      {
+        "src": "/usmle/figures/mock-recalls/p824-1.jpg",
+        "page": 824,
+        "phase": "rationale",
+        "caption": "Illustrative diabetic retinopathy fundus photograph with source annotations, not an authenticated original examination exhibit.",
+        "sourceItem": "2016 Q107"
       }
     ]
   },

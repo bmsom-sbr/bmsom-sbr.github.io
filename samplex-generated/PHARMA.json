@@ -45040,6 +45040,76 @@
             "sig": "Take 1 capsule every 6 hours on an empty stomach for 7 days",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABG-001",
+          "subject": "PHARMA",
+          "topic": "Generalities of Antibiotic Therapy",
+          "lectureLabel": "Generalities of Antibiotic Therapy",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 25-year-old female has uncomplicated cystitis with dysuria and frequency. She is not pregnant, has no sulfa allergy, and local E. coli resistance to co-trimoxazole is below 20%. Choose the most appropriate drug and write a complete prescription good for 3 days.",
+          "choices": {
+            "A": "Cloxacillin 500 mg/cap one capsule four times a day",
+            "B": "Azithromycin 500 mg/tab one tablet once a day",
+            "C": "Co-trimoxazole 800 mg/160 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Co-trimoxazole 800 mg/160 mg/tab one tablet twice a day",
+          "rationale": "**<u>Co-trimoxazole 800 mg/160 mg/tab one tablet twice a day</u>**. Co-trimoxazole can cause hyperkalemia, rash and Stevens-Johnson syndrome; it is avoided near term in pregnancy.",
+          "choiceRationales": {
+            "A": "An antistaphylococcal penicillin with poor gram-negative activity.",
+            "B": "A macrolide with poor urinary activity against E. coli.",
+            "C": "Sequential blockade of folate synthesis (dihydropteroate synthase and dihydrofolate reductase) makes the combination bactericidal against common urinary pathogens."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 25,
+            "sex": "Female",
+            "rx": "Sulfamethoxazole 800 mg + Trimethoprim 160 mg/tablet",
+            "disp": "6 tablets",
+            "sig": "Take 1 tablet twice a day for 3 days; drink plenty of water",
+            "refill": "No refill"
+          },
+          "rxDrug": "co-trimoxazole"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABG-002",
+          "subject": "PHARMA",
+          "topic": "Generalities of Antibiotic Therapy",
+          "lectureLabel": "Generalities of Antibiotic Therapy",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old male was bitten on the hand by a dog 6 hours ago. The wound is cleaned and he has no penicillin allergy. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Amoxicillin 500 mg/cap one capsule three times a day",
+            "B": "Amoxicillin 875 mg + clavulanic acid 125 mg/tab one tablet twice a day",
+            "C": "Nitrofurantoin 100 mg/cap one capsule twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Amoxicillin 875 mg + clavulanic acid 125 mg/tab one tablet twice a day",
+          "rationale": "**<u>Amoxicillin 875 mg + clavulanic acid 125 mg/tab one tablet twice a day</u>**. Clavulanate is a suicide inhibitor of beta-lactamase; diarrhea is its common side effect.",
+          "choiceRationales": {
+            "A": "Destroyed by the beta-lactamases of staphylococci and anaerobes.",
+            "B": "Clavulanate blocks beta-lactamase, so the combination covers Pasteurella, staphylococci and mouth anaerobes from bites.",
+            "C": "Reaches useful levels only in urine."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Male",
+            "rx": "Amoxicillin 875 mg + Clavulanic acid 125 mg/tablet",
+            "disp": "10 tablets",
+            "sig": "Take 1 tablet twice a day with meals for 5 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "amoxicillin-clavulanate"
         }
       ]
     },
@@ -47482,6 +47552,741 @@
             "sig": "Take 1 capsule twice a day for 14 days",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABS-001",
+          "subject": "PHARMA",
+          "topic": "Specific Antimicrobials",
+          "lectureLabel": "Specific Antimicrobials",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female has bacterial conjunctivitis with purulent discharge in both eyes. She wears no contact lenses. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Chloramphenicol 0.5% eye drops, 1 drop to both eyes every 2 hours while awake for 2 days, then four times a day",
+            "B": "Chloramphenicol 500 mg/cap one capsule four times a day",
+            "C": "Vancomycin 125 mg/cap one capsule four times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Chloramphenicol 0.5% eye drops, 1 drop to both eyes every 2 hours while awake for 2 days, then four times a day",
+          "rationale": "**<u>Chloramphenicol 0.5% eye drops, 1 drop to both eyes every 2 hours while awake for 2 days, then four times a day</u>**. Systemic chloramphenicol causes dose-related marrow suppression, idiosyncratic aplastic anemia and gray baby syndrome.",
+          "choiceRationales": {
+            "A": "A broad-spectrum 50S inhibitor used topically for bacterial conjunctivitis with negligible systemic exposure.",
+            "B": "Systemic use risks aplastic anemia and is not needed for conjunctivitis.",
+            "C": "Oral vancomycin is not absorbed and treats only C. difficile."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Chloramphenicol 0.5% ophthalmic solution",
+            "disp": "1 bottle (10 mL)",
+            "sig": "Instill 1 drop into each eye every 2 hours while awake for 2 days, then four times a day to finish 5 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "chloramphenicol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABS-002",
+          "subject": "PHARMA",
+          "topic": "Specific Antimicrobials",
+          "lectureLabel": "Specific Antimicrobials",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 68-year-old female has Clostridioides difficile diarrhea after a course of clindamycin. She is not severely ill. Choose the most appropriate drug and write a complete prescription good for 10 days.",
+          "choices": {
+            "A": "Vancomycin 125 mg/cap one capsule four times a day",
+            "B": "Vancomycin 1 g IV every 12 hours",
+            "C": "Clindamycin 300 mg/cap one capsule four times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Vancomycin 125 mg/cap one capsule four times a day",
+          "rationale": "**<u>Vancomycin 125 mg/cap one capsule four times a day</u>**. Oral vancomycin or fidaxomicin is first-line for C. difficile.",
+          "choiceRationales": {
+            "A": "Oral vancomycin is not absorbed and reaches high levels in the colon.",
+            "B": "IV vancomycin does not reach the colon lumen.",
+            "C": "The drug that caused the infection."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 68,
+            "sex": "Female",
+            "rx": "Vancomycin hydrochloride 125 mg/capsule",
+            "disp": "40 capsules",
+            "sig": "Take 1 capsule every 6 hours for 10 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "vancomycin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABS-003",
+          "subject": "PHARMA",
+          "topic": "Specific Antimicrobials",
+          "lectureLabel": "Specific Antimicrobials",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 22-year-old male has uncomplicated gonococcal urethritis with purulent discharge. He has no cephalosporin allergy. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "choices": {
+            "A": "Ceftriaxone 500 mg IM as a single dose",
+            "B": "Ciprofloxacin 500 mg/tab one tablet once",
+            "C": "Azithromycin 500 mg/tab one tablet once"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Ceftriaxone 500 mg IM as a single dose",
+          "rationale": "**<u>Ceftriaxone 500 mg IM as a single dose</u>**. Doxycycline is added if chlamydia is not excluded; sexual partners are treated.",
+          "choiceRationales": {
+            "A": "A third-generation cephalosporin is the recommended single-dose therapy for gonorrhea.",
+            "B": "Gonococcal resistance to fluoroquinolones is widespread.",
+            "C": "Too low a dose and resistance is rising."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 22,
+            "sex": "Male",
+            "rx": "Ceftriaxone 500 mg vial for injection",
+            "disp": "1 vial with 1% lidocaine diluent",
+            "sig": "Inject 500 mg into the gluteal muscle once at the clinic",
+            "refill": "No refill"
+          },
+          "rxDrug": "ceftriaxone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABS-004",
+          "subject": "PHARMA",
+          "topic": "Specific Antimicrobials",
+          "lectureLabel": "Specific Antimicrobials",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old female has acute bacterial sinusitis lasting 12 days. She had a mild, nonsevere rash to amoxicillin as a child. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Cephalexin 500 mg/cap one capsule four times a day",
+            "B": "Cefuroxime axetil 500 mg/tab one tablet twice a day after meals",
+            "C": "Ciprofloxacin 500 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Cefuroxime axetil 500 mg/tab one tablet twice a day after meals",
+          "rationale": "**<u>Cefuroxime axetil 500 mg/tab one tablet twice a day after meals</u>**. The axetil ester improves oral absorption, especially with food.",
+          "choiceRationales": {
+            "A": "A first-generation cephalosporin with weak H. influenzae coverage.",
+            "B": "An oral second-generation cephalosporin covers S. pneumoniae, H. influenzae and Moraxella.",
+            "C": "Weak against S. pneumoniae, the main cause of sinusitis."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Female",
+            "rx": "Cefuroxime axetil 500 mg/tablet",
+            "disp": "14 tablets",
+            "sig": "Take 1 tablet twice a day after meals for 7 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "cefuroxime"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABS-005",
+          "subject": "PHARMA",
+          "topic": "Specific Antimicrobials",
+          "lectureLabel": "Specific Antimicrobials",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old male has acute pyelonephritis with fever and flank pain but can take oral drugs. Local E. coli fluoroquinolone resistance is low. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Nitrofurantoin 100 mg/cap one capsule twice a day",
+            "B": "Clindamycin 300 mg/cap one capsule four times a day",
+            "C": "Ciprofloxacin 500 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Ciprofloxacin 500 mg/tab one tablet twice a day",
+          "rationale": "**<u>Ciprofloxacin 500 mg/tab one tablet twice a day</u>**. Fluoroquinolones can cause tendon rupture and QT prolongation; divalent cations block absorption.",
+          "choiceRationales": {
+            "A": "Does not reach kidney tissue.",
+            "B": "No gram-negative activity.",
+            "C": "A fluoroquinolone that inhibits DNA gyrase and reaches high kidney levels."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Male",
+            "rx": "Ciprofloxacin 500 mg/tablet",
+            "disp": "14 tablets",
+            "sig": "Take 1 tablet twice a day for 7 days; not with milk, antacids or iron",
+            "refill": "No refill"
+          },
+          "rxDrug": "ciprofloxacin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABS-006",
+          "subject": "PHARMA",
+          "topic": "Specific Antimicrobials",
+          "lectureLabel": "Specific Antimicrobials",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 28-year-old female has a dental abscess with facial swelling. She has a severe penicillin allergy with hives and wheeze. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Amoxicillin-clavulanate 875/125 mg/tab one tablet twice a day",
+            "B": "Ciprofloxacin 500 mg/tab one tablet twice a day",
+            "C": "Clindamycin 300 mg/cap one capsule four times a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Clindamycin 300 mg/cap one capsule four times a day",
+          "rationale": "**<u>Clindamycin 300 mg/cap one capsule four times a day</u>**. Clindamycin carries a high risk of C. difficile colitis.",
+          "choiceRationales": {
+            "A": "A penicillin, contraindicated in her allergy.",
+            "B": "Poor coverage of mouth anaerobes and streptococci.",
+            "C": "A lincosamide that covers mouth anaerobes and streptococci, used in penicillin allergy."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 28,
+            "sex": "Female",
+            "rx": "Clindamycin hydrochloride 300 mg/capsule",
+            "disp": "28 capsules",
+            "sig": "Take 1 capsule four times a day with a full glass of water for 7 days; report severe diarrhea",
+            "refill": "No refill"
+          },
+          "rxDrug": "clindamycin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABS-007",
+          "subject": "PHARMA",
+          "topic": "Specific Antimicrobials",
+          "lectureLabel": "Specific Antimicrobials",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old female is pregnant at 20 weeks with asymptomatic bacteriuria from an ampicillin-sensitive Enterococcus faecalis. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Ciprofloxacin 500 mg/tab one tablet twice a day",
+            "B": "Ampicillin 500 mg/cap one capsule four times a day on an empty stomach",
+            "C": "Tetracycline 500 mg/cap one capsule four times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Ampicillin 500 mg/cap one capsule four times a day on an empty stomach",
+          "rationale": "**<u>Ampicillin 500 mg/cap one capsule four times a day on an empty stomach</u>**. Cephalosporins do not cover enterococci, so ampicillin or amoxicillin is used.",
+          "choiceRationales": {
+            "A": "Fluoroquinolones are avoided in pregnancy.",
+            "B": "An aminopenicillin active against enterococci and safe in pregnancy.",
+            "C": "Stains fetal teeth and bone."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Female",
+            "rx": "Ampicillin 500 mg/capsule",
+            "disp": "28 capsules",
+            "sig": "Take 1 capsule every 6 hours, 1 hour before meals, for 7 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "ampicillin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABS-008",
+          "subject": "PHARMA",
+          "topic": "Specific Antimicrobials",
+          "lectureLabel": "Specific Antimicrobials",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male has H. pylori peptic ulcer disease. Local clarithromycin resistance is below 15% and he has no penicillin allergy. Choose the most appropriate drug and write a complete prescription good for 14 days.",
+          "choices": {
+            "A": "Vancomycin 125 mg/cap one capsule four times a day",
+            "B": "Doxycycline 100 mg/cap one capsule twice a day",
+            "C": "Clarithromycin 500 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Clarithromycin 500 mg/tab one tablet twice a day",
+          "rationale": "**<u>Clarithromycin 500 mg/tab one tablet twice a day</u>**. Clarithromycin inhibits CYP3A4 and interacts with statins; it can prolong the QT interval.",
+          "choiceRationales": {
+            "A": "Has no activity against H. pylori.",
+            "B": "Tetracycline, not doxycycline, is the tetracycline used in H. pylori regimens.",
+            "C": "A macrolide that is part of triple therapy against H. pylori."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Male",
+            "rx": "Clarithromycin 500 mg/tablet",
+            "disp": "28 tablets",
+            "sig": "Take 1 tablet twice a day for 14 days with amoxicillin and omeprazole",
+            "refill": "No refill"
+          },
+          "rxDrug": "clarithromycin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABS-009",
+          "subject": "PHARMA",
+          "topic": "Specific Antimicrobials",
+          "lectureLabel": "Specific Antimicrobials",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old male is going home after treatment for MRSA pneumonia and needs to finish oral therapy. He takes no SSRI. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Cephalexin 500 mg/cap one capsule four times a day",
+            "B": "Amoxicillin-clavulanate 875/125 mg/tab one tablet twice a day",
+            "C": "Linezolid 600 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Linezolid 600 mg/tab one tablet twice a day",
+          "rationale": "**<u>Linezolid 600 mg/tab one tablet twice a day</u>**. Linezolid is a weak MAO inhibitor and causes thrombocytopenia with prolonged use.",
+          "choiceRationales": {
+            "A": "A cephalosporin that cannot bind the altered PBP2a of MRSA.",
+            "B": "Clavulanate does not overcome the altered PBP2a of MRSA.",
+            "C": "An oxazolidinone that blocks the 70S initiation complex, with near-complete oral absorption against MRSA."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Male",
+            "rx": "Linezolid 600 mg/tablet",
+            "disp": "14 tablets",
+            "sig": "Take 1 tablet twice a day for 7 days; avoid large amounts of aged cheese and cured meats",
+            "refill": "No refill"
+          },
+          "rxDrug": "linezolid"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABS-010",
+          "subject": "PHARMA",
+          "topic": "Specific Antimicrobials",
+          "lectureLabel": "Specific Antimicrobials",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 1-year-old male weighing 6 kg has pertussis confirmed by PCR. Recommended dose: 40 mg/kg/day in 4 divided doses. Preparation: 200 mg/5 mL suspension. Choose the most appropriate drug and write a complete prescription good for 14 days.",
+          "choices": {
+            "A": "Erythromycin ethylsuccinate 200 mg/5 mL suspension, 1.5 mL four times a day",
+            "B": "Tetracycline 250 mg/cap one capsule four times a day",
+            "C": "Ciprofloxacin 250 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Erythromycin ethylsuccinate 200 mg/5 mL suspension, 1.5 mL four times a day",
+          "rationale": "**<u>Erythromycin ethylsuccinate 200 mg/5 mL suspension, 1.5 mL four times a day</u>**. Erythromycin in infants under 1 month is linked to pyloric stenosis, so azithromycin is preferred in neonates.",
+          "choiceRationales": {
+            "A": "A macrolide effective against Bordetella pertussis; 40 mg/kg x 6 kg = 240 mg/day.",
+            "B": "Stains teeth in young children.",
+            "C": "Not used in infants for pertussis."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 1,
+            "sex": "Male",
+            "rx": "Erythromycin ethylsuccinate 200 mg/5 mL suspension",
+            "disp": "1 bottle (100 mL)",
+            "sig": "Give 1.5 mL (60 mg) every 6 hours for 14 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "erythromycin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABS-011",
+          "subject": "PHARMA",
+          "topic": "Specific Antimicrobials",
+          "lectureLabel": "Specific Antimicrobials",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 20-year-old male has moderate inflammatory acne on his face and back. He is not allergic to tetracyclines. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Ampicillin 500 mg/cap one capsule four times a day",
+            "B": "Tetracycline 250 mg/cap one capsule twice a day on an empty stomach",
+            "C": "Chloramphenicol 500 mg/cap one capsule four times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Tetracycline 250 mg/cap one capsule twice a day on an empty stomach",
+          "rationale": "**<u>Tetracycline 250 mg/cap one capsule twice a day on an empty stomach</u>**. Tetracyclines chelate calcium and iron, cause photosensitivity, and stain teeth in children.",
+          "choiceRationales": {
+            "A": "Does not concentrate in sebaceous glands.",
+            "B": "A 30S inhibitor reduces Cutibacterium acnes and inflammation.",
+            "C": "Risks aplastic anemia, far too toxic for acne."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 20,
+            "sex": "Male",
+            "rx": "Tetracycline hydrochloride 250 mg/capsule",
+            "disp": "60 capsules",
+            "sig": "Take 1 capsule twice a day with water, 1 hour before meals; not with milk or antacids; avoid strong sun",
+            "refill": "No refill"
+          },
+          "rxDrug": "tetracycline"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABS-012",
+          "subject": "PHARMA",
+          "topic": "Specific Antimicrobials",
+          "lectureLabel": "Specific Antimicrobials",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 10-year-old female weighing 30 kg has impetigo over several areas. Recommended dose: 25 mg/kg/day in 4 divided doses. Preparation: 250 mg/5 mL suspension. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Ciprofloxacin 250 mg/tab one tablet twice a day",
+            "B": "Nitrofurantoin 25 mg/5 mL suspension, 5 mL four times a day",
+            "C": "Cephalexin 250 mg/5 mL suspension, 3.75 mL four times a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Cephalexin 250 mg/5 mL suspension, 3.75 mL four times a day",
+          "rationale": "**<u>Cephalexin 250 mg/5 mL suspension, 3.75 mL four times a day</u>**. Localized impetigo is treated with topical mupirocin; extensive cases need oral therapy.",
+          "choiceRationales": {
+            "A": "Poor staphylococcal and streptococcal coverage and avoided in children.",
+            "B": "Reaches useful levels only in the urine, not the skin.",
+            "C": "A first-generation cephalosporin covers S. aureus and S. pyogenes; 25 mg/kg x 30 kg = 750 mg/day."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 10,
+            "sex": "Female",
+            "rx": "Cephalexin 250 mg/5 mL suspension",
+            "disp": "1 bottle (120 mL)",
+            "sig": "Give 3.75 mL (187.5 mg) every 6 hours for 7 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "cephalexin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABS-013",
+          "subject": "PHARMA",
+          "topic": "Specific Antimicrobials",
+          "lectureLabel": "Specific Antimicrobials",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old male has community-acquired pneumonia with COPD and recent antibiotic use. He is well enough for outpatient care and has no QT prolongation. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Ciprofloxacin 500 mg/tab one tablet twice a day",
+            "B": "Levofloxacin 750 mg/tab one tablet once a day",
+            "C": "Nitrofurantoin 100 mg/cap one capsule twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Levofloxacin 750 mg/tab one tablet once a day",
+          "rationale": "**<u>Levofloxacin 750 mg/tab one tablet once a day</u>**. Levofloxacin and moxifloxacin are respiratory quinolones; ciprofloxacin is not.",
+          "choiceRationales": {
+            "A": "Weak against S. pneumoniae.",
+            "B": "A respiratory fluoroquinolone covers S. pneumoniae and atypicals in patients with comorbidities.",
+            "C": "Reaches useful levels only in the urine, not the lung."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Male",
+            "rx": "Levofloxacin 750 mg/tablet",
+            "disp": "5 tablets",
+            "sig": "Take 1 tablet once a day for 5 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "levofloxacin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABS-014",
+          "subject": "PHARMA",
+          "topic": "Specific Antimicrobials",
+          "lectureLabel": "Specific Antimicrobials",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 4-year-old female weighing 15 kg has acute otitis media that failed amoxicillin. Recommended dose: 40 mg/kg/day in 2 divided doses. Preparation: 250 mg/5 mL suspension. Choose the most appropriate drug and write a complete prescription good for 10 days.",
+          "choices": {
+            "A": "Amoxicillin 250 mg/5 mL suspension, 6 mL twice a day",
+            "B": "Ciprofloxacin 250 mg/tab one tablet twice a day",
+            "C": "Cefaclor 250 mg/5 mL suspension, 6 mL twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Cefaclor 250 mg/5 mL suspension, 6 mL twice a day",
+          "rationale": "**<u>Cefaclor 250 mg/5 mL suspension, 6 mL twice a day</u>**. Cefaclor is linked to serum sickness-like reactions in children.",
+          "choiceRationales": {
+            "A": "The drug that already failed.",
+            "B": "Weak against S. pneumoniae and avoided in young children.",
+            "C": "A second-generation cephalosporin with beta-lactamase stability; 40 mg/kg x 15 kg = 600 mg/day."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 4,
+            "sex": "Female",
+            "rx": "Cefaclor 250 mg/5 mL suspension",
+            "disp": "1 bottle (120 mL)",
+            "sig": "Give 6 mL (300 mg) twice a day for 10 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "cefaclor"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABS-015",
+          "subject": "PHARMA",
+          "topic": "Specific Antimicrobials",
+          "lectureLabel": "Specific Antimicrobials",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 25-year-old female has uncomplicated pyelonephritis and cannot take fluoroquinolones. She is not pregnant. Choose the most appropriate drug and write a complete prescription good for 10 days.",
+          "choices": {
+            "A": "Cefpodoxime proxetil 200 mg/tab one tablet twice a day with food",
+            "B": "Nitrofurantoin 100 mg/cap one capsule twice a day",
+            "C": "Clindamycin 300 mg/cap one capsule four times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Cefpodoxime proxetil 200 mg/tab one tablet twice a day with food",
+          "rationale": "**<u>Cefpodoxime proxetil 200 mg/tab one tablet twice a day with food</u>**. Oral beta-lactams for pyelonephritis need longer courses than fluoroquinolones.",
+          "choiceRationales": {
+            "A": "An oral third-generation cephalosporin covers E. coli in the kidney.",
+            "B": "Does not reach kidney tissue.",
+            "C": "No gram-negative activity."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 25,
+            "sex": "Female",
+            "rx": "Cefpodoxime proxetil 200 mg/tablet",
+            "disp": "20 tablets",
+            "sig": "Take 1 tablet twice a day with food for 10 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "cefpodoxime"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABS-016",
+          "subject": "PHARMA",
+          "topic": "Specific Antimicrobials",
+          "lectureLabel": "Specific Antimicrobials",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 70-year-old male has community-acquired pneumonia with suspected aspiration. He is well enough for outpatient care. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Moxifloxacin 400 mg/tab one tablet once a day",
+            "B": "Ciprofloxacin 500 mg/tab one tablet twice a day",
+            "C": "Nitrofurantoin 100 mg/cap one capsule twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Moxifloxacin 400 mg/tab one tablet once a day",
+          "rationale": "**<u>Moxifloxacin 400 mg/tab one tablet once a day</u>**. Moxifloxacin is eliminated by the liver, so it is not used for urinary infections.",
+          "choiceRationales": {
+            "A": "A respiratory fluoroquinolone with anaerobic coverage.",
+            "B": "Weak against S. pneumoniae and anaerobes.",
+            "C": "Reaches useful levels only in the urine, not the lung."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 70,
+            "sex": "Male",
+            "rx": "Moxifloxacin 400 mg/tablet",
+            "disp": "7 tablets",
+            "sig": "Take 1 tablet once a day for 7 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "moxifloxacin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABS-017",
+          "subject": "PHARMA",
+          "topic": "Specific Antimicrobials",
+          "lectureLabel": "Specific Antimicrobials",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 25-year-old female has early latent syphilis with a reactive RPR and TPPA. She has no penicillin allergy and is not pregnant. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "choices": {
+            "A": "Doxycycline 100 mg/cap one capsule twice a day for 14 days",
+            "B": "Benzathine penicillin G 2.4 million units IM as a single dose",
+            "C": "Azithromycin 500 mg/tab one tablet once"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Benzathine penicillin G 2.4 million units IM as a single dose",
+          "rationale": "**<u>Benzathine penicillin G 2.4 million units IM as a single dose</u>**. A Jarisch-Herxheimer reaction with fever may follow the first dose.",
+          "choiceRationales": {
+            "A": "A second-line option only for penicillin allergy.",
+            "B": "A depot penicillin gives low, prolonged levels that kill slow-dividing treponemes.",
+            "C": "Treponemal resistance makes it unreliable."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 25,
+            "sex": "Female",
+            "rx": "Benzathine benzylpenicillin 1.2 million units vial",
+            "disp": "2 vials",
+            "sig": "Inject 1.2 million units into each buttock (2.4 million units total) once at the clinic",
+            "refill": "No refill"
+          },
+          "rxDrug": "benzathine penicillin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABS-018",
+          "subject": "PHARMA",
+          "topic": "Specific Antimicrobials",
+          "lectureLabel": "Specific Antimicrobials",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 12-year-old male has streptococcal pharyngitis confirmed by rapid test. He has no penicillin allergy. Choose the most appropriate drug and write a complete prescription good for 10 days.",
+          "choices": {
+            "A": "Ciprofloxacin 500 mg/tab one tablet twice a day",
+            "B": "Tetracycline 250 mg/cap one capsule four times a day",
+            "C": "Phenoxymethylpenicillin 250 mg/tab two tablets twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Phenoxymethylpenicillin 250 mg/tab two tablets twice a day",
+          "rationale": "**<u>Phenoxymethylpenicillin 250 mg/tab two tablets twice a day</u>**. A full 10 days is needed to prevent rheumatic fever.",
+          "choiceRationales": {
+            "A": "Poor streptococcal coverage.",
+            "B": "Streptococcal resistance is common.",
+            "C": "Oral penicillin V is narrow and effective against S. pyogenes and prevents rheumatic fever."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 12,
+            "sex": "Male",
+            "rx": "Penicillin V potassium 250 mg/tablet",
+            "disp": "40 tablets",
+            "sig": "Take 2 tablets twice a day on an empty stomach for 10 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "phenoxymethylpenicillin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABS-019",
+          "subject": "PHARMA",
+          "topic": "Specific Antimicrobials",
+          "lectureLabel": "Specific Antimicrobials",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old female has acute otitis externa with a swollen, painful ear canal. Her eardrum is intact. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Ciprofloxacin 500 mg/tab one tablet twice a day",
+            "B": "Ofloxacin 0.3% ear drops, 10 drops to the right ear once a day",
+            "C": "Amoxicillin 500 mg/cap one capsule three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Ofloxacin 0.3% ear drops, 10 drops to the right ear once a day",
+          "rationale": "**<u>Ofloxacin 0.3% ear drops, 10 drops to the right ear once a day</u>**. Topical drops give high local levels and are the treatment of choice for otitis externa.",
+          "choiceRationales": {
+            "A": "Oral antibiotics are not needed for uncomplicated otitis externa.",
+            "B": "Topical fluoroquinolone covers Pseudomonas and S. aureus, the usual causes of otitis externa.",
+            "C": "Does not cover Pseudomonas."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Female",
+            "rx": "Ofloxacin 0.3% otic solution",
+            "disp": "1 bottle (5 mL)",
+            "sig": "Warm the bottle in the hand, lie with the ear up, and instill 10 drops once a day for 7 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "ofloxacin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABS-020",
+          "subject": "PHARMA",
+          "topic": "Specific Antimicrobials",
+          "lectureLabel": "Specific Antimicrobials",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old male with cirrhosis and ascites had spontaneous bacterial peritonitis last month. His hepatologist wants long-term prophylaxis. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Vancomycin 125 mg/cap one capsule four times a day",
+            "B": "Clindamycin 300 mg/cap one capsule four times a day",
+            "C": "Norfloxacin 400 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Norfloxacin 400 mg/tab one tablet once a day",
+          "rationale": "**<u>Norfloxacin 400 mg/tab one tablet once a day</u>**. Co-trimoxazole or ciprofloxacin are alternatives for SBP prophylaxis.",
+          "choiceRationales": {
+            "A": "Covers gram-positives, not the gram-negatives that cause SBP.",
+            "B": "No gram-negative coverage.",
+            "C": "A poorly absorbed fluoroquinolone for selective gut decontamination to prevent recurrent SBP."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Male",
+            "rx": "Norfloxacin 400 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "norfloxacin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-ABS-021",
+          "subject": "PHARMA",
+          "topic": "Specific Antimicrobials",
+          "lectureLabel": "Specific Antimicrobials",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 28-year-old male waded through floodwater in Manila 2 days ago with cuts on his feet. He is well now and his doctor wants leptospirosis prophylaxis. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "choices": {
+            "A": "Chloramphenicol 500 mg/cap one capsule four times a day",
+            "B": "Doxycycline 100 mg/cap two capsules once",
+            "C": "Amoxicillin 500 mg/cap one capsule three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Doxycycline 100 mg/cap two capsules once",
+          "rationale": "**<u>Doxycycline 100 mg/cap two capsules once</u>**. High-risk or continuous exposure needs 200 mg weekly until exposure ends.",
+          "choiceRationales": {
+            "A": "Too toxic for prophylaxis.",
+            "B": "Single-dose doxycycline is the DOH-recommended prophylaxis for moderate-risk flood exposure.",
+            "C": "Used to treat mild leptospirosis, not the single-dose prophylaxis."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 28,
+            "sex": "Male",
+            "rx": "Doxycycline hyclate 100 mg/capsule",
+            "disp": "2 capsules",
+            "sig": "Take 2 capsules (200 mg) once with a full glass of water, sitting up",
+            "refill": "No refill"
+          },
+          "rxDrug": "doxycycline prophylaxis"
         }
       ]
     },

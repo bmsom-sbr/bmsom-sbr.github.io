@@ -28217,6 +28217,356 @@
             "sig": "Take 1 tablet once a day in the morning",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-STE-001",
+          "subject": "PHARMA",
+          "topic": "Adrenocorticosteroids",
+          "lectureLabel": "Adrenocorticosteroids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 3-year-old male weighing 14 kg has croup with a barking cough and stridor only when crying. Recommended dose: 0.15 mg/kg once. Preparation: 0.5 mg/5 mL elixir. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "choices": {
+            "A": "Hydrocortisone 10 mg/tab one tablet three times a day for 5 days",
+            "B": "Fludrocortisone 0.1 mg/tab one tablet once a day",
+            "C": "Dexamethasone 0.5 mg/5 mL elixir, 21 mL as a single dose"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Dexamethasone 0.5 mg/5 mL elixir, 21 mL as a single dose",
+          "rationale": "**<u>Dexamethasone 0.5 mg/5 mL elixir, 21 mL as a single dose</u>**. Dexamethasone has no mineralocorticoid activity and a long biologic half-life, so one dose is enough for mild croup.",
+          "choiceRationales": {
+            "A": "Short-acting and needs many doses; a single long-acting dose is standard.",
+            "B": "A mineralocorticoid with almost no anti-inflammatory action.",
+            "C": "A long-acting glucocorticoid reduces airway swelling in croup for 36 to 72 hours with one dose; 0.15 mg/kg x 14 kg = 2.1 mg = 21 mL."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 3,
+            "sex": "Male",
+            "rx": "Dexamethasone 0.5 mg/5 mL oral elixir",
+            "disp": "1 bottle (30 mL)",
+            "sig": "Give 21 mL (2.1 mg) by mouth once",
+            "refill": "No refill"
+          },
+          "rxDrug": "dexamethasone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-STE-002",
+          "subject": "PHARMA",
+          "topic": "Adrenocorticosteroids",
+          "lectureLabel": "Adrenocorticosteroids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old female has a flare of multiple sclerosis with optic neuritis. Her neurologist prefers high-dose oral steroid instead of IV infusions. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Fludrocortisone 0.1 mg/tab one tablet once a day",
+            "B": "Hydrocortisone 10 mg/tab one tablet three times a day",
+            "C": "Methylprednisolone 16 mg/tab eight tablets once a day in the morning"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Methylprednisolone 16 mg/tab eight tablets once a day in the morning",
+          "rationale": "**<u>Methylprednisolone 16 mg/tab eight tablets once a day in the morning</u>**. High-dose steroids speed recovery from MS relapses but do not change long-term disability.",
+          "choiceRationales": {
+            "A": "A mineralocorticoid with no effect on MS relapses.",
+            "B": "Too weak at this dose and has strong mineralocorticoid effects.",
+            "C": "An intermediate-acting glucocorticoid with little mineralocorticoid effect that shortens MS relapses."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Female",
+            "rx": "Methylprednisolone 16 mg/tablet",
+            "disp": "40 tablets",
+            "sig": "Take 8 tablets (128 mg) once a day in the morning with food for 5 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "methylprednisolone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-STE-003",
+          "subject": "PHARMA",
+          "topic": "Adrenocorticosteroids",
+          "lectureLabel": "Adrenocorticosteroids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male has chronic plaque psoriasis on both elbows and knees. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "choices": {
+            "A": "Desonide 0.05% cream, apply twice a day",
+            "B": "Betamethasone dipropionate 0.05% cream, apply twice a day",
+            "C": "Fludrocortisone 0.1 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Betamethasone dipropionate 0.05% cream, apply twice a day",
+          "rationale": "**<u>Betamethasone dipropionate 0.05% cream, apply twice a day</u>**. Potent topical steroids are avoided on the face and skin folds because of atrophy.",
+          "choiceRationales": {
+            "A": "A low-potency steroid too weak for thick plaques.",
+            "B": "A potent topical glucocorticoid reduces thick plaques on the extensor surfaces.",
+            "C": "A systemic mineralocorticoid with no role in psoriasis."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Male",
+            "rx": "Betamethasone dipropionate 0.05% cream",
+            "disp": "1 tube (15 g)",
+            "sig": "Apply a thin layer to the plaques twice a day for 2 weeks; not on the face",
+            "refill": "No refill"
+          },
+          "rxDrug": "betamethasone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-STE-004",
+          "subject": "PHARMA",
+          "topic": "Adrenocorticosteroids",
+          "lectureLabel": "Adrenocorticosteroids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 6-year-old female weighing 20 kg has an acute asthma exacerbation that improved after salbutamol in the clinic. Recommended dose: 1 mg/kg/day once a day. Preparation: 15 mg/5 mL syrup. Choose the most appropriate drug and write a complete prescription good for 3 days.",
+          "choices": {
+            "A": "Fludrocortisone 0.1 mg/tab one tablet once a day",
+            "B": "Prednisolone 15 mg/5 mL syrup, 6.7 mL once a day",
+            "C": "Triamcinolone 0.1% cream, apply twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Prednisolone 15 mg/5 mL syrup, 6.7 mL once a day",
+          "rationale": "**<u>Prednisolone 15 mg/5 mL syrup, 6.7 mL once a day</u>**. Prednisolone does not need liver activation, unlike prednisone, and is preferred in liver disease.",
+          "choiceRationales": {
+            "A": "A mineralocorticoid with no effect on asthma inflammation.",
+            "B": "The active form of prednisone, given as a syrup to children; 1 mg/kg x 20 kg = 20 mg.",
+            "C": "A topical steroid cannot treat an asthma attack."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 6,
+            "sex": "Female",
+            "rx": "Prednisolone 15 mg/5 mL oral syrup",
+            "disp": "1 bottle (30 mL)",
+            "sig": "Give 6.7 mL (20 mg) by mouth once a day in the morning for 3 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "prednisolone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-STE-005",
+          "subject": "PHARMA",
+          "topic": "Adrenocorticosteroids",
+          "lectureLabel": "Adrenocorticosteroids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old female has a painful inflamed trigger finger. Her orthopedist plans a local injection at the clinic. Choose the most appropriate drug and write a complete prescription good for one day.",
+          "choices": {
+            "A": "Fludrocortisone 0.1 mg/tab one tablet once a day",
+            "B": "Triamcinolone acetonide 40 mg/mL injection, 10 mg into the tendon sheath",
+            "C": "Cortisone 25 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Triamcinolone acetonide 40 mg/mL injection, 10 mg into the tendon sheath",
+          "rationale": "**<u>Triamcinolone acetonide 40 mg/mL injection, 10 mg into the tendon sheath</u>**. Local triamcinolone can cause skin atrophy and depigmentation at the site.",
+          "choiceRationales": {
+            "A": "A mineralocorticoid with no local anti-inflammatory use.",
+            "B": "A long-acting depot glucocorticoid reduces tendon sheath inflammation locally.",
+            "C": "A weak oral steroid that is not given into tendons."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Female",
+            "rx": "Triamcinolone acetonide 40 mg/mL vial",
+            "disp": "1 vial (1 mL)",
+            "sig": "Inject 0.25 mL (10 mg) into the tendon sheath once at the clinic",
+            "refill": "No refill"
+          },
+          "rxDrug": "triamcinolone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-STE-006",
+          "subject": "PHARMA",
+          "topic": "Adrenocorticosteroids",
+          "lectureLabel": "Adrenocorticosteroids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old female has Cushing disease with severe hypercortisolism while waiting for pituitary surgery. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Dexamethasone 0.5 mg/tab one tablet once a day",
+            "B": "Prednisone 20 mg/tab one tablet once a day",
+            "C": "Metyrapone 250 mg/cap two capsules three times a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Metyrapone 250 mg/cap two capsules three times a day",
+          "rationale": "**<u>Metyrapone 250 mg/cap two capsules three times a day</u>**. Metyrapone raises 11-deoxycortisol and androgens, causing hypertension and hirsutism.",
+          "choiceRationales": {
+            "A": "A glucocorticoid would worsen her Cushing syndrome.",
+            "B": "A glucocorticoid would worsen her Cushing syndrome.",
+            "C": "It inhibits 11-beta-hydroxylase and blocks cortisol synthesis."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Female",
+            "rx": "Metyrapone 250 mg/capsule",
+            "disp": "180 capsules",
+            "sig": "Take 2 capsules three times a day with milk or food; cortisol is checked weekly",
+            "refill": "No refill"
+          },
+          "rxDrug": "metyrapone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-STE-007",
+          "subject": "PHARMA",
+          "topic": "Adrenocorticosteroids",
+          "lectureLabel": "Adrenocorticosteroids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old male has thick lichenified hand eczema that did not improve with a medium-potency steroid. Choose the most appropriate drug and write a complete prescription good for 2 weeks.",
+          "choices": {
+            "A": "Desonide 0.05% cream, apply twice a day",
+            "B": "Hydrocortisone 10 mg/tab one tablet three times a day",
+            "C": "Clobetasol propionate 0.05% ointment, apply twice a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Clobetasol propionate 0.05% ointment, apply twice a day",
+          "rationale": "**<u>Clobetasol propionate 0.05% ointment, apply twice a day</u>**. Super-potent steroids are limited to 2 weeks and 50 g a week to avoid adrenal suppression.",
+          "choiceRationales": {
+            "A": "A low-potency steroid too weak for lichenified skin.",
+            "B": "Systemic treatment is not needed for localized eczema.",
+            "C": "A super-potent topical steroid penetrates thick lichenified skin."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Male",
+            "rx": "Clobetasol propionate 0.05% ointment",
+            "disp": "1 tube (15 g)",
+            "sig": "Apply a thin layer twice a day for no more than 2 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "clobetasol"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-STE-008",
+          "subject": "PHARMA",
+          "topic": "Adrenocorticosteroids",
+          "lectureLabel": "Adrenocorticosteroids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old male has primary adrenal insufficiency. Hydrocortisone is out of stock and his doctor switches to cortisone acetate. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Cortisone acetate 25 mg/tab one tablet in the morning and half a tablet in the afternoon",
+            "B": "Dexamethasone 0.5 mg/tab one tablet once a day",
+            "C": "Metyrapone 250 mg/cap one capsule once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Cortisone acetate 25 mg/tab one tablet in the morning and half a tablet in the afternoon",
+          "rationale": "**<u>Cortisone acetate 25 mg/tab one tablet in the morning and half a tablet in the afternoon</u>**. Replacement steroid doses are doubled during illness (sick-day rules) to prevent adrenal crisis.",
+          "choiceRationales": {
+            "A": "A prodrug converted to cortisol in the liver, replacing cortisol with some mineralocorticoid action.",
+            "B": "Has no mineralocorticoid action and does not mimic daily cortisol rhythm.",
+            "C": "Blocks cortisol synthesis and would cause adrenal crisis."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Male",
+            "rx": "Cortisone acetate 25 mg/tablet",
+            "disp": "45 tablets",
+            "sig": "Take 1 tablet on waking and half a tablet at 2 PM; double the dose during fever",
+            "refill": "No refill"
+          },
+          "rxDrug": "cortisone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-STE-009",
+          "subject": "PHARMA",
+          "topic": "Adrenocorticosteroids",
+          "lectureLabel": "Adrenocorticosteroids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old female had surgery for adrenocortical carcinoma. Her oncologist starts adjuvant therapy. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Dexamethasone 0.5 mg/tab one tablet once a day",
+            "B": "Mitotane 500 mg/tab two tablets three times a day with meals",
+            "C": "Fludrocortisone 0.1 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Mitotane 500 mg/tab two tablets three times a day with meals",
+          "rationale": "**<u>Mitotane 500 mg/tab two tablets three times a day with meals</u>**. Mitotane causes adrenal insufficiency, so glucocorticoid replacement is needed.",
+          "choiceRationales": {
+            "A": "A glucocorticoid that does not treat carcinoma.",
+            "B": "An adrenolytic drug destroys adrenocortical cells and reduces recurrence.",
+            "C": "A mineralocorticoid replacement, not an antitumor drug."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Female",
+            "rx": "Mitotane 500 mg/tablet",
+            "disp": "180 tablets",
+            "sig": "Take 2 tablets three times a day with fatty meals; steroid replacement is needed",
+            "refill": "No refill"
+          },
+          "rxDrug": "mitotane"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-STE-010",
+          "subject": "PHARMA",
+          "topic": "Adrenocorticosteroids",
+          "lectureLabel": "Adrenocorticosteroids",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 1-year-old female has atopic dermatitis on her cheeks. Choose the most appropriate drug and write a complete prescription good for one week.",
+          "choices": {
+            "A": "Clobetasol 0.05% ointment, apply twice a day",
+            "B": "Desonide 0.05% cream, apply twice a day",
+            "C": "Betamethasone 0.05% cream, apply twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Desonide 0.05% cream, apply twice a day",
+          "rationale": "**<u>Desonide 0.05% cream, apply twice a day</u>**. Low-potency steroids are chosen for the face, folds and infants.",
+          "choiceRationales": {
+            "A": "A super-potent steroid that causes atrophy on infant facial skin.",
+            "B": "A low-potency topical steroid safe for facial skin in infants.",
+            "C": "A potent steroid too strong for the face."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 1,
+            "sex": "Female",
+            "rx": "Desonide 0.05% cream",
+            "disp": "1 tube (15 g)",
+            "sig": "Apply a thin layer to the affected areas twice a day for up to 7 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "desonide"
         }
       ]
     },
@@ -29350,6 +29700,391 @@
             "sig": "Take 1 tablet twice a day after meals",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DMD-001",
+          "subject": "PHARMA",
+          "topic": "DMARDS",
+          "lectureLabel": "DMARDS",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old female has rheumatoid arthritis that did not respond to methotrexate and a TNF inhibitor. Her screening for TB and hepatitis B is negative. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Hydroxychloroquine 200 mg/tab one tablet twice a day",
+            "B": "Prednisone 20 mg/tab one tablet once a day for months",
+            "C": "Tocilizumab 162 mg/0.9 mL prefilled syringe, inject subcutaneously every week"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Tocilizumab 162 mg/0.9 mL prefilled syringe, inject subcutaneously every week",
+          "rationale": "**<u>Tocilizumab 162 mg/0.9 mL prefilled syringe, inject subcutaneously every week</u>**. Tocilizumab raises lipids and liver enzymes and can mask fever and CRP in infection.",
+          "choiceRationales": {
+            "A": "A mild DMARD too weak after failure of a biologic.",
+            "B": "Long-term steroids cause serious harm.",
+            "C": "An anti-IL-6 receptor antibody blocks IL-6 signaling."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Female",
+            "rx": "Tocilizumab 162 mg/0.9 mL prefilled syringe",
+            "disp": "4 syringes",
+            "sig": "Inject 162 mg under the skin once a week",
+            "refill": "No refill"
+          },
+          "rxDrug": "tocilizumab"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DMD-002",
+          "subject": "PHARMA",
+          "topic": "DMARDS",
+          "lectureLabel": "DMARDS",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old male has active rheumatoid arthritis despite methotrexate and adalimumab. Screening for TB is negative. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Abatacept 125 mg/mL prefilled syringe, inject subcutaneously every week",
+            "B": "Infliximab 100 mg vial, IV every 8 weeks",
+            "C": "Hydroxychloroquine 200 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Abatacept 125 mg/mL prefilled syringe, inject subcutaneously every week",
+          "rationale": "**<u>Abatacept 125 mg/mL prefilled syringe, inject subcutaneously every week</u>**. Abatacept is not combined with TNF inhibitors because of infection risk.",
+          "choiceRationales": {
+            "A": "A CTLA-4-Ig fusion protein blocks CD80/86 costimulation of T cells.",
+            "B": "Another TNF inhibitor after TNF failure, and IV only.",
+            "C": "A mild antimalarial DMARD that is too weak after methotrexate and a TNF inhibitor failed."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Male",
+            "rx": "Abatacept 125 mg/mL prefilled syringe",
+            "disp": "4 syringes",
+            "sig": "Inject 125 mg under the skin once a week",
+            "refill": "No refill"
+          },
+          "rxDrug": "abatacept"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DMD-003",
+          "subject": "PHARMA",
+          "topic": "DMARDS",
+          "lectureLabel": "DMARDS",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old female has rheumatoid arthritis not controlled on methotrexate 20 mg weekly. TB screening is negative. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Sulfasalazine 500 mg/tab one tablet twice a day",
+            "B": "Fludrocortisone 0.1 mg/tab one tablet once a day",
+            "C": "Etanercept 50 mg/mL prefilled pen, inject subcutaneously every week"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Etanercept 50 mg/mL prefilled pen, inject subcutaneously every week",
+          "rationale": "**<u>Etanercept 50 mg/mL prefilled pen, inject subcutaneously every week</u>**. TNF inhibitors reactivate latent TB, so screening is mandatory.",
+          "choiceRationales": {
+            "A": "A conventional DMARD; she needs escalation to a biologic.",
+            "B": "A mineralocorticoid with no disease-modifying effect on arthritis.",
+            "C": "A soluble TNF receptor fusion protein binds TNF-alpha and TNF-beta."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Female",
+            "rx": "Etanercept 50 mg/mL prefilled pen",
+            "disp": "4 pens",
+            "sig": "Inject 50 mg under the skin once a week",
+            "refill": "No refill"
+          },
+          "rxDrug": "etanercept"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DMD-004",
+          "subject": "PHARMA",
+          "topic": "DMARDS",
+          "lectureLabel": "DMARDS",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male has rheumatoid arthritis and cannot tolerate methotrexate because of mouth ulcers. He has no liver disease. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Azathioprine 50 mg/tab one tablet once a day",
+            "B": "Leflunomide 20 mg/tab one tablet once a day",
+            "C": "Prednisone 20 mg/tab one tablet once a day for months"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Leflunomide 20 mg/tab one tablet once a day",
+          "rationale": "**<u>Leflunomide 20 mg/tab one tablet once a day</u>**. Leflunomide is teratogenic and persists for years; cholestyramine washout is used before pregnancy.",
+          "choiceRationales": {
+            "A": "Less effective in rheumatoid arthritis.",
+            "B": "A dihydroorotate dehydrogenase inhibitor blocks pyrimidine synthesis in lymphocytes.",
+            "C": "Long-term steroids cause serious harm."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Male",
+            "rx": "Leflunomide 20 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day; liver tests monthly for 6 months",
+            "refill": "No refill"
+          },
+          "rxDrug": "leflunomide"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DMD-005",
+          "subject": "PHARMA",
+          "topic": "DMARDS",
+          "lectureLabel": "DMARDS",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old female has severe psoriasis flaring quickly. Her blood pressure and kidney function are normal. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Cyclosporine 100 mg/cap one capsule twice a day",
+            "B": "Hydroxychloroquine 200 mg/tab one tablet twice a day",
+            "C": "Betamethasone 0.05% cream, apply twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Cyclosporine 100 mg/cap one capsule twice a day",
+          "rationale": "**<u>Cyclosporine 100 mg/cap one capsule twice a day</u>**. Cyclosporine causes nephrotoxicity, hypertension, gum hyperplasia and hirsutism; grapefruit raises its level.",
+          "choiceRationales": {
+            "A": "A calcineurin inhibitor blocks IL-2 production and T-cell activation.",
+            "B": "An antimalarial that can trigger psoriasis flares.",
+            "C": "Topical steroids are inadequate for severe widespread psoriasis."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Female",
+            "rx": "Cyclosporine (modified) 100 mg/capsule",
+            "disp": "60 capsules",
+            "sig": "Take 1 capsule twice a day at the same times; blood pressure and creatinine checked every 2 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "cyclosporine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DMD-006",
+          "subject": "PHARMA",
+          "topic": "DMARDS",
+          "lectureLabel": "DMARDS",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 30-year-old male has HLA-B27 related peripheral arthritis of the knees with ulcerative colitis. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Sulfasalazine 500 mg EC/tab two tablets twice a day",
+            "B": "Etanercept 50 mg pen once a week",
+            "C": "Hydroxychloroquine 200 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Sulfasalazine 500 mg EC/tab two tablets twice a day",
+          "rationale": "**<u>Sulfasalazine 500 mg EC/tab two tablets twice a day</u>**. Sulfasalazine causes reversible oligospermia and is avoided in sulfa allergy and G6PD deficiency.",
+          "choiceRationales": {
+            "A": "A 5-ASA and sulfapyridine prodrug treats both peripheral arthritis and colitis.",
+            "B": "Does not treat inflammatory bowel disease.",
+            "C": "Treats joint disease but has no effect on ulcerative colitis."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 30,
+            "sex": "Male",
+            "rx": "Sulfasalazine 500 mg enteric-coated tablet",
+            "disp": "120 tablets",
+            "sig": "Take 2 tablets twice a day with food; urine may turn orange",
+            "refill": "No refill"
+          },
+          "rxDrug": "sulfasalazine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DMD-007",
+          "subject": "PHARMA",
+          "topic": "DMARDS",
+          "lectureLabel": "DMARDS",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old female with lupus nephritis has finished induction and needs maintenance. Her TPMT activity is normal. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Azathioprine 50 mg/tab two tablets once a day",
+            "B": "Sulfasalazine 500 mg/tab one tablet twice a day",
+            "C": "Leflunomide 20 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Azathioprine 50 mg/tab two tablets once a day",
+          "rationale": "**<u>Azathioprine 50 mg/tab two tablets once a day</u>**. Allopurinol blocks azathioprine breakdown by xanthine oxidase and causes severe marrow suppression.",
+          "choiceRationales": {
+            "A": "A purine analog prodrug suppresses lymphocyte proliferation.",
+            "B": "Not used for lupus nephritis.",
+            "C": "Not standard maintenance for lupus nephritis."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Female",
+            "rx": "Azathioprine 50 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 2 tablets once a day after food; blood counts checked every 2 weeks at first",
+            "refill": "No refill"
+          },
+          "rxDrug": "azathioprine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DMD-008",
+          "subject": "PHARMA",
+          "topic": "DMARDS",
+          "lectureLabel": "DMARDS",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 35-year-old male has ankylosing spondylitis not controlled by two NSAIDs. TB screening is negative. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Methotrexate 2.5 mg/tab six tablets once a week",
+            "B": "Adalimumab 40 mg/0.4 mL prefilled pen, inject subcutaneously every 2 weeks",
+            "C": "Sulfasalazine 500 mg/tab two tablets twice a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Adalimumab 40 mg/0.4 mL prefilled pen, inject subcutaneously every 2 weeks",
+          "rationale": "**<u>Adalimumab 40 mg/0.4 mL prefilled pen, inject subcutaneously every 2 weeks</u>**. Conventional DMARDs do not work for axial spondyloarthritis; TNF inhibitors do.",
+          "choiceRationales": {
+            "A": "Does not help axial spondyloarthritis.",
+            "B": "A fully human anti-TNF-alpha antibody.",
+            "C": "Does not help axial disease."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 35,
+            "sex": "Male",
+            "rx": "Adalimumab 40 mg/0.4 mL prefilled pen",
+            "disp": "2 pens",
+            "sig": "Inject 40 mg under the skin every 2 weeks",
+            "refill": "No refill"
+          },
+          "rxDrug": "adalimumab"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DMD-009",
+          "subject": "PHARMA",
+          "topic": "DMARDS",
+          "lectureLabel": "DMARDS",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 58-year-old female has rheumatoid arthritis not controlled on methotrexate. She has no clotting history and does not smoke. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Hydroxychloroquine 200 mg/tab one tablet twice a day",
+            "B": "Baricitinib 4 mg/tab one tablet once a day",
+            "C": "Fludrocortisone 0.1 mg/tab one tablet once a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Baricitinib 4 mg/tab one tablet once a day",
+          "rationale": "**<u>Baricitinib 4 mg/tab one tablet once a day</u>**. JAK inhibitors raise the risk of herpes zoster, clots and cardiovascular events.",
+          "choiceRationales": {
+            "A": "A mild DMARD too weak to control arthritis that methotrexate failed to control.",
+            "B": "A JAK1/JAK2 inhibitor blocks cytokine signaling.",
+            "C": "A mineralocorticoid with no disease-modifying effect on arthritis."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 58,
+            "sex": "Female",
+            "rx": "Baricitinib 4 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take 1 tablet once a day",
+            "refill": "No refill"
+          },
+          "rxDrug": "baricitinib"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DMD-010",
+          "subject": "PHARMA",
+          "topic": "DMARDS",
+          "lectureLabel": "DMARDS",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 28-year-old female has lupus nephritis class IV. She uses effective contraception. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Mycophenolate mofetil 500 mg/tab two tablets twice a day",
+            "B": "Hydroxychloroquine 200 mg/tab one tablet twice a day",
+            "C": "Sulfasalazine 500 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Mycophenolate mofetil 500 mg/tab two tablets twice a day",
+          "rationale": "**<u>Mycophenolate mofetil 500 mg/tab two tablets twice a day</u>**. Mycophenolate is teratogenic and causes diarrhea and leukopenia.",
+          "choiceRationales": {
+            "A": "It inhibits inosine monophosphate dehydrogenase, blocking guanine synthesis in lymphocytes.",
+            "B": "Background therapy only, not induction for nephritis.",
+            "C": "No role in lupus nephritis."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 28,
+            "sex": "Female",
+            "rx": "Mycophenolate mofetil 500 mg/tablet",
+            "disp": "120 tablets",
+            "sig": "Take 2 tablets twice a day on an empty stomach; use contraception",
+            "refill": "No refill"
+          },
+          "rxDrug": "mycophenolate"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-DMD-011",
+          "subject": "PHARMA",
+          "topic": "DMARDS",
+          "lectureLabel": "DMARDS",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 42-year-old male has psoriatic arthritis not controlled by methotrexate and prefers monthly injections. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Hydroxychloroquine 200 mg/tab one tablet twice a day",
+            "B": "Prednisone 20 mg/tab one tablet once a day",
+            "C": "Golimumab 50 mg/0.5 mL prefilled pen, inject subcutaneously once a month"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Golimumab 50 mg/0.5 mL prefilled pen, inject subcutaneously once a month",
+          "rationale": "**<u>Golimumab 50 mg/0.5 mL prefilled pen, inject subcutaneously once a month</u>**. Golimumab is dosed once a month, the least frequent of the subcutaneous TNF inhibitors.",
+          "choiceRationales": {
+            "A": "An antimalarial that can trigger psoriasis flares.",
+            "B": "Long-term steroids can cause a psoriasis flare when stopped.",
+            "C": "A human anti-TNF-alpha antibody given monthly."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 42,
+            "sex": "Male",
+            "rx": "Golimumab 50 mg/0.5 mL prefilled pen",
+            "disp": "1 pen",
+            "sig": "Inject 50 mg under the skin once a month on the same date",
+            "refill": "No refill"
+          },
+          "rxDrug": "golimumab"
         }
       ]
     },
@@ -30653,6 +31388,181 @@
             "sig": "Take 1 tablet once a day",
             "refill": "No refill"
           }
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GOU-001",
+          "subject": "PHARMA",
+          "topic": "Anti-Gout",
+          "lectureLabel": "Anti-Gout",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 55-year-old male has an acute gout flare in his big toe that started 6 hours ago. He has peptic ulcer disease and normal kidney function. Choose the most appropriate drug and write a complete prescription good for 3 days.",
+          "choices": {
+            "A": "Colchicine 500 mcg/tab two tablets now, then one tablet after 1 hour, then one tablet twice a day",
+            "B": "Allopurinol 100 mg/tab one tablet once a day",
+            "C": "Probenecid 500 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Colchicine 500 mcg/tab two tablets now, then one tablet after 1 hour, then one tablet twice a day",
+          "rationale": "**<u>Colchicine 500 mcg/tab two tablets now, then one tablet after 1 hour, then one tablet twice a day</u>**. Colchicine works best within 12 hours of onset; diarrhea is the main side effect.",
+          "choiceRationales": {
+            "A": "It binds tubulin and blocks neutrophil migration into the joint; early low-dose use works and spares the stomach.",
+            "B": "Starting urate-lowering therapy during a flare does not treat it.",
+            "C": "A uricosuric that does not treat the acute flare."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 55,
+            "sex": "Male",
+            "rx": "Colchicine 500 mcg/tablet",
+            "disp": "9 tablets",
+            "sig": "Take 2 tablets now and 1 tablet after 1 hour, then 1 tablet twice a day until the flare settles",
+            "refill": "No refill"
+          },
+          "rxDrug": "colchicine"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GOU-002",
+          "subject": "PHARMA",
+          "topic": "Anti-Gout",
+          "lectureLabel": "Anti-Gout",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 45-year-old male has recurrent gout with low urinary uric acid excretion (underexcretor). He cannot tolerate allopurinol or febuxostat. He has no kidney stones and normal kidney function. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Probenecid 500 mg/tab half a tablet twice a day",
+            "B": "Colchicine 500 mcg/tab one tablet twice a day",
+            "C": "Indomethacin 25 mg/cap one capsule three times a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Probenecid 500 mg/tab half a tablet twice a day",
+          "rationale": "**<u>Probenecid 500 mg/tab half a tablet twice a day</u>**. Aspirin blocks probenecid action; high fluid intake prevents uric acid stones.",
+          "choiceRationales": {
+            "A": "A uricosuric that blocks URAT1 reabsorption in the proximal tubule.",
+            "B": "Prevents flares but does not lower uric acid.",
+            "C": "Treats flares but does not lower uric acid."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 45,
+            "sex": "Male",
+            "rx": "Probenecid 500 mg/tablet",
+            "disp": "30 tablets",
+            "sig": "Take half a tablet twice a day for 1 week, then 1 tablet twice a day; drink at least 2 liters of water daily",
+            "refill": "No refill"
+          },
+          "rxDrug": "probenecid"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GOU-003",
+          "subject": "PHARMA",
+          "topic": "Anti-Gout",
+          "lectureLabel": "Anti-Gout",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 50-year-old male has an acute gout flare in the knee. He has no ulcer or kidney disease. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Indomethacin 50 mg/cap one capsule three times a day",
+            "B": "Allopurinol 100 mg/tab one tablet once a day",
+            "C": "Probenecid 500 mg/tab one tablet twice a day"
+          },
+          "correctAnswer": "A",
+          "correctAnswerText": "Indomethacin 50 mg/cap one capsule three times a day",
+          "rationale": "**<u>Indomethacin 50 mg/cap one capsule three times a day</u>**. Indomethacin causes headache and GI irritation; it is also used to close a patent ductus arteriosus.",
+          "choiceRationales": {
+            "A": "A potent NSAID that quickly reduces acute gouty inflammation.",
+            "B": "Does not treat the acute flare.",
+            "C": "Does not treat the acute flare."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 50,
+            "sex": "Male",
+            "rx": "Indomethacin 50 mg/capsule",
+            "disp": "15 capsules",
+            "sig": "Take 1 capsule three times a day with food for 5 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "indomethacin"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GOU-004",
+          "subject": "PHARMA",
+          "topic": "Anti-Gout",
+          "lectureLabel": "Anti-Gout",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 60-year-old female has chronic gout as an underexcretor and cannot take xanthine oxidase inhibitors. Her kidney function is normal. Choose the most appropriate drug and write a complete prescription good for one month.",
+          "choices": {
+            "A": "Colchicine 500 mcg/tab one tablet twice a day",
+            "B": "Sulfinpyrazone 100 mg/tab one tablet twice a day",
+            "C": "Indomethacin 50 mg/cap one capsule three times a day"
+          },
+          "correctAnswer": "B",
+          "correctAnswerText": "Sulfinpyrazone 100 mg/tab one tablet twice a day",
+          "rationale": "**<u>Sulfinpyrazone 100 mg/tab one tablet twice a day</u>**. Sulfinpyrazone, like probenecid, is ineffective in kidney failure.",
+          "choiceRationales": {
+            "A": "Does not lower uric acid.",
+            "B": "A uricosuric that also inhibits platelets.",
+            "C": "Does not lower uric acid."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 60,
+            "sex": "Female",
+            "rx": "Sulfinpyrazone 100 mg/tablet",
+            "disp": "60 tablets",
+            "sig": "Take 1 tablet twice a day with meals; drink plenty of water",
+            "refill": "No refill"
+          },
+          "rxDrug": "sulfinpyrazone"
+        },
+        {
+          "id": "GEN-PHARMA-RXL-GOU-005",
+          "subject": "PHARMA",
+          "topic": "Anti-Gout",
+          "lectureLabel": "Anti-Gout",
+          "questionType": "MCQ",
+          "stem": "PRESCRIPTION\n\nA 40-year-old male has gouty arthritis pain in the ankle and cannot take indomethacin because of headaches. Choose the most appropriate drug and write a complete prescription good for 5 days.",
+          "choices": {
+            "A": "Allopurinol 100 mg/tab one tablet once a day",
+            "B": "Probenecid 500 mg/tab one tablet twice a day",
+            "C": "Tolmetin 400 mg/tab one tablet three times a day"
+          },
+          "correctAnswer": "C",
+          "correctAnswerText": "Tolmetin 400 mg/tab one tablet three times a day",
+          "rationale": "**<u>Tolmetin 400 mg/tab one tablet three times a day</u>**. Tolmetin is a pyrrole acetic acid NSAID related to indomethacin.",
+          "choiceRationales": {
+            "A": "Does not treat the acute flare.",
+            "B": "Does not treat the acute flare.",
+            "C": "An acetic acid NSAID reduces acute inflammation."
+          },
+          "questionBankCategory": "GENERATED",
+          "origin": "GENERATED",
+          "generationSource": "Written by Claude for a drug asked in this lesson's samplex questions, in the format of the Batch 2029 2nd Shifting Exam prescription item (Items 96-100)",
+          "bookTitle": "Katzung's Basic & Clinical Pharmacology",
+          "bookEdition": "16e",
+          "rxPad": {
+            "age": 40,
+            "sex": "Male",
+            "rx": "Tolmetin sodium 400 mg/tablet",
+            "disp": "15 tablets",
+            "sig": "Take 1 tablet three times a day with food for 5 days",
+            "refill": "No refill"
+          },
+          "rxDrug": "tolmetin"
         }
       ]
     },

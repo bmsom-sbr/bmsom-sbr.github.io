@@ -4585,6 +4585,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-197",
+   "edition": "MOCK-RECALLS",
+   "item": 197,
+   "discipline": "Pharmacology",
+   "topic": "GPCR desensitization",
+   "stem": "Repeated agonist exposure in cultured cells elicits progressively smaller cAMP responses despite unchanged receptor gene expression. Phosphorylation of the activated receptor recruits a protein that blocks further G-protein coupling. Which protein is recruited?",
+   "choices": {
+    "A": "Calmodulin",
+    "B": "Beta-arrestin",
+    "C": "Adenylate cyclase",
+    "D": "Protein phosphatase 1"
+   },
+   "key": "B",
+   "rationale": "Phosphorylated GPCRs recruit **<u>beta-arrestin</u>**, which uncouples the receptor from its G protein and can facilitate internalization.",
+   "perChoice": {
+    "A": "Calmodulin is a calcium-binding signaling protein.",
+    "B": "Beta-arrestin mediates uncoupling of phosphorylated GPCRs.",
+    "C": "Adenylate cyclase is an effector enzyme that generates cAMP.",
+    "D": "Protein phosphatase 1 removes phosphate groups from substrates."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-198",
+   "edition": "MOCK-RECALLS",
+   "item": 198,
+   "discipline": "Biochemistry",
+   "topic": "Lysosomal enzyme targeting",
+   "stem": "Cultured fibroblasts from a child with a storage disorder synthesize normal amounts of acid hydrolases but secrete most of them into the medium instead of delivering them to lysosomes. Which carbohydrate modification is deficient?",
+   "choices": {
+    "A": "N-linked glycosylation in the ER",
+    "B": "Sialic acid addition to glycoproteins",
+    "C": "O-linked glycosylation of mucins",
+    "D": "Mannose-6-phosphate tagging"
+   },
+   "key": "D",
+   "rationale": "Lysosomal hydrolases require **<u>mannose-6-phosphate tagging</u>** in the Golgi for receptor-mediated delivery to lysosomes. Failure causes secretion of lysosomal enzymes.",
+   "perChoice": {
+    "A": "N-linked glycosylation provides carbohydrate chains but does not specify the missing lysosomal sorting signal.",
+    "B": "Terminal sialylation is not the requisite lysosomal address label.",
+    "C": "O-linked mucin glycosylation is unrelated to sorting of lysosomal hydrolases.",
+    "D": "Mannose-6-phosphate is the sorting signal for lysosomal hydrolases."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-199",
+   "edition": "MOCK-RECALLS",
+   "item": 199,
+   "discipline": "Physiology",
+   "topic": "Compensation in metabolic acidosis",
+   "stem": "An arterial sample from an individual with primary metabolic acidosis shows a bicarbonate concentration of 12 mEq/L. If respiratory compensation is appropriate, which PaCO2 is closest to the expected value?",
+   "choices": {
+    "A": "26 mm Hg",
+    "B": "16 mm Hg",
+    "C": "36 mm Hg",
+    "D": "46 mm Hg"
+   },
+   "key": "A",
+   "rationale": "Winter's formula estimates PaCO2 = 1.5 × bicarbonate + 8 ± 2, giving **<u>26 mm Hg</u>**.",
+   "perChoice": {
+    "A": "26 is the calculated compensatory PaCO2.",
+    "B": "16 suggests an additional respiratory alkalosis.",
+    "C": "36 suggests an additional respiratory acidosis.",
+    "D": "46 is also markedly higher than the expected compensation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-200",
+   "edition": "MOCK-RECALLS",
+   "item": 200,
+   "discipline": "Anatomy",
+   "topic": "Cavernous sinus nerve course",
+   "stem": "A lesion inside a venous sinus beside the pituitary impairs lateral eye movement. The damaged nerve runs within the sinus adjacent to the internal carotid artery rather than within its lateral wall. Which nerve was injured?",
+   "choices": {
+    "A": "Oculomotor nerve",
+    "B": "Trochlear nerve",
+    "C": "Abducens nerve",
+    "D": "Ophthalmic nerve"
+   },
+   "key": "C",
+   "rationale": "The **<u>abducens nerve</u>** passes through the cavernous sinus proper alongside the internal carotid artery and supplies lateral rectus.",
+   "perChoice": {
+    "A": "CN III runs in the lateral sinus wall and supplies most other extraocular muscles.",
+    "B": "CN IV runs in the lateral wall and supplies superior oblique.",
+    "C": "CN VI supplies lateral rectus.",
+    "D": "V1 is a sensory nerve in the lateral wall."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-201",
+   "edition": "MOCK-RECALLS",
+   "item": 201,
+   "discipline": "Microbiology",
+   "topic": "Viral reassortment",
+   "stem": "Two influenza A strains coinfect a culture of airway cells. Progeny viruses contain intact genomic segments from both parents and a novel surface antigen combination. Which mechanism produced these viruses?",
+   "choices": {
+    "A": "Reassortment",
+    "B": "Point mutation",
+    "C": "Complementation",
+    "D": "Transduction"
+   },
+   "key": "A",
+   "rationale": "Exchange of whole segments between viruses with segmented genomes is **<u>reassortment</u>**, a mechanism of influenza antigenic shift.",
+   "perChoice": {
+    "A": "Reassortment generates new combinations of intact genomic segments.",
+    "B": "Point mutation changes individual nucleotides and contributes to antigenic drift.",
+    "C": "Complementation enables one virus to supply a missing function without necessarily changing the genome.",
+    "D": "Transduction is bacteriophage-mediated DNA transfer."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-202",
+   "edition": "MOCK-RECALLS",
+   "item": 202,
+   "discipline": "Biochemistry",
+   "topic": "Purine salvage",
+   "stem": "A child's cells show reduced conversion of hypoxanthine and guanine to nucleotides. The child has dystonia, self-injury, and marked hyperuricemia. Which enzyme activity is deficient?",
+   "choices": {
+    "A": "Xanthine oxidase",
+    "B": "Adenosine deaminase",
+    "C": "Hypoxanthine-guanine phosphoribosyltransferase",
+    "D": "Ribonucleotide reductase"
+   },
+   "key": "C",
+   "rationale": "Lesch-Nyhan syndrome arises from **<u>HGPRT deficiency</u>**, impairing purine salvage and increasing uric acid formation.",
+   "perChoice": {
+    "A": "Xanthine oxidase generates uric acid; deficiency decreases its production.",
+    "B": "ADA deficiency causes toxic metabolite accumulation and immunodeficiency.",
+    "C": "HGPRT salvages hypoxanthine and guanine.",
+    "D": "Ribonucleotide reductase produces deoxyribonucleotides."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-203",
+   "edition": "MOCK-RECALLS",
+   "item": 203,
+   "discipline": "Immunology",
+   "topic": "Hereditary angioedema",
+   "stem": "Family members experience recurrent swelling without urticaria, associated with reduced complement C4. Their deficient plasma regulatory protein normally inhibits kallikrein. Which mediator of vascular permeability increases during an attack?",
+   "choices": {
+    "A": "Histamine",
+    "B": "Prostaglandin E2",
+    "C": "Leukotriene B4",
+    "D": "Bradykinin"
+   },
+   "key": "D",
+   "rationale": "In hereditary C1 inhibitor deficiency, excess kallikrein activity generates **<u>bradykinin</u>**, which increases vascular permeability.",
+   "perChoice": {
+    "A": "Histamine mediates many allergic reactions but is not the main mediator here.",
+    "B": "PGE2 participates in inflammatory pain and fever.",
+    "C": "LTB4 is a leukocyte chemoattractant.",
+    "D": "Bradykinin mediates swelling in hereditary C1 inhibitor deficiency."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-204",
+   "edition": "MOCK-RECALLS",
+   "item": 204,
+   "discipline": "Pathology",
+   "topic": "Intestinal metaplasia",
+   "stem": "A distal esophageal biopsy after years of reflux contains columnar epithelial cells with goblet cells in place of stratified squamous epithelium. There is no cytologic atypia or stromal invasion. Which cellular adaptation has occurred?",
+   "choices": {
+    "A": "Dysplasia",
+    "B": "Metaplasia",
+    "C": "Hypertrophy",
+    "D": "Hyperplasia"
+   },
+   "key": "B",
+   "rationale": "Barrett esophagus is **<u>intestinal metaplasia</u>**, the replacement of a differentiated cell type by another.",
+   "perChoice": {
+    "A": "Dysplasia involves disordered growth and cytologic atypia.",
+    "B": "Metaplasia replaces one mature epithelial type with another.",
+    "C": "Hypertrophy is increased cell size.",
+    "D": "Hyperplasia is increased cell number."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-205",
+   "edition": "MOCK-RECALLS",
+   "item": 205,
+   "discipline": "Pharmacology",
+   "topic": "Aminoglycoside uptake",
+   "stem": "An aminoglycoside effectively inhibits protein synthesis in aerobic bacteria but is inactive against obligate anaerobes despite intact ribosomal targets. Which feature explains the difference?",
+   "choices": {
+    "A": "Increased ribosomal methylation",
+    "B": "Increased peptidoglycan cross-linking",
+    "C": "Reduced energy-dependent drug uptake",
+    "D": "Reduced bacterial folate synthesis"
+   },
+   "key": "C",
+   "rationale": "Aminoglycosides require **<u>energy-dependent uptake</u>** associated with aerobic bacterial respiration; entry is inefficient in obligate anaerobes.",
+   "perChoice": {
+    "A": "Ribosomal modification can confer acquired resistance but does not explain oxygen dependence.",
+    "B": "Wall cross-linking does not explain the characteristic difference.",
+    "C": "Lack of efficient oxygen-dependent transport limits intracellular drug concentrations.",
+    "D": "Folate synthesis is not the aminoglycoside target."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-206",
+   "edition": "MOCK-RECALLS",
+   "item": 206,
+   "discipline": "Physiology",
+   "topic": "Coronary perfusion timing",
+   "stem": "Left coronary arterial flow falls during ventricular systole despite elevated aortic pressure, then rises as the left ventricle relaxes. Which mechanism accounts for the systolic reduction?",
+   "choices": {
+    "A": "Compression of intramyocardial vessels",
+    "B": "Closure of coronary arterial ostia",
+    "C": "Hypoxia-induced coronary constriction",
+    "D": "Increased coronary venous capacitance"
+   },
+   "key": "A",
+   "rationale": "Ventricular contraction **<u>compresses intramyocardial vessels</u>**, so left coronary blood flow occurs primarily during diastole.",
+   "perChoice": {
+    "A": "Compression of myocardial vessels raises resistance during systole.",
+    "B": "Coronary ostia remain patent during systole.",
+    "C": "Hypoxia generally dilates coronary resistance vessels.",
+    "D": "A change in venous capacitance is not the principal cause of this systolic flow pattern."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-207",
+   "edition": "MOCK-RECALLS",
+   "item": 207,
+   "discipline": "Biostatistics",
+   "topic": "Crossover study washout",
+   "stem": "Each participant in a crossover study receives two drugs in randomized order. An interval without either drug separates the treatment periods. Which problem is the interval designed to reduce?",
+   "choices": {
+    "A": "Allocation concealment failure",
+    "B": "Carryover of the preceding treatment",
+    "C": "Differential loss to follow-up",
+    "D": "Baseline confounding between groups"
+   },
+   "key": "B",
+   "rationale": "A **<u>washout interval</u>** lets residual effects from the preceding treatment dissipate before the next period.",
+   "perChoice": {
+    "A": "Allocation concealment is addressed at randomization.",
+    "B": "Residual treatment effects may otherwise influence the next period.",
+    "C": "Washout does not directly prevent dropout.",
+    "D": "Within-person comparisons and randomization address baseline differences."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-208",
+   "edition": "MOCK-RECALLS",
+   "item": 208,
+   "discipline": "Anatomy",
+   "topic": "Referred diaphragmatic pain",
+   "stem": "An inflammatory collection below the diaphragm irritates the central diaphragmatic pleura. Pain is perceived over the shoulder despite a normal shoulder examination. Which nerve carries the sensory input responsible?",
+   "choices": {
+    "A": "Vagus nerve",
+    "B": "Long thoracic nerve",
+    "C": "Intercostobrachial nerve",
+    "D": "Phrenic nerve"
+   },
+   "key": "D",
+   "rationale": "Central diaphragmatic sensation is carried by the **<u>phrenic nerve</u>** (C3–C5), allowing referral to cervical dermatomes near the shoulder.",
+   "perChoice": {
+    "A": "Vagal afferents do not supply the somatic sensory innervation described.",
+    "B": "The long thoracic nerve supplies serratus anterior.",
+    "C": "The intercostobrachial nerve supplies sensation to the medial upper arm.",
+    "D": "Phrenic sensory input can produce referred shoulder pain."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-209",
+   "edition": "MOCK-RECALLS",
+   "item": 209,
+   "discipline": "Microbiology",
+   "topic": "Urease buffering",
+   "stem": "A culture of motile curved bacteria from gastric mucosa rapidly raises the pH of a buffered suspension after addition of urea. Which metabolic product most directly explains the increased pH?",
+   "choices": {
+    "A": "Lactic acid",
+    "B": "Carbon monoxide",
+    "C": "Hydrogen sulfide",
+    "D": "Ammonia"
+   },
+   "key": "D",
+   "rationale": "H. pylori urease hydrolyzes urea to carbon dioxide and **<u>ammonia</u>**, which buffers acid.",
+   "perChoice": {
+    "A": "Lactic acid would lower pH.",
+    "B": "Carbon monoxide is not a urease reaction product.",
+    "C": "Hydrogen sulfide arises from other metabolic pathways.",
+    "D": "Ammonia accepts protons and raises local pH."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-210",
+   "edition": "MOCK-RECALLS",
+   "item": 210,
+   "discipline": "Hematology",
+   "topic": "Delayed hemolytic transfusion",
+   "stem": "Nine days after red cell transfusion, hemoglobin falls and unconjugated bilirubin rises. A direct antiglobulin test is positive; a minor red cell antigen antibody undetectable before transfusion is now measurable. Which mechanism best accounts for the anemia?",
+   "choices": {
+    "A": "Anamnestic IgG alloantibody response",
+    "B": "Recipient IgE binding donor plasma",
+    "C": "Mechanical red cell rupture",
+    "D": "Donor T-cell marrow infiltration"
+   },
+   "key": "A",
+   "rationale": "A **<u>secondary IgG alloantibody response</u>** to a previously encountered non-ABO red cell antigen can cause delayed extravascular hemolysis.",
+   "perChoice": {
+    "A": "Prior sensitization enables rapid antibody production after antigen re-exposure.",
+    "B": "Allergic transfusion reactions occur acutely and do not explain the antibody-mediated hemolysis.",
+    "C": "Mechanical damage would not explain the delayed emergence of an alloantibody.",
+    "D": "Graft-versus-host disease produces a distinct multisystem syndrome."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-211",
+   "edition": "MOCK-RECALLS",
+   "item": 211,
+   "discipline": "Endocrinology",
+   "topic": "Calcium sensing",
+   "stem": "In an experimental infusion, a rise in plasma ionized calcium promptly decreases parathyroid hormone secretion. Which chief-cell membrane event directly detects the increased extracellular calcium?",
+   "choices": {
+    "A": "Vitamin D receptor downregulation",
+    "B": "Activation of receptor tyrosine kinase",
+    "C": "Activation of calcium-sensing receptor",
+    "D": "Phosphate transporter internalization"
+   },
+   "key": "C",
+   "rationale": "The **<u>calcium-sensing receptor</u>** on parathyroid chief cells responds directly to extracellular ionized calcium and suppresses PTH secretion.",
+   "perChoice": {
+    "A": "Vitamin D receptors regulate transcription but are not the membrane calcium sensor.",
+    "B": "The relevant receptor is a GPCR, not a receptor tyrosine kinase.",
+    "C": "CaSR detects extracellular calcium.",
+    "D": "Renal phosphate transport changes are downstream effects of PTH."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-212",
+   "edition": "MOCK-RECALLS",
+   "item": 212,
+   "discipline": "Genetics",
+   "topic": "Splice donor site",
+   "stem": "A substitution disrupts the invariant GU dinucleotide at the beginning of an intron in a primary transcript while leaving coding exons unchanged. Which RNA-processing step is most directly affected?",
+   "choices": {
+    "A": "Polyadenylation",
+    "B": "5′ splice donor recognition",
+    "C": "Translation initiation",
+    "D": "5′ cap addition"
+   },
+   "key": "B",
+   "rationale": "The conserved GU sequence is recognized at the **<u>5′ splice donor site</u>**. Disruption can cause abnormal exon skipping or intron retention.",
+   "perChoice": {
+    "A": "Polyadenylation depends on a 3′ end processing signal.",
+    "B": "Spliceosome assembly relies on conserved intron boundary sequences.",
+    "C": "Translation initiation is downstream of RNA processing.",
+    "D": "The 5′ cap is added at the beginning of the transcript."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-213",
+   "edition": "MOCK-RECALLS",
+   "item": 213,
+   "discipline": "Renal Physiology",
+   "topic": "Tubuloglomerular feedback",
+   "stem": "Sodium chloride delivery to the macula densa abruptly increases in an isolated perfused kidney. Local purinergic signaling reduces nephron filtration despite constant systemic arterial pressure. Which vascular change mediates this feedback?",
+   "choices": {
+    "A": "Afferent arteriolar constriction",
+    "B": "Afferent arteriolar dilation",
+    "C": "Efferent arteriolar constriction",
+    "D": "Efferent arteriolar dilation"
+   },
+   "key": "A",
+   "rationale": "Macula densa sensing of elevated luminal NaCl triggers ATP/adenosine signaling and **<u>afferent arteriolar constriction</u>**, reducing GFR.",
+   "perChoice": {
+    "A": "Afferent constriction lowers glomerular capillary pressure.",
+    "B": "Afferent dilation would tend to increase GFR.",
+    "C": "Moderate efferent constriction raises glomerular capillary pressure.",
+    "D": "Efferent dilation can reduce GFR but is not the direct macula densa feedback mechanism described."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-214",
+   "edition": "MOCK-RECALLS",
+   "item": 214,
+   "discipline": "Pharmacology",
+   "topic": "Capacity-limited clearance",
+   "stem": "An enzyme responsible for drug elimination is almost completely saturated at high plasma concentrations. Doubling drug concentration causes almost no increase in its elimination rate. Which kinetic pattern predominates?",
+   "choices": {
+    "A": "First-order elimination",
+    "B": "Flow-limited filtration",
+    "C": "Exponential elimination",
+    "D": "Zero-order elimination"
+   },
+   "key": "D",
+   "rationale": "When the metabolic pathway is saturated, the rate approaches Vmax. **<u>Zero-order elimination</u>** removes a nearly constant amount per unit time.",
+   "perChoice": {
+    "A": "First-order elimination rate is proportional to concentration.",
+    "B": "The observation identifies enzyme saturation, not filtration limited by perfusion.",
+    "C": "Exponential decline is characteristic of simple first-order kinetics.",
+    "D": "At saturation, the rate is approximately constant."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-215",
+   "edition": "MOCK-RECALLS",
+   "item": 215,
+   "discipline": "Hematology",
+   "topic": "Coagulation mixing study",
+   "stem": "An isolated prolonged activated partial thromboplastin time normalizes immediately when patient plasma is mixed with pooled normal plasma. It remains normal after incubation. Which explanation best fits the result?",
+   "choices": {
+    "A": "Lupus anticoagulant",
+    "B": "Platelet adhesion defect",
+    "C": "Intrinsic coagulation factor deficiency",
+    "D": "Time-dependent factor VIII inhibitor"
+   },
+   "key": "C",
+   "rationale": "Sustained correction in a **<u>mixing study suggests coagulation factor deficiency</u>**, because normal plasma supplies the missing factor.",
+   "perChoice": {
+    "A": "Lupus anticoagulants often fail to correct appropriately in mixing studies.",
+    "B": "Platelet adhesion defects usually do not prolong aPTT.",
+    "C": "An intrinsic pathway factor is replenished by normal plasma.",
+    "D": "A time-dependent factor VIII inhibitor may show prolongation after incubation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-216",
+   "edition": "MOCK-RECALLS",
+   "item": 216,
+   "discipline": "Behavioral Science",
+   "topic": "Negative reinforcement",
+   "stem": "A student frequently checks a schedule to relieve an uncomfortable feeling of uncertainty. After each check, the feeling briefly disappears, and checking becomes more frequent. Which learning process is illustrated?",
+   "choices": {
+    "A": "Positive punishment",
+    "B": "Negative reinforcement",
+    "C": "Positive reinforcement",
+    "D": "Negative punishment"
+   },
+   "key": "B",
+   "rationale": "**<u>Negative reinforcement</u>** increases a behavior by removing an aversive stimulus following the behavior.",
+   "perChoice": {
+    "A": "Positive punishment reduces behavior by adding an aversive stimulus.",
+    "B": "Removing discomfort increases checking behavior.",
+    "C": "Positive reinforcement adds a desirable stimulus to strengthen behavior.",
+    "D": "Negative punishment reduces behavior by removing a desirable stimulus."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
   }
  ]
 }

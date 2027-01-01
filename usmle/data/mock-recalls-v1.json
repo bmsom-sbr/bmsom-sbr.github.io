@@ -5065,6 +5065,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-217",
+   "edition": "MOCK-RECALLS",
+   "item": 217,
+   "discipline": "Hematology",
+   "topic": "Fetal hemoglobin and sickling",
+   "stem": "A disease-modifying therapy changes the globin composition of newly formed erythrocytes, reducing intracellular polymer formation during deoxygenation despite persistence of a beta-globin mutation. Increased production of which globin chain accounts for this benefit?",
+   "choices": {
+    "A": "Alpha globin",
+    "B": "Delta globin",
+    "C": "Gamma globin",
+    "D": "Beta globin"
+   },
+   "key": "C",
+   "rationale": "Hydroxyurea raises HbF, which contains **<u>gamma globin</u>** and reduces deoxygenated HbS polymerization.",
+   "perChoice": {
+    "A": "Alpha chains occur in both HbS and HbF.",
+    "B": "Delta chains are components of HbA2.",
+    "C": "Gamma chains form HbF, which inhibits sickle hemoglobin polymerization.",
+    "D": "Beta-S globin carries the pathogenic substitution."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-218",
+   "edition": "MOCK-RECALLS",
+   "item": 218,
+   "discipline": "Anatomy",
+   "topic": "External superior laryngeal nerve",
+   "stem": "Following ligation of vessels near the superior thyroid pole, a singer has difficulty producing high-pitched notes but retains vocal fold abduction. Which muscle is most likely weakened?",
+   "choices": {
+    "A": "Posterior cricoarytenoid",
+    "B": "Cricothyroid",
+    "C": "Lateral cricoarytenoid",
+    "D": "Vocalis"
+   },
+   "key": "B",
+   "rationale": "The external branch of the superior laryngeal nerve supplies the **<u>cricothyroid</u>**, which tenses the vocal folds to raise pitch.",
+   "perChoice": {
+    "A": "Posterior cricoarytenoid abducts the vocal folds and is supplied by the recurrent laryngeal nerve.",
+    "B": "Cricothyroid receives external superior laryngeal innervation and increases tension.",
+    "C": "Lateral cricoarytenoid adducts the vocal folds and has recurrent laryngeal innervation.",
+    "D": "Vocalis fine-tunes tension and receives recurrent laryngeal innervation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-219",
+   "edition": "MOCK-RECALLS",
+   "item": 219,
+   "discipline": "Microbiology",
+   "topic": "Bacterial quorum sensing",
+   "stem": "A bacterial population produces a diffusible small molecule at a constant rate per cell. In dilute culture, the molecule is insufficient to activate a transcription factor. As the population becomes dense, its concentration triggers coordinated expression of extracellular matrix genes. What is this regulatory process?",
+   "choices": {
+    "A": "Phase variation",
+    "B": "Lysogenic conversion",
+    "C": "Catabolite repression",
+    "D": "Quorum sensing"
+   },
+   "key": "D",
+   "rationale": "**<u>Quorum sensing</u>** coordinates bacterial gene expression in response to population density via secreted signaling molecules called autoinducers.",
+   "perChoice": {
+    "A": "Phase variation switches expression of particular genes, often through reversible genetic changes.",
+    "B": "Lysogenic conversion changes bacterial phenotype through prophage genes.",
+    "C": "Catabolite repression prioritizes utilization of preferred carbon sources.",
+    "D": "Accumulated autoinducer signals cell density and coordinates gene expression."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-220",
+   "edition": "MOCK-RECALLS",
+   "item": 220,
+   "discipline": "Biostatistics",
+   "topic": "Prevalence and predictive values",
+   "stem": "An assay with unchanged sensitivity and specificity is used initially in a hospital referral population, then in a lower-prevalence community population. Which difference is expected in the community?",
+   "choices": {
+    "A": "Lower positive predictive value",
+    "B": "Higher positive predictive value",
+    "C": "Lower specificity",
+    "D": "Higher sensitivity"
+   },
+   "key": "A",
+   "rationale": "With fixed sensitivity and specificity, lower prevalence results in **<u>lower positive predictive value</u>**, because a greater proportion of positive results are false positives.",
+   "perChoice": {
+    "A": "Less prevalent disease reduces the proportion of positive tests that represent true disease.",
+    "B": "Higher prevalence, not lower prevalence, generally raises PPV.",
+    "C": "Specificity is held constant in the scenario.",
+    "D": "Sensitivity is held constant in the scenario."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-221",
+   "edition": "MOCK-RECALLS",
+   "item": 221,
+   "discipline": "Endocrinology",
+   "topic": "Estrogen and thyroid hormone binding",
+   "stem": "Several weeks after estrogen exposure, a patient's total serum thyroxine is increased, while free thyroxine and TSH remain normal. Which change accounts for this steady-state pattern?",
+   "choices": {
+    "A": "Reduced thyroid peroxidase activity",
+    "B": "Increased thyroxine-binding globulin",
+    "C": "Increased thyrotropin-releasing hormone action",
+    "D": "Reduced peripheral thyroid hormone clearance"
+   },
+   "key": "B",
+   "rationale": "Estrogen increases circulating **<u>thyroxine-binding globulin</u>**. More T4 is bound at steady state, but free T4 and TSH normalize.",
+   "perChoice": {
+    "A": "Reduced thyroid peroxidase would impair thyroid hormone synthesis.",
+    "B": "A larger circulating binding-protein pool increases total T4.",
+    "C": "Increased TRH action would stimulate TSH, which is normal.",
+    "D": "Reduced clearance does not best explain the isolated expansion of bound T4 after estrogen exposure."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-222",
+   "edition": "MOCK-RECALLS",
+   "item": 222,
+   "discipline": "Embryology",
+   "topic": "Adrenal medulla developmental origin",
+   "stem": "Researchers label embryonic cells migrating from the dorsal neural tube. Their descendants are identified in an abdominal endocrine organ secreting catecholamines into adjacent capillaries. Which cell population carries the label?",
+   "choices": {
+    "A": "Adrenal chromaffin cells",
+    "B": "Adrenal zona glomerulosa cells",
+    "C": "Pancreatic beta cells",
+    "D": "Thyroid follicular cells"
+   },
+   "key": "A",
+   "rationale": "Chromaffin cells in the adrenal medulla derive from the **<u>neural crest</u>** and function as modified sympathetic postganglionic cells.",
+   "perChoice": {
+    "A": "Chromaffin cells originate in the neural crest.",
+    "B": "Adrenal cortex arises from mesoderm.",
+    "C": "Pancreatic endocrine cells arise from foregut endoderm.",
+    "D": "Thyroid follicular cells arise from pharyngeal endoderm."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-223",
+   "edition": "MOCK-RECALLS",
+   "item": 223,
+   "discipline": "Physiology",
+   "topic": "Hemoglobin and measured diffusing capacity",
+   "stem": "Two individuals have identical lung volumes and alveolar membrane structure, but one has substantially lower hemoglobin concentration. The unadjusted single-breath carbon monoxide diffusing capacity is reduced in that individual. Which mechanism explains the finding?",
+   "choices": {
+    "A": "Increased alveolar dead space",
+    "B": "Increased airway resistance",
+    "C": "Reduced blood uptake of carbon monoxide",
+    "D": "Reduced pulmonary capillary permeability"
+   },
+   "key": "C",
+   "rationale": "Gas transfer measured by DLCO depends on carbon monoxide binding to hemoglobin. **<u>Reduced hemoglobin availability</u>** decreases measured uptake.",
+   "perChoice": {
+    "A": "Alveolar dead space reflects ventilation without perfusion, not isolated anemia.",
+    "B": "Airway resistance does not directly quantify erythrocyte gas binding.",
+    "C": "Less hemoglobin reduces carbon monoxide binding and lowers uncorrected DLCO.",
+    "D": "Capillary membrane permeability need not be reduced in isolated anemia."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-224",
+   "edition": "MOCK-RECALLS",
+   "item": 224,
+   "discipline": "Renal Physiology",
+   "topic": "Glucose transport maximum",
+   "stem": "During graded glucose infusion at a fixed filtration rate, glucose begins appearing in urine, and tubular reabsorption eventually reaches a plateau as plasma glucose continues to rise. What accounts for the plateau?",
+   "choices": {
+    "A": "Inhibition of glomerular glucose filtration",
+    "B": "Increased distal tubular glucose secretion",
+    "C": "Decreased medullary osmotic gradient",
+    "D": "Saturation of proximal glucose transporters"
+   },
+   "key": "D",
+   "rationale": "Carrier-mediated glucose reabsorption has a finite **<u>transport maximum</u>**. Filtered glucose above the saturation range is excreted.",
+   "perChoice": {
+    "A": "Glucose remains freely filtered.",
+    "B": "Glucose is not chiefly secreted by distal tubular cells.",
+    "C": "Medullary osmolality regulates urinary concentration rather than glucose Tm.",
+    "D": "Proximal sodium-glucose transporters reach saturation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-225",
+   "edition": "MOCK-RECALLS",
+   "item": 225,
+   "discipline": "Microbiology",
+   "topic": "Cholera toxin intracellular mechanism",
+   "stem": "Enterocytes exposed to a bacterial toxin maintain elevated cAMP after extracellular stimuli are removed. The toxin ADP-ribosylates a signaling protein and blocks its intrinsic GTPase activity. Which protein remains in its activated state?",
+   "choices": {
+    "A": "Gs alpha subunit",
+    "B": "Gi alpha subunit",
+    "C": "Gq alpha subunit",
+    "D": "Ras GTPase"
+   },
+   "key": "A",
+   "rationale": "Cholera toxin ADP-ribosylates **<u>Gs alpha</u>**, inhibiting GTP hydrolysis and maintaining adenylyl cyclase activity.",
+   "perChoice": {
+    "A": "Persistent Gs activation elevates cAMP and promotes chloride secretion.",
+    "B": "Gi normally inhibits adenylyl cyclase; pertussis toxin targets Gi.",
+    "C": "Gq activates phospholipase C.",
+    "D": "Ras is a small GTPase used in growth signal transduction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-226",
+   "edition": "MOCK-RECALLS",
+   "item": 226,
+   "discipline": "Genetics",
+   "topic": "Compound heterozygosity",
+   "stem": "A child with a recessive enzyme deficiency inherits a deletion in one copy of the enzyme gene from their mother and a catalytically inactivating missense variant in the other copy from their father. Neither parent has a second pathogenic variant. Which term describes the child's disease genotype?",
+   "choices": {
+    "A": "Hemizygosity",
+    "B": "Uniparental disomy",
+    "C": "Somatic mosaicism",
+    "D": "Compound heterozygosity"
+   },
+   "key": "D",
+   "rationale": "**<u>Compound heterozygosity</u>** means two different pathogenic variants affect the two copies of the same gene, in trans.",
+   "perChoice": {
+    "A": "Hemizygosity indicates only one copy of a locus is present; the child has two distinct inherited alleles.",
+    "B": "Uniparental disomy describes both homologs or chromosome segments inherited from one parent.",
+    "C": "Somatic mosaicism involves genetically distinct cell populations arising after fertilization.",
+    "D": "Two different pathogenic alleles inherited from opposite parents establish compound heterozygosity."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-227",
+   "edition": "MOCK-RECALLS",
+   "item": 227,
+   "discipline": "Immunology",
+   "topic": "V(D)J recombination",
+   "stem": "A child has profound deficiency of mature B and T cells with preserved natural killer cell numbers. Developing lymphocytes fail to cleave DNA at recombination signal sequences flanking antigen receptor segments. Which protein complex is defective?",
+   "choices": {
+    "A": "Terminal deoxynucleotidyl transferase",
+    "B": "RAG1/RAG2 recombinase",
+    "C": "Activation-induced cytidine deaminase",
+    "D": "DNA methyltransferase"
+   },
+   "key": "B",
+   "rationale": "**<u>RAG1 and RAG2</u>** recognize recombination signal sequences and initiate DNA cleavage for antigen receptor V(D)J recombination.",
+   "perChoice": {
+    "A": "TdT adds non-templated nucleotides after cleavage.",
+    "B": "RAG proteins initiate recombination in developing lymphocytes.",
+    "C": "AID mediates class switching and somatic hypermutation in activated B cells.",
+    "D": "DNA methyltransferases regulate methylation rather than specific antigen receptor cleavage."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-228",
+   "edition": "MOCK-RECALLS",
+   "item": 228,
+   "discipline": "Pharmacology",
+   "topic": "Membrane depolarization antibiotic",
+   "stem": "An antibiotic rapidly collapses the electrical potential of gram-positive bacterial membranes. Its insertion into the membrane is calcium-dependent, and it does not directly bind ribosomal subunits. Which drug has this mechanism?",
+   "choices": {
+    "A": "Linezolid",
+    "B": "Vancomycin",
+    "C": "Daptomycin",
+    "D": "Clindamycin"
+   },
+   "key": "C",
+   "rationale": "**<u>Daptomycin</u>** causes calcium-dependent bacterial membrane insertion and disruption of membrane potential.",
+   "perChoice": {
+    "A": "Linezolid prevents formation of the bacterial initiation complex.",
+    "B": "Vancomycin binds cell wall precursor D-Ala-D-Ala termini.",
+    "C": "Daptomycin depolarizes the bacterial cytoplasmic membrane.",
+    "D": "Clindamycin inhibits the 50S ribosomal subunit."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-229",
+   "edition": "MOCK-RECALLS",
+   "item": 229,
+   "discipline": "Pathology",
+   "topic": "Smooth muscle tumor lineage",
+   "stem": "A well-circumscribed uterine mass consists of intersecting fascicles of uniform spindle cells with eosinophilic cytoplasm, minimal mitotic activity, and no coagulative tumor cell necrosis. Which immunohistochemical marker supports the likely tumor lineage?",
+   "choices": {
+    "A": "Cytokeratin",
+    "B": "S100 protein",
+    "C": "CD45",
+    "D": "Desmin"
+   },
+   "key": "D",
+   "rationale": "The mass is consistent with leiomyoma; **<u>desmin</u>** supports muscle differentiation.",
+   "perChoice": {
+    "A": "Cytokeratin supports epithelial lineage.",
+    "B": "S100 is expressed in neural crest-derived and several other tissues.",
+    "C": "CD45 supports leukocytic lineage.",
+    "D": "Desmin is a muscle-associated intermediate filament."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-230",
+   "edition": "MOCK-RECALLS",
+   "item": 230,
+   "discipline": "Physiology",
+   "topic": "Parallel airway resistance",
+   "stem": "In a branching lung model, the smallest conducting airways have narrower individual lumens than medium-sized bronchi. Nevertheless their collective measured resistance is lower. What accounts for this observation?",
+   "choices": {
+    "A": "Large number of pathways in parallel",
+    "B": "Decreased total cross-sectional area",
+    "C": "Increased gas viscosity distally",
+    "D": "Predominance of turbulent distal flow"
+   },
+   "key": "A",
+   "rationale": "Small distal airways are arranged in numerous **<u>parallel pathways</u>**, reducing aggregate resistance despite their individual narrow lumens.",
+   "perChoice": {
+    "A": "Parallel flow pathways lower combined resistance.",
+    "B": "Total cross-sectional area increases distally.",
+    "C": "Air viscosity does not substantially change with airway generation.",
+    "D": "Lower distal flow velocity generally favors laminar flow."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-231",
+   "edition": "MOCK-RECALLS",
+   "item": 231,
+   "discipline": "Biochemistry",
+   "topic": "Hepatic ketone body utilization",
+   "stem": "During a prolonged fast, hepatocytes release acetoacetate and beta-hydroxybutyrate. Unlike extrahepatic tissues, they cannot use these molecules as a major oxidative fuel. Which enzyme is absent from hepatocytes?",
+   "choices": {
+    "A": "Mitochondrial HMG-CoA synthase",
+    "B": "Beta-hydroxybutyrate dehydrogenase",
+    "C": "Succinyl-CoA:acetoacetate CoA transferase",
+    "D": "Acetyl-CoA acetyltransferase"
+   },
+   "key": "C",
+   "rationale": "Hepatocytes lack **<u>succinyl-CoA:acetoacetate CoA transferase (SCOT)</u>**, the enzyme needed to activate acetoacetate for utilization.",
+   "perChoice": {
+    "A": "Mitochondrial HMG-CoA synthase enables hepatic ketogenesis.",
+    "B": "Beta-hydroxybutyrate dehydrogenase interconverts ketone bodies.",
+    "C": "SCOT is necessary for ketone body oxidation in extrahepatic tissues.",
+    "D": "Acetyl-CoA acetyltransferase participates in acetyl-CoA metabolism and ketogenesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-232",
+   "edition": "MOCK-RECALLS",
+   "item": 232,
+   "discipline": "Neuropharmacology",
+   "topic": "Peripheral levodopa metabolism",
+   "stem": "Levodopa is combined with a drug that poorly crosses the blood-brain barrier, reducing conversion to dopamine in peripheral tissues and improving CNS delivery. Which enzyme is inhibited by this second drug?",
+   "choices": {
+    "A": "Monoamine oxidase B",
+    "B": "Aromatic L-amino acid decarboxylase",
+    "C": "Tyrosine hydroxylase",
+    "D": "Catechol-O-methyltransferase"
+   },
+   "key": "B",
+   "rationale": "Carbidopa inhibits peripheral **<u>aromatic L-amino acid decarboxylase</u>**, reducing conversion of levodopa to dopamine before it reaches the brain.",
+   "perChoice": {
+    "A": "MAO-B inhibitors reduce dopamine catabolism rather than decarboxylation of levodopa.",
+    "B": "Carbidopa inhibits peripheral decarboxylase.",
+    "C": "Tyrosine hydroxylase forms levodopa from tyrosine.",
+    "D": "COMT inhibitors reduce methylation rather than decarboxylation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-233",
+   "edition": "MOCK-RECALLS",
+   "item": 233,
+   "discipline": "Endocrinology",
+   "topic": "Beta-cell glucose sensing",
+   "stem": "Pancreatic beta cells exposed to increasing glucose show elevated intracellular ATP, subsequent depolarization, calcium entry, and insulin exocytosis. Which membrane event initiates the depolarization?",
+   "choices": {
+    "A": "Opening ATP-sensitive potassium channels",
+    "B": "Closing voltage-gated calcium channels",
+    "C": "Opening ligand-gated chloride channels",
+    "D": "Closing ATP-sensitive potassium channels"
+   },
+   "key": "D",
+   "rationale": "Increased ATP causes **<u>closure of ATP-sensitive potassium channels</u>**, reducing K+ efflux and depolarizing the membrane.",
+   "perChoice": {
+    "A": "Increased potassium conductance generally favors hyperpolarization.",
+    "B": "Calcium channels open after depolarization to support exocytosis.",
+    "C": "Chloride channels are not the principal glucose-sensing step.",
+    "D": "KATP closure precedes depolarization and activation of voltage-gated calcium channels."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-234",
+   "edition": "MOCK-RECALLS",
+   "item": 234,
+   "discipline": "Biostatistics",
+   "topic": "Regression to the mean",
+   "stem": "Participants are recruited into an uncontrolled study because their symptom severity scores were unusually high on a single screening day. At reassessment, average scores fall even though the intervention is biologically inactive and measurement variability is unchanged. Which statistical phenomenon can account for the apparent improvement?",
+   "choices": {
+    "A": "Simpson paradox",
+    "B": "Lead-time bias",
+    "C": "Regression to the mean",
+    "D": "Berkson selection bias"
+   },
+   "key": "C",
+   "rationale": "Selection based on an extreme initial measurement makes a less extreme repeat measurement likely because of random variation. This is **<u>regression to the mean</u>**.",
+   "perChoice": {
+    "A": "Simpson paradox describes reversal of an association when combining or stratifying groups.",
+    "B": "Lead-time bias inflates survival measured from earlier diagnosis without changing the time of death.",
+    "C": "Extreme baseline measurements tend to be followed by measurements closer to their underlying average.",
+    "D": "Berkson bias arises from selection into a sample, classically hospital-based selection related to exposure and disease."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-235",
+   "edition": "MOCK-RECALLS",
+   "item": 235,
+   "discipline": "Anatomy",
+   "topic": "Femoral canal relation",
+   "stem": "A groin mass extends through the femoral ring below the inguinal ligament. The surgeon identifies the major vessel located immediately lateral to the femoral canal. Which vessel is it?",
+   "choices": {
+    "A": "Femoral vein",
+    "B": "Femoral artery",
+    "C": "Great saphenous vein",
+    "D": "Inferior epigastric artery"
+   },
+   "key": "A",
+   "rationale": "The femoral canal is the medial compartment of the femoral sheath; the **<u>femoral vein</u>** lies immediately lateral.",
+   "perChoice": {
+    "A": "The femoral vein occupies the adjacent compartment.",
+    "B": "The femoral artery lies lateral to the vein.",
+    "C": "The great saphenous vein joins the femoral vein but is not the adjacent femoral-sheath compartment.",
+    "D": "Inferior epigastric vessels are useful inguinal hernia landmarks but do not border the femoral canal laterally."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
+  },
+  {
+   "id": "mrc-236",
+   "edition": "MOCK-RECALLS",
+   "item": 236,
+   "discipline": "Behavioral Science",
+   "topic": "Decisional capacity",
+   "stem": "During counseling, a patient accurately describes the proposed intervention, its personal consequences and alternatives, and consistently communicates a choice with which the clinician disagrees. Which observation supports decision-making capacity?",
+   "choices": {
+    "A": "Agreement with the clinician's recommendation",
+    "B": "Ability to understand and reason about the decision",
+    "C": "Selection of the least risky intervention",
+    "D": "Family approval of the chosen intervention"
+   },
+   "key": "B",
+   "rationale": "Capacity involves **<u>understanding, appreciation, reasoning, and communication of a choice</u>**, not agreement with the clinician.",
+   "perChoice": {
+    "A": "A capable patient can disagree with the clinician.",
+    "B": "Understanding and reasoning support capacity for the decision.",
+    "C": "Acceptance of risk does not demonstrate incapacity.",
+    "D": "Family approval is not a requirement for the patient's capacity."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-01"
   }
  ]
 }

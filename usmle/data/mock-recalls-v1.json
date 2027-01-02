@@ -20425,6 +20425,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-857",
+   "edition": "MOCK-RECALLS",
+   "item": 857,
+   "discipline": "Pathology",
+   "topic": "BAX and BAK mitochondrial membrane permeabilization",
+   "stem": "Following irreparable DNA damage, a cultured cell releases cytochrome c from mitochondria. Which proapoptotic protein pair directly oligomerizes in the outer mitochondrial membrane to permit this release?",
+   "choices": {
+    "A": "BAX and BAK",
+    "B": "BCL-2 and BCL-XL",
+    "C": "FAS and FADD",
+    "D": "BID and caspase-8"
+   },
+   "key": "A",
+   "rationale": "**<u>BAX and BAK</u>** induce mitochondrial outer membrane permeabilization during intrinsic apoptosis.",
+   "perChoice": {
+    "A": "Correct. BAX and BAK form membrane-permeabilizing oligomers.",
+    "B": "BCL-2 and BCL-XL oppose mitochondrial permeabilization.",
+    "C": "FAS and FADD mediate death receptor signaling.",
+    "D": "Caspase-8 and BID can link the pathways but do not form the pore."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-858",
+   "edition": "MOCK-RECALLS",
+   "item": 858,
+   "discipline": "Hematology",
+   "topic": "Howell-Jolly nuclear remnants",
+   "stem": "After splenectomy, a patient's erythrocytes contain occasional discrete round basophilic inclusions. Which substance constitutes Howell-Jolly bodies?",
+   "choices": {
+    "A": "Denatured hemoglobin",
+    "B": "Iron granules",
+    "C": "Nuclear DNA remnants",
+    "D": "Ribosomal RNA aggregates"
+   },
+   "key": "C",
+   "rationale": "**<u>Howell-Jolly bodies</u>** are residual nuclear DNA normally removed by the spleen.",
+   "perChoice": {
+    "A": "Heinz bodies contain precipitated hemoglobin.",
+    "B": "Pappenheimer bodies contain iron.",
+    "C": "Correct. These are residual nuclear fragments.",
+    "D": "Basophilic stippling reflects aggregated ribosomal RNA."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-859",
+   "edition": "MOCK-RECALLS",
+   "item": 859,
+   "discipline": "Cell Biology",
+   "topic": "Receptor tyrosine kinase dimerization",
+   "stem": "A growth factor promotes dimerization of its surface receptor and reciprocal phosphorylation of tyrosine residues in the receptor's cytosolic region. Which class of receptor uses this mechanism?",
+   "choices": {
+    "A": "Ligand-gated channel",
+    "B": "Receptor tyrosine kinase",
+    "C": "G protein-coupled receptor",
+    "D": "Intracellular steroid receptor"
+   },
+   "key": "B",
+   "rationale": "**<u>Receptor tyrosine kinases</u>** undergo ligand-mediated activation and autophosphorylation.",
+   "perChoice": {
+    "A": "Ion channels alter membrane conductance.",
+    "B": "Correct. Activated kinase domains phosphorylate receptor tyrosines.",
+    "C": "GPCRs use heterotrimeric G proteins.",
+    "D": "Steroid receptors generally regulate transcription."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-860",
+   "edition": "MOCK-RECALLS",
+   "item": 860,
+   "discipline": "Microbiology",
+   "topic": "EBV LMP1 CD40 mimicry",
+   "stem": "An Epstein-Barr virus-infected B cell expresses a latent membrane protein that constitutively activates NF-kappaB by mimicking a B-cell costimulatory receptor. Which receptor signal is mimicked?",
+   "choices": {
+    "A": "CD3",
+    "B": "CD8",
+    "C": "CD28",
+    "D": "CD40"
+   },
+   "key": "D",
+   "rationale": "**<u>EBV LMP1</u>** mimics CD40 signaling, supporting B-cell activation and survival.",
+   "perChoice": {
+    "A": "CD3 is part of the T-cell receptor complex.",
+    "B": "CD8 acts as a class I MHC coreceptor.",
+    "C": "CD28 is a T-cell costimulatory receptor.",
+    "D": "Correct. LMP1 mimics aspects of activated CD40."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-861",
+   "edition": "MOCK-RECALLS",
+   "item": 861,
+   "discipline": "Anatomy",
+   "topic": "Tensor tympani V3 innervation",
+   "stem": "Motor fibers of the mandibular division of the trigeminal nerve are selectively interrupted. Which of the following middle-ear muscles loses its innervation?",
+   "choices": {
+    "A": "Tensor tympani",
+    "B": "Stapedius",
+    "C": "Posterior auricular muscle",
+    "D": "Superior auricular muscle"
+   },
+   "key": "A",
+   "rationale": "**<u>Tensor tympani</u>** is supplied by the mandibular nerve.",
+   "perChoice": {
+    "A": "Correct. V3 supplies tensor tympani.",
+    "B": "Stapedius is supplied by CN VII.",
+    "C": "Posterior auricular muscle is supplied by CN VII.",
+    "D": "Superior auricular muscle is supplied by CN VII."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-862",
+   "edition": "MOCK-RECALLS",
+   "item": 862,
+   "discipline": "Neurophysiology",
+   "topic": "AMPA rapid excitatory synaptic current",
+   "stem": "A glutamatergic cortical synapse generates a rapid postsynaptic depolarization despite pharmacologic blockade of NMDA receptors. Which receptor most directly mediates the early current?",
+   "choices": {
+    "A": "GABA-A",
+    "B": "AMPA",
+    "C": "GABA-B",
+    "D": "Muscarinic M2"
+   },
+   "key": "B",
+   "rationale": "**<u>AMPA receptors</u>** mediate rapid ionotropic glutamatergic excitation.",
+   "perChoice": {
+    "A": "GABA-A generally mediates inhibitory chloride conductance.",
+    "B": "Correct. AMPA channels rapidly pass cations.",
+    "C": "GABA-B is an inhibitory metabotropic receptor.",
+    "D": "M2 responds to acetylcholine and is metabotropic."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-863",
+   "edition": "MOCK-RECALLS",
+   "item": 863,
+   "discipline": "Pharmacology",
+   "topic": "Suvorexant orexin signaling",
+   "stem": "A hypnotic drug reduces wake-promoting signaling from hypothalamic neurons by antagonizing the receptors for their endogenous neuropeptides. Which signaling system is blocked by suvorexant?",
+   "choices": {
+    "A": "Histamine",
+    "B": "GABA",
+    "C": "Orexin",
+    "D": "Melatonin"
+   },
+   "key": "C",
+   "rationale": "**<u>Suvorexant</u>** antagonizes orexin receptors OX1R and OX2R.",
+   "perChoice": {
+    "A": "Sedating antihistamines have a different target.",
+    "B": "Benzodiazepines enhance GABA-A activity rather than blocking orexin.",
+    "C": "Correct. Orexin receptor blockade reduces wake-promoting signaling.",
+    "D": "Melatonin agonists affect sleep timing via a distinct pathway."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-864",
+   "edition": "MOCK-RECALLS",
+   "item": 864,
+   "discipline": "Embryology",
+   "topic": "Paramesonephric duct regression",
+   "stem": "Fetal Sertoli cells release a protein promoting regression of the paramesonephric ducts. Which protein is responsible?",
+   "choices": {
+    "A": "Testosterone",
+    "B": "Dihydrotestosterone",
+    "C": "Human chorionic gonadotropin",
+    "D": "Anti-Müllerian hormone"
+   },
+   "key": "D",
+   "rationale": "**<u>Anti-Müllerian hormone</u>** promotes regression of Müllerian ducts during typical male development.",
+   "perChoice": {
+    "A": "Testosterone supports Wolffian duct differentiation.",
+    "B": "DHT promotes external genital and prostate development.",
+    "C": "hCG supports fetal Leydig cell function.",
+    "D": "Correct. AMH is produced by fetal Sertoli cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-865",
+   "edition": "MOCK-RECALLS",
+   "item": 865,
+   "discipline": "Biochemistry",
+   "topic": "Biotin-dependent carboxylase cofactor",
+   "stem": "An enzyme in a hepatocyte transfers an activated carbon dioxide group to propionyl-CoA, producing methylmalonyl-CoA. Which covalently attached vitamin-derived cofactor carries carbon dioxide during this reaction?",
+   "choices": {
+    "A": "Biotin",
+    "B": "Pyridoxal phosphate",
+    "C": "Thiamine pyrophosphate",
+    "D": "Tetrahydrofolate"
+   },
+   "key": "A",
+   "rationale": "**<u>Biotin</u>** carries activated carbon dioxide in carboxylase reactions, including propionyl-CoA carboxylation.",
+   "perChoice": {
+    "A": "Correct. Biotin is the CO2-carrying cofactor of propionyl-CoA carboxylase.",
+    "B": "Pyridoxal phosphate supports amino acid reactions such as transamination.",
+    "C": "Thiamine pyrophosphate participates in oxidative decarboxylation and transketolase reactions.",
+    "D": "Tetrahydrofolate transfers other one-carbon units."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-866",
+   "edition": "MOCK-RECALLS",
+   "item": 866,
+   "discipline": "Histology",
+   "topic": "Thymic Hassall corpuscle morphology",
+   "stem": "A lymphoid organ section contains concentric eosinophilic whorls of epithelial reticular cells in the medulla, some with central keratinization. Which structure is described?",
+   "choices": {
+    "A": "Peyer patches",
+    "B": "Periarteriolar lymphoid sheaths",
+    "C": "Hassall corpuscles",
+    "D": "Primary B-cell follicles"
+   },
+   "key": "C",
+   "rationale": "**<u>Hassall corpuscles</u>** are epithelial whorls characteristic of the thymic medulla.",
+   "perChoice": {
+    "A": "Peyer patches are intestinal lymphoid aggregates.",
+    "B": "Periarteriolar lymphoid sheaths are splenic T-cell regions.",
+    "C": "Correct. These are thymic medullary epithelial structures.",
+    "D": "Primary lymphoid follicles contain predominantly naive B cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-867",
+   "edition": "MOCK-RECALLS",
+   "item": 867,
+   "discipline": "Pathology",
+   "topic": "Reed-Sternberg cell inflammatory microenvironment",
+   "stem": "A lymph-node neoplasm contains rare large atypical cells embedded among numerous small lymphocytes, eosinophils, and other nonneoplastic inflammatory cells. The large cells express CD30 and have prominent nucleoli. Which mechanism accounts for the disproportionately abundant reactive cells?",
+   "choices": {
+    "A": "Direct transformation of every infiltrating leukocyte",
+    "B": "Recruitment by tumor-derived cytokines",
+    "C": "Replacement by circulating erythroid precursors",
+    "D": "Inhibition of all local chemokine signaling"
+   },
+   "key": "B",
+   "rationale": "**<u>Tumor-derived cytokines and chemokines</u>** recruit reactive inflammatory cells in the microenvironment of classical Hodgkin lymphoma.",
+   "perChoice": {
+    "A": "Most surrounding cells are reactive rather than malignant.",
+    "B": "Correct. Neoplastic cells produce signals that recruit and shape the inflammatory infiltrate.",
+    "C": "The infiltrate is not principally erythroid precursors.",
+    "D": "Recruitment is facilitated by rather than eliminated through chemokine signaling."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-868",
+   "edition": "MOCK-RECALLS",
+   "item": 868,
+   "discipline": "Physiology",
+   "topic": "Golgi contribution to acrosome",
+   "stem": "During spermiogenesis, a membrane-bound structure containing hydrolytic enzymes forms across the anterior nuclear surface. Which organelle provides the vesicles that form this structure?",
+   "choices": {
+    "A": "Mitochondrion",
+    "B": "Nucleolus",
+    "C": "Peroxisome",
+    "D": "Golgi apparatus"
+   },
+   "key": "D",
+   "rationale": "**<u>Acrosome</u>** develops from Golgi-derived vesicles.",
+   "perChoice": {
+    "A": "Mitochondria concentrate in the sperm midpiece.",
+    "B": "The nucleolus produces ribosomal RNA.",
+    "C": "Peroxisomes are not the source of the acrosome.",
+    "D": "Correct. The Golgi produces proacrosomal vesicles."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-869",
+   "edition": "MOCK-RECALLS",
+   "item": 869,
+   "discipline": "Anatomy",
+   "topic": "Anterior vagal trunk origin",
+   "stem": "During dissection, a nerve trunk is seen on the anterior surface of the esophagus at the diaphragmatic hiatus. Which nerve contributes predominantly to this trunk after stomach rotation?",
+   "choices": {
+    "A": "Left vagus",
+    "B": "Right vagus",
+    "C": "Left phrenic",
+    "D": "Right recurrent laryngeal"
+   },
+   "key": "A",
+   "rationale": "**<u>Anterior vagal trunk</u>** derives predominantly from the left vagus.",
+   "perChoice": {
+    "A": "Correct. Stomach rotation moves left vagal fibers anteriorly.",
+    "B": "Right vagal fibers contribute mainly to the posterior trunk.",
+    "C": "The phrenic nerve supplies the diaphragm.",
+    "D": "The recurrent laryngeal nerve does not form the abdominal vagal trunk."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-870",
+   "edition": "MOCK-RECALLS",
+   "item": 870,
+   "discipline": "Pharmacology",
+   "topic": "Selegiline enzyme selectivity",
+   "stem": "A drug prolongs central dopamine action by reducing its enzymatic breakdown. Which enzyme is preferentially inhibited by selegiline at conventional doses?",
+   "choices": {
+    "A": "Catechol-O-methyltransferase",
+    "B": "Aromatic L-amino acid decarboxylase",
+    "C": "Dopamine beta-hydroxylase",
+    "D": "Monoamine oxidase B"
+   },
+   "key": "D",
+   "rationale": "**<u>Selegiline</u>** preferentially inhibits MAO-B at conventional doses.",
+   "perChoice": {
+    "A": "COMT inhibitors act on a different dopamine-related metabolic pathway.",
+    "B": "Aromatic L-amino acid decarboxylase converts levodopa to dopamine.",
+    "C": "Dopamine beta-hydroxylase converts dopamine to norepinephrine.",
+    "D": "Correct. Inhibition of MAO-B reduces dopamine breakdown."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-871",
+   "edition": "MOCK-RECALLS",
+   "item": 871,
+   "discipline": "Genetics",
+   "topic": "Somatic mosaicism after fertilization",
+   "stem": "Two skin cell populations within a single individual originate from one fertilized egg but contain distinct genotypes due to a mutation arising in an early mitotic division. Which mechanism explains the finding?",
+   "choices": {
+    "A": "Chimerism",
+    "B": "Genetic anticipation",
+    "C": "Somatic mosaicism",
+    "D": "Uniparental disomy"
+   },
+   "key": "C",
+   "rationale": "**<u>Somatic mosaicism</u>** results from postzygotic genetic changes in a subset of cells.",
+   "perChoice": {
+    "A": "Chimerism involves cells originating from different zygotes or individuals.",
+    "B": "Anticipation is progressively earlier or more severe disease across generations.",
+    "C": "Correct. Genotypically distinct cells derived from one zygote constitute mosaicism.",
+    "D": "Uniparental disomy is inheritance of both homologs from a single parent."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-872",
+   "edition": "MOCK-RECALLS",
+   "item": 872,
+   "discipline": "Pathology",
+   "topic": "Bronchiectasis airway wall destruction",
+   "stem": "A patient with recurrent lower respiratory infections has permanently widened segmental bronchi on imaging. Microscopy demonstrates chronic suppurative inflammation. Destruction of which components of the affected airway wall most directly contributes to permanent dilation?",
+   "choices": {
+    "A": "Alveolar surfactant",
+    "B": "Bronchial smooth muscle and elastic tissue",
+    "C": "Pulmonary venous valves",
+    "D": "Pleural mesothelium"
+   },
+   "key": "B",
+   "rationale": "**<u>Bronchiectasis</u>** involves permanent airway dilation related to destruction of muscular and elastic components of the airway wall, with structural cartilage damage in affected bronchi.",
+   "perChoice": {
+    "A": "Surfactant primarily reduces alveolar surface tension.",
+    "B": "Correct. Damage to the supporting bronchial wall permits permanent dilation.",
+    "C": "Pulmonary venous valves do not maintain airway caliber.",
+    "D": "Pleural mesothelium lines the pleural cavity."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-873",
+   "edition": "MOCK-RECALLS",
+   "item": 873,
+   "discipline": "Histology",
+   "topic": "Skeletal muscle triad terminal cisternae",
+   "stem": "Electron microscopy of skeletal muscle reveals a transverse tubule flanked by two terminal cisternae. Which organelle forms the cisternae?",
+   "choices": {
+    "A": "Sarcoplasmic reticulum",
+    "B": "Golgi apparatus",
+    "C": "Mitochondrial outer membrane",
+    "D": "Nuclear envelope"
+   },
+   "key": "A",
+   "rationale": "**<u>Skeletal muscle triads</u>** contain a transverse tubule and two terminal cisternae of the sarcoplasmic reticulum.",
+   "perChoice": {
+    "A": "Correct. Terminal cisternae are specialized calcium-storage regions.",
+    "B": "Golgi cisternae are not part of the triad.",
+    "C": "The mitochondrial outer membrane is not part of the triad.",
+    "D": "The nuclear envelope surrounds the nucleus."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-874",
+   "edition": "MOCK-RECALLS",
+   "item": 874,
+   "discipline": "Pharmacology",
+   "topic": "Entacapone peripheral COMT inhibition",
+   "stem": "A Parkinson disease medication reduces peripheral conversion of levodopa into 3-O-methyldopa. Which enzyme does entacapone inhibit?",
+   "choices": {
+    "A": "Tyrosine hydroxylase",
+    "B": "Monoamine oxidase A",
+    "C": "Dopamine beta-hydroxylase",
+    "D": "Catechol-O-methyltransferase"
+   },
+   "key": "D",
+   "rationale": "**<u>Entacapone</u>** inhibits peripheral COMT, reducing O-methylation of levodopa.",
+   "perChoice": {
+    "A": "Tyrosine hydroxylase converts tyrosine to levodopa.",
+    "B": "MAO-A metabolizes monoamines but does not catalyze O-methylation.",
+    "C": "Dopamine beta-hydroxylase produces norepinephrine.",
+    "D": "Correct. Entacapone directly inhibits COMT."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-875",
+   "edition": "MOCK-RECALLS",
+   "item": 875,
+   "discipline": "Biostatistics",
+   "topic": "Specificity from disease-free sample",
+   "stem": "Of 150 subjects confirmed to be free of a disease, 135 have a negative test result and 15 have a positive result. What is test specificity?",
+   "choices": {
+    "A": "10%",
+    "B": "85%",
+    "C": "90%",
+    "D": "95%"
+   },
+   "key": "C",
+   "rationale": "**<u>Specificity</u>** equals true negatives divided by all disease-free subjects: 135/150 = 90%.",
+   "perChoice": {
+    "A": "10% is the false-positive rate.",
+    "B": "85% is not the calculated true-negative proportion.",
+    "C": "Correct. 90% of disease-free subjects test negative.",
+    "D": "95% would require a larger proportion of true negatives."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-876",
+   "edition": "MOCK-RECALLS",
+   "item": 876,
+   "discipline": "Behavioral Science",
+   "topic": "Overjustification reduction of intrinsic motivation",
+   "stem": "A child who previously enjoyed drawing begins receiving prizes for completing pictures. When the prize program ends, the child draws less frequently than before it began. Which phenomenon explains the decline in intrinsic motivation?",
+   "choices": {
+    "A": "Stimulus generalization",
+    "B": "Overjustification effect",
+    "C": "Negative reinforcement",
+    "D": "Classical conditioning"
+   },
+   "key": "B",
+   "rationale": "**<u>Overjustification effect</u>** can occur when external incentives undermine the perceived intrinsic reasons for engaging in an activity.",
+   "perChoice": {
+    "A": "Generalization is responding similarly to related stimuli.",
+    "B": "Correct. External incentives can undermine intrinsic motivation.",
+    "C": "Negative reinforcement increases a behavior by removal of an aversive stimulus.",
+    "D": "Classical conditioning involves learning an association between stimuli."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

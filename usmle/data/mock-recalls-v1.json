@@ -18025,6 +18025,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-757",
+   "edition": "MOCK-RECALLS",
+   "item": 757,
+   "discipline": "Reproductive Physiology",
+   "topic": "Zona pellucida cortical granule reaction",
+   "stem": "In an experimental fertilization model, entry of the first sperm causes an oocyte to release cortical granules into the perivitelline space. Which subsequent change helps ensure normal diploid development?",
+   "choices": {
+    "A": "Inhibition of additional sperm entry",
+    "B": "Inhibition of polar body formation",
+    "C": "Activation of spermatogonial mitosis",
+    "D": "Prevention of pronuclear formation"
+   },
+   "key": "A",
+   "rationale": "**<u>Cortical granule exocytosis</u>** modifies the zona pellucida and contributes to the block to polyspermy.",
+   "perChoice": {
+    "A": "Correct. Reduced penetration by additional sperm helps maintain appropriate chromosome number.",
+    "B": "The cortical reaction does not block completion of oocyte meiosis.",
+    "C": "Spermatogonial mitosis occurs in the male gonad, not in a fertilized oocyte.",
+    "D": "Pronuclear formation is part of normal fertilization."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-758",
+   "edition": "MOCK-RECALLS",
+   "item": 758,
+   "discipline": "Histology",
+   "topic": "Zonula occludens epithelial permeability barrier",
+   "stem": "Cholangiocytes in a cultured monolayer normally prevent a fluorescent macromolecule added to their apical side from reaching the basolateral compartment. Selective loss of claudin proteins abolishes this barrier. Which structure has been disrupted?",
+   "choices": {
+    "A": "Focal adhesion",
+    "B": "Gap junction",
+    "C": "Tight junction",
+    "D": "Desmosome"
+   },
+   "key": "C",
+   "rationale": "**<u>Tight junctions</u>** formed in part by claudins restrict paracellular diffusion between epithelial cells.",
+   "perChoice": {
+    "A": "Focal adhesions connect cells to extracellular matrix via cytoskeletal attachments.",
+    "B": "Gap junctions enable direct communication between cells.",
+    "C": "Correct. Claudins regulate the paracellular barrier.",
+    "D": "Desmosomes confer mechanical cell-to-cell adhesion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-759",
+   "edition": "MOCK-RECALLS",
+   "item": 759,
+   "discipline": "Biochemistry",
+   "topic": "Hypoxanthine guanine phosphoribosyltransferase salvage",
+   "stem": "A metabolic assay measures formation of inosine monophosphate when hypoxanthine and phosphoribosyl pyrophosphate are supplied to a cell extract. Which enzyme catalyzes this salvage reaction?",
+   "choices": {
+    "A": "Adenosine deaminase",
+    "B": "Hypoxanthine-guanine phosphoribosyltransferase",
+    "C": "Xanthine oxidase",
+    "D": "Adenylosuccinate synthetase"
+   },
+   "key": "B",
+   "rationale": "**<u>HGPRT</u>** salvages hypoxanthine to IMP and guanine to GMP using PRPP.",
+   "perChoice": {
+    "A": "Adenosine deaminase converts adenosine to inosine.",
+    "B": "Correct. HGPRT transfers the phosphoribosyl group from PRPP.",
+    "C": "Xanthine oxidase participates in purine degradation.",
+    "D": "Adenylosuccinate synthetase participates in conversion of IMP to AMP."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-760",
+   "edition": "MOCK-RECALLS",
+   "item": 760,
+   "discipline": "Physiology",
+   "topic": "Prostacyclin platelet cyclic AMP",
+   "stem": "An endothelial-derived lipid mediator binds receptors on platelets, producing higher intracellular cyclic AMP concentrations and inhibiting aggregation. Which mediator is responsible?",
+   "choices": {
+    "A": "Thromboxane A2",
+    "B": "Leukotriene B4",
+    "C": "Prostaglandin F2 alpha",
+    "D": "Prostacyclin"
+   },
+   "key": "D",
+   "rationale": "**<u>Prostacyclin (PGI2)</u>** activates IP receptors, raises platelet cAMP, and inhibits platelet activation.",
+   "perChoice": {
+    "A": "Thromboxane A2 promotes platelet aggregation and vasoconstriction.",
+    "B": "Leukotriene B4 promotes leukocyte chemotaxis.",
+    "C": "PGF2 alpha principally acts on smooth muscle and other targets.",
+    "D": "Correct. Prostacyclin is a platelet aggregation inhibitor."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-761",
+   "edition": "MOCK-RECALLS",
+   "item": 761,
+   "discipline": "Molecular Biology",
+   "topic": "Spliceosome lariat branch point",
+   "stem": "A pre-messenger RNA is processed by a spliceosome. During the first transesterification reaction, the intron forms a lariat through a bond involving the 2′ hydroxyl of an internal nucleotide. Which base is found at the usual branch point?",
+   "choices": {
+    "A": "Adenine",
+    "B": "Cytosine",
+    "C": "Guanine",
+    "D": "Uracil"
+   },
+   "key": "A",
+   "rationale": "**<u>Branch-point adenosine</u>** uses its 2′ hydroxyl to attack the 5′ splice site, forming the lariat intermediate.",
+   "perChoice": {
+    "A": "Correct. Adenosine is the branch-point nucleotide.",
+    "B": "Cytosine is not the usual branch-point base.",
+    "C": "Guanine often occurs at splice junctions but is not the typical branch-point nucleotide.",
+    "D": "Uracil is common in the polypyrimidine tract but is not the standard branch-point nucleotide."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-762",
+   "edition": "MOCK-RECALLS",
+   "item": 762,
+   "discipline": "Pharmacology",
+   "topic": "Azole interaction with fungal sterol synthesis",
+   "stem": "Fungal cells grown in a culture assay accumulate lanosterol while their ergosterol content falls after exposure to an antifungal agent. Which enzyme was most directly inhibited?",
+   "choices": {
+    "A": "Squalene epoxidase",
+    "B": "Lanosterol 14-alpha-demethylase",
+    "C": "Beta-(1,3)-D-glucan synthase",
+    "D": "Thymidylate synthase"
+   },
+   "key": "B",
+   "rationale": "**<u>Azoles</u>** inhibit fungal lanosterol 14-alpha-demethylase, disrupting ergosterol synthesis.",
+   "perChoice": {
+    "A": "Squalene epoxidase inhibition occurs earlier in sterol synthesis and causes squalene accumulation.",
+    "B": "Correct. This cytochrome P450 enzyme catalyzes a demethylation step in ergosterol biosynthesis.",
+    "C": "Glucan synthase inhibition disrupts fungal cell wall biosynthesis.",
+    "D": "Thymidylate synthase functions in nucleotide metabolism."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-763",
+   "edition": "MOCK-RECALLS",
+   "item": 763,
+   "discipline": "Microbiology",
+   "topic": "Bacterial RNA polymerase rifamycin target",
+   "stem": "A bacterial mutant remains susceptible to inhibitors of DNA gyrase and protein translation but is resistant to a drug that blocks the initiation of transcription. An alteration in which macromolecule most directly explains this resistance?",
+   "choices": {
+    "A": "30S ribosomal subunit",
+    "B": "DNA topoisomerase IV",
+    "C": "DNA-dependent RNA polymerase",
+    "D": "UDP-N-acetylmuramate ligase"
+   },
+   "key": "C",
+   "rationale": "**<u>Rifamycin resistance</u>** can result from mutations affecting the bacterial DNA-dependent RNA polymerase target.",
+   "perChoice": {
+    "A": "The 30S subunit participates in translation, not transcription.",
+    "B": "Topoisomerase IV acts in DNA topology.",
+    "C": "Correct. Rifamycins bind bacterial RNA polymerase and inhibit transcription.",
+    "D": "This enzyme participates in peptidoglycan precursor synthesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-764",
+   "edition": "MOCK-RECALLS",
+   "item": 764,
+   "discipline": "Anatomy",
+   "topic": "Thoracic duct venous termination",
+   "stem": "Lymphatic imaging demonstrates unobstructed ascent of the thoracic duct through the thorax but impaired emptying into the venous circulation at the base of the neck. Which site is its usual termination?",
+   "choices": {
+    "A": "Right internal jugular–subclavian junction",
+    "B": "Right external jugular–axillary junction",
+    "C": "Left brachiocephalic–superior vena cava junction",
+    "D": "Left internal jugular–subclavian junction"
+   },
+   "key": "D",
+   "rationale": "**<u>Thoracic duct</u>** most commonly drains into the left venous angle, where the left internal jugular and subclavian veins meet.",
+   "perChoice": {
+    "A": "The right lymphatic duct typically drains near the right venous angle.",
+    "B": "This is not the typical termination of the thoracic duct.",
+    "C": "The thoracic duct does not ordinarily terminate at the superior vena cava junction.",
+    "D": "Correct. The left venous angle is its usual termination."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-765",
+   "edition": "MOCK-RECALLS",
+   "item": 765,
+   "discipline": "Psychiatry",
+   "topic": "Anchoring bias diagnostic reasoning",
+   "stem": "During a case conference, a learner continues to favor the first diagnostic hypothesis despite accumulating contradictory test results. Which cognitive bias best explains this failure to update the initial impression?",
+   "choices": {
+    "A": "Anchoring bias",
+    "B": "Availability bias",
+    "C": "Hindsight bias",
+    "D": "Outcome bias"
+   },
+   "key": "A",
+   "rationale": "**<u>Anchoring bias</u>** is excessive reliance on an initial piece of information or hypothesis when evaluating subsequent evidence.",
+   "perChoice": {
+    "A": "Correct. The initial impression remains disproportionately influential.",
+    "B": "Availability bias favors information that is especially easy to recall.",
+    "C": "Hindsight bias makes an outcome seem more predictable after it is known.",
+    "D": "Outcome bias evaluates a decision predominantly by its result rather than its process."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-766",
+   "edition": "MOCK-RECALLS",
+   "item": 766,
+   "discipline": "Physiology",
+   "topic": "Pepsinogen conversion in gastric lumen",
+   "stem": "A gastric chief cell secretes a digestive enzyme precursor into the lumen. Which environmental condition initiates conversion of the precursor to its active proteolytic form?",
+   "choices": {
+    "A": "High luminal bicarbonate",
+    "B": "Low luminal chloride",
+    "C": "Low luminal pH",
+    "D": "High luminal calcium"
+   },
+   "key": "C",
+   "rationale": "**<u>Pepsinogen activation</u>** occurs in the acidic gastric lumen, followed by autocatalytic activation by pepsin.",
+   "perChoice": {
+    "A": "Bicarbonate neutralizes acid and does not initiate low-pH activation.",
+    "B": "Chloride depletion is not the activation mechanism.",
+    "C": "Correct. The low pH produced by gastric acid promotes pepsinogen activation.",
+    "D": "Calcium does not initiate pepsinogen conversion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-767",
+   "edition": "MOCK-RECALLS",
+   "item": 767,
+   "discipline": "Pathology",
+   "topic": "Epiphyseal growth plate hypertrophic zone",
+   "stem": "A growth plate sample shows markedly enlarged chondrocytes arranged in longitudinal columns immediately before cartilage matrix calcification. Which histologic zone is represented?",
+   "choices": {
+    "A": "Resting zone",
+    "B": "Hypertrophic zone",
+    "C": "Proliferative zone",
+    "D": "Ossification zone"
+   },
+   "key": "B",
+   "rationale": "**<u>Hypertrophic zone</u>** contains enlarged chondrocytes preceding mineralization of the cartilage matrix.",
+   "perChoice": {
+    "A": "Resting chondrocytes are relatively small and dispersed.",
+    "B": "Correct. Chondrocytes enlarge in this zone.",
+    "C": "The proliferative zone features dividing flattened chondrocytes in columns.",
+    "D": "The ossification zone is associated with bone deposition on residual cartilage spicules."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-768",
+   "edition": "MOCK-RECALLS",
+   "item": 768,
+   "discipline": "Immunology",
+   "topic": "Complement C5b initiation of terminal pathway",
+   "stem": "Complement activation produces a fragment that associates with C6 and initiates assembly of the membrane attack complex. Which complement fragment initially binds C6?",
+   "choices": {
+    "A": "C3a",
+    "B": "C3b",
+    "C": "C5a",
+    "D": "C5b"
+   },
+   "key": "D",
+   "rationale": "**<u>C5b</u>** recruits C6 and C7, followed by C8 and multiple C9 molecules, to initiate membrane attack complex assembly.",
+   "perChoice": {
+    "A": "C3a is an anaphylatoxin.",
+    "B": "C3b acts as an opsonin and contributes to convertase assembly.",
+    "C": "C5a is a potent chemoattractant and anaphylatoxin.",
+    "D": "Correct. C5b initiates terminal complement complex assembly."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-769",
+   "edition": "MOCK-RECALLS",
+   "item": 769,
+   "discipline": "Cell Biology",
+   "topic": "Vimentin mesenchymal differentiation",
+   "stem": "An uncharacterized cultured cell expresses an intermediate filament commonly found in fibroblasts and other cells of mesenchymal origin. Which protein is most consistent with this lineage?",
+   "choices": {
+    "A": "Vimentin",
+    "B": "Desmin",
+    "C": "Neurofilament",
+    "D": "Cytokeratin"
+   },
+   "key": "A",
+   "rationale": "**<u>Vimentin</u>** is a common intermediate filament marker of mesenchymal cells.",
+   "perChoice": {
+    "A": "Correct. Vimentin is widely expressed in mesenchymal cell types.",
+    "B": "Desmin is characteristic of muscle cells.",
+    "C": "Neurofilaments are neuronal intermediate filaments.",
+    "D": "Cytokeratins are characteristic of epithelial cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-770",
+   "edition": "MOCK-RECALLS",
+   "item": 770,
+   "discipline": "Endocrinology",
+   "topic": "Cyclic ovarian inhibin B production",
+   "stem": "During the early follicular phase, ovarian follicles release a peptide that preferentially suppresses pituitary FSH secretion. Which peptide accounts for this feedback?",
+   "choices": {
+    "A": "Activin A",
+    "B": "Anti-Müllerian hormone",
+    "C": "Insulin-like growth factor 1",
+    "D": "Inhibin B"
+   },
+   "key": "D",
+   "rationale": "**<u>Inhibin B</u>** produced by granulosa cells during the follicular phase selectively reduces FSH secretion.",
+   "perChoice": {
+    "A": "Activin generally stimulates FSH synthesis and secretion.",
+    "B": "Anti-Müllerian hormone participates in regulation of follicular recruitment.",
+    "C": "IGF-1 supports growth and steroidogenic responses but is not the selective pituitary feedback peptide here.",
+    "D": "Correct. Inhibin B suppresses FSH."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-771",
+   "edition": "MOCK-RECALLS",
+   "item": 771,
+   "discipline": "Neurophysiology",
+   "topic": "Olfactory receptor cyclic nucleotide channel",
+   "stem": "An odorant activates a G protein-coupled receptor on an olfactory sensory neuron. Adenylyl cyclase produces a second messenger that opens cyclic nucleotide-gated channels. Which messenger directly activates those channels?",
+   "choices": {
+    "A": "IP3",
+    "B": "DAG",
+    "C": "cAMP",
+    "D": "cGMP"
+   },
+   "key": "C",
+   "rationale": "**<u>Olfactory transduction</u>** commonly uses Golf-mediated adenylyl cyclase activation and cAMP-gated cation channels.",
+   "perChoice": {
+    "A": "IP3 commonly promotes calcium release from intracellular stores.",
+    "B": "DAG commonly activates protein kinase C.",
+    "C": "Correct. cAMP activates olfactory cyclic nucleotide-gated channels in the canonical pathway.",
+    "D": "cGMP is especially important in retinal phototransduction, not this adenylyl cyclase pathway."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-772",
+   "edition": "MOCK-RECALLS",
+   "item": 772,
+   "discipline": "Pharmacology",
+   "topic": "Mannitol osmotic diuresis characteristics",
+   "stem": "A freely filtered compound remains largely within the tubular lumen because it is poorly reabsorbed. Which effect on water movement directly explains its diuretic action?",
+   "choices": {
+    "A": "Increased distal water permeability",
+    "B": "Reduced tubular water reabsorption",
+    "C": "Increased collecting duct aquaporin insertion",
+    "D": "Reduced glomerular filtration of water"
+   },
+   "key": "B",
+   "rationale": "**<u>Osmotic diuresis</u>** from mannitol raises tubular fluid osmolality and opposes passive water reabsorption.",
+   "perChoice": {
+    "A": "Increasing water permeability generally facilitates reabsorption when an osmotic gradient exists.",
+    "B": "Correct. More water remains in tubular fluid.",
+    "C": "Aquaporin insertion supports water reabsorption rather than osmotic diuresis.",
+    "D": "Reduced glomerular filtration is not the defining mechanism."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-773",
+   "edition": "MOCK-RECALLS",
+   "item": 773,
+   "discipline": "Anatomy",
+   "topic": "Hepatoduodenal ligament portal triad relationships",
+   "stem": "During an anatomical dissection of the free edge of the lesser omentum, two structures are identified anterior to a large thin-walled vein. Which structure lies posterior to the other components of the portal triad?",
+   "choices": {
+    "A": "Portal vein",
+    "B": "Proper hepatic artery",
+    "C": "Common bile duct",
+    "D": "Cystic duct"
+   },
+   "key": "A",
+   "rationale": "**<u>Portal vein</u>** lies posterior to the proper hepatic artery and common bile duct in the hepatoduodenal ligament.",
+   "perChoice": {
+    "A": "Correct. The large posterior vessel in the triad is the portal vein.",
+    "B": "The proper hepatic artery usually lies anterior and to the left.",
+    "C": "The common bile duct usually lies anterior and to the right.",
+    "D": "The cystic duct joins the common hepatic duct and is not the posterior portal triad component."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-774",
+   "edition": "MOCK-RECALLS",
+   "item": 774,
+   "discipline": "Biostatistics",
+   "topic": "Bonferroni adjustment family-wise error",
+   "stem": "A laboratory compares each of ten biomarkers between two groups using ten separate hypothesis tests. To keep the family-wise type I error probability at or below 0.05, investigators use a Bonferroni correction. What significance threshold should they use for each test?",
+   "choices": {
+    "A": "0.50",
+    "B": "0.10",
+    "C": "0.05",
+    "D": "0.005"
+   },
+   "key": "D",
+   "rationale": "**<u>Bonferroni correction</u>** divides the family-wise significance level by the number of comparisons: 0.05/10 = 0.005.",
+   "perChoice": {
+    "A": "This multiplies instead of dividing the family-wise significance level.",
+    "B": "This exceeds the intended family-wise significance level.",
+    "C": "This is the unadjusted significance level.",
+    "D": "Correct. The threshold is 0.005 for each of ten tests."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-775",
+   "edition": "MOCK-RECALLS",
+   "item": 775,
+   "discipline": "Genetics",
+   "topic": "Conditional expression incomplete penetrance",
+   "stem": "Four relatives carry the same pathogenic variant inherited from one affected parent. Three show the characteristic clinical findings, while one remains unaffected despite being beyond the usual age of onset. Which concept describes the unaffected carrier?",
+   "choices": {
+    "A": "Variable expressivity",
+    "B": "Allelic heterogeneity",
+    "C": "Incomplete penetrance",
+    "D": "Genomic imprinting"
+   },
+   "key": "C",
+   "rationale": "**<u>Incomplete penetrance</u>** occurs when some individuals with a disease-associated genotype lack the associated phenotype.",
+   "perChoice": {
+    "A": "Variable expressivity describes differences in severity or manifestations among affected carriers.",
+    "B": "Allelic heterogeneity involves different variants in the same gene causing disease.",
+    "C": "Correct. A carrier may fail to exhibit the associated phenotype.",
+    "D": "Imprinting involves parent-of-origin-dependent gene expression."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-776",
+   "edition": "MOCK-RECALLS",
+   "item": 776,
+   "discipline": "Biostatistics",
+   "topic": "Type II error detection",
+   "stem": "A trial evaluates a genuinely effective intervention but does not reject the null hypothesis because the study lacks sufficient statistical power. Which statistical error has occurred?",
+   "choices": {
+    "A": "Type I error",
+    "B": "Type II error",
+    "C": "Confounding error",
+    "D": "Measurement calibration error"
+   },
+   "key": "B",
+   "rationale": "**<u>Type II error</u>** is failure to reject a false null hypothesis. Power equals one minus the probability of a type II error.",
+   "perChoice": {
+    "A": "A type I error rejects a true null hypothesis.",
+    "B": "Correct. The true effect was missed.",
+    "C": "Confounding distorts an association through a third factor.",
+    "D": "Calibration error is a systematic measurement problem, not this hypothesis-testing error."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

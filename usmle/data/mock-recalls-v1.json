@@ -18985,6 +18985,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-797",
+   "edition": "MOCK-RECALLS",
+   "item": 797,
+   "discipline": "Neurophysiology",
+   "topic": "Otolith utricular horizontal acceleration",
+   "stem": "A stationary subject seated in an upright chair begins moving horizontally in a straight line. Sensory hair cells detect the initial acceleration without a change in angular velocity. Which structure is primarily responsible?",
+   "choices": {
+    "A": "Utricular macula",
+    "B": "Posterior semicircular canal",
+    "C": "Spiral organ",
+    "D": "Crista of the anterior canal"
+   },
+   "key": "A",
+   "rationale": "**<u>Utricular macula</u>** detects predominantly horizontal linear acceleration and head tilt relative to gravity.",
+   "perChoice": {
+    "A": "Correct. The utricle contains an otolith organ oriented to detect horizontal acceleration.",
+    "B": "Semicircular canals detect angular acceleration.",
+    "C": "The spiral organ transduces auditory vibrations.",
+    "D": "Cristae detect angular acceleration in semicircular canals."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-798",
+   "edition": "MOCK-RECALLS",
+   "item": 798,
+   "discipline": "Anatomy",
+   "topic": "Pterygopalatine fossa palatine nerve supply",
+   "stem": "Following local injury near the greater palatine foramen, a patient loses general sensation over much of the posterior hard palate. Which branch provides this sensation?",
+   "choices": {
+    "A": "Nasopalatine nerve",
+    "B": "Lesser palatine nerve",
+    "C": "Greater palatine nerve",
+    "D": "Inferior alveolar nerve"
+   },
+   "key": "C",
+   "rationale": "**<u>Greater palatine nerve</u>** supplies much of the posterior hard palate and palatal gingiva.",
+   "perChoice": {
+    "A": "The nasopalatine nerve supplies the anterior hard palate.",
+    "B": "Lesser palatine nerves primarily supply the soft palate.",
+    "C": "Correct. The greater palatine nerve travels through the greater palatine canal and foramen.",
+    "D": "The inferior alveolar nerve supplies mandibular teeth and related structures."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-799",
+   "edition": "MOCK-RECALLS",
+   "item": 799,
+   "discipline": "Histology",
+   "topic": "Bronchiolar club cell detoxification",
+   "stem": "An inhaled compound reaches terminal bronchioles, where nonciliated dome-shaped epithelial cells metabolize xenobiotics via cytochrome P450 enzymes. Which cell type is described?",
+   "choices": {
+    "A": "Type I pneumocyte",
+    "B": "Club cell",
+    "C": "Goblet cell",
+    "D": "Pulmonary macrophage"
+   },
+   "key": "B",
+   "rationale": "**<u>Club cells</u>** are nonciliated secretory bronchiolar epithelial cells involved in xenobiotic metabolism and epithelial maintenance.",
+   "perChoice": {
+    "A": "Type I pneumocytes form much of the alveolar gas exchange surface.",
+    "B": "Correct. Club cells participate in detoxification and release protective products.",
+    "C": "Goblet cells primarily secrete mucus.",
+    "D": "Alveolar macrophages phagocytose inhaled material and pathogens."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-800",
+   "edition": "MOCK-RECALLS",
+   "item": 800,
+   "discipline": "Physiology",
+   "topic": "Gastrocolic response to meal",
+   "stem": "A volunteer undergoes colonic manometry after an overnight fast. Immediately after eating breakfast, the frequency of high-amplitude propagated colonic contractions increases before meal contents reach the colon. Which phenomenon explains this response?",
+   "choices": {
+    "A": "Enterogastric reflex",
+    "B": "Rectoanal inhibitory reflex",
+    "C": "Migrating motor complex",
+    "D": "Gastrocolic response"
+   },
+   "key": "D",
+   "rationale": "**<u>Gastrocolic response</u>** describes increased colonic motor activity following ingestion of a meal.",
+   "perChoice": {
+    "A": "The enterogastric reflex inhibits gastric activity in response to intestinal signals.",
+    "B": "The rectoanal inhibitory reflex relaxes the internal anal sphincter in response to rectal distension.",
+    "C": "The migrating motor complex occurs primarily during fasting.",
+    "D": "Correct. Feeding stimulates colonic propulsion before newly ingested food reaches the colon."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-801",
+   "edition": "MOCK-RECALLS",
+   "item": 801,
+   "discipline": "Renal Physiology",
+   "topic": "Proximal tubular megalin cubilin endocytosis",
+   "stem": "A patient has a mutation that prevents proximal tubular epithelial cells from efficiently retrieving filtered low-molecular-weight proteins from tubular fluid. Which normal mechanism is impaired?",
+   "choices": {
+    "A": "Megalin-cubilin receptor-mediated endocytosis",
+    "B": "Aquaporin-mediated water transport",
+    "C": "Sodium-glucose cotransport",
+    "D": "Urea transporter-mediated diffusion"
+   },
+   "key": "A",
+   "rationale": "**<u>Megalin and cubilin</u>** mediate endocytosis of filtered proteins at the apical surface of proximal tubule cells.",
+   "perChoice": {
+    "A": "Correct. These receptors help prevent urinary loss of filtered proteins.",
+    "B": "Aquaporins facilitate water movement.",
+    "C": "Sodium-glucose cotransport recovers filtered glucose.",
+    "D": "Urea transporters help maintain the medullary osmotic gradient."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-802",
+   "edition": "MOCK-RECALLS",
+   "item": 802,
+   "discipline": "Pathology",
+   "topic": "Nephrin slit diaphragm glomerular barrier",
+   "stem": "A child has heavy proteinuria with electron microscopic abnormalities of the filtration slits between foot processes of adjacent podocytes. Which protein is a key structural component of the slit diaphragm?",
+   "choices": {
+    "A": "Uromodulin",
+    "B": "Nephrin",
+    "C": "Aquaporin-2",
+    "D": "Renin"
+   },
+   "key": "B",
+   "rationale": "**<u>Nephrin</u>** is an essential transmembrane component of the podocyte slit diaphragm and contributes to glomerular filtration selectivity.",
+   "perChoice": {
+    "A": "Uromodulin is secreted primarily by the thick ascending limb.",
+    "B": "Correct. Nephrin participates in the slit diaphragm architecture.",
+    "C": "Aquaporin-2 is regulated in collecting duct principal cells.",
+    "D": "Renin is released from juxtaglomerular cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-803",
+   "edition": "MOCK-RECALLS",
+   "item": 803,
+   "discipline": "Pharmacology",
+   "topic": "Daptomycin pulmonary surfactant inactivation",
+   "stem": "A cyclic lipopeptide antibiotic rapidly depolarizes Gram-positive bacterial membranes but loses antibacterial activity when incubated with pulmonary surfactant. Which drug demonstrates this property?",
+   "choices": {
+    "A": "Vancomycin",
+    "B": "Linezolid",
+    "C": "Daptomycin",
+    "D": "Cefazolin"
+   },
+   "key": "C",
+   "rationale": "**<u>Daptomycin</u>** disrupts susceptible bacterial membrane function and is inactivated by pulmonary surfactant, limiting its use for pneumonia.",
+   "perChoice": {
+    "A": "Vancomycin inhibits cell wall synthesis by binding peptidoglycan precursors.",
+    "B": "Linezolid inhibits bacterial protein synthesis at the 50S subunit.",
+    "C": "Correct. Pulmonary surfactant inhibits daptomycin activity.",
+    "D": "Cefazolin is a cephalosporin that inhibits cell wall synthesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-804",
+   "edition": "MOCK-RECALLS",
+   "item": 804,
+   "discipline": "Microbiology",
+   "topic": "Toxoid antigenic preservation",
+   "stem": "A vaccine preparation contains a bacterial exotoxin that has been chemically modified so it no longer damages host cells but still stimulates neutralizing antibodies. Which category of vaccine antigen does this represent?",
+   "choices": {
+    "A": "Live attenuated organism",
+    "B": "Polysaccharide conjugate",
+    "C": "Inactivated whole organism",
+    "D": "Toxoid"
+   },
+   "key": "D",
+   "rationale": "**<u>Toxoids</u>** are detoxified toxins that retain relevant antigenicity and induce protective antitoxin responses.",
+   "perChoice": {
+    "A": "A live attenuated vaccine contains replication-competent organisms with reduced virulence.",
+    "B": "Conjugate vaccines link a polysaccharide to a carrier protein.",
+    "C": "Inactivated whole-organism vaccines contain nonviable organisms rather than purified detoxified toxin.",
+    "D": "Correct. The detoxified toxin is a toxoid."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-805",
+   "edition": "MOCK-RECALLS",
+   "item": 805,
+   "discipline": "Biochemistry",
+   "topic": "Alcohol dehydrogenase cytosolic NADH",
+   "stem": "After ethanol is added to a cultured hepatocyte, alcohol dehydrogenase converts it to acetaldehyde. Which change occurs directly during this cytosolic reaction?",
+   "choices": {
+    "A": "Increased NADH/NAD+ ratio",
+    "B": "Increased NAD+/NADH ratio",
+    "C": "Decreased FADH2/FAD ratio",
+    "D": "Decreased ATP/ADP ratio by ATP hydrolysis"
+   },
+   "key": "A",
+   "rationale": "**<u>Alcohol dehydrogenase</u>** oxidizes ethanol while reducing NAD+ to NADH, increasing the cytosolic redox ratio.",
+   "perChoice": {
+    "A": "Correct. NAD+ accepts reducing equivalents and is converted to NADH.",
+    "B": "This is the opposite of the direct redox effect.",
+    "C": "FAD is not the electron acceptor in the standard reaction.",
+    "D": "The reaction does not directly hydrolyze ATP."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-806",
+   "edition": "MOCK-RECALLS",
+   "item": 806,
+   "discipline": "Genetics",
+   "topic": "Fragile X FMR1 promoter methylation",
+   "stem": "A boy with developmental delay has a markedly expanded CGG repeat in the 5′ untranslated region of an X-linked gene. Which subsequent molecular event most commonly suppresses expression of this gene in the full mutation?",
+   "choices": {
+    "A": "Increased histone acetylation",
+    "B": "Loss of all RNA splicing",
+    "C": "Promoter hypermethylation",
+    "D": "Increased protein translation"
+   },
+   "key": "C",
+   "rationale": "**<u>Fragile X syndrome</u>** is commonly associated with a full CGG expansion in FMR1, promoter hypermethylation, and transcriptional silencing.",
+   "perChoice": {
+    "A": "Histone acetylation generally promotes transcriptional accessibility.",
+    "B": "The usual mechanism is not global loss of splicing.",
+    "C": "Correct. Methylation is associated with transcriptional silencing of FMR1.",
+    "D": "Protein production falls rather than increases."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-807",
+   "edition": "MOCK-RECALLS",
+   "item": 807,
+   "discipline": "Anatomy",
+   "topic": "Common fibular nerve relation to fibular neck",
+   "stem": "A tight immobilization device compresses a superficial nerve as it wraps around the lateral proximal fibula. Which nerve is anatomically vulnerable at this site?",
+   "choices": {
+    "A": "Tibial nerve",
+    "B": "Common fibular nerve",
+    "C": "Saphenous nerve",
+    "D": "Sural nerve"
+   },
+   "key": "B",
+   "rationale": "**<u>Common fibular nerve</u>** runs superficially around the fibular neck, making it vulnerable to compression or trauma.",
+   "perChoice": {
+    "A": "The tibial nerve courses through the posterior popliteal region and leg.",
+    "B": "Correct. The common fibular nerve winds around the fibular neck.",
+    "C": "The saphenous nerve travels along the medial leg.",
+    "D": "The sural nerve primarily supplies sensation over the posterolateral distal leg and lateral foot."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-808",
+   "edition": "MOCK-RECALLS",
+   "item": 808,
+   "discipline": "Immunology",
+   "topic": "IL-22 epithelial barrier cytokine",
+   "stem": "An innate lymphoid cell population produces a cytokine that acts mainly on nonhematopoietic epithelial cells to promote antimicrobial peptide synthesis and tissue repair. Which cytokine has this characteristic activity?",
+   "choices": {
+    "A": "IL-2",
+    "B": "IL-4",
+    "C": "IL-12",
+    "D": "IL-22"
+   },
+   "key": "D",
+   "rationale": "**<u>IL-22</u>** acts on epithelial and other nonhematopoietic cells to support barrier defense and repair.",
+   "perChoice": {
+    "A": "IL-2 promotes proliferation and survival of activated T cells and supports regulatory T cells.",
+    "B": "IL-4 promotes Th2 differentiation and related immune responses.",
+    "C": "IL-12 promotes Th1 responses and interferon gamma production.",
+    "D": "Correct. IL-22 contributes to mucosal barrier immunity."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-809",
+   "edition": "MOCK-RECALLS",
+   "item": 809,
+   "discipline": "Pathology",
+   "topic": "Fibrous dysplasia woven bone architecture",
+   "stem": "A young adult has an expansile bone lesion with a ground-glass appearance on radiographs. Biopsy reveals irregular curvilinear trabeculae of woven bone embedded in bland fibrous stroma, typically without prominent osteoblastic rimming. Which lesion is most consistent with these findings?",
+   "choices": {
+    "A": "Fibrous dysplasia",
+    "B": "Osteochondroma",
+    "C": "Osteoid osteoma",
+    "D": "Enchondroma"
+   },
+   "key": "A",
+   "rationale": "**<u>Fibrous dysplasia</u>** produces irregular woven bone trabeculae within fibrous tissue and often has a ground-glass radiographic appearance.",
+   "perChoice": {
+    "A": "Correct. Curvilinear woven bone in fibrous stroma is characteristic.",
+    "B": "Osteochondroma is a cartilage-capped bony exostosis with continuity of marrow and cortex.",
+    "C": "Osteoid osteoma usually has a small vascular osteoid-producing nidus with osteoblastic rimming.",
+    "D": "Enchondroma consists of benign hyaline cartilage within bone."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-810",
+   "edition": "MOCK-RECALLS",
+   "item": 810,
+   "discipline": "Microbiology",
+   "topic": "Gardnerella vaginalis clue cell morphology",
+   "stem": "A vaginal wet mount demonstrates squamous epithelial cells with borders obscured by adherent coccobacilli. Which microscopic finding is represented?",
+   "choices": {
+    "A": "Koilocytes",
+    "B": "Pseudohyphae",
+    "C": "Motile trophozoites",
+    "D": "Clue cells"
+   },
+   "key": "D",
+   "rationale": "**<u>Clue cells</u>** are squamous epithelial cells coated with bacteria and are a characteristic finding in bacterial vaginosis.",
+   "perChoice": {
+    "A": "Koilocytes show perinuclear clearing and nuclear atypia associated with papillomavirus infection.",
+    "B": "Pseudohyphae are elongated budding fungal structures.",
+    "C": "Motile trophozoites can indicate Trichomonas infection.",
+    "D": "Correct. Bacterial coating obscures the epithelial cell borders."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-811",
+   "edition": "MOCK-RECALLS",
+   "item": 811,
+   "discipline": "Physiology",
+   "topic": "Transient receptor potential vanilloid heat transduction",
+   "stem": "Cutaneous sensory neurons are exposed to a capsaicin-containing solution. A nonselective cation channel also activated by noxious heat opens, depolarizing the neurons. Which channel is activated?",
+   "choices": {
+    "A": "ENaC",
+    "B": "CFTR",
+    "C": "TRPV1",
+    "D": "KATP"
+   },
+   "key": "C",
+   "rationale": "**<u>TRPV1</u>** is a heat- and capsaicin-sensitive cation channel expressed by nociceptive neurons.",
+   "perChoice": {
+    "A": "ENaC is an epithelial sodium channel.",
+    "B": "CFTR is an ATP-regulated anion channel.",
+    "C": "Correct. TRPV1 transduces capsaicin and noxious heat.",
+    "D": "KATP channels couple cellular nucleotide status to potassium conductance."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-812",
+   "edition": "MOCK-RECALLS",
+   "item": 812,
+   "discipline": "Embryology",
+   "topic": "Neural crest pharyngeal arch cartilage origin",
+   "stem": "Fate mapping during embryonic development identifies cells migrating from the dorsal neural tube into the first pharyngeal arch. These cells contribute substantially to which structure?",
+   "choices": {
+    "A": "Skeletal muscle of mastication",
+    "B": "Cartilage of the first arch",
+    "C": "Endothelium of the dorsal aorta",
+    "D": "Epithelium of the oral cavity"
+   },
+   "key": "B",
+   "rationale": "**<u>Cranial neural crest</u>** contributes to much of the pharyngeal arch skeletal and connective tissue, including first-arch cartilage.",
+   "perChoice": {
+    "A": "Skeletal muscle of the arch is derived principally from mesoderm.",
+    "B": "Correct. Neural crest cells form important arch cartilage and skeletal components.",
+    "C": "Vascular endothelium is predominantly mesodermal.",
+    "D": "Oral surface epithelium develops from ectodermal and endodermal epithelial regions, depending on location."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-813",
+   "edition": "MOCK-RECALLS",
+   "item": 813,
+   "discipline": "Clinical Chemistry",
+   "topic": "Indirect ion selective electrode pseudohyponatremia",
+   "stem": "A patient with extreme hyperlipidemia has a low sodium concentration reported by a method that dilutes plasma before measurement. A direct ion-selective electrode reports a normal sodium concentration. Which mechanism accounts for this discrepancy?",
+   "choices": {
+    "A": "Reduced plasma water fraction",
+    "B": "Osmotic movement of water out of cells",
+    "C": "Increased renal sodium excretion",
+    "D": "Increased sodium binding to hemoglobin"
+   },
+   "key": "A",
+   "rationale": "**<u>Pseudohyponatremia</u>** can occur with indirect ion-selective electrode methods when excess lipid or protein reduces the plasma water fraction.",
+   "perChoice": {
+    "A": "Correct. The diluted method assumes a normal fraction of plasma water.",
+    "B": "Translocational hyponatremia is associated with an effective extracellular osmole and affects true water-phase sodium.",
+    "C": "Renal sodium loss can cause genuine changes, not this measurement discrepancy.",
+    "D": "Hemoglobin binding does not explain the plasma dilution artifact."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-814",
+   "edition": "MOCK-RECALLS",
+   "item": 814,
+   "discipline": "Pharmacology",
+   "topic": "NAT2 isoniazid acetylator variation",
+   "stem": "Two patients receive identical weight-adjusted doses of a drug metabolized primarily by hepatic N-acetyltransferase 2. One carries alleles associated with slow acetylation. What is the expected pharmacokinetic consequence for the parent isoniazid molecule?",
+   "choices": {
+    "A": "Lower oral absorption",
+    "B": "Greater renal filtration fraction",
+    "C": "Shorter elimination half-life",
+    "D": "Longer elimination half-life"
+   },
+   "key": "D",
+   "rationale": "**<u>Slow NAT2 acetylation</u>** reduces the rate of isoniazid metabolism and generally prolongs its elimination half-life.",
+   "perChoice": {
+    "A": "NAT2 variation primarily affects metabolism rather than absorption.",
+    "B": "Glomerular filtration fraction is not the direct target.",
+    "C": "Slower metabolism generally prolongs rather than shortens half-life.",
+    "D": "Correct. Parent drug elimination is slower in slow acetylators."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-815",
+   "edition": "MOCK-RECALLS",
+   "item": 815,
+   "discipline": "Biostatistics",
+   "topic": "Weighted mean for unequal group sizes",
+   "stem": "A training assessment has two groups. Twenty participants achieve a mean score of 70, and eighty participants achieve a mean score of 85. What is the combined mean score across all participants?",
+   "choices": {
+    "A": "75",
+    "B": "77.5",
+    "C": "82",
+    "D": "84"
+   },
+   "key": "C",
+   "rationale": "**<u>Weighted mean</u>** accounts for unequal group sizes: (20 × 70 + 80 × 85)/100 = 82.",
+   "perChoice": {
+    "A": "This does not account for the respective group sizes.",
+    "B": "This is the unweighted mean of the two group means.",
+    "C": "Correct. The combined score is 82.",
+    "D": "This would overrepresent the group with the higher mean."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-816",
+   "edition": "MOCK-RECALLS",
+   "item": 816,
+   "discipline": "Behavioral Science",
+   "topic": "Framing effects equivalent risks",
+   "stem": "Two descriptions of the same procedure are presented to separate groups: one emphasizes the proportion of people who remain well, the other the mathematically equivalent proportion experiencing an adverse outcome. The groups choose the procedure at different rates. Which phenomenon explains the difference?",
+   "choices": {
+    "A": "Base-rate neglect",
+    "B": "Framing effect",
+    "C": "Sunk-cost fallacy",
+    "D": "Observer expectancy"
+   },
+   "key": "B",
+   "rationale": "**<u>Framing effect</u>** occurs when equivalent information induces different choices depending on how it is presented.",
+   "perChoice": {
+    "A": "Base-rate neglect underweights prior probabilities.",
+    "B": "Correct. Equivalent outcomes are interpreted differently because of presentation.",
+    "C": "Sunk-cost fallacy gives undue weight to resources already spent.",
+    "D": "Observer expectancy refers to an observer's expectations influencing observations or participant behavior."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

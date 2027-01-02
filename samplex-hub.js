@@ -214,6 +214,7 @@
     '#sxHub .sxGStar{border:1px solid var(--line);background:var(--p2);border-radius:4px;padding:2px 8px;font-size:13px;color:var(--mute)}#sxHub .sxGStar.s-on{background:#fff8e4;border-color:#e2c37a;color:#b07c00}body.darkMode #sxHub .sxGStar.s-on{background:#3a2f12;border-color:#6d5a24;color:#f0cd6a}',
     '#sxHub .sxGPicks{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0 26px}',
     '#sxHub .sxGPick{min-width:44px;min-height:38px;border-radius:3px;font:900 15px Arial,Helvetica,sans-serif;background:var(--lbg);border:1px solid var(--lbd);color:var(--lfg)}#sxHub .sxGPick:hover:not(:disabled){border-color:var(--blue);background:var(--soft)}#sxHub .sxGPick:disabled{cursor:default}',
+    '#sxHub .sxOlSrs{display:block;flex:0 0 100%;order:8;margin:2px 0 0 calc(1.7em + 8px);font-size:12px;font-weight:600;color:var(--mut,#8a93a8)}#sxHub .sxOlSrs.s-due{color:var(--badt,#e5484d)}#sxHub .sxOlLi.s-due>.sxOlLes{box-shadow:inset 3px 0 0 var(--badb,#e5484d)}' +
     '#sxHub .sxGPick{padding:0 10px;text-align:left}#sxHub .sxGPickT{font-weight:600}#sxHub .sxGPicks{flex-wrap:wrap}#sxHub .sxGStar.sxFlag{width:auto;padding:0 8px;font-size:12px;margin-left:6px}' +
     '#sxHub .sxGPick.s-ok{background:var(--okl);border-color:var(--okb);color:var(--okt)}#sxHub .sxGPick.s-bad{background:var(--badl);border-color:var(--badb);color:var(--badt)}#sxHub .sxGPick.s-dim{opacity:.5}#sxHub .sxGPick.s-sel{background:var(--blue);border-color:var(--blue);color:#fff}#sxHub .sxGCheck{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;font-size:13px;font-weight:700;color:var(--mute)}#sxHub .sxGCheck .sxNb:disabled{opacity:.45}',
     '#sxHub .sxGVerdict{margin:8px 0 0 26px;font-weight:700;font-size:14px;color:var(--ink)}',
@@ -1669,6 +1670,23 @@
     if (!d || !d.length) return '';
     return '<span class="sxOlLec">' + d.map(function (e) { return '<span>' + esc(e[0]) + ' (' + esc(e[1]) + ')</span>'; }).join('') + '</span>';
   }
+  /* Jan 2 (Peaches): under the lecturer, the date a lesson was last reviewed,
+     with simple spaced repetition. Each day a lesson was reviewed pushes its
+     next review further out: 1, 3, 7, 14, then 30 days. A lesson with answers
+     still wrong comes back the next day. A due lesson is marked in red. */
+  var SRS_GAP = [1, 3, 7, 14, 30], SRS_DAY = 864e5;
+  function srsDay(t) { var d = new Date(t); d.setHours(0, 0, 0, 0); return d.getTime(); }
+  function srsNext(x) {
+    if (!x || !x.last) return 0;
+    var n = Object.keys(x.days || {}).length, gap = x.bad ? 1 : SRS_GAP[Math.min(Math.max(n, 1), SRS_GAP.length) - 1];
+    return srsDay(x.last) + gap * SRS_DAY;
+  }
+  function srsDue(x) { var nx = srsNext(x); return !!nx && srsDay(Date.now()) >= nx; }
+  function srsHtml(x) {
+    if (!x || !x.last) return '';
+    var fmt = function (t) { return new Date(t).toLocaleDateString(undefined, { month: 'short', day: 'numeric' }); }, due = srsDue(x);
+    return '<span class="sxOlSrs' + (due ? ' s-due' : '') + '">Last reviewed ' + esc(fmt(x.last)) + (due ? ' · Due now' : ' · Next ' + esc(fmt(srsNext(x)))) + '</span>';
+  }
   function sbOutlineHtml(lessons, L, c) {
     var h = '<div class="sxOl' + (sbOutline ? '' : ' s-shut') + '"><button type="button" class="sxOlTog" data-sbol="1" aria-expanded="' + sbOutline + '"><span><span class="sxOlCaret">' + (sbOutline ? '▾' : '▸') + ' </span>Lessons and concepts</span><span class="sxOlP">' + lessons.length + ' lessons</span></button>';
     h += '<div class="sxOlKey" aria-hidden="true"><span><b class="s-29">29</b>2029</span><span><b class="s-28">28</b>2028</span><span><b class="s-emp">📌</b>Lec</span>' + (S && S.umix && UMIX_SUBJ[SUBJ] && !year3Subject(SUBJ) ? '<span><b class="s-usm">US</b>USMLE</span>' : '') + '</div>';
@@ -1689,7 +1707,7 @@
       var x = o.x, k = o.k, shHead = '';
       if (multiSh && o.s !== lastSh) { lastSh = o.s; shHead = '<li class="sxOlShift" aria-hidden="true">' + esc(o.s === 'Other' ? 'Other lessons' : o.s.charAt(0).toUpperCase() + o.s.slice(1)) + '</li>'; }
       var open = sbOpen[k] != null ? sbOpen[k] : x === L;
-      var row = '<li class="sxOlLi' + (x === L ? ' s-cur' : '') + '"><button type="button" class="sxOlLes" data-sbles="' + k + '" aria-expanded="' + open + '"><span class="sxOlK">Lesson ' + (k + 1) + ' · ' + x.list.length + (x.list.length === 1 ? ' concept' : ' concepts') + '</span><span class="sxOlCar">' + (open ? '▾' : '▸') + '</span><span class="sxOlN">' + (k + 1) + '.</span><span class="sxOlT">' + esc(x.short) + '</span>' + sbHyChips({ y29: x.y29, y28: x.y28, emp: x.emp }) + '<span class="sxOlP">' + x.done + '/' + x.total + '</span>' + lecHtml(x.name) + sbMBar(x.done, x.total, x.bad) + '</button>';
+      var row = '<li class="sxOlLi' + (x === L ? ' s-cur' : '') + (srsDue(x) ? ' s-due' : '') + '"><button type="button" class="sxOlLes" data-sbles="' + k + '" aria-expanded="' + open + '"><span class="sxOlK">Lesson ' + (k + 1) + ' · ' + x.list.length + (x.list.length === 1 ? ' concept' : ' concepts') + '</span><span class="sxOlCar">' + (open ? '▾' : '▸') + '</span><span class="sxOlN">' + (k + 1) + '.</span><span class="sxOlT">' + esc(x.short) + '</span>' + sbHyChips({ y29: x.y29, y28: x.y28, emp: x.emp }) + '<span class="sxOlP">' + x.done + '/' + x.total + '</span>' + lecHtml(x.name) + srsHtml(x) + sbMBar(x.done, x.total, x.bad) + '</button>';
       if (open) {
         var dom = function (e) { var best = '', n = -1; Object.keys(e.tps).forEach(function (t) { if (e.tps[t] > n) { n = e.tps[t]; best = t; } }); return best; };
         /* No source-topic sub-headers: a lesson's concepts read as one list
@@ -1891,7 +1909,8 @@
       var k = x.cl; if (!k) return;
       var L = byL[k.lesson];
       if (!L) { L = byL[k.lesson] = { name: k.lesson, short: k.short || k.lesson, at: j, list: [], done: 0, total: 0 }; lessons.push(L); }
-      var rx = visibleRecorded(x), E;
+      var rx = visibleRecorded(x), E, lrx = latestRecorded(x), lat = lrx && Number(lrx.at || 0);
+      if (lat > 0) { if (!L.last || lat > L.last) L.last = lat; (L.days || (L.days = {}))[new Date(lat).toDateString()] = 1; }
       L.total++; if (rx) { L.done++; if (!rx.ok) L.bad = (L.bad || 0) + 1; }
       if (x.sh && x.sh !== 'Other') { L.shc = L.shc || {}; L.shc[x.sh] = (L.shc[x.sh] || 0) + 1; }
       if (!seen[k.id]) { seen[k.id] = { c: k, at: j, n: 0, done: 0, bad: 0, tps: {}, y29: 0, y28: 0, emp: 0 }; L.list.push(seen[k.id]); }

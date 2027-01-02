@@ -35785,6 +35785,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1497",
+   "edition": "MOCK-RECALLS",
+   "item": 1497,
+   "discipline": "Pathology",
+   "topic": "Wallerian degeneration distal axon breakdown",
+   "stem": "A peripheral nerve is transected in an experimental model. After several days, axonal fragments and myelin debris are found throughout the segment distal to the injury, whereas the proximal neuronal cell body remains viable. Which process explains degeneration of the distal segment?",
+   "choices": {
+    "A": "Segmental demyelination without axonal loss",
+    "B": "Wallerian degeneration",
+    "C": "Central chromatolysis",
+    "D": "Transsynaptic potentiation"
+   },
+   "key": "B",
+   "rationale": "**<u>Wallerian degeneration</u>** is breakdown of the portion of an axon disconnected from its cell body, followed by myelin clearance.",
+   "perChoice": {
+    "A": "Segmental demyelination may preserve the underlying axon.",
+    "B": "Correct. Distal axonal and myelin degeneration follows transection.",
+    "C": "Chromatolysis is a reaction in the neuronal soma.",
+    "D": "Potentiation modifies synaptic efficacy rather than causing distal axonal breakdown."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1498",
+   "edition": "MOCK-RECALLS",
+   "item": 1498,
+   "discipline": "Pathology",
+   "topic": "Central chromatolysis neuronal Nissl dispersion axonal injury",
+   "stem": "A motor neuron remains alive following injury to its axon. Its soma enlarges, the nucleus is displaced eccentrically, and cytoplasmic Nissl substance disperses centrally. Which reaction is demonstrated?",
+   "choices": {
+    "A": "Neurofibrillary degeneration",
+    "B": "Coagulative necrosis",
+    "C": "Neuritic plaque formation",
+    "D": "Central chromatolysis"
+   },
+   "key": "D",
+   "rationale": "**<u>Central chromatolysis</u>** is a neuronal cell-body response to axonal injury characterized by soma swelling, eccentric nucleus and dispersion of Nissl substance.",
+   "perChoice": {
+    "A": "Neurofibrillary degeneration entails accumulation of abnormal tau.",
+    "B": "Coagulative necrosis involves irreversible cellular death.",
+    "C": "Neuritic plaques are extracellular protein-associated lesions.",
+    "D": "Correct. The characteristic cell body changes indicate chromatolysis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1499",
+   "edition": "MOCK-RECALLS",
+   "item": 1499,
+   "discipline": "Histology",
+   "topic": "Oligodendrocyte multiple central nervous system axon internodes",
+   "stem": "Electron microscopy of normal central white matter reveals a glial cell extending several processes, each forming a myelin segment on a different axon. Which glial cell has this organization?",
+   "choices": {
+    "A": "Oligodendrocyte",
+    "B": "Schwann cell",
+    "C": "Microglial cell",
+    "D": "Ependymal cell"
+   },
+   "key": "A",
+   "rationale": "**<u>Oligodendrocytes</u>** form myelin internodes on multiple axons in the central nervous system.",
+   "perChoice": {
+    "A": "Correct. A single oligodendrocyte can myelinate portions of several CNS axons.",
+    "B": "One myelinating Schwann cell generally forms one peripheral internode.",
+    "C": "Microglia are resident immune cells.",
+    "D": "Ependymal cells line ventricular surfaces."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1500",
+   "edition": "MOCK-RECALLS",
+   "item": 1500,
+   "discipline": "Pathology",
+   "topic": "Neuromyelitis optica aquaporin 4 astrocyte endfoot target",
+   "stem": "A person experiences severe recurrent optic neuritis and longitudinally extensive transverse myelitis. Serum contains antibodies directed against a water channel enriched on astrocytic endfeet. Which protein is the target?",
+   "choices": {
+    "A": "Voltage-gated sodium channel Nav1.4",
+    "B": "Myelin basic protein",
+    "C": "Aquaporin-4",
+    "D": "Acetylcholine receptor"
+   },
+   "key": "C",
+   "rationale": "**<u>Aquaporin-4</u>** is the principal autoantibody target in AQP4-positive neuromyelitis optica spectrum disorder, an astrocytopathy.",
+   "perChoice": {
+    "A": "Nav1.4 is a skeletal muscle sodium channel.",
+    "B": "Myelin basic protein is a structural myelin constituent.",
+    "C": "Correct. AQP4 is enriched at astrocyte endfeet.",
+    "D": "Nicotinic acetylcholine receptors are targeted in many cases of myasthenia gravis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1501",
+   "edition": "MOCK-RECALLS",
+   "item": 1501,
+   "discipline": "Pathology",
+   "topic": "Progressive multifocal leukoencephalopathy oligodendroglial viral inclusions",
+   "stem": "An immunosuppressed patient develops progressive focal neurologic deficits. White matter biopsy shows patchy demyelination, bizarre astrocytes, and enlarged oligodendroglial nuclei containing viral inclusions. Which cell is the principal lytic target driving demyelination?",
+   "choices": {
+    "A": "Purkinje cell",
+    "B": "Schwann cell",
+    "C": "Oligodendrocyte",
+    "D": "Anterior horn motor neuron"
+   },
+   "key": "C",
+   "rationale": "**<u>Progressive multifocal leukoencephalopathy</u>** results from JC virus infection and lysis of CNS oligodendrocytes.",
+   "perChoice": {
+    "A": "Purkinje cells are cerebellar projection neurons.",
+    "B": "Schwann cells myelinate peripheral axons.",
+    "C": "Correct. Destruction of oligodendrocytes causes central demyelination.",
+    "D": "Motor neurons are not the primary cause of demyelination in PML."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1502",
+   "edition": "MOCK-RECALLS",
+   "item": 1502,
+   "discipline": "Pathology",
+   "topic": "Osmotic demyelination pontine oligodendrocyte injury",
+   "stem": "Following a large rapid rise in serum sodium during treatment of chronic hyponatremia, an adult develops dysarthria and quadriparesis. MRI demonstrates a symmetric central pontine lesion. Which tissue change most directly accounts for this complication?",
+   "choices": {
+    "A": "Berry aneurysm rupture",
+    "B": "Granulomatous destruction of the meninges",
+    "C": "Selective loss of hippocampal pyramidal cells",
+    "D": "Noninflammatory loss of myelin"
+   },
+   "key": "D",
+   "rationale": "**<u>Osmotic demyelination syndrome</u>** may follow overly rapid correction of chronic hyponatremia and features myelin loss, often in the central pons.",
+   "perChoice": {
+    "A": "Aneurysm rupture causes hemorrhage rather than symmetric pontine demyelination.",
+    "B": "Granulomatous meningitis does not explain the typical lesion.",
+    "C": "Hippocampal injury is associated with other insults such as hypoxia.",
+    "D": "Correct. Osmotic injury affects oligodendroglia and myelin."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1503",
+   "edition": "MOCK-RECALLS",
+   "item": 1503,
+   "discipline": "Pathology",
+   "topic": "ALS TDP43 cytoplasmic protein inclusions motor neurons",
+   "stem": "A patient has progressive upper and lower motor neuron findings without prominent sensory loss. Postmortem examination reveals loss of anterior horn cells and corticospinal tract degeneration. In the common non-SOD1/non-FUS form, surviving neurons contain ubiquitinated cytoplasmic inclusions of which protein?",
+   "choices": {
+    "A": "TDP-43",
+    "B": "Alpha-synuclein",
+    "C": "Amyloid-beta",
+    "D": "Prion protein"
+   },
+   "key": "A",
+   "rationale": "**<u>TDP-43</u>** pathology is characteristic of most cases of amyotrophic lateral sclerosis, with exceptions such as some SOD1- or FUS-associated disease.",
+   "perChoice": {
+    "A": "Correct. Abnormal cytoplasmic TDP-43 accumulation is common.",
+    "B": "Alpha-synuclein is characteristic of synucleinopathies.",
+    "C": "Amyloid-beta forms plaques in Alzheimer disease.",
+    "D": "Prion protein misfolding underlies prion disorders."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1504",
+   "edition": "MOCK-RECALLS",
+   "item": 1504,
+   "discipline": "Pathology",
+   "topic": "Multiple system atrophy oligodendroglial alpha synuclein inclusions",
+   "stem": "An adult develops progressive autonomic failure, parkinsonian motor findings, and cerebellar dysfunction. Autopsy shows widespread alpha-synuclein-positive cytoplasmic inclusions within glial cells of affected motor pathways. Which cell type characteristically contains these inclusions?",
+   "choices": {
+    "A": "Microglia",
+    "B": "Oligodendrocytes",
+    "C": "Ependymal cells",
+    "D": "Choroid plexus epithelial cells"
+   },
+   "key": "B",
+   "rationale": "**<u>Multiple system atrophy</u>** is associated with alpha-synuclein-positive glial cytoplasmic inclusions, particularly in oligodendrocytes.",
+   "perChoice": {
+    "A": "Microglia are immune cells and are not the defining inclusion-bearing population.",
+    "B": "Correct. Oligodendroglial cytoplasmic inclusions are the neuropathologic hallmark.",
+    "C": "Ependymal cells line ventricles.",
+    "D": "Choroid plexus epithelial cells produce CSF."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1505",
+   "edition": "MOCK-RECALLS",
+   "item": 1505,
+   "discipline": "Pathology",
+   "topic": "Cerebral amyloid angiopathy cortical vessel amyloid beta",
+   "stem": "Brain tissue from an older adult with recurrent lobar hemorrhages shows Congo red-positive deposits within the media and adventitia of small cortical and leptomeningeal vessels. Which protein predominates in the common sporadic form of this vascular disease?",
+   "choices": {
+    "A": "Phosphorylated alpha-synuclein",
+    "B": "Amyloid-beta",
+    "C": "Transthyretin in all cases",
+    "D": "Immunoglobulin IgM"
+   },
+   "key": "B",
+   "rationale": "**<u>Sporadic cerebral amyloid angiopathy</u>** is characterized by amyloid-beta deposition in cerebral cortical and leptomeningeal vessel walls, predisposing to lobar hemorrhage.",
+   "perChoice": {
+    "A": "Alpha-synuclein is mainly associated with synucleinopathies.",
+    "B": "Correct. Sporadic cerebral amyloid angiopathy usually involves amyloid-beta deposition in cortical and leptomeningeal vessel walls.",
+    "C": "Transthyretin can cause hereditary or systemic amyloidosis but is not the usual sporadic cerebral vascular amyloid.",
+    "D": "IgM is an immunoglobulin, not the usual amyloid-beta peptide precursor."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1506",
+   "edition": "MOCK-RECALLS",
+   "item": 1506,
+   "discipline": "Pathology",
+   "topic": "Global cerebral ischemia hippocampal CA1 selective vulnerability",
+   "stem": "After transient global cerebral ischemia, neuronal damage is disproportionately prominent in a pyramidal cell layer of the hippocampus despite relative preservation of neighboring regions. Which hippocampal sector is classically especially vulnerable?",
+   "choices": {
+    "A": "CA1",
+    "B": "Dentate gyrus granule cell layer",
+    "C": "Subiculum exclusively",
+    "D": "Fornix white matter"
+   },
+   "key": "A",
+   "rationale": "**<u>Hippocampal CA1 pyramidal neurons</u>** are selectively vulnerable to global ischemia.",
+   "perChoice": {
+    "A": "Correct. CA1 (Sommer sector) is a classic susceptible neuronal population.",
+    "B": "Dentate granule cells are generally less vulnerable to brief global ischemia.",
+    "C": "The subiculum is not the classic selectively vulnerable sector in this description.",
+    "D": "The fornix is a white matter tract rather than a hippocampal pyramidal layer."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1507",
+   "edition": "MOCK-RECALLS",
+   "item": 1507,
+   "discipline": "Pathology",
+   "topic": "Acute ischemic neuronal red neuron eosinophilia pyknotic nucleus",
+   "stem": "Several hours after irreversible cerebral ischemic injury, routine hematoxylin-eosin sections show shrunken neurons with intensely eosinophilic cytoplasm and condensed dark nuclei. Which morphologic finding is represented?",
+   "choices": {
+    "A": "Red neurons",
+    "B": "Rosenthal fibers",
+    "C": "Oligodendroglial halos",
+    "D": "Corpora amylacea"
+   },
+   "key": "A",
+   "rationale": "**<u>Red neurons</u>** are acutely injured ischemic neurons with eosinophilic cytoplasm and pyknotic nuclei.",
+   "perChoice": {
+    "A": "Correct. The morphology reflects irreversible acute neuronal injury.",
+    "B": "Rosenthal fibers occur in certain astrocytic lesions.",
+    "C": "Perinuclear halos are associated with oligodendroglial morphology.",
+    "D": "Corpora amylacea are polyglucosan bodies."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1508",
+   "edition": "MOCK-RECALLS",
+   "item": 1508,
+   "discipline": "Pathology",
+   "topic": "Pilocytic astrocytoma Rosenthal fibers eosinophilic astrocytic processes",
+   "stem": "A slowly growing cerebellar tumor in a child shows alternating loose and compact areas. The compact areas contain elongated brightly eosinophilic corkscrew-shaped bodies within astrocytic processes. What are these structures?",
+   "choices": {
+    "A": "Psammoma bodies",
+    "B": "Homer Wright rosettes",
+    "C": "Rosenthal fibers",
+    "D": "Negri bodies"
+   },
+   "key": "C",
+   "rationale": "**<u>Rosenthal fibers</u>** are elongated eosinophilic aggregates in astrocytic processes, classically seen in pilocytic astrocytoma.",
+   "perChoice": {
+    "A": "Psammoma bodies are laminated calcifications.",
+    "B": "Homer Wright rosettes are tumor cells arranged around neuropil.",
+    "C": "Correct. These fibers contain intermediate filament-associated proteins.",
+    "D": "Negri bodies are rabies-associated neuronal inclusions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1509",
+   "edition": "MOCK-RECALLS",
+   "item": 1509,
+   "discipline": "Pathology",
+   "topic": "Ependymoma perivascular pseudorosette anuclear zone",
+   "stem": "A ventricular tumor shows radial arrangements of tumor cells around vascular profiles, separated from the vessel lumen by a pale zone of tapering cellular processes without nuclei. Which structure is represented?",
+   "choices": {
+    "A": "Verocay bodies",
+    "B": "True ependymal rosettes",
+    "C": "Homer Wright rosettes",
+    "D": "Perivascular pseudorosettes"
+   },
+   "key": "D",
+   "rationale": "**<u>Perivascular pseudorosettes</u>** are a characteristic ependymoma pattern with an anuclear zone of processes around a vessel.",
+   "perChoice": {
+    "A": "Verocay bodies contain parallel rows of Schwann cell nuclei.",
+    "B": "True ependymal rosettes surround an epithelial-like lumen.",
+    "C": "Homer Wright rosettes surround neuropil.",
+    "D": "Correct. The central structure is a blood vessel."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1510",
+   "edition": "MOCK-RECALLS",
+   "item": 1510,
+   "discipline": "Pathology",
+   "topic": "Oligodendroglioma IDH mutation 1p19q codeletion",
+   "stem": "An adult with new-onset seizures has a calcified infiltrative frontal lobe tumor. Histology shows uniform round nuclei, perinuclear halos, and delicate branching capillaries. Molecular testing confirms an IDH mutation. Which additional alteration is required for the integrated diagnosis of oligodendroglioma?",
+   "choices": {
+    "A": "EGFR amplification alone",
+    "B": "Whole-arm 1p/19q codeletion",
+    "C": "Loss of RB1 alone",
+    "D": "BRAF V600E alone"
+   },
+   "key": "B",
+   "rationale": "**<u>Oligodendroglioma</u>** is defined molecularly by an IDH mutation and whole-arm 1p/19q codeletion.",
+   "perChoice": {
+    "A": "EGFR amplification supports certain IDH-wildtype glioblastomas.",
+    "B": "Correct. Both IDH mutation and 1p/19q codeletion define this tumor type.",
+    "C": "RB1 loss is not the defining oligodendroglioma alteration.",
+    "D": "BRAF V600E occurs in other tumor types."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1511",
+   "edition": "MOCK-RECALLS",
+   "item": 1511,
+   "discipline": "Pathology",
+   "topic": "Adamantinomatous craniopharyngioma wet keratin beta catenin",
+   "stem": "A suprasellar lesion in a child contains solid and cystic components with calcification. Histology shows palisading epithelium, stellate reticulum, and nodules of anucleate eosinophilic squamous material described as wet keratin. Which diagnosis best fits?",
+   "choices": {
+    "A": "Rathke cleft cyst",
+    "B": "Papillary craniopharyngioma",
+    "C": "Pituitary adenoma",
+    "D": "Adamantinomatous craniopharyngioma"
+   },
+   "key": "D",
+   "rationale": "**<u>Adamantinomatous craniopharyngioma</u>** characteristically contains wet keratin, calcification, and palisading epithelium.",
+   "perChoice": {
+    "A": "Rathke cleft cyst generally has a simple epithelial lining.",
+    "B": "Papillary craniopharyngioma lacks the characteristic wet keratin and often occurs in adults.",
+    "C": "Pituitary adenoma is a neuroendocrine proliferation.",
+    "D": "Correct. This histologic combination is typical."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1512",
+   "edition": "MOCK-RECALLS",
+   "item": 1512,
+   "discipline": "Pathology",
+   "topic": "CNS germinoma large clear cells lymphocyte rich stroma",
+   "stem": "An adolescent with a pineal region mass has a biopsy showing sheets of large polygonal cells with clear glycogen-rich cytoplasm separated by fibrous septa densely infiltrated by lymphocytes. Tumor cells express OCT3/4 and SALL4. Which tumor is most consistent?",
+   "choices": {
+    "A": "Medulloblastoma",
+    "B": "Pineocytoma",
+    "C": "Germinoma",
+    "D": "Ependymoma"
+   },
+   "key": "C",
+   "rationale": "**<u>Germinoma</u>** is a CNS germ cell tumor with large clear cells and prominent lymphocytic infiltrates, often expressing OCT3/4 and SALL4.",
+   "perChoice": {
+    "A": "Medulloblastoma is an embryonal tumor typically arising in cerebellum.",
+    "B": "Pineocytoma is a pineal parenchymal tumor.",
+    "C": "Correct. Germ cell markers and the morphology favor germinoma.",
+    "D": "Ependymoma exhibits ependymal differentiation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1513",
+   "edition": "MOCK-RECALLS",
+   "item": 1513,
+   "discipline": "Pathology",
+   "topic": "Neuroblastoma Homer Wright rosette central neuropil",
+   "stem": "A small round blue cell tumor from an adrenal mass in a child demonstrates groups of tumor cells arranged around central fibrillary material. This material contains neuritic processes rather than a true lumen or blood vessel. Which pattern is present?",
+   "choices": {
+    "A": "Perivascular pseudorosette",
+    "B": "Flexner-Wintersteiner rosette",
+    "C": "Homer Wright rosette",
+    "D": "Verocay body"
+   },
+   "key": "C",
+   "rationale": "**<u>Homer Wright rosettes</u>** consist of tumor cells arranged around central neuropil and can occur in neuroblastoma and other neuroectodermal tumors.",
+   "perChoice": {
+    "A": "Perivascular pseudorosettes surround blood vessels.",
+    "B": "Flexner-Wintersteiner rosettes contain a central lumen.",
+    "C": "Correct. The central neuropil is characteristic.",
+    "D": "Verocay bodies are associated with schwannoma."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1514",
+   "edition": "MOCK-RECALLS",
+   "item": 1514,
+   "discipline": "Pathology",
+   "topic": "Retinoblastoma Flexner Wintersteiner rosette true lumen",
+   "stem": "Histologic examination of a malignant intraocular tumor in a young child reveals circular arrangements of neoplastic cells with their nuclei displaced away from a central empty lumen. Which diagnostic architectural pattern is illustrated?",
+   "choices": {
+    "A": "Flexner-Wintersteiner rosette",
+    "B": "Homer Wright rosette",
+    "C": "Perivascular pseudorosette",
+    "D": "Call-Exner body"
+   },
+   "key": "A",
+   "rationale": "**<u>Flexner-Wintersteiner rosettes</u>** demonstrate neuroblastic retinal differentiation around a true lumen and are characteristic of retinoblastoma.",
+   "perChoice": {
+    "A": "Correct. The luminal architecture is distinct from a neuropil-centered rosette.",
+    "B": "Homer Wright rosettes have central neuropil rather than a true lumen.",
+    "C": "Perivascular pseudorosettes surround vessels.",
+    "D": "Call-Exner bodies occur in granulosa cell tumors."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1515",
+   "edition": "MOCK-RECALLS",
+   "item": 1515,
+   "discipline": "Biostatistics",
+   "topic": "Mann Kendall trend test monotonic longitudinal observations",
+   "stem": "An environmental health dataset contains one annual exposure estimate for many years. An investigator wants a nonparametric test for a monotonic trend over time, and has already verified that serial dependence is negligible. Which method is suitable?",
+   "choices": {
+    "A": "McNemar test",
+    "B": "Mann-Kendall trend test",
+    "C": "Fisher exact test",
+    "D": "Paired t test"
+   },
+   "key": "B",
+   "rationale": "**<u>The Mann-Kendall test</u>** is a rank-based test for monotonic trends in ordered observations, with independence or appropriate adjustment for serial correlation.",
+   "perChoice": {
+    "A": "McNemar tests paired binary outcomes.",
+    "B": "Correct. It examines whether later observations tend to exceed earlier ones or vice versa.",
+    "C": "Fisher exact test compares categorical proportions.",
+    "D": "A paired t test compares means of paired measurements, not general monotonic trends."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1516",
+   "edition": "MOCK-RECALLS",
+   "item": 1516,
+   "discipline": "Behavioral Science",
+   "topic": "Attentional blink rapid serial visual processing",
+   "stem": "In a rapid stream of visual stimuli, a participant accurately identifies a designated first target but often fails to identify a second target presented a few hundred milliseconds later. Performance improves when the targets are farther apart. Which phenomenon is demonstrated?",
+   "choices": {
+    "A": "Retrograde amnesia",
+    "B": "Proactive interference",
+    "C": "Classical extinction",
+    "D": "Attentional blink"
+   },
+   "key": "D",
+   "rationale": "**<u>Attentional blink</u>** is a transient impairment in detecting a second target shortly after processing a first target in rapid sequential presentation.",
+   "perChoice": {
+    "A": "Retrograde amnesia involves loss of previously formed memories.",
+    "B": "Proactive interference involves older information interfering with new learning.",
+    "C": "Extinction is reduced responding after reinforcement ceases.",
+    "D": "Correct. The short inter-target interval creates an attentional processing bottleneck."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

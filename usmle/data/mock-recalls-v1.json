@@ -23305,6 +23305,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-977",
+   "edition": "MOCK-RECALLS",
+   "item": 977,
+   "discipline": "Physiology",
+   "topic": "Capillary hydrostatic pressure venous occlusion",
+   "stem": "A tourniquet temporarily obstructs venous outflow from an extremity without blocking arterial inflow. Which immediate microvascular change promotes fluid accumulation in the interstitial space distal to the tourniquet?",
+   "choices": {
+    "A": "Increased plasma albumin concentration",
+    "B": "Decreased capillary permeability",
+    "C": "Increased capillary hydrostatic pressure",
+    "D": "Decreased interstitial fluid protein concentration"
+   },
+   "key": "C",
+   "rationale": "**<u>Capillary hydrostatic pressure</u>** rises with impaired venous drainage, favoring outward filtration of fluid into the interstitial compartment.",
+   "perChoice": {
+    "A": "Increased plasma protein would oppose outward filtration.",
+    "B": "Reduced permeability would not promote edema.",
+    "C": "Correct. Increased venous and capillary pressure drives filtration.",
+    "D": "Lower interstitial protein would reduce interstitial oncotic attraction of fluid."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-978",
+   "edition": "MOCK-RECALLS",
+   "item": 978,
+   "discipline": "Histology",
+   "topic": "Sweat gland secretory coil epithelium",
+   "stem": "A skin histology specimen shows a coiled tubular gland within the deep dermis. Its secretory cells are surrounded by contractile cells situated between the epithelial cells and their basal lamina. Which cell type facilitates expulsion of secretion?",
+   "choices": {
+    "A": "Myoepithelial cells",
+    "B": "Melanocytes",
+    "C": "Dermal dendritic cells",
+    "D": "Merkel cells"
+   },
+   "key": "A",
+   "rationale": "**<u>Myoepithelial cells</u>** contain contractile filaments and help expel secretion from glandular end pieces, including eccrine sweat glands.",
+   "perChoice": {
+    "A": "Correct. These contractile epithelial-derived cells assist gland secretion.",
+    "B": "Melanocytes produce melanin.",
+    "C": "Dermal dendritic cells participate in immune surveillance.",
+    "D": "Merkel cells function in tactile sensation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-979",
+   "edition": "MOCK-RECALLS",
+   "item": 979,
+   "discipline": "Biochemistry",
+   "topic": "Glutamine nitrogen donation asparagine synthetase",
+   "stem": "A cultured human cell synthesizes asparagine from aspartate. Which amino acid provides the amide nitrogen incorporated into asparagine in the ATP-dependent reaction?",
+   "choices": {
+    "A": "Alanine",
+    "B": "Glycine",
+    "C": "Serine",
+    "D": "Glutamine"
+   },
+   "key": "D",
+   "rationale": "**<u>Asparagine synthetase</u>** uses glutamine as the nitrogen donor to convert aspartate to asparagine at the expense of ATP.",
+   "perChoice": {
+    "A": "Alanine is an important amino group carrier to liver but is not the direct amide donor here.",
+    "B": "Glycine participates in numerous biosynthetic reactions including purine synthesis.",
+    "C": "Serine is a major one-carbon donor through folate metabolism.",
+    "D": "Correct. Glutamine contributes its side-chain amide nitrogen."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-980",
+   "edition": "MOCK-RECALLS",
+   "item": 980,
+   "discipline": "Pharmacology",
+   "topic": "Intramuscular depot preparation absorption",
+   "stem": "A poorly soluble injectable drug is formulated as a suspension that slowly dissolves at the intramuscular injection site. Compared with an aqueous solution of the same drug absorbed rapidly from muscle, which rate is deliberately reduced?",
+   "choices": {
+    "A": "Hepatic intrinsic clearance",
+    "B": "Entry into systemic circulation",
+    "C": "Renal glomerular filtration",
+    "D": "Dissociation from plasma albumin"
+   },
+   "key": "B",
+   "rationale": "**<u>Depot preparations</u>** prolong drug exposure by slowing release and absorption from the administration site.",
+   "perChoice": {
+    "A": "The formulation does not directly inhibit hepatic metabolism.",
+    "B": "Correct. Dissolution limits systemic absorption.",
+    "C": "The glomerular filtration rate is not reduced by depot formulation.",
+    "D": "Albumin binding is a property of the drug and plasma environment."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-981",
+   "edition": "MOCK-RECALLS",
+   "item": 981,
+   "discipline": "Microbiology",
+   "topic": "Bacterial conjugative plasmid transfer contact",
+   "stem": "Two bacterial strains are cocultured. A resistance determinant passes from donor to recipient only when direct cell-to-cell contact is allowed; adding extracellular DNase has no effect. Which process best explains transfer?",
+   "choices": {
+    "A": "Transduction",
+    "B": "Transformation",
+    "C": "Conjugation",
+    "D": "Transposition within one chromosome"
+   },
+   "key": "C",
+   "rationale": "**<u>Conjugation</u>** transfers genetic material between bacteria through contact-dependent machinery, frequently using conjugative plasmids.",
+   "perChoice": {
+    "A": "Transduction requires a bacteriophage rather than direct donor-recipient contact.",
+    "B": "Transformation involves uptake of free DNA and is often DNase-sensitive.",
+    "C": "Correct. Contact dependence supports conjugation.",
+    "D": "Transposition relocates DNA within or among DNA molecules but does not alone explain contact-dependent intercellular transfer."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-982",
+   "edition": "MOCK-RECALLS",
+   "item": 982,
+   "discipline": "Pathology",
+   "topic": "Endothelial cell Weibel-Palade bodies",
+   "stem": "Endothelial cells rapidly secrete von Willebrand factor following activation. Which intracellular organelle stores preformed von Willebrand factor and P-selectin for such rapid release?",
+   "choices": {
+    "A": "Lysosomes",
+    "B": "Peroxisomes",
+    "C": "Centrosomes",
+    "D": "Weibel-Palade bodies"
+   },
+   "key": "D",
+   "rationale": "**<u>Weibel-Palade bodies</u>** are endothelial-specific secretory granules that store von Willebrand factor and P-selectin, supporting hemostasis and leukocyte recruitment.",
+   "perChoice": {
+    "A": "Lysosomes degrade intracellular material.",
+    "B": "Peroxisomes perform specific oxidative reactions.",
+    "C": "Centrosomes organize microtubules.",
+    "D": "Correct. These secretory granules store endothelial vWF and P-selectin."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-983",
+   "edition": "MOCK-RECALLS",
+   "item": 983,
+   "discipline": "Anatomy",
+   "topic": "Internal thoracic artery anterior intercostal supply",
+   "stem": "During dissection, a vessel descends just lateral to the sternum on the inner surface of the anterior thoracic wall and gives rise to anterior intercostal branches. From which artery does this vessel usually arise?",
+   "choices": {
+    "A": "Subclavian artery",
+    "B": "Axillary artery",
+    "C": "Brachial artery",
+    "D": "Costocervical trunk"
+   },
+   "key": "A",
+   "rationale": "**<u>The internal thoracic artery</u>** usually arises from the subclavian artery and descends parasternal, supplying the anterior thoracic wall.",
+   "perChoice": {
+    "A": "Correct. The internal thoracic artery is a branch of the subclavian.",
+    "B": "The axillary artery supplies the upper limb and portions of the thoracic wall through other branches.",
+    "C": "The brachial artery supplies the arm.",
+    "D": "The costocervical trunk supplies posterior upper thoracic and deep cervical regions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-984",
+   "edition": "MOCK-RECALLS",
+   "item": 984,
+   "discipline": "Immunology",
+   "topic": "IgG4 Fab arm exchange",
+   "stem": "A laboratory studies an antibody subclass that can undergo exchange of half-molecules, generating antibodies with two different antigen-binding specificities and relatively poor ability to activate the classical complement pathway. Which subclass is characteristic of this behavior?",
+   "choices": {
+    "A": "IgG1",
+    "B": "IgG4",
+    "C": "IgG3",
+    "D": "IgG2"
+   },
+   "key": "B",
+   "rationale": "**<u>IgG4</u>** can undergo Fab-arm exchange, forming functionally bispecific antibodies, and is generally inefficient at classical complement activation.",
+   "perChoice": {
+    "A": "IgG1 can activate complement and commonly participates in opsonization.",
+    "B": "Correct. Fab-arm exchange is a distinctive feature of IgG4.",
+    "C": "IgG3 strongly activates complement.",
+    "D": "IgG2 is important in responses to some polysaccharide antigens but is not defined by Fab-arm exchange."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-985",
+   "edition": "MOCK-RECALLS",
+   "item": 985,
+   "discipline": "Neurophysiology",
+   "topic": "Absolute refractory period sodium channel inactivation",
+   "stem": "A brief stimulus triggers an action potential in a peripheral axon. A much stronger stimulus delivered immediately afterward fails to initiate a second action potential. Which channel state chiefly explains this failure?",
+   "choices": {
+    "A": "Persistent activation of voltage-gated sodium channels",
+    "B": "Closure of all leak channels",
+    "C": "Inactivation of voltage-gated sodium channels",
+    "D": "Blockade of ligand-gated chloride channels"
+   },
+   "key": "C",
+   "rationale": "**<u>The absolute refractory period</u>** follows voltage-gated sodium channel opening because channels become inactivated and cannot reopen until membrane repolarization permits recovery.",
+   "perChoice": {
+    "A": "The channels are predominantly inactivated, not simply held open.",
+    "B": "Leak channels contribute to resting potential but not the principal absolute refractory mechanism.",
+    "C": "Correct. Inactivation prevents regenerative sodium influx.",
+    "D": "Ligand-gated chloride channels are not required for the axonal refractory period."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-986",
+   "edition": "MOCK-RECALLS",
+   "item": 986,
+   "discipline": "Behavioral Science",
+   "topic": "Equivalence trial confidence interval",
+   "stem": "Two treatments are compared in a study designed to demonstrate equivalence using a prespecified interval of clinically acceptable differences. Which result best supports equivalence?",
+   "choices": {
+    "A": "The entire confidence interval lies within the equivalence margins",
+    "B": "The point estimate favors one treatment",
+    "C": "The confidence interval excludes zero but exceeds a margin",
+    "D": "A superiority test gives a nonsignificant result"
+   },
+   "key": "A",
+   "rationale": "**<u>Equivalence testing</u>** requires the confidence interval for the treatment difference to be contained within prespecified clinically acceptable margins.",
+   "perChoice": {
+    "A": "Correct. Both boundaries must remain within the acceptable difference interval.",
+    "B": "A point estimate alone does not establish equivalence.",
+    "C": "Crossing an equivalence margin fails to establish equivalence.",
+    "D": "Failure to reject superiority's null hypothesis is not proof of equivalence."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-987",
+   "edition": "MOCK-RECALLS",
+   "item": 987,
+   "discipline": "Biochemistry",
+   "topic": "Alanine aminotransferase acceptor alpha-ketoglutarate",
+   "stem": "A muscle cell transfers an amino group from alanine to an alpha-keto acid. The reaction produces pyruvate and glutamate. Which molecule accepts the amino group?",
+   "choices": {
+    "A": "Oxaloacetate",
+    "B": "Alpha-ketoglutarate",
+    "C": "Acetoacetate",
+    "D": "Succinyl-CoA"
+   },
+   "key": "B",
+   "rationale": "**<u>Alanine aminotransferase</u>** catalyzes reversible transfer of alanine's amino group to alpha-ketoglutarate, forming pyruvate and glutamate.",
+   "perChoice": {
+    "A": "Oxaloacetate accepts an amino group in formation of aspartate.",
+    "B": "Correct. Alpha-ketoglutarate becomes glutamate.",
+    "C": "Acetoacetate is a ketone body and not the acceptor in this reaction.",
+    "D": "Succinyl-CoA is a citric acid cycle intermediate but not the aminotransferase acceptor."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-988",
+   "edition": "MOCK-RECALLS",
+   "item": 988,
+   "discipline": "Embryology",
+   "topic": "Physiologic midgut herniation return abdominal cavity",
+   "stem": "A prenatal ultrasound early in development shows a normal transient protrusion of fetal midgut loops into the base of the umbilical cord. Which developmental event normally eliminates this finding?",
+   "choices": {
+    "A": "Fusion of the lateral palatine shelves",
+    "B": "Separation of the cloaca",
+    "C": "Formation of the diaphragm",
+    "D": "Return of midgut loops to the expanding abdomen"
+   },
+   "key": "D",
+   "rationale": "**<u>Physiologic midgut herniation</u>** occurs as the rapidly growing intestine temporarily exceeds abdominal capacity; the bowel normally returns as the abdominal cavity enlarges.",
+   "perChoice": {
+    "A": "Palatine shelf fusion forms the secondary palate.",
+    "B": "Cloacal separation produces distinct anorectal and urogenital passages.",
+    "C": "Diaphragm formation separates thoracic and abdominal cavities.",
+    "D": "Correct. Growth of the abdomen permits bowel return."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-989",
+   "edition": "MOCK-RECALLS",
+   "item": 989,
+   "discipline": "Physiology",
+   "topic": "Respiratory quotient of carbohydrate oxidation",
+   "stem": "A metabolism experiment measures oxygen consumption and carbon dioxide production during exclusive oxidation of glucose. What respiratory quotient is expected at steady state?",
+   "choices": {
+    "A": "0.7",
+    "B": "0.8",
+    "C": "1.0",
+    "D": "1.4"
+   },
+   "key": "C",
+   "rationale": "**<u>The respiratory quotient</u>** equals carbon dioxide produced divided by oxygen consumed. Complete glucose oxidation consumes six oxygen molecules and produces six carbon dioxide molecules, giving 1.0.",
+   "perChoice": {
+    "A": "Approximately 0.7 is typical of fat oxidation.",
+    "B": "Approximately 0.8 is characteristic of mixed substrates or protein oxidation.",
+    "C": "Correct. Glucose consumes and produces equal molar amounts.",
+    "D": "A value above 1 can occur under certain non-steady-state or lipogenic conditions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-990",
+   "edition": "MOCK-RECALLS",
+   "item": 990,
+   "discipline": "Anatomy",
+   "topic": "Popliteal fossa tibial nerve superficial relation",
+   "stem": "A clinician reviews an axial image through the center of the popliteal fossa. Which major neurovascular structure is generally most superficial to the other two within its central bundle?",
+   "choices": {
+    "A": "Tibial nerve",
+    "B": "Popliteal artery",
+    "C": "Popliteal vein",
+    "D": "Anterior tibial artery"
+   },
+   "key": "A",
+   "rationale": "**<u>The popliteal fossa</u>** central neurovascular structures are arranged from superficial to deep as tibial nerve, popliteal vein and popliteal artery.",
+   "perChoice": {
+    "A": "Correct. The tibial nerve lies superficial to the vein and artery.",
+    "B": "The popliteal artery is the deepest major central structure.",
+    "C": "The popliteal vein lies between nerve and artery.",
+    "D": "The anterior tibial artery branches distally and is not the central superficial structure."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-991",
+   "edition": "MOCK-RECALLS",
+   "item": 991,
+   "discipline": "Microbiology",
+   "topic": "Bacterial capsule polysaccharide quellung phenomenon",
+   "stem": "A laboratory observes apparent swelling around bacterial cells after adding antiserum directed against their surface layer. Which bacterial structure is being visualized by this reaction?",
+   "choices": {
+    "A": "Nucleoid",
+    "B": "Capsule",
+    "C": "Ribosome",
+    "D": "Cytoplasmic membrane"
+   },
+   "key": "B",
+   "rationale": "**<u>The Quellung reaction</u>** is an apparent change in capsular appearance after specific anticapsular antibodies bind the capsule.",
+   "perChoice": {
+    "A": "The nucleoid houses bacterial genomic DNA.",
+    "B": "Correct. Antibody binding makes the capsule more conspicuous.",
+    "C": "Ribosomes are intracellular protein synthesis structures.",
+    "D": "The cytoplasmic membrane is not the target of the capsular reaction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-992",
+   "edition": "MOCK-RECALLS",
+   "item": 992,
+   "discipline": "Pathology",
+   "topic": "Organization of thrombus recanalization",
+   "stem": "Histologic examination of a remote venous thrombus reveals fibrous tissue containing several small endothelial-lined channels with erythrocytes in their lumens. Which process has occurred?",
+   "choices": {
+    "A": "Embolization",
+    "B": "Suppurative liquefaction",
+    "C": "Acute platelet aggregation",
+    "D": "Organization and recanalization"
+   },
+   "key": "D",
+   "rationale": "**<u>Organization and recanalization</u>** occur as cells grow into an old thrombus and form fibrous tissue and vascular channels that can partially restore blood flow.",
+   "perChoice": {
+    "A": "Embolization involves detachment and transport of thrombotic material.",
+    "B": "Suppurative liquefaction would show infectious or neutrophilic necrosis.",
+    "C": "Platelet aggregation characterizes initial thrombus formation, not mature vascular channels.",
+    "D": "Correct. Endothelial-lined channels indicate recanalization."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-993",
+   "edition": "MOCK-RECALLS",
+   "item": 993,
+   "discipline": "Genetics",
+   "topic": "Codon degeneracy synonymous substitutions",
+   "stem": "A variant changes a coding DNA sequence from one codon to another, yet the synthesized protein retains the same amino acid at that position. Which property of the genetic code permits this outcome?",
+   "choices": {
+    "A": "Universal start codon at every position",
+    "B": "Overlap of adjacent codons",
+    "C": "Degeneracy of the genetic code",
+    "D": "Bidirectional translation"
+   },
+   "key": "C",
+   "rationale": "**<u>Degeneracy</u>** means that more than one codon can encode the same amino acid, so a nucleotide substitution may be synonymous.",
+   "perChoice": {
+    "A": "Start codons specify initiation, not codon redundancy.",
+    "B": "Codons are normally read as nonoverlapping triplets.",
+    "C": "Correct. Multiple codons specify many amino acids.",
+    "D": "Translation proceeds in a defined reading direction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-994",
+   "edition": "MOCK-RECALLS",
+   "item": 994,
+   "discipline": "Pharmacology",
+   "topic": "Enzyme induction delayed pharmacokinetic interaction",
+   "stem": "After a medication is introduced, a second drug metabolized by the same hepatic enzyme begins to show reduced plasma levels over several days, rather than immediately. Which process most plausibly accounts for the gradual onset?",
+   "choices": {
+    "A": "Increased synthesis of metabolizing enzyme",
+    "B": "Rapid displacement from albumin",
+    "C": "Acute inhibition of glomerular filtration",
+    "D": "Reduced gastric acid secretion"
+   },
+   "key": "A",
+   "rationale": "**<u>Enzyme induction</u>** commonly involves increased expression of drug-metabolizing enzymes, requiring time for transcription and protein synthesis and potentially decreasing exposure to susceptible substrates.",
+   "perChoice": {
+    "A": "Correct. New enzyme expression takes time.",
+    "B": "Protein displacement is generally rapid and does not directly increase enzyme abundance.",
+    "C": "Reduced filtration typically decreases renal elimination.",
+    "D": "Altered gastric pH may change absorption but does not explain gradual enzyme expression."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-995",
+   "edition": "MOCK-RECALLS",
+   "item": 995,
+   "discipline": "Immunology",
+   "topic": "Neutrophil rolling endothelial selectins",
+   "stem": "An inflammatory stimulus causes leukocytes in postcapillary venules to form brief, repeatedly breaking attachments with endothelial cells before firm adhesion. Which molecular class mediates these initial transient interactions?",
+   "choices": {
+    "A": "Integrins",
+    "B": "Cadherins",
+    "C": "Tight junction claudins",
+    "D": "Selectins"
+   },
+   "key": "D",
+   "rationale": "**<u>Selectins</u>** mediate tethering and rolling by binding carbohydrate ligands on leukocytes or endothelium, preceding integrin-mediated firm adhesion.",
+   "perChoice": {
+    "A": "Integrins mediate firm adhesion after activation.",
+    "B": "Cadherins contribute to adherens junctions.",
+    "C": "Claudins regulate tight junction permeability.",
+    "D": "Correct. Selectin binding permits transient rolling attachments."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-996",
+   "edition": "MOCK-RECALLS",
+   "item": 996,
+   "discipline": "Physiology",
+   "topic": "Reynolds number turbulence blood viscosity",
+   "stem": "At unchanged vessel diameter, blood density, and average flow velocity, a reduction in blood viscosity increases the Reynolds number. Which hemodynamic change becomes more likely?",
+   "choices": {
+    "A": "Lower Reynolds number with laminar flow",
+    "B": "Turbulence around flow disturbances",
+    "C": "Complete physical cessation of flow",
+    "D": "Increased resistance solely from viscosity"
+   },
+   "key": "B",
+   "rationale": "**<u>Reynolds number</u>** is proportional to density, velocity and diameter and inversely proportional to viscosity. Lower viscosity increases susceptibility to turbulent flow.",
+   "perChoice": {
+    "A": "Reynolds number increases rather than decreases.",
+    "B": "Correct. A higher Reynolds number favors transition to turbulence.",
+    "C": "Flow does not necessarily stop.",
+    "D": "Reduced viscosity alone tends to decrease viscous resistance in laminar flow."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

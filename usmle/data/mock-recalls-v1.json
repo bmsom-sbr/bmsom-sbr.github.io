@@ -29065,6 +29065,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1217",
+   "edition": "MOCK-RECALLS",
+   "item": 1217,
+   "discipline": "Neuroanatomy",
+   "topic": "Lingual nerve sensory loss preserved taste proximal chorda junction",
+   "stem": "A small lesion affects the lingual nerve proximal to its junction with the chorda tympani, without involving the latter nerve. Which sensory deficit is expected on the ipsilateral anterior two-thirds of the tongue?",
+   "choices": {
+    "A": "Loss of both sensation and taste",
+    "B": "Loss of taste with preserved general sensation",
+    "C": "Loss of general sensation with preserved taste",
+    "D": "Loss of taste limited to the posterior third"
+   },
+   "key": "C",
+   "rationale": "**<u>The lingual nerve</u>** carries general somatic sensation from the anterior two-thirds of the tongue. Chorda tympani taste fibers join the nerve distally, allowing this proximal lesion to spare taste.",
+   "perChoice": {
+    "A": "A lesion distal to the junction may disrupt both modalities.",
+    "B": "Isolated chorda tympani injury produces this pattern.",
+    "C": "Correct. The proximal lingual nerve has not yet received chorda tympani fibers.",
+    "D": "The posterior third is predominantly supplied by glossopharyngeal nerve taste fibers."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1218",
+   "edition": "MOCK-RECALLS",
+   "item": 1218,
+   "discipline": "Neuroanatomy",
+   "topic": "Corneal reflex efferent facial nerve bilateral blink",
+   "stem": "Touching either cornea produces normal blinking of the left eye but no blinking of the right eye. Both pupils respond appropriately to light. Which lesion explains the corneal reflex pattern?",
+   "choices": {
+    "A": "Left ophthalmic division of trigeminal nerve",
+    "B": "Left facial nerve motor fibers",
+    "C": "Right ophthalmic division of trigeminal nerve",
+    "D": "Right facial nerve motor fibers"
+   },
+   "key": "D",
+   "rationale": "**<u>Corneal reflex</u>** uses ophthalmic trigeminal afferents and bilateral facial nerve efferents to activate the orbicularis oculi muscles.",
+   "perChoice": {
+    "A": "A left afferent lesion impairs responses to stimulation of the left cornea rather than blinking of one fixed eye.",
+    "B": "A left efferent lesion prevents left blinking.",
+    "C": "A right afferent lesion impairs responses to right corneal stimulation.",
+    "D": "Correct. Right efferent injury prevents right blinking regardless of which cornea is stimulated."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1219",
+   "edition": "MOCK-RECALLS",
+   "item": 1219,
+   "discipline": "Neuroanatomy",
+   "topic": "Nucleus ambiguus branchial motor fibers pharynx larynx",
+   "stem": "A small medullary infarct causes ipsilateral soft palate weakness and a hoarse voice due to impaired motor innervation of the pharynx and larynx. Which nucleus is most directly involved?",
+   "choices": {
+    "A": "Dorsal motor nucleus of the vagus",
+    "B": "Nucleus ambiguus",
+    "C": "Spinal trigeminal nucleus",
+    "D": "Solitary nucleus"
+   },
+   "key": "B",
+   "rationale": "**<u>The nucleus ambiguus</u>** contains branchial motor neurons whose fibers travel mainly with glossopharyngeal and vagus nerves to muscles involved in swallowing and phonation.",
+   "perChoice": {
+    "A": "The dorsal motor nucleus provides chiefly preganglionic parasympathetic output.",
+    "B": "Correct. Nucleus ambiguus motor neurons serve pharyngeal and laryngeal muscles.",
+    "C": "Spinal trigeminal nucleus processes pain and temperature sensation.",
+    "D": "The solitary nucleus receives visceral sensory and gustatory information."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1220",
+   "edition": "MOCK-RECALLS",
+   "item": 1220,
+   "discipline": "Neuroanatomy",
+   "topic": "Medial lemniscus decussation internal arcuate fibers",
+   "stem": "An axon from the gracile nucleus curves toward the midline in the caudal medulla, crosses, and joins the ascending medial lemniscus. What is this crossing fiber bundle called?",
+   "choices": {
+    "A": "Internal arcuate fibers",
+    "B": "Pyramidal decussation fibers",
+    "C": "Anterior white commissure fibers",
+    "D": "External arcuate fibers"
+   },
+   "key": "A",
+   "rationale": "**<u>Internal arcuate fibers</u>** are axons of gracile and cuneate nucleus neurons that cross in the medulla and form the contralateral medial lemniscus.",
+   "perChoice": {
+    "A": "Correct. Internal arcuate fibers form the sensory decussation.",
+    "B": "Pyramidal decussation involves corticospinal motor axons.",
+    "C": "Anterior white commissure crossing occurs within the spinal cord.",
+    "D": "External arcuate fibers course externally toward the cerebellum."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1221",
+   "edition": "MOCK-RECALLS",
+   "item": 1221,
+   "discipline": "Neurophysiology",
+   "topic": "Crossed extensor reflex contralateral weight support",
+   "stem": "While standing, an individual steps on a painful object with the right foot. Flexor muscles on the right contract to withdraw the limb. Which coordinated response on the left side helps maintain balance?",
+   "choices": {
+    "A": "Inhibition of extensor muscles",
+    "B": "Activation of extensor muscles",
+    "C": "Activation of flexors without extensors",
+    "D": "Inhibition of both flexors and extensors"
+   },
+   "key": "B",
+   "rationale": "**<u>The crossed extensor reflex</u>** produces contralateral extension during withdrawal of the opposite limb, supporting body weight.",
+   "perChoice": {
+    "A": "Extensor inhibition would reduce weight-bearing ability.",
+    "B": "Correct. Contralateral extensors help maintain support.",
+    "C": "Isolated contralateral flexion would undermine postural support.",
+    "D": "Suppressing both groups would not provide the compensatory stance."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1222",
+   "edition": "MOCK-RECALLS",
+   "item": 1222,
+   "discipline": "Histology",
+   "topic": "Ependymal cilia ventricular CSF movement",
+   "stem": "A section through a cerebral ventricle shows a layer of cuboidal to low columnar cells whose apical motile cilia project into the cerebrospinal fluid. Which cell type forms this lining?",
+   "choices": {
+    "A": "Astrocytes",
+    "B": "Microglia",
+    "C": "Oligodendrocytes",
+    "D": "Ependymal cells"
+   },
+   "key": "D",
+   "rationale": "**<u>Ependymal cells</u>** line cerebral ventricles and the spinal cord central canal; motile cilia contribute to local CSF movement.",
+   "perChoice": {
+    "A": "Astrocytes support neural homeostasis.",
+    "B": "Microglia are resident CNS immune cells.",
+    "C": "Oligodendrocytes form CNS myelin.",
+    "D": "Correct. Ependymal cells form the ciliated ventricular lining."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1223",
+   "edition": "MOCK-RECALLS",
+   "item": 1223,
+   "discipline": "Neuroanatomy",
+   "topic": "Cerebellar dentate output superior peduncle crossing",
+   "stem": "A focal lesion damages the principal efferent pathway carrying signals from the dentate nucleus toward the contralateral red nucleus and thalamus. Which cerebellar peduncle contains these fibers?",
+   "choices": {
+    "A": "Superior cerebellar peduncle",
+    "B": "Inferior cerebellar peduncle",
+    "C": "Middle cerebellar peduncle",
+    "D": "Anterior medullary velum only"
+   },
+   "key": "A",
+   "rationale": "**<u>The superior cerebellar peduncle</u>** carries most output from deep cerebellar nuclei, including dentate projections that decussate in the midbrain.",
+   "perChoice": {
+    "A": "Correct. Most dentate output traverses the superior peduncle.",
+    "B": "The inferior peduncle carries numerous afferents and selected efferents.",
+    "C": "The middle peduncle carries major pontocerebellar inputs.",
+    "D": "The anterior medullary velum forms part of the fourth ventricular roof, not the principal dentate output pathway."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1224",
+   "edition": "MOCK-RECALLS",
+   "item": 1224,
+   "discipline": "Anatomy",
+   "topic": "Optic canal ophthalmic artery companions",
+   "stem": "A fracture extends through the bony optic canal of the sphenoid bone. Which structure, in addition to the optic nerve, is directly at risk within this canal?",
+   "choices": {
+    "A": "Superior ophthalmic vein",
+    "B": "Oculomotor nerve",
+    "C": "Ophthalmic artery",
+    "D": "Abducens nerve"
+   },
+   "key": "C",
+   "rationale": "**<u>The optic canal</u>** transmits the optic nerve and ophthalmic artery from the middle cranial fossa into the orbit.",
+   "perChoice": {
+    "A": "The superior ophthalmic vein typically traverses the superior orbital fissure.",
+    "B": "The oculomotor nerve traverses the superior orbital fissure.",
+    "C": "Correct. The ophthalmic artery accompanies the optic nerve in the canal.",
+    "D": "The abducens nerve traverses the superior orbital fissure."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1225",
+   "edition": "MOCK-RECALLS",
+   "item": 1225,
+   "discipline": "Pharmacology",
+   "topic": "Baclofen presynaptic GABA B calcium channel signaling",
+   "stem": "In a spinal cord preparation, a drug activating metabotropic GABA receptors reduces excitatory transmitter release from presynaptic terminals. Which ion-channel effect most directly contributes to reduced vesicle fusion?",
+   "choices": {
+    "A": "Decreased voltage-gated calcium channel opening",
+    "B": "Increased fast sodium channel opening",
+    "C": "Increased AMPA receptor conductance",
+    "D": "Decreased potassium conductance"
+   },
+   "key": "A",
+   "rationale": "**<u>GABA-B receptor</u>** signaling uses Gi/o proteins and can inhibit presynaptic voltage-gated calcium channels, reducing transmitter release.",
+   "perChoice": {
+    "A": "Correct. Reduced calcium influx limits vesicle exocytosis.",
+    "B": "Increased sodium conductance promotes depolarization.",
+    "C": "AMPA receptors mediate excitatory postsynaptic currents.",
+    "D": "Reduced potassium conductance can increase excitability."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1226",
+   "edition": "MOCK-RECALLS",
+   "item": 1226,
+   "discipline": "Neurophysiology",
+   "topic": "Auditory outer hair cell prestin electromotility",
+   "stem": "A genetic alteration impairs the voltage-dependent length changes of cochlear outer hair cells. Inner hair cells and auditory nerve fibers remain structurally intact. Which protein is most directly responsible for the lost outer hair cell electromotility?",
+   "choices": {
+    "A": "Myosin heavy chain II",
+    "B": "Connexin 43",
+    "C": "Prestin",
+    "D": "Neurofilament light chain"
+   },
+   "key": "C",
+   "rationale": "**<u>Prestin</u>** in the outer hair cell lateral membrane enables rapid voltage-dependent length changes that amplify cochlear mechanical responses.",
+   "perChoice": {
+    "A": "Myosin II participates in contractile cytoskeletal processes but is not the motor described.",
+    "B": "Connexins form gap junction channels.",
+    "C": "Correct. Prestin drives outer hair cell electromotility.",
+    "D": "Neurofilaments are neuronal intermediate filaments."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1227",
+   "edition": "MOCK-RECALLS",
+   "item": 1227,
+   "discipline": "Pharmacology",
+   "topic": "Fosfomycin MurA early peptidoglycan precursor synthesis",
+   "stem": "A bacterial cytoplasmic enzyme is irreversibly inhibited by a phosphoenolpyruvate analog. Formation of N-acetylmuramic acid precursors decreases. Which enzymatic reaction is directly blocked by this drug?",
+   "choices": {
+    "A": "Transpeptidation of peptidoglycan chains",
+    "B": "Transfer of enolpyruvate to UDP-N-acetylglucosamine",
+    "C": "D-alanine residue dimerization",
+    "D": "Dephosphorylation of bactoprenol carrier"
+   },
+   "key": "B",
+   "rationale": "**<u>Fosfomycin</u>** inhibits MurA, the enolpyruvyl transferase that catalyzes an early committed reaction of bacterial peptidoglycan biosynthesis.",
+   "perChoice": {
+    "A": "Transpeptidases cross-link the peptidoglycan polymer.",
+    "B": "Correct. MurA catalyzes this early step in peptidoglycan synthesis.",
+    "C": "D-alanine ligase produces D-Ala-D-Ala.",
+    "D": "Carrier recycling is targeted by bacitracin."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1228",
+   "edition": "MOCK-RECALLS",
+   "item": 1228,
+   "discipline": "Microbiology",
+   "topic": "Bacterial lipoprotein TLR2 TLR1 recognition",
+   "stem": "An innate immune cell responds strongly to a purified bacterial triacylated lipoprotein. A defect in a heterodimeric membrane pattern-recognition receptor abolishes signaling. Which receptor pair normally recognizes this ligand?",
+   "choices": {
+    "A": "TLR3 and TLR7",
+    "B": "TLR4 and TLR5",
+    "C": "TLR7 and TLR9",
+    "D": "TLR2 and TLR1"
+   },
+   "key": "D",
+   "rationale": "**<u>TLR2/TLR1 heterodimers</u>** recognize triacylated bacterial lipoproteins and activate innate immune signaling.",
+   "perChoice": {
+    "A": "TLR3 recognizes double-stranded RNA and TLR7 recognizes single-stranded RNA.",
+    "B": "TLR4 recognizes LPS and TLR5 recognizes flagellin.",
+    "C": "TLR7 and TLR9 recognize selected nucleic acid ligands.",
+    "D": "Correct. TLR2/TLR1 recognizes triacylated lipopeptides."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1229",
+   "edition": "MOCK-RECALLS",
+   "item": 1229,
+   "discipline": "Immunology",
+   "topic": "Erythrocyte CR1 complement immune complex transport",
+   "stem": "A blood sample contains antigen-antibody complexes decorated with complement C3b. Normally, erythrocytes bind the complexes and carry them to phagocytic cells in the liver and spleen. Which erythrocyte receptor mediates this binding?",
+   "choices": {
+    "A": "Decay-accelerating factor (CD55)",
+    "B": "Complement receptor 2 (CD21)",
+    "C": "Fcγ receptor III (CD16)",
+    "D": "Complement receptor 1 (CD35)"
+   },
+   "key": "D",
+   "rationale": "**<u>CR1 (CD35)</u>** binds C3b and C4b, allowing erythrocytes to transport complement-coated immune complexes to the reticuloendothelial system for clearance.",
+   "perChoice": {
+    "A": "CD55 accelerates dissociation of complement convertases.",
+    "B": "CR2 recognizes C3d and participates in B-cell activation.",
+    "C": "CD16 binds IgG Fc regions on effector cells.",
+    "D": "Correct. Erythrocyte CR1 recognizes complement-coated complexes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1230",
+   "edition": "MOCK-RECALLS",
+   "item": 1230,
+   "discipline": "Microbiology",
+   "topic": "Rotavirus NSP4 enterotoxin calcium chloride secretion",
+   "stem": "An intestinal viral protein increases cytosolic calcium signaling and contributes to secretory diarrhea during infection. It is a nonstructural enterotoxin encoded by a segmented double-stranded RNA virus. Which protein fits this description?",
+   "choices": {
+    "A": "Rotavirus NSP4",
+    "B": "Influenza A M2",
+    "C": "Norovirus VP1",
+    "D": "Adenovirus hexon"
+   },
+   "key": "A",
+   "rationale": "**<u>Rotavirus NSP4</u>** functions as a viral enterotoxin and contributes to calcium-dependent intestinal secretion and diarrhea.",
+   "perChoice": {
+    "A": "Correct. NSP4 has enterotoxic activity.",
+    "B": "Influenza M2 is a proton channel.",
+    "C": "Norovirus VP1 is a major capsid protein.",
+    "D": "Hexon is a major adenoviral capsid component."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1231",
+   "edition": "MOCK-RECALLS",
+   "item": 1231,
+   "discipline": "Physiology",
+   "topic": "Skeletal muscle motor unit size fine control",
+   "stem": "Two skeletal muscles have the same total number of muscle fibers. One is specialized for particularly fine graded movements. Which organizational property is expected in this muscle?",
+   "choices": {
+    "A": "Fewer α-motor neurons for the same fiber count",
+    "B": "More fibers supplied by each α-motor neuron",
+    "C": "Fewer muscle fibers per motor unit",
+    "D": "A greater fraction of fibers sharing each neuromuscular junction"
+   },
+   "key": "C",
+   "rationale": "**<u>Small motor units</u>** contain fewer fibers per α-motor neuron and allow finer grading of force by recruitment.",
+   "perChoice": {
+    "A": "Fewer motor neurons would produce larger motor units if fiber count is unchanged.",
+    "B": "More fibers per neuron reduce precision of recruitment.",
+    "C": "Correct. Small motor units permit finer control.",
+    "D": "An adult skeletal muscle fiber ordinarily has one neuromuscular junction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1232",
+   "edition": "MOCK-RECALLS",
+   "item": 1232,
+   "discipline": "Pharmacology",
+   "topic": "Botulinum toxin SNAP25 acetylcholine exocytosis",
+   "stem": "Motor nerve terminals are exposed to a bacterial toxin that cleaves SNARE proteins. Acetylcholine synthesis and vesicular storage remain intact, but transmitter release falls markedly. Which step is directly impaired?",
+   "choices": {
+    "A": "Choline reuptake from synaptic cleft",
+    "B": "Synaptic vesicle fusion with plasma membrane",
+    "C": "Vesicular proton gradient formation",
+    "D": "Acetylcholine synthesis from acetyl-CoA"
+   },
+   "key": "B",
+   "rationale": "**<u>Botulinum neurotoxins</u>** cleave SNARE proteins required for synaptic vesicle fusion, inhibiting acetylcholine release at peripheral cholinergic terminals.",
+   "perChoice": {
+    "A": "Choline transport supplies substrate for synthesis.",
+    "B": "Correct. SNARE cleavage interferes with membrane fusion.",
+    "C": "Vesicular acidification enables transmitter storage.",
+    "D": "Choline acetyltransferase synthesizes acetylcholine."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1233",
+   "edition": "MOCK-RECALLS",
+   "item": 1233,
+   "discipline": "Physiology",
+   "topic": "Titin sarcomere passive elastic recoil",
+   "stem": "An isolated skeletal muscle fiber without active cross-bridge cycling is stretched within its physiological length range. A giant intracellular protein connecting the thick filament region to the Z disc develops passive elastic tension. Which protein is responsible?",
+   "choices": {
+    "A": "Troponin C",
+    "B": "Titin",
+    "C": "Nebulin",
+    "D": "Tropomyosin"
+   },
+   "key": "B",
+   "rationale": "**<u>Titin</u>** spans half a sarcomere, provides passive elasticity, and contributes to centering thick filaments.",
+   "perChoice": {
+    "A": "Troponin C binds calcium during contraction.",
+    "B": "Correct. Titin behaves as a molecular spring during sarcomere stretch.",
+    "C": "Nebulin associates with thin filaments and helps regulate their organization.",
+    "D": "Tropomyosin regulates actin access for myosin."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1234",
+   "edition": "MOCK-RECALLS",
+   "item": 1234,
+   "discipline": "Clinical Anatomy",
+   "topic": "Cervical sympathetic chain superior cervical ganglion eye",
+   "stem": "A lesion interrupts postganglionic sympathetic fibers ascending along the internal carotid artery. Which ocular feature is expected on the affected side?",
+   "choices": {
+    "A": "Paralysis of the sphincter pupillae",
+    "B": "Loss of corneal sensation",
+    "C": "Reduced ability to dilate the pupil",
+    "D": "Weakness of the lateral rectus"
+   },
+   "key": "C",
+   "rationale": "**<u>Postganglionic ocular sympathetic fibers</u>** travel along the internal carotid artery and ultimately activate the dilator pupillae. Interruption causes miosis due to impaired dilation.",
+   "perChoice": {
+    "A": "Sphincter pupillae receives parasympathetic fibers.",
+    "B": "Corneal sensation is mediated by ophthalmic trigeminal afferents.",
+    "C": "Correct. Disruption impairs pupillary dilation.",
+    "D": "Lateral rectus receives abducens nerve innervation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1235",
+   "edition": "MOCK-RECALLS",
+   "item": 1235,
+   "discipline": "Behavioral Science",
+   "topic": "Operant variable ratio intermittent response schedule",
+   "stem": "A laboratory animal receives a food pellet after an unpredictable number of lever presses; the average number of presses required stays approximately constant across sessions. Which reinforcement schedule is being used?",
+   "choices": {
+    "A": "Fixed interval",
+    "B": "Variable interval",
+    "C": "Fixed ratio",
+    "D": "Variable ratio"
+   },
+   "key": "D",
+   "rationale": "**<u>Variable-ratio reinforcement</u>** provides a reward after a varying number of responses centered around an average, often sustaining high response rates.",
+   "perChoice": {
+    "A": "Fixed-interval schedules reward a response after a set duration.",
+    "B": "Variable-interval schedules vary the required elapsed time.",
+    "C": "Fixed-ratio schedules require a set number of responses.",
+    "D": "Correct. The required number of responses varies."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1236",
+   "edition": "MOCK-RECALLS",
+   "item": 1236,
+   "discipline": "Biostatistics",
+   "topic": "Systematic sampling fixed interval randomized start",
+   "stem": "A registry contains 2,000 unique patient records. Investigators choose a random starting record from the first ten and then select every tenth record thereafter. Which sampling method is described?",
+   "choices": {
+    "A": "Systematic sampling",
+    "B": "Stratified random sampling",
+    "C": "Cluster sampling",
+    "D": "Convenience sampling"
+   },
+   "key": "A",
+   "rationale": "**<u>Systematic sampling</u>** selects units at a fixed interval from an ordered frame after a starting position is chosen, ideally at random.",
+   "perChoice": {
+    "A": "Correct. The randomized start and fixed interval define systematic sampling.",
+    "B": "Stratification requires dividing the population into groups and sampling within them.",
+    "C": "Cluster sampling selects groups rather than equally spaced individual records.",
+    "D": "Convenience sampling selects easily accessible participants."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

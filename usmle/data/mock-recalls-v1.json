@@ -15625,6 +15625,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-657",
+   "edition": "MOCK-RECALLS",
+   "item": 657,
+   "discipline": "Physiology",
+   "topic": "Alveolar gas equation calculation",
+   "stem": "A subject breathes room air at sea level. Inspired oxygen partial pressure after humidification is approximately 150 mm Hg. Arterial PCO2 is 40 mm Hg and the respiratory quotient is 0.8. Using the simplified alveolar gas equation, what is alveolar PO2?",
+   "choices": {
+    "A": "70 mm Hg",
+    "B": "80 mm Hg",
+    "C": "100 mm Hg",
+    "D": "118 mm Hg"
+   },
+   "key": "C",
+   "rationale": "**<u>PAO2 ≈ PIO2 − PaCO2/R.</u>** 150 − 40/0.8 = 100 mm Hg.",
+   "perChoice": {
+    "A": "This would require a greater carbon dioxide term than the given values.",
+    "B": "The calculation is 150 minus 50, not 70.",
+    "C": "The calculated alveolar oxygen tension is approximately 100 mm Hg.",
+    "D": "Subtracting 32 would incorrectly multiply PCO2 by the respiratory quotient."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-658",
+   "edition": "MOCK-RECALLS",
+   "item": 658,
+   "discipline": "Anatomy",
+   "topic": "Adductor hiatus vascular passage",
+   "stem": "During a thigh dissection, a probe is passed from the distal adductor canal into the popliteal fossa through an opening in the tendinous attachment of adductor magnus. Which vessel changes its name after traversing this opening?",
+   "choices": {
+    "A": "Femoral artery",
+    "B": "Profunda femoris artery",
+    "C": "Obturator artery",
+    "D": "Inferior gluteal artery"
+   },
+   "key": "A",
+   "rationale": "**<u>The femoral artery</u>** becomes the popliteal artery after traversing the adductor hiatus in adductor magnus.",
+   "perChoice": {
+    "A": "The femoral artery passes through the hiatus into the popliteal fossa.",
+    "B": "The profunda femoris supplies deep thigh structures and does not become popliteal.",
+    "C": "The obturator artery enters the medial thigh through the obturator canal.",
+    "D": "The inferior gluteal artery supplies gluteal structures."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-659",
+   "edition": "MOCK-RECALLS",
+   "item": 659,
+   "discipline": "Biochemistry",
+   "topic": "Malate formation and cytosolic NADH balance",
+   "stem": "A gluconeogenic hepatocyte exports oxaloacetate-derived carbon from mitochondria to the cytosol in the form of malate. Oxidation of cytosolic malate back to oxaloacetate simultaneously generates which reducing equivalent?",
+   "choices": {
+    "A": "FADH2",
+    "B": "NADPH",
+    "C": "Reduced glutathione",
+    "D": "NADH"
+   },
+   "key": "D",
+   "rationale": "**<u>Cytosolic malate dehydrogenase</u>** oxidizes malate to oxaloacetate while reducing NAD+ to NADH, supplying reducing equivalents for gluconeogenesis.",
+   "perChoice": {
+    "A": "Malate dehydrogenase is NAD-dependent rather than flavin-dependent.",
+    "B": "The reaction does not use NADP+ as its physiological electron acceptor.",
+    "C": "Glutathione is reduced by a distinct NADPH-dependent reaction.",
+    "D": "NADH is produced by oxidation of malate to oxaloacetate."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-660",
+   "edition": "MOCK-RECALLS",
+   "item": 660,
+   "discipline": "Microbiology",
+   "topic": "Bacterial lecithinase and myonecrosis",
+   "stem": "A gram-positive anaerobic bacterium produces a phospholipase that hydrolyzes membrane phosphatidylcholine, causing cell injury in infected tissue. Which toxin is classically associated with this enzymatic activity?",
+   "choices": {
+    "A": "Tetanospasmin",
+    "B": "Alpha toxin of Clostridium perfringens",
+    "C": "Shiga toxin",
+    "D": "Botulinum neurotoxin"
+   },
+   "key": "B",
+   "rationale": "**<u>Clostridium perfringens alpha toxin</u>** is a phospholipase C/lecithinase that damages cell membranes and contributes to myonecrosis and hemolysis.",
+   "perChoice": {
+    "A": "Tetanospasmin cleaves synaptic vesicle proteins in inhibitory neurons.",
+    "B": "The alpha toxin hydrolyzes phosphatidylcholine and other membrane phospholipids.",
+    "C": "Shiga toxin inhibits ribosomal function.",
+    "D": "Botulinum toxins disrupt acetylcholine release by cleaving SNARE proteins."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-661",
+   "edition": "MOCK-RECALLS",
+   "item": 661,
+   "discipline": "Immunology",
+   "topic": "Classical complement activation by antigen-bound antibody",
+   "stem": "A purified IgM molecule is mixed with complement in the absence of antigen and produces little activation. Following binding to a multivalent antigen surface, its conformation changes and complement activation begins. Which component binds the exposed Fc regions?",
+   "choices": {
+    "A": "C1q",
+    "B": "C3b",
+    "C": "Factor B",
+    "D": "Properdin"
+   },
+   "key": "A",
+   "rationale": "**<u>C1q recognizes clustered antibody Fc regions</u>** in the classical complement pathway. Antigen-bound IgM exposes binding sites that activate C1.",
+   "perChoice": {
+    "A": "C1q initiates the classical pathway by recognizing antigen-bound antibody.",
+    "B": "C3b participates downstream in opsonization and convertase formation.",
+    "C": "Factor B contributes to alternative pathway amplification.",
+    "D": "Properdin stabilizes alternative pathway convertases."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-662",
+   "edition": "MOCK-RECALLS",
+   "item": 662,
+   "discipline": "Pathology",
+   "topic": "Aortic dissection medial degeneration",
+   "stem": "A resected thoracic aorta contains fragmented elastic lamellae and pools of proteoglycan-rich extracellular material separating smooth muscle cells in the media. Which structural property is most directly compromised?",
+   "choices": {
+    "A": "Endothelial tight junction permeability",
+    "B": "Adventitial lymphatic drainage",
+    "C": "Medial elastic integrity",
+    "D": "Intimal macrophage antigen presentation"
+   },
+   "key": "C",
+   "rationale": "**<u>Medial degeneration</u>** disrupts elastic fibers and smooth muscle architecture, weakening the aortic media and predisposing to dissection.",
+   "perChoice": {
+    "A": "The described abnormalities primarily involve the media rather than endothelial junctions.",
+    "B": "Adventitial drainage is not directly implicated.",
+    "C": "Fragmented elastic lamellae weaken the mechanical integrity of the aortic media.",
+    "D": "Macrophage antigen presentation is not what is demonstrated by the structural defect."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-663",
+   "edition": "MOCK-RECALLS",
+   "item": 663,
+   "discipline": "Pharmacology",
+   "topic": "Dihydropyridine vascular selectivity",
+   "stem": "A calcium channel antagonist is administered in a vascular preparation and produces prominent arteriolar relaxation with much less direct depression of atrioventricular conduction than verapamil. Which drug has this pharmacologic profile?",
+   "choices": {
+    "A": "Diltiazem",
+    "B": "Digoxin",
+    "C": "Adenosine",
+    "D": "Amlodipine"
+   },
+   "key": "D",
+   "rationale": "**<u>Dihydropyridines such as amlodipine</u>** act predominantly on vascular L-type calcium channels, producing arteriolar dilation.",
+   "perChoice": {
+    "A": "Diltiazem has important cardiac conduction effects.",
+    "B": "Digoxin inhibits Na+/K+ ATPase and affects AV nodal conduction.",
+    "C": "Adenosine transiently suppresses AV nodal conduction through A1 receptors.",
+    "D": "Amlodipine has greater vascular than cardiac nodal activity."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-664",
+   "edition": "MOCK-RECALLS",
+   "item": 664,
+   "discipline": "Genetics",
+   "topic": "Genomic imprinting parent-of-origin expression",
+   "stem": "A tissue culture contains two normal copies of a gene. Allele-specific RNA analysis shows that only the copy inherited from the mother is transcribed in every sampled cell. The paternal copy is methylated and transcriptionally silent. Which phenomenon accounts for the pattern?",
+   "choices": {
+    "A": "Random X chromosome inactivation",
+    "B": "Genomic imprinting",
+    "C": "Dominant-negative interference",
+    "D": "Somatic recombination"
+   },
+   "key": "B",
+   "rationale": "**<u>Genomic imprinting</u>** involves parent-of-origin-specific gene expression through epigenetic marks, commonly DNA methylation.",
+   "perChoice": {
+    "A": "Random X inactivation does not generally select a chromosome based on the parent's identity.",
+    "B": "Monoallelic expression fixed by parent of origin is genomic imprinting.",
+    "C": "Dominant-negative interference acts through abnormal protein interactions.",
+    "D": "Somatic recombination changes DNA arrangements rather than establishing parental allele-specific silencing."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-665",
+   "edition": "MOCK-RECALLS",
+   "item": 665,
+   "discipline": "Neuroscience",
+   "topic": "Visual accommodation parasympathetic effector",
+   "stem": "A subject shifts gaze from a distant object to a near object. Parasympathetic stimulation alters tension in the zonular fibers, changing lens shape. Which response occurs?",
+   "choices": {
+    "A": "Ciliary muscle relaxation with lens flattening",
+    "B": "Pupillary dilation with increased zonular tension",
+    "C": "Ciliary muscle contraction with lens rounding",
+    "D": "Ciliary muscle relaxation with lens rounding"
+   },
+   "key": "C",
+   "rationale": "**<u>Near accommodation requires ciliary muscle contraction</u>**, which relaxes zonular tension and allows the elastic lens to round.",
+   "perChoice": {
+    "A": "Ciliary relaxation tightens zonules and flattens the lens for distant focus.",
+    "B": "Near response includes pupillary constriction, not dilation.",
+    "C": "Ciliary contraction relaxes the suspensory ligaments and increases lens curvature.",
+    "D": "Relaxation of ciliary muscle tends to flatten the lens."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-666",
+   "edition": "MOCK-RECALLS",
+   "item": 666,
+   "discipline": "Biostatistics",
+   "topic": "Bland-Altman mean difference",
+   "stem": "A measurement validation study compares a new device with a reference device. For the same four samples, the differences (new minus reference) are +3, +1, −2 and +2 units. What is the mean difference representing estimated systematic bias?",
+   "choices": {
+    "A": "1 unit",
+    "B": "2 units",
+    "C": "4 units",
+    "D": "0 units"
+   },
+   "key": "A",
+   "rationale": "**<u>The mean paired difference estimates systematic bias</u>** in a Bland-Altman comparison: (3+1−2+2)/4=1 unit.",
+   "perChoice": {
+    "A": "The differences sum to 4; dividing by four gives 1.",
+    "B": "Two would overestimate the mean difference.",
+    "C": "Four is the sum of the differences, not their mean.",
+    "D": "The mean is positive, not zero."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-667",
+   "edition": "MOCK-RECALLS",
+   "item": 667,
+   "discipline": "Physiology",
+   "topic": "GFR and efferent arteriolar dilation",
+   "stem": "In an isolated kidney preparation, the efferent arteriole is selectively dilated while systemic pressure and afferent resistance are maintained. What immediate change in glomerular capillary hydraulic pressure is expected?",
+   "choices": {
+    "A": "Increases because outflow resistance rises",
+    "B": "Remains fixed because plasma oncotic pressure is stable",
+    "C": "Increases because filtration fraction rises",
+    "D": "Decreases because outflow resistance falls"
+   },
+   "key": "D",
+   "rationale": "**<u>Efferent arteriolar dilation decreases downstream resistance</u>**, tending to lower glomerular capillary hydrostatic pressure.",
+   "perChoice": {
+    "A": "Outflow resistance decreases rather than increases.",
+    "B": "Hydrostatic pressure can change independently of oncotic pressure.",
+    "C": "Efferent dilation does not produce the stated increase in glomerular pressure.",
+    "D": "Reduced efferent resistance allows glomerular pressure to fall."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-668",
+   "edition": "MOCK-RECALLS",
+   "item": 668,
+   "discipline": "Endocrinology",
+   "topic": "Vasopressin V1a vascular signaling",
+   "stem": "A receptor-selective vasopressin analogue is added to arteriolar smooth muscle and causes rapid contraction through phospholipase C activation. Which receptor subtype mediates this response?",
+   "choices": {
+    "A": "V2",
+    "B": "V1a",
+    "C": "V1b",
+    "D": "Oxytocin receptor only"
+   },
+   "key": "B",
+   "rationale": "**<u>V1a vasopressin receptors</u>** couple to Gq and mediate vascular smooth muscle contraction.",
+   "perChoice": {
+    "A": "V2 receptors principally signal through Gs in collecting duct principal cells.",
+    "B": "V1a-mediated Gq signaling increases IP3 and intracellular calcium in vascular smooth muscle.",
+    "C": "V1b receptors participate in anterior pituitary ACTH release.",
+    "D": "Oxytocin receptors are not the principal vasopressin vascular receptor."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-669",
+   "edition": "MOCK-RECALLS",
+   "item": 669,
+   "discipline": "Microbiology",
+   "topic": "Bacterial motility and peritrichous flagella",
+   "stem": "A motile bacterium alternates relatively straight swimming runs with brief periods of reorientation. Fluorescent labeling demonstrates flagella distributed across the cell surface. Which arrangement describes this pattern?",
+   "choices": {
+    "A": "Peritrichous",
+    "B": "Monotrichous",
+    "C": "Lophotrichous",
+    "D": "Amphitrichous"
+   },
+   "key": "A",
+   "rationale": "**<u>Peritrichous flagellation</u>** refers to flagella distributed around the bacterial surface, as in enteric bacteria that exhibit run-and-tumble motion.",
+   "perChoice": {
+    "A": "Multiple flagella distributed over the surface define a peritrichous arrangement.",
+    "B": "Monotrichous describes a single flagellum, usually at one pole.",
+    "C": "Lophotrichous refers to a tuft of flagella at a pole.",
+    "D": "Amphitrichous describes flagella at both ends."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-670",
+   "edition": "MOCK-RECALLS",
+   "item": 670,
+   "discipline": "Hematology",
+   "topic": "Monocyte development into tissue macrophages",
+   "stem": "A pulse-labeling study tracks a circulating mononuclear leukocyte with abundant gray-blue cytoplasm and a folded, kidney-shaped nucleus. After entering tissues, labeled descendants become resident phagocytic cells. Which circulating cell was labeled?",
+   "choices": {
+    "A": "Basophil",
+    "B": "Small lymphocyte",
+    "C": "Monocyte",
+    "D": "Eosinophil"
+   },
+   "key": "C",
+   "rationale": "**<u>Circulating monocytes</u>** have folded or kidney-shaped nuclei and can differentiate into macrophages and some dendritic cell populations.",
+   "perChoice": {
+    "A": "Basophils have prominent dark metachromatic granules.",
+    "B": "Small lymphocytes typically have round nuclei and scant cytoplasm.",
+    "C": "Monocytes can enter tissues and differentiate into phagocytes.",
+    "D": "Eosinophils contain large orange-red granules and bilobed nuclei."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-671",
+   "edition": "MOCK-RECALLS",
+   "item": 671,
+   "discipline": "Anatomy",
+   "topic": "Jejunal mesenteric artery arcades",
+   "stem": "During an anatomy demonstration, one intestinal segment has long vasa recta, few arterial arcades and relatively translucent mesentery near the bowel wall. Which segment shows this typical pattern?",
+   "choices": {
+    "A": "Terminal ileum",
+    "B": "Jejunum",
+    "C": "Sigmoid colon",
+    "D": "Ascending colon"
+   },
+   "key": "B",
+   "rationale": "**<u>Jejunum</u>** generally has fewer mesenteric arterial arcades and longer vasa recta than ileum.",
+   "perChoice": {
+    "A": "Ileum usually has more arterial arcades and shorter vasa recta.",
+    "B": "The described mesenteric pattern is characteristic of jejunum.",
+    "C": "Sigmoid colon has a different colonic vascular arrangement.",
+    "D": "The ascending colon is primarily secondarily retroperitoneal and has colonic vascular supply."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-672",
+   "edition": "MOCK-RECALLS",
+   "item": 672,
+   "discipline": "Behavioral Science",
+   "topic": "Prospective memory task",
+   "stem": "A clinician remembers a planned appointment at the appropriate time without relying on a written reminder. Which memory process is demonstrated by recalling the intention to perform an action in the future?",
+   "choices": {
+    "A": "Semantic memory",
+    "B": "Procedural memory",
+    "C": "Retrograde episodic memory",
+    "D": "Prospective memory"
+   },
+   "key": "D",
+   "rationale": "**<u>Prospective memory</u>** is remembering to carry out a future intention at the appropriate time or cue.",
+   "perChoice": {
+    "A": "Semantic memory concerns general facts and knowledge.",
+    "B": "Procedural memory supports learned skills and habits.",
+    "C": "Retrograde episodic memory concerns previously experienced events.",
+    "D": "Remembering a future commitment is a prospective memory task."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-673",
+   "edition": "MOCK-RECALLS",
+   "item": 673,
+   "discipline": "Pharmacology",
+   "topic": "HMG-CoA reductase feedback synthesis intermediate",
+   "stem": "A hepatic enzyme is competitively inhibited by a lipid-lowering drug. In the immediate reaction catalyzed by this enzyme, HMG-CoA is reduced using NADPH. Which metabolite production is directly reduced?",
+   "choices": {
+    "A": "Malonate",
+    "B": "Acetoacetate",
+    "C": "Mevalonate",
+    "D": "Squalene"
+   },
+   "key": "C",
+   "rationale": "**<u>HMG-CoA reductase produces mevalonate</u>** from HMG-CoA using NADPH and is the direct target of statins.",
+   "perChoice": {
+    "A": "Malonate is not the immediate product of the cholesterol synthesis reaction.",
+    "B": "Acetoacetate can arise from mitochondrial HMG-CoA cleavage in ketogenesis.",
+    "C": "Mevalonate is the direct product of HMG-CoA reductase.",
+    "D": "Squalene is produced later in sterol synthesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-674",
+   "edition": "MOCK-RECALLS",
+   "item": 674,
+   "discipline": "Biochemistry",
+   "topic": "De novo purine synthesis committed step",
+   "stem": "A proliferating cell increases synthesis of purine nucleotides. The first committed reaction consumes phosphoribosyl pyrophosphate and transfers an amide nitrogen from glutamine. Which enzyme catalyzes this step?",
+   "choices": {
+    "A": "Glutamine-PRPP amidotransferase",
+    "B": "Hypoxanthine-guanine phosphoribosyltransferase",
+    "C": "Adenosine deaminase",
+    "D": "Ribonucleotide reductase"
+   },
+   "key": "A",
+   "rationale": "**<u>Glutamine-PRPP amidotransferase</u>** catalyzes the committed step in de novo purine synthesis, producing phosphoribosylamine.",
+   "perChoice": {
+    "A": "This enzyme transfers glutamine nitrogen to PRPP at the committed step.",
+    "B": "HGPRT salvages hypoxanthine and guanine.",
+    "C": "Adenosine deaminase catalyzes purine catabolism.",
+    "D": "Ribonucleotide reductase produces deoxyribonucleotide precursors."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-675",
+   "edition": "MOCK-RECALLS",
+   "item": 675,
+   "discipline": "Embryology",
+   "topic": "Fetal mesonephric duct derivatives",
+   "stem": "In an embryo exposed to normal testicular testosterone, portions of the mesonephric duct persist and differentiate into male reproductive ducts. Which adult structure develops from this duct?",
+   "choices": {
+    "A": "Prostate gland",
+    "B": "Ductus deferens",
+    "C": "Bulbourethral gland",
+    "D": "Seminiferous tubules"
+   },
+   "key": "B",
+   "rationale": "**<u>The mesonephric (Wolffian) duct forms the epididymal duct, ductus deferens, seminal vesicles and ejaculatory ducts.</u>",
+   "perChoice": {
+    "A": "Prostatic epithelium arises from the urogenital sinus.",
+    "B": "The ductus deferens is a persistent mesonephric duct derivative.",
+    "C": "Bulbourethral gland epithelium arises from the urogenital sinus.",
+    "D": "Seminiferous tubules develop from testicular cords within the gonadal ridge."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-676",
+   "edition": "MOCK-RECALLS",
+   "item": 676,
+   "discipline": "Biostatistics",
+   "topic": "Interaction on additive risk scale",
+   "stem": "A study records disease risks of 2% with neither exposure, 5% with exposure X alone, 6% with exposure Y alone, and 15% with both. Under an additive risk model with no interaction, what disease risk would be expected with both exposures?",
+   "choices": {
+    "A": "7%",
+    "B": "8%",
+    "C": "11%",
+    "D": "9%"
+   },
+   "key": "D",
+   "rationale": "**<u>On the additive scale, absence of interaction means the risk differences sum.</u>** Baseline risk 2% plus excess risks of 3% and 4% gives 9%.",
+   "perChoice": {
+    "A": "This is the sum of excess risks but excludes baseline risk.",
+    "B": "This does not equal baseline plus both individual excess risks.",
+    "C": "This adds both exposed risks without subtracting the shared baseline.",
+    "D": "2% + (5%−2%) + (6%−2%) = 9%."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

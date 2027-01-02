@@ -24265,6 +24265,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1017",
+   "edition": "MOCK-RECALLS",
+   "item": 1017,
+   "discipline": "Pathology",
+   "topic": "Bone marrow macrophage iron erythroblastic islands",
+   "stem": "Microscopy of normal marrow shows developing erythroblasts clustered around a large central cell with cytoplasmic iron stores. Which cell type forms the center of these erythroblastic islands?",
+   "choices": {
+    "A": "Megakaryocyte",
+    "B": "Macrophage",
+    "C": "Plasma cell",
+    "D": "Fibroblast"
+   },
+   "key": "B",
+   "rationale": "**<u>Erythroblastic islands</u>** consist of maturing erythroid precursors around a central macrophage that supports erythropoiesis, handles iron, and phagocytoses extruded nuclei.",
+   "perChoice": {
+    "A": "Megakaryocytes produce platelets.",
+    "B": "Correct. A central macrophage supports maturing erythroblasts.",
+    "C": "Plasma cells produce antibodies.",
+    "D": "Fibroblasts contribute to marrow stroma but are not the central island cell."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1018",
+   "edition": "MOCK-RECALLS",
+   "item": 1018,
+   "discipline": "Biochemistry",
+   "topic": "Phosphoribosyltransferase PRPP synthesis",
+   "stem": "A cell increases de novo nucleotide synthesis. It must first activate ribose-5-phosphate to generate a substrate for transfer of phosphoribosyl groups. Which enzyme catalyzes this activation?",
+   "choices": {
+    "A": "Adenylosuccinate synthetase",
+    "B": "Ribose-5-phosphate isomerase",
+    "C": "IMP dehydrogenase",
+    "D": "PRPP synthetase"
+   },
+   "key": "D",
+   "rationale": "**<u>PRPP synthetase</u>** uses ATP to convert ribose-5-phosphate to phosphoribosyl pyrophosphate (PRPP), an activated ribose donor in nucleotide metabolism.",
+   "perChoice": {
+    "A": "Adenylosuccinate synthetase participates in converting IMP to AMP.",
+    "B": "Ribose-5-phosphate isomerase interconverts pentose phosphates.",
+    "C": "IMP dehydrogenase participates in synthesis of GMP.",
+    "D": "Correct. PRPP synthetase produces activated ribose phosphate."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1019",
+   "edition": "MOCK-RECALLS",
+   "item": 1019,
+   "discipline": "Histology",
+   "topic": "Pancreatic centroacinar cells duct initiation",
+   "stem": "An exocrine pancreatic acinus is examined histologically. A few pale cells occur in the central lumen of the acinus and are continuous with the smallest duct. Which cell type is being observed?",
+   "choices": {
+    "A": "Centroacinar cells",
+    "B": "Pancreatic alpha cells",
+    "C": "Stellate cells",
+    "D": "Acinar chief cells"
+   },
+   "key": "A",
+   "rationale": "**<u>Centroacinar cells</u>** represent the beginning of the intercalated duct system within pancreatic acini and participate in ductal secretion.",
+   "perChoice": {
+    "A": "Correct. These pale cells extend into the acinar lumen.",
+    "B": "Alpha cells are endocrine glucagon-producing islet cells.",
+    "C": "Stellate cells are stromal cells involved in fibrosis.",
+    "D": "Acinar secretory cells line the periphery and contain digestive enzyme granules."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1020",
+   "edition": "MOCK-RECALLS",
+   "item": 1020,
+   "discipline": "Physiology",
+   "topic": "Right coronary perfusion systolic flow",
+   "stem": "Doppler studies in a healthy heart demonstrate that coronary flow to the right ventricular myocardium is less restricted during systole than flow to the left ventricular myocardium. Which difference best explains this observation?",
+   "choices": {
+    "A": "Higher right ventricular systolic pressure",
+    "B": "Absence of coronary autoregulation on the right",
+    "C": "Lower extravascular compression of right ventricular vessels",
+    "D": "Exclusive left ventricular supply during diastole"
+   },
+   "key": "C",
+   "rationale": "**<u>Coronary flow during systole</u>** is influenced by myocardial compression of intramural vessels. The right ventricle generates lower systolic pressure and less compression than the left.",
+   "perChoice": {
+    "A": "Right ventricular systolic pressure is normally lower.",
+    "B": "Both coronary vascular beds can autoregulate.",
+    "C": "Correct. Lower right ventricular wall pressure permits greater systolic flow.",
+    "D": "The left ventricle is not exclusively perfused during diastole."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1021",
+   "edition": "MOCK-RECALLS",
+   "item": 1021,
+   "discipline": "Microbiology",
+   "topic": "Viral capsid symmetry nucleocapsid composition",
+   "stem": "A purified nonenveloped virus is treated with a protease that dismantles the structure directly enclosing its genome. Which viral component is destroyed?",
+   "choices": {
+    "A": "Lipid envelope",
+    "B": "Host-derived membrane",
+    "C": "Viral tegument",
+    "D": "Protein capsid"
+   },
+   "key": "D",
+   "rationale": "**<u>The viral capsid</u>** is a protein shell composed of capsid subunits that protects and packages viral genetic material.",
+   "perChoice": {
+    "A": "Nonenveloped viruses lack a lipid envelope.",
+    "B": "Nonenveloped virions do not rely on a surrounding host-derived membrane.",
+    "C": "A tegument is a specialized layer in certain enveloped viruses.",
+    "D": "Correct. The protein capsid directly encloses the genome."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1022",
+   "edition": "MOCK-RECALLS",
+   "item": 1022,
+   "discipline": "Anatomy",
+   "topic": "Infraspinatus external shoulder rotation",
+   "stem": "A patient has a tear restricted to a rotator cuff muscle arising from the posterior scapular surface inferior to the scapular spine. Which movement is most directly impaired?",
+   "choices": {
+    "A": "External rotation of the humerus",
+    "B": "Flexion of the elbow",
+    "C": "Internal rotation of the humerus",
+    "D": "Elevation of the scapula"
+   },
+   "key": "A",
+   "rationale": "**<u>Infraspinatus</u>** arises from the infraspinous fossa and contributes substantially to external rotation and stabilization of the glenohumeral joint.",
+   "perChoice": {
+    "A": "Correct. Infraspinatus laterally rotates the humerus.",
+    "B": "Elbow flexion is principally produced by brachialis, biceps and brachioradialis.",
+    "C": "Subscapularis is a major internal rotator of the humerus.",
+    "D": "Scapular elevation involves muscles such as upper trapezius and levator scapulae."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1023",
+   "edition": "MOCK-RECALLS",
+   "item": 1023,
+   "discipline": "Immunology",
+   "topic": "Toll-like receptor 3 double-stranded RNA",
+   "stem": "A cultured epithelial cell detects a viral replication intermediate consisting of double-stranded RNA within an endosomal compartment. Which innate immune receptor is specialized for this ligand?",
+   "choices": {
+    "A": "TLR2",
+    "B": "TLR3",
+    "C": "TLR4",
+    "D": "TLR5"
+   },
+   "key": "B",
+   "rationale": "**<u>Toll-like receptor 3</u>** recognizes double-stranded RNA in endosomes and activates signaling pathways that induce antiviral responses, including type I interferons.",
+   "perChoice": {
+    "A": "TLR2 recognizes several microbial lipoproteins.",
+    "B": "Correct. TLR3 senses double-stranded RNA.",
+    "C": "TLR4 recognizes lipopolysaccharide among other ligands.",
+    "D": "TLR5 recognizes bacterial flagellin."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1024",
+   "edition": "MOCK-RECALLS",
+   "item": 1024,
+   "discipline": "Genetics",
+   "topic": "X chromosome escape genes pseudoautosomal region",
+   "stem": "A gene located within a pseudoautosomal region is present on both the X and Y chromosomes. Which process explains why the gene can exhibit inheritance resembling an autosomal locus?",
+   "choices": {
+    "A": "Complete elimination of the maternal X",
+    "B": "Mitochondrial DNA segregation",
+    "C": "Recombination between homologous X and Y regions",
+    "D": "Universal inactivation of the Y chromosome"
+   },
+   "key": "C",
+   "rationale": "**<u>Pseudoautosomal regions</u>** contain homologous X- and Y-chromosomal sequences that recombine during male meiosis, allowing certain genes to exhibit autosomal-like inheritance.",
+   "perChoice": {
+    "A": "The maternal X is not universally eliminated.",
+    "B": "Mitochondrial segregation is unrelated to pseudoautosomal genes.",
+    "C": "Correct. Recombination occurs between homologous telomeric regions of X and Y.",
+    "D": "The Y chromosome is not subject to universal whole-chromosome inactivation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1025",
+   "edition": "MOCK-RECALLS",
+   "item": 1025,
+   "discipline": "Pharmacology",
+   "topic": "Drug redistribution after single bolus",
+   "stem": "A lipid-soluble intravenous anesthetic rapidly produces unconsciousness. The patient awakens shortly after one small bolus even though little drug has been metabolized or excreted. Which process accounts for the short initial duration?",
+   "choices": {
+    "A": "Increased synthesis of hepatic enzymes",
+    "B": "Rapid urinary elimination",
+    "C": "Irreversible receptor inactivation",
+    "D": "Redistribution from brain to other tissues"
+   },
+   "key": "D",
+   "rationale": "**<u>Redistribution</u>** of a lipophilic drug from highly perfused brain tissue into muscle and other tissues can terminate its central effect before substantial elimination occurs.",
+   "perChoice": {
+    "A": "Enzyme induction typically requires more time and is not necessary here.",
+    "B": "The drug has not been substantially excreted.",
+    "C": "Irreversible receptor inactivation would not explain rapid offset of an agonist effect.",
+    "D": "Correct. Redistribution decreases the relevant brain concentration."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1026",
+   "edition": "MOCK-RECALLS",
+   "item": 1026,
+   "discipline": "Pathology",
+   "topic": "Adenocarcinoma lymphatic invasion histology",
+   "stem": "Examination of an invasive tumor shows cohesive epithelial cells within endothelial-lined spaces containing little or no erythrocytes. Immunostaining identifies the lining as lymphatic endothelium. What aspect of tumor behavior is directly demonstrated?",
+   "choices": {
+    "A": "Lymphovascular invasion",
+    "B": "Perineural invasion",
+    "C": "Carcinoma in situ",
+    "D": "Desmoplasia without invasion"
+   },
+   "key": "A",
+   "rationale": "**<u>Lymphovascular invasion</u>** is the presence of malignant cells within lymphatic or vascular channels, indicating access to a potential route of metastatic dissemination.",
+   "perChoice": {
+    "A": "Correct. Tumor cells are within true lymphatic vessels.",
+    "B": "Perineural invasion involves tumor cells tracking along nerves.",
+    "C": "In situ carcinoma has not invaded underlying tissue.",
+    "D": "Desmoplasia is a stromal response rather than intravascular tumor."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1027",
+   "edition": "MOCK-RECALLS",
+   "item": 1027,
+   "discipline": "Physiology",
+   "topic": "Blood viscosity shear thinning erythrocytes",
+   "stem": "A rheology experiment demonstrates that whole blood becomes less viscous when shear rate is increased, whereas the viscosity of a reference Newtonian fluid remains essentially constant. Which property of blood principally accounts for this behavior?",
+   "choices": {
+    "A": "Plasma sodium concentration changes",
+    "B": "Hemoglobin dissociation from oxygen",
+    "C": "Erythrocyte deformation and aggregate dispersion",
+    "D": "Activation of coagulation at every shear rate"
+   },
+   "key": "C",
+   "rationale": "**<u>Blood shear thinning</u>** reflects the behavior of erythrocytes: higher shear disrupts aggregates and aligns and deforms red cells, lowering apparent viscosity.",
+   "perChoice": {
+    "A": "Sodium concentration is unchanged in the experiment.",
+    "B": "Oxygen binding is not the major basis of shear thinning.",
+    "C": "Correct. Red cell reorganization changes resistance to flow.",
+    "D": "Coagulation would alter the preparation rather than explain normal rheology."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1028",
+   "edition": "MOCK-RECALLS",
+   "item": 1028,
+   "discipline": "Embryology",
+   "topic": "Omphalomesenteric duct cyst",
+   "stem": "An infant has a cystic structure along the course between the ileum and umbilicus. Both ends of the structure are closed, and it is lined by intestinal epithelium. Incomplete involution of which embryonic connection explains the lesion?",
+   "choices": {
+    "A": "Urachus",
+    "B": "Vitelline duct",
+    "C": "Allantoic diverticulum",
+    "D": "Pronephric duct"
+   },
+   "key": "B",
+   "rationale": "**<u>The vitelline duct</u>** normally connects the embryonic midgut with the yolk sac. Persistence of an isolated middle segment may produce an omphalomesenteric duct cyst.",
+   "perChoice": {
+    "A": "The urachus connects the fetal bladder region to the umbilicus.",
+    "B": "Correct. An intestinal-lined cyst along the ileum-umbilical path can arise from a persistent vitelline duct segment.",
+    "C": "The allantoic remnant contributes to the urachus.",
+    "D": "Pronephric duct is associated with early urinary development."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1029",
+   "edition": "MOCK-RECALLS",
+   "item": 1029,
+   "discipline": "Behavioral Science",
+   "topic": "Response bias social desirability",
+   "stem": "A confidential smoking study uses interviews instead of anonymous questionnaires. Participants frequently minimize their cigarette use because they want to appear health-conscious to the interviewer. Which bias best describes this systematic reporting error?",
+   "choices": {
+    "A": "Lead-time bias",
+    "B": "Survivorship bias",
+    "C": "Referral bias",
+    "D": "Social desirability bias"
+   },
+   "key": "D",
+   "rationale": "**<u>Social desirability bias</u>** occurs when respondents report behaviors or attitudes perceived as socially acceptable rather than their actual behavior.",
+   "perChoice": {
+    "A": "Lead-time bias concerns early diagnosis and measured survival.",
+    "B": "Survivorship bias arises when analysis excludes individuals who did not survive or persist.",
+    "C": "Referral bias reflects differences in who is referred for evaluation.",
+    "D": "Correct. Participants underreport stigmatized behavior to appear favorable."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1030",
+   "edition": "MOCK-RECALLS",
+   "item": 1030,
+   "discipline": "Biochemistry",
+   "topic": "NADPH thioredoxin reductase antioxidant pathway",
+   "stem": "A cell maintains reduced thioredoxin to support the reduction of oxidized cysteine residues within proteins. Which molecule directly provides reducing equivalents to thioredoxin reductase?",
+   "choices": {
+    "A": "NADPH",
+    "B": "ATP",
+    "C": "FAD alone",
+    "D": "UDP-glucose"
+   },
+   "key": "A",
+   "rationale": "**<u>Thioredoxin reductase</u>** uses NADPH as the electron donor to regenerate reduced thioredoxin, supporting intracellular redox regulation.",
+   "perChoice": {
+    "A": "Correct. NADPH supplies the reducing equivalents.",
+    "B": "ATP generally transfers chemical energy and is not the electron source for this reaction.",
+    "C": "FAD is an enzyme-associated cofactor, not the ultimate reducing equivalent donor.",
+    "D": "UDP-glucose is an activated sugar donor."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1031",
+   "edition": "MOCK-RECALLS",
+   "item": 1031,
+   "discipline": "Anatomy",
+   "topic": "Superficial temporal artery parotid passage",
+   "stem": "An ultrasound transducer placed just anterior to the tragus detects a pulsatile vessel rising over the root of the zygomatic arch into the scalp. Which terminal branch of the external carotid artery is being examined?",
+   "choices": {
+    "A": "Facial artery",
+    "B": "Occipital artery",
+    "C": "Superficial temporal artery",
+    "D": "Maxillary artery"
+   },
+   "key": "C",
+   "rationale": "**<u>The superficial temporal artery</u>** emerges from the parotid region anterior to the auricle and crosses the zygomatic arch to supply the temporal scalp.",
+   "perChoice": {
+    "A": "The facial artery crosses the lower border of the mandible near the masseter.",
+    "B": "The occipital artery courses toward the posterior scalp.",
+    "C": "Correct. The superficial temporal artery is palpable just anterior to the ear.",
+    "D": "The maxillary artery passes deeply into the infratemporal region."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1032",
+   "edition": "MOCK-RECALLS",
+   "item": 1032,
+   "discipline": "Microbiology",
+   "topic": "Bacteriophage lysogenic conversion toxin expression",
+   "stem": "A bacterial isolate initially fails to produce an extracellular toxin. Following stable integration of a bacteriophage genome, the isolate becomes toxigenic even without lysis. Which mechanism explains the new phenotype?",
+   "choices": {
+    "A": "Transformation by a free plasmid",
+    "B": "Lysogenic conversion",
+    "C": "Binary fission with chromosome loss",
+    "D": "Conjugative pilus retraction"
+   },
+   "key": "B",
+   "rationale": "**<u>Lysogenic conversion</u>** occurs when prophage genes confer new bacterial characteristics, such as toxin expression, on infected cells.",
+   "perChoice": {
+    "A": "Transformation involves uptake of extracellular DNA without requiring a prophage.",
+    "B": "Correct. A stable prophage modifies the bacterial phenotype.",
+    "C": "Binary fission alone does not provide a new toxin gene.",
+    "D": "Pilus retraction is associated with other functions and does not explain a prophage."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1033",
+   "edition": "MOCK-RECALLS",
+   "item": 1033,
+   "discipline": "Histology",
+   "topic": "Adipocyte unilocular morphology paraffin sections",
+   "stem": "A section of subcutaneous tissue processed with routine paraffin embedding shows large cells with clear centers and flattened peripheral nuclei. The clear spaces result mainly from removal of which material during preparation?",
+   "choices": {
+    "A": "Intracellular glycogen granules",
+    "B": "Secretory mucin",
+    "C": "Calcium phosphate crystals",
+    "D": "Neutral lipid droplets"
+   },
+   "key": "D",
+   "rationale": "**<u>White adipocytes</u>** store triglycerides in a large unilocular lipid droplet, which is extracted by solvents during routine histologic processing, leaving a clear space.",
+   "perChoice": {
+    "A": "Glycogen is not the main large unilocular storage material.",
+    "B": "Mucin is characteristic of secretory epithelial cells.",
+    "C": "Calcium phosphate is mineralized matrix material.",
+    "D": "Correct. Neutral lipid is extracted from the adipocyte."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1034",
+   "edition": "MOCK-RECALLS",
+   "item": 1034,
+   "discipline": "Pharmacology",
+   "topic": "Drug binding free fraction equilibrium",
+   "stem": "A drug is highly albumin-bound in plasma. In an in vitro preparation containing the same total amount of drug, albumin concentration is reduced while the drug's binding affinity remains unchanged. Which immediate change is expected?",
+   "choices": {
+    "A": "Increase in unbound drug concentration",
+    "B": "Decrease in total drug amount",
+    "C": "Increase in intrinsic metabolic clearance",
+    "D": "Decrease in free fraction"
+   },
+   "key": "A",
+   "rationale": "**<u>Protein binding equilibrium</u>** depends on drug affinity and available binding sites. At fixed total drug concentration, fewer albumin binding sites increase the unbound fraction and concentration.",
+   "perChoice": {
+    "A": "Correct. Less albumin leaves more drug unbound.",
+    "B": "The total amount is fixed in the experiment.",
+    "C": "Intrinsic metabolic clearance is not being manipulated.",
+    "D": "The free fraction increases rather than decreases."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1035",
+   "edition": "MOCK-RECALLS",
+   "item": 1035,
+   "discipline": "Pathology",
+   "topic": "Russell bodies plasma cell immunoglobulin accumulations",
+   "stem": "In a chronically inflamed mucosal biopsy, some plasma cells contain multiple eosinophilic globules within markedly distended rough endoplasmic reticulum. Which intracellular material forms these structures?",
+   "choices": {
+    "A": "Oxidized iron deposits",
+    "B": "Aggregated cytokeratin",
+    "C": "Accumulated immunoglobulin",
+    "D": "Crystalline cholesterol"
+   },
+   "key": "C",
+   "rationale": "**<u>Russell bodies</u>** are intracellular accumulations of immunoglobulin in distended rough endoplasmic reticulum of plasma cells.",
+   "perChoice": {
+    "A": "Ferric iron accumulates as hemosiderin, principally in cytoplasmic storage structures.",
+    "B": "Aggregated cytokeratin is found in Mallory-Denk bodies.",
+    "C": "Correct. Retained immunoglobulin forms these plasma cell inclusions.",
+    "D": "Cholesterol crystals are often seen as clefts on routine paraffin sections."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1036",
+   "edition": "MOCK-RECALLS",
+   "item": 1036,
+   "discipline": "Genetics",
+   "topic": "Missense variant conservative substitution",
+   "stem": "A single nucleotide coding variant changes an amino acid from leucine to isoleucine while preserving the reading frame and total protein length. Which category most accurately describes the sequence consequence?",
+   "choices": {
+    "A": "Nonsense variant",
+    "B": "Missense variant",
+    "C": "Frameshift variant",
+    "D": "Synonymous variant"
+   },
+   "key": "B",
+   "rationale": "**<u>A missense variant</u>** changes the encoded amino acid without necessarily altering protein length. Leucine-to-isoleucine is a conservative substitution because both are hydrophobic branched-chain residues.",
+   "perChoice": {
+    "A": "A nonsense variant creates a premature stop codon.",
+    "B": "Correct. One amino acid is substituted for another.",
+    "C": "A frameshift alters the downstream reading frame.",
+    "D": "A synonymous variant leaves the encoded amino acid unchanged."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

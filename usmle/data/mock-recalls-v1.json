@@ -8425,6 +8425,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-357",
+   "edition": "MOCK-RECALLS",
+   "item": 357,
+   "discipline": "Pharmacology",
+   "topic": "Tetracycline chelation",
+   "stem": "In a pharmacokinetic study, the area under the plasma concentration-time curve for an oral antibiotic falls substantially when the drug is administered with a calcium-containing preparation. Intravenous clearance and renal function are unchanged. Which process explains the oral interaction?",
+   "choices": {
+    "A": "Accelerated hepatic oxidation",
+    "B": "Formation of poorly absorbed chelates",
+    "C": "Increased tubular drug secretion",
+    "D": "Displacement from plasma albumin"
+   },
+   "key": "B",
+   "rationale": "Tetracyclines can complex with divalent or trivalent cations in the gastrointestinal tract, forming **<u>poorly absorbed chelates</u>** and lowering oral bioavailability.",
+   "perChoice": {
+    "A": "Accelerated hepatic oxidation would affect systemic disposition and is not the principal calcium interaction.",
+    "B": "Chelation in the intestinal lumen limits absorption of the antibiotic.",
+    "C": "Tubular secretion changes renal clearance rather than selectively impairing oral absorption.",
+    "D": "Albumin displacement occurs in the circulation, not the luminal absorption step."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-358",
+   "edition": "MOCK-RECALLS",
+   "item": 358,
+   "discipline": "Biochemistry",
+   "topic": "Pyruvate kinase deficiency",
+   "stem": "Erythrocytes from a patient with chronic hemolysis contain reduced ATP despite normal glutathione levels. A glycolytic defect impairs direct transfer of phosphate from phosphoenolpyruvate to ADP. Which enzyme is deficient?",
+   "choices": {
+    "A": "Hexokinase",
+    "B": "Phosphofructokinase-1",
+    "C": "Glucose-6-phosphate dehydrogenase",
+    "D": "Pyruvate kinase"
+   },
+   "key": "D",
+   "rationale": "Mature erythrocytes depend on glycolysis for ATP. **<u>Pyruvate kinase</u>** catalyzes phosphoenolpyruvate conversion to pyruvate while generating ATP; deficiency compromises membrane integrity and causes hemolysis.",
+   "perChoice": {
+    "A": "Hexokinase phosphorylates glucose using ATP.",
+    "B": "PFK-1 catalyzes phosphorylation of fructose-6-phosphate.",
+    "C": "G6PD generates NADPH through the pentose phosphate pathway.",
+    "D": "Pyruvate kinase generates ATP at the phosphoenolpyruvate-to-pyruvate step."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-359",
+   "edition": "MOCK-RECALLS",
+   "item": 359,
+   "discipline": "Physiology",
+   "topic": "Frank-Starling cardiac mechanism",
+   "stem": "An isolated heart is perfused at a fixed aortic pressure and constant contractility. Within its physiological range, increasing venous filling enlarges end-diastolic volume and raises stroke volume on the next beat. Which cellular mechanism best explains the increase?",
+   "choices": {
+    "A": "Length-dependent myofilament activation",
+    "B": "Increased beta-adrenergic receptor density",
+    "C": "Reduced ventricular myofilament calcium sensitivity",
+    "D": "Reduced sarcomere length before contraction"
+   },
+   "key": "A",
+   "rationale": "The **<u>Frank-Starling mechanism</u>** reflects length-dependent activation: greater physiological filling stretches sarcomeres and increases force for a given calcium signal.",
+   "perChoice": {
+    "A": "Increased sarcomere length within the physiological range enhances myofilament activation and contraction.",
+    "B": "The immediate change does not require altered beta-receptor expression.",
+    "C": "Reduced calcium sensitivity would oppose the increased force.",
+    "D": "Greater filling initially stretches rather than shortens sarcomeres."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-360",
+   "edition": "MOCK-RECALLS",
+   "item": 360,
+   "discipline": "Anatomy",
+   "topic": "Serratus anterior innervation",
+   "stem": "After surgery near the lateral chest wall, a patient has prominent medial scapular winging when pressing against a wall. The patient also has difficulty rotating the scapula upward to raise the arm overhead. Which nerve is injured?",
+   "choices": {
+    "A": "Dorsal scapular nerve",
+    "B": "Suprascapular nerve",
+    "C": "Long thoracic nerve",
+    "D": "Spinal accessory nerve"
+   },
+   "key": "C",
+   "rationale": "The **<u>long thoracic nerve</u>** supplies serratus anterior, which holds the scapula against the thoracic wall and assists upward rotation.",
+   "perChoice": {
+    "A": "The dorsal scapular nerve supplies rhomboids and levator scapulae, particularly contributing to retraction and positioning.",
+    "B": "The suprascapular nerve supplies supraspinatus and infraspinatus.",
+    "C": "Long thoracic nerve injury weakens serratus anterior and produces medial scapular winging.",
+    "D": "Spinal accessory injury weakens trapezius, with a different scapular winging pattern and impaired shoulder shrug."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-361",
+   "edition": "MOCK-RECALLS",
+   "item": 361,
+   "discipline": "Microbiology",
+   "topic": "Staphylococcal coagulase",
+   "stem": "A gram-positive coccus isolated from a purulent skin lesion causes plasma in a laboratory tube to clot without the usual initiation of the coagulation cascade. The bacterial protein binds a host zymogen to produce fibrin-forming activity. Which host molecule interacts with this bacterial protein?",
+   "choices": {
+    "A": "Prothrombin",
+    "B": "Plasminogen",
+    "C": "Protein C",
+    "D": "Antithrombin"
+   },
+   "key": "A",
+   "rationale": "Staphylococcal coagulase interacts with **<u>prothrombin</u>** to form a complex capable of converting fibrinogen into fibrin.",
+   "perChoice": {
+    "A": "Prothrombin interacts with coagulase to generate clot-forming activity.",
+    "B": "Plasminogen is the precursor of plasmin, which degrades fibrin.",
+    "C": "Activated protein C has endogenous anticoagulant activity.",
+    "D": "Antithrombin inhibits several active coagulation factors."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-362",
+   "edition": "MOCK-RECALLS",
+   "item": 362,
+   "discipline": "Genetics",
+   "topic": "Southern blot detection",
+   "stem": "Investigators digest genomic DNA with restriction enzymes, separate the fragments by electrophoresis, transfer them to a membrane, and hybridize a labeled complementary nucleic acid probe. They want to detect a particular genomic fragment. Which method are they using?",
+   "choices": {
+    "A": "Northern blot",
+    "B": "Western blot",
+    "C": "Southern blot",
+    "D": "Immunoprecipitation"
+   },
+   "key": "C",
+   "rationale": "A **<u>Southern blot</u>** detects selected DNA sequences through hybridization of a labeled probe to immobilized DNA fragments.",
+   "perChoice": {
+    "A": "Northern blotting detects RNA molecules.",
+    "B": "Western blotting detects proteins using antibodies.",
+    "C": "Southern blotting detects specific DNA sequences after separation and transfer.",
+    "D": "Immunoprecipitation isolates particular molecules using antibodies rather than separating and probing genomic DNA fragments."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-363",
+   "edition": "MOCK-RECALLS",
+   "item": 363,
+   "discipline": "Renal Physiology",
+   "topic": "Osmolar and free-water clearance",
+   "stem": "A volunteer produces urine at 4 mL/min with a measured urine osmolality of 150 mOsm/kg and a plasma osmolality of 300 mOsm/kg. Assuming the usual approximation of urine and plasma water volumes for clearance calculations, what is the free-water clearance?",
+   "choices": {
+    "A": "−4 mL/min",
+    "B": "−2 mL/min",
+    "C": "0 mL/min",
+    "D": "+2 mL/min"
+   },
+   "key": "D",
+   "rationale": "Osmolar clearance = (150/300) × 4 = 2 mL/min. Free-water clearance = urine flow − osmolar clearance = **<u>+2 mL/min</u>**, consistent with excretion of dilute urine.",
+   "perChoice": {
+    "A": "A negative clearance indicates net water conservation relative to solute excretion, not the dilute urine described.",
+    "B": "−2 mL/min would be the opposite sign.",
+    "C": "Zero free-water clearance occurs when urine is approximately iso-osmotic to plasma.",
+    "D": "Urine flow exceeds osmolar clearance by 2 mL/min."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-364",
+   "edition": "MOCK-RECALLS",
+   "item": 364,
+   "discipline": "Pathology",
+   "topic": "Foreign-body giant cell response",
+   "stem": "A tissue biopsy adjacent to retained inert suture material reveals multiple large cells with abundant cytoplasm and numerous nuclei arranged irregularly around material too large for an individual phagocyte to engulf. Which cellular process generates these giant cells?",
+   "choices": {
+    "A": "Repeated nuclear division of fibroblasts",
+    "B": "Fusion of activated macrophages",
+    "C": "Endoreduplication of endothelial cells",
+    "D": "Aggregation of proliferating neutrophils"
+   },
+   "key": "B",
+   "rationale": "Foreign-body giant cells form through **<u>fusion of activated macrophages</u>**, enabling a coordinated reaction to large persistent material.",
+   "perChoice": {
+    "A": "Fibroblasts contribute to matrix deposition but are not the origin of these foreign-body giant cells.",
+    "B": "Macrophage fusion produces characteristic multinucleated cells surrounding foreign material.",
+    "C": "Endothelial cells form vascular linings rather than foreign-body giant cells.",
+    "D": "Neutrophil aggregation does not generate a multinucleated macrophage-derived cell."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-365",
+   "edition": "MOCK-RECALLS",
+   "item": 365,
+   "discipline": "Biostatistics",
+   "topic": "Standard error of a mean",
+   "stem": "Two independent random samples come from the same population, whose outcome standard deviation is stable. The first sample contains 100 participants and the second 400. Relative to the first, what is the expected standard error of the second sample mean?",
+   "choices": {
+    "A": "One quarter as large",
+    "B": "The same size",
+    "C": "One half as large",
+    "D": "Twice as large"
+   },
+   "key": "C",
+   "rationale": "The standard error of a sample mean is proportional to 1/√n. Quadrupling the sample size therefore makes the standard error **<u>one half as large</u>**.",
+   "perChoice": {
+    "A": "Standard error varies with the square root of sample size, not directly with its inverse.",
+    "B": "Greater sample size reduces sampling variability of the mean.",
+    "C": "√(100/400) = 1/2.",
+    "D": "Increasing sample size decreases rather than increases standard error."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-366",
+   "edition": "MOCK-RECALLS",
+   "item": 366,
+   "discipline": "Immunology",
+   "topic": "Selective IgA deficiency and mucosal defense",
+   "stem": "A patient has recurrent sinopulmonary infections but normal circulating IgG and IgM concentrations. B-cell numbers are preserved. Immunoglobulin analysis identifies a markedly reduced major antibody class found in mucosal secretions. Which class is reduced?",
+   "choices": {
+    "A": "IgA",
+    "B": "IgD",
+    "C": "IgE",
+    "D": "IgG"
+   },
+   "key": "A",
+   "rationale": "**<u>IgA</u>** is the predominant immunoglobulin class in many mucosal secretions, providing protection by neutralizing microbes and preventing epithelial adherence. Selective IgA deficiency can predispose to respiratory and gastrointestinal infections.",
+   "perChoice": {
+    "A": "IgA accounts for much mucosal antibody-mediated immune exclusion.",
+    "B": "IgD is chiefly expressed as a B-cell surface receptor in mature naive B cells.",
+    "C": "IgE contributes to immediate hypersensitivity and defense against helminths.",
+    "D": "IgG is a major circulating and tissue antibody class and is reported as normal here."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-367",
+   "edition": "MOCK-RECALLS",
+   "item": 367,
+   "discipline": "Pharmacology",
+   "topic": "Benzodiazepine allosteric modulation",
+   "stem": "A sedative binds an allosteric site on the ligand-gated GABA-A receptor. At therapeutic concentrations it requires GABA to enhance inhibitory currents, increasing the frequency of channel opening. Which drug has this effect?",
+   "choices": {
+    "A": "Phenobarbital",
+    "B": "Diazepam",
+    "C": "Baclofen",
+    "D": "Gabapentin"
+   },
+   "key": "B",
+   "rationale": "Benzodiazepines such as **<u>diazepam</u>** positively modulate GABA-A receptors, classically increasing chloride-channel opening frequency in the presence of GABA.",
+   "perChoice": {
+    "A": "Barbiturates primarily prolong the duration of GABA-A channel opening.",
+    "B": "Diazepam enhances the response to GABA at the benzodiazepine allosteric site.",
+    "C": "Baclofen acts predominantly as a GABA-B receptor agonist.",
+    "D": "Gabapentin binds the alpha-2-delta subunit of voltage-gated calcium channels rather than GABA-A receptors."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-368",
+   "edition": "MOCK-RECALLS",
+   "item": 368,
+   "discipline": "Microbiology",
+   "topic": "Polypeptide bacterial capsule",
+   "stem": "A spore-forming bacterial species produces an extracellular capsule that protects vegetative cells against phagocytosis. Chemical analysis reveals that the capsule is composed of a polymer of D-glutamate rather than carbohydrate. Which bacterial species has this unusual capsule?",
+   "choices": {
+    "A": "Clostridium perfringens",
+    "B": "Bacillus cereus",
+    "C": "Streptococcus pneumoniae",
+    "D": "Bacillus anthracis"
+   },
+   "key": "D",
+   "rationale": "Unlike most bacterial capsules, the capsule of **<u>Bacillus anthracis</u>** is composed of poly-D-glutamic acid, which contributes to resistance to phagocytosis.",
+   "perChoice": {
+    "A": "C. perfringens is an anaerobic spore-forming organism, but its capsule is not characteristically poly-D-glutamate.",
+    "B": "B. cereus is closely related to B. anthracis but is not classically defined by this capsule.",
+    "C": "Pneumococcal capsules are predominantly polysaccharide.",
+    "D": "B. anthracis characteristically produces a poly-D-glutamate capsule."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-369",
+   "edition": "MOCK-RECALLS",
+   "item": 369,
+   "discipline": "Endocrinology",
+   "topic": "Somatostatin pancreatic regulation",
+   "stem": "In an isolated pancreatic islet, a peptide released from delta cells suppresses secretion from both alpha cells and beta cells. Which additional hormone secretion is being suppressed along with insulin?",
+   "choices": {
+    "A": "Aldosterone",
+    "B": "Secretin",
+    "C": "Cortisol",
+    "D": "Glucagon"
+   },
+   "key": "D",
+   "rationale": "Pancreatic delta cells secrete **<u>somatostatin</u>**, which locally inhibits secretion of insulin from beta cells and glucagon from alpha cells.",
+   "perChoice": {
+    "A": "Aldosterone is produced by the adrenal cortex.",
+    "B": "Secretin is released by duodenal S cells.",
+    "C": "Cortisol is a glucocorticoid produced by the adrenal cortex.",
+    "D": "Glucagon is the principal hormone secreted by pancreatic alpha cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-370",
+   "edition": "MOCK-RECALLS",
+   "item": 370,
+   "discipline": "Embryology",
+   "topic": "Left fourth aortic arch derivative",
+   "stem": "A developmental tracing experiment follows the arterial segment formed from the left fourth pharyngeal arch artery. Which adult structure includes a portion derived from that embryonic vessel?",
+   "choices": {
+    "A": "Aortic arch",
+    "B": "Ductus arteriosus",
+    "C": "Left common carotid artery",
+    "D": "Proximal left pulmonary artery"
+   },
+   "key": "A",
+   "rationale": "The **<u>left fourth arch artery</u>** contributes to the aortic arch segment between the left common carotid and left subclavian arteries.",
+   "perChoice": {
+    "A": "The left fourth arch contributes to part of the definitive aortic arch.",
+    "B": "The ductus arteriosus derives from the distal left sixth arch.",
+    "C": "The common carotid arteries arise predominantly from the third arch arteries.",
+    "D": "The proximal pulmonary artery components develop from the sixth arch arteries."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-371",
+   "edition": "MOCK-RECALLS",
+   "item": 371,
+   "discipline": "Pathology",
+   "topic": "VHL and hypoxia-inducible factor",
+   "stem": "Renal tumor cells lose a ubiquitin ligase complex component that normally recognizes a hydroxylated transcription factor under oxygenated conditions. The transcription factor accumulates despite adequate oxygen, and angiogenic genes become overexpressed. Which factor is accumulating?",
+   "choices": {
+    "A": "NF-kappa B",
+    "B": "SMAD4",
+    "C": "Hypoxia-inducible factor",
+    "D": "Retinoblastoma protein"
+   },
+   "key": "C",
+   "rationale": "VHL participates in oxygen-dependent degradation of **<u>hypoxia-inducible factor (HIF)</u>**. VHL loss in many clear-cell renal carcinomas permits HIF accumulation and increased angiogenic gene expression.",
+   "perChoice": {
+    "A": "NF-kappa B is regulated through inflammatory and stress pathways rather than the described oxygen-dependent VHL recognition.",
+    "B": "SMAD4 transmits TGF-beta-family signaling.",
+    "C": "Failure of VHL-mediated degradation stabilizes HIF even with available oxygen.",
+    "D": "RB regulates cell-cycle progression and is not the oxygen-regulated VHL substrate described."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-372",
+   "edition": "MOCK-RECALLS",
+   "item": 372,
+   "discipline": "Hematology",
+   "topic": "2,3-bisphosphoglycerate and oxygen delivery",
+   "stem": "Human erythrocytes exposed to sustained conditions of reduced oxygen availability increase their 2,3-bisphosphoglycerate concentration. After equilibration, which change in hemoglobin behavior is most directly attributable to this metabolite?",
+   "choices": {
+    "A": "Increased oxygen affinity",
+    "B": "Decreased oxygen affinity",
+    "C": "Reduced maximum oxygen capacity",
+    "D": "Reduced heme synthesis"
+   },
+   "key": "B",
+   "rationale": "**<u>2,3-BPG stabilizes the deoxygenated T state</u>** of hemoglobin, shifting the oxygen dissociation curve rightward and promoting oxygen unloading.",
+   "perChoice": {
+    "A": "Increasing 2,3-BPG reduces, rather than increases, affinity for oxygen.",
+    "B": "Lower affinity facilitates unloading at a given tissue oxygen tension.",
+    "C": "Binding of 2,3-BPG changes affinity; it does not remove heme oxygen-binding sites.",
+    "D": "2,3-BPG production does not directly suppress heme synthesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-373",
+   "edition": "MOCK-RECALLS",
+   "item": 373,
+   "discipline": "Anatomy",
+   "topic": "Splenic flexure arterial watershed",
+   "stem": "During a transient episode of systemic hypoperfusion, injury is concentrated at the colonic junction between the transverse and descending segments. This region receives collateral branches from two major arterial territories. Which arterial pair supplies the adjoining territories?",
+   "choices": {
+    "A": "Superior and inferior mesenteric arteries",
+    "B": "Celiac and superior mesenteric arteries",
+    "C": "Inferior mesenteric and internal iliac arteries",
+    "D": "Celiac and inferior mesenteric arteries"
+   },
+   "key": "A",
+   "rationale": "The splenic flexure lies near the **<u>watershed between superior and inferior mesenteric arterial territories</u>**, making it relatively vulnerable during systemic hypoperfusion.",
+   "perChoice": {
+    "A": "The middle colic branch of the SMA and left colic branch of the IMA supply adjoining territories at the splenic flexure.",
+    "B": "The celiac and SMA territories meet in the upper gastrointestinal region rather than the splenic flexure.",
+    "C": "IMA and internal iliac contributions are relevant to the distal rectal region.",
+    "D": "The celiac artery supplies foregut structures, not the adjoining colonic segment."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-374",
+   "edition": "MOCK-RECALLS",
+   "item": 374,
+   "discipline": "Biochemistry",
+   "topic": "Carnitine-mediated fatty acid transport",
+   "stem": "In fasting skeletal muscle cells, long-chain fatty acyl-CoA accumulates in the cytosol while mitochondrial beta-oxidation is reduced. Isolated mitochondria oxidize medium-chain fatty acids normally. Which carrier-dependent process is most directly disrupted?",
+   "choices": {
+    "A": "Glucose uptake through GLUT4",
+    "B": "Pyruvate entry into mitochondria",
+    "C": "Export of citrate for lipogenesis",
+    "D": "Carnitine-dependent acyl group transfer"
+   },
+   "key": "D",
+   "rationale": "Long-chain fatty acid oxidation requires transport of acyl groups across the mitochondrial inner membrane using the **<u>carnitine shuttle</u>**; medium-chain fatty acids are less dependent on this pathway.",
+   "perChoice": {
+    "A": "GLUT4 transfers glucose across the plasma membrane.",
+    "B": "Pyruvate transport supports glucose oxidation rather than specific long-chain fatty acid entry.",
+    "C": "Citrate export carries acetyl units out for lipid synthesis.",
+    "D": "Carnitine-dependent transfer enables long-chain acyl groups to enter the matrix for beta-oxidation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-375",
+   "edition": "MOCK-RECALLS",
+   "item": 375,
+   "discipline": "Biostatistics",
+   "topic": "Direct age standardization",
+   "stem": "Two jurisdictions have similar disease mortality within every age stratum, but one has a much older population and a higher crude mortality rate. Investigators want to compare mortality while applying the same population age distribution to both sets of age-specific rates. Which method is most suitable?",
+   "choices": {
+    "A": "Sequential probability sampling",
+    "B": "Kaplan-Meier estimation",
+    "C": "Direct age standardization",
+    "D": "Unadjusted rate comparison"
+   },
+   "key": "C",
+   "rationale": "**<u>Direct age standardization</u>** applies both sets of age-specific rates to a common standard population distribution, allowing comparison independent of the differing age composition.",
+   "perChoice": {
+    "A": "Sampling procedures do not directly standardize mortality estimates to common age weights.",
+    "B": "Kaplan-Meier estimation describes time-to-event survival with censoring rather than age-standardized rates.",
+    "C": "Applying common age-stratum weights removes differences attributable to population age composition.",
+    "D": "Crude rate comparison retains the influence of the different age distributions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-376",
+   "edition": "MOCK-RECALLS",
+   "item": 376,
+   "discipline": "Behavioral Science",
+   "topic": "Teach-back communication",
+   "stem": "After explaining a complicated home care plan, a clinician asks the patient to describe in their own words how they will carry it out. The clinician then clarifies any misunderstanding and repeats the process. Which communication technique is being applied?",
+   "choices": {
+    "A": "Reflective listening",
+    "B": "Teach-back",
+    "C": "Cognitive restructuring",
+    "D": "Open disclosure"
+   },
+   "key": "B",
+   "rationale": "**<u>Teach-back</u>** verifies that health information was conveyed understandably by inviting the patient to explain the plan in their own words, followed by clarification as needed.",
+   "perChoice": {
+    "A": "Reflective listening restates or summarizes the patient's thoughts and feelings.",
+    "B": "Teach-back assesses comprehension and allows correction of communication gaps.",
+    "C": "Cognitive restructuring addresses maladaptive thought patterns.",
+    "D": "Open disclosure involves transparent communication about adverse events or errors."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

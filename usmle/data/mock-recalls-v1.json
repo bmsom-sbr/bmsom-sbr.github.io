@@ -9385,6 +9385,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-397",
+   "edition": "MOCK-RECALLS",
+   "item": 397,
+   "discipline": "Pharmacology",
+   "topic": "Bacterial transcription inhibition",
+   "stem": "A mycobacterial drug prevents synthesis of new RNA transcripts in susceptible organisms without directly inhibiting DNA replication. Resistant isolates harbor a mutation in the beta subunit of the bacterial enzyme responsible. Which medication has this target?",
+   "choices": {
+    "A": "Ethambutol",
+    "B": "Rifampin",
+    "C": "Isoniazid",
+    "D": "Amikacin"
+   },
+   "key": "B",
+   "rationale": "**<u>Rifampin</u>** binds bacterial DNA-dependent RNA polymerase, inhibiting transcription. Mutations in rpoB, which encodes its beta subunit, can confer resistance.",
+   "perChoice": {
+    "A": "Ethambutol inhibits arabinosyltransferases involved in cell-wall synthesis.",
+    "B": "Rifampin targets the beta subunit of bacterial RNA polymerase.",
+    "C": "Isoniazid impairs mycolic acid synthesis after bacterial activation.",
+    "D": "Amikacin inhibits bacterial protein synthesis at the 30S ribosomal subunit."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-398",
+   "edition": "MOCK-RECALLS",
+   "item": 398,
+   "discipline": "Anatomy",
+   "topic": "Left recurrent laryngeal nerve",
+   "stem": "A patient has a persistently hoarse voice. Laryngoscopy demonstrates impaired left vocal fold movement. Imaging identifies marked dilation of a thoracic arterial structure between the ascending and descending aorta that compresses a nearby nerve. Which nerve is affected?",
+   "choices": {
+    "A": "Left phrenic nerve",
+    "B": "Left superior laryngeal nerve",
+    "C": "Right recurrent laryngeal nerve",
+    "D": "Left recurrent laryngeal nerve"
+   },
+   "key": "D",
+   "rationale": "The **<u>left recurrent laryngeal nerve</u>** loops inferior to the aortic arch near the ligamentum arteriosum before ascending toward the larynx.",
+   "perChoice": {
+    "A": "The phrenic nerve primarily supplies the diaphragm and does not innervate the vocal folds.",
+    "B": "The superior laryngeal nerve mainly provides supraglottic sensation and motor innervation of cricothyroid via its external branch.",
+    "C": "The right recurrent nerve loops beneath the right subclavian artery, not the aortic arch.",
+    "D": "The left recurrent nerve's intrathoracic route makes it vulnerable near the arch."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-399",
+   "edition": "MOCK-RECALLS",
+   "item": 399,
+   "discipline": "Biochemistry",
+   "topic": "Fructose-2,6-bisphosphate regulation",
+   "stem": "Hepatocytes exposed to insulin increase a regulatory metabolite that accelerates conversion of fructose-6-phosphate into fructose-1,6-bisphosphate and suppresses the corresponding gluconeogenic reaction. Which metabolite is responsible?",
+   "choices": {
+    "A": "Fructose-2,6-bisphosphate",
+    "B": "Glucose-1-phosphate",
+    "C": "Phosphoenolpyruvate",
+    "D": "Fructose-1-phosphate"
+   },
+   "key": "A",
+   "rationale": "**<u>Fructose-2,6-bisphosphate</u>** activates phosphofructokinase-1 and inhibits fructose-1,6-bisphosphatase, coordinating hepatic glycolysis and gluconeogenesis.",
+   "perChoice": {
+    "A": "This regulatory metabolite favors glycolysis and opposes gluconeogenesis.",
+    "B": "Glucose-1-phosphate participates in glycogen metabolism.",
+    "C": "Phosphoenolpyruvate is a glycolytic and gluconeogenic intermediate, rather than this reciprocal regulator.",
+    "D": "Fructose-1-phosphate is formed during hepatic fructose metabolism and has different regulatory roles."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-400",
+   "edition": "MOCK-RECALLS",
+   "item": 400,
+   "discipline": "Physiology",
+   "topic": "Dynamic airway compression",
+   "stem": "During forced expiration in an individual with emphysema, increasing expiratory effort produces little additional airflow. Reduced lung elastic recoil causes intraluminal airway pressure to fall below surrounding pleural pressure at a more peripheral location. Which process explains the flow limitation?",
+   "choices": {
+    "A": "Increased alveolar surfactant synthesis",
+    "B": "Early closure of the upper airway",
+    "C": "Dynamic compression of intrathoracic airways",
+    "D": "Reduction in pulmonary capillary blood volume"
+   },
+   "key": "C",
+   "rationale": "During forced expiration, airflow can be limited by **<u>dynamic airway compression</u>** when pressure outside an intrathoracic airway exceeds pressure within it. Loss of recoil predisposes smaller airways to collapse.",
+   "perChoice": {
+    "A": "Surfactant influences alveolar stability rather than this forced-expiration pressure relationship.",
+    "B": "Upper airway closure does not account for the peripheral intrathoracic collapse described.",
+    "C": "Positive pleural pressure can compress downstream airway segments during forced expiration.",
+    "D": "Capillary blood volume affects gas exchange rather than this mechanical limitation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-401",
+   "edition": "MOCK-RECALLS",
+   "item": 401,
+   "discipline": "Microbiology",
+   "topic": "Gram stain decolorization",
+   "stem": "Two bacterial isolates initially retain crystal violet after iodine treatment. Following alcohol exposure, one rapidly loses the dye complex and takes up the counterstain. Which cell-envelope characteristic explains this loss of primary stain?",
+   "choices": {
+    "A": "Thin peptidoglycan and an outer membrane",
+    "B": "Thick peptidoglycan with teichoic acids",
+    "C": "Acid-fast lipid-rich outer envelope",
+    "D": "Absence of a cytoplasmic membrane"
+   },
+   "key": "A",
+   "rationale": "Gram-negative bacteria possess **<u>thin peptidoglycan and a lipid-containing outer membrane</u>**. Decolorization disrupts the outer membrane and permits loss of the dye-iodine complex.",
+   "perChoice": {
+    "A": "A thin peptidoglycan layer fails to retain the complex during alcohol treatment.",
+    "B": "Thick peptidoglycan helps Gram-positive cells retain the primary dye.",
+    "C": "Acid-fast organisms have distinct staining properties associated with mycolic acids.",
+    "D": "Bacterial cells retain a cytoplasmic membrane regardless of their Gram reaction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-402",
+   "edition": "MOCK-RECALLS",
+   "item": 402,
+   "discipline": "Genetics",
+   "topic": "Balanced Robertsonian translocation",
+   "stem": "Karyotyping of an unaffected parent reveals 45 chromosomes. Two acrocentric chromosomes have fused at their long arms, while the redundant small short-arm regions are lost. Which rearrangement best describes this finding?",
+   "choices": {
+    "A": "Inversion spanning a centromere",
+    "B": "Reciprocal exchange with ring formation",
+    "C": "Balanced Robertsonian translocation",
+    "D": "Telomere-associated nucleotide expansion"
+   },
+   "key": "C",
+   "rationale": "**<u>Robertsonian translocation</u>** involves fusion of the long arms of two acrocentric chromosomes. A balanced carrier can have 45 chromosomes with relatively preserved essential genetic material.",
+   "perChoice": {
+    "A": "A pericentric inversion changes orientation of a segment without fusing two chromosomes.",
+    "B": "A reciprocal exchange swaps chromosome segments; ring formation requires another structural mechanism.",
+    "C": "Fusion of acrocentric long arms is characteristic of a Robertsonian translocation.",
+    "D": "Repeat expansion changes the copy number of short DNA repeat sequences rather than whole chromosomes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-403",
+   "edition": "MOCK-RECALLS",
+   "item": 403,
+   "discipline": "Renal Physiology",
+   "topic": "Renal ammoniagenesis",
+   "stem": "During sustained metabolic acidosis, renal proximal tubular cells increase uptake and catabolism of an amino acid that supplies nitrogen for urinary ammonium excretion and contributes to generation of new bicarbonate. Which amino acid is the major substrate?",
+   "choices": {
+    "A": "Glycine",
+    "B": "Alanine",
+    "C": "Leucine",
+    "D": "Glutamine"
+   },
+   "key": "D",
+   "rationale": "Proximal tubular metabolism of **<u>glutamine</u>** produces ammonium for urinary acid excretion and bicarbonate returned to the circulation, especially during chronic metabolic acidosis.",
+   "perChoice": {
+    "A": "Glycine is involved in multiple metabolic pathways but is not the main substrate for renal acid-adaptive ammoniagenesis.",
+    "B": "Alanine participates in nitrogen transport and gluconeogenesis but is not the major renal ammonium precursor.",
+    "C": "Leucine is chiefly a ketogenic branched-chain amino acid.",
+    "D": "Glutamine metabolism generates ammonium and supports new bicarbonate production."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-404",
+   "edition": "MOCK-RECALLS",
+   "item": 404,
+   "discipline": "Pathology",
+   "topic": "Islet amyloid polypeptide",
+   "stem": "Pancreatic histology from an adult with longstanding type 2 diabetes shows extracellular amyloid deposits confined primarily to the islets. The deposited protein is ordinarily synthesized and cosecreted with insulin by beta cells. Which peptide is the precursor?",
+   "choices": {
+    "A": "Glucagon",
+    "B": "Amylin",
+    "C": "Somatostatin",
+    "D": "Pancreatic polypeptide"
+   },
+   "key": "B",
+   "rationale": "**<u>Islet amyloid polypeptide (amylin)</u>** is produced by beta cells and can aggregate into islet amyloid deposits in type 2 diabetes.",
+   "perChoice": {
+    "A": "Glucagon is secreted primarily by alpha cells.",
+    "B": "Amylin is cosecreted with insulin and is the characteristic precursor of islet amyloid.",
+    "C": "Somatostatin is produced by delta cells.",
+    "D": "Pancreatic polypeptide is mainly produced by PP cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-405",
+   "edition": "MOCK-RECALLS",
+   "item": 405,
+   "discipline": "Biostatistics",
+   "topic": "Receiver operating characteristic curve",
+   "stem": "A diagnostic marker has continuous values. Investigators vary its threshold and plot sensitivity against the false-positive rate. They want a summary of its ability to distinguish affected from unaffected participants across thresholds. Which measure is most appropriate?",
+   "choices": {
+    "A": "Positive predictive value at one threshold",
+    "B": "Population disease prevalence",
+    "C": "Area under the ROC curve",
+    "D": "Overall incidence density"
+   },
+   "key": "C",
+   "rationale": "The **<u>area under the receiver operating characteristic curve</u>** summarizes discrimination across thresholds. Under standard conditions it reflects the probability that a randomly selected affected individual has a greater marker score than a randomly selected unaffected individual.",
+   "perChoice": {
+    "A": "PPV depends on the chosen threshold and prevalence rather than measuring discrimination across the entire curve.",
+    "B": "Prevalence describes baseline disease frequency.",
+    "C": "ROC AUC measures overall discrimination across sensitivity–false-positive tradeoffs.",
+    "D": "Incidence density measures new events per unit of person-time."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-406",
+   "edition": "MOCK-RECALLS",
+   "item": 406,
+   "discipline": "Immunology",
+   "topic": "MHC class I structural assembly",
+   "stem": "A cell line synthesizes intact MHC class I heavy chains but has markedly reduced stable surface class I expression. The missing component is a small noncovalently associated protein required for assembly of the peptide-presenting complex. Which protein is deficient?",
+   "choices": {
+    "A": "Beta-2 microglobulin",
+    "B": "CD4 coreceptor",
+    "C": "Invariant chain",
+    "D": "HLA-DM"
+   },
+   "key": "A",
+   "rationale": "**<u>Beta-2 microglobulin</u>** associates noncovalently with MHC class I heavy chains and helps stabilize their folded peptide-presenting complexes.",
+   "perChoice": {
+    "A": "Beta-2 microglobulin is the associated light chain of classical MHC I molecules.",
+    "B": "CD4 is a coreceptor on helper T cells that recognizes MHC class II.",
+    "C": "Invariant chain associates with class II molecules during intracellular trafficking.",
+    "D": "HLA-DM facilitates peptide exchange during class II loading."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-407",
+   "edition": "MOCK-RECALLS",
+   "item": 407,
+   "discipline": "Pharmacology",
+   "topic": "Thionamide thyroid enzyme inhibition",
+   "stem": "A thyroid-directed drug reduces incorporation of iodide into protein-bound tyrosines and decreases coupling of iodinated residues within follicular colloid. It does not prevent initial iodide trapping from blood. Which medication produces this action?",
+   "choices": {
+    "A": "Levothyroxine",
+    "B": "Methimazole",
+    "C": "Propranolol",
+    "D": "Liothyronine"
+   },
+   "key": "B",
+   "rationale": "**<u>Methimazole inhibits thyroid peroxidase</u>**, reducing iodide oxidation, organification, and coupling reactions required for synthesis of thyroid hormones.",
+   "perChoice": {
+    "A": "Levothyroxine supplies synthetic T4 rather than directly inhibiting organification.",
+    "B": "Methimazole inhibits peroxidase-dependent thyroid hormone biosynthesis.",
+    "C": "Propranolol blocks beta-adrenergic effects and may reduce peripheral T4-to-T3 conversion at higher doses, but does not block organification.",
+    "D": "Liothyronine is synthetic T3 rather than a thyroid synthesis inhibitor."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-408",
+   "edition": "MOCK-RECALLS",
+   "item": 408,
+   "discipline": "Microbiology",
+   "topic": "Intrinsic beta-lactam resistance",
+   "stem": "An organism recovered from a respiratory infection grows in a culture medium containing sterols and lacks detectable peptidoglycan. It is intrinsically insensitive to antibiotics that target cell-wall transpeptidation. Which organism fits this phenotype?",
+   "choices": {
+    "A": "Haemophilus influenzae",
+    "B": "Streptococcus pneumoniae",
+    "C": "Klebsiella pneumoniae",
+    "D": "Mycoplasma pneumoniae"
+   },
+   "key": "D",
+   "rationale": "**<u>Mycoplasma pneumoniae lacks a peptidoglycan cell wall</u>** and has a sterol-containing membrane, so beta-lactams have no corresponding wall-synthesis target.",
+   "perChoice": {
+    "A": "H. influenzae is a Gram-negative bacterium with a peptidoglycan layer.",
+    "B": "Pneumococci have thick peptidoglycan and may be susceptible to appropriate beta-lactams.",
+    "C": "K. pneumoniae has a Gram-negative envelope containing peptidoglycan; resistance depends on additional mechanisms.",
+    "D": "Mycoplasma lacks the structure targeted by beta-lactams."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-409",
+   "edition": "MOCK-RECALLS",
+   "item": 409,
+   "discipline": "Endocrinology",
+   "topic": "Renal mineralocorticoid receptor protection",
+   "stem": "A patient has hypertension, hypokalemia and low renin with suppressed aldosterone secretion. A congenital enzyme defect allows cortisol to remain active in renal mineralocorticoid-sensitive epithelial cells. Which enzyme normally converts cortisol to cortisone in these cells?",
+   "choices": {
+    "A": "11-beta-hydroxylase",
+    "B": "Aldosterone synthase",
+    "C": "5-alpha-reductase",
+    "D": "11-beta-hydroxysteroid dehydrogenase type 2"
+   },
+   "key": "D",
+   "rationale": "**<u>11β-HSD2</u>** converts active cortisol to cortisone in mineralocorticoid-sensitive tissues, protecting mineralocorticoid receptors from excessive cortisol activation.",
+   "perChoice": {
+    "A": "11-beta-hydroxylase converts steroid precursors to cortisol and corticosterone in the adrenal cortex.",
+    "B": "Aldosterone synthase catalyzes terminal steps of aldosterone synthesis.",
+    "C": "5-alpha-reductase converts testosterone to dihydrotestosterone, among other steroid reactions.",
+    "D": "11β-HSD2 inactivates cortisol locally, promoting receptor selectivity for aldosterone."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-410",
+   "edition": "MOCK-RECALLS",
+   "item": 410,
+   "discipline": "Embryology",
+   "topic": "Omphalocele versus gastroschisis",
+   "stem": "A fetal ultrasound shows abdominal contents protruding into a midline sac at the base of the umbilical cord. The exposed contents are covered by a membrane, and umbilical vessels enter the apex of the sac. Which developmental abnormality best matches these findings?",
+   "choices": {
+    "A": "Omphalocele",
+    "B": "Gastroschisis",
+    "C": "Umbilical urachal fistula",
+    "D": "Persistent vitelline cyst"
+   },
+   "key": "A",
+   "rationale": "An **<u>omphalocele</u>** is a membrane-covered midline herniation of abdominal viscera at the umbilical ring, with the cord inserting into the sac.",
+   "perChoice": {
+    "A": "The central membranous sac and cord insertion support omphalocele.",
+    "B": "Gastroschisis typically involves a paraumbilical defect lacking a covering membrane.",
+    "C": "A urachal fistula links the bladder to the umbilicus rather than enclosing herniated abdominal viscera.",
+    "D": "A persistent vitelline cyst is a duct remnant, not this characteristic membrane-covered herniation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-411",
+   "edition": "MOCK-RECALLS",
+   "item": 411,
+   "discipline": "Hematology",
+   "topic": "Fibrin cross-link stabilization",
+   "stem": "A child has recurrent delayed bleeding after minor injuries. Platelet count, prothrombin time, and activated partial thromboplastin time are within reference ranges, but newly formed fibrin clots are unusually soluble in a concentrated urea solution. Which coagulation factor is deficient?",
+   "choices": {
+    "A": "Factor VII",
+    "B": "Factor VIII",
+    "C": "Factor XIII",
+    "D": "Factor X"
+   },
+   "key": "C",
+   "rationale": "**<u>Factor XIII</u>** cross-links fibrin through transglutaminase activity, stabilizing formed clots. Deficiency may cause delayed bleeding despite normal routine clotting times.",
+   "perChoice": {
+    "A": "Factor VII deficiency characteristically prolongs prothrombin time.",
+    "B": "Factor VIII deficiency typically prolongs activated partial thromboplastin time.",
+    "C": "Factor XIII functions after the initial fibrin clot has formed, so routine clot formation times can remain normal.",
+    "D": "Factor X participates in the common coagulation pathway and deficiency generally prolongs clotting times."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-412",
+   "edition": "MOCK-RECALLS",
+   "item": 412,
+   "discipline": "Anatomy",
+   "topic": "Third duodenal segment vascular compression",
+   "stem": "After substantial loss of retroperitoneal fat, imaging demonstrates compression of a horizontal segment of small intestine between the aorta and an arterial branch emerging anteriorly from the aorta. Which artery forms the anterior boundary?",
+   "choices": {
+    "A": "Inferior mesenteric artery",
+    "B": "Superior mesenteric artery",
+    "C": "Left gastric artery",
+    "D": "Splenic artery"
+   },
+   "key": "B",
+   "rationale": "The horizontal third portion of the duodenum passes between the aorta posteriorly and the **<u>superior mesenteric artery anteriorly</u>**.",
+   "perChoice": {
+    "A": "The inferior mesenteric artery originates more inferiorly and does not form the typical anterior boundary of this duodenal segment.",
+    "B": "The superior mesenteric artery crosses anterior to the third part of the duodenum.",
+    "C": "The left gastric artery courses toward the lesser gastric curvature.",
+    "D": "The splenic artery follows a course along the upper border of the pancreas."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-413",
+   "edition": "MOCK-RECALLS",
+   "item": 413,
+   "discipline": "Physiology",
+   "topic": "Carboxyhemoglobin and arterial oxygen content",
+   "stem": "An experimental blood sample contains substantial carboxyhemoglobin. Direct measurement shows a normal partial pressure of dissolved oxygen in plasma. Which oxygen-related variable nevertheless decreases markedly because binding sites are occupied by carbon monoxide?",
+   "choices": {
+    "A": "Total arterial oxygen content",
+    "B": "Solubility of oxygen in plasma",
+    "C": "Alveolar oxygen partial pressure",
+    "D": "Partial pressure of dissolved oxygen"
+   },
+   "key": "A",
+   "rationale": "Carbon monoxide occupies hemoglobin binding sites and can increase affinity of remaining sites for oxygen. **<u>Total oxygen content decreases despite a normal PaO2</u>**, which reflects dissolved oxygen.",
+   "perChoice": {
+    "A": "Hemoglobin-bound oxygen accounts for most arterial oxygen content and is reduced by carboxyhemoglobin.",
+    "B": "CO binding to hemoglobin does not substantially alter the physical solubility coefficient of oxygen in plasma.",
+    "C": "Alveolar oxygen partial pressure is not determined directly by competition at hemoglobin binding sites.",
+    "D": "The experiment reports normal dissolved oxygen partial pressure."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-414",
+   "edition": "MOCK-RECALLS",
+   "item": 414,
+   "discipline": "Biochemistry",
+   "topic": "Homocysteine transsulfuration",
+   "stem": "A child has markedly increased plasma homocysteine and methionine due to impaired conversion of homocysteine into a sulfur-containing intermediate that is subsequently used to synthesize cysteine. Which enzyme is deficient?",
+   "choices": {
+    "A": "Methionine synthase",
+    "B": "Methylmalonyl-CoA mutase",
+    "C": "Homogentisate oxidase",
+    "D": "Cystathionine beta-synthase"
+   },
+   "key": "D",
+   "rationale": "**<u>Cystathionine beta-synthase</u>** catalyzes condensation of homocysteine with serine in the transsulfuration pathway. Classic deficiency causes accumulation of homocysteine, commonly with increased methionine.",
+   "perChoice": {
+    "A": "Methionine synthase remethylates homocysteine to methionine rather than forming cystathionine; impaired activity may reduce methionine.",
+    "B": "Methylmalonyl-CoA mutase acts in propionate metabolism.",
+    "C": "Homogentisate oxidase participates in tyrosine degradation.",
+    "D": "Cystathionine beta-synthase initiates the transsulfuration pathway toward cysteine synthesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-415",
+   "edition": "MOCK-RECALLS",
+   "item": 415,
+   "discipline": "Biostatistics",
+   "topic": "Recall bias in exposure measurement",
+   "stem": "In a retrospective case-control study, participants with a recently diagnosed disease spend considerably more time searching their memories for a possible past exposure than unaffected controls. The exposure is recorded through an interview without an independent reference measurement. Which bias may result?",
+   "choices": {
+    "A": "Lead-time bias",
+    "B": "Attrition bias",
+    "C": "Recall bias",
+    "D": "Immortal time bias"
+   },
+   "key": "C",
+   "rationale": "**<u>Recall bias</u>** can arise when accuracy or completeness of remembered exposure differs between cases and controls, distorting the measured association.",
+   "perChoice": {
+    "A": "Lead-time bias alters measured survival time through earlier diagnosis.",
+    "B": "Attrition bias results from differential loss or dropout during follow-up.",
+    "C": "Differential recall of prior exposures can create systematic exposure measurement error.",
+    "D": "Immortal time bias arises when a period during which an event could not occur is misclassified in time-to-event analysis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-416",
+   "edition": "MOCK-RECALLS",
+   "item": 416,
+   "discipline": "Behavioral Science",
+   "topic": "Reaction formation",
+   "stem": "An individual who experiences unacceptable hostile feelings toward another person behaves toward them with exaggerated warmth and solicitude, without consciously acknowledging the hostility. Which defense mechanism best describes this pattern?",
+   "choices": {
+    "A": "Displacement",
+    "B": "Reaction formation",
+    "C": "Intellectualization",
+    "D": "Sublimation"
+   },
+   "key": "B",
+   "rationale": "**<u>Reaction formation</u>** involves expressing behaviors or attitudes opposite to an unacceptable underlying impulse or feeling.",
+   "perChoice": {
+    "A": "Displacement redirects an emotion from its original target to another target.",
+    "B": "Exaggerated friendliness opposite to unacceptable hostility illustrates reaction formation.",
+    "C": "Intellectualization involves using abstract thinking to distance oneself from uncomfortable emotions.",
+    "D": "Sublimation redirects impulses into socially constructive activities."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

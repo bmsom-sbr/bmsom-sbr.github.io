@@ -28585,6 +28585,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1197",
+   "edition": "MOCK-RECALLS",
+   "item": 1197,
+   "discipline": "Cell Biology",
+   "topic": "COPII coated vesicle ER to Golgi export",
+   "stem": "Cultured secretory cells synthesize a reporter protein normally, and it enters the rough endoplasmic reticulum. A mutation prevents budding of the transport vesicles that carry the reporter toward the cis-Golgi. Which coat protein complex is directly affected?",
+   "choices": {
+    "A": "COPI",
+    "B": "COPII",
+    "C": "Clathrin-adaptor AP2",
+    "D": "Retromer"
+   },
+   "key": "B",
+   "rationale": "**<u>COPII-coated vesicles</u>** mediate anterograde protein transport from the endoplasmic reticulum toward the Golgi.",
+   "perChoice": {
+    "A": "COPI mediates retrograde transport including Golgi-to-ER retrieval.",
+    "B": "Correct. COPII promotes export from ER exit sites.",
+    "C": "AP2-associated clathrin is involved in endocytosis at the plasma membrane.",
+    "D": "Retromer participates in endosomal cargo sorting and retrieval."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1198",
+   "edition": "MOCK-RECALLS",
+   "item": 1198,
+   "discipline": "Cell Biology",
+   "topic": "KDEL ER resident retrieval from Golgi",
+   "stem": "A soluble endoplasmic reticulum chaperone is inadvertently transported to the Golgi. Its C-terminal amino acid sequence allows a receptor to recognize and retrieve it. Which sequence performs this function?",
+   "choices": {
+    "A": "SKL",
+    "B": "NLS",
+    "C": "KDEL",
+    "D": "PTS2"
+   },
+   "key": "C",
+   "rationale": "**<u>KDEL</u>** is a C-terminal retrieval signal for many soluble ER-resident proteins that escape to the Golgi.",
+   "perChoice": {
+    "A": "SKL is a common peroxisomal targeting signal.",
+    "B": "An NLS directs proteins toward the nucleus.",
+    "C": "Correct. The KDEL receptor supports return to the ER.",
+    "D": "PTS2 is a peroxisomal targeting signal."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1199",
+   "edition": "MOCK-RECALLS",
+   "item": 1199,
+   "discipline": "Genetics",
+   "topic": "RNA polymerase II CTD phosphorylation transition",
+   "stem": "A mutation prevents phosphorylation of the C-terminal domain of RNA polymerase II. Promoter binding is preserved, but the enzyme has difficulty transitioning into productive RNA synthesis and recruiting RNA processing factors. Which process is chiefly affected?",
+   "choices": {
+    "A": "Messenger RNA transcription and maturation",
+    "B": "Transfer RNA transcription by polymerase III",
+    "C": "Ribosomal RNA transcription by polymerase I",
+    "D": "Mitochondrial transfer RNA charging"
+   },
+   "key": "A",
+   "rationale": "**<u>RNA polymerase II CTD</u>** phosphorylation coordinates transcriptional initiation-to-elongation transitions and recruitment of pre-mRNA processing proteins.",
+   "perChoice": {
+    "A": "Correct. Polymerase II produces pre-mRNA and coordinates processing.",
+    "B": "RNA polymerase III transcribes tRNAs and 5S rRNA.",
+    "C": "RNA polymerase I transcribes major rRNAs.",
+    "D": "Charging tRNAs is performed by aminoacyl-tRNA synthetases."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1200",
+   "edition": "MOCK-RECALLS",
+   "item": 1200,
+   "discipline": "Histology",
+   "topic": "Hemidesmosome epithelial anchoring integrin alpha6 beta4",
+   "stem": "A mutation disrupts adhesion of basal keratinocytes to the basement membrane while intercellular desmosomal contacts remain intact. Which adhesion complex is most directly affected?",
+   "choices": {
+    "A": "Adherens junction",
+    "B": "Tight junction",
+    "C": "Gap junction",
+    "D": "Hemidesmosome"
+   },
+   "key": "D",
+   "rationale": "**<u>Hemidesmosomes</u>** anchor epithelial keratin intermediate filaments to basement membrane components through proteins including α6β4 integrin.",
+   "perChoice": {
+    "A": "Adherens junctions connect actin cytoskeletons of neighboring cells.",
+    "B": "Tight junctions seal the paracellular space.",
+    "C": "Gap junctions allow intercellular movement of small molecules.",
+    "D": "Correct. Hemidesmosomes anchor basal cells to extracellular matrix."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1201",
+   "edition": "MOCK-RECALLS",
+   "item": 1201,
+   "discipline": "Cell Biology",
+   "topic": "Connexin gap junction metabolic coupling",
+   "stem": "Adjacent cultured cells rapidly equilibrate a fluorescent low-molecular-weight tracer injected into the cytoplasm of only one cell. The extracellular fluid remains tracer-free. Which structure provides the pathway?",
+   "choices": {
+    "A": "Connexon channels",
+    "B": "Desmoglein complexes",
+    "C": "Occludin strands",
+    "D": "Integrin focal adhesions"
+   },
+   "key": "A",
+   "rationale": "**<u>Gap junctions</u>** consist of paired connexons that permit regulated intercellular passage of ions and small molecules.",
+   "perChoice": {
+    "A": "Correct. Connexons form direct cytoplasmic channels.",
+    "B": "Desmogleins mediate desmosomal adhesion.",
+    "C": "Occludin participates in tight junction barriers.",
+    "D": "Focal adhesions connect cells to extracellular matrix."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1202",
+   "edition": "MOCK-RECALLS",
+   "item": 1202,
+   "discipline": "Biochemistry",
+   "topic": "Extracellular matrix elastin desmosine crosslinks",
+   "stem": "A biochemical analysis of elastic arterial fibers identifies an unusual crosslink derived from several lysine residues. Which compound is characteristic of mature elastin?",
+   "choices": {
+    "A": "Hydroxyproline",
+    "B": "Desmosine",
+    "C": "Gamma-carboxyglutamate",
+    "D": "S-adenosylhomocysteine"
+   },
+   "key": "B",
+   "rationale": "**<u>Desmosine</u>** is a covalent crosslink derived from lysine residues in elastin, supporting the integrity of elastic fibers.",
+   "perChoice": {
+    "A": "Hydroxyproline is characteristic of collagen.",
+    "B": "Correct. Desmosine and isodesmosine crosslinks occur in mature elastin.",
+    "C": "Gamma-carboxyglutamate is found in vitamin K-dependent proteins.",
+    "D": "S-adenosylhomocysteine is generated during methyl transfer reactions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1203",
+   "edition": "MOCK-RECALLS",
+   "item": 1203,
+   "discipline": "Cell Biology",
+   "topic": "Eukaryotic translation termination eRF1 stop codon recognition",
+   "stem": "A cell-free translation preparation reaches a UGA codon in the coding sequence of an ordinary nuclear gene. No matching aminoacyl-transfer RNA enters the A site. Which factor normally triggers hydrolysis of the peptidyl-tRNA bond?",
+   "choices": {
+    "A": "Elongation factor eEF1A",
+    "B": "Initiation factor eIF4E",
+    "C": "Elongation factor eEF2",
+    "D": "Eukaryotic release factor eRF1"
+   },
+   "key": "D",
+   "rationale": "**<u>eRF1</u>** recognizes termination codons and promotes release of the newly synthesized polypeptide from its transfer RNA.",
+   "perChoice": {
+    "A": "eEF1A delivers aminoacyl-tRNA to the ribosome.",
+    "B": "eIF4E binds the 5′ cap during initiation.",
+    "C": "eEF2 supports ribosomal translocation.",
+    "D": "Correct. eRF1 recognizes ordinary stop codons and promotes peptide release."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1204",
+   "edition": "MOCK-RECALLS",
+   "item": 1204,
+   "discipline": "Biochemistry",
+   "topic": "Mitochondrial pyruvate carrier inner membrane transport",
+   "stem": "Isolated mitochondria oxidize acetyl-CoA-generating substrates normally but consume very little oxygen when pyruvate is the only supplied fuel. Pyruvate dehydrogenase activity is normal in disrupted mitochondrial extracts. Which transport process is most likely impaired?",
+   "choices": {
+    "A": "ADP translocation across the inner membrane",
+    "B": "Phosphate cotransport into the matrix",
+    "C": "Pyruvate entry across the inner membrane",
+    "D": "Carnitine-acylcarnitine exchange"
+   },
+   "key": "C",
+   "rationale": "**<u>The mitochondrial pyruvate carrier</u>** enables cytosolic pyruvate to enter the matrix for oxidation by pyruvate dehydrogenase and other reactions.",
+   "perChoice": {
+    "A": "Defective ADP transport would impair oxidative phosphorylation with multiple substrates.",
+    "B": "Defective phosphate transport would broadly impair ATP synthesis.",
+    "C": "Correct. Selective failure with pyruvate despite preserved enzyme activity suggests impaired matrix entry.",
+    "D": "Carnitine-acylcarnitine exchange is used for fatty acid oxidation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1205",
+   "edition": "MOCK-RECALLS",
+   "item": 1205,
+   "discipline": "Genetics",
+   "topic": "Quantitative PCR cycle threshold template abundance",
+   "stem": "Equal volumes of two DNA extracts undergo quantitative PCR using the same primers and reaction conditions. Extract X crosses the fluorescence threshold several cycles before extract Y, with comparable amplification efficiency. What is the most likely explanation?",
+   "choices": {
+    "A": "Extract X contained no amplifiable target DNA",
+    "B": "Extract Y contained more starting target DNA",
+    "C": "The two extracts contained equal target DNA",
+    "D": "Extract X contained more starting target DNA"
+   },
+   "key": "D",
+   "rationale": "**<u>Quantitative PCR threshold cycle</u>** is inversely related to the initial amount of amplifiable target under comparable reaction conditions.",
+   "perChoice": {
+    "A": "Absent target would not give earlier specific amplification.",
+    "B": "A higher initial amount in Y would generally cause Y to cross sooner.",
+    "C": "Equal amounts ordinarily produce similar threshold cycles.",
+    "D": "Correct. More initial template reaches the threshold sooner."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1206",
+   "edition": "MOCK-RECALLS",
+   "item": 1206,
+   "discipline": "Biochemistry",
+   "topic": "Dihydroorotate dehydrogenase mitochondrial pyrimidine synthesis",
+   "stem": "A cultured lymphocyte is exposed to an inhibitor of dihydroorotate dehydrogenase. The synthesis of nucleotides required for proliferation falls. Which immediate product of the inhibited enzyme is reduced?",
+   "choices": {
+    "A": "Carbamoyl phosphate",
+    "B": "Orotate",
+    "C": "Inosine monophosphate",
+    "D": "Xanthine"
+   },
+   "key": "B",
+   "rationale": "**<u>Dihydroorotate dehydrogenase</u>** oxidizes dihydroorotate to orotate during de novo pyrimidine nucleotide synthesis.",
+   "perChoice": {
+    "A": "Carbamoyl phosphate is produced earlier in the pathway.",
+    "B": "Correct. Orotate is the immediate oxidation product.",
+    "C": "IMP is a purine nucleotide precursor.",
+    "D": "Xanthine is a purine degradation intermediate."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1207",
+   "edition": "MOCK-RECALLS",
+   "item": 1207,
+   "discipline": "Immunology",
+   "topic": "Activation-induced cytidine deaminase DNA deamination",
+   "stem": "A child has recurrent infections and low concentrations of switched antibody isotypes despite preserved B-cell numbers and IgM production. A mutation prevents the enzyme initiating both immunoglobulin class switching and somatic hypermutation. Which enzyme is defective?",
+   "choices": {
+    "A": "Activation-induced cytidine deaminase",
+    "B": "Recombination activating gene 1",
+    "C": "Terminal deoxynucleotidyl transferase",
+    "D": "DNA-dependent protein kinase"
+   },
+   "key": "A",
+   "rationale": "**<u>AID</u>** deaminates cytosine residues in selected immunoglobulin DNA regions, initiating class-switch recombination and somatic hypermutation.",
+   "perChoice": {
+    "A": "Correct. AID is required for both class switching and somatic hypermutation.",
+    "B": "RAG1 participates in initial antigen-receptor gene rearrangement.",
+    "C": "TdT adds nucleotides during V(D)J recombination.",
+    "D": "DNA-PK functions in DNA end joining."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1208",
+   "edition": "MOCK-RECALLS",
+   "item": 1208,
+   "discipline": "Immunology",
+   "topic": "Antibody J chain polymeric immunoglobulin receptor transport",
+   "stem": "An epithelial cell transports immunoglobulin from its basolateral surface to a mucosal lumen through the polymeric immunoglobulin receptor. Which feature of its principal immunoglobulin cargo permits receptor recognition?",
+   "choices": {
+    "A": "A single Fc region without associated polypeptides",
+    "B": "The membrane IgM transmembrane domain",
+    "C": "A joining chain associated with polymeric IgA",
+    "D": "A covalently attached complement C3b molecule"
+   },
+   "key": "C",
+   "rationale": "**<u>The J chain</u>** enables polymeric immunoglobulins, especially dimeric IgA, to bind the polymeric immunoglobulin receptor for mucosal transcytosis.",
+   "perChoice": {
+    "A": "Monomeric immunoglobulins do not efficiently use this pathway.",
+    "B": "Membrane IgM is a B-cell receptor and is not the soluble mucosal cargo described.",
+    "C": "Correct. J-chain-containing dimeric IgA binds the receptor.",
+    "D": "C3b is an opsonin, not the signal for epithelial IgA transport."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1209",
+   "edition": "MOCK-RECALLS",
+   "item": 1209,
+   "discipline": "Microbiology",
+   "topic": "Bacterial phosphotransferase sugar uptake phosphorylation",
+   "stem": "An anaerobic bacterial culture takes up glucose through a phosphoenolpyruvate-dependent membrane transport system. Instead of free glucose, phosphorylated glucose appears immediately in the cytoplasm. Which transport mechanism is represented?",
+   "choices": {
+    "A": "Primary ATP-driven export",
+    "B": "Facilitated diffusion",
+    "C": "Group translocation",
+    "D": "Passive simple diffusion"
+   },
+   "key": "C",
+   "rationale": "**<u>Group translocation</u>** chemically modifies a substrate during transport; bacterial phosphotransferase systems phosphorylate imported sugars using phosphoenolpyruvate.",
+   "perChoice": {
+    "A": "Primary active export moves solutes outward using energy directly.",
+    "B": "Facilitated diffusion transports solutes without covalent modification.",
+    "C": "Correct. Glucose is modified during entry.",
+    "D": "Simple diffusion neither requires a carrier nor phosphorylates glucose."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1210",
+   "edition": "MOCK-RECALLS",
+   "item": 1210,
+   "discipline": "Pharmacology",
+   "topic": "Rifabutin enzyme induction comparison rifampin",
+   "stem": "Two antimycobacterial agents inhibit bacterial DNA-dependent RNA polymerase. When used in multidrug regimens, one generally causes less potent hepatic CYP induction than rifampin. Which agent has this property?",
+   "choices": {
+    "A": "Rifapentine",
+    "B": "Isoniazid",
+    "C": "Ethambutol",
+    "D": "Rifabutin"
+   },
+   "key": "D",
+   "rationale": "**<u>Rifabutin</u>** is a rifamycin that inhibits bacterial RNA polymerase and generally induces CYP3A less strongly than rifampin.",
+   "perChoice": {
+    "A": "Rifapentine is also a rifamycin and a significant enzyme inducer.",
+    "B": "Isoniazid inhibits mycolic acid synthesis after activation.",
+    "C": "Ethambutol inhibits arabinosyl transferases.",
+    "D": "Correct. Rifabutin tends to have weaker induction than rifampin."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1211",
+   "edition": "MOCK-RECALLS",
+   "item": 1211,
+   "discipline": "Pathology",
+   "topic": "Granulation tissue myofibroblast wound contraction",
+   "stem": "A healing excisional wound shows progressive approximation of wound edges. The responsible spindle cells express both vimentin and α-smooth muscle actin. Which cell population primarily mediates the contraction?",
+   "choices": {
+    "A": "Myofibroblasts",
+    "B": "Capillary endothelial cells",
+    "C": "Basal keratinocytes",
+    "D": "Resident mast cells"
+   },
+   "key": "A",
+   "rationale": "**<u>Myofibroblasts</u>** combine fibroblast-like matrix synthesis with contractile actin machinery that contributes to wound contraction.",
+   "perChoice": {
+    "A": "Correct. Myofibroblasts contract the wound-associated extracellular matrix.",
+    "B": "Endothelial cells form new vessels.",
+    "C": "Keratinocytes migrate to re-epithelialize the wound.",
+    "D": "Mast cells release inflammatory mediators."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1212",
+   "edition": "MOCK-RECALLS",
+   "item": 1212,
+   "discipline": "Pathology",
+   "topic": "Hypertrophic scar remains within original wound boundary",
+   "stem": "A patient develops a raised, firm scar several months after a linear skin incision. The scar remains confined to the original incision and gradually becomes less prominent over time. Which diagnosis best matches this behavior?",
+   "choices": {
+    "A": "Keloid",
+    "B": "Hypertrophic scar",
+    "C": "Contracture",
+    "D": "Dermatofibroma"
+   },
+   "key": "B",
+   "rationale": "**<u>Hypertrophic scars</u>** remain within the original wound borders and may regress, whereas keloids characteristically extend beyond them.",
+   "perChoice": {
+    "A": "Keloids grow beyond the original wound boundaries.",
+    "B": "Correct. Remaining within the wound and partial regression support a hypertrophic scar.",
+    "C": "Contractures result from excessive wound contraction and can limit motion.",
+    "D": "Dermatofibromas are benign fibrohistiocytic skin nodules."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1213",
+   "edition": "MOCK-RECALLS",
+   "item": 1213,
+   "discipline": "Cell Biology",
+   "topic": "mRNA 5 prime cap initiation factor recognition",
+   "stem": "An experimental compound selectively inhibits eIF4E binding to mature cytoplasmic messenger RNA. Which molecular feature of the transcript can no longer be recognized by this initiation factor?",
+   "choices": {
+    "A": "7-methylguanosine cap",
+    "B": "3′ polyadenylate tail",
+    "C": "AAUAAA cleavage signal",
+    "D": "Splice donor sequence"
+   },
+   "key": "A",
+   "rationale": "**<u>eIF4E</u>** recognizes the 5′ 7-methylguanosine cap of most cellular mRNAs as part of translation initiation.",
+   "perChoice": {
+    "A": "Correct. eIF4E is a cap-binding protein.",
+    "B": "Poly(A)-binding proteins interact with the tail.",
+    "C": "AAUAAA guides pre-mRNA cleavage and polyadenylation.",
+    "D": "Splice donor sequences are recognized by spliceosomal machinery."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1214",
+   "edition": "MOCK-RECALLS",
+   "item": 1214,
+   "discipline": "Biochemistry",
+   "topic": "Lipoamide swinging arm pyruvate dehydrogenase acyl transfer",
+   "stem": "A reconstituted pyruvate dehydrogenase complex contains functional E1 and E3 enzymes. An E2 mutation prevents attachment of its mobile disulfide-containing cofactor, disrupting transfer of acetyl groups to coenzyme A. Which cofactor is missing?",
+   "choices": {
+    "A": "Flavin mononucleotide",
+    "B": "Tetrahydrofolate",
+    "C": "Pyridoxal phosphate",
+    "D": "Lipoamide"
+   },
+   "key": "D",
+   "rationale": "**<u>Lipoamide</u>** is covalently attached to E2 and functions as a mobile acyl-group and electron carrier in multienzyme dehydrogenase complexes.",
+   "perChoice": {
+    "A": "FMN transfers electrons in selected flavoproteins.",
+    "B": "Tetrahydrofolate transfers one-carbon units.",
+    "C": "PLP supports reactions involving amino acids.",
+    "D": "Correct. The lipoyl group is a flexible E2-associated carrier."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1215",
+   "edition": "MOCK-RECALLS",
+   "item": 1215,
+   "discipline": "Biostatistics",
+   "topic": "Case fatality proportion diagnosed cohort",
+   "stem": "During an outbreak, public health investigators confirm a disease in 240 individuals. Twelve of these individuals die from the disease during the defined observation period. Which measure is calculated by dividing 12 by 240?",
+   "choices": {
+    "A": "Proportionate mortality",
+    "B": "Population mortality rate",
+    "C": "Case fatality proportion",
+    "D": "Secondary attack proportion"
+   },
+   "key": "C",
+   "rationale": "**<u>Case fatality proportion</u>** estimates the proportion of identified cases that die from the specified disease during the relevant interval.",
+   "perChoice": {
+    "A": "Proportionate mortality uses all deaths as the denominator.",
+    "B": "Population mortality uses the population at risk or person-time.",
+    "C": "Correct. The numerator and denominator are disease-specific deaths and identified cases.",
+    "D": "Secondary attack proportion measures spread among susceptible contacts."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1216",
+   "edition": "MOCK-RECALLS",
+   "item": 1216,
+   "discipline": "Cell Biology",
+   "topic": "Lysosomal V type ATPase luminal acidification",
+   "stem": "A lysosomal membrane mutation prevents ATP-dependent movement of hydrogen ions into the lumen. Hydrolases arrive normally but have reduced activity because the luminal pH is abnormally high. Which protein complex is deficient?",
+   "choices": {
+    "A": "Na+/K+-ATPase",
+    "B": "Vacuolar H+-ATPase",
+    "C": "SERCA calcium ATPase",
+    "D": "ATP synthase of mitochondrial complex V"
+   },
+   "key": "B",
+   "rationale": "**<u>V-type proton ATPases</u>** hydrolyze ATP to acidify lysosomes and other intracellular organelles, providing an appropriate pH for acid hydrolases.",
+   "perChoice": {
+    "A": "Na+/K+-ATPase maintains transmembrane sodium and potassium gradients.",
+    "B": "Correct. Vacuolar ATPases pump protons into lysosomes.",
+    "C": "SERCA transports calcium into the endoplasmic reticulum.",
+    "D": "Mitochondrial ATP synthase normally uses a proton gradient to synthesize ATP."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

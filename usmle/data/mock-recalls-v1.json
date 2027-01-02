@@ -15145,6 +15145,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-637",
+   "edition": "MOCK-RECALLS",
+   "item": 637,
+   "discipline": "Physiology",
+   "topic": "Atrioventricular valve closure and heart sounds",
+   "stem": "Simultaneous phonocardiography and pressure recordings show a sound beginning when ventricular pressure exceeds atrial pressure, before semilunar valves open. Which valves generate the sound?",
+   "choices": {
+    "A": "Aortic and pulmonary",
+    "B": "Mitral and tricuspid",
+    "C": "Aortic and mitral",
+    "D": "Pulmonary and tricuspid"
+   },
+   "key": "B",
+   "rationale": "**<u>The first heart sound (S1)</u>** is associated with closure of the mitral and tricuspid valves at the onset of ventricular systole.",
+   "perChoice": {
+    "A": "Closure of the semilunar valves produces S2.",
+    "B": "The atrioventricular valves close as ventricular pressure exceeds atrial pressure.",
+    "C": "These valves close during different phases of the cardiac cycle.",
+    "D": "These valves close at different phases."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-638",
+   "edition": "MOCK-RECALLS",
+   "item": 638,
+   "discipline": "Anatomy",
+   "topic": "Internal jugular vein and carotid sheath",
+   "stem": "During a neck dissection, a connective tissue sheath is opened to reveal a large vein lateral to an artery and a nerve lying posteriorly between the two vessels. Which nerve is located within this sheath?",
+   "choices": {
+    "A": "Hypoglossal nerve",
+    "B": "Phrenic nerve",
+    "C": "Vagus nerve",
+    "D": "Spinal accessory nerve"
+   },
+   "key": "C",
+   "rationale": "**<u>The carotid sheath contains the vagus nerve</u>** along with the carotid artery and internal jugular vein.",
+   "perChoice": {
+    "A": "The hypoglossal nerve crosses the carotid region but is not a longitudinal carotid sheath content.",
+    "B": "The phrenic nerve descends on anterior scalene.",
+    "C": "The vagus lies within the sheath between and posterior to the vessels.",
+    "D": "The spinal accessory nerve travels through the sternocleidomastoid toward the posterior triangle."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-639",
+   "edition": "MOCK-RECALLS",
+   "item": 639,
+   "discipline": "Biochemistry",
+   "topic": "Glycerol kinase and adipose triglyceride synthesis",
+   "stem": "A fasting subject releases glycerol from adipose tissue into the blood. Hepatocytes, unlike most white adipocytes, readily convert this glycerol to glycerol-3-phosphate using ATP. Which enzyme catalyzes this first reaction?",
+   "choices": {
+    "A": "Glycerol kinase",
+    "B": "Glyceraldehyde-3-phosphate dehydrogenase",
+    "C": "Glycerol-3-phosphate dehydrogenase",
+    "D": "Triacylglycerol lipase"
+   },
+   "key": "A",
+   "rationale": "**<u>Glycerol kinase</u>** phosphorylates free glycerol to glycerol-3-phosphate, enabling its use for triglyceride synthesis or gluconeogenesis.",
+   "perChoice": {
+    "A": "Glycerol kinase directly phosphorylates glycerol using ATP.",
+    "B": "GAPDH catalyzes an oxidation step in glycolysis.",
+    "C": "Glycerol-3-phosphate dehydrogenase interconverts DHAP and glycerol-3-phosphate.",
+    "D": "Lipases hydrolyze triglycerides rather than phosphorylating glycerol."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-640",
+   "edition": "MOCK-RECALLS",
+   "item": 640,
+   "discipline": "Microbiology",
+   "topic": "IgG cleavage by bacterial proteases",
+   "stem": "A laboratory isolate secretes an enzyme that cleaves the hinge region of human IgG. After digestion, the antigen-binding fragments remain functional but antibody-mediated bacterial uptake by phagocytes decreases. Which interaction was most directly impaired?",
+   "choices": {
+    "A": "Antibody binding to antigen",
+    "B": "B-cell receptor antigen recognition",
+    "C": "IgG variable-region specificity",
+    "D": "Fc receptor binding on phagocytes"
+   },
+   "key": "D",
+   "rationale": "**<u>IgG Fc regions</u>** engage phagocyte Fc gamma receptors to facilitate opsonization. Cleaving IgG can separate antigen-binding portions from the Fc effector region.",
+   "perChoice": {
+    "A": "The antigen-binding fragment retains its recognition property.",
+    "B": "This experiment concerns secreted antibodies rather than B-cell receptors.",
+    "C": "The variable-region binding specificity remains intact.",
+    "D": "Loss of properly attached Fc prevents productive engagement of phagocyte Fc receptors."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-641",
+   "edition": "MOCK-RECALLS",
+   "item": 641,
+   "discipline": "Immunology",
+   "topic": "Interleukin-8 neutrophil recruitment",
+   "stem": "A monolayer of infected epithelial cells releases a chemokine that creates a concentration gradient across the endothelium. Neutrophils migrate toward the chemokine through receptors CXCR1 and CXCR2. Which mediator is involved?",
+   "choices": {
+    "A": "IL-12",
+    "B": "CXCL8 (IL-8)",
+    "C": "IL-2",
+    "D": "CCL19"
+   },
+   "key": "B",
+   "rationale": "**<u>CXCL8 (IL-8)</u>** is a major neutrophil chemokine that signals through CXCR1 and CXCR2.",
+   "perChoice": {
+    "A": "IL-12 favors Th1 responses and interferon-gamma production.",
+    "B": "CXCL8 attracts and activates neutrophils through these chemokine receptors.",
+    "C": "IL-2 promotes lymphocyte proliferation and regulatory T-cell maintenance.",
+    "D": "CCL19 directs CCR7-expressing cells toward lymphoid regions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-642",
+   "edition": "MOCK-RECALLS",
+   "item": 642,
+   "discipline": "Pathology",
+   "topic": "Pannus-mediated joint destruction",
+   "stem": "A synovial specimen from a chronically inflamed joint contains proliferating synovial cells, neovascularization, fibroblasts and inflammatory cells that extend across adjacent articular cartilage. Which tissue is responsible for the destructive overgrowth?",
+   "choices": {
+    "A": "Osteophyte",
+    "B": "Chondrocalcinosis",
+    "C": "Pannus",
+    "D": "Bursal hygroma"
+   },
+   "key": "C",
+   "rationale": "**<u>Pannus</u>** is proliferative inflammatory synovial tissue that can invade cartilage and subchondral bone in rheumatoid arthritis.",
+   "perChoice": {
+    "A": "Osteophytes are bony marginal outgrowths characteristic of degenerative joint disease.",
+    "B": "Chondrocalcinosis refers to cartilage mineral deposition.",
+    "C": "Inflammatory granulation-like pannus erodes adjacent joint structures.",
+    "D": "A bursal hygroma is a fluid-filled bursal enlargement."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-643",
+   "edition": "MOCK-RECALLS",
+   "item": 643,
+   "discipline": "Pharmacology",
+   "topic": "Drug extraction ratio and hepatic blood flow",
+   "stem": "Two intravenously administered drugs are eliminated exclusively by the liver. Drug X has a high hepatic extraction ratio near one, whereas drug Y has a low extraction ratio. A brief reduction in hepatic blood flow occurs without a change in intrinsic enzyme activity or binding. Which clearance is affected most directly?",
+   "choices": {
+    "A": "Clearance of drug X",
+    "B": "Clearance of drug Y",
+    "C": "Clearance of both equally",
+    "D": "Clearance of neither drug"
+   },
+   "key": "A",
+   "rationale": "**<u>High-extraction hepatic drugs are primarily flow-limited.</u>** Their clearance approaches hepatic blood flow, so reduced perfusion lowers clearance.",
+   "perChoice": {
+    "A": "High extraction makes drug X especially sensitive to hepatic flow.",
+    "B": "Low-extraction drug clearance depends more strongly on unbound fraction and intrinsic clearance.",
+    "C": "The two extraction ratios predict different sensitivity to flow.",
+    "D": "The high-extraction drug is affected by flow reduction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-644",
+   "edition": "MOCK-RECALLS",
+   "item": 644,
+   "discipline": "Genetics",
+   "topic": "Autosomal recessive carrier probability",
+   "stem": "Two unaffected parents have one child with a fully penetrant autosomal recessive disorder. A second child is clinically unaffected. Assuming the same parents and no new variants, what is the probability that the unaffected child is a heterozygous carrier?",
+   "choices": {
+    "A": "1/4",
+    "B": "1/3",
+    "C": "1/2",
+    "D": "2/3"
+   },
+   "key": "D",
+   "rationale": "**<u>For two carriers, offspring probabilities are 1/4 affected, 1/2 heterozygous and 1/4 unaffected noncarrier.</u>** Conditional on being unaffected, the carrier probability is (1/2)/(3/4)=2/3.",
+   "perChoice": {
+    "A": "One-quarter is the unconditional probability of being homozygous affected or homozygous unaffected.",
+    "B": "One-third is the probability of being a noncarrier among unaffected offspring.",
+    "C": "One-half is the carrier probability before conditioning on phenotype.",
+    "D": "Two of the three unaffected genotype outcomes are heterozygous."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-645",
+   "edition": "MOCK-RECALLS",
+   "item": 645,
+   "discipline": "Neuroscience",
+   "topic": "Facial motor supply to buccinator",
+   "stem": "After focal injury to a facial motor branch in the cheek, a patient has difficulty keeping food between the molars because it collects in the vestibule lateral to the teeth. Which muscle has lost function?",
+   "choices": {
+    "A": "Buccinator",
+    "B": "Masseter",
+    "C": "Medial pterygoid",
+    "D": "Lateral pterygoid"
+   },
+   "key": "A",
+   "rationale": "**<u>Buccinator</u>**, innervated by the facial nerve, presses the cheek against the teeth and helps keep food between the occlusal surfaces.",
+   "perChoice": {
+    "A": "Buccinator weakness allows food to accumulate in the cheek vestibule.",
+    "B": "Masseter elevates the mandible and is innervated by V3.",
+    "C": "Medial pterygoid contributes to mandibular elevation and is innervated by V3.",
+    "D": "Lateral pterygoid contributes to protrusion and opening and is innervated by V3."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-646",
+   "edition": "MOCK-RECALLS",
+   "item": 646,
+   "discipline": "Biostatistics",
+   "topic": "Absolute and relative frequency in a sample",
+   "stem": "A survey collects valid responses from 600 participants. Of these, 150 report the exposure of interest. Investigators then exclude 100 unexposed respondents because they did not satisfy eligibility criteria. What is the exposure prevalence among eligible respondents?",
+   "choices": {
+    "A": "15%",
+    "B": "25%",
+    "C": "30%",
+    "D": "40%"
+   },
+   "key": "C",
+   "rationale": "**<u>Prevalence = number with the characteristic divided by the eligible sample size.</u>** 150/(600−100)=30%.",
+   "perChoice": {
+    "A": "This would correspond to 75 exposed among 500.",
+    "B": "This uses the original denominator of 600.",
+    "C": "The eligible sample contains 500 participants, of whom 150 are exposed.",
+    "D": "This overstates the exposure prevalence."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-647",
+   "edition": "MOCK-RECALLS",
+   "item": 647,
+   "discipline": "Physiology",
+   "topic": "Skeletal muscle excitation-contraction coupling",
+   "stem": "In a skeletal muscle fiber model, an action potential travels down the transverse tubules and activates a voltage-sensitive membrane protein. Calcium is then released from the sarcoplasmic reticulum through a mechanically coupled channel. Which channel releases this calcium?",
+   "choices": {
+    "A": "IP3 receptor",
+    "B": "Ryanodine receptor 1",
+    "C": "Voltage-gated sodium channel",
+    "D": "Sarcoplasmic reticulum calcium ATPase"
+   },
+   "key": "B",
+   "rationale": "**<u>RyR1</u>** is mechanically coupled to the skeletal muscle dihydropyridine receptor and releases stored calcium from the sarcoplasmic reticulum.",
+   "perChoice": {
+    "A": "IP3 receptors respond to intracellular IP3 and are not the principal skeletal coupling channel.",
+    "B": "RyR1 releases SR calcium after voltage sensing by Cav1.1.",
+    "C": "Voltage-gated sodium channels propagate the action potential.",
+    "D": "SERCA pumps calcium back into the sarcoplasmic reticulum."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-648",
+   "edition": "MOCK-RECALLS",
+   "item": 648,
+   "discipline": "Endocrinology",
+   "topic": "Ovarian corpus luteum rescue by hCG",
+   "stem": "In an early pregnancy model, a newly implanted trophoblast begins secreting a glycoprotein that binds luteinizing hormone receptors on ovarian luteal cells. Which steroid output is maintained by this signal to support the early endometrium?",
+   "choices": {
+    "A": "Testosterone",
+    "B": "Cortisol",
+    "C": "Aldosterone",
+    "D": "Progesterone"
+   },
+   "key": "D",
+   "rationale": "**<u>Human chorionic gonadotropin rescues the corpus luteum</u>** and sustains progesterone production before placental steroidogenesis becomes dominant.",
+   "perChoice": {
+    "A": "Testosterone is not the principal luteal hormone maintaining the early endometrium.",
+    "B": "Cortisol is an adrenal glucocorticoid.",
+    "C": "Aldosterone is an adrenal mineralocorticoid.",
+    "D": "Progesterone supports the secretory endometrium in early pregnancy."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-649",
+   "edition": "MOCK-RECALLS",
+   "item": 649,
+   "discipline": "Microbiology",
+   "topic": "Calicivirus environmental persistence",
+   "stem": "A gastrointestinal virus remains infectious on a surface after a lipid solvent disrupts envelopes of control viruses. Electron microscopy shows a small icosahedral capsid, and its genome is positive-sense RNA. Which virus best matches this profile?",
+   "choices": {
+    "A": "Norovirus",
+    "B": "Influenza A virus",
+    "C": "Rotavirus",
+    "D": "Adenovirus"
+   },
+   "key": "A",
+   "rationale": "**<u>Norovirus</u>** is a nonenveloped, icosahedral, positive-sense RNA calicivirus associated with gastroenteritis and environmental persistence.",
+   "perChoice": {
+    "A": "Norovirus has a nonenveloped positive-sense RNA genome.",
+    "B": "Influenza is an enveloped negative-sense RNA virus.",
+    "C": "Rotavirus is a nonenveloped segmented double-stranded RNA virus.",
+    "D": "Adenovirus is a nonenveloped double-stranded DNA virus."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-650",
+   "edition": "MOCK-RECALLS",
+   "item": 650,
+   "discipline": "Hematology",
+   "topic": "Iron deficiency red cell size heterogeneity",
+   "stem": "A patient with gradually developing iron deficiency has erythrocytes of widely varying diameter on peripheral smear. Which complete blood count parameter directly reflects this variability?",
+   "choices": {
+    "A": "Mean corpuscular volume",
+    "B": "Mean corpuscular hemoglobin",
+    "C": "Red cell distribution width",
+    "D": "Mean platelet volume"
+   },
+   "key": "C",
+   "rationale": "**<u>Red cell distribution width (RDW)</u>** measures variability in erythrocyte volume and rises with anisocytosis.",
+   "perChoice": {
+    "A": "MCV measures average erythrocyte volume, not variability.",
+    "B": "MCH measures average hemoglobin mass per red cell.",
+    "C": "RDW quantifies variation in erythrocyte size.",
+    "D": "MPV describes average platelet volume."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-651",
+   "edition": "MOCK-RECALLS",
+   "item": 651,
+   "discipline": "Anatomy",
+   "topic": "Transverse pericardial sinus relationships",
+   "stem": "During a heart dissection, a probe is placed posterior to the ascending aorta and pulmonary trunk but anterior to the superior vena cava. Which pericardial space does the probe enter?",
+   "choices": {
+    "A": "Oblique pericardial sinus",
+    "B": "Transverse pericardial sinus",
+    "C": "Costomediastinal recess",
+    "D": "Right pleural cavity"
+   },
+   "key": "B",
+   "rationale": "**<u>The transverse pericardial sinus</u>** lies behind the ascending aorta and pulmonary trunk and in front of the superior vena cava.",
+   "perChoice": {
+    "A": "The oblique sinus lies posterior to the left atrium.",
+    "B": "This is the described passage behind arterial outflow structures.",
+    "C": "The costomediastinal recess belongs to the pleural cavity.",
+    "D": "The probe remains within the pericardial cavity."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-652",
+   "edition": "MOCK-RECALLS",
+   "item": 652,
+   "discipline": "Behavioral Science",
+   "topic": "Fundamental attribution error",
+   "stem": "A faculty member observes a trainee arrive late after an unexpected train disruption but concludes that the trainee is inherently irresponsible without considering the transportation problem. Which cognitive bias best explains this judgment?",
+   "choices": {
+    "A": "Confirmation bias",
+    "B": "Hindsight bias",
+    "C": "Availability bias",
+    "D": "Fundamental attribution error"
+   },
+   "key": "D",
+   "rationale": "**<u>Fundamental attribution error</u>** involves overemphasizing personal dispositions and underestimating situational influences when judging another person's behavior.",
+   "perChoice": {
+    "A": "Confirmation bias selectively favors information consistent with an existing belief.",
+    "B": "Hindsight bias makes past outcomes seem more predictable after they occur.",
+    "C": "Availability bias overweights easily recalled examples.",
+    "D": "The faculty member attributes behavior to character while neglecting a situational cause."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-653",
+   "edition": "MOCK-RECALLS",
+   "item": 653,
+   "discipline": "Pharmacology",
+   "topic": "Dopamine precursor blood-brain barrier transport",
+   "stem": "A pharmacology model compares circulating dopamine and its precursor L-DOPA. Dopamine remains largely outside the brain, whereas the precursor enters the CNS using an amino acid carrier. Which property enables this difference?",
+   "choices": {
+    "A": "L-DOPA crosses through a large neutral amino acid transporter",
+    "B": "L-DOPA passively crosses as a steroid-like lipid",
+    "C": "Dopamine is actively converted inside endothelial cells only",
+    "D": "Dopamine binds an extracellular receptor that opens the barrier"
+   },
+   "key": "A",
+   "rationale": "**<u>L-DOPA crosses the blood-brain barrier using large neutral amino acid transporters</u>**, allowing conversion to dopamine within the CNS.",
+   "perChoice": {
+    "A": "The LAT1 transport system mediates L-DOPA entry.",
+    "B": "L-DOPA is an amino acid derivative rather than a steroid-like molecule.",
+    "C": "Endothelial conversion of dopamine does not explain precursor entry.",
+    "D": "Dopamine receptor activation does not physiologically open the blood-brain barrier."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-654",
+   "edition": "MOCK-RECALLS",
+   "item": 654,
+   "discipline": "Biochemistry",
+   "topic": "UDP-glucose formation in glycogen synthesis",
+   "stem": "A liver enzyme is incubated with glucose-1-phosphate and UTP. The reaction generates pyrophosphate and an activated glucose donor. Which product is available for subsequent glycogen synthase activity?",
+   "choices": {
+    "A": "Glucose-6-phosphate",
+    "B": "ADP-glucose",
+    "C": "UDP-glucose",
+    "D": "Fructose-1,6-bisphosphate"
+   },
+   "key": "C",
+   "rationale": "**<u>UDP-glucose pyrophosphorylase</u>** converts glucose-1-phosphate and UTP to UDP-glucose, the glucose donor for mammalian glycogen synthesis.",
+   "perChoice": {
+    "A": "Glucose-6-phosphate can regulate glycogen synthase but is not the activated donor.",
+    "B": "ADP-glucose is used in certain other organisms, notably plants and bacteria.",
+    "C": "UDP-glucose supplies glucosyl residues to growing glycogen chains.",
+    "D": "Fructose-1,6-bisphosphate is a glycolytic intermediate."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-655",
+   "edition": "MOCK-RECALLS",
+   "item": 655,
+   "discipline": "Embryology",
+   "topic": "Liver diverticulum and biliary epithelial origin",
+   "stem": "A developmental lineage study labels epithelial cells in an endodermal outgrowth from the distal foregut. Descendants migrate into the septum transversum and form hepatocytes and intrahepatic bile duct epithelium. Which structure is the source?",
+   "choices": {
+    "A": "Dorsal pancreatic bud",
+    "B": "Hepatic diverticulum",
+    "C": "Midgut loop",
+    "D": "Ventral mesentery"
+   },
+   "key": "B",
+   "rationale": "**<u>The hepatic diverticulum</u>** is an endodermal outgrowth from the foregut that gives rise to hepatic parenchyma and much of the biliary epithelium.",
+   "perChoice": {
+    "A": "The dorsal pancreatic bud contributes to the pancreas.",
+    "B": "The hepatic diverticulum supplies hepatic and biliary epithelial precursors.",
+    "C": "The midgut forms much of the intestine.",
+    "D": "Ventral mesentery contributes supporting structures, not hepatocyte epithelium."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-656",
+   "edition": "MOCK-RECALLS",
+   "item": 656,
+   "discipline": "Biostatistics",
+   "topic": "Random measurement error and repeat measurements",
+   "stem": "A blood pressure device exhibits no systematic bias against a reference instrument but individual readings vary substantially because of random noise. Investigators average several independent readings for each participant. Which result is expected?",
+   "choices": {
+    "A": "Increased systematic bias",
+    "B": "Decreased accuracy of the average",
+    "C": "Unchanged uncertainty of the mean",
+    "D": "Reduced random error of the average"
+   },
+   "key": "D",
+   "rationale": "**<u>Averaging independent measurements reduces random error</u>**, increasing precision of the mean without necessarily correcting systematic bias.",
+   "perChoice": {
+    "A": "Averaging unbiased independent measurements does not generate systematic bias.",
+    "B": "The estimate generally becomes more precise, not less accurate due to random noise.",
+    "C": "The standard error of the average falls with additional independent observations.",
+    "D": "Random deviations partially cancel when measurements are averaged."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

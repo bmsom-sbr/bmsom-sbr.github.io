@@ -33385,6 +33385,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1397",
+   "edition": "MOCK-RECALLS",
+   "item": 1397,
+   "discipline": "Histology",
+   "topic": "Epididymal stereocilia absorptive microvilli",
+   "stem": "A section of a highly coiled male reproductive duct shows pseudostratified epithelium with long, nonmotile apical projections, a surrounding smooth muscle layer, and abundant luminal spermatozoa. What is the principal cytoskeletal component of the apical projections?",
+   "choices": {
+    "A": "Actin filaments",
+    "B": "Nine peripheral microtubule doublets",
+    "C": "Keratin intermediate filaments",
+    "D": "Desmin intermediate filaments"
+   },
+   "key": "A",
+   "rationale": "**<u>Epididymal stereocilia</u>** are elongated, actin-based microvilli specialized for absorption and secretion.",
+   "perChoice": {
+    "A": "Correct. Despite their name, stereocilia contain actin bundles.",
+    "B": "Motile cilia contain microtubule axonemes.",
+    "C": "Keratin intermediate filaments provide cellular structural support.",
+    "D": "Desmin is characteristic of muscle intermediate filaments."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1398",
+   "edition": "MOCK-RECALLS",
+   "item": 1398,
+   "discipline": "Physiology",
+   "topic": "Seminal vesicle fructose secretion reproductive energy substrate",
+   "stem": "Analysis of an ejaculate after obstruction of both ejaculatory ducts shows markedly decreased volume and low concentration of a carbohydrate normally contributed by a paired accessory gland. Which carbohydrate is a characteristic product of the seminal vesicles?",
+   "choices": {
+    "A": "Lactose",
+    "B": "Ribose",
+    "C": "Fructose",
+    "D": "Maltose"
+   },
+   "key": "C",
+   "rationale": "**<u>Seminal vesicles</u>** contribute a fructose-rich secretion that supplies metabolic substrate for sperm.",
+   "perChoice": {
+    "A": "Lactose is characteristic of mammary secretion.",
+    "B": "Ribose is a nucleotide constituent.",
+    "C": "Correct. Fructose is characteristic of seminal vesicular fluid.",
+    "D": "Maltose is a starch digestion product."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1399",
+   "edition": "MOCK-RECALLS",
+   "item": 1399,
+   "discipline": "Histology",
+   "topic": "Prostatic corpora amylacea luminal concretions",
+   "stem": "A prostate specimen from an older man shows tubuloalveolar glands with smooth muscle-rich intervening stroma. Several glandular lumina contain concentrically laminated eosinophilic bodies without adjacent malignant atypia. Which structure is represented?",
+   "choices": {
+    "A": "Psammoma bodies of papillary carcinoma",
+    "B": "Corpora amylacea",
+    "C": "Seminiferous spermatogonia",
+    "D": "Reinke crystals"
+   },
+   "key": "B",
+   "rationale": "**<u>Corpora amylacea</u>** are laminated secretory concretions commonly seen in prostatic gland lumina with increasing age.",
+   "perChoice": {
+    "A": "Psammoma bodies are calcified structures associated with several other lesions.",
+    "B": "Correct. These intraluminal prostatic concretions are typical benign findings.",
+    "C": "Spermatogonia are located in seminiferous tubules.",
+    "D": "Reinke crystals may occur in Leydig cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1400",
+   "edition": "MOCK-RECALLS",
+   "item": 1400,
+   "discipline": "Embryology",
+   "topic": "Decidua basalis maternal placental component",
+   "stem": "A fetal placental specimen is separated from the uterine wall at delivery. Histologic examination identifies the maternal endometrial tissue beneath the implantation site. Which decidual region contributes this maternal placental component?",
+   "choices": {
+    "A": "Chorion laeve",
+    "B": "Decidua capsularis",
+    "C": "Decidua parietalis",
+    "D": "Decidua basalis"
+   },
+   "key": "D",
+   "rationale": "**<u>Decidua basalis</u>** is the specialized maternal endometrium beneath the implanted conceptus and participates in placental formation.",
+   "perChoice": {
+    "A": "Chorion laeve is fetal smooth chorion.",
+    "B": "Capsularis initially covers the conceptus toward the uterine lumen.",
+    "C": "Parietalis lines the remainder of the uterine cavity.",
+    "D": "Correct. Decidua basalis forms the maternal placental component."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1401",
+   "edition": "MOCK-RECALLS",
+   "item": 1401,
+   "discipline": "Physiology",
+   "topic": "Estrogen cervical mucus spinnbarkeit ovulation",
+   "stem": "Samples of cervical mucus are collected serially in a normal ovulatory cycle. One sample is thin, watery, and can be drawn into long threads before breaking. Which hormone predominance explains this periovulatory finding?",
+   "choices": {
+    "A": "Progesterone",
+    "B": "Estradiol",
+    "C": "Cortisol",
+    "D": "Aldosterone"
+   },
+   "key": "B",
+   "rationale": "**<u>Estradiol</u>** promotes thin, stretchable cervical mucus around ovulation, facilitating sperm passage.",
+   "perChoice": {
+    "A": "Progesterone promotes thicker mucus during the luteal phase.",
+    "B": "Correct. Estrogenic mucus exhibits increased spinnbarkeit.",
+    "C": "Cortisol does not control this characteristic cyclic change.",
+    "D": "Aldosterone regulates sodium homeostasis primarily."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1402",
+   "edition": "MOCK-RECALLS",
+   "item": 1402,
+   "discipline": "Histology",
+   "topic": "Umbilical cord Wharton jelly mucoid connective tissue",
+   "stem": "A normal umbilical cord section shows three large vascular profiles surrounded by a pale gel-like extracellular matrix rich in hydrated glycosaminoglycans and scattered stellate stromal cells. Which tissue surrounds these vessels?",
+   "choices": {
+    "A": "White adipose tissue",
+    "B": "Dense regular connective tissue",
+    "C": "Hyaline cartilage",
+    "D": "Wharton jelly"
+   },
+   "key": "D",
+   "rationale": "**<u>Wharton jelly</u>** is mucoid connective tissue that supports and cushions the umbilical vessels.",
+   "perChoice": {
+    "A": "Adipose tissue contains lipid-filled adipocytes.",
+    "B": "Dense regular connective tissue contains parallel collagen bundles.",
+    "C": "Hyaline cartilage contains chondrocytes in lacunae.",
+    "D": "Correct. Its hydrated matrix helps resist compression of cord vessels."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1403",
+   "edition": "MOCK-RECALLS",
+   "item": 1403,
+   "discipline": "Histology",
+   "topic": "Spermiogenesis protamine chromatin condensation",
+   "stem": "During differentiation of round spermatids into elongated spermatozoa, the nucleus shrinks and its chromatin becomes extremely compact. Much of the histone-based packaging is replaced by small arginine-rich proteins. Which proteins provide this mature nuclear packaging?",
+   "choices": {
+    "A": "Connexins",
+    "B": "Laminins",
+    "C": "Protamines",
+    "D": "Collagen type IV"
+   },
+   "key": "C",
+   "rationale": "**<u>Protamines</u>** replace most histones during late spermiogenesis and facilitate highly compact sperm nuclear chromatin.",
+   "perChoice": {
+    "A": "Connexins form gap junction channels.",
+    "B": "Laminins are extracellular matrix components.",
+    "C": "Correct. Protamines replace much of the histone-based chromatin during spermiogenesis to achieve compact sperm nuclear packaging.",
+    "D": "Collagen IV contributes to basement membrane networks."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1404",
+   "edition": "MOCK-RECALLS",
+   "item": 1404,
+   "discipline": "Embryology",
+   "topic": "Amniotic fluid fetal swallowing turnover",
+   "stem": "In a fetus with an upper digestive tract obstruction, renal urine production and placental circulation remain intact, but amniotic fluid volume progressively increases. Which normal route of amniotic fluid removal is most directly diminished?",
+   "choices": {
+    "A": "Fetal swallowing and gastrointestinal absorption",
+    "B": "Production of fetal urine",
+    "C": "Secretion of fetal lung fluid",
+    "D": "Maternal uterine contraction"
+   },
+   "key": "A",
+   "rationale": "**<u>Fetal swallowing</u>** is a major pathway for removal and turnover of amniotic fluid during later gestation.",
+   "perChoice": {
+    "A": "Correct. Obstruction compromises swallowing-related fluid removal and can contribute to polyhydramnios.",
+    "B": "Fetal urine adds fluid to the amniotic compartment.",
+    "C": "Fetal lung liquid contributes to amniotic fluid.",
+    "D": "Uterine contraction is not a normal major fluid-removal route."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1405",
+   "edition": "MOCK-RECALLS",
+   "item": 1405,
+   "discipline": "Biochemistry",
+   "topic": "Steroidogenic acute regulatory protein cholesterol mitochondrial delivery",
+   "stem": "An adrenal cell line produces adequate cholesterol and contains normal mitochondrial cholesterol side-chain cleavage enzyme. Following ACTH exposure, however, cholesterol fails to reach the inner mitochondrial membrane efficiently and steroid output is low. Which protein is most directly defective?",
+   "choices": {
+    "A": "Steroidogenic acute regulatory protein",
+    "B": "Cholesteryl ester transfer protein",
+    "C": "Apolipoprotein C-II",
+    "D": "Sterol regulatory element-binding protein"
+   },
+   "key": "A",
+   "rationale": "**<u>StAR</u>** facilitates delivery of cholesterol to the inner mitochondrial membrane, where CYP11A1 initiates steroidogenesis.",
+   "perChoice": {
+    "A": "Correct. StAR enables acute mobilization of cholesterol for steroid synthesis.",
+    "B": "CETP transfers lipids between plasma lipoproteins.",
+    "C": "ApoC-II activates lipoprotein lipase.",
+    "D": "SREBP regulates transcription of lipid metabolic genes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1406",
+   "edition": "MOCK-RECALLS",
+   "item": 1406,
+   "discipline": "Histology",
+   "topic": "Cervical squamocolumnar transformation zone metaplasia",
+   "stem": "A cervical specimen includes the region where mucin-producing columnar epithelium is replaced by nonkeratinizing stratified squamous epithelium. Which anatomic region is represented by this process of epithelial metaplasia?",
+   "choices": {
+    "A": "Vaginal muscularis",
+    "B": "Endometrial basalis",
+    "C": "External urethral meatus",
+    "D": "Transformation zone"
+   },
+   "key": "D",
+   "rationale": "**<u>The cervical transformation zone</u>** is the region between the original and current squamocolumnar junctions, where metaplastic squamous epithelium may develop.",
+   "perChoice": {
+    "A": "Vaginal muscularis is a smooth muscle layer rather than a cervical epithelial junction.",
+    "B": "Endometrial basalis regenerates uterine endometrium.",
+    "C": "The urethral meatus belongs to the urinary tract.",
+    "D": "Correct. Squamous metaplasia characterizes this cervical region."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1407",
+   "edition": "MOCK-RECALLS",
+   "item": 1407,
+   "discipline": "Biochemistry",
+   "topic": "Thyroid hormone receptor retinoid X receptor heterodimer",
+   "stem": "A thyroid-responsive nuclear DNA element remains bound to a transcription factor in cells deprived of thyroid hormone. The factor contains thyroid hormone receptor beta and a dimerization partner commonly used by several other nuclear receptor families. Which partner is present?",
+   "choices": {
+    "A": "Glucagon receptor",
+    "B": "Retinoid X receptor",
+    "C": "Mineralocorticoid receptor",
+    "D": "Insulin receptor"
+   },
+   "key": "B",
+   "rationale": "**<u>Thyroid hormone receptors</u>** commonly heterodimerize with retinoid X receptor on thyroid response elements to regulate transcription.",
+   "perChoice": {
+    "A": "The glucagon receptor is a membrane GPCR.",
+    "B": "Correct. RXR is a common nuclear receptor heterodimerization partner.",
+    "C": "The mineralocorticoid receptor generally functions as a steroid receptor homodimer.",
+    "D": "The insulin receptor is a receptor tyrosine kinase."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1408",
+   "edition": "MOCK-RECALLS",
+   "item": 1408,
+   "discipline": "Physiology",
+   "topic": "PTH-related peptide placental mammary calcium mobilization",
+   "stem": "A laboratory investigates an endogenous peptide produced in several tissues, including the mammary gland during lactation. Its amino-terminal region resembles PTH, and it can activate the same receptor on bone cells. Which peptide has these properties?",
+   "choices": {
+    "A": "Fibroblast growth factor 23",
+    "B": "Calcitonin gene-related peptide",
+    "C": "PTH-related peptide",
+    "D": "Atrial natriuretic peptide"
+   },
+   "key": "C",
+   "rationale": "**<u>PTH-related peptide (PTHrP)</u>** shares N-terminal homology with PTH and can signal through PTH1R, including in maternal calcium adaptation during lactation.",
+   "perChoice": {
+    "A": "FGF23 regulates phosphate through FGF receptor signaling.",
+    "B": "CGRP has distinct receptors and physiologic roles.",
+    "C": "Correct. PTHrP can activate PTH1R through its homologous amino terminus.",
+    "D": "ANP activates natriuretic peptide receptors."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1409",
+   "edition": "MOCK-RECALLS",
+   "item": 1409,
+   "discipline": "Pharmacology",
+   "topic": "Cinacalcet positive allosteric calcium sensing receptor",
+   "stem": "In cultured parathyroid cells, a drug shifts the extracellular calcium response curve so that a lower calcium concentration produces the same inhibition of PTH secretion. Which action describes cinacalcet?",
+   "choices": {
+    "A": "Blockade of calcitonin receptor",
+    "B": "Competitive antagonism of PTH1 receptor",
+    "C": "Inhibition of 1-alpha hydroxylase",
+    "D": "Positive allosteric modulation of CaSR"
+   },
+   "key": "D",
+   "rationale": "**<u>Cinacalcet</u>** is a calcimimetic that increases the sensitivity of the calcium-sensing receptor to extracellular calcium.",
+   "perChoice": {
+    "A": "Calcitonin receptors are not the drug target.",
+    "B": "It does not primarily block PTH receptors.",
+    "C": "It does not act by directly inhibiting renal calcitriol synthesis.",
+    "D": "Correct. Positive allosteric modulation increases CaSR responsiveness."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1410",
+   "edition": "MOCK-RECALLS",
+   "item": 1410,
+   "discipline": "Physiology",
+   "topic": "FGF23 klotho proximal phosphate wasting",
+   "stem": "Osteocyte-derived hormone is administered to an experimental mammal with intact kidneys. Renal proximal tubular sodium-phosphate cotransporter abundance declines and serum phosphate falls. Which protein serves as an important coreceptor for canonical renal signaling by this hormone?",
+   "choices": {
+    "A": "Transferrin receptor",
+    "B": "Alpha-klotho",
+    "C": "Vitamin D-binding protein",
+    "D": "Thyroglobulin"
+   },
+   "key": "B",
+   "rationale": "**<u>FGF23</u>** signals through fibroblast growth factor receptor complexes with alpha-klotho in canonical target tissues, promoting renal phosphate excretion.",
+   "perChoice": {
+    "A": "Transferrin receptor mediates cellular iron uptake.",
+    "B": "Correct. Alpha-klotho confers high-affinity FGF23 signaling.",
+    "C": "Vitamin D-binding protein carries vitamin D metabolites.",
+    "D": "Thyroglobulin stores thyroid hormone precursors."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1411",
+   "edition": "MOCK-RECALLS",
+   "item": 1411,
+   "discipline": "Physiology",
+   "topic": "Ghrelin preprandial gastric orexigenic signaling",
+   "stem": "During a fasting study, plasma concentration of a peptide predominantly produced by gastric endocrine cells rises before an anticipated meal and falls after eating. Administration of the peptide stimulates food-seeking behavior. Which hormone is being measured?",
+   "choices": {
+    "A": "Ghrelin",
+    "B": "Secretin",
+    "C": "Cholecystokinin",
+    "D": "Glucagon-like peptide 1"
+   },
+   "key": "A",
+   "rationale": "**<u>Ghrelin</u>** is produced primarily in the stomach and contributes to hunger signaling; levels commonly rise before meals.",
+   "perChoice": {
+    "A": "Correct. Ghrelin has orexigenic and growth-hormone-releasing effects.",
+    "B": "Secretin regulates bicarbonate secretion in response to acid.",
+    "C": "CCK responds to nutrient ingestion and promotes satiety.",
+    "D": "GLP-1 is an incretin associated with nutrient ingestion and satiety."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1412",
+   "edition": "MOCK-RECALLS",
+   "item": 1412,
+   "discipline": "Pharmacology",
+   "topic": "Diazoxide pancreatic beta cell KATP channel opening",
+   "stem": "In a pancreatic islet preparation, a compound causes beta-cell membrane hyperpolarization despite elevated glucose. Calcium entry and insulin release decrease. Which action explains diazoxide's effect?",
+   "choices": {
+    "A": "Opening ATP-sensitive potassium channels",
+    "B": "Closing ATP-sensitive potassium channels",
+    "C": "Activation of voltage-gated calcium channels",
+    "D": "Inhibition of potassium efflux"
+   },
+   "key": "A",
+   "rationale": "**<u>Diazoxide</u>** opens ATP-sensitive potassium channels, hyperpolarizing beta cells and reducing calcium-dependent insulin release.",
+   "perChoice": {
+    "A": "Correct. Increased potassium conductance prevents depolarization.",
+    "B": "Channel closure promotes insulin secretion.",
+    "C": "Increased calcium entry would promote secretion.",
+    "D": "Inhibited potassium efflux favors depolarization."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1413",
+   "edition": "MOCK-RECALLS",
+   "item": 1413,
+   "discipline": "Pathology",
+   "topic": "Pheochromocytoma sustentacular cells S100 staining",
+   "stem": "A resected adrenal medullary tumor has nests of neuroendocrine cells separated by delicate vascular channels. Immunostaining highlights slender supporting cells around the nests with S100 protein. Which cell type is highlighted?",
+   "choices": {
+    "A": "Adrenal cortical spongiocytes",
+    "B": "Chromaffin tumor cells",
+    "C": "Sustentacular cells",
+    "D": "Vascular smooth muscle cells"
+   },
+   "key": "C",
+   "rationale": "**<u>Sustentacular cells</u>** surround the neuroendocrine Zellballen of pheochromocytoma and commonly express S100 or SOX10.",
+   "perChoice": {
+    "A": "Spongiocytes are steroidogenic cortical cells.",
+    "B": "Chromaffin tumor cells typically express neuroendocrine markers such as chromogranin.",
+    "C": "Correct. S100 highlights supporting sustentacular cells around nests.",
+    "D": "Vascular smooth muscle expresses contractile markers."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1414",
+   "edition": "MOCK-RECALLS",
+   "item": 1414,
+   "discipline": "Pathology",
+   "topic": "Adrenal cortical adenoma lipid rich clear cytoplasm",
+   "stem": "Histologic sections of a well-circumscribed adrenal cortical lesion show cells with abundant pale cytoplasm. Lipid staining of frozen tissue demonstrates numerous neutral lipid droplets. Which metabolic purpose best explains the abundance of these droplets in steroidogenic cortical cells?",
+   "choices": {
+    "A": "Glycogen storage for skeletal muscle contraction",
+    "B": "Storage of catecholamines in secretory granules",
+    "C": "Storage of thyroid hormone on thyroglobulin",
+    "D": "Storage of cholesterol esters for hormone synthesis"
+   },
+   "key": "D",
+   "rationale": "**<u>Adrenal cortical lipid droplets</u>** store cholesterol esters that can be mobilized as substrates for steroid hormone synthesis.",
+   "perChoice": {
+    "A": "Glycogen fueling contraction is a muscle function.",
+    "B": "Catecholamines are stored in medullary chromaffin granules.",
+    "C": "Thyroglobulin is found in thyroid follicles.",
+    "D": "Correct. Cholesterol is the precursor of adrenal steroid hormones."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1415",
+   "edition": "MOCK-RECALLS",
+   "item": 1415,
+   "discipline": "Biostatistics",
+   "topic": "Crossover study period effect outcome independent of assigned treatment",
+   "stem": "A randomized two-period crossover study compares two formulations. The investigator notices that participants show systematically lower measured responses in the second period regardless of which formulation they receive. Which design-related effect is most consistent with this observation?",
+   "choices": {
+    "A": "Lead-time bias",
+    "B": "Carryover effect specific to first formulation",
+    "C": "Period effect",
+    "D": "Confounding by indication"
+   },
+   "key": "C",
+   "rationale": "**<u>A period effect</u>** is a systematic difference between study periods independent of the assigned intervention.",
+   "perChoice": {
+    "A": "Lead-time bias affects apparent survival after earlier diagnosis.",
+    "B": "Carryover refers to residual influence of a previous treatment.",
+    "C": "Correct. Change in response in period two regardless of treatment indicates a period effect.",
+    "D": "Confounding by indication arises when treatment selection relates to prognosis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1416",
+   "edition": "MOCK-RECALLS",
+   "item": 1416,
+   "discipline": "Behavioral Science",
+   "topic": "Habituation decreased response repeated innocuous stimulus",
+   "stem": "During a laboratory experiment, the same harmless clicking sound is presented repeatedly at fixed intervals. The participant initially turns toward it, then gradually stops orienting even though hearing remains intact. A novel sound restores the orienting response. Which learning mechanism is demonstrated?",
+   "choices": {
+    "A": "Sensitization",
+    "B": "Habituation",
+    "C": "Classical conditioning",
+    "D": "Operant reinforcement"
+   },
+   "key": "B",
+   "rationale": "**<u>Habituation</u>** is reduced responsiveness to a repeated innocuous stimulus; responsiveness to novel stimuli can be preserved.",
+   "perChoice": {
+    "A": "Sensitization increases responsiveness.",
+    "B": "Correct. The repeated sound elicits progressively less orienting.",
+    "C": "Classical conditioning involves association between stimuli.",
+    "D": "Operant reinforcement changes behavior through its consequences."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

@@ -9865,6 +9865,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-417",
+   "edition": "MOCK-RECALLS",
+   "item": 417,
+   "discipline": "Pharmacology",
+   "topic": "ACE inhibitor and peptide degradation",
+   "stem": "In a vascular tissue experiment, an enzyme inhibitor decreases production of angiotensin II while prolonging the action of a naturally occurring vasodilator normally degraded by the same enzyme. Which peptide accumulates?",
+   "choices": {
+    "A": "Endothelin-1",
+    "B": "Angiotensin I",
+    "C": "Bradykinin",
+    "D": "Vasopressin"
+   },
+   "key": "C",
+   "rationale": "Angiotensin-converting enzyme (kininase II) converts angiotensin I to angiotensin II and helps degrade **<u>bradykinin</u>**. ACE inhibition may augment bradykinin-mediated effects.",
+   "perChoice": {
+    "A": "Endothelin-1 is a potent vasoconstrictor and is not the vasodilator normally degraded by ACE.",
+    "B": "Angiotensin I is an ACE substrate, but it is not the principal vasodilator in the described mechanism.",
+    "C": "Bradykinin degradation is impaired by ACE inhibition, prolonging its action.",
+    "D": "Vasopressin regulates water balance and vascular tone through distinct receptors."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-418",
+   "edition": "MOCK-RECALLS",
+   "item": 418,
+   "discipline": "Microbiology",
+   "topic": "Legionella culture requirements",
+   "stem": "A respiratory specimen yields no growth on routine blood agar. The microbiology laboratory inoculates buffered charcoal yeast extract medium supplemented with iron and L-cysteine, which permits growth of the responsible bacterial pathogen. Which organism has this characteristic culture requirement?",
+   "choices": {
+    "A": "Klebsiella pneumoniae",
+    "B": "Legionella pneumophila",
+    "C": "Haemophilus influenzae",
+    "D": "Moraxella catarrhalis"
+   },
+   "key": "B",
+   "rationale": "**<u>Legionella pneumophila</u>** is fastidious and is characteristically cultured on buffered charcoal yeast extract (BCYE) agar supplemented with L-cysteine and iron.",
+   "perChoice": {
+    "A": "K. pneumoniae can be cultured on routine enteric media and does not require BCYE.",
+    "B": "BCYE with iron and cysteine supports Legionella growth.",
+    "C": "H. influenzae requires X and V factors, commonly provided by chocolate agar.",
+    "D": "M. catarrhalis can grow on routine enriched media and does not share the characteristic BCYE requirement."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-419",
+   "edition": "MOCK-RECALLS",
+   "item": 419,
+   "discipline": "Pathology",
+   "topic": "Fibrinoid necrosis",
+   "stem": "A small artery in tissue from a patient with severe immune-mediated vascular injury shows bright eosinophilic material replacing portions of the vessel wall. The material contains plasma proteins and immune-related deposits associated with wall destruction. Which form of injury is represented?",
+   "choices": {
+    "A": "Caseous necrosis",
+    "B": "Liquefactive necrosis",
+    "C": "Fat necrosis",
+    "D": "Fibrinoid necrosis"
+   },
+   "key": "D",
+   "rationale": "**<u>Fibrinoid necrosis</u>** describes intense eosinophilic, fibrin-like deposition within injured vascular walls, often associated with immune-mediated vascular damage or severe hypertension.",
+   "perChoice": {
+    "A": "Caseous necrosis is associated with certain granulomatous infections and a granular acellular center.",
+    "B": "Liquefactive necrosis produces enzymatic digestion and tissue softening.",
+    "C": "Fat necrosis involves damaged adipose tissue, sometimes with saponification.",
+    "D": "Deposition of plasma proteins and wall injury produce a fibrinoid appearance."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-420",
+   "edition": "MOCK-RECALLS",
+   "item": 420,
+   "discipline": "Embryology",
+   "topic": "Ventral pancreatic bud derivative",
+   "stem": "A developmental model tracks the pancreatic bud that rotates posteriorly with the bile duct during duodenal development and fuses with the dorsal pancreatic bud. Which adult pancreatic region derives primarily from the tracked bud?",
+   "choices": {
+    "A": "Uncinate process",
+    "B": "Pancreatic tail",
+    "C": "Pancreatic body",
+    "D": "Superior pancreatic head"
+   },
+   "key": "A",
+   "rationale": "The **<u>ventral pancreatic bud</u>** contributes to the uncinate process and inferior part of the pancreatic head after rotation and fusion with the dorsal bud.",
+   "perChoice": {
+    "A": "The uncinate process is a characteristic derivative of the ventral bud.",
+    "B": "The pancreatic tail is primarily a dorsal bud derivative.",
+    "C": "The pancreatic body develops predominantly from the dorsal bud.",
+    "D": "The superior part of the head arises primarily from the dorsal pancreatic bud."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-421",
+   "edition": "MOCK-RECALLS",
+   "item": 421,
+   "discipline": "Biochemistry",
+   "topic": "Apolipoprotein C-II and triglyceride clearance",
+   "stem": "A child has persistent accumulation of triglyceride-rich lipoproteins after a meal. The catalytic activity of endothelial lipoprotein lipase is normal when an appropriate plasma apolipoprotein is added to an assay. Which apolipoprotein normally acts as its activating cofactor?",
+   "choices": {
+    "A": "Apolipoprotein A-I",
+    "B": "Apolipoprotein C-II",
+    "C": "Apolipoprotein B-48",
+    "D": "Apolipoprotein E"
+   },
+   "key": "B",
+   "rationale": "**<u>Apolipoprotein C-II activates lipoprotein lipase</u>**, enabling hydrolysis of triglycerides in chylomicrons and VLDL.",
+   "perChoice": {
+    "A": "ApoA-I activates LCAT and is a major structural protein of HDL.",
+    "B": "ApoC-II is the required activating cofactor for lipoprotein lipase.",
+    "C": "ApoB-48 supports chylomicron assembly and structure.",
+    "D": "ApoE contributes to receptor-mediated remnant clearance."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-422",
+   "edition": "MOCK-RECALLS",
+   "item": 422,
+   "discipline": "Physiology",
+   "topic": "Lung volumes and spirometry",
+   "stem": "A participant performs a maximal expiration immediately after a maximal inspiration while attached to a standard volume spirometer. The measured exhaled volume is recorded, but one component of total lung capacity cannot be measured directly with this device. Which volume is not directly measured?",
+   "choices": {
+    "A": "Residual volume",
+    "B": "Inspiratory reserve volume",
+    "C": "Expiratory reserve volume",
+    "D": "Tidal volume"
+   },
+   "key": "A",
+   "rationale": "**<u>Residual volume</u>** is the gas remaining after maximal expiration. Standard spirometry cannot directly measure this retained gas or capacities that include it.",
+   "perChoice": {
+    "A": "Residual volume remains in the lungs after the maximal expiratory maneuver.",
+    "B": "Inspiratory reserve volume can be measured from a normal inspiration to maximal inspiration.",
+    "C": "Expiratory reserve volume can be measured from a normal expiration to maximal expiration.",
+    "D": "Tidal volume can be measured during quiet breathing."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-423",
+   "edition": "MOCK-RECALLS",
+   "item": 423,
+   "discipline": "Renal Physiology",
+   "topic": "Creatinine clearance limitations",
+   "stem": "In a renal function study, creatinine clearance is consistently slightly higher than clearance of an inert freely filtered marker that is neither secreted nor reabsorbed. The difference persists at steady state. Which renal handling property of creatinine explains the discrepancy?",
+   "choices": {
+    "A": "Protein binding eliminates glomerular filtration",
+    "B": "Partial tubular reabsorption",
+    "C": "Tubular secretion in addition to filtration",
+    "D": "Metabolism in the collecting duct"
+   },
+   "key": "C",
+   "rationale": "Creatinine is freely filtered and undergoes some **<u>proximal tubular secretion</u>**, so creatinine clearance usually slightly overestimates true GFR.",
+   "perChoice": {
+    "A": "Creatinine is substantially freely filtered rather than prevented from filtration by protein binding.",
+    "B": "Reabsorption would reduce its urinary clearance relative to GFR.",
+    "C": "Tubular secretion adds creatinine to filtrate and raises measured clearance above GFR.",
+    "D": "Collecting duct metabolism is not the main reason creatinine clearance exceeds GFR."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-424",
+   "edition": "MOCK-RECALLS",
+   "item": 424,
+   "discipline": "Immunology",
+   "topic": "Superantigen-mediated T-cell activation",
+   "stem": "A bacterial protein causes marked cytokine release by activating numerous T-cell clones regardless of their conventional peptide specificity. It binds the external surfaces of MHC class II and selected regions of T-cell receptors. Which mechanism accounts for this broad response?",
+   "choices": {
+    "A": "Activation of complement by IgM",
+    "B": "Somatic hypermutation of B-cell receptors",
+    "C": "Presentation through classical peptide processing",
+    "D": "Cross-linking of MHC II with TCR V-beta regions"
+   },
+   "key": "D",
+   "rationale": "**<u>Superantigens</u>** bind MHC class II and particular T-cell receptor Vβ regions outside the conventional peptide-specific recognition interface, inducing broad T-cell activation.",
+   "perChoice": {
+    "A": "IgM-mediated complement activation is an antibody effector mechanism rather than polyclonal T-cell receptor engagement.",
+    "B": "Somatic hypermutation occurs in activated B cells and does not directly cause the described T-cell activation.",
+    "C": "Conventional peptide processing activates antigen-specific T cells rather than broadly engaging Vβ-defined clones.",
+    "D": "Superantigen cross-linking bypasses ordinary peptide specificity and stimulates numerous T-cell clones."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-425",
+   "edition": "MOCK-RECALLS",
+   "item": 425,
+   "discipline": "Anatomy",
+   "topic": "Oculomotor nerve parasympathetic fibers",
+   "stem": "A patient with a compressive lesion near the junction of the internal carotid and posterior communicating arteries has unilateral ptosis, impaired eye adduction and a markedly dilated pupil. Which nerve is compressed?",
+   "choices": {
+    "A": "Oculomotor nerve",
+    "B": "Trochlear nerve",
+    "C": "Abducens nerve",
+    "D": "Ophthalmic division of trigeminal nerve"
+   },
+   "key": "A",
+   "rationale": "The **<u>oculomotor nerve</u>** travels near the posterior communicating artery and carries pupilloconstrictor parasympathetic fibers superficially, along with motor fibers to several extraocular muscles and levator palpebrae.",
+   "perChoice": {
+    "A": "CN III compression may cause ptosis, impaired adduction, and pupillary dilation.",
+    "B": "CN IV supplies superior oblique and does not carry pupillary parasympathetic fibers.",
+    "C": "CN VI supplies lateral rectus rather than levator palpebrae or the pupillary constrictor pathway.",
+    "D": "V1 is predominantly sensory and forms the afferent corneal reflex limb."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-426",
+   "edition": "MOCK-RECALLS",
+   "item": 426,
+   "discipline": "Biostatistics",
+   "topic": "Cross-sectional prevalence measurement",
+   "stem": "In a single month, researchers survey a representative sample of residents. Each resident's current blood pressure and current use of a particular medication are recorded during one visit. No follow-up or historical exposure reconstruction is performed. Which study design is described?",
+   "choices": {
+    "A": "Prospective cohort study",
+    "B": "Case-control study",
+    "C": "Randomized controlled trial",
+    "D": "Cross-sectional study"
+   },
+   "key": "D",
+   "rationale": "A **<u>cross-sectional study</u>** observes exposure and outcome around the same time, allowing prevalence estimation but often limiting conclusions about temporal sequence.",
+   "perChoice": {
+    "A": "A prospective cohort follows participants over time to observe incident outcomes.",
+    "B": "Case-control studies select participants based on outcome status and compare past exposures.",
+    "C": "Randomized trials allocate interventions rather than simply observing them.",
+    "D": "The one-time assessment of exposure and outcome is a cross-sectional design."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-427",
+   "edition": "MOCK-RECALLS",
+   "item": 427,
+   "discipline": "Pharmacology",
+   "topic": "Serotonin-mediated emetic signaling",
+   "stem": "An antiemetic suppresses emetic signaling transmitted through peripheral vagal afferents after serotonin release from enterochromaffin cells. It antagonizes a ligand-gated serotonin receptor rather than a G-protein-coupled serotonin receptor. Which receptor is blocked?",
+   "choices": {
+    "A": "5-HT1A",
+    "B": "5-HT3",
+    "C": "5-HT2A",
+    "D": "5-HT4"
+   },
+   "key": "B",
+   "rationale": "**<u>5-HT3 receptors</u>** are ligand-gated cation channels involved in emetic signaling. Ondansetron and related drugs antagonize these receptors.",
+   "perChoice": {
+    "A": "5-HT1A is a Gi-coupled serotonin receptor, not the ligand-gated emetic receptor described.",
+    "B": "5-HT3 is the serotonin receptor subtype that functions as a ligand-gated ion channel.",
+    "C": "5-HT2A commonly signals via Gq.",
+    "D": "5-HT4 generally signals through Gs and contributes to gastrointestinal motility."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-428",
+   "edition": "MOCK-RECALLS",
+   "item": 428,
+   "discipline": "Microbiology",
+   "topic": "Entamoeba histolytica invasive trophozoites",
+   "stem": "A stool specimen from a patient with inflammatory diarrhea contains motile unicellular organisms. Microscopy identifies trophozoites containing recently ingested erythrocytes, consistent with an organism capable of invading colonic mucosa. Which pathogen is most likely?",
+   "choices": {
+    "A": "Giardia duodenalis",
+    "B": "Cryptosporidium species",
+    "C": "Entamoeba histolytica",
+    "D": "Trichomonas vaginalis"
+   },
+   "key": "C",
+   "rationale": "**<u>Entamoeba histolytica</u>** can invade colonic mucosa, and erythrophagocytosis by trophozoites is a characteristic finding supporting invasive amebiasis.",
+   "perChoice": {
+    "A": "Giardia adheres to small-intestinal epithelium and generally does not invade colonic tissue.",
+    "B": "Cryptosporidium infects the intestinal epithelial border and typically causes watery diarrhea; erythrocyte-containing trophozoites are not characteristic.",
+    "C": "Entamoeba histolytica trophozoites may contain ingested erythrocytes.",
+    "D": "T. vaginalis is primarily a urogenital protozoan."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-429",
+   "edition": "MOCK-RECALLS",
+   "item": 429,
+   "discipline": "Endocrinology",
+   "topic": "Continuous GnRH receptor stimulation",
+   "stem": "In an experimental endocrine model, intermittent delivery of a hypothalamic peptide maintains pituitary gonadotropin release. Continuous receptor stimulation produces an initial rise in gonadotropins followed by markedly suppressed secretion. Which peptide is being delivered?",
+   "choices": {
+    "A": "Corticotropin-releasing hormone",
+    "B": "Thyrotropin-releasing hormone",
+    "C": "Growth hormone-releasing hormone",
+    "D": "Gonadotropin-releasing hormone"
+   },
+   "key": "D",
+   "rationale": "Physiological **<u>GnRH</u>** is released in pulses. Continuous agonist stimulation initially increases LH and FSH, then downregulates/desensitizes pituitary GnRH responsiveness.",
+   "perChoice": {
+    "A": "CRH stimulates ACTH rather than gonadotropin secretion.",
+    "B": "TRH stimulates TSH and may stimulate prolactin release.",
+    "C": "GHRH regulates growth hormone.",
+    "D": "Continuous GnRH stimulation ultimately suppresses gonadotropin release after an initial flare."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-430",
+   "edition": "MOCK-RECALLS",
+   "item": 430,
+   "discipline": "Hematology",
+   "topic": "Aplastic anemia marrow findings",
+   "stem": "An adult develops persistent anemia, neutropenia, and thrombocytopenia. The reticulocyte count is low, and there is no evidence of splenic sequestration or peripheral cell destruction. Bone marrow biopsy demonstrates a marked decrease in hematopoietic cells. Which process best explains the pancytopenia?",
+   "choices": {
+    "A": "Increased peripheral platelet consumption",
+    "B": "Expansion of reactive erythroid precursors",
+    "C": "Failure of hematopoietic stem cell production",
+    "D": "Increased sequestration in an enlarged spleen"
+   },
+   "key": "C",
+   "rationale": "**<u>Aplastic anemia</u>** involves failure of hematopoiesis, producing a hypocellular marrow with reduced blood-cell production and often pancytopenia.",
+   "perChoice": {
+    "A": "Platelet consumption would not adequately explain severely decreased production of multiple cell lineages.",
+    "B": "Reactive erythroid expansion is typically seen in compensation for peripheral red cell loss.",
+    "C": "Failure of hematopoietic stem and progenitor function can produce hypocellularity and pancytopenia.",
+    "D": "Splenic sequestration is excluded in the vignette and is not the primary cause of the hypocellular marrow."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-431",
+   "edition": "MOCK-RECALLS",
+   "item": 431,
+   "discipline": "Pathology",
+   "topic": "Cholesterol gallstone formation",
+   "stem": "Analysis of bile from a patient with recurrent biliary colic demonstrates increased cholesterol relative to bile salts and phospholipids, along with impaired gallbladder emptying. Which physicochemical event most directly initiates formation of the expected stone?",
+   "choices": {
+    "A": "Nucleation of cholesterol crystals",
+    "B": "Precipitation of calcium bilirubinate",
+    "C": "Polymerization of bile duct collagen",
+    "D": "Aggregation of pancreatic proteins"
+   },
+   "key": "A",
+   "rationale": "Cholesterol stones form when bile becomes supersaturated with cholesterol and **<u>cholesterol crystals nucleate</u>**, a process promoted by gallbladder stasis and other factors.",
+   "perChoice": {
+    "A": "Supersaturation promotes cholesterol crystal nucleation and growth.",
+    "B": "Calcium bilirubinate precipitation is characteristic of pigment stones.",
+    "C": "Collagen deposition produces fibrosis rather than forming cholesterol stones.",
+    "D": "Pancreatic protein plugs occur in other ductal processes and do not explain this bile composition."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-432",
+   "edition": "MOCK-RECALLS",
+   "item": 432,
+   "discipline": "Neuroanatomy",
+   "topic": "Receptive aphasia localization",
+   "stem": "After a focal cerebral infarct, a patient speaks fluently with normal rhythm but inserts inappropriate words and cannot consistently understand spoken instructions. Repetition is also impaired. Which dominant-hemisphere region is most likely injured?",
+   "choices": {
+    "A": "Inferior frontal gyrus",
+    "B": "Posterior superior temporal region",
+    "C": "Primary visual cortex",
+    "D": "Precentral motor cortex"
+   },
+   "key": "B",
+   "rationale": "**<u>Wernicke-associated language cortex</u>** in the dominant posterior temporal region is important for language comprehension. Injury typically causes fluent but poorly meaningful speech and impaired comprehension and repetition.",
+   "perChoice": {
+    "A": "Inferior frontal language cortex injury classically causes nonfluent speech with relatively better comprehension.",
+    "B": "Posterior superior temporal and adjacent language regions support comprehension and meaningful language.",
+    "C": "Primary visual cortex injury would principally affect vision.",
+    "D": "Primary motor cortex injury affects movement rather than the characteristic receptive language pattern."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-433",
+   "edition": "MOCK-RECALLS",
+   "item": 433,
+   "discipline": "Genetics",
+   "topic": "DNA polymerase proofreading",
+   "stem": "A mutant DNA polymerase incorporates the correct nucleotide at its usual rate but fails to remove an incorrectly inserted nucleotide at the growing strand's terminus during replication. The mutation affects a catalytic domain separate from polymerization. Which enzymatic activity is lost?",
+   "choices": {
+    "A": "5′ to 3′ DNA synthesis",
+    "B": "5′ to 3′ exonuclease activity",
+    "C": "3′ to 5′ exonuclease activity",
+    "D": "RNA primer synthesis"
+   },
+   "key": "C",
+   "rationale": "Many replicative DNA polymerases have **<u>3′ to 5′ exonuclease proofreading activity</u>**, allowing excision of an incorrectly incorporated nucleotide at the growing 3′ end.",
+   "perChoice": {
+    "A": "DNA synthesis continues in the 5′ to 3′ direction and is stated to be otherwise functional.",
+    "B": "5′ to 3′ exonuclease functions are involved in other processing tasks rather than proofreading the most recently incorporated 3′ nucleotide.",
+    "C": "3′ to 5′ exonuclease activity removes the mismatched terminal nucleotide.",
+    "D": "Primase synthesizes RNA primers; that function is unrelated to removal of a mismatched base."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-434",
+   "edition": "MOCK-RECALLS",
+   "item": 434,
+   "discipline": "Physiology",
+   "topic": "Transpulmonary pressure in pneumothorax",
+   "stem": "An isolated lung and chest wall model has intact airway communication with room air. A defect opens the pleural compartment to atmospheric pressure, allowing the lung's elastic recoil to reduce lung volume. Which pressure difference normally counteracts the recoil and is lost in this model?",
+   "choices": {
+    "A": "Alveolar minus atmospheric pressure",
+    "B": "Arterial minus venous pressure",
+    "C": "Pleural minus atmospheric pressure",
+    "D": "Alveolar minus pleural pressure"
+   },
+   "key": "D",
+   "rationale": "**<u>Transpulmonary pressure = alveolar pressure − pleural pressure</u>**. A positive distending pressure maintains lung expansion; equilibration of pleural with atmospheric pressure can reduce it substantially.",
+   "perChoice": {
+    "A": "Alveolar-to-atmospheric pressure difference drives airflow, but is near zero when airflow stops.",
+    "B": "Arteriovenous pressure difference drives circulation rather than lung distention.",
+    "C": "Pleural-to-atmospheric pressure does not directly express the pressure across the lung wall, although pleural pressure contributes to it.",
+    "D": "Alveolar pressure relative to intrapleural pressure is the lung-distending pressure."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-435",
+   "edition": "MOCK-RECALLS",
+   "item": 435,
+   "discipline": "Biostatistics",
+   "topic": "Hospital selection and Berkson bias",
+   "stem": "Researchers examine the relationship between two conditions using only hospitalized patients. In the source population the conditions are unrelated, but each condition independently increases probability of admission. Among admitted patients, the conditions appear inversely associated. Which bias best explains this finding?",
+   "choices": {
+    "A": "Observer-expectancy bias",
+    "B": "Berkson selection bias",
+    "C": "Recall bias",
+    "D": "Length-time bias"
+   },
+   "key": "B",
+   "rationale": "**<u>Berkson bias</u>** occurs when restriction to a selected population, classically hospitalized patients, creates an association because selection depends on both variables (a form of collider bias).",
+   "perChoice": {
+    "A": "Observer-expectancy bias arises when an observer's expectations influence measurements.",
+    "B": "Conditioning on hospital admission, which is affected by both conditions, can induce a spurious association.",
+    "C": "Recall bias involves differential recall of exposures or experiences.",
+    "D": "Length-time bias overrepresents slower-progressing disease in screening samples."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-436",
+   "edition": "MOCK-RECALLS",
+   "item": 436,
+   "discipline": "Behavioral Science",
+   "topic": "Sublimation defense mechanism",
+   "stem": "After experiencing strong competitive and aggressive impulses, an individual channels them into disciplined athletic training and constructive achievement rather than directing hostility toward other people. Which psychological defense mechanism best describes this adaptation?",
+   "choices": {
+    "A": "Sublimation",
+    "B": "Projection",
+    "C": "Regression",
+    "D": "Denial"
+   },
+   "key": "A",
+   "rationale": "**<u>Sublimation</u>** redirects potentially unacceptable impulses into socially acceptable or constructive activities.",
+   "perChoice": {
+    "A": "Channeling aggressive or competitive drives into disciplined athletic activity exemplifies sublimation.",
+    "B": "Projection attributes one's own unacceptable thoughts or feelings to someone else.",
+    "C": "Regression involves reverting to earlier developmental patterns of behavior under stress.",
+    "D": "Denial involves refusing to acknowledge a distressing reality."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

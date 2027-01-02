@@ -12745,6 +12745,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-537",
+   "edition": "MOCK-RECALLS",
+   "item": 537,
+   "discipline": "Physiology",
+   "topic": "Pulmonary closing capacity and aging",
+   "stem": "During a single-breath nitrogen washout test, an older healthy subject has an earlier abrupt rise in expired nitrogen as lung volume decreases than a younger subject. Which mechanical event causes this abrupt change?",
+   "choices": {
+    "A": "Increased alveolar surfactant synthesis",
+    "B": "Opening of previously collapsed alveoli",
+    "C": "Closure of dependent small airways",
+    "D": "Contraction of the diaphragm"
+   },
+   "key": "C",
+   "rationale": "**<u>Closing volume</u>** is identified when dependent small airways close during expiration, altering the mixture of gases reaching the mouth. Closing capacity rises with age.",
+   "perChoice": {
+    "A": "Surfactant production does not explain the abrupt change.",
+    "B": "The change reflects airway closure rather than recruitment.",
+    "C": "Regional airway closure changes the contribution of nitrogen-rich gas from different lung regions.",
+    "D": "Diaphragmatic contraction mainly drives inspiration."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-538",
+   "edition": "MOCK-RECALLS",
+   "item": 538,
+   "discipline": "Anatomy",
+   "topic": "Spermatic cord coverings",
+   "stem": "A histological section of a spermatic cord shows a layer of striated muscle and fascia surrounding its internal contents. This cremasteric layer is derived primarily from which abdominal wall structure?",
+   "choices": {
+    "A": "Internal oblique muscle",
+    "B": "Transversus abdominis muscle",
+    "C": "External oblique aponeurosis",
+    "D": "Transversalis fascia"
+   },
+   "key": "A",
+   "rationale": "**<u>The cremaster muscle and fascia derive predominantly from the internal oblique</u>** during testicular descent.",
+   "perChoice": {
+    "A": "Internal oblique fibers contribute to the cremasteric layer.",
+    "B": "Transversus abdominis generally arches over the inguinal canal and does not form this covering.",
+    "C": "External oblique aponeurosis contributes the external spermatic fascia.",
+    "D": "Transversalis fascia contributes the internal spermatic fascia."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-539",
+   "edition": "MOCK-RECALLS",
+   "item": 539,
+   "discipline": "Biochemistry",
+   "topic": "Adenylate kinase energy buffering",
+   "stem": "A purified cytosolic enzyme allows two molecules of ADP to yield one molecule of ATP and another nucleotide. Which nucleotide is formed together with ATP?",
+   "choices": {
+    "A": "GTP",
+    "B": "IMP",
+    "C": "UTP",
+    "D": "AMP"
+   },
+   "key": "D",
+   "rationale": "**<u>Adenylate kinase</u>** catalyzes 2 ADP ⇌ ATP + AMP, helping equilibrate the adenine nucleotide pool.",
+   "perChoice": {
+    "A": "GTP is formed by reactions involving guanine nucleotides.",
+    "B": "IMP is a precursor for adenine and guanine nucleotide synthesis.",
+    "C": "UTP is a pyrimidine nucleotide.",
+    "D": "AMP is the coproduct of ATP formation in the adenylate kinase reaction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-540",
+   "edition": "MOCK-RECALLS",
+   "item": 540,
+   "discipline": "Microbiology",
+   "topic": "Adenovirus nuclear inclusion morphology",
+   "stem": "A cell culture inoculated with a nonenveloped, double-stranded DNA respiratory virus develops enlarged nuclei with dense basophilic inclusions. Viral particles exhibit fibers protruding from capsid vertices. Which virus is most consistent with these features?",
+   "choices": {
+    "A": "Rhinovirus",
+    "B": "Adenovirus",
+    "C": "Respiratory syncytial virus",
+    "D": "Influenza A virus"
+   },
+   "key": "B",
+   "rationale": "**<u>Adenovirus</u>** is a nonenveloped double-stranded DNA virus with an icosahedral capsid bearing fiber proteins and can produce intranuclear inclusions.",
+   "perChoice": {
+    "A": "Rhinovirus is a nonenveloped positive-sense RNA virus without vertex fibers.",
+    "B": "Adenoviral fiber proteins mediate attachment; replication occurs in nuclei.",
+    "C": "Respiratory syncytial virus is an enveloped negative-sense RNA virus.",
+    "D": "Influenza is an enveloped segmented RNA virus."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-541",
+   "edition": "MOCK-RECALLS",
+   "item": 541,
+   "discipline": "Immunology",
+   "topic": "Th1 macrophage activating cytokine",
+   "stem": "Macrophages infected with an intracellular organism are exposed to cytokine-containing supernatant from differentiated CD4 T cells. Their phagolysosomal antimicrobial activity and MHC class II expression increase. Which cytokine is primarily responsible?",
+   "choices": {
+    "A": "Interferon-gamma",
+    "B": "Interleukin-4",
+    "C": "Interleukin-10",
+    "D": "Interleukin-13"
+   },
+   "key": "A",
+   "rationale": "**<u>Interferon-gamma</u>** from Th1 and other immune cells promotes classical macrophage activation and enhances antigen presentation.",
+   "perChoice": {
+    "A": "Interferon-gamma activates macrophages and increases MHC expression.",
+    "B": "IL-4 promotes type 2 responses and alternative macrophage activation.",
+    "C": "IL-10 suppresses many macrophage inflammatory activities.",
+    "D": "IL-13 promotes type 2 responses and alternative macrophage activation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-542",
+   "edition": "MOCK-RECALLS",
+   "item": 542,
+   "discipline": "Pathology",
+   "topic": "Caseous necrosis morphology",
+   "stem": "A lung lesion has a crumbly, pale center surrounded by epithelioid histiocytes and multinucleated giant cells. Microscopically, the center contains amorphous granular debris without preserved tissue outlines. Which pattern of necrosis is present?",
+   "choices": {
+    "A": "Coagulative",
+    "B": "Liquefactive",
+    "C": "Caseous",
+    "D": "Fibrinoid"
+   },
+   "key": "C",
+   "rationale": "**<u>Caseous necrosis</u>** produces friable, granular amorphous debris, characteristically within some granulomatous lesions.",
+   "perChoice": {
+    "A": "Coagulative necrosis typically preserves basic tissue architecture initially.",
+    "B": "Liquefactive necrosis produces enzymatically digested liquid material.",
+    "C": "Caseous necrosis is classically associated with cheese-like granulomatous centers.",
+    "D": "Fibrinoid necrosis involves deposition of eosinophilic material in vessel walls."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-543",
+   "edition": "MOCK-RECALLS",
+   "item": 543,
+   "discipline": "Pharmacology",
+   "topic": "Metoclopramide gastrointestinal prokinetic action",
+   "stem": "A pharmacology experiment evaluates a drug that enhances acetylcholine release in the myenteric plexus by activating a serotonin receptor. Which receptor mediates this prokinetic component of the drug's activity?",
+   "choices": {
+    "A": "5-HT1A",
+    "B": "5-HT2A",
+    "C": "5-HT3",
+    "D": "5-HT4"
+   },
+   "key": "D",
+   "rationale": "**<u>5-HT4 receptor agonism</u>** facilitates enteric acetylcholine release and contributes to the prokinetic actions of metoclopramide.",
+   "perChoice": {
+    "A": "5-HT1A receptors are associated with Gi signaling in neural circuits.",
+    "B": "5-HT2A receptors mainly signal through Gq.",
+    "C": "5-HT3 is a ligand-gated ion channel and an antiemetic antagonist target.",
+    "D": "5-HT4 stimulation facilitates cholinergic gastrointestinal motility."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-544",
+   "edition": "MOCK-RECALLS",
+   "item": 544,
+   "discipline": "Genetics",
+   "topic": "PCR allele-specific amplification",
+   "stem": "A molecular assay uses two primers that differ only at their 3-prime terminal nucleotide. Under optimized conditions, one primer extends on the reference allele and the other extends on a single-base variant. Which feature provides the discrimination?",
+   "choices": {
+    "A": "Different primer melting temperatures only",
+    "B": "Dependence of extension on terminal base pairing",
+    "C": "Different sizes of chromosomal fragments",
+    "D": "Binding of fluorescent antibodies"
+   },
+   "key": "B",
+   "rationale": "**<u>Allele-specific PCR</u>** exploits the requirement for efficient polymerase extension from a properly paired primer 3-prime end.",
+   "perChoice": {
+    "A": "A terminal mismatch can affect melting behavior, but its impact on extension provides the central discrimination.",
+    "B": "Polymerase extension is impaired when the primer's 3-prime base mismatches the template.",
+    "C": "The alleles can differ by one nucleotide without a fragment size difference.",
+    "D": "This assay relies on nucleotide hybridization and polymerase activity, not antibodies."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-545",
+   "edition": "MOCK-RECALLS",
+   "item": 545,
+   "discipline": "Neuroscience",
+   "topic": "Spinocerebellar sensory information",
+   "stem": "An experimental lesion selectively interrupts the dorsal spinocerebellar tract while sparing dorsal columns and corticospinal fibers. Which type of information is preferentially interrupted?",
+   "choices": {
+    "A": "Conscious upper-limb fine touch",
+    "B": "Voluntary lower-limb motor commands",
+    "C": "Unconscious lower-limb proprioception",
+    "D": "Contralateral lower-limb temperature"
+   },
+   "key": "C",
+   "rationale": "**<u>The dorsal spinocerebellar tract</u>** carries unconscious proprioceptive information from the ipsilateral lower limb and trunk to the cerebellum.",
+   "perChoice": {
+    "A": "Conscious discriminative touch ascends through dorsal columns.",
+    "B": "Corticospinal fibers carry descending voluntary motor signals.",
+    "C": "This tract supplies the cerebellum with proprioceptive feedback for coordination.",
+    "D": "Pain and temperature travel principally within the anterolateral system."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-546",
+   "edition": "MOCK-RECALLS",
+   "item": 546,
+   "discipline": "Biostatistics",
+   "topic": "Stratified randomization design",
+   "stem": "A small trial enrolls similar numbers of participants with mild and severe disease. To improve balance between treatment groups on baseline disease severity, the investigator creates separate random allocation sequences for each severity category. Which design method is used?",
+   "choices": {
+    "A": "Stratified randomization",
+    "B": "Cluster randomization",
+    "C": "Convenience sampling",
+    "D": "Systematic allocation"
+   },
+   "key": "A",
+   "rationale": "**<u>Stratified randomization</u>** randomizes participants within predefined levels of a prognostically important variable.",
+   "perChoice": {
+    "A": "Separate randomization within severity strata improves group balance on severity.",
+    "B": "Cluster randomization assigns entire groups rather than individuals within strata.",
+    "C": "Convenience sampling concerns participant selection.",
+    "D": "Systematic allocation by order could be predictable rather than random."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-547",
+   "edition": "MOCK-RECALLS",
+   "item": 547,
+   "discipline": "Physiology",
+   "topic": "Macula densa sodium chloride sensing",
+   "stem": "In an isolated nephron preparation, luminal chloride concentration at the macula densa rises while perfusion pressure remains unchanged. Which apical transporter detects the increased luminal salt delivery?",
+   "choices": {
+    "A": "Epithelial sodium channel",
+    "B": "Sodium-glucose cotransporter",
+    "C": "Sodium-hydrogen exchanger",
+    "D": "Na-K-2Cl cotransporter"
+   },
+   "key": "D",
+   "rationale": "**<u>Macula densa cells sense tubular sodium chloride through NKCC2</u>**, initiating tubuloglomerular feedback.",
+   "perChoice": {
+    "A": "ENaC is prominent in connecting tubule and collecting duct principal cells.",
+    "B": "SGLT participates in proximal glucose reabsorption.",
+    "C": "NHE3 mediates sodium-hydrogen exchange, especially in proximal tubules.",
+    "D": "Apical NKCC2 participates in macula densa salt sensing."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-548",
+   "edition": "MOCK-RECALLS",
+   "item": 548,
+   "discipline": "Endocrinology",
+   "topic": "PTH acute bone-cell signaling",
+   "stem": "Purified osteoclasts exhibit little direct response to parathyroid hormone. When cultured together with osteoblast-lineage cells, PTH increases osteoclast differentiation. Which membrane-associated ligand on the osteoblast-lineage cells mediates this response?",
+   "choices": {
+    "A": "Osteoprotegerin",
+    "B": "RANK ligand",
+    "C": "Calcitonin",
+    "D": "Alkaline phosphatase"
+   },
+   "key": "B",
+   "rationale": "**<u>PTH increases RANKL expression in osteoblast-lineage cells</u>**, promoting RANK-dependent osteoclast differentiation and activity.",
+   "perChoice": {
+    "A": "Osteoprotegerin acts as a decoy receptor for RANKL.",
+    "B": "RANKL binds RANK on osteoclast precursors.",
+    "C": "Calcitonin inhibits osteoclast activity and is produced by thyroid C cells.",
+    "D": "Alkaline phosphatase contributes to mineralization but is not the ligand driving osteoclast differentiation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-549",
+   "edition": "MOCK-RECALLS",
+   "item": 549,
+   "discipline": "Microbiology",
+   "topic": "Plasmodium vivax reticulocyte tropism",
+   "stem": "In an erythrocyte invasion assay, a malaria parasite preferentially enters immature red cells expressing the Duffy antigen. The strain subsequently develops within the erythrocyte cytoplasm. Which parasite is classically associated with this invasion pattern?",
+   "choices": {
+    "A": "Plasmodium vivax",
+    "B": "Plasmodium falciparum",
+    "C": "Plasmodium malariae",
+    "D": "Babesia microti"
+   },
+   "key": "A",
+   "rationale": "**<u>Plasmodium vivax</u>** preferentially invades reticulocytes and classically uses the Duffy antigen during erythrocyte invasion, although exceptions to Duffy dependence exist.",
+   "perChoice": {
+    "A": "This species is classically associated with Duffy-mediated invasion and reticulocyte preference.",
+    "B": "P. falciparum can invade erythrocytes across a wider range of ages.",
+    "C": "P. malariae preferentially invades older erythrocytes.",
+    "D": "Babesia is a distinct intraerythrocytic protozoan not characterized by this classical Duffy-dependent pattern."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-550",
+   "edition": "MOCK-RECALLS",
+   "item": 550,
+   "discipline": "Hematology",
+   "topic": "Thrombin-mediated fibrin polymerization",
+   "stem": "Purified fibrinogen is incubated with activated factor II. Small peptides are released, exposing previously hidden binding sites and permitting monomers to assemble into fibers. Which products are released during the initiating reaction?",
+   "choices": {
+    "A": "Complement anaphylatoxins",
+    "B": "Fibrin degradation D-dimers",
+    "C": "Fibrinopeptides A and B",
+    "D": "Activated protein C fragments"
+   },
+   "key": "C",
+   "rationale": "**<u>Thrombin removes fibrinopeptides A and B from fibrinogen</u>**, permitting fibrin monomers to polymerize before stabilization by factor XIII.",
+   "perChoice": {
+    "A": "Anaphylatoxins arise during complement activation.",
+    "B": "D-dimers result from degradation of cross-linked fibrin.",
+    "C": "Thrombin-mediated fibrinopeptide release initiates fibrin formation.",
+    "D": "Activated protein C participates in anticoagulant regulation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-551",
+   "edition": "MOCK-RECALLS",
+   "item": 551,
+   "discipline": "Anatomy",
+   "topic": "Parasympathetic lacrimal secretomotor route",
+   "stem": "A surgical lesion damages the nerve carrying facial nerve preganglionic parasympathetic fibers from the geniculate ganglion region toward the pterygopalatine ganglion. Which nerve is interrupted?",
+   "choices": {
+    "A": "Chorda tympani",
+    "B": "Lesser petrosal nerve",
+    "C": "Deep petrosal nerve",
+    "D": "Greater petrosal nerve"
+   },
+   "key": "D",
+   "rationale": "**<u>The greater petrosal nerve</u>** carries facial nerve preganglionic parasympathetic fibers toward the pterygopalatine ganglion, including those for lacrimal secretion.",
+   "perChoice": {
+    "A": "Chorda tympani carries facial nerve parasympathetic fibers to the submandibular ganglion.",
+    "B": "The lesser petrosal nerve carries glossopharyngeal fibers toward the otic ganglion.",
+    "C": "The deep petrosal nerve carries postganglionic sympathetic fibers.",
+    "D": "Greater petrosal fibers join the deep petrosal nerve to form the nerve of the pterygoid canal."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-552",
+   "edition": "MOCK-RECALLS",
+   "item": 552,
+   "discipline": "Behavioral Science",
+   "topic": "Classical stimulus generalization",
+   "stem": "After repeatedly hearing a particular tone paired with an unpleasant laboratory stimulus, a volunteer develops an anticipatory skin conductance response to that tone. A similar but previously unheard tone also elicits the response. Which learning phenomenon is demonstrated?",
+   "choices": {
+    "A": "Spontaneous recovery",
+    "B": "Stimulus generalization",
+    "C": "Stimulus discrimination",
+    "D": "Operant shaping"
+   },
+   "key": "B",
+   "rationale": "**<u>Stimulus generalization</u>** occurs when a conditioned response is elicited by stimuli similar to the original conditioned stimulus.",
+   "perChoice": {
+    "A": "Spontaneous recovery refers to reappearance after a period of extinction.",
+    "B": "A novel similar tone elicits the learned response.",
+    "C": "Discrimination means responding differently to distinct stimuli.",
+    "D": "Shaping reinforces successive approximations toward a behavior."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-553",
+   "edition": "MOCK-RECALLS",
+   "item": 553,
+   "discipline": "Pharmacology",
+   "topic": "Vancomycin oral absorption and intestinal exposure",
+   "stem": "A laboratory comparison measures systemic drug concentrations after oral and intravenous administration of equal quantities of a large glycopeptide antibiotic. After oral administration, blood concentrations remain very low, but luminal intestinal concentrations are high. Which property principally explains this pattern?",
+   "choices": {
+    "A": "Extensive active glomerular secretion",
+    "B": "Rapid hepatic activation of a prodrug",
+    "C": "Strong binding to plasma albumin",
+    "D": "Limited permeability across intestinal epithelium"
+   },
+   "key": "D",
+   "rationale": "**<u>Vancomycin is poorly absorbed across an intact gastrointestinal mucosa</u>**, resulting in high luminal exposure after oral administration.",
+   "perChoice": {
+    "A": "Renal excretion affects circulating drug after absorption.",
+    "B": "Vancomycin is not an orally administered hepatic prodrug.",
+    "C": "Plasma protein binding cannot account for failure to cross intestinal mucosa.",
+    "D": "Its large polar structure limits intestinal absorption."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-554",
+   "edition": "MOCK-RECALLS",
+   "item": 554,
+   "discipline": "Biochemistry",
+   "topic": "Glutamine synthetase in ammonia detoxification",
+   "stem": "An astrocyte preparation is exposed to increased extracellular ammonia while glucose and ATP remain available. Incorporation of labeled nitrogen into the amide group of glutamine rises. Which enzyme catalyzes this ATP-dependent reaction?",
+   "choices": {
+    "A": "Glutamine synthetase",
+    "B": "Glutaminase",
+    "C": "Glutamate decarboxylase",
+    "D": "Carbamoyl phosphate synthetase I"
+   },
+   "key": "A",
+   "rationale": "**<u>Glutamine synthetase</u>** incorporates ammonia into glutamate using ATP to form glutamine, contributing to ammonia buffering in astrocytes.",
+   "perChoice": {
+    "A": "Glutamine synthetase catalyzes this ATP-dependent ammonia incorporation.",
+    "B": "Glutaminase hydrolyzes glutamine, releasing ammonia.",
+    "C": "Glutamate decarboxylase produces GABA.",
+    "D": "CPS I uses ammonia for mitochondrial urea-cycle carbamoyl phosphate synthesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-555",
+   "edition": "MOCK-RECALLS",
+   "item": 555,
+   "discipline": "Embryology",
+   "topic": "Neural crest and enteric ganglia",
+   "stem": "In a developmental model, migratory cells fail to populate the distal gut wall. Histology shows absence of both myenteric and submucosal ganglia in the affected segment. Which embryologic cell population normally forms these ganglia?",
+   "choices": {
+    "A": "Endodermal epithelial cells",
+    "B": "Lateral plate mesoderm cells",
+    "C": "Neural crest cells",
+    "D": "Paraxial mesoderm cells"
+   },
+   "key": "C",
+   "rationale": "**<u>Enteric ganglion cells arise from neural crest cells</u>**, which migrate along the developing gut. Failure of migration can cause congenital aganglionosis.",
+   "perChoice": {
+    "A": "Endoderm forms the epithelial lining and associated glandular components.",
+    "B": "Lateral plate mesoderm contributes to intestinal connective tissue and smooth muscle.",
+    "C": "Migrating neural crest cells establish the enteric nervous system.",
+    "D": "Paraxial mesoderm forms somites and axial tissues."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-556",
+   "edition": "MOCK-RECALLS",
+   "item": 556,
+   "discipline": "Biostatistics",
+   "topic": "Spearman rank correlation",
+   "stem": "Investigators measure disease severity using ordered stage categories and compare them with the ranks of an asymmetrically distributed serum biomarker. They seek a statistic for monotonic association without assuming a linear relationship between raw measurements. Which is most appropriate?",
+   "choices": {
+    "A": "Pearson chi-square statistic",
+    "B": "Spearman rank correlation",
+    "C": "Paired t statistic",
+    "D": "Analysis of variance F statistic"
+   },
+   "key": "B",
+   "rationale": "**<u>Spearman correlation</u>** assesses monotonic association using ranks rather than requiring a linear relationship between the original numerical values.",
+   "perChoice": {
+    "A": "Chi-square tests association in categorical contingency tables.",
+    "B": "Spearman correlation measures association between ranked variables.",
+    "C": "A paired t test compares the mean of paired differences.",
+    "D": "ANOVA compares group means rather than rank association."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

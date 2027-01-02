@@ -11305,6 +11305,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-477",
+   "edition": "MOCK-RECALLS",
+   "item": 477,
+   "discipline": "Physiology",
+   "topic": "Diastolic ventricular relaxation and phospholamban",
+   "stem": "A cardiac myocyte is stimulated with a beta-adrenergic agonist. Phosphorylation of phospholamban increases, and the cell relaxes more quickly after each contraction. Which transport process is enhanced?",
+   "choices": {
+    "A": "Calcium export through L-type channels",
+    "B": "Sodium entry through fast channels",
+    "C": "Calcium uptake into sarcoplasmic reticulum",
+    "D": "Potassium entry through delayed rectifiers"
+   },
+   "key": "C",
+   "rationale": "**<u>Phospholamban phosphorylation relieves inhibition of SERCA</u>**, accelerating calcium sequestration in the sarcoplasmic reticulum and ventricular relaxation.",
+   "perChoice": {
+    "A": "L-type channels mediate calcium entry during depolarization.",
+    "B": "Fast sodium channels produce the rapid action potential upstroke.",
+    "C": "SERCA removes calcium from the cytosol into the sarcoplasmic reticulum.",
+    "D": "Delayed rectifier channels chiefly mediate potassium efflux."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-478",
+   "edition": "MOCK-RECALLS",
+   "item": 478,
+   "discipline": "Anatomy",
+   "topic": "Thoracic duct termination",
+   "stem": "After surgery at the base of the left neck, a milky fluid containing abundant triglycerides accumulates in the operative drain. Which vascular junction is closest to the most likely injured duct?",
+   "choices": {
+    "A": "Left internal jugular and subclavian veins",
+    "B": "Right internal jugular and subclavian veins",
+    "C": "Left external jugular and axillary veins",
+    "D": "Right brachiocephalic and azygos veins"
+   },
+   "key": "A",
+   "rationale": "**<u>The thoracic duct terminates near the left venous angle</u>**, where the internal jugular and subclavian veins meet.",
+   "perChoice": {
+    "A": "The thoracic duct returns most lymph, including intestinal chyle, at this junction.",
+    "B": "The right lymphatic duct drains the right upper quadrant.",
+    "C": "This is not the typical termination site of the thoracic duct.",
+    "D": "The azygos drains into the superior vena cava."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-479",
+   "edition": "MOCK-RECALLS",
+   "item": 479,
+   "discipline": "Biochemistry",
+   "topic": "Lysine hydroxylation in collagen",
+   "stem": "Fibroblasts are grown in medium deficient in ascorbate. Newly synthesized collagen has reduced stability and defective posttranslational modification of certain lysine residues. Which cofactor-dependent activity is impaired?",
+   "choices": {
+    "A": "Lysyl oxidase",
+    "B": "Prolyl peptidase",
+    "C": "Lysyl hydroxylase",
+    "D": "Galactosyltransferase"
+   },
+   "key": "C",
+   "rationale": "**<u>Lysyl hydroxylase</u>** uses iron, oxygen and ascorbate to hydroxylate lysine residues of procollagen in the endoplasmic reticulum.",
+   "perChoice": {
+    "A": "Lysyl oxidase is copper dependent and acts extracellularly during cross-linking.",
+    "B": "Proteolytic reactions are not responsible for lysine hydroxylation.",
+    "C": "Ascorbate helps maintain the iron cofactor in its reduced state for hydroxylation.",
+    "D": "Glycosyltransferases can modify hydroxylysine after hydroxylation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-480",
+   "edition": "MOCK-RECALLS",
+   "item": 480,
+   "discipline": "Microbiology",
+   "topic": "DNA transposon mobilization",
+   "stem": "A resistance determinant flanked by inverted repeat sequences moves from one plasmid to another within a bacterial cell without extensive sequence homology. Which enzyme directly mediates this movement?",
+   "choices": {
+    "A": "DNA ligase",
+    "B": "Reverse transcriptase",
+    "C": "Restriction endonuclease",
+    "D": "Transposase"
+   },
+   "key": "D",
+   "rationale": "**<u>Transposase</u>** recognizes transposable-element ends and catalyzes movement of the element to a new DNA location.",
+   "perChoice": {
+    "A": "DNA ligase seals DNA strand breaks but does not recognize and mobilize transposons.",
+    "B": "Reverse transcriptase makes DNA from an RNA template.",
+    "C": "Restriction enzymes cleave particular DNA sequences.",
+    "D": "Transposase mediates movement of DNA transposable elements."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-481",
+   "edition": "MOCK-RECALLS",
+   "item": 481,
+   "discipline": "Immunology",
+   "topic": "IL-5 eosinophil differentiation",
+   "stem": "A cytokine is added to cultured bone marrow progenitors. The culture develops a greater proportion of mature eosinophils, with little change in neutrophil production. Which cytokine was added?",
+   "choices": {
+    "A": "Interleukin-2",
+    "B": "Interleukin-5",
+    "C": "Interleukin-12",
+    "D": "Interferon-gamma"
+   },
+   "key": "B",
+   "rationale": "**<u>IL-5</u>** promotes eosinophil differentiation, survival and activation and is commonly associated with type 2 immune responses.",
+   "perChoice": {
+    "A": "IL-2 supports T-cell proliferation and regulatory T-cell survival.",
+    "B": "IL-5 promotes the eosinophil lineage.",
+    "C": "IL-12 promotes Th1 differentiation and interferon-gamma production.",
+    "D": "Interferon-gamma activates macrophages and enhances antigen presentation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-482",
+   "edition": "MOCK-RECALLS",
+   "item": 482,
+   "discipline": "Pathology",
+   "topic": "Koilocytosis in squamous epithelia",
+   "stem": "A cervical epithelial specimen shows squamous cells with enlarged irregular nuclei and sharply defined perinuclear clearing. Which cellular change is being described?",
+   "choices": {
+    "A": "Koilocytosis",
+    "B": "Dyskeratosis",
+    "C": "Acantholysis",
+    "D": "Ballooning degeneration"
+   },
+   "key": "A",
+   "rationale": "**<u>Koilocytosis</u>** describes squamous cells with atypical nuclei and a characteristic perinuclear halo, classically associated with HPV infection.",
+   "perChoice": {
+    "A": "The combination of nuclear atypia and perinuclear clearing defines a koilocyte.",
+    "B": "Dyskeratosis is premature or abnormal individual-cell keratinization.",
+    "C": "Acantholysis refers to loss of intercellular adhesion.",
+    "D": "Ballooning degeneration chiefly refers to marked intracellular swelling."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-483",
+   "edition": "MOCK-RECALLS",
+   "item": 483,
+   "discipline": "Pharmacology",
+   "topic": "Beta-lactam time-dependent pharmacodynamics",
+   "stem": "Two dosing regimens for a bactericidal beta-lactam produce the same total daily drug exposure in an experimental infection. One regimen maintains free drug above the organism's MIC for longer. Which pharmacodynamic index most closely predicts greater activity for this drug class?",
+   "choices": {
+    "A": "Peak concentration divided by MIC",
+    "B": "Total elimination half-life",
+    "C": "Fraction of time above MIC",
+    "D": "Volume of distribution divided by dose"
+   },
+   "key": "C",
+   "rationale": "**<u>Beta-lactams exhibit time-dependent killing</u>**; the fraction of the dosing interval with unbound concentration above the MIC is a key efficacy index.",
+   "perChoice": {
+    "A": "Peak-to-MIC is especially important for concentration-dependent agents such as aminoglycosides.",
+    "B": "Half-life influences exposure but is not the defining pharmacodynamic index.",
+    "C": "Maintaining unbound drug above MIC favors beta-lactam activity.",
+    "D": "Volume of distribution relates tissue distribution to concentration."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-484",
+   "edition": "MOCK-RECALLS",
+   "item": 484,
+   "discipline": "Genetics",
+   "topic": "Nonsense-mediated mRNA decay",
+   "stem": "Two otherwise identical transcripts are produced in cultured mammalian cells. One has a newly introduced premature stop codon well upstream of the final exon-exon junction. That transcript has greatly reduced abundance despite unchanged transcription. Which pathway best explains this result?",
+   "choices": {
+    "A": "Alternative polyadenylation",
+    "B": "Ribosomal subunit assembly",
+    "C": "DNA mismatch repair",
+    "D": "Nonsense-mediated decay"
+   },
+   "key": "D",
+   "rationale": "**<u>Nonsense-mediated decay</u>** eliminates many transcripts with premature stop codons located sufficiently upstream of an exon junction, reducing production of truncated proteins.",
+   "perChoice": {
+    "A": "Alternative polyadenylation changes transcript 3-prime ends.",
+    "B": "Ribosomal assembly produces translational machinery.",
+    "C": "Mismatch repair acts on DNA rather than mRNA.",
+    "D": "Premature translation termination can trigger selective transcript degradation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-485",
+   "edition": "MOCK-RECALLS",
+   "item": 485,
+   "discipline": "Neuroscience",
+   "topic": "Corticospinal decussation",
+   "stem": "A small infarct interrupts descending motor fibers in the left medullary pyramid above the level of their crossing. Which examination finding is expected after acute signs resolve?",
+   "choices": {
+    "A": "Left arm and leg spastic weakness",
+    "B": "Right arm and leg spastic weakness",
+    "C": "Bilateral areflexic leg weakness",
+    "D": "Right facial flaccid weakness alone"
+   },
+   "key": "B",
+   "rationale": "**<u>Most corticospinal fibers cross at the caudal medulla</u>**; a lesion above this crossing causes contralateral upper motor neuron weakness.",
+   "perChoice": {
+    "A": "Ipsilateral weakness is characteristic of a corticospinal lesion below the decussation.",
+    "B": "A left pyramidal lesion above the crossing affects the right limbs.",
+    "C": "A peripheral or lower motor neuron process is more consistent with areflexia.",
+    "D": "An isolated facial lower motor neuron deficit does not localize to the medullary pyramid."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-486",
+   "edition": "MOCK-RECALLS",
+   "item": 486,
+   "discipline": "Biostatistics",
+   "topic": "Fisher exact test for sparse contingency tables",
+   "stem": "A pilot experiment randomly assigns 16 cell cultures to two media. The outcome is recorded as growth or no growth. One of the four cells in the resulting 2-by-2 contingency table has an expected count below one. Which statistical test is best suited for an exact comparison of the outcome proportions?",
+   "choices": {
+    "A": "Fisher exact test",
+    "B": "Unpaired Student t test",
+    "C": "Pearson correlation test",
+    "D": "Wilcoxon signed-rank test"
+   },
+   "key": "A",
+   "rationale": "**<u>Fisher exact test</u>** calculates an exact probability for a contingency table under the null hypothesis and is useful with sparse counts.",
+   "perChoice": {
+    "A": "This method avoids reliance on large-sample chi-square approximations.",
+    "B": "An unpaired t test compares continuous means.",
+    "C": "Pearson correlation assesses linear association between quantitative variables.",
+    "D": "The signed-rank test is used for paired ordinal or continuous differences."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-487",
+   "edition": "MOCK-RECALLS",
+   "item": 487,
+   "discipline": "Physiology",
+   "topic": "Length-tension relation in skeletal muscle",
+   "stem": "A skinned skeletal muscle fiber is activated by saturating calcium at several sarcomere lengths. At very long lengths, active tension approaches zero despite preserved calcium sensitivity. Which structural finding accounts for this observation?",
+   "choices": {
+    "A": "Increased binding of calcium to troponin",
+    "B": "Reduced compliance of connective tissue",
+    "C": "Complete overlap of opposing thin filaments",
+    "D": "Loss of overlap between thick and thin filaments"
+   },
+   "key": "D",
+   "rationale": "**<u>Active force depends on actin-myosin overlap.</u>** At excessive sarcomere lengths, few cross-bridges can form.",
+   "perChoice": {
+    "A": "Calcium binding permits contraction but does not restore missing filament overlap.",
+    "B": "Connective tissue contributes to passive rather than active tension.",
+    "C": "Excessive thin filament overlap occurs at very short sarcomere lengths.",
+    "D": "Loss of overlap prevents force-generating cross-bridge formation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-488",
+   "edition": "MOCK-RECALLS",
+   "item": 488,
+   "discipline": "Endocrinology",
+   "topic": "Aldosterone synthase regulation",
+   "stem": "A healthy volunteer undergoes a brief physiological increase in extracellular potassium. Plasma renin activity is held constant by an experimental feedback clamp. Which adrenal zone directly responds by increasing steroid production?",
+   "choices": {
+    "A": "Zona fasciculata",
+    "B": "Zona glomerulosa",
+    "C": "Zona reticularis",
+    "D": "Adrenal medulla"
+   },
+   "key": "B",
+   "rationale": "**<u>Zona glomerulosa cells respond directly to increased extracellular potassium</u>** through depolarization, calcium entry and increased aldosterone synthesis.",
+   "perChoice": {
+    "A": "Zona fasciculata primarily produces cortisol.",
+    "B": "Zona glomerulosa produces aldosterone and responds to potassium.",
+    "C": "Zona reticularis produces androgen precursors.",
+    "D": "The medulla produces catecholamines rather than steroid hormones."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-489",
+   "edition": "MOCK-RECALLS",
+   "item": 489,
+   "discipline": "Microbiology",
+   "topic": "Bacterial secretion via outer membrane vesicles",
+   "stem": "A gram-negative organism releases small spherical particles into growth medium without undergoing lysis. Electron microscopy shows that the particles contain lipopolysaccharide and periplasmic proteins. Which bacterial structure gives rise to these particles?",
+   "choices": {
+    "A": "Outer membrane",
+    "B": "Cytoplasmic ribosome",
+    "C": "Nucleoid",
+    "D": "Flagellar filament"
+   },
+   "key": "A",
+   "rationale": "**<u>Outer membrane vesicles</u>** bud from the gram-negative outer membrane and can carry periplasmic cargo and lipopolysaccharide.",
+   "perChoice": {
+    "A": "Budding from the outer membrane produces vesicles containing these components.",
+    "B": "Ribosomes synthesize proteins and are not membrane-bound.",
+    "C": "The nucleoid organizes chromosomal DNA.",
+    "D": "Flagellar filaments are structures involved in motility."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-490",
+   "edition": "MOCK-RECALLS",
+   "item": 490,
+   "discipline": "Hematology",
+   "topic": "Factor VIII protection by von Willebrand factor",
+   "stem": "A plasma protein that normally circulates in association with factor VIII is absent in a laboratory model. Factor VIII is synthesized at a normal rate but has a substantially shorter plasma half-life. Which missing protein accounts for the finding?",
+   "choices": {
+    "A": "Protein S",
+    "B": "Plasminogen",
+    "C": "Von Willebrand factor",
+    "D": "Fibrinogen"
+   },
+   "key": "C",
+   "rationale": "**<u>Von Willebrand factor</u>** is the circulating carrier of factor VIII, protecting it from premature degradation.",
+   "perChoice": {
+    "A": "Protein S acts as a cofactor for activated protein C.",
+    "B": "Plasminogen is the precursor of the fibrinolytic enzyme plasmin.",
+    "C": "VWF binds and stabilizes factor VIII in circulation.",
+    "D": "Fibrinogen is the precursor of fibrin."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-491",
+   "edition": "MOCK-RECALLS",
+   "item": 491,
+   "discipline": "Anatomy",
+   "topic": "Anatomic snuffbox arterial course",
+   "stem": "A clinician palpates a pulse in the triangular depression between the thumb extensor tendons on the dorsolateral wrist. Which artery lies within this depression?",
+   "choices": {
+    "A": "Ulnar artery",
+    "B": "Anterior interosseous artery",
+    "C": "Deep palmar arch",
+    "D": "Radial artery"
+   },
+   "key": "D",
+   "rationale": "**<u>The radial artery traverses the anatomical snuffbox.</u>** It subsequently passes into the palm to contribute to the deep palmar arch.",
+   "perChoice": {
+    "A": "The ulnar artery enters the hand on the medial side.",
+    "B": "The anterior interosseous artery lies deeper in the forearm.",
+    "C": "The deep palmar arch is a vessel network in the palm.",
+    "D": "The radial artery crosses the floor of the snuffbox."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-492",
+   "edition": "MOCK-RECALLS",
+   "item": 492,
+   "discipline": "Behavioral Science",
+   "topic": "Projective defense mechanism",
+   "stem": "A trainee feels resentment toward a colleague after a disagreement. Despite no evidence of hostility from the colleague, the trainee insists that the colleague is the one harboring resentment. Which defense mechanism is most consistent with the behavior?",
+   "choices": {
+    "A": "Displacement",
+    "B": "Projection",
+    "C": "Rationalization",
+    "D": "Suppression"
+   },
+   "key": "B",
+   "rationale": "**<u>Projection</u>** attributes one's own unacceptable feelings or impulses to another person.",
+   "perChoice": {
+    "A": "Displacement redirects an emotion toward a different target.",
+    "B": "The trainee attributes their own resentment to the colleague.",
+    "C": "Rationalization supplies a seemingly logical explanation for an underlying motive.",
+    "D": "Suppression is a conscious decision to set aside a thought."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-493",
+   "edition": "MOCK-RECALLS",
+   "item": 493,
+   "discipline": "Pharmacology",
+   "topic": "Probenecid organic anion transport",
+   "stem": "A renal epithelial transport experiment uses a drug that competes for organic anion secretion in proximal tubular cells. When this drug is present, the tubular secretion of penicillin decreases. Which substance produces this effect?",
+   "choices": {
+    "A": "Acetazolamide",
+    "B": "Mannitol",
+    "C": "Amiloride",
+    "D": "Probenecid"
+   },
+   "key": "D",
+   "rationale": "**<u>Probenecid inhibits organic anion transport</u>** and can reduce proximal tubular secretion of penicillin.",
+   "perChoice": {
+    "A": "Acetazolamide inhibits carbonic anhydrase.",
+    "B": "Mannitol is an osmotic agent.",
+    "C": "Amiloride blocks epithelial sodium channels.",
+    "D": "Probenecid competes at organic anion transport pathways."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-494",
+   "edition": "MOCK-RECALLS",
+   "item": 494,
+   "discipline": "Biochemistry",
+   "topic": "Peroxisomal acyl-CoA oxidase reaction",
+   "stem": "A mitochondrial fatty-acid oxidation enzyme transfers reducing equivalents into the respiratory chain. Its analogous initial enzyme in peroxisomes instead generates a reactive oxygen species. Which product is produced directly by peroxisomal acyl-CoA oxidase?",
+   "choices": {
+    "A": "Hydrogen peroxide",
+    "B": "Carbon monoxide",
+    "C": "Nitric oxide",
+    "D": "Superoxide anion"
+   },
+   "key": "A",
+   "rationale": "**<u>Peroxisomal acyl-CoA oxidase</u>** transfers electrons from fatty acyl-CoA to molecular oxygen to generate hydrogen peroxide, which catalase can degrade.",
+   "perChoice": {
+    "A": "Hydrogen peroxide is generated directly by this oxidase.",
+    "B": "Carbon monoxide can arise during heme degradation.",
+    "C": "Nitric oxide is produced by nitric oxide synthases.",
+    "D": "Superoxide can be generated by one-electron oxygen reduction, but is not the direct product of this reaction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-495",
+   "edition": "MOCK-RECALLS",
+   "item": 495,
+   "discipline": "Embryology",
+   "topic": "Formation of the neural retina",
+   "stem": "In an embryonic eye model, the inner layer of the bilaminar optic cup fails to differentiate. Which mature ocular structure would be most directly absent?",
+   "choices": {
+    "A": "Corneal epithelium",
+    "B": "Lens fibers",
+    "C": "Neural retina",
+    "D": "Retinal pigment epithelium"
+   },
+   "key": "C",
+   "rationale": "**<u>The inner optic cup forms the neural retina</u>**, whereas the outer layer becomes retinal pigment epithelium.",
+   "perChoice": {
+    "A": "Corneal epithelium arises from surface ectoderm.",
+    "B": "Lens fibers derive from the surface ectodermal lens vesicle.",
+    "C": "Photoreceptor and other neural retinal layers arise from the inner optic cup.",
+    "D": "Retinal pigment epithelium is derived from the outer optic cup."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-496",
+   "edition": "MOCK-RECALLS",
+   "item": 496,
+   "discipline": "Biostatistics",
+   "topic": "Confounding versus mediation",
+   "stem": "A study finds that workers assigned to physically demanding jobs have fewer cardiovascular events. Younger employees are more likely to receive those assignments and independently have fewer events. Age is determined before assignment. What role does age play in this association?",
+   "choices": {
+    "A": "Mediator",
+    "B": "Confounder",
+    "C": "Collider",
+    "D": "Outcome modifier only"
+   },
+   "key": "B",
+   "rationale": "**<u>A confounder is associated with both exposure and outcome</u>** and is not on the causal pathway from the exposure to the outcome.",
+   "perChoice": {
+    "A": "A mediator is caused by the exposure and lies on its causal pathway.",
+    "B": "Age precedes assignment and is independently linked to outcome.",
+    "C": "A collider is influenced by two variables.",
+    "D": "Effect modification requires variation in the association across age strata, which is not established here."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

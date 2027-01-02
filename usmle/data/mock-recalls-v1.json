@@ -27145,6 +27145,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1137",
+   "edition": "MOCK-RECALLS",
+   "item": 1137,
+   "discipline": "Physiology",
+   "topic": "Tubular glucose splay nephron heterogeneity",
+   "stem": "During a renal glucose titration experiment, small amounts of glucose appear in urine before the overall tubular transport maximum is reached. Which feature of the kidney best explains this gradual transition?",
+   "choices": {
+    "A": "Identical glucose transport capacities of every nephron",
+    "B": "Variation in glucose reabsorptive capacity among nephrons",
+    "C": "A sudden fall in glomerular filtration to zero",
+    "D": "Complete absence of proximal tubular glucose transport"
+   },
+   "key": "B",
+   "rationale": "**<u>Glucose titration splay</u>** reflects gradual saturation of transport, including heterogeneity in the reabsorptive capacity of individual nephrons rather than perfectly simultaneous saturation.",
+   "perChoice": {
+    "A": "Identical transport thresholds would produce a sharper transition.",
+    "B": "Correct. Different nephrons begin to spill glucose at somewhat different filtered loads.",
+    "C": "GFR does not abruptly fall to zero during this phenomenon.",
+    "D": "Proximal glucose transport is present but progressively saturates."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1138",
+   "edition": "MOCK-RECALLS",
+   "item": 1138,
+   "discipline": "Anatomy",
+   "topic": "Renal hilum anterior posterior relationship",
+   "stem": "At the renal hilum, a surgeon identifies the renal artery between two other major structures. Which structure normally lies anterior to the artery?",
+   "choices": {
+    "A": "Ureter distal to bladder",
+    "B": "Renal pelvis",
+    "C": "Psoas major",
+    "D": "Renal vein"
+   },
+   "key": "D",
+   "rationale": "**<u>The renal hilum</u>** typically contains, from anterior to posterior, the renal vein, renal artery, and renal pelvis.",
+   "perChoice": {
+    "A": "The distal ureter is not a hilar structure.",
+    "B": "The renal pelvis typically lies posterior to the artery.",
+    "C": "Psoas major is a posterior abdominal wall muscle.",
+    "D": "Correct. The renal vein is anterior to the artery."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1139",
+   "edition": "MOCK-RECALLS",
+   "item": 1139,
+   "discipline": "Biochemistry",
+   "topic": "Kidney calcitriol precursor hydroxylation",
+   "stem": "A renal tubular cell receives circulating 25-hydroxyvitamin D. Which chemical modification produces the most active circulating vitamin D hormone?",
+   "choices": {
+    "A": "Hydroxylation at carbon 1",
+    "B": "Deamination at carbon 25",
+    "C": "Carboxylation of glutamate residues",
+    "D": "Reduction of the steroid double bond only"
+   },
+   "key": "A",
+   "rationale": "**<u>Renal 1-alpha hydroxylation</u>** converts 25-hydroxyvitamin D to 1,25-dihydroxyvitamin D (calcitriol), the principal hormonally active vitamin D metabolite.",
+   "perChoice": {
+    "A": "Correct. CYP27B1 catalyzes the additional hydroxylation at carbon 1.",
+    "B": "The precursor undergoes hydroxylation rather than deamination.",
+    "C": "Gamma-carboxylation is a vitamin K-dependent protein modification.",
+    "D": "Reduction alone does not produce calcitriol."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1140",
+   "edition": "MOCK-RECALLS",
+   "item": 1140,
+   "discipline": "Histology",
+   "topic": "Thyroid colloid extracellular protein storage",
+   "stem": "A thyroid follicle contains homogeneous eosinophilic material within its lumen, surrounded by cuboidal epithelial cells. Which protein is stored extracellularly in this material?",
+   "choices": {
+    "A": "Thyroxine-binding globulin",
+    "B": "Calcitonin",
+    "C": "Thyroglobulin",
+    "D": "Transthyretin"
+   },
+   "key": "C",
+   "rationale": "**<u>Thyroglobulin</u>** is stored in thyroid follicular colloid, providing the substrate on which iodination and thyroid hormone coupling occur.",
+   "perChoice": {
+    "A": "Thyroxine-binding globulin primarily transports thyroid hormone in blood.",
+    "B": "Calcitonin is secreted by parafollicular cells.",
+    "C": "Correct. Thyroglobulin is the principal protein of colloid.",
+    "D": "Transthyretin transports thyroid hormones in plasma and CSF."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1141",
+   "edition": "MOCK-RECALLS",
+   "item": 1141,
+   "discipline": "Pharmacology",
+   "topic": "Sulfonylurea receptor KATP drug binding",
+   "stem": "A pharmacologic study examines an ATP-sensitive potassium channel in pancreatic beta cells. A small molecule binds the regulatory sulfonylurea receptor component and closes the channel even without a rise in intracellular ATP. Which channel-associated protein is directly targeted?",
+   "choices": {
+    "A": "CFTR",
+    "B": "Na-K-2Cl cotransporter",
+    "C": "Aquaporin 2",
+    "D": "SUR1"
+   },
+   "key": "D",
+   "rationale": "**<u>SUR1</u>** is the regulatory ATP-binding cassette protein associated with pancreatic beta-cell KATP channels and is the binding target of sulfonylureas.",
+   "perChoice": {
+    "A": "CFTR is an epithelial chloride channel.",
+    "B": "NKCC2 transports sodium, potassium and chloride in the thick ascending limb.",
+    "C": "Aquaporin 2 mediates collecting duct water permeability.",
+    "D": "Correct. SUR1 is the sulfonylurea receptor associated with Kir6.2."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1142",
+   "edition": "MOCK-RECALLS",
+   "item": 1142,
+   "discipline": "Embryology",
+   "topic": "Cervical mesonephric remnant Gartner duct cyst",
+   "stem": "A painless cyst on the anterolateral wall of the upper vagina is removed and found to be lined by cuboidal epithelium consistent with an embryonic duct remnant. Persistence of which system classically forms this type of cyst?",
+   "choices": {
+    "A": "Mesonephric duct",
+    "B": "Vitelline duct",
+    "C": "Allantois",
+    "D": "Urachus"
+   },
+   "key": "A",
+   "rationale": "**<u>Gartner duct cysts</u>** arise from remnants of the mesonephric (Wolffian) duct and classically occur along the anterolateral vaginal wall.",
+   "perChoice": {
+    "A": "Correct. Persistent mesonephric duct remnants may form Gartner duct cysts.",
+    "B": "Vitelline duct remnants are associated with ileal and umbilical anomalies.",
+    "C": "The allantois contributes to the urachal tract.",
+    "D": "Urachal remnants occur between the bladder dome and umbilicus."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1143",
+   "edition": "MOCK-RECALLS",
+   "item": 1143,
+   "discipline": "Embryology",
+   "topic": "Ovary primordial follicle prophase arrest",
+   "stem": "In a normal fetal ovary, oocytes enter meiosis and remain arrested for an extended period until recruitment later in reproductive life. Which meiotic phase characterizes the primary oocyte in a primordial follicle?",
+   "choices": {
+    "A": "Metaphase II",
+    "B": "Prophase I",
+    "C": "Anaphase II",
+    "D": "Telophase I"
+   },
+   "key": "B",
+   "rationale": "**<u>Primary oocytes</u>** begin meiosis I before birth and remain arrested in prophase I, typically in the diplotene stage, until later follicular maturation.",
+   "perChoice": {
+    "A": "Metaphase II arrest occurs after completion of meiosis I in the secondary oocyte.",
+    "B": "Correct. The primary oocyte remains in prophase I.",
+    "C": "Anaphase II occurs after release from metaphase II arrest.",
+    "D": "Telophase I is reached during completion of the first meiotic division."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1144",
+   "edition": "MOCK-RECALLS",
+   "item": 1144,
+   "discipline": "Physiology",
+   "topic": "Urine specific gravity solute molecular weight dependence",
+   "stem": "A urine sample has relatively high specific gravity despite a measured osmolality within the reference range after administration of a radiographic contrast compound. Which property explains the discrepancy?",
+   "choices": {
+    "A": "Specific gravity measures only sodium ions",
+    "B": "Osmolality depends entirely on solute mass",
+    "C": "Large molecules contribute disproportionately to fluid density",
+    "D": "Specific gravity is independent of dissolved substances"
+   },
+   "key": "C",
+   "rationale": "**<u>Urine specific gravity</u>** reflects density relative to water and is affected by solute mass. Osmolality depends on number of dissolved particles, so large solutes such as contrast agents can disproportionately increase density.",
+   "perChoice": {
+    "A": "Specific gravity is affected by different solutes.",
+    "B": "Osmolality reflects particle number rather than molecular mass alone.",
+    "C": "Correct. High-molecular-weight solutes can elevate density disproportionately.",
+    "D": "Specific gravity changes with dissolved solutes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1145",
+   "edition": "MOCK-RECALLS",
+   "item": 1145,
+   "discipline": "Immunology",
+   "topic": "Placental trophoblast HLA-G maternal immune tolerance",
+   "stem": "At the maternal-fetal interface, extravillous trophoblast cells express a nonclassical MHC class I molecule that interacts with inhibitory receptors on maternal immune cells. Which molecule is notable for contributing to this tolerance?",
+   "choices": {
+    "A": "HLA-DR",
+    "B": "CD3",
+    "C": "HLA-DQ",
+    "D": "HLA-G"
+   },
+   "key": "D",
+   "rationale": "**<u>HLA-G</u>** is a nonclassical MHC class I molecule expressed by extravillous trophoblasts and contributes to modulation of maternal immune responses at the placental interface.",
+   "perChoice": {
+    "A": "HLA-DR is a classical MHC class II molecule.",
+    "B": "CD3 participates in T-cell receptor signaling.",
+    "C": "HLA-DQ is a classical MHC class II molecule.",
+    "D": "Correct. HLA-G contributes to inhibitory immune signaling at the maternal-fetal interface."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1146",
+   "edition": "MOCK-RECALLS",
+   "item": 1146,
+   "discipline": "Anatomy",
+   "topic": "Ovary suspensory ligament vascular bundle",
+   "stem": "During excision of an ovarian mass, the surgeon isolates a peritoneal fold extending from the ovary toward the lateral pelvic wall. The ovarian artery and vein pass through this fold. Which structure is identified?",
+   "choices": {
+    "A": "Suspensory ligament of the ovary",
+    "B": "Round ligament of the uterus",
+    "C": "Uterosacral ligament",
+    "D": "Proper ovarian ligament"
+   },
+   "key": "A",
+   "rationale": "**<u>The suspensory ligament of the ovary</u>** (infundibulopelvic ligament) contains the ovarian vessels, lymphatics and nerves as they approach the ovary.",
+   "perChoice": {
+    "A": "Correct. This lateral fold contains the ovarian vascular pedicle.",
+    "B": "The round ligament maintains uterine anteversion and passes toward the inguinal canal.",
+    "C": "Uterosacral ligaments provide posterior uterine support.",
+    "D": "The proper ovarian ligament connects the ovary to the uterus."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1147",
+   "edition": "MOCK-RECALLS",
+   "item": 1147,
+   "discipline": "Biochemistry",
+   "topic": "Thyroid hormonogenesis coupling MIT DIT",
+   "stem": "A thyroid follicular protein contains iodinated tyrosine residues. Coupling of two diiodotyrosine residues produces which thyroid hormone residue within thyroglobulin?",
+   "choices": {
+    "A": "T2",
+    "B": "Reverse T3 only",
+    "C": "T4",
+    "D": "T3"
+   },
+   "key": "C",
+   "rationale": "**<u>Thyroxine (T4)</u>** is formed by coupling two DIT residues on thyroglobulin; MIT and DIT coupling can form T3.",
+   "perChoice": {
+    "A": "T2 contains fewer iodine atoms.",
+    "B": "Reverse T3 has three iodine atoms, not four.",
+    "C": "Correct. Two DIT residues provide four iodine atoms.",
+    "D": "T3 is formed by coupling MIT and DIT in the appropriate orientation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1148",
+   "edition": "MOCK-RECALLS",
+   "item": 1148,
+   "discipline": "Pathology",
+   "topic": "Renal papillary necrosis ischemic medullary vulnerability",
+   "stem": "A patient with longstanding analgesic-associated kidney injury develops sloughed tissue in the urinary collecting system. Which anatomic region is most vulnerable to this ischemic necrosis?",
+   "choices": {
+    "A": "Renal capsule",
+    "B": "Renal papilla",
+    "C": "Renal hilum adipose tissue",
+    "D": "Glomerular parietal epithelium exclusively"
+   },
+   "key": "B",
+   "rationale": "**<u>Renal papillary necrosis</u>** affects the medullary papillae, which have relatively limited oxygen delivery and are vulnerable to ischemia in several clinical settings.",
+   "perChoice": {
+    "A": "Capsular tissue is not the classic site of sloughing.",
+    "B": "Correct. Papillae can undergo ischemic necrosis and detach into the collecting system.",
+    "C": "Hilar fat does not form a renal papilla.",
+    "D": "Isolated glomerular parietal injury does not explain papillary sloughing."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1149",
+   "edition": "MOCK-RECALLS",
+   "item": 1149,
+   "discipline": "Physiology",
+   "topic": "Distal nephron potassium response to tubular flow",
+   "stem": "In an isolated distal nephron segment, tubular fluid flow increases markedly while the electrochemical environment and hormone concentration permit potassium secretion. Which apical potassium channel is particularly important for flow-stimulated potassium secretion?",
+   "choices": {
+    "A": "KATP channel of pancreatic beta cells",
+    "B": "HCN channel",
+    "C": "Voltage-gated sodium channel",
+    "D": "Large-conductance calcium-activated BK channel"
+   },
+   "key": "D",
+   "rationale": "**<u>BK channels</u>** in the distal nephron mediate flow-stimulated potassium secretion, responding to intracellular calcium and mechanical changes associated with increased tubular flow.",
+   "perChoice": {
+    "A": "KATP channels are not the characteristic flow-sensitive distal potassium secretory channel.",
+    "B": "HCN channels support pacemaker currents in selected excitable cells.",
+    "C": "Sodium channels do not directly conduct potassium.",
+    "D": "Correct. BK channels contribute to flow-dependent potassium secretion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1150",
+   "edition": "MOCK-RECALLS",
+   "item": 1150,
+   "discipline": "Behavioral Science",
+   "topic": "Risk ratio versus incidence odds rare outcome",
+   "stem": "A cohort compares disease probability in exposed and unexposed participants. Both probabilities are very small. Under this circumstance, which effect measure is numerically likely to approximate the risk ratio?",
+   "choices": {
+    "A": "Odds ratio",
+    "B": "Absolute risk difference",
+    "C": "Median survival time",
+    "D": "Population prevalence alone"
+   },
+   "key": "A",
+   "rationale": "**<u>The rare-outcome approximation</u>** occurs because odds p/(1−p) approach probability p when p is small, making the odds ratio approximately equal to the risk ratio.",
+   "perChoice": {
+    "A": "Correct. At low probabilities odds and risks are very similar.",
+    "B": "Absolute risk difference measures a difference rather than a ratio.",
+    "C": "Median survival is a time-to-event summary.",
+    "D": "Overall prevalence does not estimate the exposure-specific ratio."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1151",
+   "edition": "MOCK-RECALLS",
+   "item": 1151,
+   "discipline": "Histology",
+   "topic": "Placental villous syncytiotrophoblast maternal blood contact",
+   "stem": "A placental villus is examined from the maternal intervillous space inward. Which trophoblast layer directly contacts maternal blood over most exchange villi?",
+   "choices": {
+    "A": "Amniotic epithelium",
+    "B": "Cytotrophoblast exclusively",
+    "C": "Syncytiotrophoblast",
+    "D": "Fetal capillary endothelium"
+   },
+   "key": "C",
+   "rationale": "**<u>Syncytiotrophoblast</u>** forms the outer multinucleated trophoblastic layer of chorionic villi and directly interfaces with maternal blood.",
+   "perChoice": {
+    "A": "Amniotic epithelium lines the amnion facing amniotic fluid.",
+    "B": "Cytotrophoblast lies beneath the syncytiotrophoblast when present.",
+    "C": "Correct. Syncytiotrophoblast forms the maternal blood-facing surface.",
+    "D": "Fetal capillary endothelium lines fetal vessels within the villus."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1152",
+   "edition": "MOCK-RECALLS",
+   "item": 1152,
+   "discipline": "Pharmacology",
+   "topic": "Vasopressin antagonist aquaresis electrolyte-free water",
+   "stem": "A receptor-selective medication blocks vasopressin-dependent water permeability in renal collecting ducts. The patient produces more dilute urine without a proportionate increase in sodium excretion. Which renal effect is being demonstrated?",
+   "choices": {
+    "A": "Increased sodium reabsorption in thick ascending limb only",
+    "B": "Aquaresis",
+    "C": "Complete inhibition of GFR",
+    "D": "Increased urea production in hepatocytes"
+   },
+   "key": "B",
+   "rationale": "**<u>Aquaresis</u>** is increased excretion of electrolyte-free water, as can occur when V2 receptor-mediated collecting duct water reabsorption is blocked.",
+   "perChoice": {
+    "A": "This does not describe the increased water excretion mechanism.",
+    "B": "Correct. Free water loss predominates over electrolyte loss.",
+    "C": "Glomerular filtration persists.",
+    "D": "Hepatic urea production is not the principal mechanism."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1153",
+   "edition": "MOCK-RECALLS",
+   "item": 1153,
+   "discipline": "Genetics",
+   "topic": "Dominant negative multimeric protein assembly",
+   "stem": "A gene encodes a protein that normally functions as a tetramer. A heterozygous variant produces subunits that still assemble with normal subunits but render the resulting complexes nonfunctional. Which genetic mechanism explains a disproportionate loss of activity?",
+   "choices": {
+    "A": "Genomic imprinting",
+    "B": "Uniparental disomy",
+    "C": "Synonymous substitution",
+    "D": "Dominant-negative effect"
+   },
+   "key": "D",
+   "rationale": "**<u>Dominant-negative variants</u>** produce altered proteins that interfere with the function of the normal product, often by incorporation into multimeric complexes.",
+   "perChoice": {
+    "A": "Imprinting involves parent-of-origin-specific expression.",
+    "B": "Uniparental disomy means both homologous chromosome copies derive from one parent.",
+    "C": "A synonymous substitution does not change the encoded amino acid.",
+    "D": "Correct. The mutant subunit compromises mixed complexes containing normal subunits."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1154",
+   "edition": "MOCK-RECALLS",
+   "item": 1154,
+   "discipline": "Physiology",
+   "topic": "Somatotroph growth hormone feedback IGF1 hypothalamus",
+   "stem": "An endocrine experiment increases circulating IGF-1 while leaving somatotrophs and hypothalamic feedback pathways intact. Which hypothalamic response contributes to reducing further growth hormone secretion?",
+   "choices": {
+    "A": "Increased somatostatin release",
+    "B": "Increased growth hormone-releasing hormone alone",
+    "C": "Increased gonadotropin-releasing hormone",
+    "D": "Suppression of somatostatin release"
+   },
+   "key": "A",
+   "rationale": "**<u>IGF-1 negative feedback</u>** suppresses growth hormone secretion in part by increasing hypothalamic somatostatin signaling and reducing stimulatory GHRH input.",
+   "perChoice": {
+    "A": "Correct. Somatostatin inhibits somatotroph secretion.",
+    "B": "GHRH stimulates growth hormone release.",
+    "C": "GnRH regulates gonadotropins rather than being the principal GH feedback signal.",
+    "D": "Reduced somatostatin would tend to permit growth hormone secretion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1155",
+   "edition": "MOCK-RECALLS",
+   "item": 1155,
+   "discipline": "Anatomy",
+   "topic": "Bulbourethral gland perineal pouch location",
+   "stem": "A paired male accessory gland lies within the deep perineal region near the membranous urethra. Its duct passes through the perineal membrane and opens into the proximal spongy urethra. Which gland is described?",
+   "choices": {
+    "A": "Seminal vesicle",
+    "B": "Prostate",
+    "C": "Bulbourethral gland",
+    "D": "Epididymis"
+   },
+   "key": "C",
+   "rationale": "**<u>Bulbourethral (Cowper) glands</u>** are paired mucus-secreting glands in the deep perineal region whose ducts open into the spongy urethra.",
+   "perChoice": {
+    "A": "Seminal vesicles lie posterior to the bladder and drain via ejaculatory ducts.",
+    "B": "The prostate surrounds the prostatic urethra.",
+    "C": "Correct. Bulbourethral ducts pass into the proximal spongy urethra.",
+    "D": "The epididymis lies along the testis and stores sperm."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1156",
+   "edition": "MOCK-RECALLS",
+   "item": 1156,
+   "discipline": "Biochemistry",
+   "topic": "Steroid binding albumin free fraction target receptor",
+   "stem": "An endocrine study compares a steroid hormone's total plasma concentration with its biologically available unbound concentration after a rise in carrier protein. Which hormone fraction crosses most cell membranes by passive diffusion to bind intracellular receptors?",
+   "choices": {
+    "A": "All covalently carrier-bound hormone",
+    "B": "Free steroid hormone",
+    "C": "Steroid hormone attached to a ribosome",
+    "D": "Only its glucuronide conjugate"
+   },
+   "key": "B",
+   "rationale": "**<u>Free steroid hormone</u>** can diffuse through lipid membranes and bind intracellular receptors, while carrier-bound hormone generally serves as a circulating reservoir.",
+   "perChoice": {
+    "A": "Carrier binding reduces immediate membrane availability; it is usually noncovalent.",
+    "B": "Correct. The unbound lipophilic steroid can reach intracellular receptors.",
+    "C": "Ribosomes synthesize proteins and do not transport circulating steroids.",
+    "D": "Glucuronidation generally increases water solubility and promotes elimination."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

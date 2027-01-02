@@ -30985,6 +30985,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1297",
+   "edition": "MOCK-RECALLS",
+   "item": 1297,
+   "discipline": "Pathology",
+   "topic": "Dermatitis herpetiformis granular IgA papillary dermis",
+   "stem": "A skin biopsy from an intensely pruritic grouped vesicular eruption demonstrates neutrophils accumulating near the tips of dermal papillae. Which immune deposit pattern most strongly supports dermatitis herpetiformis?",
+   "choices": {
+    "A": "Intercellular IgG between epidermal keratinocytes",
+    "B": "Linear IgG along basement membrane",
+    "C": "Granular IgA in dermal papillary tips",
+    "D": "Granular IgM in sebaceous lobules"
+   },
+   "key": "C",
+   "rationale": "**<u>Dermatitis herpetiformis</u>** is associated with gluten-sensitive enteropathy and granular IgA deposits at dermal papillary tips or along the dermoepidermal junction.",
+   "perChoice": {
+    "A": "Intercellular epidermal IgG is characteristic of pemphigus.",
+    "B": "Linear IgG is associated with bullous pemphigoid.",
+    "C": "Correct. Granular papillary IgA is characteristic.",
+    "D": "This is not a diagnostic pattern of dermatitis herpetiformis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1298",
+   "edition": "MOCK-RECALLS",
+   "item": 1298,
+   "discipline": "Pathology",
+   "topic": "Dystrophic epidermolysis bullosa collagen VII anchoring fibrils",
+   "stem": "A child has recurrent skin blistering after minor mechanical trauma and subsequent scar formation. Electron microscopy demonstrates separation beneath the lamina densa and markedly reduced anchoring fibrils. Which structural protein is deficient?",
+   "choices": {
+    "A": "Type IV collagen",
+    "B": "Keratin 5",
+    "C": "Desmoglein 3",
+    "D": "Type VII collagen"
+   },
+   "key": "D",
+   "rationale": "**<u>Type VII collagen</u>** forms anchoring fibrils beneath the basement membrane and is disrupted in dystrophic epidermolysis bullosa.",
+   "perChoice": {
+    "A": "Type IV collagen forms a basement membrane network, not anchoring fibrils.",
+    "B": "Keratin 5 mutations are associated with epidermolysis bullosa simplex, which splits within basal cells.",
+    "C": "Desmoglein 3 is part of desmosomes between keratinocytes.",
+    "D": "Correct. Collagen VII is the principal anchoring fibril component."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1299",
+   "edition": "MOCK-RECALLS",
+   "item": 1299,
+   "discipline": "Histology",
+   "topic": "Eccrine duct stratified cuboidal epithelium identification",
+   "stem": "A skin section shows a small lumen surrounded by two layers of cuboidal epithelial cells near a coiled sweat gland. Compared with the pale secretory portion, this structure has darker staining cells. Which portion of the gland is represented?",
+   "choices": {
+    "A": "Apocrine secretory acinus",
+    "B": "Eccrine excretory duct",
+    "C": "Sebaceous secretory lobule",
+    "D": "Arrector pili insertion"
+   },
+   "key": "B",
+   "rationale": "**<u>Eccrine sweat gland ducts</u>** are lined by stratified cuboidal epithelium, often staining more darkly than the secretory coils.",
+   "perChoice": {
+    "A": "Apocrine glands have relatively large secretory lumina.",
+    "B": "Correct. A two-layered cuboidal duct is the eccrine excretory portion.",
+    "C": "Sebaceous glands consist of lipid-rich holocrine cell lobules.",
+    "D": "Arrector pili is smooth muscle."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1300",
+   "edition": "MOCK-RECALLS",
+   "item": 1300,
+   "discipline": "Biochemistry",
+   "topic": "Melanosome tyrosinase DOPA oxidation copper",
+   "stem": "Melanocytes from a patient synthesize melanosomes but have defective conversion of tyrosine to DOPA and subsequent DOPA oxidation. Which metal-dependent enzyme is responsible for these reactions?",
+   "choices": {
+    "A": "Tyrosinase",
+    "B": "Phenylalanine hydroxylase",
+    "C": "DOPA decarboxylase",
+    "D": "Dopamine β-hydroxylase"
+   },
+   "key": "A",
+   "rationale": "**<u>Tyrosinase</u>** is a copper-containing enzyme that catalyzes early reactions of melanin synthesis, including tyrosine hydroxylation and DOPA oxidation.",
+   "perChoice": {
+    "A": "Correct. Tyrosinase catalyzes the stated melanin reactions.",
+    "B": "Phenylalanine hydroxylase produces tyrosine from phenylalanine.",
+    "C": "DOPA decarboxylase produces dopamine.",
+    "D": "Dopamine β-hydroxylase forms norepinephrine from dopamine."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1301",
+   "edition": "MOCK-RECALLS",
+   "item": 1301,
+   "discipline": "Pathology",
+   "topic": "Actinic keratosis premalignant keratinocyte basal atypia",
+   "stem": "A rough scaly patch on chronically sun-exposed skin contains cytologically atypical keratinocytes predominantly in the lower epidermis. The underlying dermis displays prominent solar elastosis, and there is no dermal invasion. Which lesion is most consistent with this pattern?",
+   "choices": {
+    "A": "Seborrheic keratosis",
+    "B": "Invasive squamous cell carcinoma",
+    "C": "Actinic keratosis",
+    "D": "Melanoma in situ"
+   },
+   "key": "C",
+   "rationale": "**<u>Actinic keratosis</u>** is a UV-associated keratinocytic lesion with epidermal atypia, often concentrated in lower layers, and may show underlying solar elastosis.",
+   "perChoice": {
+    "A": "Seborrheic keratosis typically has benign keratinocytes and horn cysts.",
+    "B": "Invasive SCC requires dermal invasion.",
+    "C": "Correct. The sun-related lesion and noninvasive keratinocyte atypia support actinic keratosis.",
+    "D": "Melanoma in situ involves malignant melanocytes rather than keratinocytes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1302",
+   "edition": "MOCK-RECALLS",
+   "item": 1302,
+   "discipline": "Microbiology",
+   "topic": "Cutibacterium acnes follicular lipid hydrolysis",
+   "stem": "A gram-positive anaerobic rod inhabits pilosebaceous follicles and can release enzymes that hydrolyze sebum triglycerides, generating free fatty acids. Which organism is most consistent with this description?",
+   "choices": {
+    "A": "Cutibacterium acnes",
+    "B": "Corynebacterium diphtheriae",
+    "C": "Bacillus cereus",
+    "D": "Listeria monocytogenes"
+   },
+   "key": "A",
+   "rationale": "**<u>Cutibacterium acnes</u>** is a common follicular anaerobe with lipase activity that can contribute to inflammatory acne pathogenesis.",
+   "perChoice": {
+    "A": "Correct. C. acnes inhabits sebaceous follicles and metabolizes sebum components.",
+    "B": "C. diphtheriae is associated with diphtheria toxin production in toxigenic strains.",
+    "C": "B. cereus is a spore-forming environmental bacterium.",
+    "D": "L. monocytogenes is a facultative intracellular pathogen."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1303",
+   "edition": "MOCK-RECALLS",
+   "item": 1303,
+   "discipline": "Immunology",
+   "topic": "BTK pre B cell receptor maturation block",
+   "stem": "A boy has recurrent bacterial infections, markedly reduced circulating B cells, and very low concentrations of multiple immunoglobulin classes. T-cell numbers are preserved. A defect in signaling through which protein most directly explains the B-cell maturation block?",
+   "choices": {
+    "A": "Adenosine deaminase",
+    "B": "CD40 ligand",
+    "C": "Terminal complement component C8",
+    "D": "Bruton tyrosine kinase"
+   },
+   "key": "D",
+   "rationale": "**<u>BTK deficiency</u>** disrupts pre-B-cell receptor signaling and blocks B-cell maturation, causing X-linked agammaglobulinemia.",
+   "perChoice": {
+    "A": "ADA deficiency can cause severe combined immunodeficiency with T-cell involvement.",
+    "B": "CD40 ligand deficiency impairs class switching rather than depleting B cells in this pattern.",
+    "C": "C8 deficiency predisposes to selected Neisseria infections without blocking B-cell maturation.",
+    "D": "Correct. BTK is essential for normal B-cell development."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1304",
+   "edition": "MOCK-RECALLS",
+   "item": 1304,
+   "discipline": "Pathology",
+   "topic": "Psoriasis parakeratosis neutrophils stratum corneum Munro",
+   "stem": "A punch biopsy from a sharply demarcated scaly plaque shows regular elongation of rete ridges, retention of nuclei in the stratum corneum, and small collections of neutrophils within this cornified layer. What is the name of these neutrophil collections?",
+   "choices": {
+    "A": "Civatte bodies",
+    "B": "Munro microabscesses",
+    "C": "Pautrier microabscesses",
+    "D": "Aschoff nodules"
+   },
+   "key": "B",
+   "rationale": "**<u>Munro microabscesses</u>** are collections of neutrophils in the stratum corneum, a characteristic histologic feature of psoriasis.",
+   "perChoice": {
+    "A": "Civatte bodies are apoptotic keratinocytes.",
+    "B": "Correct. Munro microabscesses contain neutrophils in the cornified layer.",
+    "C": "Pautrier microabscesses are epidermal collections of atypical lymphocytes in mycosis fungoides.",
+    "D": "Aschoff bodies occur in rheumatic carditis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1305",
+   "edition": "MOCK-RECALLS",
+   "item": 1305,
+   "discipline": "Microbiology",
+   "topic": "Scabies mite epidermal burrow stratum corneum",
+   "stem": "A skin scraping from a pruritic lesion reveals an arthropod and eggs within superficial keratinous material. The organism creates burrows in which it resides. Which epidermal layer is primarily occupied by these burrows?",
+   "choices": {
+    "A": "Stratum basale",
+    "B": "Stratum corneum",
+    "C": "Stratum spinosum",
+    "D": "Papillary dermis"
+   },
+   "key": "B",
+   "rationale": "**<u>Sarcoptes scabiei</u>** burrows within the stratum corneum, producing a superficial infestation and hypersensitivity-associated pruritus.",
+   "perChoice": {
+    "A": "The basal proliferative layer is deeper.",
+    "B": "Correct. The mite inhabits superficial cornified epidermis.",
+    "C": "The spinous layer is below the granular and cornified layers.",
+    "D": "The papillary dermis is not the usual burrow site."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1306",
+   "edition": "MOCK-RECALLS",
+   "item": 1306,
+   "discipline": "Histology",
+   "topic": "Merkel cell basal epidermis tactile mechanoreceptor",
+   "stem": "A cutaneous receptor complex consists of a specialized cell in the basal epidermis closely associated with an enlarged sensory nerve ending. It responds to sustained indentation and fine spatial detail. Which specialized epithelial cell is involved?",
+   "choices": {
+    "A": "Merkel cell",
+    "B": "Langerhans cell",
+    "C": "Melanocyte",
+    "D": "Fibroblast"
+   },
+   "key": "A",
+   "rationale": "**<u>Merkel cell-neurite complexes</u>** are slowly adapting mechanoreceptors that contribute to fine touch and spatial discrimination.",
+   "perChoice": {
+    "A": "Correct. Merkel cells associate with sensory nerve endings.",
+    "B": "Langerhans cells are epidermal antigen-presenting cells.",
+    "C": "Melanocytes produce melanin.",
+    "D": "Fibroblasts synthesize connective tissue matrix and reside mainly in the dermis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1307",
+   "edition": "MOCK-RECALLS",
+   "item": 1307,
+   "discipline": "Immunology",
+   "topic": "Complement factor I cleavage C3b regulatory protease",
+   "stem": "A soluble complement regulatory enzyme cleaves deposited C3b when an appropriate cofactor is present, forming inactive C3b fragments and restricting formation of new convertases. Which enzyme performs this proteolysis?",
+   "choices": {
+    "A": "Factor D",
+    "B": "Properdin",
+    "C": "Factor I",
+    "D": "C1s"
+   },
+   "key": "C",
+   "rationale": "**<u>Complement factor I</u>** cleaves C3b and C4b in the presence of regulatory cofactors, limiting complement amplification.",
+   "perChoice": {
+    "A": "Factor D cleaves factor B in alternative pathway activation.",
+    "B": "Properdin stabilizes the alternative pathway convertase.",
+    "C": "Correct. Factor I is the regulatory protease.",
+    "D": "C1s cleaves C4 and C2 during classical pathway activation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1308",
+   "edition": "MOCK-RECALLS",
+   "item": 1308,
+   "discipline": "Pharmacology",
+   "topic": "Terbinafine squalene epoxidase fungal sterol precursor",
+   "stem": "A fungal culture exposed to an antifungal drug accumulates squalene while ergosterol production decreases. Which enzyme is most directly inhibited?",
+   "choices": {
+    "A": "Lanosterol 14α-demethylase",
+    "B": "β-1,3-glucan synthase",
+    "C": "Fungal cytosine deaminase",
+    "D": "Squalene epoxidase"
+   },
+   "key": "D",
+   "rationale": "**<u>Terbinafine</u>** inhibits fungal squalene epoxidase, reducing ergosterol synthesis and increasing intracellular squalene.",
+   "perChoice": {
+    "A": "Azoles inhibit lanosterol 14α-demethylase.",
+    "B": "Echinocandins inhibit glucan synthase.",
+    "C": "Flucytosine requires fungal cytosine deaminase activation.",
+    "D": "Correct. Squalene epoxidase blockade causes the described pattern."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1309",
+   "edition": "MOCK-RECALLS",
+   "item": 1309,
+   "discipline": "Pathology",
+   "topic": "Lichen planus interface dermatitis Civatte bodies",
+   "stem": "Histology of a pruritic violaceous papule shows a dense band of lymphocytes at the dermal-epidermal junction and apoptotic basal keratinocytes with eosinophilic cytoplasm. Which term denotes the apoptotic keratinocyte remnants?",
+   "choices": {
+    "A": "Psammoma bodies",
+    "B": "Koilocytes",
+    "C": "Mallory-Denk bodies",
+    "D": "Civatte bodies"
+   },
+   "key": "D",
+   "rationale": "**<u>Civatte bodies</u>** are apoptotic keratinocytes found in interface dermatitis, including lichen planus.",
+   "perChoice": {
+    "A": "Psammoma bodies are concentrically laminated calcifications.",
+    "B": "Koilocytes show HPV-associated cytopathic changes.",
+    "C": "Mallory-Denk bodies are cytoplasmic inclusions in hepatocytes.",
+    "D": "Correct. They represent apoptotic keratinocyte remnants."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1310",
+   "edition": "MOCK-RECALLS",
+   "item": 1310,
+   "discipline": "Microbiology",
+   "topic": "Mycobacterium leprae peripheral nerve Schwann cell tropism",
+   "stem": "A slowly progressive cutaneous infection is associated with sensory loss in skin patches and involvement of superficial peripheral nerves. The acid-fast organism has affinity for a myelinating cell population in the peripheral nervous system. Which cell type is infected?",
+   "choices": {
+    "A": "Schwann cells",
+    "B": "Oligodendrocytes",
+    "C": "Ependymal cells",
+    "D": "Microglia"
+   },
+   "key": "A",
+   "rationale": "**<u>Mycobacterium leprae</u>** has tropism for Schwann cells and peripheral nerves, contributing to sensory impairment in leprosy.",
+   "perChoice": {
+    "A": "Correct. Schwann cells are peripheral glia targeted by M. leprae.",
+    "B": "Oligodendrocytes myelinate central nervous system axons.",
+    "C": "Ependymal cells line the ventricular system.",
+    "D": "Microglia are resident CNS immune cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1311",
+   "edition": "MOCK-RECALLS",
+   "item": 1311,
+   "discipline": "Immunology",
+   "topic": "Follicular helper T cell CXCR5 chemotaxis CXCL13",
+   "stem": "An activated CD4 T cell differentiates into a follicular helper cell and migrates toward a B-cell follicle rich in the chemokine CXCL13. Which chemokine receptor is upregulated to facilitate this migration?",
+   "choices": {
+    "A": "CCR2",
+    "B": "CXCR5",
+    "C": "CCR7",
+    "D": "CXCR4"
+   },
+   "key": "B",
+   "rationale": "**<u>CXCR5</u>** expression directs follicular helper T cells toward CXCL13-rich B-cell follicles, where they provide help to B cells.",
+   "perChoice": {
+    "A": "CCR2 responds to selected monocyte-attracting chemokines.",
+    "B": "Correct. CXCR5 responds to CXCL13 and guides follicular helper T cells into B-cell follicles.",
+    "C": "CCR7 guides migration toward T-cell zones and lymphoid CCL19/CCL21.",
+    "D": "CXCR4 responds to CXCL12 and participates in multiple retention and homing pathways."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1312",
+   "edition": "MOCK-RECALLS",
+   "item": 1312,
+   "discipline": "Histology",
+   "topic": "Sebaceous gland holocrine secretion cell breakdown",
+   "stem": "A skin appendage adjacent to a hair follicle contains peripheral proliferative cells and centrally located lipid-filled cells undergoing degeneration. The secretory product is released with the disintegration of entire cells. Which secretory mode is demonstrated?",
+   "choices": {
+    "A": "Merocrine",
+    "B": "Apocrine",
+    "C": "Holocrine",
+    "D": "Endocrine"
+   },
+   "key": "C",
+   "rationale": "**<u>Sebaceous glands</u>** secrete sebum by holocrine secretion, in which mature lipid-filled sebocytes disintegrate and release their contents.",
+   "perChoice": {
+    "A": "Merocrine secretion releases vesicular cargo by exocytosis.",
+    "B": "Apocrine secretion involves apical budding of part of a cell.",
+    "C": "Correct. Holocrine secretion entails cell disintegration.",
+    "D": "Endocrine secretion delivers signals toward blood or interstitial fluid."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1313",
+   "edition": "MOCK-RECALLS",
+   "item": 1313,
+   "discipline": "Pharmacology",
+   "topic": "Mupirocin isoleucyl tRNA synthetase translation block",
+   "stem": "In a bacterial protein synthesis assay, a topical antimicrobial selectively prevents charging of transfer RNA with isoleucine. Which enzyme is directly inhibited?",
+   "choices": {
+    "A": "Isoleucyl-tRNA synthetase",
+    "B": "Peptidyl transferase",
+    "C": "DNA-dependent RNA polymerase",
+    "D": "Dihydrofolate reductase"
+   },
+   "key": "A",
+   "rationale": "**<u>Mupirocin</u>** inhibits bacterial isoleucyl-tRNA synthetase, blocking formation of charged tRNA needed for protein synthesis.",
+   "perChoice": {
+    "A": "Correct. The enzyme attaches isoleucine to its cognate tRNA.",
+    "B": "Peptidyl transferase catalyzes peptide bond formation.",
+    "C": "RNA polymerase catalyzes transcription.",
+    "D": "Dihydrofolate reductase participates in folate metabolism."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1314",
+   "edition": "MOCK-RECALLS",
+   "item": 1314,
+   "discipline": "Immunology",
+   "topic": "IL13 airway epithelial goblet cell mucus production",
+   "stem": "In a model of allergic airway inflammation, a type 2 cytokine stimulates epithelial goblet-cell differentiation and increased mucin production. Which mediator is particularly associated with this response?",
+   "choices": {
+    "A": "Interferon gamma",
+    "B": "Interleukin 12",
+    "C": "Interleukin 2",
+    "D": "Interleukin 13"
+   },
+   "key": "D",
+   "rationale": "**<u>IL-13</u>** is a type 2 cytokine that promotes mucus hypersecretion and goblet-cell responses in allergic airway inflammation.",
+   "perChoice": {
+    "A": "IFN-γ supports type 1 immunity and macrophage activation.",
+    "B": "IL-12 promotes type 1 immune differentiation.",
+    "C": "IL-2 supports lymphocyte proliferation and regulatory T-cell maintenance.",
+    "D": "Correct. IL-13 acts on airway epithelium to increase mucus production."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1315",
+   "edition": "MOCK-RECALLS",
+   "item": 1315,
+   "discipline": "Biostatistics",
+   "topic": "Measurement reliability repeatability test retest",
+   "stem": "A clinician-developed symptom scale is administered twice one week apart to participants whose clinical condition has not changed. The investigators want to assess how consistently repeated measurements agree. Which property is being evaluated?",
+   "choices": {
+    "A": "Content validity",
+    "B": "Test-retest reliability",
+    "C": "Criterion validity",
+    "D": "Responsiveness"
+   },
+   "key": "B",
+   "rationale": "**<u>Test-retest reliability</u>** measures reproducibility of scores across repeated measurements when the underlying construct is stable.",
+   "perChoice": {
+    "A": "Content validity concerns whether items cover the intended construct.",
+    "B": "Correct. Stable participants should obtain similar scores on repeat testing.",
+    "C": "Criterion validity concerns agreement with an external criterion.",
+    "D": "Responsiveness measures detection of meaningful change."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1316",
+   "edition": "MOCK-RECALLS",
+   "item": 1316,
+   "discipline": "Behavioral Science",
+   "topic": "Operant positive punishment added aversive stimulus reduces action",
+   "stem": "In a learning experiment, a participant loses points following an incorrect response in one condition. In another, an unpleasant sound is presented after the same response. The response becomes less frequent in both conditions. Which process specifically describes the sound-presenting condition?",
+   "choices": {
+    "A": "Negative reinforcement",
+    "B": "Positive reinforcement",
+    "C": "Positive punishment",
+    "D": "Negative punishment"
+   },
+   "key": "C",
+   "rationale": "**<u>Positive punishment</u>** decreases a behavior by adding an aversive consequence contingent on that behavior.",
+   "perChoice": {
+    "A": "Negative reinforcement removes an unpleasant stimulus to increase a behavior.",
+    "B": "Positive reinforcement adds a desirable consequence to increase a behavior.",
+    "C": "Correct. Adding the sound reduces responding.",
+    "D": "Negative punishment removes a desirable consequence to reduce a behavior, as in the points condition."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

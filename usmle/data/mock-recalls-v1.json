@@ -17545,6 +17545,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-737",
+   "edition": "MOCK-RECALLS",
+   "item": 737,
+   "discipline": "Biochemistry",
+   "topic": "Carbamoyl phosphate synthetase II compartment",
+   "stem": "A cultured human cell is stimulated to increase pyrimidine synthesis. The enzyme that generates carbamoyl phosphate for this pathway uses glutamine as its nitrogen donor. Where is the enzyme located?",
+   "choices": {
+    "A": "Cytosol",
+    "B": "Mitochondrial matrix",
+    "C": "Lysosomal lumen",
+    "D": "Peroxisomal matrix"
+   },
+   "key": "A",
+   "rationale": "**<u>Carbamoyl phosphate synthetase II</u>** is a cytosolic component of the de novo pyrimidine synthesis pathway.",
+   "perChoice": {
+    "A": "Correct. CPS II uses glutamine in the cytosol.",
+    "B": "CPS I functions in the mitochondrial urea cycle and uses free ammonia.",
+    "C": "Lysosomes degrade macromolecules.",
+    "D": "Peroxisomes participate in oxidation and other lipid-related reactions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-738",
+   "edition": "MOCK-RECALLS",
+   "item": 738,
+   "discipline": "Histology",
+   "topic": "Desmosomal intermediate filament attachment",
+   "stem": "A mechanical stress experiment disrupts anchoring junctions between adjacent epithelial cells. Electron microscopy shows loss of junctions that normally connect keratin intermediate filaments in neighboring cells. Which junction is disrupted?",
+   "choices": {
+    "A": "Tight junction",
+    "B": "Gap junction",
+    "C": "Desmosome",
+    "D": "Adherens junction"
+   },
+   "key": "C",
+   "rationale": "**<u>Desmosomes</u>** provide mechanical adhesion by linking intermediate filaments of adjacent cells.",
+   "perChoice": {
+    "A": "Tight junctions restrict paracellular movement.",
+    "B": "Gap junctions permit intercellular passage of small molecules and ions.",
+    "C": "Correct. Desmosomal cadherins link to intermediate filaments through plaque proteins.",
+    "D": "Adherens junctions are linked primarily to actin filaments."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-739",
+   "edition": "MOCK-RECALLS",
+   "item": 739,
+   "discipline": "Physiology",
+   "topic": "Enterocyte chylomicron export",
+   "stem": "After a meal containing long-chain triglycerides, newly assembled chylomicrons leave the intestinal absorptive cells. Which structure receives the particles immediately after they enter the villus interstitium?",
+   "choices": {
+    "A": "Blood capillary",
+    "B": "Central lacteal",
+    "C": "Crypt lumen",
+    "D": "Portal venule"
+   },
+   "key": "B",
+   "rationale": "**<u>Central lacteals</u>** take up intestinal chylomicrons, which reach the systemic circulation via lymphatic drainage.",
+   "perChoice": {
+    "A": "Most intact chylomicrons enter lymphatic rather than blood capillaries.",
+    "B": "Correct. The central lacteal is the initial lymphatic route.",
+    "C": "Chylomicrons do not leave enterocytes into the intestinal lumen.",
+    "D": "Portal venous blood directly carries many water-soluble absorbed nutrients, not most intact chylomicrons."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-740",
+   "edition": "MOCK-RECALLS",
+   "item": 740,
+   "discipline": "Pathology",
+   "topic": "Fat embolism bone marrow adipocytes",
+   "stem": "A patient develops respiratory distress after a closed fracture of the femoral shaft. Lung sections prepared with a lipid-preserving technique show droplets obstructing small pulmonary vessels. Which source most likely provided the embolized material?",
+   "choices": {
+    "A": "Subcutaneous sweat glands",
+    "B": "Destroyed erythrocytes",
+    "C": "Degenerating alveolar cells",
+    "D": "Marrow adipocytes"
+   },
+   "key": "D",
+   "rationale": "**<u>Fat embolism</u>** after long-bone fracture can result from entry of marrow fat into the bloodstream.",
+   "perChoice": {
+    "A": "Sweat glands are not the characteristic source of intravascular fat after long-bone injury.",
+    "B": "Erythrocytes do not provide the bulk triglyceride load described.",
+    "C": "The droplets are vascular emboli, not products of local alveolar injury.",
+    "D": "Correct. Fractured marrow can release fat into venous circulation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-741",
+   "edition": "MOCK-RECALLS",
+   "item": 741,
+   "discipline": "Cell Biology",
+   "topic": "Dynein-dependent retrograde axonal transport",
+   "stem": "A neuronal culture is exposed at its peripheral nerve endings to a toxin that later enters inhibitory interneurons in the spinal cord. Which cellular transport process accounts for movement toward the neuronal cell body?",
+   "choices": {
+    "A": "Dynein-dependent retrograde transport",
+    "B": "Kinesin-dependent anterograde transport",
+    "C": "Ciliary beating by axonemal dynein",
+    "D": "Actin polymerization at growth cones"
+   },
+   "key": "A",
+   "rationale": "**<u>Retrograde axonal transport</u>** toward the cell body occurs primarily via cytoplasmic dynein along microtubules.",
+   "perChoice": {
+    "A": "Correct. Dynein transports cargo toward the microtubule minus end and neuronal soma.",
+    "B": "Kinesin commonly carries cargo away from the soma.",
+    "C": "Ciliary movement is not axonal cargo transport.",
+    "D": "Growth cone actin dynamics do not explain long-distance retrograde transport."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-742",
+   "edition": "MOCK-RECALLS",
+   "item": 742,
+   "discipline": "Pharmacology",
+   "topic": "Alpha glucosidase inhibitor intestinal site",
+   "stem": "A medication delays digestion of dietary starch and disaccharides by competitively inhibiting brush-border enzymes of the small intestine. Which effect is expected after a carbohydrate-rich meal?",
+   "choices": {
+    "A": "Increased postprandial glucose peak",
+    "B": "Delayed postprandial glucose rise",
+    "C": "Increased gastric acid secretion",
+    "D": "Accelerated intestinal glucose absorption"
+   },
+   "key": "B",
+   "rationale": "**<u>Alpha-glucosidase inhibitors</u>** slow conversion of complex carbohydrates to absorbable monosaccharides.",
+   "perChoice": {
+    "A": "Slower carbohydrate digestion blunts rather than increases the early glucose peak.",
+    "B": "Correct. Glucose absorption and the postprandial rise are delayed.",
+    "C": "Acid secretion is not the primary pharmacologic target.",
+    "D": "Digestion and absorption of dietary carbohydrate are delayed."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-743",
+   "edition": "MOCK-RECALLS",
+   "item": 743,
+   "discipline": "Immunology",
+   "topic": "Neutrophil chemotaxis by bacterial peptides",
+   "stem": "Neutrophils migrate toward a source of bacterial products in a chamber containing no serum complement. Which bacterial product can directly provide a chemotactic signal to these cells?",
+   "choices": {
+    "A": "Peptidoglycan cross-links",
+    "B": "Capsular sialic acid",
+    "C": "N-formylated peptides",
+    "D": "Ribosomal RNA"
+   },
+   "key": "C",
+   "rationale": "**<u>N-formylated peptides</u>** derived from bacteria activate formyl peptide receptors on neutrophils and guide migration.",
+   "perChoice": {
+    "A": "Peptidoglycan is a structural cell wall component and can activate innate sensors, but is not the specific directional signal described.",
+    "B": "Capsular sialic acid can aid immune evasion rather than serving as the characteristic neutrophil attractant.",
+    "C": "Correct. Bacterial N-formyl peptides directly activate neutrophil chemoattractant receptors.",
+    "D": "Bacterial RNA can stimulate nucleic acid sensing but is not the characteristic ligand for formyl peptide receptors."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-744",
+   "edition": "MOCK-RECALLS",
+   "item": 744,
+   "discipline": "Anatomy",
+   "topic": "Deep palmar arch arterial supply",
+   "stem": "A hand angiogram shows interrupted flow in the main artery contributing to the deep palmar arch. Which artery normally provides the dominant contribution to this arch?",
+   "choices": {
+    "A": "Anterior interosseous artery",
+    "B": "Posterior interosseous artery",
+    "C": "Ulnar artery",
+    "D": "Radial artery"
+   },
+   "key": "D",
+   "rationale": "**<u>Deep palmar arch</u>** is predominantly formed by the radial artery and completed by a deep branch of the ulnar artery.",
+   "perChoice": {
+    "A": "This artery supplies deep forearm structures.",
+    "B": "This artery supplies posterior forearm structures.",
+    "C": "The ulnar artery predominates in the superficial palmar arch.",
+    "D": "Correct. The radial artery is the major contributor to the deep arch."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-745",
+   "edition": "MOCK-RECALLS",
+   "item": 745,
+   "discipline": "Genetics",
+   "topic": "Haploinsufficiency mechanism",
+   "stem": "A heterozygous deletion removes one copy of a developmental regulator. The remaining wild-type gene produces functional protein, but the total amount is insufficient for normal development. Which mechanism explains the phenotype?",
+   "choices": {
+    "A": "Haploinsufficiency",
+    "B": "Dominant-negative effect",
+    "C": "Gain of function",
+    "D": "Anticipation"
+   },
+   "key": "A",
+   "rationale": "**<u>Haploinsufficiency</u>** occurs when one normal gene copy cannot produce enough product to maintain normal function.",
+   "perChoice": {
+    "A": "Correct. Reduced dosage of functional product causes the phenotype.",
+    "B": "Dominant-negative alleles produce a product that interferes with the normal product.",
+    "C": "Gain of function introduces or enhances activity.",
+    "D": "Anticipation describes earlier or more severe disease in successive generations."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-746",
+   "edition": "MOCK-RECALLS",
+   "item": 746,
+   "discipline": "Physiology",
+   "topic": "Basolateral sodium potassium ATPase in epithelium",
+   "stem": "An isolated intestinal epithelial monolayer is exposed to ouabain on its basolateral surface. Which immediate change most directly impairs apical sodium-coupled solute uptake?",
+   "choices": {
+    "A": "Decreased cytosolic sodium concentration",
+    "B": "Increased luminal potassium concentration",
+    "C": "Increased cytosolic sodium concentration",
+    "D": "Decreased cytosolic chloride concentration"
+   },
+   "key": "C",
+   "rationale": "**<u>Na+/K+-ATPase</u>** normally maintains low intracellular sodium, providing the gradient for secondary active sodium-coupled transport.",
+   "perChoice": {
+    "A": "Pump inhibition prevents sodium extrusion, so intracellular sodium tends to rise.",
+    "B": "Luminal potassium is not the primary determinant of the sodium gradient.",
+    "C": "Correct. The inward sodium gradient diminishes as cytosolic sodium rises.",
+    "D": "Chloride concentration is not the immediate mechanism specified."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-747",
+   "edition": "MOCK-RECALLS",
+   "item": 747,
+   "discipline": "Pathology",
+   "topic": "Psammoma body calcification pattern",
+   "stem": "A section of a neoplasm contains numerous small, round, concentrically laminated basophilic mineral deposits. Which descriptive term is used for this finding?",
+   "choices": {
+    "A": "Aschoff bodies",
+    "B": "Psammoma bodies",
+    "C": "Michaelis-Gutmann bodies",
+    "D": "Schaumann bodies"
+   },
+   "key": "B",
+   "rationale": "**<u>Psammoma bodies</u>** are concentrically laminated calcific structures found in certain neoplasms.",
+   "perChoice": {
+    "A": "Aschoff bodies are inflammatory lesions associated with rheumatic carditis.",
+    "B": "Correct. Concentric laminated calcifications are psammoma bodies.",
+    "C": "Michaelis-Gutmann bodies are mineralized inclusions within macrophages in malakoplakia.",
+    "D": "Schaumann bodies are laminated inclusions found within multinucleated giant cells in granulomatous disease."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-748",
+   "edition": "MOCK-RECALLS",
+   "item": 748,
+   "discipline": "Neuroanatomy",
+   "topic": "Anterior commissure interhemispheric connection",
+   "stem": "A neuroanatomical tracing study shows fibers crossing the midline near the anterior wall of the third ventricle and interconnecting regions of the temporal lobes. Which white-matter structure is being traced?",
+   "choices": {
+    "A": "Internal capsule",
+    "B": "Fornix",
+    "C": "Mammillothalamic tract",
+    "D": "Anterior commissure"
+   },
+   "key": "D",
+   "rationale": "**<u>Anterior commissure</u>** is a midline commissural tract connecting portions of the temporal lobes between hemispheres.",
+   "perChoice": {
+    "A": "The internal capsule carries projection fibers between cortex and subcortical structures.",
+    "B": "The fornix primarily carries hippocampal efferents.",
+    "C": "The mammillothalamic tract connects mammillary bodies with anterior thalamic nuclei.",
+    "D": "Correct. The anterior commissure crosses the midline in this location."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-749",
+   "edition": "MOCK-RECALLS",
+   "item": 749,
+   "discipline": "Biochemistry",
+   "topic": "Aldolase B fructose phosphate trapping",
+   "stem": "A child develops marked hypoglycemia after ingestion of sucrose. The responsible metabolic defect causes accumulation of fructose-1-phosphate in hepatocytes that sequesters intracellular phosphate. Which enzyme is deficient?",
+   "choices": {
+    "A": "Aldolase B",
+    "B": "Fructokinase",
+    "C": "Galactokinase",
+    "D": "Glucose-6-phosphate isomerase"
+   },
+   "key": "A",
+   "rationale": "**<u>Hereditary fructose intolerance</u>** results from aldolase B deficiency, causing fructose-1-phosphate accumulation and impairment of energy metabolism and glucose production.",
+   "perChoice": {
+    "A": "Correct. Aldolase B cleaves fructose-1-phosphate.",
+    "B": "Fructokinase deficiency produces essential fructosuria without this phosphate trapping mechanism.",
+    "C": "Galactokinase acts on galactose.",
+    "D": "Glucose-6-phosphate isomerase catalyzes a glycolytic interconversion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-750",
+   "edition": "MOCK-RECALLS",
+   "item": 750,
+   "discipline": "Microbiology",
+   "topic": "Bacterial capsule visualization",
+   "stem": "An investigator stains bacterial cells with a background dye that does not penetrate the extracellular polysaccharide layer. Under microscopy, clear halos surround the stained cell bodies. Which structure is being demonstrated?",
+   "choices": {
+    "A": "Flagella",
+    "B": "Pili",
+    "C": "Endospores",
+    "D": "Capsules"
+   },
+   "key": "D",
+   "rationale": "**<u>Capsules</u>** can appear as clear zones when the surrounding background is stained but the capsule excludes the dye.",
+   "perChoice": {
+    "A": "Flagella are motility structures usually requiring specialized visualization.",
+    "B": "Pili are thin surface appendages.",
+    "C": "Endospores are resistant intracellular structures demonstrated with spore stains.",
+    "D": "Correct. The unstained halo corresponds to the extracellular capsule."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-751",
+   "edition": "MOCK-RECALLS",
+   "item": 751,
+   "discipline": "Psychiatry",
+   "topic": "Thought content ideas of reference",
+   "stem": "A student believes that a radio announcer's ordinary discussion of the weather contains a special message intended personally for the student. Which phenomenon best describes the personal significance assigned to the broadcast?",
+   "choices": {
+    "A": "Thought broadcasting",
+    "B": "Thought insertion",
+    "C": "Idea of reference",
+    "D": "Depersonalization"
+   },
+   "key": "C",
+   "rationale": "**<u>Ideas of reference</u>** involve attributing personal significance to otherwise neutral external events; fixed delusional conviction represents a delusion of reference.",
+   "perChoice": {
+    "A": "Thought broadcasting is the belief that others can access one's thoughts.",
+    "B": "Thought insertion is the belief that thoughts are placed into one's mind by an external agent.",
+    "C": "Correct. A neutral broadcast is interpreted as personally directed.",
+    "D": "Depersonalization is a sense of detachment from oneself."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-752",
+   "edition": "MOCK-RECALLS",
+   "item": 752,
+   "discipline": "Immunology",
+   "topic": "Classical complement C1 inhibitor control",
+   "stem": "A plasma regulatory protein prevents excessive activation of C1r and C1s and also limits kallikrein activity. Loss of this inhibitory function predisposes to episodic angioedema. Which protein is deficient?",
+   "choices": {
+    "A": "Factor H",
+    "B": "C1 esterase inhibitor",
+    "C": "CD55",
+    "D": "Properdin"
+   },
+   "key": "B",
+   "rationale": "**<u>C1 esterase inhibitor</u>** regulates classical complement activation and the contact system; deficiency can lead to excess bradykinin.",
+   "perChoice": {
+    "A": "Factor H regulates the alternative pathway.",
+    "B": "Correct. It inhibits activated C1 proteases and kallikrein.",
+    "C": "CD55 accelerates decay of complement convertases.",
+    "D": "Properdin stabilizes the alternative pathway C3 convertase."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-753",
+   "edition": "MOCK-RECALLS",
+   "item": 753,
+   "discipline": "Embryology",
+   "topic": "Foramen ovale flap anatomy",
+   "stem": "In fetal circulation, blood entering the right atrium can pass directly to the left atrium. Which structure becomes the flap valve that normally closes this communication when left atrial pressure rises after birth?",
+   "choices": {
+    "A": "Septum primum",
+    "B": "Septum secundum",
+    "C": "Truncoconal septum",
+    "D": "Bulbar ridge"
+   },
+   "key": "A",
+   "rationale": "**<u>Septum primum</u>** functions as the flap valve of the fetal foramen ovale, apposing the septum secundum after birth.",
+   "perChoice": {
+    "A": "Correct. The thin septum primum is the mobile flap.",
+    "B": "Septum secundum forms the thicker rim of the foramen ovale.",
+    "C": "The truncoconal septum separates the arterial outflow channels.",
+    "D": "Bulbar ridges participate in outflow tract septation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-754",
+   "edition": "MOCK-RECALLS",
+   "item": 754,
+   "discipline": "Pharmacology",
+   "topic": "Muscarinic M2 cardiac potassium channel",
+   "stem": "A parasympathetic agonist slows the spontaneous firing of sinoatrial nodal cells through M2 receptor activation. Which ion channel change contributes directly to the resulting hyperpolarization?",
+   "choices": {
+    "A": "Closure of inward-rectifier potassium channels",
+    "B": "Opening of ligand-gated sodium channels",
+    "C": "Opening of voltage-gated calcium channels",
+    "D": "Opening of G protein-gated potassium channels"
+   },
+   "key": "D",
+   "rationale": "**<u>M2 muscarinic receptor signaling</u>** activates GIRK potassium channels through G-protein beta-gamma subunits, promoting hyperpolarization.",
+   "perChoice": {
+    "A": "Closing potassium channels would tend to reduce the hyperpolarizing potassium conductance.",
+    "B": "Sodium entry typically depolarizes cells.",
+    "C": "Calcium entry supports depolarization rather than hyperpolarization.",
+    "D": "Correct. GIRK activation increases potassium conductance."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-755",
+   "edition": "MOCK-RECALLS",
+   "item": 755,
+   "discipline": "Biostatistics",
+   "topic": "Measurement ceiling effect",
+   "stem": "A questionnaire assigns a maximum score of 20. Most participants already score exactly 20 before an intervention, although independent testing shows considerable variation in their abilities. Which limitation most directly prevents the questionnaire from detecting further improvement?",
+   "choices": {
+    "A": "Recall error",
+    "B": "Confounding",
+    "C": "Ceiling effect",
+    "D": "Regression dilution"
+   },
+   "key": "C",
+   "rationale": "**<u>Ceiling effect</u>** occurs when measurements cluster at the upper limit of an instrument, preventing discrimination among higher values or detection of improvement.",
+   "perChoice": {
+    "A": "Recall error results from inaccurate recollection.",
+    "B": "Confounding arises from a third variable distorting an association.",
+    "C": "Correct. The scoring range cannot represent abilities above its maximum.",
+    "D": "Regression dilution involves attenuation of associations by measurement error."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-756",
+   "edition": "MOCK-RECALLS",
+   "item": 756,
+   "discipline": "Biostatistics",
+   "topic": "Intention to treat trial analysis",
+   "stem": "After randomization, several participants assigned to a new therapy discontinue it and receive standard therapy instead. The investigators analyze every participant by the group originally assigned. Which analytic method is this?",
+   "choices": {
+    "A": "Per-protocol analysis",
+    "B": "Intention-to-treat analysis",
+    "C": "As-treated analysis",
+    "D": "Complete adherence analysis"
+   },
+   "key": "B",
+   "rationale": "**<u>Intention-to-treat analysis</u>** retains participants in their originally assigned groups, helping preserve the advantages of random allocation.",
+   "perChoice": {
+    "A": "Per-protocol analysis generally restricts analysis to participants meeting prespecified adherence requirements.",
+    "B": "Correct. Original allocation determines group membership.",
+    "C": "An as-treated analysis groups participants according to treatment actually received.",
+    "D": "Restricting analysis to fully adherent participants would not retain all randomized participants."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

@@ -30505,6 +30505,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1277",
+   "edition": "MOCK-RECALLS",
+   "item": 1277,
+   "discipline": "Physiology",
+   "topic": "Leydig cell LH receptor cAMP steroidogenesis",
+   "stem": "An isolated testicular cell population is stimulated with luteinizing hormone. Intracellular cyclic AMP increases, followed by increased conversion of cholesterol into testosterone. Which cells respond directly to the stimulus?",
+   "choices": {
+    "A": "Epididymal principal cells",
+    "B": "Sertoli cells",
+    "C": "Primary spermatocytes",
+    "D": "Leydig cells"
+   },
+   "key": "D",
+   "rationale": "**<u>Leydig cells</u>** express LH receptors coupled to Gs signaling and synthesize testosterone in response to LH stimulation.",
+   "perChoice": {
+    "A": "Epididymal principal cells support sperm maturation and luminal function.",
+    "B": "Sertoli cells respond predominantly to FSH and intratesticular androgens.",
+    "C": "Spermatocytes are developing germ cells.",
+    "D": "Correct. Leydig cells are the main LH-responsive androgen-producing cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1278",
+   "edition": "MOCK-RECALLS",
+   "item": 1278,
+   "discipline": "Histology",
+   "topic": "Blood testis barrier Sertoli tight junction compartments",
+   "stem": "A tracer injected into testicular interstitial tissue reaches spermatogonia but does not penetrate the adluminal compartment of seminiferous tubules. Which structural junction provides this barrier?",
+   "choices": {
+    "A": "Desmosomes between adjacent germ cells",
+    "B": "Gap junctions between Leydig cells",
+    "C": "Tight junctions between Sertoli cells",
+    "D": "Hemidesmosomes of peritubular myoid cells"
+   },
+   "key": "C",
+   "rationale": "**<u>The blood-testis barrier</u>** is formed principally by tight junctions between Sertoli cells, separating basal and adluminal seminiferous compartments.",
+   "perChoice": {
+    "A": "Germ cell desmosomal contacts do not form the principal barrier.",
+    "B": "Leydig cells are interstitial and do not form the tubular barrier.",
+    "C": "Correct. Sertoli cell tight junctions establish the barrier.",
+    "D": "Peritubular myoid cells contribute support, not the principal tight-junction barrier."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1279",
+   "edition": "MOCK-RECALLS",
+   "item": 1279,
+   "discipline": "Embryology",
+   "topic": "Primordial germ cell migration yolk sac hindgut dorsal mesentery",
+   "stem": "In an embryonic model, germ cell precursors fail to migrate from the yolk sac region through the dorsal mesentery to the posterior abdominal wall. Which developing structure is deprived of these cells?",
+   "choices": {
+    "A": "Gonadal ridges",
+    "B": "Urogenital sinus epithelium",
+    "C": "Adrenal medulla",
+    "D": "Paramesonephric duct lumen"
+   },
+   "key": "A",
+   "rationale": "**<u>Primordial germ cells</u>** migrate from the yolk sac region along the dorsal mesentery to populate the developing gonadal ridges.",
+   "perChoice": {
+    "A": "Correct. Gonadal ridges receive the migrating germ cells.",
+    "B": "Urogenital sinus epithelium has an endodermal origin.",
+    "C": "Adrenal medulla derives from neural crest.",
+    "D": "Paramesonephric ducts form reproductive tract structures, not the germ cell population."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1280",
+   "edition": "MOCK-RECALLS",
+   "item": 1280,
+   "discipline": "Physiology",
+   "topic": "Sperm capacitation cholesterol efflux acrosome responsiveness",
+   "stem": "Sperm collected shortly after ejaculation are motile but have a limited ability to respond to zona pellucida-related stimuli. Incubation in a suitable female reproductive tract-like medium removes cholesterol from the sperm membrane and enhances responsiveness. Which maturation process is represented?",
+   "choices": {
+    "A": "Spermiogenesis",
+    "B": "Capacitation",
+    "C": "Acrosome biogenesis",
+    "D": "Spermiation"
+   },
+   "key": "B",
+   "rationale": "**<u>Capacitation</u>** involves functional remodeling of sperm after ejaculation, including membrane and signaling changes that prepare them for hyperactivation and the acrosome reaction.",
+   "perChoice": {
+    "A": "Spermiogenesis transforms spermatids into spermatozoa in the testis.",
+    "B": "Correct. Capacitation prepares sperm for fertilization-related responses.",
+    "C": "Acrosome biogenesis occurs during spermiogenesis.",
+    "D": "Spermiation releases mature spermatids into the tubular lumen."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1281",
+   "edition": "MOCK-RECALLS",
+   "item": 1281,
+   "discipline": "Histology",
+   "topic": "Fallopian tube ciliated epithelial oocyte transport",
+   "stem": "A cross-section of the uterine tube shows extensively folded mucosa with a simple columnar epithelium containing secretory cells and cells bearing motile apical projections. Which function is most specifically associated with the motile projections?",
+   "choices": {
+    "A": "Movement of the ovum toward the uterine cavity",
+    "B": "Production of progesterone",
+    "C": "Secretion of cervical mucus",
+    "D": "Contraction of the muscular wall"
+   },
+   "key": "A",
+   "rationale": "**<u>Ciliated tubal epithelial cells</u>** contribute to movement of the ovum and early conceptus toward the uterine cavity, together with smooth muscle activity.",
+   "perChoice": {
+    "A": "Correct. Coordinated ciliary beating supports transport.",
+    "B": "Progesterone is mainly produced by the corpus luteum and placenta.",
+    "C": "Cervical mucus is produced by cervical epithelium.",
+    "D": "Smooth muscle cells provide muscular contraction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1282",
+   "edition": "MOCK-RECALLS",
+   "item": 1282,
+   "discipline": "Endocrinology",
+   "topic": "Theca interna androgen synthesis LH follicles",
+   "stem": "An ovarian follicle culture is exposed to LH but lacks functional granulosa cells. The remaining steroid-producing cells synthesize androgen precursors that would ordinarily be aromatized by granulosa cells. Which cell layer is responsible?",
+   "choices": {
+    "A": "Theca externa",
+    "B": "Cumulus oophorus",
+    "C": "Theca interna",
+    "D": "Ovarian surface epithelium"
+   },
+   "key": "C",
+   "rationale": "**<u>Theca interna cells</u>** produce androgen precursors in response to LH; granulosa cells use FSH-stimulated aromatase to produce estrogens from these precursors.",
+   "perChoice": {
+    "A": "Theca externa is a supportive fibromuscular layer.",
+    "B": "The cumulus consists of specialized granulosa cells surrounding the oocyte.",
+    "C": "Correct. Theca interna is steroidogenic and LH responsive.",
+    "D": "Surface epithelium does not serve as the principal follicular androgen-producing layer."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1283",
+   "edition": "MOCK-RECALLS",
+   "item": 1283,
+   "discipline": "Embryology",
+   "topic": "Secondary oocyte metaphase II arrest fertilization completion",
+   "stem": "An ovulated human oocyte is examined immediately before fertilization. It has already extruded the first polar body. At which stage is the cell ordinarily arrested?",
+   "choices": {
+    "A": "Prophase of meiosis I",
+    "B": "Metaphase of meiosis II",
+    "C": "Metaphase of meiosis I",
+    "D": "Telophase of meiosis II"
+   },
+   "key": "B",
+   "rationale": "**<u>The secondary oocyte</u>** completes meiosis I shortly before ovulation and arrests in metaphase II until fertilization stimulates completion of meiosis II.",
+   "perChoice": {
+    "A": "Primary oocytes arrest in prophase I during much of their development.",
+    "B": "Correct. Ovulated secondary oocytes typically arrest at metaphase II.",
+    "C": "The first meiotic division has already been completed.",
+    "D": "Telophase II occurs after progression of the second meiotic division."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1284",
+   "edition": "MOCK-RECALLS",
+   "item": 1284,
+   "discipline": "Pathology",
+   "topic": "Complete hydatidiform mole p57 loss maternal allele absence",
+   "stem": "Products of conception contain diffusely hydropic chorionic villi with circumferential trophoblastic proliferation. Immunostaining is absent for p57 in villous cytotrophoblast and stromal cells, while appropriate internal controls stain. Which genetic mechanism explains this finding?",
+   "choices": {
+    "A": "Extra maternal chromosome set in a triploid conceptus",
+    "B": "Paternal deletion of a Y-chromosome region",
+    "C": "Maternal mitochondrial DNA mutation",
+    "D": "Absence of the maternal nuclear contribution"
+   },
+   "key": "D",
+   "rationale": "**<u>Complete hydatidiform moles</u>** are usually androgenetic, lacking a maternal nuclear genome. The maternally expressed p57 gene product is therefore absent in affected villous cells.",
+   "perChoice": {
+    "A": "Diandric triploid partial moles generally retain a maternal genome and p57 expression.",
+    "B": "A Y-chromosome deletion does not explain p57 loss.",
+    "C": "p57 is encoded by a nuclear gene, not mitochondrial DNA.",
+    "D": "Correct. Absence of maternal nuclear contribution explains loss of the maternally expressed marker."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1285",
+   "edition": "MOCK-RECALLS",
+   "item": 1285,
+   "discipline": "Histology",
+   "topic": "Spiral artery remodeling extravillous trophoblast",
+   "stem": "In early pregnancy, fetal-derived cells invade maternal decidua and alter the structure of uterine spiral arteries, contributing to establishment of a low-resistance placental circulation. Which cell population performs this remodeling?",
+   "choices": {
+    "A": "Extravillous trophoblasts",
+    "B": "Amniotic epithelial cells",
+    "C": "Maternal decidual macrophages alone",
+    "D": "Villous fetal endothelial cells"
+   },
+   "key": "A",
+   "rationale": "**<u>Extravillous trophoblasts</u>** invade decidua and spiral arteries, participating in remodeling maternal vessels to support uteroplacental perfusion.",
+   "perChoice": {
+    "A": "Correct. Extravillous trophoblasts are the principal fetal-derived invasive cells.",
+    "B": "Amniotic epithelium lines the amniotic cavity.",
+    "C": "Maternal immune cells contribute to remodeling but are not the fetal-derived cell type described.",
+    "D": "Fetal endothelial cells line the fetal placental vessels."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1286",
+   "edition": "MOCK-RECALLS",
+   "item": 1286,
+   "discipline": "Physiology",
+   "topic": "Placental glucose GLUT1 facilitated diffusion",
+   "stem": "In an isolated perfused placenta, glucose moves from the maternal compartment into the fetal compartment down its concentration gradient. Transport is saturable but does not depend directly on sodium cotransport or ATP hydrolysis. Which transport protein predominates in this exchange?",
+   "choices": {
+    "A": "SGLT1",
+    "B": "GLUT1",
+    "C": "Na+/K+-ATPase",
+    "D": "Aquaporin 1"
+   },
+   "key": "B",
+   "rationale": "**<u>GLUT1</u>** supports facilitated glucose transport across placental trophoblast membranes, permitting maternal-to-fetal transfer along concentration gradients.",
+   "perChoice": {
+    "A": "SGLT1 couples glucose movement to sodium in selected absorptive epithelia.",
+    "B": "Correct. GLUT1 mediates facilitated diffusion of glucose.",
+    "C": "Na+/K+-ATPase establishes ionic gradients but does not directly transport glucose.",
+    "D": "Aquaporin 1 transports water."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1287",
+   "edition": "MOCK-RECALLS",
+   "item": 1287,
+   "discipline": "Physiology",
+   "topic": "Placental estriol fetal adrenal precursor pathway",
+   "stem": "In fetal-placental steroid metabolism, a major estrogen precursor is supplied by the fetal adrenal cortex and further modified in the fetal liver before placental aromatization. Which estrogen is especially characteristic of this cooperative pathway?",
+   "choices": {
+    "A": "Estrone",
+    "B": "Estradiol",
+    "C": "Ethinyl estradiol",
+    "D": "Estriol"
+   },
+   "key": "D",
+   "rationale": "**<u>Estriol</u>** synthesis during pregnancy relies substantially on fetal adrenal DHEA sulfate, fetal hepatic 16α-hydroxylation, and subsequent placental conversion.",
+   "perChoice": {
+    "A": "Estrone can be produced by aromatization of androstenedione.",
+    "B": "Estradiol can be produced through pathways not requiring this characteristic fetal hepatic modification.",
+    "C": "Ethinyl estradiol is a synthetic estrogen.",
+    "D": "Correct. Estriol is a major product of fetal-placental steroid cooperation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1288",
+   "edition": "MOCK-RECALLS",
+   "item": 1288,
+   "discipline": "Anatomy",
+   "topic": "Mesosalpinx broad ligament uterine tube support",
+   "stem": "During a pelvic dissection, a fold of the broad ligament immediately inferior to the uterine tube is separated from the larger portion adjacent to the uterus. Which anatomical subdivision is this tubal mesentery?",
+   "choices": {
+    "A": "Mesovarium",
+    "B": "Mesometrium",
+    "C": "Mesosalpinx",
+    "D": "Suspensory ligament of ovary"
+   },
+   "key": "C",
+   "rationale": "**<u>The mesosalpinx</u>** is the portion of the broad ligament associated with the uterine tube.",
+   "perChoice": {
+    "A": "The mesovarium attaches the ovary to the broad ligament.",
+    "B": "The mesometrium comprises the larger portion adjacent to the uterus.",
+    "C": "Correct. Mesosalpinx supports the uterine tube.",
+    "D": "The ovarian suspensory ligament extends toward the lateral pelvic wall and carries ovarian vessels."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1289",
+   "edition": "MOCK-RECALLS",
+   "item": 1289,
+   "discipline": "Histology",
+   "topic": "Corpus albicans hyalinized fibrotic luteal remnant",
+   "stem": "An ovarian section shows an irregular pale eosinophilic acellular scar at the site of a previously active steroid-secreting structure. The patient is not pregnant. Which structure is represented by the scar?",
+   "choices": {
+    "A": "Atretic primordial follicle",
+    "B": "Corpus albicans",
+    "C": "Zona pellucida",
+    "D": "Theca interna"
+   },
+   "key": "B",
+   "rationale": "**<u>The corpus albicans</u>** is the fibrous, hyalinized remnant of an involuted corpus luteum.",
+   "perChoice": {
+    "A": "Atretic follicles undergo degeneration but are not the characteristic regressed luteal scar.",
+    "B": "Correct. Regression of the corpus luteum produces this scar.",
+    "C": "Zona pellucida surrounds an oocyte.",
+    "D": "Theca interna is a viable steroid-producing follicular layer."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1290",
+   "edition": "MOCK-RECALLS",
+   "item": 1290,
+   "discipline": "Pharmacology",
+   "topic": "Aromatase inhibition estrogen feedback postmenopausal tissue",
+   "stem": "A compound reduces estrogen production in cultured adipose stromal cells while leaving 5α-reductase function unchanged. The blocked enzyme normally performs ring aromatization of androgens. Which conversion is directly inhibited?",
+   "choices": {
+    "A": "Testosterone to dihydrotestosterone",
+    "B": "Cholesterol to pregnenolone",
+    "C": "Progesterone to 17-hydroxyprogesterone",
+    "D": "Androstenedione to estrone"
+   },
+   "key": "D",
+   "rationale": "**<u>Aromatase (CYP19A1)</u>** converts androgen precursors to estrogens, including androstenedione to estrone and testosterone to estradiol.",
+   "perChoice": {
+    "A": "5α-reductase catalyzes this androgen conversion.",
+    "B": "Cholesterol side-chain cleavage produces pregnenolone.",
+    "C": "17α-hydroxylase produces 17-hydroxylated steroids.",
+    "D": "Correct. Aromatase converts androstenedione into estrone."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1291",
+   "edition": "MOCK-RECALLS",
+   "item": 1291,
+   "discipline": "Embryology",
+   "topic": "Urogenital sinus distal vaginal development sinovaginal bulbs",
+   "stem": "A developmental model shows failure of the sinovaginal bulbs to proliferate and form the vaginal plate. Which embryonic tissue normally gives rise to these bulbs?",
+   "choices": {
+    "A": "Endoderm of urogenital sinus",
+    "B": "Intermediate mesoderm of metanephros",
+    "C": "Neural crest",
+    "D": "Ectoderm of genital tubercle"
+   },
+   "key": "A",
+   "rationale": "**<u>Sinovaginal bulbs</u>** develop from the urogenital sinus endoderm and contribute to formation of the vaginal plate and lower vaginal structures.",
+   "perChoice": {
+    "A": "Correct. Sinovaginal bulbs arise from the urogenital sinus.",
+    "B": "Metanephric mesenchyme forms renal nephrons.",
+    "C": "Neural crest contributes to several neural and mesenchymal structures.",
+    "D": "Genital tubercle contributes to external genital development."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1292",
+   "edition": "MOCK-RECALLS",
+   "item": 1292,
+   "discipline": "Pathology",
+   "topic": "Endometriosis ectopic endometrial glands stroma hemosiderin",
+   "stem": "A pelvic implant excised from a patient with recurrent cyclic pelvic pain contains glands surrounded by endometrial-type stroma and macrophages containing hemosiderin. Which pathologic process is identified?",
+   "choices": {
+    "A": "Endometrial intraepithelial neoplasia",
+    "B": "Adenomyosis within uterine myometrium",
+    "C": "Endometriosis",
+    "D": "Serous epithelial implant lacking endometrial stroma"
+   },
+   "key": "C",
+   "rationale": "**<u>Endometriosis</u>** consists of endometrial-type glands and stroma outside the uterine endometrium, often accompanied by evidence of recurrent bleeding.",
+   "perChoice": {
+    "A": "Endometrial intraepithelial neoplasia involves atypical glandular proliferation in the endometrium.",
+    "B": "Adenomyosis occurs within the myometrium.",
+    "C": "Correct. The ectopic pelvic implant demonstrates endometriosis.",
+    "D": "Serous implants do not characteristically contain endometrial glands and stroma together."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1293",
+   "edition": "MOCK-RECALLS",
+   "item": 1293,
+   "discipline": "Anatomy",
+   "topic": "Pudendal nerve ischial spine sacrospinous relation",
+   "stem": "A regional anesthetic is directed toward a nerve as it passes near the ischial spine before entering the lesser sciatic foramen. The goal is to interrupt somatic sensation from much of the perineum. Which nerve is targeted?",
+   "choices": {
+    "A": "Pudendal nerve",
+    "B": "Obturator nerve",
+    "C": "Femoral nerve",
+    "D": "Superior gluteal nerve"
+   },
+   "key": "A",
+   "rationale": "**<u>The pudendal nerve</u>** leaves the pelvis through the greater sciatic foramen, passes near the ischial spine and sacrospinous ligament, then enters the perineum through the lesser sciatic foramen.",
+   "perChoice": {
+    "A": "Correct. Its course and perineal somatic distribution fit the description.",
+    "B": "Obturator nerve travels through the obturator canal.",
+    "C": "Femoral nerve travels beneath the inguinal ligament.",
+    "D": "Superior gluteal nerve passes above piriformis into the gluteal region."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1294",
+   "edition": "MOCK-RECALLS",
+   "item": 1294,
+   "discipline": "Histology",
+   "topic": "Mammary lipid secretion apocrine membrane budding",
+   "stem": "Electron microscopy of a lactating mammary gland shows large intracellular lipid droplets budding from the apical surface of secretory epithelial cells surrounded by a small rim of plasma membrane. Which secretory mechanism produces these milk fat globules?",
+   "choices": {
+    "A": "Merocrine exocytosis of soluble protein",
+    "B": "Holocrine cell disintegration",
+    "C": "Apocrine-like secretion",
+    "D": "Transcytosis of immunoglobulin"
+   },
+   "key": "C",
+   "rationale": "**<u>Milk lipid secretion</u>** uses an apocrine-like mechanism, in which lipid droplets bud from the apical membrane as membrane-enclosed milk fat globules.",
+   "perChoice": {
+    "A": "Soluble milk proteins are largely released by exocytosis.",
+    "B": "Holocrine secretion entails destruction of the entire cell.",
+    "C": "Correct. Droplets acquire membrane during apical budding.",
+    "D": "Immunoglobulin transcytosis is a distinct transport pathway."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1295",
+   "edition": "MOCK-RECALLS",
+   "item": 1295,
+   "discipline": "Biostatistics",
+   "topic": "Prospective trial assessor blinding observer bias",
+   "stem": "In a rehabilitation study, participants know which intervention they received because the treatments are visually distinct. However, investigators arrange for the person scoring a subjective functional outcome to remain unaware of group assignment. Which threat is reduced most directly?",
+   "choices": {
+    "A": "Confounding by indication before randomization",
+    "B": "Selection of nonrepresentative participants",
+    "C": "Loss to follow-up from adverse effects",
+    "D": "Differential outcome assessment bias"
+   },
+   "key": "D",
+   "rationale": "**<u>Assessor blinding</u>** limits the influence of knowledge of treatment assignment on measurement and interpretation of outcomes.",
+   "perChoice": {
+    "A": "Allocation and study design address baseline confounding.",
+    "B": "Sampling methods influence representativeness.",
+    "C": "Blinding the assessor does not directly prevent participant attrition.",
+    "D": "Correct. Masking the assessor reduces differential assessment."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1296",
+   "edition": "MOCK-RECALLS",
+   "item": 1296,
+   "discipline": "Behavioral Science",
+   "topic": "Self serving attribution success internal failure external",
+   "stem": "After receiving high marks in a course, a learner attributes the result to personal skill. When receiving low marks in another course, the learner attributes the result entirely to unfair grading, despite similar study habits. Which attributional pattern is illustrated?",
+   "choices": {
+    "A": "Fundamental attribution error",
+    "B": "Self-serving bias",
+    "C": "Hindsight bias",
+    "D": "Actor-observer bias"
+   },
+   "key": "B",
+   "rationale": "**<u>Self-serving bias</u>** refers to attributing favorable outcomes to internal qualities and unfavorable outcomes to external circumstances.",
+   "perChoice": {
+    "A": "Fundamental attribution error involves overemphasizing dispositional explanations for others' behavior.",
+    "B": "Correct. Success is attributed internally, failure externally.",
+    "C": "Hindsight bias overstates the predictability of outcomes after they occur.",
+    "D": "Actor-observer bias concerns differing explanations of one's own versus others' behavior."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

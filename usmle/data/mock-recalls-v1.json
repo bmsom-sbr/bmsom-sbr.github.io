@@ -21865,6 +21865,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-917",
+   "edition": "MOCK-RECALLS",
+   "item": 917,
+   "discipline": "Cardiovascular Physiology",
+   "topic": "Atrial contraction contribution to late filling",
+   "stem": "A patient with a stiff hypertrophied left ventricle develops atrial fibrillation. Mean heart rate is unchanged, but ventricular filling and exercise tolerance worsen. Loss of which component of diastolic filling best explains the immediate hemodynamic deterioration?",
+   "choices": {
+    "A": "Active atrial contraction",
+    "B": "Early passive ventricular filling",
+    "C": "Isovolumetric relaxation",
+    "D": "Ventricular ejection"
+   },
+   "key": "A",
+   "rationale": "**<u>Atrial contraction</u>** contributes to late ventricular filling; its contribution becomes more important when ventricular compliance is reduced.",
+   "perChoice": {
+    "A": "Correct. Loss of coordinated atrial systole reduces late filling.",
+    "B": "Passive filling can remain present despite atrial fibrillation.",
+    "C": "Isovolumetric relaxation precedes ventricular filling.",
+    "D": "Ejection occurs during systole, not during diastolic filling."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-918",
+   "edition": "MOCK-RECALLS",
+   "item": 918,
+   "discipline": "Pathology",
+   "topic": "Nonbacterial thrombotic endocarditis vegetation composition",
+   "stem": "A patient with metastatic adenocarcinoma develops small vegetations along cardiac valve closure lines. Histology shows bland deposits without microorganisms or substantial inflammatory infiltrates. What is the principal composition of these vegetations?",
+   "choices": {
+    "A": "Calcium and elastin",
+    "B": "Neutrophils and bacteria",
+    "C": "Platelets and fibrin",
+    "D": "Cholesterol and foam cells"
+   },
+   "key": "C",
+   "rationale": "**<u>Nonbacterial thrombotic endocarditis</u>** involves sterile platelet-fibrin vegetations, often associated with hypercoagulable states.",
+   "perChoice": {
+    "A": "Valvular calcification is a different lesion.",
+    "B": "Infective endocarditis commonly includes microorganisms and inflammation.",
+    "C": "Correct. The vegetations are bland thrombotic deposits.",
+    "D": "Cholesterol and foam cells characterize atherosclerotic lesions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-919",
+   "edition": "MOCK-RECALLS",
+   "item": 919,
+   "discipline": "Cardiovascular Physiology",
+   "topic": "Pulsus paradoxus ventricular interdependence",
+   "stem": "A patient with a large pericardial effusion has an exaggerated inspiratory fall in systolic blood pressure. Within the constrained pericardial space, increased right ventricular filling during inspiration compromises left ventricular filling. Which septal motion contributes to this finding?",
+   "choices": {
+    "A": "Interatrial septum moves toward right atrium",
+    "B": "Interventricular septum shifts toward left ventricle",
+    "C": "Interventricular septum shifts toward right ventricle",
+    "D": "Aortic annulus moves toward left atrium"
+   },
+   "key": "B",
+   "rationale": "**<u>Ventricular interdependence</u>** during cardiac tamponade can cause inspiratory right ventricular expansion at the expense of left ventricular filling, including leftward septal displacement.",
+   "perChoice": {
+    "A": "The interatrial septum is not the main structure mediating this ventricular constraint.",
+    "B": "Correct. Leftward displacement reduces left ventricular diastolic space.",
+    "C": "Rightward septal motion would not account for compression of left ventricular filling.",
+    "D": "Aortic annular motion is not the principal mechanism described."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-920",
+   "edition": "MOCK-RECALLS",
+   "item": 920,
+   "discipline": "Pharmacology",
+   "topic": "Class III antiarrhythmic QT prolongation",
+   "stem": "A potassium-channel blocking antiarrhythmic prolongs ventricular action potential duration. Which electrocardiographic interval is most directly prolonged as a result of delayed ventricular repolarization?",
+   "choices": {
+    "A": "PR interval",
+    "B": "RR interval",
+    "C": "P-wave duration",
+    "D": "QT interval"
+   },
+   "key": "D",
+   "rationale": "**<u>Delayed ventricular repolarization</u>** with many class III antiarrhythmics prolongs the QT interval.",
+   "perChoice": {
+    "A": "PR primarily reflects atrioventricular conduction.",
+    "B": "RR reflects the interval between successive ventricular depolarizations.",
+    "C": "P-wave duration reflects atrial depolarization.",
+    "D": "Correct. QT duration includes ventricular depolarization and repolarization."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-921",
+   "edition": "MOCK-RECALLS",
+   "item": 921,
+   "discipline": "Anatomy",
+   "topic": "Moderator band right ventricular conduction",
+   "stem": "A muscular trabeculation crosses the right ventricular cavity from the interventricular septum toward the anterior papillary muscle. Which conduction structure commonly travels within this trabeculation?",
+   "choices": {
+    "A": "Right bundle branch fibers",
+    "B": "Left posterior fascicle",
+    "C": "Atrioventricular nodal artery",
+    "D": "Left bundle branch fibers"
+   },
+   "key": "A",
+   "rationale": "**<u>Moderator band</u>** carries right bundle branch components toward the anterior papillary muscle and right ventricular free wall.",
+   "perChoice": {
+    "A": "Correct. The septomarginal trabecula carries part of the right bundle conduction pathway.",
+    "B": "The left posterior fascicle courses within the left ventricular conduction system.",
+    "C": "The AV nodal artery supplies the AV node but is not the conduction structure in the trabecula.",
+    "D": "Left bundle branch fibers supply the left ventricle."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-922",
+   "edition": "MOCK-RECALLS",
+   "item": 922,
+   "discipline": "Biochemistry",
+   "topic": "Cardiac troponin C calcium binding",
+   "stem": "Calcium released into the cytosol during cardiomyocyte activation binds a troponin subunit to permit crossbridge formation. Which subunit directly binds calcium?",
+   "choices": {
+    "A": "Troponin I",
+    "B": "Troponin C",
+    "C": "Troponin T",
+    "D": "Tropomyosin"
+   },
+   "key": "B",
+   "rationale": "**<u>Troponin C</u>** binds calcium, triggering conformational changes that allow myosin-actin interaction.",
+   "perChoice": {
+    "A": "Troponin I is the inhibitory subunit.",
+    "B": "Correct. Troponin C is the calcium-binding subunit.",
+    "C": "Troponin T binds tropomyosin.",
+    "D": "Tropomyosin regulates exposure of actin-binding sites but is not the calcium-binding troponin subunit."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-923",
+   "edition": "MOCK-RECALLS",
+   "item": 923,
+   "discipline": "Microbiology",
+   "topic": "HACEK endocarditis fastidious growth",
+   "stem": "A blood culture from a patient with indolent infective endocarditis grows a small, fastidious gram-negative coccobacillus associated with the oral flora. The isolate is identified as Aggregatibacter actinomycetemcomitans. Which category of organisms includes this species?",
+   "choices": {
+    "A": "Enterobacterales",
+    "B": "Mycobacteria",
+    "C": "HACEK organisms",
+    "D": "Mycoplasmas"
+   },
+   "key": "C",
+   "rationale": "**<u>HACEK organisms</u>** are fastidious gram-negative bacteria associated with infective endocarditis, including Aggregatibacter species.",
+   "perChoice": {
+    "A": "Enterobacterales comprise a different taxonomic grouping of gram-negative rods.",
+    "B": "Mycobacteria have characteristic acid-fast envelopes.",
+    "C": "Correct. Aggregatibacter belongs to the HACEK grouping.",
+    "D": "Mycoplasmas lack a cell wall."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-924",
+   "edition": "MOCK-RECALLS",
+   "item": 924,
+   "discipline": "Pathology",
+   "topic": "Myocardial contraction band necrosis",
+   "stem": "A myocardial specimen following reperfusion of an ischemic region contains intensely eosinophilic transverse bands within injured myocytes. Which cellular process contributes to this contraction band appearance?",
+   "choices": {
+    "A": "Failure to synthesize glycogen",
+    "B": "Depletion of extracellular collagen",
+    "C": "Reduced intracellular sodium",
+    "D": "Calcium overload causing hypercontraction"
+   },
+   "key": "D",
+   "rationale": "**<u>Contraction band necrosis</u>** may develop with reperfusion injury, in part through intracellular calcium overload and marked sarcomere hypercontraction.",
+   "perChoice": {
+    "A": "Glycogen depletion does not directly form contraction bands.",
+    "B": "Extracellular collagen depletion is not the direct sarcomere mechanism.",
+    "C": "Reduced sodium is not the key mechanism described.",
+    "D": "Correct. Calcium overload can drive hypercontraction of injured myocytes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-925",
+   "edition": "MOCK-RECALLS",
+   "item": 925,
+   "discipline": "Endocrinology",
+   "topic": "Growth hormone pulse sleep association",
+   "stem": "Serial blood sampling over 24 hours in a healthy adolescent reveals several growth hormone concentration peaks. A prominent increase is associated with which physiologic state?",
+   "choices": {
+    "A": "Early slow-wave sleep",
+    "B": "Sustained hyperglycemia",
+    "C": "REM deprivation during daytime",
+    "D": "Acute oral glucose loading"
+   },
+   "key": "A",
+   "rationale": "**<u>Growth hormone secretion</u>** is pulsatile, with a prominent pulse commonly associated with early slow-wave sleep.",
+   "perChoice": {
+    "A": "Correct. Major GH secretion often occurs in association with deep non-REM sleep.",
+    "B": "Hyperglycemia generally suppresses GH release in normal physiology.",
+    "C": "REM deprivation does not explain the characteristic slow-wave-associated pulse.",
+    "D": "Oral glucose normally suppresses GH secretion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-926",
+   "edition": "MOCK-RECALLS",
+   "item": 926,
+   "discipline": "Neuroanatomy",
+   "topic": "Thalamic reticular nucleus inhibitory gating",
+   "stem": "An experimental tracing study identifies a thin shell of GABAergic neurons around the lateral thalamus. These neurons receive collateral activity from thalamocortical and corticothalamic axons and project back to thalamic relay nuclei. Which nucleus is described?",
+   "choices": {
+    "A": "Anterior thalamic",
+    "B": "Mediodorsal thalamic",
+    "C": "Thalamic reticular",
+    "D": "Ventral lateral"
+   },
+   "key": "C",
+   "rationale": "**<u>Thalamic reticular nucleus</u>** comprises inhibitory GABAergic neurons that regulate activity in thalamic relay circuits.",
+   "perChoice": {
+    "A": "Anterior nuclei participate in limbic circuits.",
+    "B": "Mediodorsal thalamus connects with prefrontal and limbic regions.",
+    "C": "Correct. The reticular nucleus provides inhibitory gating of thalamic relays.",
+    "D": "Ventral lateral nuclei participate in motor relay circuits."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-927",
+   "edition": "MOCK-RECALLS",
+   "item": 927,
+   "discipline": "Physiology",
+   "topic": "Collecting duct water permeability nephrogenic DI",
+   "stem": "An animal model has a pathogenic variant affecting a collecting duct water channel. During dehydration, vasopressin concentrations rise appropriately, but the tubular lumen remains poorly permeable to water. Which apical channel is most directly implicated?",
+   "choices": {
+    "A": "Aquaporin-1",
+    "B": "Aquaporin-2",
+    "C": "Aquaporin-3",
+    "D": "Aquaporin-4"
+   },
+   "key": "B",
+   "rationale": "**<u>Aquaporin-2</u>** is inserted into the apical membrane of collecting duct principal cells in response to V2 signaling, enabling water reabsorption.",
+   "perChoice": {
+    "A": "AQP1 is abundant in proximal tubules and descending thin limbs.",
+    "B": "Correct. AQP2 is the vasopressin-regulated apical water channel.",
+    "C": "AQP3 is predominantly basolateral in collecting duct principal cells.",
+    "D": "AQP4 is also found in basolateral water transport pathways."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-928",
+   "edition": "MOCK-RECALLS",
+   "item": 928,
+   "discipline": "Pathology",
+   "topic": "Endometrial hyperplasia unopposed estrogen",
+   "stem": "A patient with chronic anovulation has an endometrial biopsy showing increased gland-to-stroma ratio without cytologic atypia. Which endocrine exposure most directly promotes this change?",
+   "choices": {
+    "A": "Sustained progesterone without estrogen",
+    "B": "Reduced gonadotropin secretion alone",
+    "C": "Excessive luteal progesterone",
+    "D": "Estrogen stimulation without adequate progesterone"
+   },
+   "key": "D",
+   "rationale": "**<u>Unopposed estrogen</u>** promotes endometrial gland proliferation when the normal progesterone-mediated differentiation and restraint are absent.",
+   "perChoice": {
+    "A": "Progesterone generally opposes estrogen-driven proliferation.",
+    "B": "Reduced gonadotropins by themselves do not explain chronic unopposed estrogen.",
+    "C": "Progesterone favors secretory differentiation rather than proliferative hyperplasia.",
+    "D": "Correct. Chronic anovulation can prevent adequate luteal progesterone exposure."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-929",
+   "edition": "MOCK-RECALLS",
+   "item": 929,
+   "discipline": "Embryology",
+   "topic": "Aortic arch sixth pulmonary artery contribution",
+   "stem": "An embryologic vascular tracing study identifies a pharyngeal arch artery that contributes to proximal pulmonary arteries on both sides and to a left-sided fetal shunt. Which arch artery is being traced?",
+   "choices": {
+    "A": "Sixth",
+    "B": "First",
+    "C": "Second",
+    "D": "Third"
+   },
+   "key": "A",
+   "rationale": "**<u>Sixth aortic arch arteries</u>** contribute to proximal pulmonary arteries; the distal left sixth arch forms the ductus arteriosus.",
+   "perChoice": {
+    "A": "Correct. The sixth arches contribute to pulmonary arterial structures.",
+    "B": "The first arch contributes in part to maxillary arterial structures.",
+    "C": "The second arch has hyoid and stapedial artery remnants.",
+    "D": "The third arch contributes to the common carotids and proximal internal carotids."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-930",
+   "edition": "MOCK-RECALLS",
+   "item": 930,
+   "discipline": "Hematology",
+   "topic": "Hereditary spherocytosis surface-to-volume ratio",
+   "stem": "Erythrocytes from a patient with a membrane cytoskeletal defect lose small portions of membrane during splenic passage. Their volumes are initially relatively preserved. Which geometric change makes the resulting cells less deformable?",
+   "choices": {
+    "A": "Increased surface area at fixed volume",
+    "B": "Decreased intracellular hemoglobin",
+    "C": "Increased surface-to-volume ratio",
+    "D": "Decreased surface-to-volume ratio"
+   },
+   "key": "D",
+   "rationale": "**<u>Hereditary spherocytosis</u>** involves loss of membrane surface area relative to volume, producing rounded cells with reduced deformability.",
+   "perChoice": {
+    "A": "Increasing area at fixed volume would improve membrane reserve.",
+    "B": "Hemoglobin reduction is not the geometric change responsible here.",
+    "C": "A larger surface-to-volume ratio allows more deformation.",
+    "D": "Correct. Loss of surface area relative to volume promotes spherocyte formation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-931",
+   "edition": "MOCK-RECALLS",
+   "item": 931,
+   "discipline": "Immunology",
+   "topic": "CD16 antibody-dependent cellular cytotoxicity",
+   "stem": "An NK cell binds IgG molecules coating a target cell and triggers release of cytotoxic granules. Which NK-cell receptor recognizes the Fc region of these antibodies?",
+   "choices": {
+    "A": "CD4",
+    "B": "CD28",
+    "C": "CD16",
+    "D": "CD40"
+   },
+   "key": "C",
+   "rationale": "**<u>CD16 (Fc gamma receptor III)</u>** supports NK-cell antibody-dependent cellular cytotoxicity by binding target-associated IgG.",
+   "perChoice": {
+    "A": "CD4 recognizes MHC class II as a T-cell coreceptor.",
+    "B": "CD28 mediates T-cell costimulation.",
+    "C": "Correct. CD16 binds the Fc portion of IgG.",
+    "D": "CD40 participates in antigen-presenting cell and B-cell activation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-932",
+   "edition": "MOCK-RECALLS",
+   "item": 932,
+   "discipline": "Pharmacology",
+   "topic": "Dopamine agonist apomorphine rescue",
+   "stem": "A rapidly acting Parkinson disease medication directly stimulates dopamine receptors and can temporarily improve motor function without requiring conversion to dopamine. Which drug has this direct agonist mechanism?",
+   "choices": {
+    "A": "Carbidopa",
+    "B": "Apomorphine",
+    "C": "Entacapone",
+    "D": "Amantadine"
+   },
+   "key": "B",
+   "rationale": "**<u>Apomorphine</u>** is a direct dopamine receptor agonist used in selected settings for intermittent motor fluctuations.",
+   "perChoice": {
+    "A": "Carbidopa inhibits peripheral aromatic L-amino acid decarboxylase.",
+    "B": "Correct. Apomorphine directly activates dopamine receptors.",
+    "C": "Entacapone inhibits peripheral COMT.",
+    "D": "Amantadine has mechanisms including NMDA receptor antagonism and dopaminergic effects but is not the direct agonist identified."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-933",
+   "edition": "MOCK-RECALLS",
+   "item": 933,
+   "discipline": "Hematology",
+   "topic": "Factor VII half-life early warfarin PT",
+   "stem": "A coagulation study is performed soon after initiation of a vitamin K antagonist. The prothrombin time changes before concentrations of most other vitamin K-dependent procoagulant factors decline substantially. Which factor's short plasma half-life contributes importantly to this early change?",
+   "choices": {
+    "A": "Factor VII",
+    "B": "Factor II",
+    "C": "Factor IX",
+    "D": "Factor X"
+   },
+   "key": "A",
+   "rationale": "**<u>Factor VII</u>** has a relatively short half-life and contributes importantly to the early PT/INR response to vitamin K antagonism.",
+   "perChoice": {
+    "A": "Correct. Factor VII falls relatively rapidly.",
+    "B": "Prothrombin has a longer half-life.",
+    "C": "Factor IX is part of the intrinsic pathway and generally declines less rapidly.",
+    "D": "Factor X also declines but has a longer half-life than VII."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-934",
+   "edition": "MOCK-RECALLS",
+   "item": 934,
+   "discipline": "Pathology",
+   "topic": "Atherosclerotic plaque thin fibrous cap vulnerability",
+   "stem": "Two atherosclerotic plaques have similar degrees of luminal narrowing. One has a large lipid core, abundant inflammatory cells, and a very thin collagenous cap. Which complication is particularly associated with this morphology?",
+   "choices": {
+    "A": "Stable calcified stenosis without change",
+    "B": "Venous valve fibrosis",
+    "C": "Atrial septal aneurysm",
+    "D": "Fibrous cap rupture with thrombosis"
+   },
+   "key": "D",
+   "rationale": "**<u>Vulnerable atherosclerotic plaques</u>** often have thin fibrous caps, large necrotic lipid cores, and inflammation, predisposing to rupture and thrombosis.",
+   "perChoice": {
+    "A": "A stable plaque generally has a more substantial fibrous cap.",
+    "B": "Venous valve fibrosis is a different pathology.",
+    "C": "Atrial septal aneurysm is unrelated to plaque morphology.",
+    "D": "Correct. Cap disruption exposes thrombogenic material."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-935",
+   "edition": "MOCK-RECALLS",
+   "item": 935,
+   "discipline": "Biostatistics",
+   "topic": "Correlation sign and linear scale invariance",
+   "stem": "A researcher calculates a Pearson correlation of +0.60 between two continuous measurements. Every value of the first variable is converted from meters to centimeters by multiplying by 100. The second variable is unchanged. What is the resulting Pearson correlation?",
+   "choices": {
+    "A": "+0.006",
+    "B": "+0.06",
+    "C": "+0.60",
+    "D": "+1.00"
+   },
+   "key": "C",
+   "rationale": "**<u>Pearson correlation</u>** is dimensionless and unchanged by multiplication of either variable by a positive constant.",
+   "perChoice": {
+    "A": "Correlation is not divided by the unit conversion factor.",
+    "B": "Changing units does not change the correlation magnitude.",
+    "C": "Correct. A positive linear rescaling leaves Pearson correlation unchanged.",
+    "D": "Conversion of units does not create perfect correlation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-936",
+   "edition": "MOCK-RECALLS",
+   "item": 936,
+   "discipline": "Behavioral Science",
+   "topic": "Cognitive dissonance behavior belief mismatch",
+   "stem": "A learner values honesty but knowingly makes a false statement to avoid embarrassment. The learner experiences discomfort and later minimizes the importance of the situation to reconcile the behavior with personal beliefs. Which construct explains the initial discomfort?",
+   "choices": {
+    "A": "Classical conditioning",
+    "B": "Cognitive dissonance",
+    "C": "Countertransference",
+    "D": "Learned helplessness"
+   },
+   "key": "B",
+   "rationale": "**<u>Cognitive dissonance</u>** refers to discomfort caused by inconsistent beliefs, values, or behaviors that motivates efforts to reduce the inconsistency.",
+   "perChoice": {
+    "A": "Classical conditioning involves learned associations between stimuli.",
+    "B": "Correct. The inconsistency between behavior and self-perception produces dissonance.",
+    "C": "Countertransference involves the clinician's emotional responses toward a patient.",
+    "D": "Learned helplessness reflects reduced attempts to exert control following experiences of uncontrollability."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

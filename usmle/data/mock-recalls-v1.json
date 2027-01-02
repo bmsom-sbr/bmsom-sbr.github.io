@@ -32905,6 +32905,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1377",
+   "edition": "MOCK-RECALLS",
+   "item": 1377,
+   "discipline": "Cell Biology",
+   "topic": "Ran GTP nuclear import cargo release",
+   "stem": "A fluorescent protein bearing a nuclear localization sequence binds its transport receptor in the cytosol and enters a nuclear pore. A mutant Ran cannot bind GTP in the nucleus. Which step of transport is most directly impaired?",
+   "choices": {
+    "A": "Binding of a signal peptide to SRP",
+    "B": "Release of cargo from importin in the nucleus",
+    "C": "Cleavage of a mitochondrial targeting sequence",
+    "D": "Assembly of a coat on a Golgi vesicle"
+   },
+   "key": "B",
+   "rationale": "**<u>Ran-GTP</u>** binds nuclear import receptors on the nuclear side of the pore and promotes dissociation of their imported cargo.",
+   "perChoice": {
+    "A": "SRP mediates cotranslational targeting to the endoplasmic reticulum.",
+    "B": "Correct. Nuclear Ran-GTP releases import cargo from importin.",
+    "C": "Mitochondrial targeting is independent of nuclear Ran.",
+    "D": "Golgi vesicle coat assembly uses other small GTPases."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1378",
+   "edition": "MOCK-RECALLS",
+   "item": 1378,
+   "discipline": "Cell Biology",
+   "topic": "AP2 clathrin plasma membrane endocytosis adaptor",
+   "stem": "A cultured cell binds a fluorescent extracellular ligand normally. Mutation of a cytosolic adaptor prevents clustering of the ligand-receptor complex in coated pits of the plasma membrane, although the coat protein itself is present. Which adaptor is most directly implicated?",
+   "choices": {
+    "A": "Kinesin-1",
+    "B": "COPII",
+    "C": "Sec61",
+    "D": "AP-2"
+   },
+   "key": "D",
+   "rationale": "**<u>AP-2</u>** links internalization signals on membrane cargo to clathrin during receptor-mediated endocytosis at the plasma membrane.",
+   "perChoice": {
+    "A": "Kinesin moves cargo along microtubules.",
+    "B": "COPII mediates ER export.",
+    "C": "Sec61 is an ER translocation channel.",
+    "D": "Correct. AP-2 recruits cargo and promotes clathrin-coated pit assembly."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1379",
+   "edition": "MOCK-RECALLS",
+   "item": 1379,
+   "discipline": "Cell Biology",
+   "topic": "Dynamin GTP hydrolysis vesicle scission",
+   "stem": "Electron microscopy of a mutant cell reveals deeply invaginated clathrin-coated pits connected to the cell surface by long narrow membrane necks. Cargo sorting into the pits is normal. Loss of which protein best explains failure to detach the vesicles?",
+   "choices": {
+    "A": "Dynamin",
+    "B": "Dynein",
+    "C": "Tubulin",
+    "D": "Desmin"
+   },
+   "key": "A",
+   "rationale": "**<u>Dynamin</u>** forms a GTP-dependent assembly around the neck of endocytic buds and helps mediate membrane scission.",
+   "perChoice": {
+    "A": "Correct. Impaired dynamin activity leaves endocytic buds attached.",
+    "B": "Dynein is a microtubule motor.",
+    "C": "Tubulin forms microtubules.",
+    "D": "Desmin is a muscle intermediate filament."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1380",
+   "edition": "MOCK-RECALLS",
+   "item": 1380,
+   "discipline": "Cell Biology",
+   "topic": "Calnexin monoglucosylated glycoprotein ER folding quality control",
+   "stem": "A nascent membrane protein in the ER binds a membrane-resident lectin chaperone only while its N-linked oligosaccharide bears a single terminal glucose. Which chaperone is participating in this folding quality-control cycle?",
+   "choices": {
+    "A": "Importin beta",
+    "B": "Hsp90 cytosolic chaperone",
+    "C": "Calnexin",
+    "D": "Clathrin"
+   },
+   "key": "C",
+   "rationale": "**<u>Calnexin</u>** is an ER membrane lectin chaperone that binds monoglucosylated N-linked glycans during glycoprotein folding.",
+   "perChoice": {
+    "A": "Importin beta mediates nuclear transport.",
+    "B": "Cytosolic Hsp90 folds unrelated cytosolic clients.",
+    "C": "Correct. Calnexin recognizes monoglucosylated glycoproteins in the ER.",
+    "D": "Clathrin forms coated vesicles."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1381",
+   "edition": "MOCK-RECALLS",
+   "item": 1381,
+   "discipline": "Cell Biology",
+   "topic": "Protein disulfide isomerase ER thiol exchange",
+   "stem": "A secretory protein acquires several disulfide bonds in the ER, but incorrect pairings prevent it from adopting its native structure. Which ER enzyme permits rearrangement of the bonds through thiol-disulfide exchange?",
+   "choices": {
+    "A": "Prolyl hydroxylase",
+    "B": "Peptidyl transferase",
+    "C": "Protein disulfide isomerase",
+    "D": "Lysyl oxidase"
+   },
+   "key": "C",
+   "rationale": "**<u>Protein disulfide isomerase</u>** catalyzes formation and rearrangement of disulfide bonds within ER-luminal proteins.",
+   "perChoice": {
+    "A": "Prolyl hydroxylase modifies collagen proline residues.",
+    "B": "Peptidyl transferase forms peptide bonds.",
+    "C": "Correct. It rearranges mismatched disulfide bonds.",
+    "D": "Lysyl oxidase promotes extracellular matrix crosslinking."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1382",
+   "edition": "MOCK-RECALLS",
+   "item": 1382,
+   "discipline": "Cell Biology",
+   "topic": "Pex5 receptor peroxisomal PTS1 delivery",
+   "stem": "A soluble enzyme synthesized in the cytosol ends in a serine-lysine-leucine sequence. In a mutant cell, the enzyme remains cytosolic despite the presence of morphologically recognizable peroxisomes. Which receptor normally recognizes this C-terminal sequence?",
+   "choices": {
+    "A": "Mannose-6-phosphate receptor",
+    "B": "Importin alpha",
+    "C": "SRP54",
+    "D": "PEX5"
+   },
+   "key": "D",
+   "rationale": "**<u>PEX5</u>** recognizes the type 1 peroxisomal targeting signal, commonly the C-terminal SKL sequence, and enables matrix protein import.",
+   "perChoice": {
+    "A": "Mannose-6-phosphate receptors sort lysosomal hydrolases.",
+    "B": "Importin alpha recognizes nuclear localization signals.",
+    "C": "SRP54 participates in ER targeting.",
+    "D": "Correct. PEX5 binds PTS1-containing cargo."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1383",
+   "edition": "MOCK-RECALLS",
+   "item": 1383,
+   "discipline": "Cell Biology",
+   "topic": "Mitophagy PINK1 Parkin depolarized mitochondria",
+   "stem": "A mitochondrion loses its inner membrane potential. A kinase that is normally imported and rapidly degraded instead accumulates on its outer membrane and recruits a ubiquitin ligase. Which ligase initiates selective removal of this damaged organelle?",
+   "choices": {
+    "A": "Parkin",
+    "B": "MDM2",
+    "C": "APC/C",
+    "D": "DNA ligase I"
+   },
+   "key": "A",
+   "rationale": "**<u>Parkin</u>** is an E3 ubiquitin ligase recruited by PINK1 signaling on damaged, depolarized mitochondria during mitophagy.",
+   "perChoice": {
+    "A": "Correct. Parkin ubiquitinates outer-membrane targets, promoting mitochondrial turnover.",
+    "B": "MDM2 regulates p53 turnover.",
+    "C": "APC/C regulates cell-cycle protein degradation.",
+    "D": "DNA ligase I joins DNA strands."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1384",
+   "edition": "MOCK-RECALLS",
+   "item": 1384,
+   "discipline": "Genetics",
+   "topic": "RNA interference Argonaute guide strand",
+   "stem": "A small RNA duplex is introduced into a cell. One strand is retained in a protein-containing complex that recognizes complementary messenger RNA and suppresses its expression. Which protein is the central effector of this complex?",
+   "choices": {
+    "A": "DNA polymerase delta",
+    "B": "Argonaute",
+    "C": "Histone H1",
+    "D": "U1 snRNP"
+   },
+   "key": "B",
+   "rationale": "**<u>Argonaute</u>** proteins bind guide RNAs in RNA-induced silencing complexes and mediate sequence-directed repression or cleavage.",
+   "perChoice": {
+    "A": "DNA polymerase delta replicates DNA.",
+    "B": "Correct. Argonaute provides the RNA-guided effector platform.",
+    "C": "Histone H1 organizes linker DNA.",
+    "D": "U1 snRNP recognizes splice donor sites."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1385",
+   "edition": "MOCK-RECALLS",
+   "item": 1385,
+   "discipline": "Genetics",
+   "topic": "Histone H1 linker DNA nucleosome compaction",
+   "stem": "Chromatin reconstitution yields intact nucleosome core particles in a DNA array. Addition of a protein promotes stabilization of DNA at the entry and exit of each core particle and greater array compaction. Which protein is added?",
+   "choices": {
+    "A": "Histone H3",
+    "B": "Histone H1",
+    "C": "Histone H4",
+    "D": "Histone H2B"
+   },
+   "key": "B",
+   "rationale": "**<u>Histone H1</u>** binds linker DNA and nucleosomal entry-exit regions, supporting higher-order chromatin organization.",
+   "perChoice": {
+    "A": "H3 is part of the nucleosome octamer.",
+    "B": "Correct. H1 is the linker histone rather than a core histone.",
+    "C": "H4 is part of the nucleosome octamer.",
+    "D": "H2B forms part of the nucleosome core."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1386",
+   "edition": "MOCK-RECALLS",
+   "item": 1386,
+   "discipline": "Genetics",
+   "topic": "DNA ligase phosphodiester bond sealing lagging strand",
+   "stem": "During in vitro DNA replication, RNA primers are replaced and adjacent DNA segments are fully complementary to the template. The product nonetheless contains single-strand nicks at boundaries between lagging-strand segments. Which enzyme normally seals these nicks?",
+   "choices": {
+    "A": "DNA ligase",
+    "B": "DNA helicase",
+    "C": "DNA primase",
+    "D": "Topoisomerase II"
+   },
+   "key": "A",
+   "rationale": "**<u>DNA ligase</u>** catalyzes formation of a phosphodiester bond between adjacent 3'-hydroxyl and 5'-phosphate ends.",
+   "perChoice": {
+    "A": "Correct. Ligase seals nicks between Okazaki fragments.",
+    "B": "Helicase unwinds duplex DNA.",
+    "C": "Primase synthesizes RNA primers.",
+    "D": "Topoisomerase II changes DNA topology."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1387",
+   "edition": "MOCK-RECALLS",
+   "item": 1387,
+   "discipline": "Genetics",
+   "topic": "RAD51 homology search strand invasion",
+   "stem": "In S phase, a double-strand DNA break is processed to expose single-stranded 3' ends. A recombinase assembles on these ends and promotes invasion of a homologous duplex on the sister chromatid. Which protein performs this step?",
+   "choices": {
+    "A": "RAD51",
+    "B": "DNA ligase IV",
+    "C": "Xeroderma pigmentosum protein A",
+    "D": "O6-methylguanine DNA methyltransferase"
+   },
+   "key": "A",
+   "rationale": "**<u>RAD51</u>** mediates homology searching and strand invasion during homologous recombination repair.",
+   "perChoice": {
+    "A": "Correct. RAD51 promotes pairing of single-stranded DNA with a homologous duplex.",
+    "B": "Ligase IV acts in nonhomologous end joining.",
+    "C": "XPA participates in nucleotide excision repair.",
+    "D": "MGMT directly reverses O6-methylguanine lesions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1388",
+   "edition": "MOCK-RECALLS",
+   "item": 1388,
+   "discipline": "Cell Biology",
+   "topic": "Eukaryotic translation eIF4E cap recognition",
+   "stem": "A reporter mRNA has an intact poly(A) tail and coding sequence but a defective 5' cap structure. Initiation of ordinary cap-dependent translation is reduced. Which initiation factor normally recognizes the cap directly?",
+   "choices": {
+    "A": "eRF1",
+    "B": "eEF2",
+    "C": "eIF4E",
+    "D": "eIF2"
+   },
+   "key": "C",
+   "rationale": "**<u>eIF4E</u>** is the cap-binding component of the eIF4F translation initiation complex.",
+   "perChoice": {
+    "A": "eRF1 recognizes stop codons.",
+    "B": "eEF2 mediates translocation during elongation.",
+    "C": "Correct. eIF4E recognizes the 7-methylguanosine cap.",
+    "D": "eIF2 delivers initiator methionyl-tRNA."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1389",
+   "edition": "MOCK-RECALLS",
+   "item": 1389,
+   "discipline": "Cell Biology",
+   "topic": "Translation elongation eEF2 ribosomal translocation",
+   "stem": "A eukaryotic ribosome forms a peptide bond normally, but the peptidyl-tRNA remains in its pretranslocation position and the next codon cannot enter the decoding site. Which factor normally catalyzes this movement?",
+   "choices": {
+    "A": "eIF2",
+    "B": "eIF4E",
+    "C": "eRF3",
+    "D": "eEF2"
+   },
+   "key": "D",
+   "rationale": "**<u>eEF2</u>** is the GTP-dependent translocase that advances the ribosome along mRNA after peptide bond formation.",
+   "perChoice": {
+    "A": "eIF2 delivers initiator tRNA.",
+    "B": "eIF4E binds the 5' cap during initiation.",
+    "C": "eRF3 participates in termination.",
+    "D": "Correct. eEF2 promotes movement of tRNA and mRNA through the ribosome."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1390",
+   "edition": "MOCK-RECALLS",
+   "item": 1390,
+   "discipline": "Cell Biology",
+   "topic": "Cofilin severing ADP actin filament turnover",
+   "stem": "Time-lapse imaging shows actin filaments at the leading edge of a migrating cell undergo rapid turnover. A protein preferentially binds older ADP-actin-rich regions and promotes filament severing. Which protein has this function?",
+   "choices": {
+    "A": "Myosin light chain kinase",
+    "B": "Cofilin",
+    "C": "Tau",
+    "D": "Dystrophin"
+   },
+   "key": "B",
+   "rationale": "**<u>Cofilin</u>** binds preferentially to ADP-actin-rich filaments and contributes to their severing and turnover.",
+   "perChoice": {
+    "A": "Myosin light-chain kinase regulates myosin activity.",
+    "B": "Correct. Cofilin promotes turnover of aged actin filaments.",
+    "C": "Tau stabilizes microtubules.",
+    "D": "Dystrophin connects actin to a membrane-associated complex in muscle."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1391",
+   "edition": "MOCK-RECALLS",
+   "item": 1391,
+   "discipline": "Cell Biology",
+   "topic": "Phosphatidylserine apoptotic cell membrane externalization",
+   "stem": "A viable cell normally retains phosphatidylserine predominantly on the inner leaflet of its plasma membrane. Early after induction of apoptosis, the lipid becomes detectable on the outer surface despite preservation of membrane integrity. Which process is principally aided by its externalization?",
+   "choices": {
+    "A": "Reassembly of nuclear lamins",
+    "B": "Translation of secretory proteins",
+    "C": "Binding of nuclear import cargo",
+    "D": "Recognition by phagocytic cells"
+   },
+   "key": "D",
+   "rationale": "**<u>Externalized phosphatidylserine</u>** serves as an eat-me signal that helps phagocytes recognize apoptotic cells.",
+   "perChoice": {
+    "A": "Nuclear lamins reassemble at mitotic exit.",
+    "B": "Secretory protein translation occurs on ER-associated ribosomes.",
+    "C": "Nuclear import uses transport receptors and nuclear pores.",
+    "D": "Correct. Surface phosphatidylserine facilitates apoptotic-cell clearance."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1392",
+   "edition": "MOCK-RECALLS",
+   "item": 1392,
+   "discipline": "Cell Biology",
+   "topic": "Claudins paracellular ion selectivity tight junction",
+   "stem": "A polarized epithelial monolayer retains normal membrane transporters but develops altered selectivity of ion movement between adjacent cells. A component of the apical junctional sealing strands is selectively modified. Which protein family directly shapes this paracellular selectivity?",
+   "choices": {
+    "A": "Desmogleins",
+    "B": "Connexins",
+    "C": "Claudins",
+    "D": "Integrins"
+   },
+   "key": "C",
+   "rationale": "**<u>Claudins</u>** form tight-junction strands that regulate the permeability and ion selectivity of the paracellular route.",
+   "perChoice": {
+    "A": "Desmogleins are desmosomal cadherins.",
+    "B": "Connexins form gap junction channels.",
+    "C": "Correct. Claudin composition determines many tight-junction permeability properties.",
+    "D": "Integrins mediate adhesion to matrix or other ligands."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1393",
+   "edition": "MOCK-RECALLS",
+   "item": 1393,
+   "discipline": "Cell Biology",
+   "topic": "Unfolded protein response PERK eIF2alpha phosphorylation",
+   "stem": "An ER stress experiment detects accumulation of misfolded proteins and a rapid reduction in general translation initiation. A sensor kinase acts by phosphorylating a subunit of an initiation factor. Which substrate accounts for the translational attenuation?",
+   "choices": {
+    "A": "Histone H1",
+    "B": "eEF2",
+    "C": "eIF2 alpha",
+    "D": "RNA polymerase I"
+   },
+   "key": "C",
+   "rationale": "**<u>PERK</u>** phosphorylates eIF2 alpha during ER stress, decreasing general translation initiation while allowing selective stress-response translation.",
+   "perChoice": {
+    "A": "Histone H1 participates in chromatin organization.",
+    "B": "eEF2 mediates elongation.",
+    "C": "Correct. eIF2 alpha phosphorylation reduces availability of the initiation ternary complex.",
+    "D": "RNA polymerase I synthesizes major rRNA precursors."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1394",
+   "edition": "MOCK-RECALLS",
+   "item": 1394,
+   "discipline": "Cell Biology",
+   "topic": "Apoptosome Apaf1 caspase 9 activation",
+   "stem": "Cytosolic extracts from apoptotic cells contain released mitochondrial cytochrome c and nucleotide-bound adaptor proteins. Assembly of a multimeric platform leads directly to activation of an initiator caspase. Which caspase is recruited to this platform?",
+   "choices": {
+    "A": "Caspase-9",
+    "B": "Caspase-8",
+    "C": "Caspase-1",
+    "D": "Caspase-4"
+   },
+   "key": "A",
+   "rationale": "**<u>The apoptosome</u>** forms from Apaf-1 and cytochrome c and recruits procaspase-9 in the intrinsic apoptotic pathway.",
+   "perChoice": {
+    "A": "Correct. Caspase-9 is the intrinsic-pathway initiator activated by the apoptosome.",
+    "B": "Caspase-8 is associated with death-receptor signaling.",
+    "C": "Caspase-1 participates in inflammasome-mediated cytokine maturation.",
+    "D": "Caspase-4 participates in noncanonical inflammasome signaling."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1395",
+   "edition": "MOCK-RECALLS",
+   "item": 1395,
+   "discipline": "Biostatistics",
+   "topic": "Prediction interval individual outcome regression",
+   "stem": "A linear regression model predicts a laboratory value from age. At a fixed age, investigators want an interval that accounts for both uncertainty in the fitted mean and the variability of a single future patient's value. Which interval should they report?",
+   "choices": {
+    "A": "Confidence interval for the mean response",
+    "B": "Prediction interval",
+    "C": "Confidence interval for the slope",
+    "D": "Interquartile range of age"
+   },
+   "key": "B",
+   "rationale": "**<u>A prediction interval</u>** for a new observation incorporates uncertainty in the fitted response and individual residual variability.",
+   "perChoice": {
+    "A": "The mean-response confidence interval excludes individual residual variability.",
+    "B": "Correct. A prediction interval addresses a future individual observation.",
+    "C": "The slope interval describes uncertainty in the regression coefficient.",
+    "D": "Age dispersion does not describe the future laboratory outcome."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1396",
+   "edition": "MOCK-RECALLS",
+   "item": 1396,
+   "discipline": "Behavioral Science",
+   "topic": "False consensus effect overestimating agreement with own preference",
+   "stem": "After choosing between two equally available study schedules, participants estimate which schedule their classmates prefer. Regardless of their own choice, participants tend to overestimate the proportion of classmates choosing the same schedule. Which cognitive bias is demonstrated?",
+   "choices": {
+    "A": "Stimulus generalization",
+    "B": "Recency effect",
+    "C": "Hindsight bias",
+    "D": "False consensus effect"
+   },
+   "key": "D",
+   "rationale": "**<u>The false consensus effect</u>** is the tendency to overestimate how frequently other people share one's own beliefs, choices, or preferences.",
+   "perChoice": {
+    "A": "Stimulus generalization is transfer of a learned response to similar stimuli.",
+    "B": "Recency reflects disproportionate influence of recent information.",
+    "C": "Hindsight bias involves judging an outcome as predictable after learning it.",
+    "D": "Correct. False consensus involves overestimating how widely one's own preferences or beliefs are shared."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

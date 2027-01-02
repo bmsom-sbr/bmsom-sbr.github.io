@@ -19945,6 +19945,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-837",
+   "edition": "MOCK-RECALLS",
+   "item": 837,
+   "discipline": "Biochemistry",
+   "topic": "Sphingomyelin phosphocholine head group",
+   "stem": "A membrane lipid is isolated from myelin. Analysis reveals a ceramide backbone linked to a phosphocholine head group. Which lipid is identified?",
+   "choices": {
+    "A": "Sphingomyelin",
+    "B": "Phosphatidylinositol",
+    "C": "Cardiolipin",
+    "D": "Triacylglycerol"
+   },
+   "key": "A",
+   "rationale": "**<u>Sphingomyelin</u>** is a sphingophospholipid composed of ceramide and phosphocholine.",
+   "perChoice": {
+    "A": "Correct. The ceramide-phosphocholine structure identifies sphingomyelin.",
+    "B": "Phosphatidylinositol is a glycerophospholipid with an inositol head group.",
+    "C": "Cardiolipin is a glycerophospholipid enriched in the inner mitochondrial membrane.",
+    "D": "Triacylglycerol has a glycerol backbone esterified to three fatty acids."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-838",
+   "edition": "MOCK-RECALLS",
+   "item": 838,
+   "discipline": "Pathology",
+   "topic": "IgA tissue transglutaminase autoantibody",
+   "stem": "A patient evaluated for chronic diarrhea has small-intestinal villous atrophy with increased intraepithelial lymphocytes. Which enzyme is the principal antigen targeted by the characteristic IgA autoantibody used in serologic screening for this disorder?",
+   "choices": {
+    "A": "Myeloperoxidase",
+    "B": "Glutamate decarboxylase",
+    "C": "Tissue transglutaminase",
+    "D": "Thyroid peroxidase"
+   },
+   "key": "C",
+   "rationale": "**<u>Tissue transglutaminase (TG2)</u>** is the major autoantigen recognized by IgA antibodies in celiac disease.",
+   "perChoice": {
+    "A": "Myeloperoxidase is an antigen associated with certain ANCA-associated vasculitides.",
+    "B": "Glutamate decarboxylase antibodies occur in autoimmune diabetes and other autoimmune conditions.",
+    "C": "Correct. IgA against TG2 is a commonly used celiac disease serologic marker.",
+    "D": "Thyroid peroxidase antibodies are associated with autoimmune thyroid disease."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-839",
+   "edition": "MOCK-RECALLS",
+   "item": 839,
+   "discipline": "Physiology",
+   "topic": "Gastric intrinsic factor ileal receptor uptake",
+   "stem": "An acid-secreting gastric cell produces a glycoprotein essential for absorption of a dietary vitamin. The resulting complex is taken up by receptors at the terminal ileum. Which vitamin is involved?",
+   "choices": {
+    "A": "Vitamin B6",
+    "B": "Vitamin B12",
+    "C": "Vitamin B1",
+    "D": "Vitamin B2"
+   },
+   "key": "B",
+   "rationale": "**<u>Intrinsic factor</u>** binds vitamin B12 and permits receptor-mediated uptake of the complex in the terminal ileum.",
+   "perChoice": {
+    "A": "Pyridoxine does not require intrinsic factor.",
+    "B": "Correct. Cobalamin absorption requires intrinsic factor in the normal physiologic pathway.",
+    "C": "Thiamine has distinct intestinal transport mechanisms.",
+    "D": "Riboflavin is absorbed by specific transporters without intrinsic factor."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-840",
+   "edition": "MOCK-RECALLS",
+   "item": 840,
+   "discipline": "Microbiology",
+   "topic": "Schistosoma egg tissue granulomas",
+   "stem": "A biopsy from a patient with a chronic helminth infection shows granulomas surrounding retained parasite eggs. The immune response is responsible for much of the local tissue fibrosis. Which parasite is particularly associated with this mechanism?",
+   "choices": {
+    "A": "Giardia intestinalis",
+    "B": "Enterobius vermicularis",
+    "C": "Ascaris lumbricoides",
+    "D": "Schistosoma mansoni"
+   },
+   "key": "D",
+   "rationale": "**<u>Schistosome eggs</u>** trapped in host tissues provoke granulomatous inflammation and progressive fibrotic injury.",
+   "perChoice": {
+    "A": "Giardia is a luminal protozoan and does not produce tissue-trapped helminth eggs.",
+    "B": "Enterobius deposits eggs around the perianal region.",
+    "C": "Ascaris may migrate through tissues as larvae but does not characteristically cause egg-centered hepatic granulomas.",
+    "D": "Correct. Schistosoma mansoni eggs can cause granulomatous inflammation in intestinal and hepatic tissues."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-841",
+   "edition": "MOCK-RECALLS",
+   "item": 841,
+   "discipline": "Anatomy",
+   "topic": "Obturator internus lesser sciatic foramen",
+   "stem": "A radiologist follows the tendon of a lateral hip rotator as it exits the pelvis through the lesser sciatic foramen before inserting on the femur. Which muscle has this course?",
+   "choices": {
+    "A": "Obturator internus",
+    "B": "Piriformis",
+    "C": "Gluteus minimus",
+    "D": "Obturator externus"
+   },
+   "key": "A",
+   "rationale": "**<u>Obturator internus</u>** leaves the pelvis through the lesser sciatic foramen and inserts on the medial surface of the greater trochanter.",
+   "perChoice": {
+    "A": "Correct. Its tendon changes direction as it passes through the lesser sciatic foramen.",
+    "B": "Piriformis exits through the greater sciatic foramen.",
+    "C": "Gluteus minimus originates on the external ilium and inserts on the greater trochanter.",
+    "D": "Obturator externus does not take the intrapelvic lesser-sciatic-foramen route."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-842",
+   "edition": "MOCK-RECALLS",
+   "item": 842,
+   "discipline": "Immunology",
+   "topic": "Dendritic cell migration CCR7",
+   "stem": "A dendritic cell captures antigen in the skin and matures, increasing expression of a chemokine receptor guiding migration toward draining lymph nodes. Which receptor responds to CCL19 and CCL21 in this process?",
+   "choices": {
+    "A": "CCR3",
+    "B": "CCR7",
+    "C": "CXCR4",
+    "D": "CX3CR1"
+   },
+   "key": "B",
+   "rationale": "**<u>CCR7</u>** guides mature dendritic cells toward lymphatic and lymph-node chemokines CCL19 and CCL21.",
+   "perChoice": {
+    "A": "CCR3 responds to eotaxins and is associated with eosinophil migration.",
+    "B": "Correct. CCR7 directs migration of mature antigen-presenting dendritic cells to lymph nodes.",
+    "C": "CXCR4 recognizes CXCL12.",
+    "D": "CX3CR1 recognizes fractalkine."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-843",
+   "edition": "MOCK-RECALLS",
+   "item": 843,
+   "discipline": "Pharmacology",
+   "topic": "L-type calcium channel vascular smooth muscle",
+   "stem": "An experimental dihydropyridine decreases calcium entry into arterial smooth muscle during depolarization. Which receptor-independent intracellular consequence most directly reduces contraction?",
+   "choices": {
+    "A": "Increased myosin light chain kinase activity",
+    "B": "Increased calcium-calmodulin binding",
+    "C": "Decreased myosin light chain phosphorylation",
+    "D": "Decreased myosin light chain phosphatase activity"
+   },
+   "key": "C",
+   "rationale": "**<u>Reduced calcium influx</u>** decreases calcium-calmodulin activation of myosin light chain kinase, reducing myosin light chain phosphorylation and smooth muscle contraction.",
+   "perChoice": {
+    "A": "Increased kinase activity would promote contraction.",
+    "B": "Calcium-calmodulin binding falls as calcium availability decreases.",
+    "C": "Correct. Less myosin regulatory light chain phosphorylation reduces contraction.",
+    "D": "Reduced phosphatase activity would tend to maintain phosphorylation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-844",
+   "edition": "MOCK-RECALLS",
+   "item": 844,
+   "discipline": "Pathology",
+   "topic": "Fibrillin microfibril elastic fiber scaffolding",
+   "stem": "A connective tissue disorder involves reduced integrity of extracellular microfibrils and dysregulated growth factor signaling. Which protein is the major structural component of these microfibrils?",
+   "choices": {
+    "A": "Type IV collagen",
+    "B": "Laminin",
+    "C": "Elastin",
+    "D": "Fibrillin-1"
+   },
+   "key": "D",
+   "rationale": "**<u>Fibrillin-1</u>** forms extracellular microfibrils that provide scaffolding for elastic fiber assembly and participate in regulation of growth factor availability.",
+   "perChoice": {
+    "A": "Type IV collagen forms network-like basement membrane structures.",
+    "B": "Laminin is a major basement membrane glycoprotein.",
+    "C": "Elastin forms the core of mature elastic fibers but is distinct from the fibrillin-rich microfibrillar scaffold.",
+    "D": "Correct. Fibrillin-1 is a structural component of extracellular microfibrils."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-845",
+   "edition": "MOCK-RECALLS",
+   "item": 845,
+   "discipline": "Cell Biology",
+   "topic": "Signal peptide recognition particle",
+   "stem": "During translation of an endoplasmic reticulum-destined secreted protein, a ribonucleoprotein binds the emerging hydrophobic signal sequence and pauses translation until the ribosome reaches the ER membrane. Which complex carries out this function?",
+   "choices": {
+    "A": "Signal recognition particle",
+    "B": "Spliceosome",
+    "C": "RNA-induced silencing complex",
+    "D": "Coatomer"
+   },
+   "key": "A",
+   "rationale": "**<u>Signal recognition particle (SRP)</u>** binds nascent ER-targeting signal peptides and directs translating ribosomes to the ER membrane.",
+   "perChoice": {
+    "A": "Correct. SRP recognizes the signal peptide and targets the ribosome to the ER.",
+    "B": "The spliceosome processes intron-containing pre-mRNA.",
+    "C": "RNA-induced silencing complexes mediate RNA-guided gene silencing.",
+    "D": "Coatomer participates in vesicular transport."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-846",
+   "edition": "MOCK-RECALLS",
+   "item": 846,
+   "discipline": "Biochemistry",
+   "topic": "Apolipoprotein B100 LDL receptor binding",
+   "stem": "A hepatocyte takes up circulating LDL through a receptor that binds a structural apolipoprotein on the particle. Which apolipoprotein serves as this ligand?",
+   "choices": {
+    "A": "Apo A-I",
+    "B": "Apo C-II",
+    "C": "Apo B-100",
+    "D": "Apo B-48"
+   },
+   "key": "C",
+   "rationale": "**<u>Apolipoprotein B-100</u>** is the structural apolipoprotein of LDL and serves as an LDL receptor ligand.",
+   "perChoice": {
+    "A": "Apo A-I is a major HDL apolipoprotein and an activator of LCAT.",
+    "B": "Apo C-II activates lipoprotein lipase.",
+    "C": "Correct. Apo B-100 binds LDL receptors and mediates uptake of LDL.",
+    "D": "Apo B-48 is present in chylomicrons and lacks the LDL receptor-binding region of Apo B-100."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-847",
+   "edition": "MOCK-RECALLS",
+   "item": 847,
+   "discipline": "Physiology",
+   "topic": "Epithelial sodium channel electrogenic transport",
+   "stem": "A collecting duct principal cell increases activity of an apical pathway that allows sodium to enter down its electrochemical gradient. Which membrane protein mediates this entry?",
+   "choices": {
+    "A": "Na-K-2Cl cotransporter",
+    "B": "Epithelial sodium channel",
+    "C": "Na-Cl cotransporter",
+    "D": "Sodium glucose cotransporter 2"
+   },
+   "key": "B",
+   "rationale": "**<u>Epithelial sodium channel (ENaC)</u>** mediates electrogenic sodium entry across the apical membrane of collecting duct principal cells.",
+   "perChoice": {
+    "A": "NKCC2 mediates sodium, potassium, and chloride uptake in the thick ascending limb.",
+    "B": "Correct. ENaC is an apical sodium-selective channel in principal cells.",
+    "C": "NCC is expressed in the distal convoluted tubule.",
+    "D": "SGLT2 mediates proximal tubular sodium-coupled glucose reabsorption."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-848",
+   "edition": "MOCK-RECALLS",
+   "item": 848,
+   "discipline": "Embryology",
+   "topic": "Diaphragm septum transversum origin",
+   "stem": "A developmental tracing study shows mesenchymal cells contributing to the central tendon of the diaphragm. Which embryonic structure supplies much of this component?",
+   "choices": {
+    "A": "Pleuroperitoneal membranes",
+    "B": "Esophageal mesentery",
+    "C": "Cervical somites",
+    "D": "Septum transversum"
+   },
+   "key": "D",
+   "rationale": "**<u>Septum transversum</u>** contributes substantially to the central tendon of the diaphragm.",
+   "perChoice": {
+    "A": "Pleuroperitoneal membranes contribute to closure of the pericardioperitoneal canals.",
+    "B": "The dorsal mesentery of the esophagus contributes to the crura.",
+    "C": "Myoblasts from cervical somites contribute to muscular portions of the diaphragm.",
+    "D": "Correct. Septum transversum is the major source of the central tendon."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-849",
+   "edition": "MOCK-RECALLS",
+   "item": 849,
+   "discipline": "Genetics",
+   "topic": "X chromosome inactivation Barr body count",
+   "stem": "A somatic cell from an individual with a 47,XXX karyotype is examined during interphase. Assuming typical X-chromosome inactivation, how many Barr bodies are expected in the nucleus?",
+   "choices": {
+    "A": "2",
+    "B": "0",
+    "C": "1",
+    "D": "3"
+   },
+   "key": "A",
+   "rationale": "**<u>X-chromosome inactivation</u>** generally leaves one transcriptionally active X per somatic cell; the other two X chromosomes form Barr bodies in a 47,XXX cell.",
+   "perChoice": {
+    "A": "Correct. Two of the three X chromosomes are inactivated.",
+    "B": "Zero Barr bodies would be typical in a cell with only one X chromosome.",
+    "C": "One Barr body is typical in a cell containing two X chromosomes.",
+    "D": "All three X chromosomes would not normally be inactivated."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-850",
+   "edition": "MOCK-RECALLS",
+   "item": 850,
+   "discipline": "Microbiology",
+   "topic": "Pneumocystis fungal cyst beta glucan",
+   "stem": "A fungal pathogen produces severe pulmonary infection in patients with impaired cell-mediated immunity. Its cyst forms contain beta-glucan, and a serum beta-glucan assay can support the diagnosis. Which organism is particularly associated with this presentation?",
+   "choices": {
+    "A": "Histoplasma capsulatum",
+    "B": "Candida albicans",
+    "C": "Aspergillus fumigatus",
+    "D": "Pneumocystis jirovecii"
+   },
+   "key": "D",
+   "rationale": "**<u>Pneumocystis jirovecii</u>** can cause opportunistic pneumonia in patients with impaired cellular immunity, and its cyst wall contains beta-glucan. The assay is supportive, not organism-specific.",
+   "perChoice": {
+    "A": "Histoplasma causes pulmonary or disseminated disease but is not the characteristic cyst-forming opportunist described.",
+    "B": "Candida can cause invasive infection, but true Candida pneumonia is uncommon.",
+    "C": "Aspergillus can cause pulmonary disease with filamentous hyphae rather than Pneumocystis cyst forms.",
+    "D": "Correct. Pneumocystis cyst wall beta-glucan contributes to the test signal."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-851",
+   "edition": "MOCK-RECALLS",
+   "item": 851,
+   "discipline": "Neuroanatomy",
+   "topic": "Pupillary dilation sympathetic effector",
+   "stem": "During a sympathetic response, stimulation of postganglionic fibers causes contraction of radially oriented iris muscle fibers. Which change in pupil diameter follows?",
+   "choices": {
+    "A": "Constriction",
+    "B": "No change",
+    "C": "Dilation",
+    "D": "Alternating constriction and dilation"
+   },
+   "key": "C",
+   "rationale": "**<u>Iris dilator muscle</u>** contracts under sympathetic alpha-1 adrenergic stimulation, producing mydriasis.",
+   "perChoice": {
+    "A": "Pupillary constriction results principally from activation of the circular sphincter muscle.",
+    "B": "Radial muscle contraction changes pupil diameter.",
+    "C": "Correct. Radial iris fibers pull the pupil open.",
+    "D": "Alternation is not the direct response to sustained sympathetic activation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-852",
+   "edition": "MOCK-RECALLS",
+   "item": 852,
+   "discipline": "Histology",
+   "topic": "Epidermal stratum lucidum thick skin",
+   "stem": "A palm skin section shows a thin translucent zone between the stratum granulosum and stratum corneum. This layer is absent or inconspicuous in most thin skin. Which epidermal layer is identified?",
+   "choices": {
+    "A": "Stratum basale",
+    "B": "Stratum lucidum",
+    "C": "Stratum spinosum",
+    "D": "Papillary dermis"
+   },
+   "key": "B",
+   "rationale": "**<u>Stratum lucidum</u>** is a clear layer of flattened cells characteristic of thick skin.",
+   "perChoice": {
+    "A": "Stratum basale is the deepest epidermal layer and contains proliferating keratinocytes.",
+    "B": "Correct. Stratum lucidum lies between granulosum and corneum in thick skin.",
+    "C": "Stratum spinosum lies below the granular layer.",
+    "D": "Papillary dermis is connective tissue beneath the epidermis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-853",
+   "edition": "MOCK-RECALLS",
+   "item": 853,
+   "discipline": "Pathology",
+   "topic": "Basement membrane type IV collagen network",
+   "stem": "A basement membrane protein polymerizes into a sheet-like mesh rather than the rope-like fibrils typical of interstitial connective tissue. Which collagen type has this organization?",
+   "choices": {
+    "A": "Type IV",
+    "B": "Type I",
+    "C": "Type II",
+    "D": "Type III"
+   },
+   "key": "A",
+   "rationale": "**<u>Type IV collagen</u>** forms a network-like scaffold in basement membranes.",
+   "perChoice": {
+    "A": "Correct. Type IV collagen forms a sheet-like network.",
+    "B": "Type I forms strong fibrils in bone, skin, and tendons.",
+    "C": "Type II forms thin fibrils in cartilage.",
+    "D": "Type III forms reticular fibers in many tissues."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-854",
+   "edition": "MOCK-RECALLS",
+   "item": 854,
+   "discipline": "Pharmacology",
+   "topic": "Mirabegron detrusor beta-3 receptor activity",
+   "stem": "An investigational bladder medication activates an adrenergic receptor on detrusor smooth muscle, promoting relaxation during the filling phase. Which receptor is the selective pharmacologic target of mirabegron?",
+   "choices": {
+    "A": "Alpha-1",
+    "B": "Beta-1",
+    "C": "Alpha-2",
+    "D": "Beta-3"
+   },
+   "key": "D",
+   "rationale": "**<u>Mirabegron</u>** activates beta-3 adrenergic receptors and promotes detrusor relaxation during bladder filling.",
+   "perChoice": {
+    "A": "Alpha-1 receptors mediate contraction of smooth muscle in sites such as the bladder outlet.",
+    "B": "Beta-1 receptors primarily mediate cardiac adrenergic responses.",
+    "C": "Alpha-2 receptors commonly inhibit neurotransmitter release and regulate other processes.",
+    "D": "Correct. Beta-3 stimulation promotes relaxation of detrusor smooth muscle."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-855",
+   "edition": "MOCK-RECALLS",
+   "item": 855,
+   "discipline": "Biostatistics",
+   "topic": "Interquartile range calculation",
+   "stem": "A distribution of biomarker values has a first quartile of 12 units, a median of 18 units, and a third quartile of 31 units. What is the interquartile range?",
+   "choices": {
+    "A": "6 units",
+    "B": "13 units",
+    "C": "19 units",
+    "D": "43 units"
+   },
+   "key": "C",
+   "rationale": "**<u>Interquartile range</u>** equals Q3 minus Q1: 31 − 12 = 19 units.",
+   "perChoice": {
+    "A": "This equals the difference between the median and Q1.",
+    "B": "This equals the difference between Q3 and the median.",
+    "C": "Correct. Subtracting Q1 from Q3 gives 19.",
+    "D": "This is the sum of Q1 and Q3."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-856",
+   "edition": "MOCK-RECALLS",
+   "item": 856,
+   "discipline": "Behavioral Science",
+   "topic": "Planning fallacy time estimation",
+   "stem": "A research trainee consistently estimates that a complex project will take one week, even after several similar projects required several weeks. The estimates reflect best-case scenarios and disregard previous completion times. Which cognitive bias is illustrated?",
+   "choices": {
+    "A": "Confirmation bias",
+    "B": "Planning fallacy",
+    "C": "Hindsight bias",
+    "D": "Halo effect"
+   },
+   "key": "B",
+   "rationale": "**<u>Planning fallacy</u>** describes systematically underestimating the time or resources required for a task despite relevant past experience.",
+   "perChoice": {
+    "A": "Confirmation bias favors information that supports an existing belief; here the defining problem is underestimating task duration.",
+    "B": "Correct. The trainee repeatedly makes overly optimistic completion-time forecasts.",
+    "C": "Hindsight bias makes past outcomes seem more predictable once known.",
+    "D": "The halo effect generalizes a positive impression in one domain to other judgments."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

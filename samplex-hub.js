@@ -3605,7 +3605,7 @@
     var done = 0, ok = 0, who = owner(), slot = who && RS[who + '|' + SUBJ], st = slot && slot.status;
     view.forEach(function (q) { var x = visibleRecorded(q); if (x) { done++; if (x.ok) ok++; } });
     var at = nextOpen(), n = view.length, qs = function (k) { return k.toLocaleString() + ' question' + (k === 1 ? '' : 's'); };
-    var miss = idsCount('mistakes'), left = idsCount('unfinished'), due = idsCount('dues'), where = S.mode ? MODE_NAME[S.mode] + ' · ' : '';
+    var miss = idsCount('mistakes'), left = idsCount('unfinished'), where = S.mode ? MODE_NAME[S.mode] + ' · ' : '';
     var picked = [].concat(S.tab === 'sbr' ? [] : S.f.tp, S.f.as, S.f.yr, S.tab === 'sbr' ? [] : S.f.sh, S.f.ty, S.f.src, S.f.sf, S.f.more);
     var h = '<div class="sxAsk"><h3>' + (at < 0 ? 'Round finished: ' + ok + ' of ' + n + ' correct' : done ? 'Continue or start a new round?' : 'Ready to start?') + '</h3>' +
       '<p>' + esc(where + (picked.length ? picked.slice(0, 2).join(', ') + (picked.length > 2 ? ' +' + (picked.length - 2) + ' more' : '') : 'All lessons') + ' · ' + done.toLocaleString() + ' of ' + qs(n) + ' answered' + (done ? ' · ' + Math.round(100 * ok / done) + '% correct' : '')) + '</p><div class="sxAskGo">';
@@ -3613,7 +3613,7 @@
     h += askBtn('order', '🆕 New round', 'Start over, newest batch first', at < 0) + askBtn('new', '🔀 New round, shuffled', 'Start over in random order') +
       askBtn('mistakes', '❌ Mistakes only', miss ? qs(miss) : 'No mistakes here', false, !miss);
     if (done || S.mode) h += askBtn('unfinished', '⏳ Unfinished only', left ? qs(left) : 'All answered', false, !left);
-    if (due) h += askBtn('dues', '📆 Due for review', qs(due));
+    /* Jan 2 (Peaches): the bank-wide Dues is removed; Dues is per concept, on its end-of-round card */
     if (S.tab !== 'sbr' && sbReady() && SB.clusters.length) h += askBtn('sbr', '🧠 SBR mode', SB.clusters.length.toLocaleString() + ' concepts, one at a time');
     if (S.tab !== 'rep' && rxReady() && RX.sets.length) h += askBtn('repeats', '🔁 Repeats only', RX.sets.length.toLocaleString() + ' asked in 2+ batches');
     if (at < 0) h += askBtn('review', '👀 Review answers', 'Look back at this round');

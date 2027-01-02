@@ -13225,6 +13225,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-557",
+   "edition": "MOCK-RECALLS",
+   "item": 557,
+   "discipline": "Physiology",
+   "topic": "Aortic valve closure and dicrotic notch",
+   "stem": "A pressure transducer records the central aortic waveform in a healthy volunteer. Shortly after peak systolic pressure, a brief downward inflection followed by a small rebound appears. Which event produces this feature?",
+   "choices": {
+    "A": "Opening of the mitral valve",
+    "B": "Closure of the pulmonary valve",
+    "C": "Opening of the aortic valve",
+    "D": "Closure of the aortic valve"
+   },
+   "key": "D",
+   "rationale": "**<u>The dicrotic notch</u>** reflects transient flow reversal and elastic recoil associated with aortic valve closure.",
+   "perChoice": {
+    "A": "Mitral opening occurs later, as left ventricular pressure falls below left atrial pressure.",
+    "B": "Pulmonary valve closure appears in the pulmonary arterial waveform.",
+    "C": "Aortic opening marks the start of ventricular ejection.",
+    "D": "Aortic valve closure is associated with the incisura on the aortic pressure tracing."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-558",
+   "edition": "MOCK-RECALLS",
+   "item": 558,
+   "discipline": "Anatomy",
+   "topic": "Deep inguinal lymphatic drainage of glans",
+   "stem": "A tracer is injected superficially into the glans penis during an anatomical lymphatic mapping study. Which regional lymph nodes receive much of the initial drainage?",
+   "choices": {
+    "A": "Para-aortic nodes",
+    "B": "Deep inguinal nodes",
+    "C": "Superficial popliteal nodes",
+    "D": "Inferior mesenteric nodes"
+   },
+   "key": "B",
+   "rationale": "**<u>The glans penis drains principally to deep inguinal and pelvic nodes</u>**, unlike most superficial penile skin, which drains to superficial inguinal nodes.",
+   "perChoice": {
+    "A": "Para-aortic nodes receive direct lymphatic drainage from the testes.",
+    "B": "Deep inguinal nodes are an important first-echelon group for the glans.",
+    "C": "Popliteal nodes drain regions of the leg.",
+    "D": "Inferior mesenteric nodes drain portions of the distal gastrointestinal tract."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-559",
+   "edition": "MOCK-RECALLS",
+   "item": 559,
+   "discipline": "Biochemistry",
+   "topic": "Phosphoglycerate kinase substrate-level phosphorylation",
+   "stem": "A glycolytic enzyme preparation consumes 1,3-bisphosphoglycerate and ADP to produce ATP. Which carbon-containing compound is produced at the same time?",
+   "choices": {
+    "A": "3-Phosphoglycerate",
+    "B": "2-Phosphoglycerate",
+    "C": "Phosphoenolpyruvate",
+    "D": "Glyceraldehyde-3-phosphate"
+   },
+   "key": "A",
+   "rationale": "**<u>Phosphoglycerate kinase</u>** transfers a phosphoryl group from 1,3-bisphosphoglycerate to ADP, yielding ATP and 3-phosphoglycerate.",
+   "perChoice": {
+    "A": "This is the immediate product of the phosphoglycerate kinase reaction.",
+    "B": "Phosphoglycerate mutase forms 2-phosphoglycerate subsequently.",
+    "C": "Enolase produces phosphoenolpyruvate downstream.",
+    "D": "Glyceraldehyde-3-phosphate is oxidized upstream to 1,3-bisphosphoglycerate."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-560",
+   "edition": "MOCK-RECALLS",
+   "item": 560,
+   "discipline": "Microbiology",
+   "topic": "Bacterial type III secretion",
+   "stem": "A gram-negative pathogen attaches to intestinal epithelial cells and introduces effector proteins directly into the host cytosol through a needle-like molecular complex. Which mechanism permits this protein transfer?",
+   "choices": {
+    "A": "Type I fimbrial adhesion",
+    "B": "Passive membrane diffusion",
+    "C": "Type III secretion system",
+    "D": "Generalized transduction"
+   },
+   "key": "C",
+   "rationale": "**<u>Type III secretion systems</u>** function as contact-dependent molecular injectors that deliver bacterial effectors into host cells.",
+   "perChoice": {
+    "A": "Fimbriae mediate adhesion rather than direct effector injection.",
+    "B": "Large proteins do not readily diffuse through host lipid membranes.",
+    "C": "The needle-like injectisome is a type III secretion apparatus.",
+    "D": "Generalized transduction transfers bacterial DNA via bacteriophages."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-561",
+   "edition": "MOCK-RECALLS",
+   "item": 561,
+   "discipline": "Immunology",
+   "topic": "Complement C5a chemotactic signaling",
+   "stem": "Neutrophils are placed in a migration chamber containing a concentration gradient of a peptide generated during complement activation. Which fragment is a potent chemoattractant for these cells?",
+   "choices": {
+    "A": "C3b",
+    "B": "C5a",
+    "C": "C4b",
+    "D": "C5b"
+   },
+   "key": "B",
+   "rationale": "**<u>C5a</u>** is a potent complement-derived chemoattractant and anaphylatoxin that recruits and activates neutrophils.",
+   "perChoice": {
+    "A": "C3b primarily functions as an opsonin and convertase component.",
+    "B": "C5a strongly promotes neutrophil chemotaxis.",
+    "C": "C4b participates in classical and lectin pathway convertase formation.",
+    "D": "C5b initiates assembly of the terminal membrane attack complex."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-562",
+   "edition": "MOCK-RECALLS",
+   "item": 562,
+   "discipline": "Pathology",
+   "topic": "Intravascular red cell fragmentation",
+   "stem": "A mechanical circulatory support model subjects erythrocytes to abnormally high shear forces through a narrow opening. Examination of the resulting blood film reveals triangular and helmet-shaped erythrocyte fragments. Which term describes these cells?",
+   "choices": {
+    "A": "Target cells",
+    "B": "Acanthocytes",
+    "C": "Spherocytes",
+    "D": "Schistocytes"
+   },
+   "key": "D",
+   "rationale": "**<u>Schistocytes</u>** are fragmented erythrocytes formed through mechanical disruption, including injury from microvascular thrombi or artificial devices.",
+   "perChoice": {
+    "A": "Target cells display a central area of hemoglobin surrounded by pallor.",
+    "B": "Acanthocytes have irregularly spaced membrane projections.",
+    "C": "Spherocytes are rounded dense erythrocytes lacking central pallor.",
+    "D": "Schistocytes are irregular fragments caused by mechanical injury."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-563",
+   "edition": "MOCK-RECALLS",
+   "item": 563,
+   "discipline": "Pharmacology",
+   "topic": "Muscarinic autoreceptor signaling in atrial tissue",
+   "stem": "A selective muscarinic agonist is applied to isolated atrial myocytes. The cell membrane becomes more negative because receptor activation directly increases conductance through an inwardly rectifying channel. Which ion channel mediates the effect?",
+   "choices": {
+    "A": "Potassium channel",
+    "B": "Sodium channel",
+    "C": "L-type calcium channel",
+    "D": "Chloride channel"
+   },
+   "key": "A",
+   "rationale": "**<u>M2 receptor activation</u>** promotes opening of G protein-gated inwardly rectifying potassium channels, hyperpolarizing atrial and nodal cells.",
+   "perChoice": {
+    "A": "GIRK channels increase potassium conductance and move voltage toward the potassium equilibrium potential.",
+    "B": "Increased sodium conductance typically depolarizes these cells.",
+    "C": "Increased calcium conductance would favor depolarization.",
+    "D": "Chloride conductance is not the characteristic M2-mediated mechanism."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-564",
+   "edition": "MOCK-RECALLS",
+   "item": 564,
+   "discipline": "Genetics",
+   "topic": "Allelic heterogeneity in one gene",
+   "stem": "Two unrelated families have an identical inherited enzyme deficiency. Sequencing reveals a missense variant in one family and a small frameshift in the other, both affecting the same gene. Which genetic principle does this illustrate?",
+   "choices": {
+    "A": "Locus heterogeneity",
+    "B": "Genetic anticipation",
+    "C": "Allelic heterogeneity",
+    "D": "Somatic mosaicism"
+   },
+   "key": "C",
+   "rationale": "**<u>Allelic heterogeneity</u>** occurs when distinct pathogenic variants within the same gene produce a similar disease phenotype.",
+   "perChoice": {
+    "A": "Locus heterogeneity involves different genes producing similar phenotypes.",
+    "B": "Anticipation refers to earlier onset or greater severity in successive generations.",
+    "C": "Different variants at the same locus demonstrate allelic heterogeneity.",
+    "D": "Mosaicism describes genetically distinct cell populations within one individual."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-565",
+   "edition": "MOCK-RECALLS",
+   "item": 565,
+   "discipline": "Neuroscience",
+   "topic": "Glycinergic inhibition in spinal motor circuits",
+   "stem": "A spinal interneuron releases a transmitter onto a neighboring motor neuron. The postsynaptic receptor opens an anion channel and the resulting synaptic potential opposes action potential generation. Which transmitter is especially important for this form of inhibition in the spinal cord?",
+   "choices": {
+    "A": "Dopamine",
+    "B": "Glutamate",
+    "C": "Acetylcholine",
+    "D": "Glycine"
+   },
+   "key": "D",
+   "rationale": "**<u>Glycine</u>** is a major inhibitory neurotransmitter in the spinal cord. Its ionotropic receptor conducts chloride.",
+   "perChoice": {
+    "A": "Dopamine mainly acts through metabotropic receptors.",
+    "B": "Glutamate is the principal excitatory neurotransmitter in the CNS.",
+    "C": "Acetylcholine at the neuromuscular junction causes excitation.",
+    "D": "Glycine activates inhibitory ligand-gated chloride channels in spinal circuits."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-566",
+   "edition": "MOCK-RECALLS",
+   "item": 566,
+   "discipline": "Biostatistics",
+   "topic": "Ordinal outcome distribution and median",
+   "stem": "An ordered symptom score is recorded for nine participants: 0, 0, 1, 2, 2, 3, 3, 3 and 10. The largest observation is replaced by 100, with all other scores unchanged. Which summary measure retains its original value of 2?",
+   "choices": {
+    "A": "Median",
+    "B": "Arithmetic mean",
+    "C": "Range",
+    "D": "Maximum"
+   },
+   "key": "A",
+   "rationale": "**<u>The median is the middle ordered observation</u>**. For nine observations it is the fifth value; increasing an extreme value does not alter it.",
+   "perChoice": {
+    "A": "The fifth ordered observation remains 2.",
+    "B": "The mean increases when the largest observation increases.",
+    "C": "The range increases because the maximum increases.",
+    "D": "The maximum changes from 10 to 100."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-567",
+   "edition": "MOCK-RECALLS",
+   "item": 567,
+   "discipline": "Physiology",
+   "topic": "Portal circulation first-pass nutrient handling",
+   "stem": "A labeled monosaccharide is infused into a venule draining the jejunal mucosa. Which organ is normally exposed to the highest concentration of this nutrient before it reaches systemic arterial blood?",
+   "choices": {
+    "A": "Kidney",
+    "B": "Liver",
+    "C": "Spleen",
+    "D": "Pancreas"
+   },
+   "key": "B",
+   "rationale": "**<u>The hepatic portal circulation</u>** delivers absorbed water-soluble intestinal nutrients to the liver before they enter systemic circulation.",
+   "perChoice": {
+    "A": "Renal arterial exposure occurs after systemic mixing.",
+    "B": "Jejunal venous blood passes through the superior mesenteric and portal veins to the liver.",
+    "C": "The spleen contributes venous blood to the portal system rather than receiving jejunal venous drainage.",
+    "D": "The pancreas has its own arterial inflow and portal venous drainage."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-568",
+   "edition": "MOCK-RECALLS",
+   "item": 568,
+   "discipline": "Endocrinology",
+   "topic": "T3 nuclear receptor corepressor release",
+   "stem": "A nuclear receptor remains bound to DNA before and after its ligand is added. Ligand binding displaces corepressor proteins and recruits coactivators, leading to increased transcription of target genes. Which hormone acts through this mechanism?",
+   "choices": {
+    "A": "Insulin",
+    "B": "Epinephrine",
+    "C": "Triiodothyronine",
+    "D": "Glucagon"
+   },
+   "key": "C",
+   "rationale": "**<u>Thyroid hormone receptors</u>** are DNA-binding nuclear receptors that can recruit corepressors without ligand and coactivators after T3 binding.",
+   "perChoice": {
+    "A": "Insulin acts through a cell-surface receptor tyrosine kinase.",
+    "B": "Epinephrine acts through adrenergic G protein-coupled receptors.",
+    "C": "T3 binds nuclear thyroid hormone receptors to regulate transcription.",
+    "D": "Glucagon principally signals through a membrane Gs-coupled receptor."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-569",
+   "edition": "MOCK-RECALLS",
+   "item": 569,
+   "discipline": "Microbiology",
+   "topic": "Cytomegalovirus cytopathic inclusion",
+   "stem": "A cultured human fibroblast infected with an enveloped herpesvirus becomes markedly enlarged. Its nucleus contains a dense basophilic inclusion surrounded by a clear halo. Which virus produces this characteristic appearance?",
+   "choices": {
+    "A": "Cytomegalovirus",
+    "B": "Epstein-Barr virus",
+    "C": "Varicella-zoster virus",
+    "D": "Human herpesvirus 8"
+   },
+   "key": "A",
+   "rationale": "**<u>Cytomegalovirus</u>** characteristically causes cytomegaly with prominent intranuclear inclusions surrounded by a halo (owl-eye morphology).",
+   "perChoice": {
+    "A": "The enlarged inclusion-bearing cell is characteristic of CMV.",
+    "B": "EBV primarily infects B lymphocytes and is associated with reactive atypical lymphocytes.",
+    "C": "VZV produces multinucleation and Cowdry-type inclusions in infected epithelium.",
+    "D": "HHV-8 is associated with Kaposi sarcoma and related lymphoproliferative disorders."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-570",
+   "edition": "MOCK-RECALLS",
+   "item": 570,
+   "discipline": "Hematology",
+   "topic": "Transferrin receptor-mediated iron uptake",
+   "stem": "Erythroid precursors are incubated with iron bound to transferrin. Inhibition of receptor-mediated endocytosis prevents the cells from accumulating the labeled iron. Which cell-surface protein normally binds circulating transferrin?",
+   "choices": {
+    "A": "Ferroportin",
+    "B": "Divalent metal transporter 1",
+    "C": "Transferrin receptor 1",
+    "D": "Ferritin"
+   },
+   "key": "C",
+   "rationale": "**<u>Transferrin receptor 1 (CD71)</u>** mediates endocytosis of iron-loaded transferrin, supporting erythroid iron requirements.",
+   "perChoice": {
+    "A": "Ferroportin exports iron from cells.",
+    "B": "DMT1 transports ferrous iron across membranes, including endosomal membranes.",
+    "C": "Transferrin receptor 1 binds circulating transferrin and internalizes the complex.",
+    "D": "Ferritin stores intracellular iron."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-571",
+   "edition": "MOCK-RECALLS",
+   "item": 571,
+   "discipline": "Anatomy",
+   "topic": "Tarsal tunnel neurovascular relationship",
+   "stem": "A dissection of the medial ankle reveals the neurovascular bundle deep to the flexor retinaculum. Which tendon lies most anteriorly among the tendons passing through this tunnel?",
+   "choices": {
+    "A": "Flexor hallucis longus",
+    "B": "Flexor digitorum longus",
+    "C": "Fibularis brevis",
+    "D": "Tibialis posterior"
+   },
+   "key": "D",
+   "rationale": "**<u>Tibialis posterior</u>** is the most anterior tendon passing beneath the flexor retinaculum, followed by flexor digitorum longus, neurovascular structures and flexor hallucis longus.",
+   "perChoice": {
+    "A": "Flexor hallucis longus is positioned posteriorly.",
+    "B": "Flexor digitorum longus lies posterior to tibialis posterior.",
+    "C": "Fibularis brevis passes behind the lateral malleolus.",
+    "D": "Tibialis posterior lies closest to the medial malleolus anteriorly."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-572",
+   "edition": "MOCK-RECALLS",
+   "item": 572,
+   "discipline": "Behavioral Science",
+   "topic": "Countertransference recognition",
+   "stem": "A clinician feels unusually protective toward a patient who reminds them of a younger sibling. This emotional response begins to influence treatment discussions. Which psychological process best characterizes the clinician's reaction?",
+   "choices": {
+    "A": "Displacement",
+    "B": "Countertransference",
+    "C": "Intellectualization",
+    "D": "Transference"
+   },
+   "key": "B",
+   "rationale": "**<u>Countertransference</u>** refers to a clinician's emotional responses to a patient, often influenced by the clinician's own prior experiences.",
+   "perChoice": {
+    "A": "Displacement redirects emotion from one target to another but is less specific to the therapeutic relationship.",
+    "B": "The clinician's feelings toward the patient reflect personal relational associations.",
+    "C": "Intellectualization uses abstract reasoning to distance oneself from emotion.",
+    "D": "Transference refers primarily to the patient's feelings projected into the therapeutic relationship."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-573",
+   "edition": "MOCK-RECALLS",
+   "item": 573,
+   "discipline": "Pharmacology",
+   "topic": "Sodium nitroprusside detoxification chemistry",
+   "stem": "A pharmacokinetic experiment identifies cyanide generated during metabolism of a vasodilator. An endogenous sulfurtransferase converts cyanide into a less toxic anion that is eliminated in urine. Which anion is produced?",
+   "choices": {
+    "A": "Sulfite",
+    "B": "Nitrate",
+    "C": "Thiosulfate",
+    "D": "Thiocyanate"
+   },
+   "key": "D",
+   "rationale": "**<u>Rhodanese (thiosulfate sulfurtransferase)</u>** transfers sulfur to cyanide to form thiocyanate, which is excreted renally.",
+   "perChoice": {
+    "A": "Sulfite is not the cyanide detoxification product.",
+    "B": "Nitrate is associated with oxidation of nitric oxide.",
+    "C": "Thiosulfate serves as a sulfur donor in the pathway.",
+    "D": "Thiocyanate is the detoxification product of cyanide sulfur transfer."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-574",
+   "edition": "MOCK-RECALLS",
+   "item": 574,
+   "discipline": "Biochemistry",
+   "topic": "Acetyl-CoA cannot yield net glucose",
+   "stem": "Stable-isotope experiments show that carbon derived from acetyl-CoA enters the citric acid cycle in hepatocytes. However, fatty acid-derived acetyl-CoA cannot provide net carbon for glucose synthesis in humans. Which property explains this limitation?",
+   "choices": {
+    "A": "Loss of two carbons during each cycle turn",
+    "B": "Direct export of acetyl-CoA into blood",
+    "C": "Irreversible reduction of oxaloacetate to malate",
+    "D": "Absence of a functional citric acid cycle"
+   },
+   "key": "A",
+   "rationale": "**<u>Acetyl-CoA enters the citric acid cycle without net oxaloacetate production</u>**: two carbons enter and two are released as carbon dioxide per turn. Humans lack the glyoxylate cycle.",
+   "perChoice": {
+    "A": "There is no net gain of cycle intermediates from acetyl-CoA alone.",
+    "B": "Acetyl-CoA is not exported into blood as the explanation for this limitation.",
+    "C": "Malate dehydrogenase catalyzes a reversible reaction.",
+    "D": "Human hepatocytes have a functional citric acid cycle."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-575",
+   "edition": "MOCK-RECALLS",
+   "item": 575,
+   "discipline": "Embryology",
+   "topic": "Origin of adrenal cortex",
+   "stem": "A lineage-tracing experiment marks mesodermal cells adjacent to the developing gonadal ridge. Several marked descendants later synthesize mineralocorticoids and glucocorticoids. Which adult tissue contains these descendants?",
+   "choices": {
+    "A": "Adrenal medulla",
+    "B": "Anterior pituitary",
+    "C": "Adrenal cortex",
+    "D": "Parathyroid glands"
+   },
+   "key": "C",
+   "rationale": "**<u>The adrenal cortex is of mesodermal origin</u>** and produces steroid hormones. The adrenal medulla instead develops from neural crest.",
+   "perChoice": {
+    "A": "The adrenal medulla is derived from neural crest and secretes catecholamines.",
+    "B": "The anterior pituitary derives from oral ectoderm.",
+    "C": "The adrenal cortex develops from mesoderm and produces corticosteroids.",
+    "D": "Parathyroid gland epithelium derives from pharyngeal pouch endoderm."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-576",
+   "edition": "MOCK-RECALLS",
+   "item": 576,
+   "discipline": "Biostatistics",
+   "topic": "Test-retest reliability versus validity",
+   "stem": "A bathroom scale repeatedly displays 5 kg more than a calibrated reference scale when the same objects are weighed under identical conditions. Which description best fits the instrument?",
+   "choices": {
+    "A": "Low reliability and high validity",
+    "B": "High reliability and low validity",
+    "C": "High reliability and high validity",
+    "D": "Low reliability and low validity"
+   },
+   "key": "B",
+   "rationale": "**<u>Reliability is repeatability; validity is accuracy</u>**. A consistently biased instrument can be reliable but inaccurate.",
+   "perChoice": {
+    "A": "The repeated measurements are consistent, not unreliable.",
+    "B": "The scale is reproducible but systematically biased.",
+    "C": "A persistent 5 kg error prevents accurate measurement.",
+    "D": "The repeatable measurement pattern supports high reliability."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

@@ -33865,6 +33865,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1417",
+   "edition": "MOCK-RECALLS",
+   "item": 1417,
+   "discipline": "Microbiology",
+   "topic": "Bacterial spore core calcium dipicolinate heat resistance",
+   "stem": "An endospore-forming organism produces viable spores that resist heating. A mutant fails to accumulate a major calcium-chelating compound within the dehydrated spore core and shows reduced heat resistance. Which compound is missing?",
+   "choices": {
+    "A": "Lipopolysaccharide",
+    "B": "Teichoic acid",
+    "C": "Dipicolinic acid",
+    "D": "Mycolic acid"
+   },
+   "key": "C",
+   "rationale": "**<u>Calcium dipicolinate</u>** is abundant in the bacterial endospore core and contributes to dehydration and heat resistance.",
+   "perChoice": {
+    "A": "Lipopolysaccharide is part of Gram-negative outer membranes.",
+    "B": "Teichoic acids are Gram-positive cell wall polymers.",
+    "C": "Correct. Dipicolinate complexes calcium in the endospore core.",
+    "D": "Mycolic acids contribute to acid-fast envelopes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1418",
+   "edition": "MOCK-RECALLS",
+   "item": 1418,
+   "discipline": "Microbiology",
+   "topic": "Enterococcal bile esculin hydrolysis ferric complex",
+   "stem": "A microbiology isolate grows on bile-esculin medium and blackens the surrounding agar. In the reaction, the bacterial enzyme hydrolyzes esculin, and the released compound forms a dark complex with ferric ions. Which compound forms the dark complex?",
+   "choices": {
+    "A": "Esculetin",
+    "B": "Indole",
+    "C": "Acetoin",
+    "D": "Hydrogen sulfide"
+   },
+   "key": "A",
+   "rationale": "**<u>Esculin hydrolysis</u>** releases esculetin, which reacts with ferric salts to blacken bile-esculin medium.",
+   "perChoice": {
+    "A": "Correct. Esculetin complexes with ferric ions.",
+    "B": "Indole is a tryptophan degradation product detected with different reagents.",
+    "C": "Acetoin is detected by the Voges-Proskauer reaction.",
+    "D": "Hydrogen sulfide can blacken iron-containing media but is not the product of esculin cleavage."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1419",
+   "edition": "MOCK-RECALLS",
+   "item": 1419,
+   "discipline": "Microbiology",
+   "topic": "Mycobacterial trehalose dimycolate cord morphology",
+   "stem": "An acid-fast bacterial isolate forms serpentine bundles in culture. Extraction of a surface glycolipid composed of trehalose esterified to mycolic acids disrupts the characteristic cording behavior. Which molecule is extracted?",
+   "choices": {
+    "A": "Lipid A",
+    "B": "Lipoteichoic acid",
+    "C": "Phosphatidylglycerol",
+    "D": "Trehalose dimycolate"
+   },
+   "key": "D",
+   "rationale": "**<u>Trehalose dimycolate</u>**, also called cord factor, is a mycobacterial glycolipid associated with serpentine cording and virulence.",
+   "perChoice": {
+    "A": "Lipid A is the membrane anchor of lipopolysaccharide.",
+    "B": "Lipoteichoic acid is a membrane-anchored polymer in Gram-positive organisms.",
+    "C": "Phosphatidylglycerol is a membrane phospholipid.",
+    "D": "Correct. Cord factor consists of trehalose linked to two mycolic acids."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1420",
+   "edition": "MOCK-RECALLS",
+   "item": 1420,
+   "discipline": "Microbiology",
+   "topic": "Herpes simplex VP16 tegument immediate early transcription",
+   "stem": "Immediately after herpes simplex virion entry, a packaged protein delivered to the infected cell associates with cellular transcription factors and increases expression of viral immediate-early genes, before new viral proteins are synthesized. Which virion protein performs this transactivation?",
+   "choices": {
+    "A": "Thymidine kinase",
+    "B": "VP16",
+    "C": "DNA polymerase",
+    "D": "Glycoprotein D"
+   },
+   "key": "B",
+   "rationale": "**<u>HSV VP16</u>** is a tegument transactivator delivered by the incoming virion that promotes immediate-early viral transcription.",
+   "perChoice": {
+    "A": "Thymidine kinase contributes to nucleotide metabolism and antiviral activation.",
+    "B": "Correct. VP16 cooperates with host factors to activate immediate-early promoters.",
+    "C": "DNA polymerase copies the viral genome.",
+    "D": "Glycoprotein D participates in entry."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1421",
+   "edition": "MOCK-RECALLS",
+   "item": 1421,
+   "discipline": "Microbiology",
+   "topic": "Picornavirus VPg covalent genomic RNA linkage",
+   "stem": "Viral RNA purified from a small nonenveloped positive-strand RNA virus has a small covalently attached protein at its 5' end rather than a conventional methylguanosine cap. Which protein primes RNA synthesis in picornaviruses?",
+   "choices": {
+    "A": "Hemagglutinin",
+    "B": "VPg",
+    "C": "Matrix protein M1",
+    "D": "Integrase"
+   },
+   "key": "B",
+   "rationale": "**<u>VPg</u>** is covalently attached to the 5' end of picornaviral genomic RNA and functions in priming genome replication.",
+   "perChoice": {
+    "A": "Hemagglutinin participates in influenza attachment and fusion.",
+    "B": "Correct. Uridylylated VPg serves as a primer for RNA synthesis.",
+    "C": "M1 is an influenza matrix protein.",
+    "D": "Integrase inserts retroviral DNA into host DNA."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1422",
+   "edition": "MOCK-RECALLS",
+   "item": 1422,
+   "discipline": "Microbiology",
+   "topic": "Influenza A M2 proton channel endosomal uncoating",
+   "stem": "An influenza A virus mutant attaches to respiratory epithelial cells normally and is internalized. Endosomal acidification occurs, but acidification of the virion interior and dissociation of its matrix from the viral ribonucleoproteins are impaired. Which viral protein normally facilitates this step?",
+   "choices": {
+    "A": "NS1",
+    "B": "Neuraminidase",
+    "C": "M2 proton channel",
+    "D": "Nucleoprotein"
+   },
+   "key": "C",
+   "rationale": "**<u>M2</u>** is an influenza A proton channel that permits proton influx during endosomal acidification, promoting viral uncoating.",
+   "perChoice": {
+    "A": "NS1 modifies host responses including interferon signaling.",
+    "B": "Neuraminidase facilitates release of viral particles.",
+    "C": "Correct. M2 conductance facilitates acidification of the virion interior.",
+    "D": "Nucleoprotein associates with viral genomic RNA."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1423",
+   "edition": "MOCK-RECALLS",
+   "item": 1423,
+   "discipline": "Pharmacology",
+   "topic": "Letermovir CMV terminase viral genome packaging",
+   "stem": "An antiviral compound permits synthesis of concatemeric cytomegalovirus DNA but prevents its normal cleavage and packaging into new capsids. Which viral complex is targeted by letermovir?",
+   "choices": {
+    "A": "Terminase complex",
+    "B": "Envelope fusion glycoprotein complex",
+    "C": "Ribonucleotide reductase",
+    "D": "Reverse transcriptase"
+   },
+   "key": "A",
+   "rationale": "**<u>Letermovir</u>** inhibits the CMV terminase complex required for maturation and packaging of viral DNA.",
+   "perChoice": {
+    "A": "Correct. Terminase inhibition disrupts cleavage and packaging of viral DNA.",
+    "B": "Fusion glycoproteins participate in cell entry.",
+    "C": "Ribonucleotide reductase generates deoxyribonucleotides.",
+    "D": "CMV replicates DNA without reverse transcriptase."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1424",
+   "edition": "MOCK-RECALLS",
+   "item": 1424,
+   "discipline": "Pharmacology",
+   "topic": "Baloxavir influenza cap dependent endonuclease inhibition",
+   "stem": "Influenza-infected cells treated with an antiviral compound produce substantially less viral mRNA because the polymerase cannot generate capped RNA primers. Which drug produces this effect?",
+   "choices": {
+    "A": "Baloxavir marboxil",
+    "B": "Oseltamivir",
+    "C": "Acyclovir",
+    "D": "Foscarnet"
+   },
+   "key": "A",
+   "rationale": "**<u>Baloxavir marboxil</u>** is a prodrug of an inhibitor of the influenza polymerase acidic subunit's cap-dependent endonuclease.",
+   "perChoice": {
+    "A": "Correct. Baloxavir inhibits cap snatching and viral transcription.",
+    "B": "Oseltamivir inhibits influenza neuraminidase.",
+    "C": "Acyclovir inhibits herpesviral DNA polymerase after activation.",
+    "D": "Foscarnet inhibits viral polymerases without requiring phosphorylation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1425",
+   "edition": "MOCK-RECALLS",
+   "item": 1425,
+   "discipline": "Microbiology",
+   "topic": "Hepatitis C NS5A replication complex protein",
+   "stem": "An antiviral-resistance experiment in hepatitis C virus identifies substitutions in a multifunctional nonenzymatic phosphoprotein that organizes replication complexes and contributes to particle assembly. Which viral protein is affected?",
+   "choices": {
+    "A": "Core capsid protein",
+    "B": "NS3 protease",
+    "C": "NS5B polymerase",
+    "D": "NS5A"
+   },
+   "key": "D",
+   "rationale": "**<u>HCV NS5A</u>** is a nonstructural phosphoprotein involved in replication-complex function and virion assembly.",
+   "perChoice": {
+    "A": "Core forms part of the viral nucleocapsid.",
+    "B": "NS3 contains protease and helicase activities.",
+    "C": "NS5B is the RNA-dependent RNA polymerase.",
+    "D": "Correct. NS5A is a multifunctional nonenzymatic target of direct-acting antivirals."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1426",
+   "edition": "MOCK-RECALLS",
+   "item": 1426,
+   "discipline": "Microbiology",
+   "topic": "Aspergillus galactomannan polysaccharide antigen",
+   "stem": "A mycology laboratory detects a soluble polysaccharide antigen shed by growing Aspergillus hyphae into culture fluid. The antigen is also measured in clinical assays used as an adjunct in evaluating invasive aspergillosis. Which polysaccharide is detected?",
+   "choices": {
+    "A": "Peptidoglycan",
+    "B": "Hyaluronic acid",
+    "C": "Galactomannan",
+    "D": "Glycogen"
+   },
+   "key": "C",
+   "rationale": "**<u>Galactomannan</u>** is an Aspergillus cell-wall-associated polysaccharide released during fungal growth and detected by antigen assays.",
+   "perChoice": {
+    "A": "Peptidoglycan is a bacterial cell wall polymer.",
+    "B": "Hyaluronic acid is a glycosaminoglycan.",
+    "C": "Correct. Galactomannan is used as an adjunct marker for invasive aspergillosis.",
+    "D": "Glycogen is an intracellular storage polysaccharide."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1427",
+   "edition": "MOCK-RECALLS",
+   "item": 1427,
+   "discipline": "Microbiology",
+   "topic": "Trichomonas hydrogenosome anaerobic energy metabolism",
+   "stem": "A motile flagellated urogenital protozoan grows under low-oxygen conditions and lacks conventional mitochondria. Electron microscopy identifies organelles capable of producing ATP and hydrogen during anaerobic metabolism. Which organelles are present?",
+   "choices": {
+    "A": "Apicoplasts",
+    "B": "Hydrogenosomes",
+    "C": "Kinetoplasts",
+    "D": "Contractile vacuoles"
+   },
+   "key": "B",
+   "rationale": "**<u>Hydrogenosomes</u>** in Trichomonas vaginalis are mitochondrion-related organelles that support anaerobic energy metabolism.",
+   "perChoice": {
+    "A": "Apicoplasts occur in many apicomplexan parasites.",
+    "B": "Correct. Hydrogenosomes can generate ATP and hydrogen.",
+    "C": "Kinetoplasts contain mitochondrial DNA networks in kinetoplastids.",
+    "D": "Contractile vacuoles regulate osmotic balance in certain protists."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1428",
+   "edition": "MOCK-RECALLS",
+   "item": 1428,
+   "discipline": "Microbiology",
+   "topic": "Plasmodium gametocyte sexual development mosquito gut",
+   "stem": "A blood sample from a patient with malaria contains intraerythrocytic parasite forms that are taken up during a mosquito blood meal. In the insect midgut, these forms develop into gametes and participate in fertilization. Which parasite stage was ingested?",
+   "choices": {
+    "A": "Hypnozoites",
+    "B": "Sporozoites",
+    "C": "Hepatic schizonts",
+    "D": "Gametocytes"
+   },
+   "key": "D",
+   "rationale": "**<u>Gametocytes</u>** are the sexual precursor stages ingested by the mosquito, where gamete formation and fertilization occur.",
+   "perChoice": {
+    "A": "Hypnozoites are dormant liver stages of particular Plasmodium species.",
+    "B": "Sporozoites are delivered to humans from mosquito salivary glands.",
+    "C": "Hepatic schizonts develop in hepatocytes.",
+    "D": "Correct. Gametocytes initiate the sexual cycle in the vector."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1429",
+   "edition": "MOCK-RECALLS",
+   "item": 1429,
+   "discipline": "Microbiology",
+   "topic": "Leishmania kinetoplast mitochondrial DNA network",
+   "stem": "Microscopy of a flagellated protozoan reveals a dense DNA-containing structure beside the flagellar basal body, distinct from the nucleus. Which organelle contains this network of circular mitochondrial DNA?",
+   "choices": {
+    "A": "Apicoplast",
+    "B": "Hydrogenosome",
+    "C": "Kinetoplast",
+    "D": "Contractile vacuole"
+   },
+   "key": "C",
+   "rationale": "**<u>The kinetoplast</u>** is a specialized network of mitochondrial DNA characteristic of kinetoplastid protozoa.",
+   "perChoice": {
+    "A": "Apicoplasts are plastid-derived organelles.",
+    "B": "Hydrogenosomes are energy-metabolizing organelles of some anaerobic protists.",
+    "C": "Correct. Kinetoplast DNA is organized into interlinked circles.",
+    "D": "Contractile vacuoles aid osmoregulation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1430",
+   "edition": "MOCK-RECALLS",
+   "item": 1430,
+   "discipline": "Microbiology",
+   "topic": "Microsporidian polar tube host cell inoculation",
+   "stem": "An intracellular fungal-related parasite produces a resistant spore containing a coiled tubular structure. Upon germination, this tube rapidly everts and delivers infectious material into a host cell. Which structure mediates this invasion?",
+   "choices": {
+    "A": "Polar tube",
+    "B": "Flagellar axoneme",
+    "C": "Contractile vacuole",
+    "D": "Kinetoplast"
+   },
+   "key": "A",
+   "rationale": "**<u>Microsporidian spores</u>** use a specialized polar tube to transfer sporoplasm into host cells.",
+   "perChoice": {
+    "A": "Correct. Polar tube extrusion is a characteristic microsporidian invasion mechanism.",
+    "B": "Flagellar axonemes enable motility in other organisms.",
+    "C": "Contractile vacuoles regulate fluid balance.",
+    "D": "Kinetoplasts contain mitochondrial DNA in kinetoplastids."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1431",
+   "edition": "MOCK-RECALLS",
+   "item": 1431,
+   "discipline": "Microbiology",
+   "topic": "Trichuris trichiura barrel eggs bipolar plugs",
+   "stem": "Stool microscopy reveals symmetrical brown barrel-shaped helminth eggs with a conspicuous transparent plug at each pole. Adult worms recovered from the colon have a thin anterior portion embedded within the mucosa. Which organism produces these eggs?",
+   "choices": {
+    "A": "Enterobius vermicularis",
+    "B": "Trichuris trichiura",
+    "C": "Necator americanus",
+    "D": "Taenia saginata"
+   },
+   "key": "B",
+   "rationale": "**<u>Trichuris trichiura</u>** (whipworm) produces characteristic barrel-shaped eggs with bipolar plugs.",
+   "perChoice": {
+    "A": "Enterobius eggs are asymmetrical with a flattened side.",
+    "B": "Correct. Bipolar plugs and whip-like adults identify Trichuris.",
+    "C": "Necator produces thin-shelled ovoid eggs.",
+    "D": "Taenia eggs have a thick radially striated embryophore."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1432",
+   "edition": "MOCK-RECALLS",
+   "item": 1432,
+   "discipline": "Microbiology",
+   "topic": "Schistosome cercaria skin penetration versus metacercaria ingestion",
+   "stem": "A freshwater snail releases free-swimming fork-tailed larval trematodes. Exposure of mammalian skin to these larvae permits entry into the definitive host without ingestion of aquatic vegetation. Which larval stage is responsible?",
+   "choices": {
+    "A": "Sporocyst",
+    "B": "Metacercaria",
+    "C": "Miracidium",
+    "D": "Cercaria"
+   },
+   "key": "D",
+   "rationale": "**<u>Schistosome cercariae</u>** emerge from snail hosts and penetrate human skin in contaminated freshwater.",
+   "perChoice": {
+    "A": "Sporocysts develop within the snail.",
+    "B": "Metacercariae are ingested stages of many other trematodes.",
+    "C": "Miracidia infect the snail intermediate host.",
+    "D": "Correct. Cercariae are the skin-penetrating infectious stage."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1433",
+   "edition": "MOCK-RECALLS",
+   "item": 1433,
+   "discipline": "Microbiology",
+   "topic": "Taenia solium cysticercus versus adult tapeworm ingestion",
+   "stem": "A parasitology specimen contains a cystic larva within porcine skeletal muscle. Ingestion of inadequately cooked infected pork allows the larva to develop into an adult intestinal worm in humans. Which larval form is described?",
+   "choices": {
+    "A": "Miracidium",
+    "B": "Hydatid cyst",
+    "C": "Rhabditiform larva",
+    "D": "Cysticercus"
+   },
+   "key": "D",
+   "rationale": "**<u>Cysticerci</u>** of Taenia solium in pork can give rise to adult intestinal tapeworms after ingestion; ingestion of eggs instead causes cysticercosis.",
+   "perChoice": {
+    "A": "Miracidia are trematode larvae that infect snails.",
+    "B": "Hydatid cysts are associated with Echinococcus.",
+    "C": "Rhabditiform larvae are nematode developmental forms.",
+    "D": "Correct. A cysticercus is the larval bladder worm in intermediate-host tissue."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1434",
+   "edition": "MOCK-RECALLS",
+   "item": 1434,
+   "discipline": "Immunology",
+   "topic": "IL33 ST2 epithelial alarmin group 2 innate lymphoid cell",
+   "stem": "Airway epithelial damage releases a nuclear-associated cytokine that activates group 2 innate lymphoid cells through ST2-containing receptor complexes, enhancing a type 2 response. Which cytokine is released?",
+   "choices": {
+    "A": "Interleukin-12",
+    "B": "Interleukin-33",
+    "C": "Interferon gamma",
+    "D": "Interleukin-23"
+   },
+   "key": "B",
+   "rationale": "**<u>IL-33</u>** functions as an alarmin released during tissue injury and activates ST2-expressing cells, including ILC2s.",
+   "perChoice": {
+    "A": "IL-12 supports type 1 differentiation.",
+    "B": "Correct. ST2 is a component of the IL-33 receptor.",
+    "C": "Interferon gamma activates type 1 antimicrobial pathways.",
+    "D": "IL-23 promotes maintenance of Th17 responses."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1435",
+   "edition": "MOCK-RECALLS",
+   "item": 1435,
+   "discipline": "Biostatistics",
+   "topic": "Heteroscedastic residual variance regression funnel",
+   "stem": "A regression model fits the conditional mean of a continuous outcome reasonably well. A residual-versus-fitted plot nevertheless shows points spread narrowly at low fitted values and widely at high fitted values. Which assumption of ordinary least-squares inference is violated?",
+   "choices": {
+    "A": "Constant residual variance",
+    "B": "Absence of perfect multicollinearity",
+    "C": "Zero mean residuals",
+    "D": "Linearity of the conditional mean"
+   },
+   "key": "A",
+   "rationale": "**<u>Heteroscedasticity</u>** is nonconstant residual variance across the range of predictors or fitted values.",
+   "perChoice": {
+    "A": "Correct. The changing residual spread indicates nonconstant variance.",
+    "B": "Multicollinearity concerns relationships among predictors.",
+    "C": "Residuals can still center around zero despite changing spread.",
+    "D": "The conditional mean may be linear even when residual variance changes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1436",
+   "edition": "MOCK-RECALLS",
+   "item": 1436,
+   "discipline": "Behavioral Science",
+   "topic": "State dependent memory internal context retrieval",
+   "stem": "Participants learn a neutral word list under one of two experimentally induced internal states. Recall is better when the internal state at testing matches the internal state present during learning, regardless of which state is used. Which phenomenon is supported?",
+   "choices": {
+    "A": "Retrograde amnesia",
+    "B": "Semantic priming",
+    "C": "State-dependent memory",
+    "D": "Response extinction"
+   },
+   "key": "C",
+   "rationale": "**<u>State-dependent memory</u>** describes improved retrieval when the internal conditions at encoding and retrieval match.",
+   "perChoice": {
+    "A": "Retrograde amnesia is loss of memories formed before an event.",
+    "B": "Semantic priming reflects related concepts influencing processing.",
+    "C": "Correct. Matching internal states can provide effective retrieval cues.",
+    "D": "Extinction is weakening of a learned response."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

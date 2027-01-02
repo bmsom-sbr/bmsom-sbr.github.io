@@ -1684,6 +1684,12 @@
     return srsDay(x.last) + gap * SRS_DAY;
   }
   function srsDue(x) { var nx = srsNext(x); return !!nx && srsDay(Date.now()) >= nx; }
+  /* SRS order: a question's history across its copies. Latest answer wrong
+     first, then the most missed, then never answered, then right answers,
+     the one reviewed longest ago first. */
+  function srsHist(q) { var n = 0, w = 0, l = null, at = 0; [q].concat(q.dm || []).forEach(function (m) { var h = m && S.h[m.id]; if (!h || !h.n) return; n += h.n; w += h.w || 0; if (Number(h.at || 0) > at) { at = Number(h.at || 0); l = h.l; } }); return { n: n, w: w, l: l, at: at }; }
+  function srsRank(q) { var h = srsHist(q); if (!h.n) return 50; return (h.l ? 0 : 100000) + h.w * 100 + Math.round(100 * h.w / h.n); }
+  function srsAge(q) { return srsHist(q).at || 0; }
   function srsLesson(x) { var n = (x.list || []).filter(srsDue).length; return n ? '<span class="sxOlSrs s-due">' + n + (n === 1 ? ' concept' : ' concepts') + ' due</span>' : ''; }
   function srsHtml(x) {
     if (!x || !x.last) return '';
@@ -1698,6 +1704,7 @@
     var vmN = SB && SB.subj === SUBJ && SB.varN ? SB.varN : 0;
     h += '<div class="sxOlTools"><button type="button" data-sxvm="1" class="s-sbr' + (S.vm ? ' s-on' : '') + '" aria-pressed="' + (S.vm ? 'true' : 'false') + '" aria-label="SBR mode ' + (S.vm ? 'on' : 'off') + '" title="SBR mode: each new round shows a variation of each samplex question' + (vmN ? ' (' + vmN + ' variations)' : '') + '; miss one and the next round brings the next variation or the original, and a question is mastered only when the original and all its variations are right after the last miss">SBR</button>' +
       '<button type="button" data-sxqsh="1" class="' + (S.qsh ? 's-on' : '') + '" aria-pressed="' + (S.qsh ? 'true' : 'false') + '" aria-label="Shuffle ' + (S.qsh ? 'on' : 'off') + '" title="Mix the questions inside each concept into a random order">Shuffle</button>' +
+      '<button type="button" data-sxsrs="1" class="' + (S.qsrs ? 's-on' : '') + '" aria-pressed="' + (S.qsrs ? 'true' : 'false') + '" aria-label="SRS order ' + (S.qsrs ? 'on' : 'off') + '" title="Inside each concept: questions you got wrong last time first, then the ones you have missed most, then new ones, then the ones you got right, oldest first">SRS</button>' +
       (UMIX_SUBJ[SUBJ] && !year3Subject(SUBJ) ? '<button type="button" data-sxumix="1" class="s-umix' + (S.umix ? ' s-on' : '') + '" aria-pressed="' + (S.umix ? 'true' : 'false') + '" aria-label="USMLE mix ' + (S.umix ? 'on' : 'off') + '" title="Add related questions from your USMLE bank at the end of each concept they fit; with Shuffle on they mix in">USMLE mix' + (S.umix && SB.usm ? ' · ' + SB.usm.length : '') + '</button>' : '') + '</div>';
     /* Lessons sit under their shifting (the lesson's own shift from the
        subject's lesson list, the 2028 samplex split), shown as headings. */
@@ -3708,6 +3715,9 @@
       view.sort(function (a, b) { return TYPE_ORDER.indexOf(a.ty) - TYPE_ORDER.indexOf(b.ty) || a.o - b.o; });
     } else if (S.tab === 'exam') {
       view.sort(function (a, b) { return EXO.indexOf(a.as) - EXO.indexOf(b.as) || a.o - b.o; });
+    } else if (S.tab === 'sbr' && S.qsrs) {
+      /* Jan 2 (Peaches): SRS order inside each concept. */
+      view.sort(function (a, b) { return a.cl.k - b.cl.k || srsRank(b) - srsRank(a) || srsAge(a) - srsAge(b) || a.o - b.o; });
     } else if (S.tab === 'sbr' && S.qsh) {
       view.sort(function (a, b) { return a.cl.k - b.cl.k || seeded(S.qsh + a.o * 7.13) - seeded(S.qsh + b.o * 7.13); });
     } else if (S.tab === 'sbr') {
@@ -3782,7 +3792,7 @@
     for (var k = a; k <= b; k++) if (!visibleRecorded(view[k])) return k;
     return b;
   }
-  function posKeyOf(st) { return st.tab + JSON.stringify(st.f) + '|' + st.qx + '|' + st.shuffle + '|' + (st.mode || '') + (st.vm ? '|vm' : '') + (st.qsh ? '|q' + st.qsh : ''); }
+  function posKeyOf(st) { return st.tab + JSON.stringify(st.f) + '|' + st.qx + '|' + st.shuffle + '|' + (st.mode || '') + (st.vm ? '|vm' : '') + (st.qsh ? '|q' + st.qsh : '') + (st.qsrs ? '|srs' : ''); }
   function posKey() { return posKeyOf(S); }
 
   /* ---------- rendering ---------- */
@@ -6082,7 +6092,8 @@ function comparisonBoxes(parts, neutralFace) {
     if (t.dataset.sxvm) { S.vm = !S.vm; touch(); all(); return; }
     if (t.dataset.sxvv) { var pv = t.dataset.sxvv.split('|'), pvo = null; for (var pz = 0; pz < D.length; pz++) if (D[pz].id === pv[0]) { pvo = D[pz]; break; } if (pvo) vsSet(pvo, pv[1]); else VS()[pv[0]] = pv[1]; var at = idx; all(); if (view[at] && SB.vbase && SB.vbase[view[at].id] && SB.vbase[view[at].id].id === pv[0]) idx = at; else for (var vi = 0; vi < view.length; vi++) if (view[vi].id === pv[1]) { idx = vi; break; } soft(); return; }
     if (t.dataset.sxumix) { S.umix = S.umix ? 0 : 1; touch(); all(); return; }
-    if (t.dataset.sxqsh) { S.qsh = S.qsh ? 0 : (Date.now() % 100000) + 1; touch(); all(); return; }
+    if (t.dataset.sxqsh) { S.qsh = S.qsh ? 0 : (Date.now() % 100000) + 1; if (S.qsh) S.qsrs = 0; touch(); all(); return; }
+    if (t.dataset.sxsrs) { S.qsrs = S.qsrs ? 0 : 1; if (S.qsrs) S.qsh = 0; touch(); all(); return; }
     if (t.dataset.crmv) { crStart(t.dataset.crmv, 'mv'); return; }
     if (t.dataset.crnew || t.dataset.crmis) { crStart(t.dataset.crnew || t.dataset.crmis, !!t.dataset.crmis); return; }
     if (t.dataset.clgo) { idx = S.tab === 'sbr' ? sbNextIn(+t.dataset.clgo) : +t.dataset.clgo; asking = false; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); return; }

@@ -28105,6 +28105,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1177",
+   "edition": "MOCK-RECALLS",
+   "item": 1177,
+   "discipline": "Anatomy",
+   "topic": "Renal segmental arteries end arterial perfusion",
+   "stem": "During a partial nephrectomy, an arterial branch supplying a defined renal segment is ligated. The surgeon anticipates sharply demarcated ischemia in that segment. Which feature of the renal arterial tree explains this pattern?",
+   "choices": {
+    "A": "Arcuate arteries drain into renal veins",
+    "B": "Interlobar arteries directly perfuse glomerular capillaries",
+    "C": "Segmental arteries behave as end arteries",
+    "D": "Afferent arterioles connect adjacent renal segments"
+   },
+   "key": "C",
+   "rationale": "**<u>Segmental renal arteries</u>** have limited effective collateral anastomoses; occlusion can therefore cause segmental ischemia.",
+   "perChoice": {
+    "A": "Arcuate arteries carry arterial blood, not venous drainage.",
+    "B": "Interlobar arteries branch into arcuate and interlobular arteries before afferent arterioles.",
+    "C": "Correct. Functional end arteries supply discrete renal segments.",
+    "D": "Afferent arterioles supply individual glomeruli."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1178",
+   "edition": "MOCK-RECALLS",
+   "item": 1178,
+   "discipline": "Histology",
+   "topic": "Collecting duct intercalated cell acid secretion polarity",
+   "stem": "A renal collecting duct cell has abundant mitochondria and apical proton pumps. During systemic acid loading, which basolateral transport process helps return newly generated bicarbonate to the circulation?",
+   "choices": {
+    "A": "Chloride-bicarbonate exchange",
+    "B": "Sodium-glucose cotransport",
+    "C": "Sodium-potassium-chloride cotransport",
+    "D": "Hydrogen-potassium exchange"
+   },
+   "key": "A",
+   "rationale": "**<u>Type A intercalated cells</u>** secrete protons apically and export bicarbonate basolaterally through the AE1 chloride-bicarbonate exchanger.",
+   "perChoice": {
+    "A": "Correct. AE1 transports bicarbonate across the basolateral membrane.",
+    "B": "Sodium-glucose cotransport is characteristic of proximal tubules.",
+    "C": "NKCC2 is apical in the thick ascending limb.",
+    "D": "Hydrogen-potassium ATPase can participate in apical acid secretion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1179",
+   "edition": "MOCK-RECALLS",
+   "item": 1179,
+   "discipline": "Anatomy",
+   "topic": "Renal lymph drainage lumbar para-aortic nodes",
+   "stem": "A malignant lesion arises in renal parenchyma and initially spreads through regional lymphatics. Which lymph node group is most directly involved in drainage from the kidney?",
+   "choices": {
+    "A": "Superficial inguinal",
+    "B": "Inferior mesenteric",
+    "C": "Internal iliac",
+    "D": "Lumbar para-aortic"
+   },
+   "key": "D",
+   "rationale": "**<u>Renal lymphatics</u>** primarily drain to the lumbar nodes along the abdominal aorta and inferior vena cava.",
+   "perChoice": {
+    "A": "Superficial inguinal nodes drain superficial lower-limb and perineal structures.",
+    "B": "Inferior mesenteric nodes drain much of the hindgut.",
+    "C": "Internal iliac nodes primarily drain pelvic structures.",
+    "D": "Correct. Lumbar nodes receive renal lymphatic drainage."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1180",
+   "edition": "MOCK-RECALLS",
+   "item": 1180,
+   "discipline": "Physiology",
+   "topic": "Aldosterone escape sodium balance natriuresis",
+   "stem": "A sustained increase in mineralocorticoid activity initially causes sodium retention. Several days later, urinary sodium output again matches intake despite continued hormone excess. Which response contributes most directly to this adaptation?",
+   "choices": {
+    "A": "Suppression of atrial natriuretic peptide",
+    "B": "Increased pressure natriuresis",
+    "C": "Increased proximal sodium reabsorption",
+    "D": "Decreased renal perfusion pressure"
+   },
+   "key": "B",
+   "rationale": "**<u>Aldosterone escape</u>** occurs as expanded extracellular volume and increased arterial pressure promote renal sodium excretion, limiting progressive volume expansion.",
+   "perChoice": {
+    "A": "Natriuretic peptide activity tends to increase with volume expansion.",
+    "B": "Correct. Increased arterial pressure promotes sodium excretion.",
+    "C": "Enhanced proximal sodium reabsorption would worsen retention.",
+    "D": "Reduced renal pressure would favor sodium retention."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1181",
+   "edition": "MOCK-RECALLS",
+   "item": 1181,
+   "discipline": "Biochemistry",
+   "topic": "11-deoxycortisol adrenal steroid precursor 11beta hydroxylase",
+   "stem": "A steroidogenesis assay demonstrates accumulation of 11-deoxycortisol. Supplementing the reaction with the missing active enzyme restores cortisol production. Which enzyme was deficient?",
+   "choices": {
+    "A": "17α-hydroxylase",
+    "B": "11β-hydroxylase",
+    "C": "21-hydroxylase",
+    "D": "3β-hydroxysteroid dehydrogenase"
+   },
+   "key": "B",
+   "rationale": "**<u>11β-hydroxylase</u>** converts 11-deoxycortisol into cortisol in adrenal steroid synthesis.",
+   "perChoice": {
+    "A": "17α-hydroxylase acts earlier in formation of 17-hydroxylated steroids.",
+    "B": "Correct. This is the terminal hydroxylation step in cortisol synthesis.",
+    "C": "21-hydroxylase is required to form 11-deoxycortisol from 17-hydroxyprogesterone.",
+    "D": "3β-HSD acts earlier in conversion of pregnenolone derivatives to progesterone derivatives."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1182",
+   "edition": "MOCK-RECALLS",
+   "item": 1182,
+   "discipline": "Physiology",
+   "topic": "Distal collecting duct aquaporin basolateral water exit",
+   "stem": "A collecting duct principal cell responds normally to vasopressin by inserting water channels into its apical membrane. Water enters the cell from tubular fluid but fails to leave efficiently toward the interstitium. Which proteins normally provide the principal basolateral water pathway?",
+   "choices": {
+    "A": "Aquaporin 1 and 2",
+    "B": "Sodium-glucose cotransporters 1 and 2",
+    "C": "Aquaporin 3 and 4",
+    "D": "Epithelial sodium channel subunits"
+   },
+   "key": "C",
+   "rationale": "**<u>Aquaporins 3 and 4</u>** provide basolateral water permeability in collecting duct principal cells, whereas vasopressin controls apical aquaporin 2 insertion.",
+   "perChoice": {
+    "A": "AQP2 is the regulated apical channel; AQP1 is abundant in proximal tubules and descending thin limbs.",
+    "B": "These transport glucose and sodium, not the principal basolateral water flux.",
+    "C": "Correct. AQP3 and AQP4 allow water to leave principal cells basolaterally.",
+    "D": "ENaC mediates apical sodium entry."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1183",
+   "edition": "MOCK-RECALLS",
+   "item": 1183,
+   "discipline": "Pathology",
+   "topic": "Parathyroid oxyphil cell mitochondrial abundance",
+   "stem": "An adult parathyroid specimen contains clusters of large polygonal cells with intensely eosinophilic granular cytoplasm adjacent to smaller chief cells. Electron microscopy reveals that the granularity reflects abundance of which organelle?",
+   "choices": {
+    "A": "Mitochondria",
+    "B": "Peroxisomes",
+    "C": "Smooth endoplasmic reticulum",
+    "D": "Secretory lysosomes"
+   },
+   "key": "A",
+   "rationale": "**<u>Parathyroid oxyphil cells</u>** have abundant mitochondria, accounting for their eosinophilic cytoplasm.",
+   "perChoice": {
+    "A": "Correct. Mitochondrial abundance accounts for the staining.",
+    "B": "Peroxisomes are not the principal feature of oxyphil cells.",
+    "C": "Smooth ER may be abundant in steroid-secreting cells.",
+    "D": "Secretory lysosomes are not the defining source of granularity."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1184",
+   "edition": "MOCK-RECALLS",
+   "item": 1184,
+   "discipline": "Pharmacology",
+   "topic": "Somatostatin receptor inhibitory cAMP",
+   "stem": "A long-acting peptide analog reduces excessive secretion of growth hormone by a pituitary adenoma. Activation of the targeted receptor directly couples to which intracellular signaling mechanism?",
+   "choices": {
+    "A": "Gi-mediated adenylyl cyclase inhibition",
+    "B": "Gq-mediated phospholipase C activation",
+    "C": "JAK-mediated STAT phosphorylation",
+    "D": "Gs-mediated adenylyl cyclase stimulation"
+   },
+   "key": "A",
+   "rationale": "**<u>Somatostatin receptors</u>** are primarily Gi/o-coupled GPCRs that inhibit adenylyl cyclase and reduce hormone secretion.",
+   "perChoice": {
+    "A": "Correct. Gi signaling reduces cAMP and contributes to secretion inhibition.",
+    "B": "Gq typically activates PLC to generate IP3 and DAG.",
+    "C": "JAK-STAT signaling is used by several cytokine and hormone receptors.",
+    "D": "Gs increases cAMP production."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1185",
+   "edition": "MOCK-RECALLS",
+   "item": 1185,
+   "discipline": "Anatomy",
+   "topic": "Pulmonary sequestration systemic arterial supply",
+   "stem": "A lung lesion discovered incidentally on imaging has no normal communication with the tracheobronchial tree. Angiography shows a feeding vessel arising directly from the descending thoracic aorta. Which congenital abnormality best explains the findings?",
+   "choices": {
+    "A": "Pulmonary arteriovenous malformation",
+    "B": "Congenital lobar overinflation",
+    "C": "Congenital diaphragmatic hernia",
+    "D": "Bronchopulmonary sequestration"
+   },
+   "key": "D",
+   "rationale": "**<u>Bronchopulmonary sequestration</u>** is abnormal lung tissue lacking normal bronchial communication and supplied by an anomalous systemic artery.",
+   "perChoice": {
+    "A": "A pulmonary arteriovenous malformation connects pulmonary vessels.",
+    "B": "Lobar overinflation involves air trapping in a normally connected lobe.",
+    "C": "Diaphragmatic hernia permits abdominal viscera to enter the chest.",
+    "D": "Correct. Systemic arterial supply is a defining clue."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1186",
+   "edition": "MOCK-RECALLS",
+   "item": 1186,
+   "discipline": "Anatomy",
+   "topic": "Right main bronchus foreign body orientation",
+   "stem": "A rigid bronchoscope is advanced from the distal trachea into one of the main bronchi in an adult. Compared with the left main bronchus, which combination of anatomical features characterizes the right main bronchus?",
+   "choices": {
+    "A": "Longer, narrower, more horizontal",
+    "B": "Longer, wider, more horizontal",
+    "C": "Shorter, wider, more vertical",
+    "D": "Shorter, narrower, more horizontal"
+   },
+   "key": "C",
+   "rationale": "**<u>The right main bronchus</u>** is generally shorter, wider, and more vertically oriented than the left, contributing to the tendency of aspirated material to enter it.",
+   "perChoice": {
+    "A": "These are mostly characteristics of the left main bronchus.",
+    "B": "The right main bronchus is shorter and more vertical.",
+    "C": "Correct. The right main bronchus has these relative anatomical features.",
+    "D": "The right main bronchus is wider and more vertical."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1187",
+   "edition": "MOCK-RECALLS",
+   "item": 1187,
+   "discipline": "Histology",
+   "topic": "Respiratory ciliary basal body microtubule triplets",
+   "stem": "Electron microscopy of respiratory epithelium shows structures anchoring motile cilia at the apical cell surface. Which microtubule arrangement characterizes these basal bodies?",
+   "choices": {
+    "A": "Nine doublets with a central pair",
+    "B": "Nine peripheral triplets without a central pair",
+    "C": "Thirteen single microtubules arranged randomly",
+    "D": "Two central triplets without peripheral microtubules"
+   },
+   "key": "B",
+   "rationale": "**<u>Ciliary basal bodies</u>** resemble centrioles and contain nine peripheral microtubule triplets without a central pair.",
+   "perChoice": {
+    "A": "This describes the typical motile ciliary axoneme, not its basal body.",
+    "B": "Correct. Basal bodies have a nine-triplet arrangement.",
+    "C": "Individual microtubules generally have 13 protofilaments, which is a different structural level.",
+    "D": "Basal bodies lack a central pair."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1188",
+   "edition": "MOCK-RECALLS",
+   "item": 1188,
+   "discipline": "Physiology",
+   "topic": "West lung zone 2 pulmonary venous waterfall",
+   "stem": "In the upper region of an upright lung, pulmonary arterial pressure exceeds alveolar pressure, which in turn exceeds pulmonary venous pressure. Which pressure difference primarily determines blood flow under these conditions?",
+   "choices": {
+    "A": "Pulmonary arterial minus pulmonary venous pressure",
+    "B": "Alveolar minus pleural pressure",
+    "C": "Pulmonary venous minus alveolar pressure",
+    "D": "Pulmonary arterial minus alveolar pressure"
+   },
+   "key": "D",
+   "rationale": "**<u>West zone 2</u>** is characterized by arterial pressure greater than alveolar pressure greater than venous pressure. Flow depends primarily on the difference between arterial and alveolar pressures.",
+   "perChoice": {
+    "A": "Arterial-venous pressure difference dominates when vessels remain open throughout, as in zone 3.",
+    "B": "This pressure difference distends the lung, rather than defining zone 2 blood flow.",
+    "C": "Venous pressure is below alveolar pressure in zone 2.",
+    "D": "Correct. Alveolar pressure acts as the effective downstream pressure."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1189",
+   "edition": "MOCK-RECALLS",
+   "item": 1189,
+   "discipline": "Biochemistry",
+   "topic": "Myocardial fatty acid oxidation carnitine shuttle malonyl CoA",
+   "stem": "In cultured cardiomyocytes, a metabolite produced during fatty acid synthesis reduces mitochondrial entry of long-chain fatty acyl groups. Which enzyme is directly inhibited by this metabolite?",
+   "choices": {
+    "A": "Acyl-CoA dehydrogenase",
+    "B": "Carnitine palmitoyltransferase II",
+    "C": "Carnitine palmitoyltransferase I",
+    "D": "Long-chain acyl-CoA synthetase"
+   },
+   "key": "C",
+   "rationale": "**<u>Malonyl-CoA</u>** inhibits CPT I, limiting conversion of long-chain fatty acyl-CoA to acylcarnitine for mitochondrial transport.",
+   "perChoice": {
+    "A": "Acyl-CoA dehydrogenases catalyze oxidation after mitochondrial entry.",
+    "B": "CPT II regenerates fatty acyl-CoA on the matrix side.",
+    "C": "Correct. CPT I is the malonyl-CoA-sensitive gateway.",
+    "D": "Acyl-CoA synthetase activates fatty acids but is not the main regulatory target described."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1190",
+   "edition": "MOCK-RECALLS",
+   "item": 1190,
+   "discipline": "Histology",
+   "topic": "Purkinje fibers glycogen pale subendocardium",
+   "stem": "Sections from the ventricular subendocardium reveal large modified cardiomyocytes with pale cytoplasm, central nuclei, and relatively sparse peripheral myofibrils. Which cellular property accounts for their pale staining?",
+   "choices": {
+    "A": "Abundant intracellular glycogen",
+    "B": "High concentration of dense-core catecholamine vesicles",
+    "C": "Extensive myelin surrounding the cells",
+    "D": "High density of sarcomeres"
+   },
+   "key": "A",
+   "rationale": "**<u>Purkinje fibers</u>** are specialized conducting cardiomyocytes with relatively few myofibrils and abundant glycogen, giving them a pale appearance.",
+   "perChoice": {
+    "A": "Correct. Glycogen is abundant in Purkinje fibers.",
+    "B": "Catecholamine vesicles are prominent in chromaffin cells.",
+    "C": "Conducting myocardial cells are not myelinated.",
+    "D": "Purkinje fibers have fewer myofibrils than working myocardium."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1191",
+   "edition": "MOCK-RECALLS",
+   "item": 1191,
+   "discipline": "Anatomy",
+   "topic": "Cardiac fibrous skeleton electrical insulation",
+   "stem": "A congenital defect disrupts the insulating connective tissue separating the atrial and ventricular myocardium, allowing impulses to travel directly across an accessory pathway. Which structure normally provides this electrical insulation?",
+   "choices": {
+    "A": "Trabeculae carneae",
+    "B": "Fibrous cardiac skeleton",
+    "C": "Interatrial septum",
+    "D": "Moderator band"
+   },
+   "key": "B",
+   "rationale": "**<u>The fibrous cardiac skeleton</u>** supports valve annuli and electrically insulates atrial from ventricular myocardium; the normal conduction system crosses this insulation through the atrioventricular bundle.",
+   "perChoice": {
+    "A": "Trabeculae carneae are muscular ventricular ridges.",
+    "B": "Correct. Fibrous rings and associated connective tissue provide insulation.",
+    "C": "The interatrial septum separates the atria.",
+    "D": "The moderator band carries conduction fibers within the right ventricle."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1192",
+   "edition": "MOCK-RECALLS",
+   "item": 1192,
+   "discipline": "Pharmacology",
+   "topic": "Ivabradine sinoatrial funny current open channel",
+   "stem": "A drug lowers sinus rate without directly inhibiting β-adrenergic receptors or producing substantial negative inotropy. Which current in pacemaker cells is selectively inhibited?",
+   "choices": {
+    "A": "Rapid delayed rectifier potassium current",
+    "B": "L-type calcium current",
+    "C": "Fast voltage-gated sodium current",
+    "D": "Hyperpolarization-activated funny current"
+   },
+   "key": "D",
+   "rationale": "**<u>Ivabradine</u>** inhibits the HCN-mediated funny current, reducing the rate of spontaneous sinoatrial diastolic depolarization.",
+   "perChoice": {
+    "A": "IKr blockade can prolong repolarization.",
+    "B": "L-type calcium channel blockers affect nodal conduction and may reduce contractility.",
+    "C": "Fast sodium channel blockers chiefly affect rapidly conducting cardiac tissues.",
+    "D": "Correct. Funny-current inhibition lowers sinus rate."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1193",
+   "edition": "MOCK-RECALLS",
+   "item": 1193,
+   "discipline": "Microbiology",
+   "topic": "Blood culture differential time to positivity catheter source",
+   "stem": "Paired equal-volume blood cultures are drawn simultaneously from a central venous catheter and a peripheral vein. Both grow the same organism, but the catheter-derived culture becomes positive at least two hours earlier. Which interpretation is best supported?",
+   "choices": {
+    "A": "The patient has no viable organisms circulating peripherally",
+    "B": "The organism cannot represent true bloodstream infection",
+    "C": "The blood cultures establish an exclusively pulmonary source",
+    "D": "The catheter is a possible source of bloodstream infection"
+   },
+   "key": "D",
+   "rationale": "**<u>Differential time to positivity</u>** can support a catheter-related bloodstream infection when catheter-drawn cultures become positive earlier than simultaneously obtained peripheral cultures.",
+   "perChoice": {
+    "A": "The positive peripheral culture demonstrates viable organisms in that sample.",
+    "B": "Growth in paired samples may represent true bacteremia.",
+    "C": "The pattern does not establish a pulmonary source.",
+    "D": "Correct. Earlier positivity may reflect a larger inoculum within the colonized catheter."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1194",
+   "edition": "MOCK-RECALLS",
+   "item": 1194,
+   "discipline": "Pathology",
+   "topic": "Rheumatic valve Aschoff body Anitschkow cell nuclear pattern",
+   "stem": "Myocardial tissue from a patient with inflammatory carditis shows a focus of fibrinoid change surrounded by lymphocytes and activated macrophages. Some macrophages contain an elongated central chromatin ribbon. Which cell type is being described?",
+   "choices": {
+    "A": "Touton giant cell",
+    "B": "Anitschkow cell",
+    "C": "Reed-Sternberg cell",
+    "D": "Langhans giant cell"
+   },
+   "key": "B",
+   "rationale": "**<u>Anitschkow cells</u>** are activated macrophages with characteristic caterpillar-like nuclear chromatin and are associated with Aschoff bodies in rheumatic carditis.",
+   "perChoice": {
+    "A": "Touton giant cells have a ring of nuclei and foamy peripheral cytoplasm.",
+    "B": "Correct. The central wavy chromatin ribbon is characteristic.",
+    "C": "Reed-Sternberg cells are characteristic of classic Hodgkin lymphoma.",
+    "D": "Langhans giant cells have peripheral nuclei in granulomatous inflammation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1195",
+   "edition": "MOCK-RECALLS",
+   "item": 1195,
+   "discipline": "Anatomy",
+   "topic": "Thoracic duct aortic hiatus vertebral level",
+   "stem": "A lymphatic structure ascends from the abdomen into the posterior mediastinum alongside the descending thoracic aorta. Through which diaphragmatic opening does it ordinarily enter the thorax?",
+   "choices": {
+    "A": "Aortic hiatus",
+    "B": "Esophageal hiatus",
+    "C": "Caval opening",
+    "D": "Sternocostal triangle"
+   },
+   "key": "A",
+   "rationale": "**<u>The thoracic duct</u>** typically passes through the aortic hiatus at the T12 level with the aorta.",
+   "perChoice": {
+    "A": "Correct. The thoracic duct commonly accompanies the aorta through the hiatus.",
+    "B": "The esophageal hiatus transmits the esophagus and vagal trunks.",
+    "C": "The caval opening transmits the inferior vena cava.",
+    "D": "The sternocostal triangle is a small anterior diaphragmatic gap."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1196",
+   "edition": "MOCK-RECALLS",
+   "item": 1196,
+   "discipline": "Biostatistics",
+   "topic": "Competing risks death precludes nonfatal endpoint",
+   "stem": "A cohort study estimates the incidence of a first nonfatal kidney stone over ten years. Some individuals die without developing a stone, after which the outcome can no longer occur. Which analytic issue is most directly illustrated?",
+   "choices": {
+    "A": "Lead-time bias",
+    "B": "Reverse causation",
+    "C": "Competing risk",
+    "D": "Regression to the mean"
+   },
+   "key": "C",
+   "rationale": "**<u>A competing risk</u>** is an event that precludes observation of the event of interest, as death prevents a subsequent first nonfatal stone.",
+   "perChoice": {
+    "A": "Lead-time bias arises from earlier detection affecting measured survival.",
+    "B": "Reverse causation refers to mistaken direction of a causal relationship.",
+    "C": "Correct. Death precludes subsequent occurrence of the specified endpoint.",
+    "D": "Regression to the mean concerns extreme measurements tending toward average on repetition."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

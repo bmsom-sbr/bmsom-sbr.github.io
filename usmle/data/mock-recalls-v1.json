@@ -25225,6 +25225,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1057",
+   "edition": "MOCK-RECALLS",
+   "item": 1057,
+   "discipline": "Pathology",
+   "topic": "Arteriovenous oxygen difference high output fistula",
+   "stem": "A patient with a large acquired peripheral arteriovenous fistula develops a hyperdynamic circulation. Sampling of venous blood downstream from the fistula shows elevated oxygen saturation. Which mechanism directly explains this regional finding?",
+   "choices": {
+    "A": "Increased erythrocyte oxygen extraction",
+    "B": "Mixing of arterial blood into the venous circulation",
+    "C": "Reduced arterial oxygen content",
+    "D": "Impaired hemoglobin oxygen binding"
+   },
+   "key": "B",
+   "rationale": "**<u>An arteriovenous fistula</u>** allows arterial blood to bypass tissue capillaries and enter the venous system, increasing oxygen content of blood draining the fistula.",
+   "perChoice": {
+    "A": "Greater tissue extraction would reduce venous oxygen content.",
+    "B": "Correct. Arterial blood enters the vein without normal capillary extraction.",
+    "C": "Lower arterial oxygen content does not explain oxygen-rich venous blood.",
+    "D": "Impaired binding would not account for the arterial admixture."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1058",
+   "edition": "MOCK-RECALLS",
+   "item": 1058,
+   "discipline": "Physiology",
+   "topic": "Atrioventricular nodal conduction decremental property",
+   "stem": "During an electrophysiology study, progressively earlier premature atrial impulses traverse the atrioventricular node more slowly before ultimately failing to conduct. Which intrinsic property of nodal tissue accounts for the progressive delay?",
+   "choices": {
+    "A": "All-or-none conduction at fixed velocity",
+    "B": "Phase 0 fast sodium current predominance",
+    "C": "Enhanced Purkinje automaticity",
+    "D": "Decremental conduction"
+   },
+   "key": "D",
+   "rationale": "**<u>Decremental conduction</u>** of the AV node causes premature impulses to conduct progressively more slowly, helping limit transmission of very rapid atrial activity to the ventricles.",
+   "perChoice": {
+    "A": "Nodal conduction velocity varies with recovery state.",
+    "B": "Nodal phase 0 is mainly calcium mediated.",
+    "C": "Purkinje automaticity does not explain AV nodal delay.",
+    "D": "Correct. The AV node conducts increasingly slowly as impulses arrive prematurely."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1059",
+   "edition": "MOCK-RECALLS",
+   "item": 1059,
+   "discipline": "Anatomy",
+   "topic": "Pectoralis minor axillary artery divisions",
+   "stem": "While studying an axillary dissection, a student identifies a muscle that divides the axillary artery into three parts based on whether the artery lies medial to, posterior to or lateral to it. Which muscle is the reference?",
+   "choices": {
+    "A": "Pectoralis minor",
+    "B": "Pectoralis major",
+    "C": "Coracobrachialis",
+    "D": "Subscapularis"
+   },
+   "key": "A",
+   "rationale": "**<u>Pectoralis minor</u>** divides the axillary artery into first, second and third parts according to their relationship to the muscle.",
+   "perChoice": {
+    "A": "Correct. The second part lies posterior to pectoralis minor.",
+    "B": "Pectoralis major forms the anterior axillary fold but does not define the three arterial parts.",
+    "C": "Coracobrachialis is encountered in the lateral arm.",
+    "D": "Subscapularis forms part of the posterior axillary wall."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1060",
+   "edition": "MOCK-RECALLS",
+   "item": 1060,
+   "discipline": "Microbiology",
+   "topic": "Fungal dimorphism temperature switch",
+   "stem": "A pathogenic fungus grows as a filamentous mold in the environment but converts to a budding yeast form at mammalian body temperature. Which general biological feature is demonstrated?",
+   "choices": {
+    "A": "Antigenic reassortment",
+    "B": "Bacterial sporulation",
+    "C": "Thermal dimorphism",
+    "D": "Obligate intracellular growth"
+   },
+   "key": "C",
+   "rationale": "**<u>Thermal dimorphism</u>** describes temperature-dependent transition between fungal morphologic forms; many medically important dimorphic fungi are mold-like in the environment and yeast-like in tissues.",
+   "perChoice": {
+    "A": "Reassortment involves exchange of segmented viral genomes.",
+    "B": "Bacterial sporulation is unrelated to fungal mold-yeast switching.",
+    "C": "Correct. Temperature determines the fungal growth form.",
+    "D": "Growth in host tissue does not inherently establish obligate intracellular replication."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1061",
+   "edition": "MOCK-RECALLS",
+   "item": 1061,
+   "discipline": "Biochemistry",
+   "topic": "Lactate shuttle cardiac oxidation energy substrate",
+   "stem": "During strenuous exercise, glycolytic skeletal muscle releases lactate into blood. The myocardium can utilize this lactate aerobically. Which product of the lactate dehydrogenase reaction enters subsequent oxidative metabolism?",
+   "choices": {
+    "A": "Acetoacetate",
+    "B": "Oxaloacetate",
+    "C": "Succinate",
+    "D": "Pyruvate"
+   },
+   "key": "D",
+   "rationale": "**<u>Lactate dehydrogenase</u>** converts lactate to pyruvate with generation of NADH when lactate is used as an oxidative fuel. Pyruvate can subsequently be converted to acetyl-CoA.",
+   "perChoice": {
+    "A": "Acetoacetate is a ketone body.",
+    "B": "Oxaloacetate can be formed from pyruvate through carboxylation, not directly by LDH.",
+    "C": "Succinate is a citric acid cycle intermediate, not the LDH product.",
+    "D": "Correct. Oxidation of lactate yields pyruvate."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1062",
+   "edition": "MOCK-RECALLS",
+   "item": 1062,
+   "discipline": "Behavioral Science",
+   "topic": "Case crossover design transient exposure",
+   "stem": "Investigators examine whether a brief exposure immediately increases risk of a sudden event. Each participant who experienced the event serves as their own control, comparing exposure just before the event with exposure during an earlier reference period. Which study design is described?",
+   "choices": {
+    "A": "Case-crossover study",
+    "B": "Cross-sectional survey",
+    "C": "Parallel-group randomized trial",
+    "D": "Ecological study"
+   },
+   "key": "A",
+   "rationale": "**<u>Case-crossover studies</u>** compare transient exposure during a hazard window with exposure during reference windows within the same person, controlling for stable individual characteristics.",
+   "perChoice": {
+    "A": "Correct. Individuals are compared with themselves across time windows.",
+    "B": "A cross-sectional survey measures exposures and outcomes at a point in time.",
+    "C": "A parallel trial compares separate randomized groups.",
+    "D": "Ecological studies use group-level data."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1063",
+   "edition": "MOCK-RECALLS",
+   "item": 1063,
+   "discipline": "Pharmacology",
+   "topic": "Adrenergic receptor blockade orthostatic venous capacitance",
+   "stem": "An experimental drug relaxes venous smooth muscle by antagonizing postsynaptic alpha-1 adrenergic receptors. Upon standing, which immediate hemodynamic effect is expected from the resulting increase in venous capacitance?",
+   "choices": {
+    "A": "Increased blood return to the right atrium",
+    "B": "Decreased central venous return",
+    "C": "Increased ventricular end-diastolic filling",
+    "D": "Increased stressed venous blood volume"
+   },
+   "key": "B",
+   "rationale": "**<u>Venous capacitance</u>** rises when venous smooth muscle relaxes. More blood pools in peripheral veins, which can reduce venous return and preload, particularly while standing.",
+   "perChoice": {
+    "A": "Peripheral pooling reduces rather than increases central return.",
+    "B": "Correct. Venodilation reduces effective central filling.",
+    "C": "Preload generally falls when central venous return decreases.",
+    "D": "Venodilation increases unstressed capacity rather than stressed volume."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1064",
+   "edition": "MOCK-RECALLS",
+   "item": 1064,
+   "discipline": "Histology",
+   "topic": "Type I pneumocyte air blood barrier thin extension",
+   "stem": "Electron microscopy of a normal pulmonary alveolus shows a large, extremely attenuated epithelial cell extending across much of the gas-exchange surface. Which cell type has this morphology?",
+   "choices": {
+    "A": "Alveolar macrophage",
+    "B": "Type II pneumocyte",
+    "C": "Type I pneumocyte",
+    "D": "Bronchiolar club cell"
+   },
+   "key": "C",
+   "rationale": "**<u>Type I pneumocytes</u>** are thin squamous alveolar epithelial cells covering most of the alveolar surface area and contributing to the air-blood barrier.",
+   "perChoice": {
+    "A": "Alveolar macrophages are mobile phagocytes in airspaces.",
+    "B": "Type II pneumocytes are cuboidal cells with surfactant-containing lamellar bodies.",
+    "C": "Correct. Type I cells form the thin alveolar lining.",
+    "D": "Club cells primarily line small airways rather than alveolar gas-exchange surfaces."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1065",
+   "edition": "MOCK-RECALLS",
+   "item": 1065,
+   "discipline": "Pathology",
+   "topic": "Lung infarct red wedge shape pleural base",
+   "stem": "A patient with a pulmonary embolus develops a subpleural wedge-shaped lesion containing hemorrhage and necrotic lung tissue. Which vascular feature of the lung helps explain the hemorrhagic appearance?",
+   "choices": {
+    "A": "Complete lack of bronchial arteries",
+    "B": "No communication between vascular beds",
+    "C": "High pressure within lymphatic channels",
+    "D": "Additional systemic bronchial blood supply"
+   },
+   "key": "D",
+   "rationale": "**<u>Hemorrhagic pulmonary infarction</u>** can occur because the lung has a dual vascular supply and loose tissue architecture, allowing blood from the bronchial circulation to enter damaged tissue.",
+   "perChoice": {
+    "A": "The lungs possess bronchial arterial supply.",
+    "B": "The vascular beds have connections that can contribute to bleeding.",
+    "C": "Lymphatic pressure does not primarily account for a red infarct.",
+    "D": "Correct. A collateral systemic blood supply contributes to hemorrhage in injured lung."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1066",
+   "edition": "MOCK-RECALLS",
+   "item": 1066,
+   "discipline": "Neuroanatomy",
+   "topic": "Thalamic ventral posterolateral nucleus body sensation",
+   "stem": "A small thalamic infarct causes contralateral impairment of discriminative touch and joint position sensation in the limbs and trunk, while facial sensation is relatively spared. Which thalamic relay nucleus is most directly affected?",
+   "choices": {
+    "A": "Ventral posterolateral nucleus",
+    "B": "Ventral posteromedial nucleus",
+    "C": "Lateral geniculate nucleus",
+    "D": "Medial geniculate nucleus"
+   },
+   "key": "A",
+   "rationale": "**<u>The ventral posterolateral nucleus</u>** relays ascending somatosensory information from the contralateral body to the primary somatosensory cortex.",
+   "perChoice": {
+    "A": "Correct. VPL receives somatosensory input from the body.",
+    "B": "VPM chiefly relays facial somatosensation.",
+    "C": "The lateral geniculate nucleus relays visual input.",
+    "D": "The medial geniculate nucleus relays auditory input."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1067",
+   "edition": "MOCK-RECALLS",
+   "item": 1067,
+   "discipline": "Immunology",
+   "topic": "CD1 presentation lipid antigens",
+   "stem": "A subset of natural killer T cells responds to a microbial glycolipid presented by an antigen-presenting cell. Which family of molecules specializes in displaying lipid antigens to such cells?",
+   "choices": {
+    "A": "MHC class II",
+    "B": "HLA-E only",
+    "C": "CD1",
+    "D": "CD40 ligand"
+   },
+   "key": "C",
+   "rationale": "**<u>CD1 molecules</u>** present lipid and glycolipid antigens to specialized T-cell populations, including invariant NKT cells recognizing CD1d-bound lipids.",
+   "perChoice": {
+    "A": "MHC class II generally presents peptide antigens to CD4 T cells.",
+    "B": "HLA-E primarily presents selected peptides and interacts with NK receptors.",
+    "C": "Correct. CD1 molecules have hydrophobic binding grooves suited to lipid antigens.",
+    "D": "CD40 ligand provides costimulatory signaling."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1068",
+   "edition": "MOCK-RECALLS",
+   "item": 1068,
+   "discipline": "Physiology",
+   "topic": "Cardiac action potential slow delayed rectifier potassium current",
+   "stem": "A ventricular myocyte undergoes an action potential. During phase 3, calcium channel current decreases while outward delayed rectifier potassium currents predominate. Which electrical change results?",
+   "choices": {
+    "A": "Sustained depolarization at plateau voltage",
+    "B": "Repolarization toward resting membrane potential",
+    "C": "Rapid initial sodium-driven upstroke",
+    "D": "Spontaneous diastolic depolarization"
+   },
+   "key": "B",
+   "rationale": "**<u>Phase 3 repolarization</u>** of a ventricular myocyte reflects declining inward calcium current and predominance of outward potassium current, returning the membrane toward its resting potential.",
+   "perChoice": {
+    "A": "The plateau is phase 2, before dominant repolarization.",
+    "B": "Correct. Potassium efflux promotes repolarization.",
+    "C": "Rapid sodium entry drives phase 0.",
+    "D": "Spontaneous diastolic depolarization is characteristic of pacemaker cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1069",
+   "edition": "MOCK-RECALLS",
+   "item": 1069,
+   "discipline": "Microbiology",
+   "topic": "Fungal echinocandin cell wall synthesis",
+   "stem": "An antifungal compound interferes with an enzyme responsible for producing a structural polysaccharide in fungal cell walls. Mammalian cells are relatively spared because they lack this wall. Which enzyme is the characteristic echinocandin target?",
+   "choices": {
+    "A": "Squalene epoxidase",
+    "B": "Lanosterol demethylase",
+    "C": "Thymidylate synthase",
+    "D": "Beta-1,3-D-glucan synthase"
+   },
+   "key": "D",
+   "rationale": "**<u>Echinocandins</u>** inhibit beta-1,3-D-glucan synthase, weakening the fungal cell wall by reducing glucan production.",
+   "perChoice": {
+    "A": "Squalene epoxidase is targeted by allylamines such as terbinafine.",
+    "B": "Lanosterol demethylase is inhibited by azoles.",
+    "C": "Thymidylate synthase participates in nucleotide synthesis.",
+    "D": "Correct. Echinocandins inhibit this fungal wall enzyme."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1070",
+   "edition": "MOCK-RECALLS",
+   "item": 1070,
+   "discipline": "Pathology",
+   "topic": "Mediastinal teratoma tissue differentiation",
+   "stem": "An anterior mediastinal mass is resected and contains mature respiratory epithelium, cartilage, and sebaceous glands with no immature neuroepithelial tissue. Which general tumor category best accounts for the diverse differentiated tissues?",
+   "choices": {
+    "A": "Mature teratoma",
+    "B": "Thymic epithelial tumor",
+    "C": "Hodgkin lymphoma",
+    "D": "Metastatic squamous carcinoma"
+   },
+   "key": "A",
+   "rationale": "**<u>Mature teratomas</u>** contain differentiated somatic tissues from multiple germ layers; mediastinal germ cell tumors can arise outside the gonads.",
+   "perChoice": {
+    "A": "Correct. Multiple mature tissue types indicate a mature teratoma.",
+    "B": "Thymic tumors arise from thymic epithelial tissue rather than diverse germ layers.",
+    "C": "Hodgkin lymphoma contains malignant lymphoid cells in an inflammatory environment.",
+    "D": "Squamous metastasis consists of malignant squamous epithelium."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1071",
+   "edition": "MOCK-RECALLS",
+   "item": 1071,
+   "discipline": "Anatomy",
+   "topic": "Oblique pericardial sinus posterior left atrial relation",
+   "stem": "A cardiac anatomy specimen contains a blind-ended pericardial recess situated posterior to the left atrium between reflections around the pulmonary veins. Which recess is being examined?",
+   "choices": {
+    "A": "Transverse pericardial sinus",
+    "B": "Right costomediastinal recess",
+    "C": "Oblique pericardial sinus",
+    "D": "Costodiaphragmatic recess"
+   },
+   "key": "C",
+   "rationale": "**<u>The oblique pericardial sinus</u>** is a blind recess of the pericardial cavity behind the left atrium, bounded by venous pericardial reflections.",
+   "perChoice": {
+    "A": "The transverse sinus passes behind the ascending aorta and pulmonary trunk.",
+    "B": "The costomediastinal recess is a pleural space.",
+    "C": "Correct. The oblique sinus is posterior to the left atrium.",
+    "D": "The costodiaphragmatic recess is a pleural recess at the diaphragm."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1072",
+   "edition": "MOCK-RECALLS",
+   "item": 1072,
+   "discipline": "Behavioral Science",
+   "topic": "Hawthorne effect observed hand hygiene",
+   "stem": "Hospital staff improve their hand hygiene while a visible investigator records compliance. When direct observation ends, their behavior returns toward the previous baseline. Which phenomenon best explains the temporary improvement?",
+   "choices": {
+    "A": "Confirmation bias",
+    "B": "Hawthorne effect",
+    "C": "Availability heuristic",
+    "D": "Countertransference"
+   },
+   "key": "B",
+   "rationale": "**<u>The Hawthorne effect</u>** describes behavior changes caused by awareness of being observed or studied, which may distort measurement of everyday performance.",
+   "perChoice": {
+    "A": "Confirmation bias is selective attention to evidence supporting a belief.",
+    "B": "Correct. Observation itself temporarily altered behavior.",
+    "C": "The availability heuristic relies on readily recalled examples.",
+    "D": "Countertransference concerns a clinician's reactions toward a patient."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1073",
+   "edition": "MOCK-RECALLS",
+   "item": 1073,
+   "discipline": "Biochemistry",
+   "topic": "Propionyl-CoA carboxylase odd chain beta oxidation",
+   "stem": "Complete beta-oxidation of an odd-chain fatty acid yields a final three-carbon acyl-CoA molecule in addition to acetyl-CoA. Which enzyme catalyzes the first step in conversion of this three-carbon product toward succinyl-CoA?",
+   "choices": {
+    "A": "Acetyl-CoA carboxylase",
+    "B": "Methylmalonyl-CoA mutase",
+    "C": "Pyruvate carboxylase",
+    "D": "Propionyl-CoA carboxylase"
+   },
+   "key": "D",
+   "rationale": "**<u>Propionyl-CoA carboxylase</u>** converts propionyl-CoA to D-methylmalonyl-CoA using biotin and ATP; subsequent reactions yield succinyl-CoA.",
+   "perChoice": {
+    "A": "Acetyl-CoA carboxylase produces malonyl-CoA.",
+    "B": "Methylmalonyl-CoA mutase acts downstream on L-methylmalonyl-CoA.",
+    "C": "Pyruvate carboxylase forms oxaloacetate.",
+    "D": "Correct. Propionyl-CoA carboxylase catalyzes the initial carboxylation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1074",
+   "edition": "MOCK-RECALLS",
+   "item": 1074,
+   "discipline": "Histology",
+   "topic": "Elastic artery vasa vasorum outer media nutrition",
+   "stem": "A histologic section of a large elastic artery shows tiny blood vessels within the adventitia and outer media. Which function do these vessels serve?",
+   "choices": {
+    "A": "Nourishment of the outer vessel wall",
+    "B": "Drainage of bile from surrounding tissue",
+    "C": "Generation of the arterial pulse",
+    "D": "Direct communication between arterial lumen and venous valves"
+   },
+   "key": "A",
+   "rationale": "**<u>Vasa vasorum</u>** supply the adventitia and outer media of large arteries and veins where diffusion from the main vessel lumen is inadequate.",
+   "perChoice": {
+    "A": "Correct. These tiny vessels nourish the outer wall.",
+    "B": "They are blood vessels, not biliary structures.",
+    "C": "Arterial pulsation is generated by cardiac ejection.",
+    "D": "They do not normally connect the artery's lumen directly to venous valves."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1075",
+   "edition": "MOCK-RECALLS",
+   "item": 1075,
+   "discipline": "Pharmacology",
+   "topic": "Methylxanthine phosphodiesterase activity",
+   "stem": "A bronchodilator used in selected respiratory disorders is studied at concentrations that inhibit cyclic nucleotide phosphodiesterases. Which intracellular change directly follows inhibition of these enzymes?",
+   "choices": {
+    "A": "Accelerated hydrolysis of cyclic AMP",
+    "B": "Reduced synthesis of adenylyl cyclase",
+    "C": "Slower degradation of cyclic AMP",
+    "D": "Depletion of all cellular ATP"
+   },
+   "key": "C",
+   "rationale": "**<u>Phosphodiesterases</u>** degrade cyclic nucleotides. Enzyme inhibition reduces their breakdown and can increase intracellular cAMP, facilitating smooth muscle relaxation in relevant settings.",
+   "perChoice": {
+    "A": "Hydrolysis slows when phosphodiesterase is inhibited.",
+    "B": "The effect is on degradation rather than synthesis of adenylyl cyclase.",
+    "C": "Correct. cAMP degradation is slowed.",
+    "D": "ATP depletion is not the direct effect of phosphodiesterase inhibition."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1076",
+   "edition": "MOCK-RECALLS",
+   "item": 1076,
+   "discipline": "Genetics",
+   "topic": "Y-linked inheritance father to son",
+   "stem": "In a pedigree, an affected father transmits a variant to each biological son, but none of his daughters inherits the variant. The variant lies exclusively on a region of the Y chromosome without X-chromosome homology. Which pattern of inheritance fits the finding?",
+   "choices": {
+    "A": "X-linked dominant",
+    "B": "Y-linked",
+    "C": "Autosomal recessive",
+    "D": "Mitochondrial"
+   },
+   "key": "B",
+   "rationale": "**<u>Y-linked inheritance</u>** of a variant in the nonrecombining Y region occurs from fathers to sons because the paternal Y chromosome is not transmitted to daughters.",
+   "perChoice": {
+    "A": "An X-linked dominant variant in an affected father is transmitted to daughters but not sons.",
+    "B": "Correct. A Y-chromosomal variant passes to sons.",
+    "C": "Autosomal recessive inheritance does not follow this sex-specific pattern.",
+    "D": "Mitochondrial genomes are typically transmitted maternally."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

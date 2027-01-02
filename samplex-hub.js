@@ -1767,7 +1767,7 @@
   function srsHist(q) { var n = 0, w = 0, l = null, at = 0; [q].concat(q.dm || []).forEach(function (m) { var h = m && S.h[m.id]; if (!h || !h.n) return; n += h.n; w += h.w || 0; if (Number(h.at || 0) > at) { at = Number(h.at || 0); l = h.l; } }); return { n: n, w: w, l: l, at: at }; }
   function srsRank(q) { var h = srsHist(q); if (!h.n) return 50; return (h.l ? 0 : 100000) + h.w * 100 + Math.round(100 * h.w / h.n); }
   function srsAge(q) { return srsHist(q).at || 0; }
-  function srsLesson(x) { var n = (x.list || []).filter(srsDue).length; return n ? '<span class="sxOlSrs s-due">' + n + (n === 1 ? ' concept' : ' concepts') + ' due</span>' : ''; }
+  function srsLesson(x) { return ''; } /* Jan 2 (Peaches): no count, the lesson just shows red */
   function srsHtml(x) {
     if (!x || !x.last) return '';
     var fmt = function (t) { return new Date(t).toLocaleDateString(undefined, { month: 'short', day: 'numeric' }); }, due = srsDue(x);

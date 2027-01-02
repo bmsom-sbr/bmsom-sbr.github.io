@@ -19465,6 +19465,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-817",
+   "edition": "MOCK-RECALLS",
+   "item": 817,
+   "discipline": "Anatomy",
+   "topic": "Trabecular meshwork aqueous humor drainage",
+   "stem": "A tracer injected into the anterior chamber of the eye passes through the iridocorneal angle into the conventional route for aqueous humor drainage. Which structure receives fluid directly after passage through the trabecular meshwork?",
+   "choices": {
+    "A": "Schlemm canal",
+    "B": "Vitreous chamber",
+    "C": "Central retinal vein",
+    "D": "Lacrimal sac"
+   },
+   "key": "A",
+   "rationale": "**<u>Schlemm canal</u>** receives aqueous humor from the trabecular meshwork and drains it toward episcleral veins.",
+   "perChoice": {
+    "A": "Correct. The canal is part of conventional aqueous outflow.",
+    "B": "The vitreous chamber is behind the lens and is not part of this drainage pathway.",
+    "C": "The central retinal vein drains retinal venous blood.",
+    "D": "The lacrimal sac receives tears from the ocular surface drainage system."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-818",
+   "edition": "MOCK-RECALLS",
+   "item": 818,
+   "discipline": "Anatomy",
+   "topic": "Annular ligament proximal radioulnar joint",
+   "stem": "A ligament encircles the radial head and holds it against the radial notch of the ulna while allowing forearm rotation. Which ligament is described?",
+   "choices": {
+    "A": "Ulnar collateral ligament",
+    "B": "Radial collateral ligament",
+    "C": "Annular ligament",
+    "D": "Interosseous membrane"
+   },
+   "key": "C",
+   "rationale": "**<u>Annular ligament</u>** secures the radial head against the ulna while permitting pronation and supination.",
+   "perChoice": {
+    "A": "The ulnar collateral ligament primarily stabilizes the medial elbow against valgus stress.",
+    "B": "The radial collateral ligament contributes to lateral elbow stability but does not itself encircle the radial head.",
+    "C": "Correct. The annular ligament forms a ring around the radial head.",
+    "D": "The interosseous membrane connects the shafts of the radius and ulna."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-819",
+   "edition": "MOCK-RECALLS",
+   "item": 819,
+   "discipline": "Histology",
+   "topic": "Peripheral nerve perineurial diffusion barrier",
+   "stem": "In a cross-section of a peripheral nerve, specialized flattened cells form concentric layers around individual fascicles. Tight junctions between these cells restrict diffusion into the endoneurial compartment. Which tissue is being described?",
+   "choices": {
+    "A": "Epineurium",
+    "B": "Perineurium",
+    "C": "Endomysium",
+    "D": "Myofascial septum"
+   },
+   "key": "B",
+   "rationale": "**<u>Perineurium</u>** surrounds nerve fascicles and contributes to the blood-nerve diffusion barrier.",
+   "perChoice": {
+    "A": "Epineurium surrounds and supports the nerve as a whole and its fascicles.",
+    "B": "Correct. Perineurial cells form a barrier around individual fascicles.",
+    "C": "Endomysium surrounds individual muscle fibers.",
+    "D": "Myofascial septa separate muscle compartments."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-820",
+   "edition": "MOCK-RECALLS",
+   "item": 820,
+   "discipline": "Neuroanatomy",
+   "topic": "Cerebellar Purkinje neuron neurotransmitter",
+   "stem": "An electrophysiology recording shows that activation of Purkinje cells directly decreases firing in deep cerebellar nuclear neurons. Which neurotransmitter mediates this inhibitory projection?",
+   "choices": {
+    "A": "Glutamate",
+    "B": "Dopamine",
+    "C": "Norepinephrine",
+    "D": "GABA"
+   },
+   "key": "D",
+   "rationale": "**<u>Purkinje cells</u>** provide GABAergic inhibitory output from the cerebellar cortex to deep cerebellar and vestibular nuclei.",
+   "perChoice": {
+    "A": "Glutamate is the major excitatory transmitter in many central circuits.",
+    "B": "Dopamine is a modulatory transmitter not responsible for this projection.",
+    "C": "Norepinephrine provides modulatory input rather than the main Purkinje output.",
+    "D": "Correct. Purkinje neurons release GABA."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-821",
+   "edition": "MOCK-RECALLS",
+   "item": 821,
+   "discipline": "Biochemistry",
+   "topic": "Selenium and glutathione peroxidase",
+   "stem": "A red blood cell enzyme reduces hydrogen peroxide to water using reduced glutathione as an electron donor. A trace-element deficiency reduces activity of its selenium-containing active site. Which enzyme is affected?",
+   "choices": {
+    "A": "Glutathione peroxidase",
+    "B": "Glutathione reductase",
+    "C": "Catalase",
+    "D": "Superoxide dismutase"
+   },
+   "key": "A",
+   "rationale": "**<u>Glutathione peroxidase</u>** uses glutathione to reduce peroxides; several human isoenzymes contain selenocysteine.",
+   "perChoice": {
+    "A": "Correct. The enzyme detoxifies peroxides using reduced glutathione.",
+    "B": "Glutathione reductase uses NADPH to regenerate reduced glutathione.",
+    "C": "Catalase decomposes hydrogen peroxide using a heme enzyme.",
+    "D": "Superoxide dismutase converts superoxide into hydrogen peroxide and oxygen."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-822",
+   "edition": "MOCK-RECALLS",
+   "item": 822,
+   "discipline": "Pathology",
+   "topic": "Copper deposition corneal Descemet membrane",
+   "stem": "A patient with abnormal copper accumulation has a brownish ring at the peripheral cornea visible with slit-lamp examination. In which corneal layer does the copper primarily accumulate?",
+   "choices": {
+    "A": "Corneal epithelium",
+    "B": "Descemet membrane",
+    "C": "Bowman layer",
+    "D": "Anterior stroma"
+   },
+   "key": "B",
+   "rationale": "**<u>Kayser-Fleischer rings</u>** result from copper deposition primarily in Descemet membrane at the corneal periphery.",
+   "perChoice": {
+    "A": "Surface epithelium is not the principal site of the ring.",
+    "B": "Correct. Copper deposition in Descemet membrane produces the characteristic ring.",
+    "C": "Bowman layer lies beneath the corneal epithelium.",
+    "D": "Anterior stroma is not the characteristic principal location."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-823",
+   "edition": "MOCK-RECALLS",
+   "item": 823,
+   "discipline": "Microbiology",
+   "topic": "Acid-fast staining mycolic acid retention",
+   "stem": "A rod-shaped bacterium retains carbol fuchsin after exposure to acid-alcohol decolorizer during a staining procedure. Which cell-envelope component contributes most directly to this staining property?",
+   "choices": {
+    "A": "Lipoteichoic acid",
+    "B": "Porin proteins",
+    "C": "Mycolic acids",
+    "D": "Lipopolysaccharide"
+   },
+   "key": "C",
+   "rationale": "**<u>Mycolic acids</u>** contribute to the waxy, hydrophobic cell envelope and acid-fast staining properties of mycobacteria.",
+   "perChoice": {
+    "A": "Lipoteichoic acid is found in the envelopes of many Gram-positive bacteria but does not explain mycobacterial acid-fastness.",
+    "B": "Porins permit transport across outer membranes.",
+    "C": "Correct. Long-chain mycolic acids are important to acid-fast dye retention.",
+    "D": "Lipopolysaccharide is a characteristic component of the outer membrane of many Gram-negative bacteria."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-824",
+   "edition": "MOCK-RECALLS",
+   "item": 824,
+   "discipline": "Immunology",
+   "topic": "NOD2 cytosolic bacterial peptidoglycan sensing",
+   "stem": "An intracellular pattern-recognition receptor becomes activated by muramyl dipeptide derived from bacterial peptidoglycan and signals through RIPK2. Which receptor recognizes this ligand?",
+   "choices": {
+    "A": "TLR3",
+    "B": "TLR9",
+    "C": "RIG-I",
+    "D": "NOD2"
+   },
+   "key": "D",
+   "rationale": "**<u>NOD2</u>** is an intracellular pattern-recognition receptor that senses muramyl dipeptide and can activate inflammatory signaling via RIPK2.",
+   "perChoice": {
+    "A": "TLR3 recognizes double-stranded RNA.",
+    "B": "TLR9 recognizes unmethylated CpG-rich DNA.",
+    "C": "RIG-I senses certain viral RNA structures.",
+    "D": "Correct. NOD2 recognizes muramyl dipeptide."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-825",
+   "edition": "MOCK-RECALLS",
+   "item": 825,
+   "discipline": "Physiology",
+   "topic": "Phosphate buffering in renal tubular fluid",
+   "stem": "Hydrogen ions secreted into renal tubular fluid combine with filtered phosphate. Which compound is excreted as a component of titratable acid?",
+   "choices": {
+    "A": "Dihydrogen phosphate",
+    "B": "Bicarbonate",
+    "C": "Carbonate",
+    "D": "Ammonia"
+   },
+   "key": "A",
+   "rationale": "**<u>Filtered phosphate buffering</u>** permits hydrogen ion excretion predominantly as H2PO4−, a major component of titratable acidity.",
+   "perChoice": {
+    "A": "Correct. HPO4²− accepts a proton to form H2PO4−.",
+    "B": "Bicarbonate reclamation largely prevents base loss rather than representing titratable acid excretion.",
+    "C": "Carbonate is not the principal urinary phosphate buffer species.",
+    "D": "Ammonia accepts hydrogen to form ammonium, measured separately from titratable acid."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-826",
+   "edition": "MOCK-RECALLS",
+   "item": 826,
+   "discipline": "Genetics",
+   "topic": "Tandem repeat replication slippage",
+   "stem": "During replication of a short repetitive DNA sequence, temporary dissociation and misalignment of the newly synthesized strand forms a loop containing an extra repeat unit. After replication and fixation, which outcome can result?",
+   "choices": {
+    "A": "Reciprocal translocation",
+    "B": "Chromosome nondisjunction",
+    "C": "Repeat expansion",
+    "D": "Whole-genome duplication"
+   },
+   "key": "C",
+   "rationale": "**<u>Replication slippage</u>** at tandem repeats can cause insertion or deletion of repeat units depending on which strand loops out.",
+   "perChoice": {
+    "A": "Translocation involves rearrangement of chromosomal segments.",
+    "B": "Nondisjunction involves failure of chromosomes or chromatids to separate.",
+    "C": "Correct. A loop in the nascent strand can produce an additional repeat.",
+    "D": "Whole-genome duplication changes chromosome sets, not the length of a short repeat."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-827",
+   "edition": "MOCK-RECALLS",
+   "item": 827,
+   "discipline": "Pharmacology",
+   "topic": "Acute nitrate vasodilation preload effect",
+   "stem": "An organic nitrate is administered in a controlled hemodynamic experiment at a dose that preferentially relaxes capacitance veins. Which immediate cardiac change follows from reduced venous return?",
+   "choices": {
+    "A": "Increased left ventricular end-diastolic pressure",
+    "B": "Decreased left ventricular end-diastolic volume",
+    "C": "Increased systemic vascular resistance",
+    "D": "Increased left atrial filling pressure"
+   },
+   "key": "B",
+   "rationale": "**<u>Venodilation</u>** reduces venous return and ventricular filling, thereby decreasing preload.",
+   "perChoice": {
+    "A": "Reduced filling generally lowers rather than raises end-diastolic pressure.",
+    "B": "Correct. End-diastolic volume falls as venous return decreases.",
+    "C": "Preferential venous relaxation is not expected to directly increase arterial resistance.",
+    "D": "Left atrial filling pressure generally decreases rather than rises."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-828",
+   "edition": "MOCK-RECALLS",
+   "item": 828,
+   "discipline": "Cell Biology",
+   "topic": "Proteasome targeting K48 polyubiquitination",
+   "stem": "A misfolded cytosolic protein is marked by chains of ubiquitin molecules linked predominantly through lysine 48. Which intracellular structure recognizes this tag to degrade the protein?",
+   "choices": {
+    "A": "Golgi cisterna",
+    "B": "Peroxisome",
+    "C": "Nucleolus",
+    "D": "26S proteasome"
+   },
+   "key": "D",
+   "rationale": "**<u>K48-linked polyubiquitin</u>** frequently serves as a signal for degradation by the ATP-dependent 26S proteasome.",
+   "perChoice": {
+    "A": "The Golgi modifies and sorts proteins in the secretory pathway.",
+    "B": "Peroxisomes perform oxidative metabolism and other specialized reactions.",
+    "C": "The nucleolus is a site of ribosome biogenesis.",
+    "D": "Correct. The 26S proteasome recognizes and degrades many polyubiquitinated proteins."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-829",
+   "edition": "MOCK-RECALLS",
+   "item": 829,
+   "discipline": "Pathology",
+   "topic": "Mature ganglioneuroma tissue composition",
+   "stem": "A sympathetic chain mass is composed of mature ganglion cells scattered through abundant Schwannian stroma. No immature neuroblasts are identified. Which lesion best fits the microscopic appearance?",
+   "choices": {
+    "A": "Ganglioneuroma",
+    "B": "Neuroblastoma",
+    "C": "Schwannoma",
+    "D": "Paraganglioma"
+   },
+   "key": "A",
+   "rationale": "**<u>Ganglioneuroma</u>** is a mature peripheral neuroblastic tumor containing differentiated ganglion cells and Schwannian stroma.",
+   "perChoice": {
+    "A": "Correct. Mature ganglion cells plus Schwannian stroma characterize this lesion.",
+    "B": "Neuroblastoma contains immature neuroblasts, often with neuropil.",
+    "C": "Schwannoma is composed primarily of neoplastic Schwann cells without the defining ganglion cell component.",
+    "D": "Paraganglioma consists of neuroendocrine chief cells, typically arranged in nests."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-830",
+   "edition": "MOCK-RECALLS",
+   "item": 830,
+   "discipline": "Microbiology",
+   "topic": "Mucorales angioinvasive hyphal morphology",
+   "stem": "A tissue biopsy from a severely immunocompromised patient reveals vascular invasion by broad, irregular, ribbon-like fungal hyphae with few septa and frequent wide-angle branching. Which fungal group is most consistent with these findings?",
+   "choices": {
+    "A": "Aspergillus",
+    "B": "Candida",
+    "C": "Cryptococcus",
+    "D": "Mucorales"
+   },
+   "key": "D",
+   "rationale": "**<u>Mucorales</u>** classically show broad, pauciseptate hyphae with irregular, often wide-angle branching and angioinvasion.",
+   "perChoice": {
+    "A": "Aspergillus usually shows narrower septate hyphae with acute-angle branching.",
+    "B": "Candida can show budding yeast and pseudohyphae or true hyphae.",
+    "C": "Cryptococcus is typically an encapsulated yeast.",
+    "D": "Correct. The described hyphal architecture is characteristic of mucormycosis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-831",
+   "edition": "MOCK-RECALLS",
+   "item": 831,
+   "discipline": "Neuroanatomy",
+   "topic": "Microglial yolk sac developmental origin",
+   "stem": "A lineage-tracing experiment labels embryonic primitive macrophages in the yolk sac. Their descendants enter the developing central nervous system and persist as resident immune cells. Which cells are labeled?",
+   "choices": {
+    "A": "Ependymal cells",
+    "B": "Oligodendrocytes",
+    "C": "Microglia",
+    "D": "Astrocytes"
+   },
+   "key": "C",
+   "rationale": "**<u>Microglia</u>** arise largely from early embryonic yolk-sac myeloid progenitors and serve as resident CNS immune cells.",
+   "perChoice": {
+    "A": "Ependymal cells are neuroectoderm-derived cells lining ventricles.",
+    "B": "Oligodendrocytes derive from neural progenitors and myelinate CNS axons.",
+    "C": "Correct. Microglia have a yolk-sac macrophage lineage.",
+    "D": "Astrocytes derive from neuroectoderm and support CNS tissue function."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-832",
+   "edition": "MOCK-RECALLS",
+   "item": 832,
+   "discipline": "Embryology",
+   "topic": "Testicular gubernaculum adult remnant",
+   "stem": "During male reproductive development, a mesenchymal structure associated with the inferior pole of the testis guides its descent toward the scrotum. Which structure persists as its distal adult remnant?",
+   "choices": {
+    "A": "Median umbilical ligament",
+    "B": "Scrotal ligament",
+    "C": "Suspensory ligament of the ovary",
+    "D": "Ligamentum venosum"
+   },
+   "key": "B",
+   "rationale": "**<u>Male gubernaculum</u>** participates in testicular descent and its distal remnant forms the scrotal ligament.",
+   "perChoice": {
+    "A": "The median umbilical ligament is a remnant of the urachus.",
+    "B": "Correct. The scrotal ligament anchors the inferior testis to the scrotum.",
+    "C": "The suspensory ligament of the ovary is not the male gubernacular remnant.",
+    "D": "Ligamentum venosum is a remnant of the ductus venosus."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-833",
+   "edition": "MOCK-RECALLS",
+   "item": 833,
+   "discipline": "Physiology",
+   "topic": "Enteroendocrine somatostatin paracrine feedback",
+   "stem": "An isolated gastric antral preparation is exposed to increasingly acidic luminal contents. A local inhibitory peptide released by D cells suppresses neighboring G-cell secretion. Which secretion is directly suppressed?",
+   "choices": {
+    "A": "Gastrin",
+    "B": "Secretin",
+    "C": "Pepsinogen",
+    "D": "Intrinsic factor"
+   },
+   "key": "A",
+   "rationale": "**<u>Somatostatin</u>** released from gastric D cells in response to acid inhibits gastrin release from adjacent G cells.",
+   "perChoice": {
+    "A": "Correct. Gastrin secretion decreases through negative feedback.",
+    "B": "Secretin is predominantly released by duodenal S cells.",
+    "C": "Pepsinogen is secreted by chief cells, not G cells.",
+    "D": "Intrinsic factor is secreted by parietal cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-834",
+   "edition": "MOCK-RECALLS",
+   "item": 834,
+   "discipline": "Pharmacology",
+   "topic": "Ezetimibe intestinal cholesterol transporter",
+   "stem": "A drug reduces cholesterol absorption at the intestinal brush border by inhibiting a transporter involved in sterol uptake into enterocytes. Which transporter is targeted?",
+   "choices": {
+    "A": "ABCA1",
+    "B": "SGLT1",
+    "C": "NTCP",
+    "D": "NPC1L1"
+   },
+   "key": "D",
+   "rationale": "**<u>Ezetimibe</u>** inhibits NPC1L1-mediated intestinal sterol uptake.",
+   "perChoice": {
+    "A": "ABCA1 contributes to cholesterol efflux and HDL formation.",
+    "B": "SGLT1 mediates sodium-coupled glucose and galactose uptake.",
+    "C": "NTCP mediates hepatic uptake of bile acids.",
+    "D": "Correct. NPC1L1 is the sterol transporter targeted by ezetimibe."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-835",
+   "edition": "MOCK-RECALLS",
+   "item": 835,
+   "discipline": "Biostatistics",
+   "topic": "Interpreting geometric mean from log transformation",
+   "stem": "A study analyzes a positive, strongly right-skewed biomarker after taking its natural logarithm. Investigators calculate the mean of the logged values and exponentiate that mean. Which summary does this procedure yield?",
+   "choices": {
+    "A": "Arithmetic mean",
+    "B": "Harmonic mean",
+    "C": "Geometric mean",
+    "D": "Interquartile mean"
+   },
+   "key": "C",
+   "rationale": "**<u>Geometric mean</u>** equals the exponential of the arithmetic mean of natural-log-transformed positive observations.",
+   "perChoice": {
+    "A": "The arithmetic mean averages the original values directly.",
+    "B": "The harmonic mean is the reciprocal of the average reciprocal.",
+    "C": "Correct. Exponentiating the mean of logged values produces the geometric mean.",
+    "D": "An interquartile mean averages observations in a central portion of the distribution."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-836",
+   "edition": "MOCK-RECALLS",
+   "item": 836,
+   "discipline": "Behavioral Science",
+   "topic": "Self efficacy task-specific confidence",
+   "stem": "Two students have similar factual knowledge and motivation, but one is more confident that they can successfully perform a newly learned clinical examination technique. Which psychological construct directly reflects this difference?",
+   "choices": {
+    "A": "Internal locus of control",
+    "B": "Self-efficacy",
+    "C": "Intrinsic motivation",
+    "D": "Self-esteem"
+   },
+   "key": "B",
+   "rationale": "**<u>Self-efficacy</u>** is belief in one's ability to accomplish a specific task or achieve a particular performance.",
+   "perChoice": {
+    "A": "Internal locus of control concerns the perceived influence of one's actions on outcomes.",
+    "B": "Correct. Task-specific confidence in performance reflects self-efficacy.",
+    "C": "Intrinsic motivation concerns engaging in an activity because of internal interest or satisfaction.",
+    "D": "Self-esteem reflects broader self-worth rather than task-specific confidence."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

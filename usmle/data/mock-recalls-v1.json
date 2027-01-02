@@ -23785,6 +23785,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-997",
+   "edition": "MOCK-RECALLS",
+   "item": 997,
+   "discipline": "Anatomy",
+   "topic": "Tympanic membrane sensory auriculotemporal nerve",
+   "stem": "During an examination of the external ear canal, stimulation of the anterior part of its wall produces sharp, well-localized discomfort. Which branch of the mandibular division of the trigeminal nerve supplies much of this region?",
+   "choices": {
+    "A": "Auriculotemporal nerve",
+    "B": "Greater auricular nerve",
+    "C": "Lesser occipital nerve",
+    "D": "Chorda tympani"
+   },
+   "key": "A",
+   "rationale": "**<u>The auriculotemporal nerve</u>** is a V3 branch that supplies sensation to the anterior external acoustic meatus, portions of the auricle, and the temporomandibular joint.",
+   "perChoice": {
+    "A": "Correct. This branch carries the relevant trigeminal somatic sensation.",
+    "B": "The greater auricular nerve arises from cervical spinal nerves.",
+    "C": "The lesser occipital nerve supplies scalp near the auricle.",
+    "D": "Chorda tympani carries taste and parasympathetic fibers."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-998",
+   "edition": "MOCK-RECALLS",
+   "item": 998,
+   "discipline": "Cell Biology",
+   "topic": "Smooth endoplasmic reticulum steroid synthesis",
+   "stem": "Electron microscopy of an endocrine cell shows extensive anastomosing membrane tubules lacking surface ribosomes, along with mitochondria having tubular cristae. Which cellular function is strongly associated with this ultrastructure?",
+   "choices": {
+    "A": "Synthesis of secreted antibodies",
+    "B": "Assembly of ribosomal subunits",
+    "C": "Synthesis of steroid hormones",
+    "D": "Degradation of phagocytosed bacteria"
+   },
+   "key": "C",
+   "rationale": "**<u>Steroid-producing cells</u>** characteristically have abundant smooth endoplasmic reticulum and specialized mitochondria, where enzymes catalyze steps of steroid biosynthesis.",
+   "perChoice": {
+    "A": "Antibody-producing plasma cells have abundant rough endoplasmic reticulum.",
+    "B": "Ribosomal subunits assemble in the nucleolus.",
+    "C": "Correct. Smooth ER and mitochondria participate in steroid synthesis.",
+    "D": "Lysosomal compartments facilitate degradation of engulfed material."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-999",
+   "edition": "MOCK-RECALLS",
+   "item": 999,
+   "discipline": "Biochemistry",
+   "topic": "Adenosine deaminase purine nucleoside reaction",
+   "stem": "In a purine metabolism assay, adenosine is incubated with a deaminating enzyme. The resulting nucleoside has a hypoxanthine base. Which product is formed?",
+   "choices": {
+    "A": "Xanthosine",
+    "B": "Inosine",
+    "C": "Guanosine",
+    "D": "Uridine"
+   },
+   "key": "B",
+   "rationale": "**<u>Adenosine deaminase</u>** converts adenosine to inosine by deamination of adenine to hypoxanthine while retaining the ribose moiety.",
+   "perChoice": {
+    "A": "Xanthosine contains the base xanthine.",
+    "B": "Correct. Inosine is hypoxanthine linked to ribose.",
+    "C": "Guanosine contains guanine.",
+    "D": "Uridine is a pyrimidine nucleoside."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1000",
+   "edition": "MOCK-RECALLS",
+   "item": 1000,
+   "discipline": "Physiology",
+   "topic": "Lung compliance units pressure-volume relationship",
+   "stem": "During a static lung inflation test, transpulmonary pressure increases by 5 cm H2O and lung volume increases by 250 mL. What is the calculated compliance over this interval?",
+   "choices": {
+    "A": "5 mL/cm H2O",
+    "B": "25 mL/cm H2O",
+    "C": "125 mL/cm H2O",
+    "D": "50 mL/cm H2O"
+   },
+   "key": "D",
+   "rationale": "**<u>Compliance</u>** is volume change divided by pressure change: 250 mL / 5 cm H2O = 50 mL/cm H2O.",
+   "perChoice": {
+    "A": "This would represent only 25 mL of volume change at 5 cm H2O.",
+    "B": "This would represent 125 mL at the stated pressure change.",
+    "C": "This would represent 625 mL at the stated pressure change.",
+    "D": "Correct. Divide volume change by transpulmonary pressure change."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1001",
+   "edition": "MOCK-RECALLS",
+   "item": 1001,
+   "discipline": "Immunology",
+   "topic": "Macrophage mannose receptor pattern recognition",
+   "stem": "Macrophages of a healthy person bind a microbial surface containing exposed terminal mannose residues before a specific antibody response develops. Which general type of receptor allows recognition of this recurring carbohydrate pattern?",
+   "choices": {
+    "A": "C-type lectin pattern-recognition receptor",
+    "B": "Antigen-specific T-cell receptor",
+    "C": "Fc epsilon receptor",
+    "D": "Nuclear steroid receptor"
+   },
+   "key": "A",
+   "rationale": "**<u>C-type lectin receptors</u>**, including the macrophage mannose receptor, recognize characteristic carbohydrate patterns and can promote innate uptake of microbes.",
+   "perChoice": {
+    "A": "Correct. Lectin receptors recognize selected carbohydrate motifs.",
+    "B": "T-cell receptors recognize specific presented antigens.",
+    "C": "Fc epsilon receptors bind IgE rather than microbial mannose directly.",
+    "D": "Steroid receptors regulate gene transcription in response to hormones."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1002",
+   "edition": "MOCK-RECALLS",
+   "item": 1002,
+   "discipline": "Pharmacology",
+   "topic": "Weak base protonation below pKa",
+   "stem": "A chemistry demonstration compares the fraction of a weakly basic drug that is protonated in acidic versus alkaline solutions. Which change occurs as the pH of the solution decreases below the drug's pKa?",
+   "choices": {
+    "A": "Its uncharged fraction increases",
+    "B": "Its lipid solubility necessarily increases",
+    "C": "Its protonated fraction increases",
+    "D": "Its pKa decreases by the same amount"
+   },
+   "key": "C",
+   "rationale": "**<u>Weak bases</u>** accept protons; lowering pH relative to pKa increases the protonated, usually charged fraction.",
+   "perChoice": {
+    "A": "The uncharged fraction tends to decrease at lower pH.",
+    "B": "The charged form of a weak base generally crosses lipid membranes less readily.",
+    "C": "Correct. Proton availability shifts the equilibrium toward the conjugate acid.",
+    "D": "The intrinsic pKa does not shift one-for-one with the surrounding pH."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1003",
+   "edition": "MOCK-RECALLS",
+   "item": 1003,
+   "discipline": "Microbiology",
+   "topic": "MacConkey agar lactose fermentation",
+   "stem": "A gram-negative rod produces pink colonies on MacConkey agar. The color is caused by a pH indicator responding to acid production near the colonies. Which carbohydrate has the organism metabolized?",
+   "choices": {
+    "A": "Mannitol",
+    "B": "Lactose",
+    "C": "Sucrose",
+    "D": "Maltose"
+   },
+   "key": "B",
+   "rationale": "**<u>MacConkey agar</u>** distinguishes lactose-fermenting gram-negative organisms from nonfermenters. Acid generated from lactose fermentation produces pink colonies.",
+   "perChoice": {
+    "A": "Mannitol fermentation is used in other differential media.",
+    "B": "Correct. The carbohydrate in this differential formulation is lactose.",
+    "C": "Sucrose is not the carbohydrate assessed by standard MacConkey agar.",
+    "D": "Maltose is not the differential carbohydrate in this medium."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1004",
+   "edition": "MOCK-RECALLS",
+   "item": 1004,
+   "discipline": "Pathology",
+   "topic": "Mucin stains goblet cell differentiation",
+   "stem": "A metastatic adenocarcinoma contains abundant intracytoplasmic acidic mucin. Which special stain is particularly useful for demonstrating this material?",
+   "choices": {
+    "A": "Prussian blue",
+    "B": "Ziehl-Neelsen stain",
+    "C": "Silver stain for reticulin",
+    "D": "Alcian blue"
+   },
+   "key": "D",
+   "rationale": "**<u>Alcian blue</u>** binds acidic mucopolysaccharides, highlighting acidic mucins in epithelial cells and extracellular secretions.",
+   "perChoice": {
+    "A": "Prussian blue identifies ferric iron.",
+    "B": "Ziehl-Neelsen staining demonstrates acid-fast organisms.",
+    "C": "Reticulin stains highlight reticular fibers.",
+    "D": "Correct. Alcian blue demonstrates acidic mucin."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1005",
+   "edition": "MOCK-RECALLS",
+   "item": 1005,
+   "discipline": "Genetics",
+   "topic": "Allelic heterogeneity same gene phenotype",
+   "stem": "Several unrelated patients have a similar autosomal recessive phenotype. Molecular analysis reveals different pathogenic variants in the same gene in each family. Which term describes this finding?",
+   "choices": {
+    "A": "Allelic heterogeneity",
+    "B": "Locus heterogeneity",
+    "C": "Genetic anticipation",
+    "D": "Pleiotropy"
+   },
+   "key": "A",
+   "rationale": "**<u>Allelic heterogeneity</u>** occurs when distinct variants within a single gene cause the same or similar disease phenotype.",
+   "perChoice": {
+    "A": "Correct. The pathogenic variants differ but affect the same locus.",
+    "B": "Locus heterogeneity involves variants in different genes causing a similar phenotype.",
+    "C": "Anticipation describes progressively earlier or more severe disease over generations.",
+    "D": "Pleiotropy describes one gene influencing multiple traits."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1006",
+   "edition": "MOCK-RECALLS",
+   "item": 1006,
+   "discipline": "Anatomy",
+   "topic": "Pharyngeal constrictor gaps inferior laryngeal nerve",
+   "stem": "At the lower margin of the inferior pharyngeal constrictor, a nerve ascends alongside the inferior laryngeal artery to enter the larynx. Which nerve follows this route?",
+   "choices": {
+    "A": "External branch of superior laryngeal nerve",
+    "B": "Glossopharyngeal nerve",
+    "C": "Recurrent laryngeal nerve",
+    "D": "Hypoglossal nerve"
+   },
+   "key": "C",
+   "rationale": "**<u>The recurrent laryngeal nerve</u>** ascends and enters the larynx deep to the inferior constrictor, supplying most intrinsic laryngeal muscles and sensation below the vocal folds.",
+   "perChoice": {
+    "A": "The external superior laryngeal branch supplies cricothyroid.",
+    "B": "Glossopharyngeal nerve enters the pharyngeal region higher up.",
+    "C": "Correct. The recurrent laryngeal nerve enters near the inferior constrictor's lower margin.",
+    "D": "Hypoglossal nerve supplies tongue motor function."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1007",
+   "edition": "MOCK-RECALLS",
+   "item": 1007,
+   "discipline": "Physiology",
+   "topic": "Salivary gland flow-dependent sodium concentration",
+   "stem": "In a healthy subject, salivary flow rate increases markedly during mastication. Compared with saliva produced at a very low flow rate, what change usually occurs in its sodium concentration?",
+   "choices": {
+    "A": "It approaches zero",
+    "B": "It rises toward that of the primary acinar secretion",
+    "C": "It remains exactly unchanged",
+    "D": "It falls because ductal extraction becomes more complete"
+   },
+   "key": "B",
+   "rationale": "**<u>Salivary ducts</u>** reabsorb sodium and chloride from primary secretion. At higher flow rates there is less time for ductal modification, so sodium concentration increases.",
+   "perChoice": {
+    "A": "Sodium concentration generally rises with higher flow.",
+    "B": "Correct. Reduced fractional ductal modification increases final sodium concentration.",
+    "C": "Composition depends on flow rate.",
+    "D": "Ductal reabsorption is proportionally less complete at high flow."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1008",
+   "edition": "MOCK-RECALLS",
+   "item": 1008,
+   "discipline": "Biochemistry",
+   "topic": "HMG-CoA synthase mitochondrial ketone formation",
+   "stem": "During prolonged fasting, hepatocytes condense acetyl-CoA with acetoacetyl-CoA to form 3-hydroxy-3-methylglutaryl-CoA for ketone body production. Which enzyme catalyzes this mitochondrial reaction?",
+   "choices": {
+    "A": "HMG-CoA lyase",
+    "B": "HMG-CoA reductase",
+    "C": "Acetyl-CoA carboxylase",
+    "D": "Mitochondrial HMG-CoA synthase"
+   },
+   "key": "D",
+   "rationale": "**<u>Mitochondrial HMG-CoA synthase</u>** catalyzes formation of HMG-CoA from acetyl-CoA and acetoacetyl-CoA, a major regulated step in ketogenesis.",
+   "perChoice": {
+    "A": "HMG-CoA lyase cleaves HMG-CoA to yield acetoacetate and acetyl-CoA.",
+    "B": "HMG-CoA reductase is used in cholesterol synthesis.",
+    "C": "Acetyl-CoA carboxylase forms malonyl-CoA.",
+    "D": "Correct. HMG-CoA synthase catalyzes the condensation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1009",
+   "edition": "MOCK-RECALLS",
+   "item": 1009,
+   "discipline": "Embryology",
+   "topic": "Vitelline artery superior mesenteric artery origin",
+   "stem": "During development, several embryonic blood vessels derived from vitelline arteries persist as major arteries supplying the digestive tract. Which adult vessel supplies the midgut territory?",
+   "choices": {
+    "A": "Superior mesenteric artery",
+    "B": "Inferior mesenteric artery",
+    "C": "Celiac trunk",
+    "D": "Internal iliac artery"
+   },
+   "key": "A",
+   "rationale": "**<u>The superior mesenteric artery</u>** is a persistent vitelline arterial derivative supplying the midgut, from the distal duodenum through most of the transverse colon.",
+   "perChoice": {
+    "A": "Correct. The SMA supplies the midgut.",
+    "B": "The inferior mesenteric artery supplies the hindgut.",
+    "C": "The celiac trunk supplies foregut derivatives.",
+    "D": "The internal iliac artery primarily supplies pelvic and gluteal structures."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1010",
+   "edition": "MOCK-RECALLS",
+   "item": 1010,
+   "discipline": "Behavioral Science",
+   "topic": "Kruskal-Wallis comparison multiple independent ordinal groups",
+   "stem": "Three independent groups of patients rate a symptom on an ordinal scale from 0 to 4. The investigators want a nonparametric omnibus test for differences in the distributions of ratings among these groups. Which test is appropriate?",
+   "choices": {
+    "A": "Paired t test",
+    "B": "Pearson correlation",
+    "C": "Kruskal-Wallis test",
+    "D": "McNemar test"
+   },
+   "key": "C",
+   "rationale": "**<u>The Kruskal-Wallis test</u>** compares ranks across three or more independent groups and can be used for ordinal or nonnormally distributed quantitative observations.",
+   "perChoice": {
+    "A": "A paired t test compares paired quantitative differences, not independent ordinal groups.",
+    "B": "Pearson correlation evaluates linear association between quantitative variables.",
+    "C": "Correct. A rank-based omnibus test is appropriate for independent ordinal groups.",
+    "D": "McNemar tests paired binary outcomes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1011",
+   "edition": "MOCK-RECALLS",
+   "item": 1011,
+   "discipline": "Histology",
+   "topic": "Endochondral ossification cartilage calcification vascular invasion",
+   "stem": "In a growing long bone, a histologic section of the growth plate shows a region where the hypertrophic cartilage matrix becomes calcified and chondrocytes are lost before osteoblasts deposit bone. Which subsequent event provides cells and nutrients for bone formation?",
+   "choices": {
+    "A": "Loss of metaphyseal blood flow",
+    "B": "Vascular invasion of calcified cartilage",
+    "C": "Conversion of all chondrocytes into osteoclasts",
+    "D": "Closure of the epiphysis before bone deposition"
+   },
+   "key": "B",
+   "rationale": "**<u>Endochondral ossification</u>** involves vascular invasion of calcified cartilage, bringing osteogenic precursors and resorptive cells that support replacement of cartilage with bone.",
+   "perChoice": {
+    "A": "Blood vessel growth is important, not loss of blood flow.",
+    "B": "Correct. Vascular invasion supports formation of primary trabeculae.",
+    "C": "Osteoclasts derive from hematopoietic precursors, not chondrocytes.",
+    "D": "Ossification occurs during growth before final growth plate closure."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1012",
+   "edition": "MOCK-RECALLS",
+   "item": 1012,
+   "discipline": "Pharmacology",
+   "topic": "Noncompetitive irreversible antagonism reduced maximal response",
+   "stem": "In a tissue preparation with no spare receptors, a compound covalently inactivates a portion of the receptors used by an agonist. Increasing agonist concentration cannot restore the original maximum response. Which change best characterizes the dose-response curve?",
+   "choices": {
+    "A": "Leftward shift with increased maximum",
+    "B": "Increased potency with unchanged maximum",
+    "C": "Unchanged maximal response at sufficient agonist",
+    "D": "Reduced maximal response"
+   },
+   "key": "D",
+   "rationale": "**<u>Irreversible antagonism</u>** reduces available functional receptors. In the absence of receptor reserve, this lowers Emax because agonist cannot overcome loss of receptors.",
+   "perChoice": {
+    "A": "Receptor loss does not increase maximum response.",
+    "B": "Potency does not increase from loss of functional receptors.",
+    "C": "This is characteristic of surmountable competitive antagonism, not irreversible loss without reserve.",
+    "D": "Correct. Emax decreases when functional receptor number limits response."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1013",
+   "edition": "MOCK-RECALLS",
+   "item": 1013,
+   "discipline": "Microbiology",
+   "topic": "Bacterial protein synthesis fMet initiator",
+   "stem": "A bacterial ribosome assembles at the start codon of a newly transcribed messenger RNA. The first amino acid incorporated is chemically modified before delivery to the ribosomal P site. Which amino acid derivative is used to initiate bacterial translation?",
+   "choices": {
+    "A": "N-formylmethionine",
+    "B": "Hydroxyproline",
+    "C": "Gamma-carboxyglutamate",
+    "D": "N-acetylserine"
+   },
+   "key": "A",
+   "rationale": "**<u>N-formylmethionine</u>** is the modified methionine carried by the bacterial initiator tRNA and incorporated during initiation of bacterial protein synthesis.",
+   "perChoice": {
+    "A": "Correct. Bacterial initiation uses formylated methionine.",
+    "B": "Hydroxyproline is a collagen modification.",
+    "C": "Gamma-carboxyglutamate functions in several calcium-binding proteins.",
+    "D": "N-acetylserine is not the canonical bacterial initiation residue."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1014",
+   "edition": "MOCK-RECALLS",
+   "item": 1014,
+   "discipline": "Physiology",
+   "topic": "Endolymph high potassium hair cell apical compartment",
+   "stem": "In the cochlea, the apical stereocilia of sensory hair cells project into a fluid compartment with a relatively high potassium concentration and positive electrical potential. What is the fluid in this compartment?",
+   "choices": {
+    "A": "Perilymph in scala tympani",
+    "B": "Cerebrospinal fluid",
+    "C": "Endolymph in scala media",
+    "D": "Perilymph in scala vestibuli"
+   },
+   "key": "C",
+   "rationale": "**<u>Endolymph</u>** fills the scala media and has a high potassium concentration and positive endocochlear potential, favoring potassium entry through mechanically gated hair-cell channels.",
+   "perChoice": {
+    "A": "Scala tympani contains sodium-rich perilymph.",
+    "B": "CSF is not the direct fluid environment of cochlear stereocilia.",
+    "C": "Correct. Endolymph surrounds the apical stereocilia.",
+    "D": "Scala vestibuli contains perilymph rather than endolymph."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1015",
+   "edition": "MOCK-RECALLS",
+   "item": 1015,
+   "discipline": "Pathology",
+   "topic": "Granuloma Langhans giant cell nuclei arrangement",
+   "stem": "A biopsy of an inflammatory lesion contains large multinucleated macrophage-derived cells. Numerous nuclei form a peripheral arc resembling a horseshoe. Which type of giant cell is described?",
+   "choices": {
+    "A": "Touton giant cell",
+    "B": "Langhans giant cell",
+    "C": "Megakaryocyte",
+    "D": "Osteoblast"
+   },
+   "key": "B",
+   "rationale": "**<u>Langhans giant cells</u>** form by fusion of macrophages and characteristically contain nuclei arranged near the periphery, often in an arc or horseshoe.",
+   "perChoice": {
+    "A": "Touton giant cells have a wreath of nuclei surrounding central cytoplasm and foamy peripheral cytoplasm.",
+    "B": "Correct. Peripheral horseshoe-shaped nuclei are characteristic.",
+    "C": "Megakaryocytes contain a single multilobulated polyploid nucleus.",
+    "D": "Osteoblasts are bone-forming cells and are generally mononuclear."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1016",
+   "edition": "MOCK-RECALLS",
+   "item": 1016,
+   "discipline": "Physiology",
+   "topic": "Hematocrit centrifugation packed cell volume",
+   "stem": "A capillary blood sample is centrifuged to separate erythrocytes, buffy coat and plasma. The red cell layer occupies 42 mm out of a total 100 mm sample column. Which hematologic quantity does this measurement directly estimate?",
+   "choices": {
+    "A": "Mean corpuscular hemoglobin",
+    "B": "Mean corpuscular volume",
+    "C": "Hemoglobin concentration",
+    "D": "Hematocrit"
+   },
+   "key": "D",
+   "rationale": "**<u>Hematocrit</u>** is the fraction of blood volume occupied by erythrocytes. In this example it is 42%.",
+   "perChoice": {
+    "A": "Mean corpuscular hemoglobin is hemoglobin mass per erythrocyte.",
+    "B": "Mean corpuscular volume is average erythrocyte volume.",
+    "C": "Hemoglobin concentration requires measuring hemoglobin content per blood volume.",
+    "D": "Correct. Packed red cell volume relative to total sample volume estimates hematocrit."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

@@ -10783,21 +10783,21 @@
    "edition": "MOCK-RECALLS",
    "item": 455,
    "discipline": "Embryology",
-   "topic": "Pharyngeal arch cartilage in middle ear",
-   "stem": "An embryonic mutation impairs differentiation of cartilage derived from the second pharyngeal arch. Which middle-ear ossicle is most directly affected by the defect?",
+   "topic": "Second pharyngeal arch cartilage",
+   "stem": "An embryonic mutation impairs differentiation of cartilage derived from the second pharyngeal arch. Which adult structure is most directly affected by the defect?",
    "choices": {
     "A": "Malleus",
     "B": "Incus",
-    "C": "Stapes",
-    "D": "None of the ossicles"
+    "C": "Styloid process",
+    "D": "Greater horn of hyoid"
    },
    "key": "C",
-   "rationale": "**<u>Second pharyngeal arch cartilage</u>** contributes to the stapes; malleus and incus arise predominantly from first-arch cartilage.",
+   "rationale": "**<u>Second pharyngeal arch cartilage (Reichert cartilage)</u>** contributes to the styloid process, stylohyoid ligament, lesser horn and upper body of the hyoid, and stapes.",
    "perChoice": {
     "A": "The malleus is derived mainly from first-arch cartilage.",
     "B": "The incus is derived mainly from first-arch cartilage.",
-    "C": "The stapes is principally associated with the second arch.",
-    "D": "The second pharyngeal arch contributes to a middle-ear ossicle."
+    "C": "The styloid process is a derivative of Reichert cartilage.",
+    "D": "The greater horn of the hyoid is derived from third-arch cartilage."
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
@@ -10822,6 +10822,486 @@
     "B": "Coxiella is adapted to acidic phagolysosome-like compartments.",
     "C": "Chlamydia develops within modified inclusions that avoid conventional lysosomal fusion.",
     "D": "Ehrlichia replicates in membrane-bound inclusions and modifies vesicle maturation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-457",
+   "edition": "MOCK-RECALLS",
+   "item": 457,
+   "discipline": "Physiology",
+   "topic": "Renal autoregulation myogenic response",
+   "stem": "In an isolated renal arteriole, a sudden increase in intraluminal pressure stretches vascular smooth muscle and causes constriction even when nerves and circulating hormones are absent. What initiates this response?",
+   "choices": {
+    "A": "Activation of endothelial nitric oxide synthase",
+    "B": "Opening of stretch-sensitive cation channels",
+    "C": "Suppression of voltage-dependent calcium entry",
+    "D": "Increased cyclic GMP in smooth muscle"
+   },
+   "key": "B",
+   "rationale": "**<u>The myogenic response</u>** begins with stretch-induced depolarization and calcium entry, producing arteriolar constriction.",
+   "perChoice": {
+    "A": "Nitric oxide promotes relaxation and opposes constriction.",
+    "B": "Stretch-sensitive cation entry depolarizes smooth muscle.",
+    "C": "Calcium influx increases during contraction.",
+    "D": "Cyclic GMP typically promotes smooth muscle relaxation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-458",
+   "edition": "MOCK-RECALLS",
+   "item": 458,
+   "discipline": "Pharmacology",
+   "topic": "Histamine H2 receptor signaling",
+   "stem": "Gastric parietal cells are exposed to histamine in culture. Which intracellular signaling change is selectively prevented by an H2 receptor antagonist?",
+   "choices": {
+    "A": "Increased IP3 production",
+    "B": "Decreased cyclic AMP",
+    "C": "Decreased IP3 production",
+    "D": "Increased cyclic AMP"
+   },
+   "key": "D",
+   "rationale": "**<u>H2 receptors couple to Gs</u>** and activate adenylyl cyclase, increasing cyclic AMP and promoting acid secretion.",
+   "perChoice": {
+    "A": "IP3 production is associated with Gq-coupled pathways such as M3 signaling.",
+    "B": "Gi-linked pathways suppress cyclic AMP, unlike H2 receptors.",
+    "C": "H2 receptors principally increase cyclic AMP rather than altering IP3.",
+    "D": "Blocking H2 receptors prevents histamine-driven cyclic AMP accumulation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-459",
+   "edition": "MOCK-RECALLS",
+   "item": 459,
+   "discipline": "Pathology",
+   "topic": "Granulosa cell tumor histology",
+   "stem": "A postmenopausal patient has uterine bleeding and an ovarian mass. Histology of the mass shows small cells with longitudinal nuclear grooves arranged around eosinophilic centers resembling primitive follicles. Which substance is produced by these neoplastic cells?",
+   "choices": {
+    "A": "Inhibin",
+    "B": "Calcitonin",
+    "C": "Alpha-fetoprotein",
+    "D": "Human chorionic gonadotropin"
+   },
+   "key": "A",
+   "rationale": "**<u>Adult granulosa cell tumors</u>** contain Call-Exner bodies, may secrete estrogen, and commonly express inhibin.",
+   "perChoice": {
+    "A": "Granulosa cell differentiation is associated with inhibin production.",
+    "B": "Calcitonin is characteristic of thyroid parafollicular cells.",
+    "C": "Alpha-fetoprotein is associated with yolk sac tumors.",
+    "D": "Human chorionic gonadotropin is produced by trophoblastic cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-460",
+   "edition": "MOCK-RECALLS",
+   "item": 460,
+   "discipline": "Microbiology",
+   "topic": "Bacterial transpeptidation reaction",
+   "stem": "A newly synthesized peptidoglycan precursor is incorporated into a bacterial cell wall. During cross-link formation, the terminal amino acid of a peptide side chain is released. Which residue is normally released?",
+   "choices": {
+    "A": "L-alanine",
+    "B": "D-glutamate",
+    "C": "D-alanine",
+    "D": "L-lysine"
+   },
+   "key": "C",
+   "rationale": "**<u>Transpeptidation</u>** cleaves the terminal D-alanine from a D-Ala-D-Ala peptide and permits formation of a cross-link.",
+   "perChoice": {
+    "A": "L-alanine can be present in the stem peptide but is not its terminal leaving group.",
+    "B": "D-glutamate is usually an internal stem residue.",
+    "C": "The terminal D-alanine is displaced during transpeptidation.",
+    "D": "L-lysine can serve as a cross-link acceptor in some bacteria."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-461",
+   "edition": "MOCK-RECALLS",
+   "item": 461,
+   "discipline": "Immunology",
+   "topic": "Class switching versus antigen recognition",
+   "stem": "An activated B-cell clone initially secretes IgM against a purified protein. After class switching, its descendants secrete IgG against the same epitope. Which region of the antibody has been replaced?",
+   "choices": {
+    "A": "Light-chain variable region",
+    "B": "Heavy-chain constant region",
+    "C": "Heavy-chain variable region",
+    "D": "Light-chain constant region"
+   },
+   "key": "B",
+   "rationale": "**<u>Class-switch recombination</u>** replaces the heavy-chain constant-region gene while retaining the rearranged antigen-binding variable region.",
+   "perChoice": {
+    "A": "Light-chain antigen recognition is retained during class switching.",
+    "B": "The heavy-chain constant region determines immunoglobulin isotype.",
+    "C": "The VDJ sequence remains the same during switching.",
+    "D": "Light-chain constant regions do not define IgM versus IgG."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-462",
+   "edition": "MOCK-RECALLS",
+   "item": 462,
+   "discipline": "Anatomy",
+   "topic": "Inferior epigastric vessels and hernia",
+   "stem": "A surgical view of the internal abdominal wall shows a peritoneal sac protruding through an opening lateral to the inferior epigastric vessels. Which structure does the sac enter first?",
+   "choices": {
+    "A": "Deep inguinal ring",
+    "B": "Femoral ring",
+    "C": "Obturator canal",
+    "D": "Superficial inguinal ring"
+   },
+   "key": "A",
+   "rationale": "**<u>An indirect inguinal hernia enters the deep inguinal ring</u>** lateral to the inferior epigastric vessels.",
+   "perChoice": {
+    "A": "This is the entry point of an indirect inguinal hernia.",
+    "B": "Femoral hernias protrude below the inguinal ligament.",
+    "C": "The obturator canal transmits obturator neurovascular structures.",
+    "D": "The superficial ring is the distal exit of the inguinal canal."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-463",
+   "edition": "MOCK-RECALLS",
+   "item": 463,
+   "discipline": "Biochemistry",
+   "topic": "Lipoprotein lipase versus hormone-sensitive lipase",
+   "stem": "An adipocyte is exposed to a catecholamine during fasting. Intracellular cyclic AMP rises, triggering mobilization of stored triglycerides. Which enzyme is activated by protein kinase A and hydrolyzes diacylglycerol?",
+   "choices": {
+    "A": "Lecithin-cholesterol acyltransferase",
+    "B": "Lipoprotein lipase",
+    "C": "Hormone-sensitive lipase",
+    "D": "Acetyl-CoA carboxylase"
+   },
+   "key": "C",
+   "rationale": "**<u>Hormone-sensitive lipase</u>** is phosphorylated during catecholamine signaling and preferentially hydrolyzes diacylglycerol in lipid droplets.",
+   "perChoice": {
+    "A": "LCAT esterifies cholesterol in circulating lipoproteins.",
+    "B": "Lipoprotein lipase hydrolyzes triglycerides in circulating lipoproteins at capillary surfaces.",
+    "C": "Hormone-sensitive lipase is a major intracellular diacylglycerol hydrolase.",
+    "D": "Acetyl-CoA carboxylase produces malonyl-CoA for fatty acid synthesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-464",
+   "edition": "MOCK-RECALLS",
+   "item": 464,
+   "discipline": "Neuroscience",
+   "topic": "Accessory visual pathway for circadian entrainment",
+   "stem": "A person has severe loss of image-forming vision from cone and rod degeneration but retains light-mediated entrainment of circadian rhythms. Which retinal photopigment permits this preserved response?",
+   "choices": {
+    "A": "Rhodopsin",
+    "B": "Blue cone opsin",
+    "C": "Red cone opsin",
+    "D": "Melanopsin"
+   },
+   "key": "D",
+   "rationale": "**<u>Melanopsin</u>** in intrinsically photosensitive retinal ganglion cells detects ambient light and projects to the suprachiasmatic nucleus.",
+   "perChoice": {
+    "A": "Rhodopsin is the rod photopigment.",
+    "B": "Cone opsins contribute to color vision.",
+    "C": "Long-wavelength cone opsin primarily supports color discrimination.",
+    "D": "Melanopsin supports non-image-forming light responses."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-465",
+   "edition": "MOCK-RECALLS",
+   "item": 465,
+   "discipline": "Genetics",
+   "topic": "Unequal gene dosage from tandem duplication",
+   "stem": "A molecular assay of a diploid somatic cell detects three total copies of a particular autosomal gene, but two copies of the immediately flanking genes. Which type of variant best explains this result?",
+   "choices": {
+    "A": "Focal gene duplication",
+    "B": "Balanced reciprocal translocation",
+    "C": "Point substitution",
+    "D": "Whole chromosome trisomy"
+   },
+   "key": "A",
+   "rationale": "**<u>A focal copy-number gain</u>** increases dosage of the affected gene without increasing dosage across the entire chromosome.",
+   "perChoice": {
+    "A": "A localized duplication explains the isolated extra copy.",
+    "B": "Balanced translocations do not usually change total copy number.",
+    "C": "A nucleotide substitution changes sequence, not gene dosage.",
+    "D": "Trisomy increases dosage of neighboring chromosomal loci as well."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-466",
+   "edition": "MOCK-RECALLS",
+   "item": 466,
+   "discipline": "Hematology",
+   "topic": "Vitamin K epoxide cycle",
+   "stem": "A hepatocyte culture produces clotting factor precursors but is unable to convert selected glutamate residues into residues that bind calcium efficiently. Which chemical modification is impaired?",
+   "choices": {
+    "A": "N-terminal acetylation",
+    "B": "Serine phosphorylation",
+    "C": "Proline hydroxylation",
+    "D": "Gamma-carboxylation"
+   },
+   "key": "D",
+   "rationale": "**<u>Vitamin K-dependent gamma-carboxylation</u>** creates calcium-binding glutamate residues necessary for clotting factor membrane interactions.",
+   "perChoice": {
+    "A": "Acetylation affects protein processing and regulation, not this calcium binding.",
+    "B": "Phosphorylation is a regulatory modification but not the vitamin K-dependent reaction.",
+    "C": "Proline hydroxylation is important in collagen stability.",
+    "D": "Gamma-carboxylation creates additional carboxyl groups that bind calcium."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-467",
+   "edition": "MOCK-RECALLS",
+   "item": 467,
+   "discipline": "Physiology",
+   "topic": "Pulmonary capillary recruitment during exercise",
+   "stem": "Healthy volunteers undergo progressively intense exercise. Pulmonary blood flow increases substantially, but pulmonary artery pressure increases only modestly. Which vascular mechanism accounts for this finding?",
+   "choices": {
+    "A": "Reduced cross-sectional vascular area",
+    "B": "Recruitment of previously underperfused vessels",
+    "C": "Increased small-vessel smooth muscle tone",
+    "D": "Loss of pulmonary vascular distensibility"
+   },
+   "key": "B",
+   "rationale": "**<u>Pulmonary vessel recruitment and distension</u>** increase vascular cross-sectional area and reduce resistance as flow rises.",
+   "perChoice": {
+    "A": "Reduced vascular area would increase resistance.",
+    "B": "Opening additional perfused pathways reduces total pulmonary vascular resistance.",
+    "C": "Smooth muscle constriction would increase the pressure needed for flow.",
+    "D": "Reduced distensibility would exaggerate the pressure rise."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-468",
+   "edition": "MOCK-RECALLS",
+   "item": 468,
+   "discipline": "Biostatistics",
+   "topic": "Odds ratio from a case-control table",
+   "stem": "A case-control study includes 80 cases, of whom 48 report a particular exposure, and 80 controls, of whom 24 report that exposure. What is the odds ratio for exposure comparing cases with controls?",
+   "choices": {
+    "A": "1.50",
+    "B": "2.00",
+    "C": "3.50",
+    "D": "4.00"
+   },
+   "key": "C",
+   "rationale": "**<u>Odds ratio</u>** = (48 × 56)/(32 × 24) = 3.50.",
+   "perChoice": {
+    "A": "This is the exposed-to-unexposed odds among cases alone.",
+    "B": "This divides exposure proportions rather than their odds.",
+    "C": "The cross-product ratio is 3.5.",
+    "D": "The observed cell counts do not yield an odds ratio of four."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-469",
+   "edition": "MOCK-RECALLS",
+   "item": 469,
+   "discipline": "Pharmacology",
+   "topic": "Dopamine D2 receptor blockade and prolactin",
+   "stem": "A drug that selectively blocks D2 receptors is administered in an endocrine experiment. Which pituitary cell type experiences removal of tonic inhibitory input?",
+   "choices": {
+    "A": "Corticotrophs",
+    "B": "Somatotrophs",
+    "C": "Thyrotrophs",
+    "D": "Lactotrophs"
+   },
+   "key": "D",
+   "rationale": "**<u>Hypothalamic dopamine tonically inhibits lactotrophs</u>** through D2 receptors; blockade increases prolactin secretion.",
+   "perChoice": {
+    "A": "Corticotrophs respond mainly to CRH and glucocorticoid feedback.",
+    "B": "Somatotrophs are regulated principally by GHRH and somatostatin.",
+    "C": "Thyrotrophs are regulated by TRH and thyroid hormone feedback.",
+    "D": "D2 receptor blockade removes tonic dopamine inhibition of prolactin secretion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-470",
+   "edition": "MOCK-RECALLS",
+   "item": 470,
+   "discipline": "Microbiology",
+   "topic": "Parvovirus B19 erythroid tropism",
+   "stem": "After a viral infection, a patient with chronic hemolysis develops a marked reduction in circulating reticulocytes. The responsible virus targets erythroid progenitors through binding to which cell-surface antigen?",
+   "choices": {
+    "A": "CD21",
+    "B": "CD4",
+    "C": "P antigen",
+    "D": "ICAM-1"
+   },
+   "key": "C",
+   "rationale": "**<u>Parvovirus B19 uses the P blood group antigen</u>** as a receptor associated with erythroid tropism.",
+   "perChoice": {
+    "A": "CD21 is used by Epstein-Barr virus.",
+    "B": "CD4 participates in HIV entry.",
+    "C": "P antigen (globoside) is associated with entry into erythroid precursors.",
+    "D": "ICAM-1 serves as a receptor for many rhinoviruses."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-471",
+   "edition": "MOCK-RECALLS",
+   "item": 471,
+   "discipline": "Embryology",
+   "topic": "Branchial arch muscle origin",
+   "stem": "A developmental study traces a population of mesodermal cells that migrate into the first pharyngeal arch. Which adult muscle group is expected to contain descendants of these cells?",
+   "choices": {
+    "A": "Muscles of mastication",
+    "B": "Muscles of facial expression",
+    "C": "Intrinsic laryngeal muscles",
+    "D": "Pharyngeal constrictor muscles"
+   },
+   "key": "A",
+   "rationale": "**<u>First pharyngeal arch mesoderm</u>** forms the muscles of mastication, innervated by the mandibular division of the trigeminal nerve.",
+   "perChoice": {
+    "A": "The first arch forms the major muscles used for mastication.",
+    "B": "Muscles of facial expression arise from the second arch.",
+    "C": "Intrinsic laryngeal muscles arise principally from the fourth and sixth arches.",
+    "D": "Pharyngeal constrictors are associated predominantly with the fourth arch."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-472",
+   "edition": "MOCK-RECALLS",
+   "item": 472,
+   "discipline": "Pathology",
+   "topic": "Epithelial dysplasia basement membrane integrity",
+   "stem": "Serial sections of a mucosal lesion show severe atypia involving the entire epithelial thickness. No atypical cells extend through the basement membrane. Which classification best describes the lesion?",
+   "choices": {
+    "A": "Invasive squamous carcinoma",
+    "B": "Carcinoma in situ",
+    "C": "Reactive epithelial hyperplasia",
+    "D": "Metastatic carcinoma"
+   },
+   "key": "B",
+   "rationale": "**<u>Carcinoma in situ</u>** is full-thickness epithelial neoplasia without basement membrane invasion.",
+   "perChoice": {
+    "A": "Invasive carcinoma extends into the underlying stroma.",
+    "B": "Full-thickness atypia confined to epithelium supports carcinoma in situ.",
+    "C": "Reactive hyperplasia maintains maturation without severe dysplasia.",
+    "D": "Metastasis requires spread away from the primary lesion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-473",
+   "edition": "MOCK-RECALLS",
+   "item": 473,
+   "discipline": "Endocrinology",
+   "topic": "Thyroglobulin proteolysis in follicular cells",
+   "stem": "Thyroid follicles are exposed to thyroid-stimulating hormone. Iodinated thyroglobulin is internalized from the colloid into follicular cells. Which organelle directly releases T3 and T4 from the protein?",
+   "choices": {
+    "A": "Peroxisome",
+    "B": "Golgi apparatus",
+    "C": "Lysosome",
+    "D": "Smooth endoplasmic reticulum"
+   },
+   "key": "C",
+   "rationale": "**<u>Lysosomal proteases</u>** digest endocytosed iodinated thyroglobulin, liberating thyroid hormones.",
+   "perChoice": {
+    "A": "Peroxisomes participate in oxidative metabolism.",
+    "B": "The Golgi processes and sorts newly synthesized proteins.",
+    "C": "Lysosomal digestion releases T3 and T4 from thyroglobulin.",
+    "D": "Smooth ER contributes to lipid metabolism and other cellular processes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-474",
+   "edition": "MOCK-RECALLS",
+   "item": 474,
+   "discipline": "Anatomy",
+   "topic": "Phrenic nerve motor supply",
+   "stem": "During an operation near the anterior scalene muscle, electrical stimulation of a nearby nerve causes the ipsilateral hemidiaphragm to contract. Which spinal levels contribute most of the motor fibers?",
+   "choices": {
+    "A": "C1-C2",
+    "B": "C6-C8",
+    "C": "T1-T3",
+    "D": "C3-C5"
+   },
+   "key": "D",
+   "rationale": "**<u>The phrenic nerve arises mainly from C3-C5</u>** and supplies motor innervation to the diaphragm.",
+   "perChoice": {
+    "A": "These roots contribute to upper cervical innervation but not the usual phrenic supply.",
+    "B": "These levels supply much of the brachial plexus.",
+    "C": "Upper thoracic roots do not provide the principal diaphragm motor supply.",
+    "D": "C3-C5 roots form the phrenic nerve, especially C4."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-475",
+   "edition": "MOCK-RECALLS",
+   "item": 475,
+   "discipline": "Behavioral Science",
+   "topic": "Availability heuristic in diagnostic judgment",
+   "stem": "A physician recently encountered an unusual metabolic disorder. Soon afterward, they estimate this disorder to be much more common among patients with nonspecific fatigue than published prevalence data indicate. Which cognitive bias best describes the error?",
+   "choices": {
+    "A": "Anchoring bias",
+    "B": "Availability heuristic",
+    "C": "Hindsight bias",
+    "D": "Framing effect"
+   },
+   "key": "B",
+   "rationale": "**<u>The availability heuristic</u>** overweights events that are easily recalled, often because of recency or vividness.",
+   "perChoice": {
+    "A": "Anchoring involves excessive reliance on an initial piece of information.",
+    "B": "A recent memorable case makes the condition seem more frequent than it is.",
+    "C": "Hindsight bias involves viewing an outcome as predictable after it is known.",
+    "D": "Framing effects depend on how equivalent information is presented."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-476",
+   "edition": "MOCK-RECALLS",
+   "item": 476,
+   "discipline": "Biochemistry",
+   "topic": "Mitochondrial complex II electron transfer",
+   "stem": "An inhibitor blocks succinate dehydrogenase in an isolated mitochondrial preparation. Which process is directly interrupted by this inhibition?",
+   "choices": {
+    "A": "Transfer of electrons from succinate to coenzyme Q",
+    "B": "Transfer of electrons from NADH to complex I",
+    "C": "Transfer of electrons from cytochrome c to oxygen",
+    "D": "ATP synthesis at the F1 catalytic site"
+   },
+   "key": "A",
+   "rationale": "**<u>Succinate dehydrogenase is complex II</u>** and transfers electrons from succinate via FAD and iron-sulfur centers to coenzyme Q.",
+   "perChoice": {
+    "A": "This is the normal electron flow through complex II.",
+    "B": "Complex I receives electrons from NADH independently of complex II.",
+    "C": "Complex IV accepts electrons from cytochrome c and reduces oxygen.",
+    "D": "ATP synthase catalyzes ATP formation downstream of the proton gradient."
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"

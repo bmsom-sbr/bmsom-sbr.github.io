@@ -31465,6 +31465,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1317",
+   "edition": "MOCK-RECALLS",
+   "item": 1317,
+   "discipline": "Pathology",
+   "topic": "Haptoglobin binding intravascular free hemoglobin",
+   "stem": "A plasma sample is collected during an episode of brisk intravascular erythrocyte destruction. One plasma protein is rapidly depleted as it binds hemoglobin released from ruptured erythrocytes. Which protein is depleted?",
+   "choices": {
+    "A": "Hemopexin",
+    "B": "Transferrin",
+    "C": "Ceruloplasmin",
+    "D": "Haptoglobin"
+   },
+   "key": "D",
+   "rationale": "**<u>Haptoglobin</u>** binds free hemoglobin in plasma; hemoglobin-haptoglobin complexes are cleared by macrophages during intravascular hemolysis.",
+   "perChoice": {
+    "A": "Hemopexin binds free heme rather than intact hemoglobin.",
+    "B": "Transferrin transports ferric iron.",
+    "C": "Ceruloplasmin transports copper and possesses ferroxidase activity.",
+    "D": "Correct. Binding and clearance reduce circulating haptoglobin."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1318",
+   "edition": "MOCK-RECALLS",
+   "item": 1318,
+   "discipline": "Pathology",
+   "topic": "Heinz body supravital stain denatured globin",
+   "stem": "A red-cell specimen exposed to oxidative stress contains membrane-adherent inclusions visible on supravital staining. The inclusions are subsequently removed by splenic macrophages. What is their principal composition?",
+   "choices": {
+    "A": "Precipitated denatured hemoglobin",
+    "B": "Nuclear DNA remnants",
+    "C": "Aggregated ribosomal RNA",
+    "D": "Ferric iron granules"
+   },
+   "key": "A",
+   "rationale": "**<u>Heinz bodies</u>** consist of oxidatively denatured, precipitated hemoglobin that can be removed by splenic macrophages, producing bite cells.",
+   "perChoice": {
+    "A": "Correct. Oxidized globin precipitates form Heinz bodies.",
+    "B": "Nuclear DNA remnants are Howell-Jolly bodies.",
+    "C": "Aggregated ribosomal material causes basophilic stippling.",
+    "D": "Iron-containing granules occur in Pappenheimer bodies."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1319",
+   "edition": "MOCK-RECALLS",
+   "item": 1319,
+   "discipline": "Biochemistry",
+   "topic": "Erythrocyte Rapoport Luebering shunt ATP tradeoff",
+   "stem": "In a red-cell glycolytic preparation, diversion of 1,3-bisphosphoglycerate into the 2,3-bisphosphoglycerate shunt increases oxygen unloading capacity. Which direct energetic consequence accompanies this diversion?",
+   "choices": {
+    "A": "Increased ATP generation at pyruvate kinase",
+    "B": "Bypass of ATP generation at phosphoglycerate kinase",
+    "C": "Increased NADH oxidation in mitochondria",
+    "D": "Increased GTP generation at succinyl-CoA synthetase"
+   },
+   "key": "B",
+   "rationale": "**<u>The Rapoport-Luebering shunt</u>** diverts 1,3-BPG through 2,3-BPG to 3-phosphoglycerate, bypassing a substrate-level phosphorylation step catalyzed by phosphoglycerate kinase.",
+   "perChoice": {
+    "A": "Pyruvate kinase is a downstream ATP-producing step and is not increased directly.",
+    "B": "Correct. The branch bypasses an ATP-generating glycolytic reaction.",
+    "C": "Mature erythrocytes lack mitochondria.",
+    "D": "Mature erythrocytes lack a mitochondrial TCA cycle."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1320",
+   "edition": "MOCK-RECALLS",
+   "item": 1320,
+   "discipline": "Hematology",
+   "topic": "PFA ristocetin vWF GPIb adhesion assay",
+   "stem": "In an in vitro platelet assay, an antibiotic induces platelet agglutination in the presence of normal plasma. Agglutination is absent with platelets lacking a receptor for von Willebrand factor. Which platelet membrane complex normally mediates this response?",
+   "choices": {
+    "A": "GPIIb/IIIa",
+    "B": "P2Y12",
+    "C": "GPIb-IX-V",
+    "D": "GPVI"
+   },
+   "key": "C",
+   "rationale": "**<u>GPIb-IX-V</u>** binds von Willebrand factor and facilitates platelet adhesion; ristocetin-dependent agglutination requires functional vWF-GPIb interaction.",
+   "perChoice": {
+    "A": "GPIIb/IIIa chiefly binds fibrinogen during aggregation.",
+    "B": "P2Y12 responds to ADP.",
+    "C": "Correct. GPIb-IX-V is the vWF adhesion receptor complex.",
+    "D": "GPVI participates in collagen-dependent platelet activation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1321",
+   "edition": "MOCK-RECALLS",
+   "item": 1321,
+   "discipline": "Physiology",
+   "topic": "Thrombomodulin thrombin protein C activation endothelial",
+   "stem": "An endothelial surface protein forms a complex with thrombin, changing thrombin substrate preference from procoagulant targets to a vitamin K-dependent anticoagulant precursor. Which precursor is activated?",
+   "choices": {
+    "A": "Factor VII",
+    "B": "Protein S",
+    "C": "Protein C",
+    "D": "Plasminogen"
+   },
+   "key": "C",
+   "rationale": "**<u>Thrombin bound to thrombomodulin</u>** activates protein C, which with protein S subsequently inactivates factors Va and VIIIa.",
+   "perChoice": {
+    "A": "Factor VII participates in tissue factor-associated coagulation.",
+    "B": "Protein S serves as a cofactor for activated protein C.",
+    "C": "Correct. Protein C is activated through this endothelial anticoagulant pathway.",
+    "D": "Plasminogen is activated to plasmin by plasminogen activators."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1322",
+   "edition": "MOCK-RECALLS",
+   "item": 1322,
+   "discipline": "Pathology",
+   "topic": "Thrombotic microangiopathy ADAMTS13 cleavage ultra large vWF",
+   "stem": "A plasma assay demonstrates accumulation of unusually large von Willebrand factor multimers and markedly reduced activity of the protease that ordinarily cleaves them. Which protein is deficient?",
+   "choices": {
+    "A": "ADAMTS13",
+    "B": "Factor XIII",
+    "C": "Antithrombin",
+    "D": "Protein S"
+   },
+   "key": "A",
+   "rationale": "**<u>ADAMTS13</u>** cleaves ultra-large vWF multimers. Severe deficiency promotes platelet-rich microvascular thrombi, as in thrombotic thrombocytopenic purpura.",
+   "perChoice": {
+    "A": "Correct. ADAMTS13 regulates vWF multimer size.",
+    "B": "Factor XIII cross-links fibrin.",
+    "C": "Antithrombin inhibits multiple activated coagulation factors.",
+    "D": "Protein S is an activated protein C cofactor."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1323",
+   "edition": "MOCK-RECALLS",
+   "item": 1323,
+   "discipline": "Hematology",
+   "topic": "D dimer breakdown cross linked fibrin specificity",
+   "stem": "A laboratory detects a circulating fragment consisting of two covalently linked fibrin D domains. Which process must have occurred before this fragment could appear?",
+   "choices": {
+    "A": "Isolated cleavage of soluble fibrinogen before polymerization",
+    "B": "Formation and subsequent lysis of cross-linked fibrin",
+    "C": "Activation of platelet cyclooxygenase alone",
+    "D": "Conversion of plasmin to plasminogen"
+   },
+   "key": "B",
+   "rationale": "**<u>D-dimer</u>** is generated when plasmin degrades factor XIIIa-cross-linked fibrin, indicating that cross-linked fibrin formation and degradation have occurred.",
+   "perChoice": {
+    "A": "Fibrinogen cleavage alone does not generate cross-linked D-dimer.",
+    "B": "Correct. Cross-linking followed by fibrinolysis produces D-dimer.",
+    "C": "Platelet cyclooxygenase does not generate the fragment.",
+    "D": "Plasminogen is the precursor of plasmin, not its degradation product."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1324",
+   "edition": "MOCK-RECALLS",
+   "item": 1324,
+   "discipline": "Biochemistry",
+   "topic": "Chronic hemolysis bilirubin indirect albumin transport",
+   "stem": "During increased heme catabolism, more unconjugated bilirubin enters the plasma before hepatic uptake. Which protein carries most of this poorly water-soluble compound in circulation?",
+   "choices": {
+    "A": "Haptoglobin",
+    "B": "Hemopexin",
+    "C": "Transcobalamin",
+    "D": "Albumin"
+   },
+   "key": "D",
+   "rationale": "**<u>Albumin</u>** binds circulating unconjugated bilirubin and facilitates transport to the liver for uptake and conjugation.",
+   "perChoice": {
+    "A": "Haptoglobin binds free hemoglobin.",
+    "B": "Hemopexin binds free heme.",
+    "C": "Transcobalamin transports vitamin B12.",
+    "D": "Correct. Albumin carries unconjugated bilirubin."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1325",
+   "edition": "MOCK-RECALLS",
+   "item": 1325,
+   "discipline": "Pathology",
+   "topic": "Follicular lymphoma BCL2 apoptosis inhibition t14 18",
+   "stem": "A lymph node contains crowded neoplastic follicles with uniform B cells that inappropriately express BCL2. A chromosomal rearrangement places BCL2 under control of an immunoglobulin enhancer. Which cellular process is primarily impaired by the excess protein?",
+   "choices": {
+    "A": "DNA mismatch repair",
+    "B": "Mitochondrial apoptosis",
+    "C": "Microtubule polymerization",
+    "D": "Antigen receptor rearrangement"
+   },
+   "key": "B",
+   "rationale": "**<u>BCL2</u>** inhibits mitochondrial outer membrane permeabilization and apoptosis. Its deregulation in follicular lymphoma promotes prolonged survival of neoplastic B cells.",
+   "perChoice": {
+    "A": "Mismatch repair corrects replication mismatches.",
+    "B": "Correct. BCL2 is an antiapoptotic regulator.",
+    "C": "Microtubules form the mitotic spindle.",
+    "D": "Antigen receptor rearrangement establishes lymphocyte receptor diversity."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1326",
+   "edition": "MOCK-RECALLS",
+   "item": 1326,
+   "discipline": "Pathology",
+   "topic": "Mantle cell lymphoma cyclin D1 cell cycle G1 S",
+   "stem": "A small B-cell lymphoid neoplasm expresses cyclin D1 due to rearrangement of the CCND1 gene. Which cell-cycle transition is promoted by the excess cyclin?",
+   "choices": {
+    "A": "G1 to S transition through CDK4/6",
+    "B": "G2 to M transition through CDK1",
+    "C": "Metaphase to anaphase through separase",
+    "D": "Mitotic exit through anaphase-promoting complex"
+   },
+   "key": "A",
+   "rationale": "**<u>Cyclin D1</u>** activates CDK4/6, contributing to RB phosphorylation and progression through G1 toward S phase; CCND1 rearrangement characterizes many mantle cell lymphomas.",
+   "perChoice": {
+    "A": "Correct. Cyclin D-CDK4/6 promotes G1 progression.",
+    "B": "Cyclin B-CDK1 is central to entry into mitosis.",
+    "C": "Separase releases sister chromatid cohesion.",
+    "D": "APC/C participates in anaphase and mitotic exit."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1327",
+   "edition": "MOCK-RECALLS",
+   "item": 1327,
+   "discipline": "Pathology",
+   "topic": "Burkitt lymphoma MYC transcription ribosome biogenesis",
+   "stem": "A rapidly proliferating B-cell tumor contains a rearrangement juxtaposing MYC to immunoglobulin regulatory elements. The dysregulated protein is an oncogenic factor that primarily acts through which molecular function?",
+   "choices": {
+    "A": "Serine-threonine kinase activity",
+    "B": "Guanine nucleotide exchange activity",
+    "C": "Transcriptional regulation of growth-associated genes",
+    "D": "Proteolytic degradation of immunoglobulin"
+   },
+   "key": "C",
+   "rationale": "**<u>MYC</u>** is a transcription factor that regulates genes involved in cellular growth, metabolism, ribosome biogenesis and proliferation.",
+   "perChoice": {
+    "A": "MYC is not a protein kinase.",
+    "B": "It is not a GTPase exchange factor.",
+    "C": "Correct. MYC regulates transcription of growth-promoting genes.",
+    "D": "MYC is not an immunoglobulin-degrading protease."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1328",
+   "edition": "MOCK-RECALLS",
+   "item": 1328,
+   "discipline": "Pharmacology",
+   "topic": "Asparaginase amino acid depletion lymphoblast protein synthesis",
+   "stem": "A leukemic lymphoblast population is unable to synthesize enough asparagine for its metabolic needs. A therapeutic enzyme lowers extracellular asparagine concentrations by hydrolyzing the amino acid. Which enzyme is responsible?",
+   "choices": {
+    "A": "Glutamate decarboxylase",
+    "B": "Methionine synthase",
+    "C": "Adenosine deaminase",
+    "D": "L-asparaginase"
+   },
+   "key": "D",
+   "rationale": "**<u>L-asparaginase</u>** hydrolyzes asparagine, depleting extracellular supplies used by susceptible lymphoblasts.",
+   "perChoice": {
+    "A": "Glutamate decarboxylase produces GABA.",
+    "B": "Methionine synthase regenerates methionine from homocysteine.",
+    "C": "Adenosine deaminase metabolizes adenosine.",
+    "D": "Correct. L-asparaginase depletes asparagine."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1329",
+   "edition": "MOCK-RECALLS",
+   "item": 1329,
+   "discipline": "Hematology",
+   "topic": "Chronic myeloid leukemia BCR ABL constitutive kinase",
+   "stem": "A hematopoietic cell acquires a translocation producing BCR-ABL. The fusion protein promotes autonomous growth through constitutive enzyme activity despite absence of normal upstream stimulation. What type of enzyme activity is involved?",
+   "choices": {
+    "A": "Guanylyl cyclase",
+    "B": "DNA methyltransferase",
+    "C": "NADPH oxidase",
+    "D": "Tyrosine kinase"
+   },
+   "key": "D",
+   "rationale": "**<u>BCR-ABL</u>** is a constitutively active tyrosine kinase that activates proliferative and survival pathways in chronic myeloid leukemia.",
+   "perChoice": {
+    "A": "Guanylyl cyclase forms cGMP.",
+    "B": "DNA methyltransferases add methyl groups to DNA.",
+    "C": "NADPH oxidase produces reactive oxygen species.",
+    "D": "Correct. Constitutive tyrosine kinase signaling drives growth."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1330",
+   "edition": "MOCK-RECALLS",
+   "item": 1330,
+   "discipline": "Histology",
+   "topic": "Spleen white pulp periarteriolar lymphoid sheath T cells",
+   "stem": "In a splenic section, a central arteriole is surrounded by a dense cylindrical sheath of lymphocytes adjacent to a lymphoid follicle. Which lymphocyte population predominates in the periarteriolar sheath?",
+   "choices": {
+    "A": "Naive B lymphocytes",
+    "B": "Plasma cells",
+    "C": "T lymphocytes",
+    "D": "Natural killer cells"
+   },
+   "key": "C",
+   "rationale": "**<u>The periarteriolar lymphoid sheath (PALS)</u>** is the predominantly T-cell region of splenic white pulp surrounding central arterioles.",
+   "perChoice": {
+    "A": "B cells predominate in neighboring follicles.",
+    "B": "Plasma cells may be found in red pulp and other locations but do not predominate in the sheath.",
+    "C": "Correct. The PALS is a T-cell zone.",
+    "D": "NK cells are not its principal lymphocyte population."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1331",
+   "edition": "MOCK-RECALLS",
+   "item": 1331,
+   "discipline": "Immunology",
+   "topic": "B cell light chain allelic isotypic exclusion receptor specificity",
+   "stem": "Analysis of a single normal mature B lymphocyte demonstrates surface immunoglobulins of a single light-chain type, either kappa or lambda, rather than both. Which process explains this pattern?",
+   "choices": {
+    "A": "Immunoglobulin class switching",
+    "B": "Light-chain isotypic exclusion",
+    "C": "Somatic hypermutation",
+    "D": "Alternative complement activation"
+   },
+   "key": "B",
+   "rationale": "**<u>Light-chain isotypic exclusion</u>** generally ensures that an individual mature B cell expresses either κ or λ light chains, contributing to uniform antigen-receptor specificity.",
+   "perChoice": {
+    "A": "Class switching changes heavy-chain constant regions.",
+    "B": "Correct. Isotypic exclusion limits the expressed light-chain type.",
+    "C": "Somatic hypermutation diversifies antigen-binding regions after activation.",
+    "D": "Complement activation is an innate effector pathway."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1332",
+   "edition": "MOCK-RECALLS",
+   "item": 1332,
+   "discipline": "Pharmacology",
+   "topic": "Bortezomib proteasomal catalytic subunit inhibition",
+   "stem": "A malignancy of antibody-secreting cells is exposed to a drug that blocks degradation of ubiquitinated proteins. Misfolded proteins accumulate and stress responses are activated. Which intracellular complex is directly inhibited?",
+   "choices": {
+    "A": "26S proteasome",
+    "B": "Ribosome",
+    "C": "Pyruvate dehydrogenase complex",
+    "D": "Spliceosome"
+   },
+   "key": "A",
+   "rationale": "**<u>Bortezomib</u>** inhibits proteasomal catalytic activity, compromising degradation of ubiquitinated proteins and promoting cellular stress.",
+   "perChoice": {
+    "A": "Correct. The proteasome degrades targeted ubiquitinated proteins.",
+    "B": "Ribosomes translate mRNA.",
+    "C": "Pyruvate dehydrogenase converts pyruvate to acetyl-CoA.",
+    "D": "The spliceosome removes introns from pre-mRNA."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1333",
+   "edition": "MOCK-RECALLS",
+   "item": 1333,
+   "discipline": "Pathology",
+   "topic": "Cryoglobulin serum precipitation cold reversible",
+   "stem": "A laboratory observes precipitation of immunoglobulin-containing material when a serum sample is cooled, with dissolution when the sample is warmed. Which term describes these proteins?",
+   "choices": {
+    "A": "Cryofibrinogen alone",
+    "B": "Cryoglobulins",
+    "C": "Heterophile antibodies",
+    "D": "Cold-reactive complement convertases"
+   },
+   "key": "B",
+   "rationale": "**<u>Cryoglobulins</u>** are immunoglobulins that precipitate at lower temperatures and redissolve on warming.",
+   "perChoice": {
+    "A": "Cryofibrinogen is generally detected in plasma rather than serum and contains fibrinogen-related material.",
+    "B": "Correct. Temperature-dependent immunoglobulin precipitation is characteristic.",
+    "C": "Heterophile antibodies react with heterologous antigens.",
+    "D": "Complement convertases are protease complexes, not the immunoglobulin precipitate."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1334",
+   "edition": "MOCK-RECALLS",
+   "item": 1334,
+   "discipline": "Physiology",
+   "topic": "Platelet dense granule ADP serotonin calcium",
+   "stem": "Electron microscopy of platelets shows reduced numbers of small electron-dense granules. The affected platelets have impaired release of agonists that normally amplify recruitment of nearby platelets. Which molecule is prominently stored in these granules?",
+   "choices": {
+    "A": "Von Willebrand factor",
+    "B": "Platelet-derived growth factor",
+    "C": "Fibrinogen",
+    "D": "ADP"
+   },
+   "key": "D",
+   "rationale": "**<u>Platelet dense granules</u>** contain ADP, ATP, calcium and serotonin, supporting amplification of platelet activation.",
+   "perChoice": {
+    "A": "vWF is found in alpha granules.",
+    "B": "Platelet-derived growth factor is stored in alpha granules.",
+    "C": "Fibrinogen is associated with alpha granules.",
+    "D": "Correct. ADP is a major dense granule constituent."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1335",
+   "edition": "MOCK-RECALLS",
+   "item": 1335,
+   "discipline": "Biostatistics",
+   "topic": "Case cohort design random subcohort comparison cases",
+   "stem": "A large prospective cohort has stored blood samples. Because biomarker measurement is expensive, researchers assay samples from all participants who develop the outcome and from a random subcohort selected at baseline, regardless of subsequent outcome. Which design is described?",
+   "choices": {
+    "A": "Case-cohort study",
+    "B": "Case-control study using only matched noncases",
+    "C": "Cross-sectional study",
+    "D": "Ecological study"
+   },
+   "key": "A",
+   "rationale": "**<u>A case-cohort design</u>** combines all eligible incident cases with a random sample of the original cohort, enabling efficient analysis of stored baseline specimens.",
+   "perChoice": {
+    "A": "Correct. The random baseline subcohort and incident cases define this design.",
+    "B": "Matched noncase controls are selected differently from a baseline random subcohort.",
+    "C": "Cross-sectional studies assess exposure and outcome at a defined time.",
+    "D": "Ecological studies analyze group-level data."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1336",
+   "edition": "MOCK-RECALLS",
+   "item": 1336,
+   "discipline": "Behavioral Science",
+   "topic": "Confirmation bias selective evidence search",
+   "stem": "A trainee forms an initial diagnostic hypothesis, preferentially seeks information supporting it, and overlooks equally relevant findings that would challenge it. Which cognitive bias best describes this information-seeking pattern?",
+   "choices": {
+    "A": "Availability bias",
+    "B": "Outcome bias",
+    "C": "Confirmation bias",
+    "D": "Hindsight bias"
+   },
+   "key": "C",
+   "rationale": "**<u>Confirmation bias</u>** involves seeking or interpreting evidence in ways that favor an existing belief while discounting disconfirming evidence.",
+   "perChoice": {
+    "A": "Availability bias emphasizes easily recalled examples.",
+    "B": "Outcome bias evaluates a decision based on its eventual outcome.",
+    "C": "Correct. The learner preferentially attends to supporting evidence.",
+    "D": "Hindsight bias makes past events seem more predictable."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

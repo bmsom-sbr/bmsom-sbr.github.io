@@ -36745,6 +36745,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1537",
+   "edition": "MOCK-RECALLS",
+   "item": 1537,
+   "discipline": "Pharmacology",
+   "topic": "Buspirone partial agonism serotonin 5HT1A",
+   "stem": "A compound reduces anxiety-like behavior in a laboratory model without enhancing chloride conductance through the benzodiazepine site of GABA-A receptors. Receptor assays demonstrate partial agonism at a serotonin receptor coupled to Gi. Which receptor is the main target of buspirone?",
+   "choices": {
+    "A": "5-HT2A",
+    "B": "5-HT1A",
+    "C": "5-HT3",
+    "D": "5-HT4"
+   },
+   "key": "B",
+   "rationale": "**<u>Buspirone</u>** acts primarily as a partial agonist at 5-HT1A receptors.",
+   "perChoice": {
+    "A": "5-HT2A is primarily Gq coupled.",
+    "B": "Correct. 5-HT1A is a Gi-coupled receptor and central buspirone target.",
+    "C": "5-HT3 is a ligand-gated cation channel.",
+    "D": "5-HT4 is Gs coupled."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1538",
+   "edition": "MOCK-RECALLS",
+   "item": 1538,
+   "discipline": "Pharmacology",
+   "topic": "Aripiprazole D2 partial agonism functional dopamine modulation",
+   "stem": "A drug binds dopamine D2 receptors and produces less receptor activation than dopamine itself. In a preparation with high dopamine concentrations, the drug competes with dopamine and lowers the overall response. Which antipsychotic has this characteristic D2 partial agonist action?",
+   "choices": {
+    "A": "Fluphenazine",
+    "B": "Haloperidol",
+    "C": "Chlorpromazine",
+    "D": "Aripiprazole"
+   },
+   "key": "D",
+   "rationale": "**<u>Aripiprazole</u>** is a dopamine D2 partial agonist and also has serotonergic actions.",
+   "perChoice": {
+    "A": "Fluphenazine is a high-potency D2 antagonist.",
+    "B": "Haloperidol acts mainly as a D2 antagonist.",
+    "C": "Chlorpromazine antagonizes D2 and several other receptors.",
+    "D": "Correct. Its intrinsic efficacy is lower than that of a full agonist."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1539",
+   "edition": "MOCK-RECALLS",
+   "item": 1539,
+   "discipline": "Pharmacology",
+   "topic": "Bupropion norepinephrine dopamine reuptake inhibition",
+   "stem": "A neuronal uptake assay identifies an antidepressant that primarily decreases reuptake of dopamine and norepinephrine without being a potent serotonin reuptake inhibitor. Which drug is being studied?",
+   "choices": {
+    "A": "Bupropion",
+    "B": "Escitalopram",
+    "C": "Fluoxetine",
+    "D": "Clomipramine"
+   },
+   "key": "A",
+   "rationale": "**<u>Bupropion</u>** inhibits norepinephrine and dopamine reuptake and has additional nicotinic receptor effects.",
+   "perChoice": {
+    "A": "Correct. Bupropion has this catecholaminergic reuptake profile.",
+    "B": "Escitalopram is an SSRI.",
+    "C": "Fluoxetine is an SSRI.",
+    "D": "Clomipramine has strong serotonergic reuptake inhibition."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1540",
+   "edition": "MOCK-RECALLS",
+   "item": 1540,
+   "discipline": "Pharmacology",
+   "topic": "Mirtazapine presynaptic alpha2 receptor antagonism",
+   "stem": "A compound increases noradrenergic release in neuronal preparations by blocking inhibitory presynaptic autoreceptors. It also antagonizes certain serotonin receptors and H1 histamine receptors. Which antidepressant has this pharmacologic profile?",
+   "choices": {
+    "A": "Venlafaxine",
+    "B": "Sertraline",
+    "C": "Mirtazapine",
+    "D": "Bupropion"
+   },
+   "key": "C",
+   "rationale": "**<u>Mirtazapine</u>** antagonizes central alpha-2 adrenergic receptors as well as selected serotonin and histamine receptors.",
+   "perChoice": {
+    "A": "Venlafaxine inhibits serotonin and norepinephrine reuptake.",
+    "B": "Sertraline primarily inhibits serotonin reuptake.",
+    "C": "Correct. Blocking inhibitory alpha-2 receptors enhances monoaminergic transmission.",
+    "D": "Bupropion primarily inhibits catecholamine reuptake."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1541",
+   "edition": "MOCK-RECALLS",
+   "item": 1541,
+   "discipline": "Pharmacology",
+   "topic": "Trazodone alpha1 blockade orthostatic response",
+   "stem": "A receptor profiling exercise shows that trazodone inhibits serotonin reuptake and antagonizes 5-HT2A receptors. The same compound reduces phenylephrine-induced vascular smooth muscle contraction. Which additional receptor action accounts for this vascular effect?",
+   "choices": {
+    "A": "Muscarinic M3 agonism",
+    "B": "Beta-1 adrenergic agonism",
+    "C": "Alpha-1 adrenergic antagonism",
+    "D": "Dopamine D1 antagonism"
+   },
+   "key": "C",
+   "rationale": "**<u>Trazodone</u>** has alpha-1 adrenergic antagonist activity, which can reduce vascular constrictor responses.",
+   "perChoice": {
+    "A": "M3 agonism is not the principal blocker of phenylephrine response.",
+    "B": "Beta-1 agonism primarily affects cardiac and renin responses.",
+    "C": "Correct. Phenylephrine-induced contraction is alpha-1 mediated.",
+    "D": "D1 antagonism does not specifically block alpha-1 stimulation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1542",
+   "edition": "MOCK-RECALLS",
+   "item": 1542,
+   "discipline": "Pharmacology",
+   "topic": "Atomoxetine norepinephrine transporter inhibition",
+   "stem": "A drug increases synaptic norepinephrine by selectively blocking the neuronal transporter responsible for its reuptake. It has little direct inhibitory activity at the dopamine transporter at usual pharmacologic concentrations. Which nonstimulant ADHD medication has this profile?",
+   "choices": {
+    "A": "Clonidine",
+    "B": "Methylphenidate",
+    "C": "Amphetamine",
+    "D": "Atomoxetine"
+   },
+   "key": "D",
+   "rationale": "**<u>Atomoxetine</u>** selectively inhibits norepinephrine reuptake through NET.",
+   "perChoice": {
+    "A": "Clonidine is an alpha-2 agonist.",
+    "B": "Methylphenidate inhibits dopamine and norepinephrine transporters.",
+    "C": "Amphetamine promotes monoamine release and transporter-related effects.",
+    "D": "Correct. NET inhibition is atomoxetine's central mechanism."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1543",
+   "edition": "MOCK-RECALLS",
+   "item": 1543,
+   "discipline": "Pharmacology",
+   "topic": "Ramelteon MT1 MT2 melatonin receptor agonism",
+   "stem": "An experimental sleep-onset drug binds receptors in the suprachiasmatic system associated with endogenous melatonin signaling. It does not bind the benzodiazepine allosteric site or block orexin receptors. Which agent is described?",
+   "choices": {
+    "A": "Ramelteon",
+    "B": "Zolpidem",
+    "C": "Suvorexant",
+    "D": "Diazepam"
+   },
+   "key": "A",
+   "rationale": "**<u>Ramelteon</u>** is a melatonin MT1 and MT2 receptor agonist.",
+   "perChoice": {
+    "A": "Correct. Ramelteon acts through melatonin receptors.",
+    "B": "Zolpidem modulates GABA-A receptors at a benzodiazepine-related site.",
+    "C": "Suvorexant antagonizes orexin receptors.",
+    "D": "Diazepam is a benzodiazepine positive allosteric modulator."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1544",
+   "edition": "MOCK-RECALLS",
+   "item": 1544,
+   "discipline": "Pharmacology",
+   "topic": "Ethosuximide thalamic T-type calcium current",
+   "stem": "A drug decreases low-threshold calcium currents in thalamic neurons that contribute to rhythmic oscillatory activity. Which antiseizure agent is classically associated with inhibition of these T-type currents?",
+   "choices": {
+    "A": "Carbamazepine",
+    "B": "Ethosuximide",
+    "C": "Levetiracetam",
+    "D": "Phenobarbital"
+   },
+   "key": "B",
+   "rationale": "**<u>Ethosuximide</u>** reduces T-type calcium channel currents in thalamocortical circuits.",
+   "perChoice": {
+    "A": "Carbamazepine principally affects voltage-gated sodium channels.",
+    "B": "Correct. This action contributes to its efficacy in absence seizures.",
+    "C": "Levetiracetam binds SV2A.",
+    "D": "Phenobarbital enhances GABA-A receptor-mediated inhibition."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1545",
+   "edition": "MOCK-RECALLS",
+   "item": 1545,
+   "discipline": "Pharmacology",
+   "topic": "Gabapentinoid alpha2delta auxiliary calcium channel binding",
+   "stem": "A neuronal preparation is exposed to a structural analog of GABA that does not directly activate GABA receptors. Binding studies identify affinity for the alpha-2-delta auxiliary subunit of voltage-gated calcium channels. Which drug fits?",
+   "choices": {
+    "A": "Baclofen",
+    "B": "Gabapentin",
+    "C": "Tiagabine",
+    "D": "Vigabatrin"
+   },
+   "key": "B",
+   "rationale": "**<u>Gabapentin</u>** binds alpha-2-delta subunits of voltage-gated calcium channels, modulating excitatory neurotransmitter release.",
+   "perChoice": {
+    "A": "Baclofen activates GABA-B receptors.",
+    "B": "Correct. Gabapentin is not a direct GABA receptor agonist.",
+    "C": "Tiagabine inhibits GABA uptake.",
+    "D": "Vigabatrin inhibits GABA transaminase."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1546",
+   "edition": "MOCK-RECALLS",
+   "item": 1546,
+   "discipline": "Pharmacology",
+   "topic": "Vigabatrin irreversible GABA transaminase inhibition",
+   "stem": "An antiseizure agent increases brain GABA levels by inhibiting its metabolic degradation. The enzyme remains inactive after free drug is washed from an experimental preparation. Which drug irreversibly inhibits GABA transaminase?",
+   "choices": {
+    "A": "Vigabatrin",
+    "B": "Tiagabine",
+    "C": "Lamotrigine",
+    "D": "Ethosuximide"
+   },
+   "key": "A",
+   "rationale": "**<u>Vigabatrin</u>** irreversibly inhibits GABA transaminase, increasing GABA availability.",
+   "perChoice": {
+    "A": "Correct. Enzyme inhibition persists until functional enzyme is restored.",
+    "B": "Tiagabine blocks GABA reuptake rather than degradation.",
+    "C": "Lamotrigine principally modulates voltage-dependent sodium channels.",
+    "D": "Ethosuximide affects T-type calcium currents."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1547",
+   "edition": "MOCK-RECALLS",
+   "item": 1547,
+   "discipline": "Pharmacology",
+   "topic": "Tiagabine GAT1 GABA uptake blockade",
+   "stem": "A synaptic preparation shows increased extracellular GABA following administration of a drug that blocks a sodium-dependent membrane transporter. GABA transaminase activity remains unchanged. Which agent is responsible?",
+   "choices": {
+    "A": "Tiagabine",
+    "B": "Vigabatrin",
+    "C": "Topiramate",
+    "D": "Lacosamide"
+   },
+   "key": "A",
+   "rationale": "**<u>Tiagabine</u>** inhibits the GABA transporter GAT-1, decreasing GABA reuptake.",
+   "perChoice": {
+    "A": "Correct. GAT-1 inhibition increases extracellular GABA.",
+    "B": "Vigabatrin inhibits GABA transaminase.",
+    "C": "Topiramate has several actions including glutamate receptor effects.",
+    "D": "Lacosamide enhances slow sodium channel inactivation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1548",
+   "edition": "MOCK-RECALLS",
+   "item": 1548,
+   "discipline": "Pharmacology",
+   "topic": "Perampanel noncompetitive AMPA receptor antagonism",
+   "stem": "In an excitatory neuronal preparation, an antiseizure agent reduces AMPA-evoked postsynaptic currents without competitively displacing glutamate at its binding site. NMDA-mediated currents are relatively preserved in the assay. Which drug selectively antagonizes AMPA receptors noncompetitively?",
+   "choices": {
+    "A": "Levetiracetam",
+    "B": "Ethosuximide",
+    "C": "Perampanel",
+    "D": "Diazepam"
+   },
+   "key": "C",
+   "rationale": "**<u>Perampanel</u>** is a noncompetitive antagonist of AMPA-type ionotropic glutamate receptors.",
+   "perChoice": {
+    "A": "Levetiracetam binds SV2A.",
+    "B": "Ethosuximide decreases T-type calcium currents.",
+    "C": "Correct. Perampanel decreases fast glutamatergic excitatory transmission via AMPA receptors.",
+    "D": "Diazepam enhances GABA-A signaling."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1549",
+   "edition": "MOCK-RECALLS",
+   "item": 1549,
+   "discipline": "Pharmacology",
+   "topic": "Topiramate carbonic anhydrase inhibition bicarbonate loss",
+   "stem": "A drug used in seizure prevention has multiple neuronal effects. In renal tubular enzyme assays, it also reduces carbonic anhydrase activity. This action helps explain decreased serum bicarbonate in some exposed patients. Which drug is most consistent?",
+   "choices": {
+    "A": "Ethosuximide",
+    "B": "Lacosamide",
+    "C": "Levetiracetam",
+    "D": "Topiramate"
+   },
+   "key": "D",
+   "rationale": "**<u>Topiramate</u>** weakly inhibits carbonic anhydrase, which can contribute to renal bicarbonate loss and non-anion-gap metabolic acidosis.",
+   "perChoice": {
+    "A": "Ethosuximide reduces thalamic T-type calcium currents.",
+    "B": "Lacosamide modulates sodium channel slow inactivation.",
+    "C": "Levetiracetam targets SV2A.",
+    "D": "Correct. Carbonic anhydrase inhibition is one of topiramate's actions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1550",
+   "edition": "MOCK-RECALLS",
+   "item": 1550,
+   "discipline": "Pharmacology",
+   "topic": "Valproate mitochondrial fatty acid metabolism amphipathic toxic metabolite",
+   "stem": "A pharmacology experiment compares antiseizure agents in isolated mitochondria. One branched-chain fatty acid derivative interferes with mitochondrial fatty acid metabolism, a mechanism implicated in certain serious metabolic toxicities. Which drug is the fatty acid derivative?",
+   "choices": {
+    "A": "Lamotrigine",
+    "B": "Valproate",
+    "C": "Carbamazepine",
+    "D": "Phenytoin"
+   },
+   "key": "B",
+   "rationale": "**<u>Valproate</u>** is a branched-chain fatty acid derivative; mitochondrial metabolic disruption is implicated in some of its toxicities.",
+   "perChoice": {
+    "A": "Lamotrigine is a phenyltriazine.",
+    "B": "Correct. Valproate and its metabolites can interfere with mitochondrial fatty acid metabolism.",
+    "C": "Carbamazepine is a dibenzazepine.",
+    "D": "Phenytoin is a hydantoin derivative."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1551",
+   "edition": "MOCK-RECALLS",
+   "item": 1551,
+   "discipline": "Pharmacology",
+   "topic": "Pitolisant histamine H3 inverse agonism wakefulness",
+   "stem": "A wake-promoting drug decreases constitutive activity of inhibitory presynaptic histamine autoreceptors, leading to increased histaminergic neurotransmission. Which receptor is targeted by pitolisant?",
+   "choices": {
+    "A": "Histamine H4 receptor",
+    "B": "Histamine H1 receptor",
+    "C": "Histamine H2 receptor",
+    "D": "Histamine H3 receptor"
+   },
+   "key": "D",
+   "rationale": "**<u>Pitolisant</u>** is an H3 receptor antagonist/inverse agonist that increases histaminergic signaling through disinhibition of histamine release.",
+   "perChoice": {
+    "A": "H4 receptors are especially associated with immune cells.",
+    "B": "H1 receptors mediate many postsynaptic histamine effects.",
+    "C": "H2 receptors regulate gastric acid and other responses.",
+    "D": "Correct. H3 receptors regulate presynaptic neurotransmitter release."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1552",
+   "edition": "MOCK-RECALLS",
+   "item": 1552,
+   "discipline": "Pharmacology",
+   "topic": "Pimavanserin serotonin 5HT2A inverse agonism",
+   "stem": "A receptor assay identifies an agent that decreases constitutive signaling at 5-HT2A receptors with minimal direct D2 receptor blockade. Which drug has this characteristic serotonergic profile?",
+   "choices": {
+    "A": "Fluphenazine",
+    "B": "Haloperidol",
+    "C": "Pimavanserin",
+    "D": "Amisulpride"
+   },
+   "key": "C",
+   "rationale": "**<u>Pimavanserin</u>** acts as an inverse agonist/antagonist at 5-HT2A receptors, with no appreciable D2 receptor antagonism.",
+   "perChoice": {
+    "A": "Fluphenazine antagonizes D2 receptors.",
+    "B": "Haloperidol is a D2 antagonist.",
+    "C": "Correct. Its receptor profile is primarily serotonergic.",
+    "D": "Amisulpride primarily modulates D2/D3 receptors through antagonism."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1553",
+   "edition": "MOCK-RECALLS",
+   "item": 1553,
+   "discipline": "Pharmacology",
+   "topic": "Disulfiram aldehyde dehydrogenase ethanol metabolite accumulation",
+   "stem": "In a biochemical assay, ethanol is converted normally to acetaldehyde but subsequent formation of acetate is inhibited by a drug used in alcohol-dependence treatment. Which enzyme does disulfiram inhibit?",
+   "choices": {
+    "A": "Acetyl-CoA carboxylase",
+    "B": "Alcohol dehydrogenase",
+    "C": "Aldehyde dehydrogenase",
+    "D": "Glutathione reductase"
+   },
+   "key": "C",
+   "rationale": "**<u>Disulfiram</u>** inhibits aldehyde dehydrogenase, leading to acetaldehyde accumulation during ethanol metabolism.",
+   "perChoice": {
+    "A": "Acetyl-CoA carboxylase catalyzes malonyl-CoA synthesis.",
+    "B": "Alcohol dehydrogenase forms acetaldehyde from ethanol.",
+    "C": "Correct. The blocked step is acetaldehyde oxidation to acetate.",
+    "D": "Glutathione reductase regenerates reduced glutathione."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1554",
+   "edition": "MOCK-RECALLS",
+   "item": 1554,
+   "discipline": "Pharmacology",
+   "topic": "Flumazenil competitive benzodiazepine site antagonism",
+   "stem": "A receptor preparation contains GABA-A channels potentiated by a benzodiazepine. Addition of a second drug reverses this potentiation through competitive binding at the benzodiazepine recognition site without directly blocking the GABA binding site. Which agent is added?",
+   "choices": {
+    "A": "Flumazenil",
+    "B": "Naloxone",
+    "C": "Atropine",
+    "D": "Dantrolene"
+   },
+   "key": "A",
+   "rationale": "**<u>Flumazenil</u>** competitively antagonizes the benzodiazepine modulatory site on GABA-A receptors.",
+   "perChoice": {
+    "A": "Correct. It displaces benzodiazepine-site ligands.",
+    "B": "Naloxone antagonizes opioid receptors.",
+    "C": "Atropine antagonizes muscarinic receptors.",
+    "D": "Dantrolene reduces skeletal muscle calcium release."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1555",
+   "edition": "MOCK-RECALLS",
+   "item": 1555,
+   "discipline": "Pharmacology",
+   "topic": "Dose response therapeutic index median toxic effective doses",
+   "stem": "In a preclinical comparison, compound X has a median effective dose of 5 units and median toxic dose of 100 units. Compound Y has corresponding doses of 10 and 50 units. Using the ratio TD50/ED50, which statement is correct?",
+   "choices": {
+    "A": "X has a therapeutic index of 5; Y has an index of 20",
+    "B": "X has a therapeutic index of 20; Y has an index of 5",
+    "C": "Both have a therapeutic index of 10",
+    "D": "Both have a therapeutic index of 50"
+   },
+   "key": "B",
+   "rationale": "**<u>Therapeutic index</u>** is commonly expressed as TD50/ED50 in a defined experimental setting. X = 100/5 = 20 and Y = 50/10 = 5.",
+   "perChoice": {
+    "A": "The computed ratios are reversed.",
+    "B": "Correct. These are the respective ratios; they do not by themselves establish clinical safety.",
+    "C": "Neither compound has an index of 10.",
+    "D": "Neither compound has an index of 50."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1556",
+   "edition": "MOCK-RECALLS",
+   "item": 1556,
+   "discipline": "Behavioral Science",
+   "topic": "Extinction spontaneous recovery learned response",
+   "stem": "In a conditioning experiment, a cue is repeatedly presented without the previously associated outcome until the conditioned response diminishes. After a rest interval without additional training, the cue once again produces a weaker form of the response. What is this phenomenon?",
+   "choices": {
+    "A": "Positive punishment",
+    "B": "Stimulus discrimination",
+    "C": "Habituation",
+    "D": "Spontaneous recovery"
+   },
+   "key": "D",
+   "rationale": "**<u>Spontaneous recovery</u>** is reappearance of an extinguished conditioned response after an interval without training.",
+   "perChoice": {
+    "A": "Positive punishment reduces a behavior by adding an aversive consequence.",
+    "B": "Discrimination is differential responding to distinct stimuli.",
+    "C": "Habituation involves reduced responsiveness to repeated innocuous stimulation.",
+    "D": "Correct. The response returns following a rest period after extinction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

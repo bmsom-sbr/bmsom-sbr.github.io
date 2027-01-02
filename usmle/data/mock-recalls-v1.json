@@ -20905,6 +20905,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-877",
+   "edition": "MOCK-RECALLS",
+   "item": 877,
+   "discipline": "Physiology",
+   "topic": "Interstitial cells of Cajal electrical pacemaking",
+   "stem": "A gastrointestinal tissue preparation loses rhythmic slow-wave electrical activity after selective depletion of a population of KIT-expressing cells located within the muscular wall. Which cell population normally generates and propagates this pacemaker activity?",
+   "choices": {
+    "A": "Interstitial cells of Cajal",
+    "B": "Enterochromaffin cells",
+    "C": "Paneth cells",
+    "D": "Gastric parietal cells"
+   },
+   "key": "A",
+   "rationale": "**<u>Interstitial cells of Cajal</u>** generate and coordinate gastrointestinal electrical slow waves and help mediate neuromuscular signaling.",
+   "perChoice": {
+    "A": "Correct. These KIT-expressing cells are gastrointestinal pacemaker cells.",
+    "B": "Enterochromaffin cells release serotonin and other signaling molecules.",
+    "C": "Paneth cells participate in intestinal innate defense.",
+    "D": "Parietal cells secrete acid and intrinsic factor."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-878",
+   "edition": "MOCK-RECALLS",
+   "item": 878,
+   "discipline": "Anatomy",
+   "topic": "Middle meningeal artery pterion relation",
+   "stem": "Following a fracture near the junction of the frontal, parietal, sphenoid, and temporal bones, blood accumulates between the skull and dura mater. Which vessel courses deep to this region and is particularly vulnerable?",
+   "choices": {
+    "A": "Superficial temporal artery",
+    "B": "Anterior cerebral artery",
+    "C": "Middle meningeal artery",
+    "D": "Superior sagittal sinus"
+   },
+   "key": "C",
+   "rationale": "**<u>Middle meningeal artery</u>** courses deep to the pterion, where injury can cause an epidural hematoma.",
+   "perChoice": {
+    "A": "The superficial temporal artery courses outside the cranial cavity.",
+    "B": "The anterior cerebral artery lies within the intracranial subarachnoid compartment.",
+    "C": "Correct. Its anterior branch is vulnerable to pterion fractures.",
+    "D": "The superior sagittal sinus lies at the superior midline, not deep to the pterion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-879",
+   "edition": "MOCK-RECALLS",
+   "item": 879,
+   "discipline": "Microbiology",
+   "topic": "Campylobacter microaerophilic growth",
+   "stem": "A stool isolate from a patient with inflammatory diarrhea is a curved, motile, gram-negative rod. Culture growth is enhanced at 42°C under reduced oxygen conditions. Which organism is most consistent with these characteristics?",
+   "choices": {
+    "A": "Vibrio cholerae",
+    "B": "Campylobacter jejuni",
+    "C": "Shigella sonnei",
+    "D": "Yersinia enterocolitica"
+   },
+   "key": "B",
+   "rationale": "**<u>Campylobacter jejuni</u>** is a curved, microaerophilic gram-negative organism that commonly grows at 42°C.",
+   "perChoice": {
+    "A": "V. cholerae is curved but is not identified by this characteristic thermophilic microaerophilic profile.",
+    "B": "Correct. This culture profile is characteristic of C. jejuni.",
+    "C": "Shigella is a nonmotile enteric rod.",
+    "D": "Yersinia grows well under colder conditions and does not share this morphology."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-880",
+   "edition": "MOCK-RECALLS",
+   "item": 880,
+   "discipline": "Cell Biology",
+   "topic": "Separase cleavage of cohesin",
+   "stem": "A mitotic cell reaches anaphase after proper attachment of sister chromatids to opposite spindle poles. An activated protease cleaves the cohesin complex linking the chromatids. Which enzyme executes this cleavage?",
+   "choices": {
+    "A": "Telomerase",
+    "B": "Cyclin-dependent kinase 2",
+    "C": "DNA ligase",
+    "D": "Separase"
+   },
+   "key": "D",
+   "rationale": "**<u>Separase</u>** cleaves cohesin subunits after securin degradation, enabling sister chromatid segregation.",
+   "perChoice": {
+    "A": "Telomerase extends chromosome ends.",
+    "B": "CDK2 participates in cell-cycle regulation but does not cleave cohesin.",
+    "C": "DNA ligase joins DNA strand breaks.",
+    "D": "Correct. Separase releases sister chromatids at anaphase."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-881",
+   "edition": "MOCK-RECALLS",
+   "item": 881,
+   "discipline": "Histology",
+   "topic": "Hyaline cartilage perichondrial apposition",
+   "stem": "A tissue section contains hyaline cartilage surrounded by dense connective tissue with an inner chondrogenic layer. New chondroblasts differentiate from this layer and deposit matrix at the cartilage surface. Which growth mechanism is occurring?",
+   "choices": {
+    "A": "Appositional growth",
+    "B": "Interstitial growth",
+    "C": "Endochondral ossification",
+    "D": "Intramembranous ossification"
+   },
+   "key": "A",
+   "rationale": "**<u>Appositional growth</u>** adds cartilage at its surface through chondrogenic cells of the perichondrium.",
+   "perChoice": {
+    "A": "Correct. New cartilage is deposited along an existing surface.",
+    "B": "Interstitial growth expands cartilage internally through chondrocyte division and matrix synthesis.",
+    "C": "Endochondral ossification replaces a cartilage template with bone.",
+    "D": "Intramembranous ossification forms bone directly from mesenchyme."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-882",
+   "edition": "MOCK-RECALLS",
+   "item": 882,
+   "discipline": "Biochemistry",
+   "topic": "Pyridoxal phosphate aminotransferase chemistry",
+   "stem": "Aminotransferase activity in a hepatocyte depends on a cofactor that transiently accepts an amino group and cycles between aldehyde and aminated forms. Which vitamin is the precursor of this cofactor?",
+   "choices": {
+    "A": "Vitamin B1",
+    "B": "Vitamin B6",
+    "C": "Vitamin B9",
+    "D": "Vitamin B12"
+   },
+   "key": "B",
+   "rationale": "**<u>Vitamin B6</u>** gives rise to pyridoxal phosphate, a cofactor for aminotransferases and other amino acid reactions.",
+   "perChoice": {
+    "A": "B1 yields thiamine pyrophosphate.",
+    "B": "Correct. B6 yields pyridoxal phosphate.",
+    "C": "B9 gives rise to tetrahydrofolate.",
+    "D": "B12 provides cobalamin cofactors."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-883",
+   "edition": "MOCK-RECALLS",
+   "item": 883,
+   "discipline": "Pathology",
+   "topic": "Calretinin mesothelial differentiation",
+   "stem": "A pleural-based tumor forms a diffuse rind around the lung. Tumor cells are tested using immunohistochemistry to distinguish mesothelial differentiation from metastatic pulmonary adenocarcinoma. Which marker supports mesothelial differentiation in an appropriate panel?",
+   "choices": {
+    "A": "TTF-1",
+    "B": "Napsin A",
+    "C": "Calretinin",
+    "D": "Thyroglobulin"
+   },
+   "key": "C",
+   "rationale": "**<u>Calretinin</u>** is a marker that can support mesothelial lineage when interpreted with other appropriate immunostains.",
+   "perChoice": {
+    "A": "TTF-1 supports pulmonary or thyroid lineage in appropriate settings.",
+    "B": "Napsin A can support lung adenocarcinoma.",
+    "C": "Correct. Calretinin positivity supports a mesothelial phenotype.",
+    "D": "Thyroglobulin supports differentiated thyroid follicular lineage."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-884",
+   "edition": "MOCK-RECALLS",
+   "item": 884,
+   "discipline": "Pharmacology",
+   "topic": "Icatibant bradykinin B2 receptor",
+   "stem": "A drug decreases the vascular permeability response to bradykinin without inhibiting its synthesis. Icatibant acts by antagonizing which receptor subtype?",
+   "choices": {
+    "A": "Histamine H1",
+    "B": "Angiotensin AT1",
+    "C": "Endothelin ETA",
+    "D": "Bradykinin B2"
+   },
+   "key": "D",
+   "rationale": "**<u>Icatibant</u>** blocks bradykinin B2 receptors, limiting bradykinin-mediated vascular effects.",
+   "perChoice": {
+    "A": "H1 receptors mediate histamine effects.",
+    "B": "AT1 receptors mediate angiotensin II effects.",
+    "C": "ETA mediates endothelin signaling.",
+    "D": "Correct. Icatibant is a bradykinin B2 receptor antagonist."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-885",
+   "edition": "MOCK-RECALLS",
+   "item": 885,
+   "discipline": "Embryology",
+   "topic": "Somite sclerotome vertebral origin",
+   "stem": "A developmental defect selectively prevents ventromedial somite cells from migrating around the notochord and neural tube. Which mature tissue is most directly affected?",
+   "choices": {
+    "A": "Vertebral bodies",
+    "B": "Epidermis of the back",
+    "C": "Dorsal root ganglia",
+    "D": "Spinal cord neurons"
+   },
+   "key": "A",
+   "rationale": "**<u>Sclerotome</u>** consists of ventromedial somite cells that contribute to vertebral structures and ribs.",
+   "perChoice": {
+    "A": "Correct. Sclerotomal mesenchyme forms much of the vertebral column.",
+    "B": "The epidermis arises from surface ectoderm.",
+    "C": "Dorsal root ganglia arise from neural crest.",
+    "D": "Spinal cord neurons arise from the neural tube."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-886",
+   "edition": "MOCK-RECALLS",
+   "item": 886,
+   "discipline": "Neurophysiology",
+   "topic": "Hair cell mechanotransduction tip links",
+   "stem": "Deflection of stereocilia toward the tallest row increases tension on filamentous connections between adjacent stereocilia, opening ion channels. Which specialized structure transmits this force to the mechanotransduction apparatus?",
+   "choices": {
+    "A": "Desmosomes",
+    "B": "Gap junctions",
+    "C": "Tip links",
+    "D": "Axon initial segments"
+   },
+   "key": "C",
+   "rationale": "**<u>Tip links</u>** connect stereocilia and mechanically couple bundle deflection to channel opening.",
+   "perChoice": {
+    "A": "Desmosomes anchor adjacent cells mechanically.",
+    "B": "Gap junctions permit direct intercellular passage of ions and small molecules.",
+    "C": "Correct. Tip-link tension helps gate mechanotransduction channels.",
+    "D": "Axon initial segments initiate action potentials in neurons."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-887",
+   "edition": "MOCK-RECALLS",
+   "item": 887,
+   "discipline": "Immunology",
+   "topic": "IgG neonatal Fc receptor recycling",
+   "stem": "An antibody enters an endothelial cell by fluid-phase endocytosis. Binding to a receptor in an acidic endosome protects it from lysosomal degradation and allows release back into plasma at neutral pH. Which receptor mediates this process?",
+   "choices": {
+    "A": "Polymeric immunoglobulin receptor",
+    "B": "Neonatal Fc receptor",
+    "C": "Complement receptor 1",
+    "D": "Fc epsilon receptor"
+   },
+   "key": "B",
+   "rationale": "**<u>FcRn</u>** binds IgG at acidic pH and mediates recycling, thereby extending the serum half-life of IgG.",
+   "perChoice": {
+    "A": "Polymeric Ig receptor transports polymeric immunoglobulins across epithelial cells.",
+    "B": "Correct. FcRn protects IgG from degradation through pH-dependent binding and recycling.",
+    "C": "CR1 binds complement fragments.",
+    "D": "Fc epsilon receptors bind IgE."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-888",
+   "edition": "MOCK-RECALLS",
+   "item": 888,
+   "discipline": "Genetics",
+   "topic": "Centromeric kinetochore spindle attachment",
+   "stem": "A chromosome has condensed during prometaphase. Microtubule attachments form at a large protein complex assembled over centromeric chromatin. Which structure anchors the spindle microtubules?",
+   "choices": {
+    "A": "Telomere",
+    "B": "Nuclear pore",
+    "C": "Nucleolus",
+    "D": "Kinetochore"
+   },
+   "key": "D",
+   "rationale": "**<u>Kinetochore</u>** provides the attachment site for spindle microtubules at chromosome centromeres.",
+   "perChoice": {
+    "A": "Telomeres protect chromosome ends.",
+    "B": "Nuclear pores mediate nucleocytoplasmic transport.",
+    "C": "Nucleoli form ribosomal subunits.",
+    "D": "Correct. Kinetochore complexes bind spindle microtubules."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-889",
+   "edition": "MOCK-RECALLS",
+   "item": 889,
+   "discipline": "Pathology",
+   "topic": "Pseudomembranous colitis volcano lesion",
+   "stem": "A colonic biopsy in a patient with antibiotic-associated diarrhea reveals superficial mucosal necrosis and erupting exudates composed of fibrin, neutrophils, mucus, and necrotic epithelial debris. Which pathologic pattern is illustrated?",
+   "choices": {
+    "A": "Pseudomembranous colitis",
+    "B": "Ischemic stricturing",
+    "C": "Lymphocytic colitis",
+    "D": "Adenomatous dysplasia"
+   },
+   "key": "A",
+   "rationale": "**<u>Pseudomembranous colitis</u>** is characterized by superficial inflammatory exudates and mucosal injury, often associated with C. difficile infection.",
+   "perChoice": {
+    "A": "Correct. The exudate forms an adherent pseudomembrane.",
+    "B": "Ischemic injury can overlap morphologically but stricturing is not the described acute pseudomembrane pattern.",
+    "C": "Lymphocytic colitis features increased intraepithelial lymphocytes without typical pseudomembranes.",
+    "D": "Adenomatous dysplasia involves neoplastic epithelial atypia."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-890",
+   "edition": "MOCK-RECALLS",
+   "item": 890,
+   "discipline": "Microbiology",
+   "topic": "Shigella intercellular actin polymerization",
+   "stem": "An invasive enteric bacterium escapes from a phagocytic vacuole into an epithelial cell's cytoplasm. Surface-associated bacterial proteins recruit host actin assembly machinery, driving movement into neighboring cells. Which organism uses IcsA-mediated motility?",
+   "choices": {
+    "A": "Vibrio cholerae",
+    "B": "Enterotoxigenic Escherichia coli",
+    "C": "Bordetella pertussis",
+    "D": "Shigella flexneri"
+   },
+   "key": "D",
+   "rationale": "**<u>Shigella IcsA</u>** recruits host actin assembly proteins to support intracellular movement and cell-to-cell spread.",
+   "perChoice": {
+    "A": "V. cholerae primarily acts through luminal toxin production.",
+    "B": "ETEC generally adheres to the intestinal surface and produces enterotoxins.",
+    "C": "B. pertussis colonizes respiratory epithelium and produces toxins.",
+    "D": "Correct. IcsA mediates actin-based motility in Shigella."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-891",
+   "edition": "MOCK-RECALLS",
+   "item": 891,
+   "discipline": "Physiology",
+   "topic": "Collecting duct type B intercalated cell pendrin",
+   "stem": "During metabolic alkalosis, a population of collecting duct cells secretes bicarbonate into tubular fluid by exchanging it for chloride through an apical transporter. Which transporter carries out this bicarbonate secretion?",
+   "choices": {
+    "A": "NKCC2",
+    "B": "SGLT2",
+    "C": "Pendrin",
+    "D": "ENaC"
+   },
+   "key": "C",
+   "rationale": "**<u>Pendrin</u>** mediates apical chloride-bicarbonate exchange in type B intercalated cells.",
+   "perChoice": {
+    "A": "NKCC2 mediates sodium, potassium, and chloride uptake in the thick ascending limb.",
+    "B": "SGLT2 recovers glucose in proximal tubules.",
+    "C": "Correct. Pendrin supports bicarbonate secretion and chloride uptake.",
+    "D": "ENaC permits sodium entry into principal cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-892",
+   "edition": "MOCK-RECALLS",
+   "item": 892,
+   "discipline": "Anatomy",
+   "topic": "Subarachnoid space CSF location",
+   "stem": "A lumbar puncture specimen is collected after the needle passes through the dura and arachnoid mater. Which meningeal compartment contains the sampled cerebrospinal fluid?",
+   "choices": {
+    "A": "Epidural space",
+    "B": "Subarachnoid space",
+    "C": "Potential subdural space",
+    "D": "Intramedullary compartment"
+   },
+   "key": "B",
+   "rationale": "**<u>Subarachnoid space</u>** lies between arachnoid and pia mater and contains cerebrospinal fluid.",
+   "perChoice": {
+    "A": "The epidural space lies outside dura and contains fat and venous plexuses in the spinal canal.",
+    "B": "Correct. CSF is collected from the lumbar cistern within the subarachnoid space.",
+    "C": "The subdural space is normally a potential space.",
+    "D": "The spinal cord parenchyma lies within pia and is not entered during a standard lumbar puncture."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-893",
+   "edition": "MOCK-RECALLS",
+   "item": 893,
+   "discipline": "Pharmacology",
+   "topic": "Roflumilast phosphodiesterase 4",
+   "stem": "An anti-inflammatory drug reduces breakdown of intracellular cyclic AMP in inflammatory cells by selectively inhibiting a phosphodiesterase isoenzyme. Which isoenzyme does roflumilast inhibit?",
+   "choices": {
+    "A": "PDE4",
+    "B": "PDE5",
+    "C": "PDE3",
+    "D": "PDE6"
+   },
+   "key": "A",
+   "rationale": "**<u>Roflumilast</u>** is a selective PDE4 inhibitor that increases intracellular cAMP and has anti-inflammatory effects.",
+   "perChoice": {
+    "A": "Correct. PDE4 is the principal target.",
+    "B": "PDE5 inhibitors principally affect cGMP breakdown.",
+    "C": "PDE3 inhibitors have distinct cardiovascular and platelet effects.",
+    "D": "PDE6 participates in retinal phototransduction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-894",
+   "edition": "MOCK-RECALLS",
+   "item": 894,
+   "discipline": "Biochemistry",
+   "topic": "Riboflavin derived flavin cofactors",
+   "stem": "A mitochondrial enzyme relies on a flavin cofactor to accept electrons during oxidation of succinate to fumarate. Which vitamin supplies the flavin moiety of this cofactor?",
+   "choices": {
+    "A": "Thiamine",
+    "B": "Niacin",
+    "C": "Pantothenate",
+    "D": "Riboflavin"
+   },
+   "key": "D",
+   "rationale": "**<u>Riboflavin</u>** is the precursor of FAD and FMN. Succinate dehydrogenase uses bound FAD.",
+   "perChoice": {
+    "A": "Thiamine is a precursor of TPP.",
+    "B": "Niacin is a precursor of NAD and NADP.",
+    "C": "Pantothenate contributes to coenzyme A.",
+    "D": "Correct. Riboflavin provides the flavin moiety of FAD."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-895",
+   "edition": "MOCK-RECALLS",
+   "item": 895,
+   "discipline": "Biostatistics",
+   "topic": "Coefficient of variation calculation",
+   "stem": "A laboratory assay has a mean measured concentration of 80 units and a standard deviation of 4 units over repeated measurements. What is the coefficient of variation?",
+   "choices": {
+    "A": "0.5%",
+    "B": "2%",
+    "C": "5%",
+    "D": "20%"
+   },
+   "key": "C",
+   "rationale": "**<u>Coefficient of variation</u>** is standard deviation divided by mean, often expressed as a percentage: 4/80 × 100 = 5%.",
+   "perChoice": {
+    "A": "This is one tenth of the calculated percentage.",
+    "B": "This is not the ratio of the observed standard deviation to the mean.",
+    "C": "Correct. The coefficient of variation is 5%.",
+    "D": "This value does not follow from the stated mean and standard deviation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-896",
+   "edition": "MOCK-RECALLS",
+   "item": 896,
+   "discipline": "Behavioral Science",
+   "topic": "Recency effect immediate recall",
+   "stem": "A learner hears an unfamiliar list of words once and immediately attempts free recall. Compared with words in the middle, the last few words are recalled more readily. Which phenomenon describes the advantage for the final words?",
+   "choices": {
+    "A": "Primacy effect",
+    "B": "Recency effect",
+    "C": "Proactive interference",
+    "D": "Retrograde amnesia"
+   },
+   "key": "B",
+   "rationale": "**<u>Recency effect</u>** refers to preferential immediate recall of the most recently presented items in a sequence.",
+   "perChoice": {
+    "A": "Primacy favors early items in the list.",
+    "B": "Correct. The final items have a recency advantage.",
+    "C": "Proactive interference occurs when earlier learning disrupts later learning or recall.",
+    "D": "Retrograde amnesia involves loss of memories formed before an event."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

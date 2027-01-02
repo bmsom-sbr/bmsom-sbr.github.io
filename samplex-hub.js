@@ -1771,7 +1771,7 @@
   function srsHtml(x) {
     if (!x || !x.last) return '';
     var fmt = function (t) { return new Date(t).toLocaleDateString(undefined, { month: 'short', day: 'numeric' }); }, due = srsDue(x);
-    return '<span class="sxOlSrs' + (due ? ' s-due' : '') + '">Last reviewed ' + esc(fmt(x.last)) + (due ? (srsNext(x) >= srsDay(Date.now()) ? ' · Due today' : ' · Due since ' + esc(fmt(srsNext(x)))) : ' · Due ' + esc(fmt(srsNext(x)))) + '</span>';
+    return '<span class="sxOlSrs' + (due ? ' s-due' : '') + '" title="Last reviewed ' + esc(fmt(x.last)) + ', due ' + esc(fmt(srsNext(x))) + '">' + esc(fmt(x.last)) + ' · ' + esc(fmt(srsNext(x))) + '</span>';
   }
   function sbOutlineHtml(lessons, L, c) {
     var h = '<div class="sxOl' + (sbOutline ? '' : ' s-shut') + '"><button type="button" class="sxOlTog" data-sbol="1" aria-expanded="' + sbOutline + '"><span><span class="sxOlCaret">' + (sbOutline ? '▾' : '▸') + ' </span>Lessons and concepts</span><span class="sxOlP">' + lessons.length + ' lessons</span></button>';

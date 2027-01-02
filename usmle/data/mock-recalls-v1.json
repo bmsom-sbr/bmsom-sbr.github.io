@@ -26665,6 +26665,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1117",
+   "edition": "MOCK-RECALLS",
+   "item": 1117,
+   "discipline": "Microbiology",
+   "topic": "Viral hemagglutination red cell binding assay",
+   "stem": "A suspension of erythrocytes forms a diffuse lattice at the bottom of an assay well after the addition of a particular virus. The lattice is prevented by antibodies against a viral attachment protein. Which viral property does this assay demonstrate?",
+   "choices": {
+    "A": "Viral genome integration into erythrocyte nuclei",
+    "B": "Viral degradation of host hemoglobin",
+    "C": "Binding and cross-linking of erythrocyte surfaces",
+    "D": "Synthesis of new viral proteins by mature erythrocytes"
+   },
+   "key": "C",
+   "rationale": "**<u>Hemagglutination</u>** occurs when viral attachment proteins bind receptors on multiple erythrocytes and cross-link them into a lattice; antibodies can inhibit this binding.",
+   "perChoice": {
+    "A": "Mature mammalian erythrocytes lack nuclei.",
+    "B": "Hemoglobin degradation does not explain the lattice.",
+    "C": "Correct. Viral surface binding bridges adjacent erythrocytes.",
+    "D": "Mature erythrocytes lack machinery for protein synthesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1118",
+   "edition": "MOCK-RECALLS",
+   "item": 1118,
+   "discipline": "Immunology",
+   "topic": "CD8 cytotoxic Fas ligand extrinsic apoptosis",
+   "stem": "A cytotoxic T lymphocyte binds an infected cell and triggers apoptosis through a membrane death receptor rather than by delivering granzyme through pores. Which molecule on the T cell interacts with Fas on the target?",
+   "choices": {
+    "A": "Fas ligand",
+    "B": "CD28",
+    "C": "CD40",
+    "D": "Complement factor B"
+   },
+   "key": "A",
+   "rationale": "**<u>Fas ligand</u>** expressed by activated cytotoxic lymphocytes can bind Fas (CD95) on susceptible target cells and initiate the extrinsic apoptotic pathway.",
+   "perChoice": {
+    "A": "Correct. Fas ligand binds the Fas death receptor.",
+    "B": "CD28 is a T-cell costimulatory receptor.",
+    "C": "CD40 provides costimulatory signals in selected immune cells.",
+    "D": "Factor B participates in the alternative complement pathway."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1119",
+   "edition": "MOCK-RECALLS",
+   "item": 1119,
+   "discipline": "Pharmacology",
+   "topic": "Beta-lactamase inhibitor mechanism protecting beta lactam",
+   "stem": "A beta-lactam antibiotic is combined with a compound that has limited antibacterial activity when used alone. In laboratory testing, the combination restores susceptibility of an isolate producing a susceptible hydrolytic enzyme. What is the accessory compound's principal function?",
+   "choices": {
+    "A": "Inhibiting bacterial ribosomal translocation",
+    "B": "Blocking the synthesis of folic acid",
+    "C": "Increasing efflux pump expression",
+    "D": "Inhibiting beta-lactamase-mediated drug hydrolysis"
+   },
+   "key": "D",
+   "rationale": "**<u>Beta-lactamase inhibitors</u>** protect susceptible partner beta-lactam antibiotics from enzymatic hydrolysis, allowing them to reach and inhibit their bacterial targets.",
+   "perChoice": {
+    "A": "Inhibition of ribosomal translocation is a separate antimicrobial mechanism.",
+    "B": "Folate inhibition is achieved by other antibiotic classes.",
+    "C": "Increased efflux would reduce intracellular drug exposure.",
+    "D": "Correct. Protection from beta-lactam hydrolysis restores activity when the enzyme is susceptible."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1120",
+   "edition": "MOCK-RECALLS",
+   "item": 1120,
+   "discipline": "Biochemistry",
+   "topic": "Bacterial cell wall D-alanine racemase conversion",
+   "stem": "Peptidoglycan synthesis requires an amino acid stereoisomer that is uncommon in mammalian proteins. A bacterial racemase produces this stereoisomer from L-alanine. Which product is formed?",
+   "choices": {
+    "A": "L-serine",
+    "B": "D-alanine",
+    "C": "D-glutamine",
+    "D": "L-valine"
+   },
+   "key": "B",
+   "rationale": "**<u>Alanine racemase</u>** converts L-alanine to D-alanine, which is used in bacterial peptidoglycan peptide side chains.",
+   "perChoice": {
+    "A": "Serine is not the product of this racemase.",
+    "B": "Correct. D-alanine is formed by stereochemical inversion.",
+    "C": "D-glutamine is not formed from alanine.",
+    "D": "Valine differs in its carbon side chain, not just stereochemistry."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1121",
+   "edition": "MOCK-RECALLS",
+   "item": 1121,
+   "discipline": "Microbiology",
+   "topic": "Bacterial oxidase reagent cytochrome c test",
+   "stem": "A bacterial colony turns dark purple shortly after exposure to an artificial electron donor used in a microbiology identification assay. The test detects an enzyme of the respiratory electron transport chain. Which enzyme is being assessed?",
+   "choices": {
+    "A": "Urease",
+    "B": "Catalase",
+    "C": "Cytochrome c oxidase",
+    "D": "Coagulase"
+   },
+   "key": "C",
+   "rationale": "**<u>The oxidase test</u>** detects organisms with cytochrome c oxidase activity by color development when the reagent is oxidized.",
+   "perChoice": {
+    "A": "Urease hydrolyzes urea.",
+    "B": "Catalase decomposes hydrogen peroxide.",
+    "C": "Correct. Cytochrome c oxidase produces the positive oxidase reaction.",
+    "D": "Coagulase promotes plasma clot formation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1122",
+   "edition": "MOCK-RECALLS",
+   "item": 1122,
+   "discipline": "Histology",
+   "topic": "Lymph node subcapsular sinus flow from afferent lymphatics",
+   "stem": "A tracer injected into the skin reaches an adjacent lymph node through its afferent lymphatic vessels. Which compartment of the node receives the tracer immediately upon entry?",
+   "choices": {
+    "A": "Subcapsular sinus",
+    "B": "Medullary cord",
+    "C": "Germinal center",
+    "D": "Efferent lymphatic vessel"
+   },
+   "key": "A",
+   "rationale": "**<u>The subcapsular sinus</u>** receives lymph entering a node through afferent lymphatics before flow continues through cortical and medullary sinuses.",
+   "perChoice": {
+    "A": "Correct. Afferent lymph empties into the subcapsular sinus.",
+    "B": "Medullary cords contain immune cells rather than being the initial entry space.",
+    "C": "Germinal centers host activated B-cell selection.",
+    "D": "Efferent lymphatic vessels drain lymph out of the node."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1123",
+   "edition": "MOCK-RECALLS",
+   "item": 1123,
+   "discipline": "Pathology",
+   "topic": "Viral syncytium multinucleated cell fusion morphology",
+   "stem": "An infected epithelial culture develops giant cells containing multiple nuclei within a single continuous cytoplasm. Experiments show that viral envelope proteins exposed on infected cell membranes interact with neighboring cell membranes. Which process accounts for the cellular appearance?",
+   "choices": {
+    "A": "Repeated endoreduplication only",
+    "B": "Accumulation of separate monocytes",
+    "C": "Mitotic spindle arrest alone",
+    "D": "Cell-cell membrane fusion"
+   },
+   "key": "D",
+   "rationale": "**<u>Syncytium formation</u>** occurs when virus-infected cells fuse with neighboring cells through membrane fusion proteins, producing multinucleated giant cells.",
+   "perChoice": {
+    "A": "Endoreduplication increases nuclear DNA content without necessarily fusing cells.",
+    "B": "Accumulation of separate cells does not produce a unified cytoplasm.",
+    "C": "Spindle arrest alone does not explain membrane merger.",
+    "D": "Correct. Viral fusion proteins mediate cell-cell fusion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1124",
+   "edition": "MOCK-RECALLS",
+   "item": 1124,
+   "discipline": "Immunology",
+   "topic": "MHC II invariant chain endoplasmic reticulum stabilization",
+   "stem": "In an antigen-presenting cell, newly synthesized MHC class II molecules are prevented from binding endogenous peptides in the endoplasmic reticulum and directed toward endosomal compartments. Which protein performs this early trafficking and groove-blocking function?",
+   "choices": {
+    "A": "Beta-2 microglobulin",
+    "B": "Invariant chain (CD74)",
+    "C": "TAP1",
+    "D": "Perforin"
+   },
+   "key": "B",
+   "rationale": "**<u>The invariant chain</u>** occupies the MHC II peptide-binding groove during assembly and directs the complex to endosomal compartments for loading of appropriate peptides.",
+   "perChoice": {
+    "A": "Beta-2 microglobulin associates with MHC class I molecules.",
+    "B": "Correct. CD74 blocks premature peptide binding and contributes to targeting.",
+    "C": "TAP transports cytosolic peptides into the ER for MHC class I loading.",
+    "D": "Perforin forms pores during cytotoxic killing."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1125",
+   "edition": "MOCK-RECALLS",
+   "item": 1125,
+   "discipline": "Microbiology",
+   "topic": "Cryptosporidium oocyst chlorine tolerance transmission",
+   "stem": "A waterborne intestinal protozoal outbreak persists despite routine chlorination of a pool. Infectious oocysts of the identified organism are unusually resistant to standard chlorine disinfection. Which parasite is characteristic of this property?",
+   "choices": {
+    "A": "Trichomonas vaginalis",
+    "B": "Plasmodium falciparum",
+    "C": "Cryptosporidium species",
+    "D": "Toxoplasma gondii tissue cysts"
+   },
+   "key": "C",
+   "rationale": "**<u>Cryptosporidium oocysts</u>** are relatively resistant to routine swimming-pool chlorination and can be transmitted through contaminated recreational water.",
+   "perChoice": {
+    "A": "Trichomonas is primarily sexually transmitted and lacks an environmentally resistant cyst stage.",
+    "B": "Plasmodium is transmitted by mosquito vectors.",
+    "C": "Correct. Cryptosporidium can survive ordinary pool chlorination.",
+    "D": "Toxoplasma tissue cysts are primarily acquired through undercooked meat, while oocysts are shed by felids."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1126",
+   "edition": "MOCK-RECALLS",
+   "item": 1126,
+   "discipline": "Clinical Epidemiology",
+   "topic": "Verification bias diagnostic reference standard",
+   "stem": "Investigators assess a new diagnostic test, but only patients who screen positive undergo the definitive reference-standard procedure. The true disease status of most screen-negative patients remains unknown. Which bias threatens the accuracy estimates?",
+   "choices": {
+    "A": "Verification bias",
+    "B": "Recall bias",
+    "C": "Lead-time bias",
+    "D": "Observer expectancy bias"
+   },
+   "key": "A",
+   "rationale": "**<u>Verification bias</u>** arises when application of the reference standard depends on results of the index test, making disease ascertainment incomplete or selective.",
+   "perChoice": {
+    "A": "Correct. Reference standard confirmation depends on screening outcome.",
+    "B": "Recall bias involves differential memory of prior exposures.",
+    "C": "Lead-time bias affects perceived survival after earlier diagnosis.",
+    "D": "Observer expectancy concerns interpretation influenced by expectations."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1127",
+   "edition": "MOCK-RECALLS",
+   "item": 1127,
+   "discipline": "Pharmacology",
+   "topic": "Flucytosine fungal cytosine deaminase activation",
+   "stem": "In a fungal culture, an antifungal pyrimidine analog undergoes conversion into 5-fluorouracil inside the organism. Mammalian cells generally lack the enzyme required for this initial conversion. Which fungal enzyme catalyzes the activation step?",
+   "choices": {
+    "A": "Thymidylate kinase",
+    "B": "Cytosine deaminase",
+    "C": "Squalene epoxidase",
+    "D": "Beta-glucan synthase"
+   },
+   "key": "B",
+   "rationale": "**<u>Flucytosine</u>** is converted by fungal cytosine deaminase into 5-fluorouracil, whose metabolites interfere with nucleic acid metabolism.",
+   "perChoice": {
+    "A": "Thymidylate kinase participates in nucleotide phosphorylation, not flucytosine deamination.",
+    "B": "Correct. Fungal cytosine deaminase activates flucytosine.",
+    "C": "Squalene epoxidase participates in sterol synthesis.",
+    "D": "Beta-glucan synthase produces fungal cell wall glucan."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1128",
+   "edition": "MOCK-RECALLS",
+   "item": 1128,
+   "discipline": "Biochemistry",
+   "topic": "Viral reverse transcriptase RNase H activity",
+   "stem": "During formation of a retroviral DNA copy, an enzyme-associated activity degrades the RNA strand of an RNA-DNA hybrid, permitting synthesis of the second DNA strand. Which activity is responsible?",
+   "choices": {
+    "A": "DNA ligase",
+    "B": "Protease",
+    "C": "Integrase",
+    "D": "RNase H"
+   },
+   "key": "D",
+   "rationale": "**<u>RNase H activity</u>** of retroviral reverse transcriptase degrades RNA within RNA-DNA hybrids, supporting synthesis of double-stranded viral DNA.",
+   "perChoice": {
+    "A": "DNA ligase seals phosphodiester backbone gaps.",
+    "B": "Protease processes viral polyproteins.",
+    "C": "Integrase inserts viral DNA into host chromosomes.",
+    "D": "Correct. RNase H removes the RNA template strand."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1129",
+   "edition": "MOCK-RECALLS",
+   "item": 1129,
+   "discipline": "Microbiology",
+   "topic": "Bacterial nitrate reductase respiratory electron acceptor",
+   "stem": "An organism grows under oxygen-limited experimental conditions by using nitrate as a terminal electron acceptor. In a biochemical assay, nitrate is reduced to nitrite. Which enzyme catalyzes this step?",
+   "choices": {
+    "A": "Nitrate reductase",
+    "B": "Nitrite oxidase",
+    "C": "Urease",
+    "D": "Catalase"
+   },
+   "key": "A",
+   "rationale": "**<u>Nitrate reductase</u>** catalyzes reduction of nitrate to nitrite, which can support anaerobic respiratory pathways in appropriate bacteria.",
+   "perChoice": {
+    "A": "Correct. Nitrate reductase accepts electrons to reduce nitrate.",
+    "B": "Nitrite oxidation is the opposite transformation.",
+    "C": "Urease hydrolyzes urea.",
+    "D": "Catalase decomposes hydrogen peroxide."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1130",
+   "edition": "MOCK-RECALLS",
+   "item": 1130,
+   "discipline": "Immunology",
+   "topic": "Th17 interleukin 17 neutrophil mobilization",
+   "stem": "After mucosal infection by an extracellular fungus, an activated helper T-cell population secretes a cytokine that induces epithelial chemokines and promotes neutrophil recruitment. Which cytokine is most characteristic of this response?",
+   "choices": {
+    "A": "IL-4",
+    "B": "IL-17",
+    "C": "IL-10",
+    "D": "IL-2"
+   },
+   "key": "B",
+   "rationale": "**<u>IL-17</u>** is a characteristic Th17 cytokine that promotes local production of chemokines and other mediators recruiting neutrophils, important in defense against extracellular fungi and bacteria.",
+   "perChoice": {
+    "A": "IL-4 promotes type 2 immune responses.",
+    "B": "Correct. IL-17 promotes neutrophilic inflammation at barrier sites.",
+    "C": "IL-10 often suppresses inflammatory responses.",
+    "D": "IL-2 supports T-cell proliferation and regulatory T-cell maintenance."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1131",
+   "edition": "MOCK-RECALLS",
+   "item": 1131,
+   "discipline": "Pathology",
+   "topic": "Caseating granuloma acid-fast differential caveat",
+   "stem": "A pulmonary tissue specimen contains granulomas with extensive central amorphous necrosis. No organisms are visible on a routine hematoxylin-eosin section. Which additional conclusion is most appropriate based on this morphology alone?",
+   "choices": {
+    "A": "The organism is definitely Mycobacterium tuberculosis",
+    "B": "The finding excludes fungal infection",
+    "C": "Microbiologic testing is required to establish the cause",
+    "D": "The lesion is necessarily noninfectious"
+   },
+   "key": "C",
+   "rationale": "**<u>Necrotizing granulomatous inflammation</u>** is suggestive of certain infections, including mycobacterial and fungal disease, but its morphology is not specific enough to establish etiology without further testing.",
+   "perChoice": {
+    "A": "Tuberculosis is an important possibility but cannot be confirmed by morphology alone.",
+    "B": "Fungal infections can also produce necrotizing granulomas.",
+    "C": "Correct. Special stains, culture, molecular assays and clinical context can help establish etiology.",
+    "D": "Infectious causes are important considerations."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1132",
+   "edition": "MOCK-RECALLS",
+   "item": 1132,
+   "discipline": "Genetics",
+   "topic": "DNA hybridization probe complementary base pairing",
+   "stem": "A short labeled nucleic acid probe is applied to a denatured specimen to detect a particular genomic sequence. Which property enables the probe to bind preferentially to its target?",
+   "choices": {
+    "A": "Hydrophobic interaction with histones",
+    "B": "Unrestricted binding to any phosphate backbone",
+    "C": "Covalent linkage to all exposed nucleotides",
+    "D": "Complementary base pairing"
+   },
+   "key": "D",
+   "rationale": "**<u>Nucleic acid hybridization</u>** relies on sequence-specific complementary base pairing between the labeled probe and its target, under appropriate stringency conditions.",
+   "perChoice": {
+    "A": "Histone interactions are not the basis of sequence specificity.",
+    "B": "The phosphate backbone does not alone provide sequence-specific binding.",
+    "C": "Hybridization ordinarily does not require covalent linkage to the target.",
+    "D": "Correct. Complementarity enables selective binding."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1133",
+   "edition": "MOCK-RECALLS",
+   "item": 1133,
+   "discipline": "Microbiology",
+   "topic": "Bacterial growth phase stationary nutrient exhaustion",
+   "stem": "A bacterial culture in a closed flask initially grows exponentially. Later, the total viable cell count remains approximately constant despite continued cell division in part of the population. Which phase is being observed?",
+   "choices": {
+    "A": "Stationary phase",
+    "B": "Lag phase",
+    "C": "Log phase",
+    "D": "Death phase"
+   },
+   "key": "A",
+   "rationale": "**<u>Stationary phase</u>** occurs when nutrient depletion and waste accumulation reduce net growth, and new cell formation roughly balances cell loss.",
+   "perChoice": {
+    "A": "Correct. The net viable population plateaus.",
+    "B": "Lag phase occurs during initial adjustment before exponential growth.",
+    "C": "Log phase features exponential increase in viable organisms.",
+    "D": "Death phase features net decline in viable counts."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1134",
+   "edition": "MOCK-RECALLS",
+   "item": 1134,
+   "discipline": "Pharmacology",
+   "topic": "Antibiotic pharmacodynamics concentration dependent killing",
+   "stem": "An experimental antibiotic shows greater bacterial killing as peak concentration relative to the organism's MIC increases. Within the tested conditions, extending time above MIC has a smaller effect. Which pharmacodynamic pattern is demonstrated?",
+   "choices": {
+    "A": "Time-dependent killing only",
+    "B": "Concentration-dependent killing",
+    "C": "No concentration-response relationship",
+    "D": "Competitive receptor antagonism"
+   },
+   "key": "B",
+   "rationale": "**<u>Concentration-dependent killing</u>** describes antimicrobials whose bactericidal activity increases substantially with concentration, often related to peak concentration/MIC or exposure measures.",
+   "perChoice": {
+    "A": "Time-dependent killing is more strongly associated with duration above MIC.",
+    "B": "Correct. An increased peak relative to MIC improves killing.",
+    "C": "The experiment demonstrates a concentration-response relationship.",
+    "D": "Competitive receptor antagonism is a different pharmacodynamic concept."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1135",
+   "edition": "MOCK-RECALLS",
+   "item": 1135,
+   "discipline": "Immunology",
+   "topic": "B cell plasma cell XBP1 secretory adaptation",
+   "stem": "During differentiation into antibody-secreting cells, B lymphocytes markedly expand rough endoplasmic reticulum and increase expression of secretory pathway genes. Which cellular adaptation is most directly required to handle the increased protein-folding load?",
+   "choices": {
+    "A": "Loss of ribosome production",
+    "B": "Complete inhibition of secretory vesicle formation",
+    "C": "Activation of the unfolded protein response",
+    "D": "Permanent degradation of all endoplasmic reticulum proteins"
+   },
+   "key": "C",
+   "rationale": "**<u>Secretory plasma cells</u>** activate adaptive components of the unfolded protein response, including XBP1-dependent programs, to expand protein-folding and secretory capacity.",
+   "perChoice": {
+    "A": "Ribosome synthesis supports the increased protein production.",
+    "B": "Secretory vesicles are needed for antibody export.",
+    "C": "Correct. Adaptive UPR signaling supports expanded ER folding capacity.",
+    "D": "Indiscriminate destruction of ER proteins would impair secretion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1136",
+   "edition": "MOCK-RECALLS",
+   "item": 1136,
+   "discipline": "Microbiology",
+   "topic": "Fungal budding constricted pseudohyphae",
+   "stem": "Microscopy of a culture shows elongated budding yeast cells that remain attached end to end, with constrictions at each cell junction. Which descriptive term best applies to these chains?",
+   "choices": {
+    "A": "True septate hyphae only",
+    "B": "Arthroconidia",
+    "C": "Sporangia",
+    "D": "Pseudohyphae"
+   },
+   "key": "D",
+   "rationale": "**<u>Pseudohyphae</u>** are chains of elongated budding yeast cells retaining constrictions at points of attachment, in contrast to true hyphae with more uniform tubular growth.",
+   "perChoice": {
+    "A": "True hyphae have parallel walls and generally lack the same constricted appearance at septa.",
+    "B": "Arthroconidia form by fragmentation of hyphae into discrete propagules.",
+    "C": "Sporangia are structures containing spores.",
+    "D": "Correct. Constricted chains of elongated yeast cells are pseudohyphae."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

@@ -1423,7 +1423,8 @@
     { k: 'tr', l: '\ud83d\udcda Transes', link: true, q: ['#lnHome'] },
     /* these two open from small buttons on the banner, beside Friends */
     { k: 'gr', l: '\ud83d\udcca Grade Calculator', hl: '\ud83d\udcca Grades', hero: true, q: ['#bmsomGradeHub'] },
-    { k: 'kr', l: '\u2728 Other', hl: '\u2728 Other', hero: true, q: ['#home .krLaunchWrap', '.krLaunchWrap', '#photoCollageHome'] },
+    /* Jan 2 (Peaches): Krillion and YL2 Memories are no longer used, so this screen is gone */
+    { k: 'kr', l: '\u2728 Other', hide: true, q: ['#home .krLaunchWrap', '.krLaunchWrap', '#photoCollageHome'] },
     /* everything a Samplex bank can show; hidden unless the current screen shows it */
     { k: '_pool', hide: true, q: ['#year3', '#usmleHeader', '#home .usHubHome', '.usHubHome', '#sxHub.sxHubHome', '.sxYearBar:not(.lnY3Sx)'] }
   ];

@@ -34345,6 +34345,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1437",
+   "edition": "MOCK-RECALLS",
+   "item": 1437,
+   "discipline": "Pathology",
+   "topic": "Giant cell myocarditis destructive non granulomatous inflammation",
+   "stem": "A previously healthy adult develops rapidly progressive heart failure and ventricular arrhythmias. Endomyocardial biopsy shows extensive myocyte necrosis with lymphocytes, eosinophils, and multinucleated giant cells, but no well-formed granulomas. Which histologic diagnosis is most consistent?",
+   "choices": {
+    "A": "Cardiac sarcoidosis",
+    "B": "Giant cell myocarditis",
+    "C": "Rheumatic pancarditis",
+    "D": "Cardiac amyloidosis"
+   },
+   "key": "B",
+   "rationale": "**<u>Giant cell myocarditis</u>** features destructive myocardial inflammation with multinucleated giant cells, generally without well-formed granulomas.",
+   "perChoice": {
+    "A": "Sarcoidosis typically forms noncaseating granulomas.",
+    "B": "Correct. The combination of giant cells and extensive myocyte necrosis favors giant cell myocarditis.",
+    "C": "Rheumatic carditis characteristically includes Aschoff bodies.",
+    "D": "Amyloid forms extracellular deposits rather than destructive giant-cell inflammation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1438",
+   "edition": "MOCK-RECALLS",
+   "item": 1438,
+   "discipline": "Pathology",
+   "topic": "Carcinoid cardiac disease right sided plaque fibrosis serotonin",
+   "stem": "A patient has metastatic neuroendocrine tumor involving the liver and persistent flushing. Echocardiography reveals a thickened, retracted tricuspid valve with severe regurgitation. Which structural change most directly accounts for the valvular dysfunction?",
+   "choices": {
+    "A": "Congenital fusion of aortic valve commissures",
+    "B": "Acute bacterial abscess formation",
+    "C": "Calcification of the mitral annulus",
+    "D": "Plaque-like endocardial fibrous deposition"
+   },
+   "key": "D",
+   "rationale": "**<u>Carcinoid heart disease</u>** results from fibrotic endocardial plaques related to circulating vasoactive mediators, preferentially affecting right-sided valves.",
+   "perChoice": {
+    "A": "Aortic commissural fusion cannot explain the tricuspid lesion.",
+    "B": "Bacterial abscesses reflect destructive infective endocarditis.",
+    "C": "Mitral annular calcification affects a left-sided valve.",
+    "D": "Correct. Fibrous plaques tether and retract the tricuspid leaflets."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1439",
+   "edition": "MOCK-RECALLS",
+   "item": 1439,
+   "discipline": "Pathology",
+   "topic": "Papillary fibroelastoma avascular endothelial papillary fronds",
+   "stem": "A small mobile mass attached to an aortic valve leaflet is excised. Histology shows multiple fronds with hypocellular collagen-elastin cores covered by a single layer of endothelium. Which lesion is most likely?",
+   "choices": {
+    "A": "Papillary fibroelastoma",
+    "B": "Atrial myxoma",
+    "C": "Infective vegetation",
+    "D": "Cardiac rhabdomyoma"
+   },
+   "key": "A",
+   "rationale": "**<u>Papillary fibroelastoma</u>** is a benign endocardial lesion composed of branching avascular fibroelastic fronds lined by endothelium.",
+   "perChoice": {
+    "A": "Correct. Endothelial-lined fibroelastic papillary fronds are characteristic.",
+    "B": "Myxomas contain stellate cells in myxoid stroma.",
+    "C": "Infective vegetations contain thrombotic material and microorganisms or inflammation.",
+    "D": "Rhabdomyomas form myocardial masses of enlarged glycogen-rich cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1440",
+   "edition": "MOCK-RECALLS",
+   "item": 1440,
+   "discipline": "Pathology",
+   "topic": "Myxomatous mitral valve spongiosa proteoglycan expansion",
+   "stem": "A mitral valve removed from a patient with marked leaflet redundancy shows disruption of the fibrosa and accumulation of pale myxoid material rich in proteoglycans within its spongiosa. Which degeneration explains this pattern?",
+   "choices": {
+    "A": "Fibrinous pericarditis",
+    "B": "Calcific aortic stenosis",
+    "C": "Myxomatous degeneration",
+    "D": "Acute infective endocarditis"
+   },
+   "key": "C",
+   "rationale": "**<u>Myxomatous valve degeneration</u>** involves proteoglycan-rich expansion and weakening of the supporting leaflet architecture.",
+   "perChoice": {
+    "A": "Pericarditis affects the pericardial surfaces.",
+    "B": "Calcific stenosis features nodular mineral deposition.",
+    "C": "Correct. Spongiosa expansion and fibrosa disruption are typical.",
+    "D": "Infection produces destructive inflammatory vegetations rather than isolated myxoid expansion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1441",
+   "edition": "MOCK-RECALLS",
+   "item": 1441,
+   "discipline": "Pathology",
+   "topic": "Lymphangioleiomyomatosis pulmonary cysts HMB45 smooth muscle",
+   "stem": "A woman has recurrent spontaneous pneumothoraces and diffusely distributed thin-walled pulmonary cysts. Lung biopsy shows abnormal smooth muscle-like cells around airways and lymphatics that express smooth muscle actin and HMB-45. Which diagnosis is most consistent?",
+   "choices": {
+    "A": "Usual interstitial pneumonia",
+    "B": "Pulmonary Langerhans cell histiocytosis",
+    "C": "Lymphangioleiomyomatosis",
+    "D": "Pulmonary alveolar proteinosis"
+   },
+   "key": "C",
+   "rationale": "**<u>Lymphangioleiomyomatosis (LAM)</u>** features abnormal smooth muscle-like LAM cells with melanocytic marker expression and cystic remodeling of lungs.",
+   "perChoice": {
+    "A": "UIP primarily produces patchy fibrosis and honeycombing.",
+    "B": "Langerhans cells typically express CD1a and langerin.",
+    "C": "Correct. HMB-45-positive smooth muscle-like cells and diffuse cysts support LAM.",
+    "D": "Proteinosis involves intra-alveolar surfactant accumulation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1442",
+   "edition": "MOCK-RECALLS",
+   "item": 1442,
+   "discipline": "Pathology",
+   "topic": "Organizing pneumonia Masson bodies alveolar fibroblastic plugs",
+   "stem": "A lung biopsy for persistent patchy airspace opacities shows polypoid plugs of fibroblasts and loose connective tissue within alveolar ducts and alveoli. The underlying architecture is relatively preserved. Which pattern is demonstrated?",
+   "choices": {
+    "A": "Desquamative interstitial pneumonia",
+    "B": "Usual interstitial pneumonia",
+    "C": "Pulmonary emphysema",
+    "D": "Organizing pneumonia"
+   },
+   "key": "D",
+   "rationale": "**<u>Organizing pneumonia</u>** is characterized by intra-airspace plugs of granulation tissue, commonly called Masson bodies.",
+   "perChoice": {
+    "A": "DIP features accumulation of macrophages in alveolar spaces.",
+    "B": "UIP shows patchy interstitial fibrosis and architectural remodeling.",
+    "C": "Emphysema involves permanent distal airspace enlargement and wall destruction.",
+    "D": "Correct. Fibroblastic plugs occupying airspaces with preserved architecture are characteristic."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1443",
+   "edition": "MOCK-RECALLS",
+   "item": 1443,
+   "discipline": "Pathology",
+   "topic": "Usual interstitial pneumonia temporal heterogeneity fibroblastic foci",
+   "stem": "A surgical lung biopsy from an adult with progressive restrictive physiology reveals subpleural honeycomb change. Densely scarred regions alternate with nearly normal parenchyma and small active fibroblastic foci. Which histologic pattern best fits?",
+   "choices": {
+    "A": "Usual interstitial pneumonia",
+    "B": "Diffuse alveolar hemorrhage",
+    "C": "Acute eosinophilic pneumonia",
+    "D": "Pulmonary alveolar proteinosis"
+   },
+   "key": "A",
+   "rationale": "**<u>Usual interstitial pneumonia (UIP)</u>** exhibits patchy, temporally heterogeneous fibrosis, fibroblastic foci, and architectural distortion.",
+   "perChoice": {
+    "A": "Correct. Mixed old and active fibrosis with honeycombing is typical.",
+    "B": "Alveolar hemorrhage fills airspaces with blood and hemosiderin-laden macrophages.",
+    "C": "Eosinophilic pneumonia is dominated by eosinophilic inflammation.",
+    "D": "Alveolar proteinosis fills alveoli with surfactant material."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1444",
+   "edition": "MOCK-RECALLS",
+   "item": 1444,
+   "discipline": "Pathology",
+   "topic": "Constrictive bronchiolitis concentric small airway fibrosis",
+   "stem": "A lung transplant recipient develops progressive airflow obstruction. A bronchiolar biopsy shows dense subepithelial fibrosis encircling a small airway, with progressive narrowing and focal obliteration of its lumen. The surrounding alveoli are relatively preserved. Which pattern is present?",
+   "choices": {
+    "A": "Organizing pneumonia",
+    "B": "Constrictive bronchiolitis",
+    "C": "Pulmonary edema",
+    "D": "Centrilobular emphysema"
+   },
+   "key": "B",
+   "rationale": "**<u>Constrictive bronchiolitis</u>** results from fibrotic narrowing or obliteration of small-airway lumina and is a histologic correlate of chronic lung allograft dysfunction.",
+   "perChoice": {
+    "A": "Organizing pneumonia features intra-airspace granulation tissue plugs.",
+    "B": "Correct. Circumferential bronchiolar wall fibrosis narrows the lumen.",
+    "C": "Edema fills interstitial and alveolar spaces with fluid.",
+    "D": "Emphysema destroys alveolar septa."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1445",
+   "edition": "MOCK-RECALLS",
+   "item": 1445,
+   "discipline": "Pathology",
+   "topic": "Asbestos ferruginous body iron protein coating",
+   "stem": "A lung tissue iron stain highlights slender golden-brown rods with beaded ends and an apparent translucent center in a worker with prior insulation exposure. Which material forms the prominent outer coating of a typical ferruginous body?",
+   "choices": {
+    "A": "Calcium oxalate crystals",
+    "B": "Iron-containing proteinaceous material",
+    "C": "Immunoglobulin light chains",
+    "D": "Elastic fiber fragments"
+   },
+   "key": "B",
+   "rationale": "**<u>Ferruginous bodies</u>** form when inhaled fibers or other particles become coated with iron-containing proteinaceous material, including ferritin.",
+   "perChoice": {
+    "A": "Calcium oxalate has a different crystalline appearance.",
+    "B": "Correct. The iron-rich coating explains positivity with iron stains.",
+    "C": "Light chains can form amyloid or other deposits.",
+    "D": "Elastic fibers do not account for the iron-positive coating."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1446",
+   "edition": "MOCK-RECALLS",
+   "item": 1446,
+   "discipline": "Pathology",
+   "topic": "Bronchogenic cyst respiratory epithelial smooth muscle cartilage wall",
+   "stem": "A mediastinal cyst is lined by pseudostratified ciliated columnar epithelium. Its wall contains bronchial-type cartilage and seromucinous glands, but no malignant cells. Which congenital lesion is most likely?",
+   "choices": {
+    "A": "Bronchogenic cyst",
+    "B": "Pericardial cyst",
+    "C": "Thymic cyst",
+    "D": "Neurenteric cyst"
+   },
+   "key": "A",
+   "rationale": "**<u>Bronchogenic cysts</u>** arise from abnormal foregut budding and may contain bronchial wall elements.",
+   "perChoice": {
+    "A": "Correct. Ciliated respiratory epithelium with cartilage and glands supports bronchogenic cyst.",
+    "B": "Pericardial cysts are mesothelial-lined.",
+    "C": "Thymic cysts occur in thymic tissue and may contain Hassall corpuscles.",
+    "D": "Neurenteric cysts more often have gastrointestinal-type lining and vertebral associations."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1447",
+   "edition": "MOCK-RECALLS",
+   "item": 1447,
+   "discipline": "Pathology",
+   "topic": "Lepidic pulmonary adenocarcinoma tumor cells along alveolar septa",
+   "stem": "A peripheral lung lesion contains atypical cuboidal epithelial cells growing along the surfaces of preexisting alveolar septa. In the described region, the supporting architecture is preserved, with no destructive stromal invasion. Which growth pattern is present?",
+   "choices": {
+    "A": "Lepidic growth",
+    "B": "Acinar growth",
+    "C": "Solid growth",
+    "D": "Micropapillary growth"
+   },
+   "key": "A",
+   "rationale": "**<u>Lepidic growth</u>** refers to neoplastic epithelial cells spreading along preexisting alveolar walls without destruction in that component.",
+   "perChoice": {
+    "A": "Correct. The tumor lines intact alveolar septa.",
+    "B": "Acinar growth forms glandular structures.",
+    "C": "Solid growth forms sheets without glandular architecture.",
+    "D": "Micropapillary growth forms small tufts without fibrovascular cores."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1448",
+   "edition": "MOCK-RECALLS",
+   "item": 1448,
+   "discipline": "Pathology",
+   "topic": "Cutaneous leukocytoclastic vasculitis neutrophil nuclear debris",
+   "stem": "A palpable purpuric lesion of the lower leg is sampled. Dermal postcapillary venules show fibrinoid wall injury, infiltrating neutrophils, fragmented nuclear debris, and erythrocyte extravasation. Which histopathologic pattern is demonstrated?",
+   "choices": {
+    "A": "Kaposi sarcoma",
+    "B": "Livedoid vasculopathy",
+    "C": "Leukocytoclastic vasculitis",
+    "D": "Stasis dermatitis"
+   },
+   "key": "C",
+   "rationale": "**<u>Leukocytoclastic vasculitis</u>** is small-vessel inflammation with neutrophilic injury, nuclear fragmentation, and often fibrinoid necrosis.",
+   "perChoice": {
+    "A": "Kaposi sarcoma is a spindle-cell vascular neoplasm.",
+    "B": "Livedoid vasculopathy is principally thrombotic rather than neutrophilic.",
+    "C": "Correct. Nuclear dust surrounding injured superficial dermal vessels represents leukocytoclasia.",
+    "D": "Stasis dermatitis reflects venous hypertension and chronic inflammation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1449",
+   "edition": "MOCK-RECALLS",
+   "item": 1449,
+   "discipline": "Pathology",
+   "topic": "Angiosarcoma irregular anastomosing endothelial channels CD31",
+   "stem": "A rapidly enlarging cutaneous plaque is biopsied. Irregular anastomosing channels dissect the dermis and are lined by atypical endothelial cells with multilayering and mitotic activity. Which immunohistochemical marker supports endothelial differentiation?",
+   "choices": {
+    "A": "Chromogranin A",
+    "B": "Desmin",
+    "C": "CD20",
+    "D": "CD31"
+   },
+   "key": "D",
+   "rationale": "**<u>CD31</u>** is a useful endothelial marker in evaluating malignant vascular neoplasms such as angiosarcoma.",
+   "perChoice": {
+    "A": "Chromogranin A supports neuroendocrine differentiation.",
+    "B": "Desmin identifies muscle differentiation.",
+    "C": "CD20 identifies many B cells.",
+    "D": "Correct. CD31 supports endothelial lineage."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1450",
+   "edition": "MOCK-RECALLS",
+   "item": 1450,
+   "discipline": "Pathology",
+   "topic": "Seborrheic keratosis horn cyst epidermal proliferation",
+   "stem": "A waxy, sharply demarcated pigmented plaque on an older adult's trunk is removed. Histology shows a sharply circumscribed proliferation of basaloid keratinocytes with intraepidermal keratin-filled cysts and no invasion. Which diagnosis is most likely?",
+   "choices": {
+    "A": "Invasive melanoma",
+    "B": "Seborrheic keratosis",
+    "C": "Dermatofibroma",
+    "D": "Actinic keratosis"
+   },
+   "key": "B",
+   "rationale": "**<u>Seborrheic keratosis</u>** is a benign epidermal proliferation often containing horn cysts or pseudohorn cysts.",
+   "perChoice": {
+    "A": "Melanoma is a malignant melanocytic proliferation.",
+    "B": "Correct. The keratin-filled cysts and circumscribed basaloid proliferation are typical.",
+    "C": "Dermatofibroma is a dermal spindle-cell lesion.",
+    "D": "Actinic keratosis shows atypical keratinocytes associated with ultraviolet damage."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1451",
+   "edition": "MOCK-RECALLS",
+   "item": 1451,
+   "discipline": "Pathology",
+   "topic": "Molluscum contagiosum Henderson Patterson cytoplasmic inclusions",
+   "stem": "A child has several discrete umbilicated skin papules. Biopsy reveals lobulated epidermal hyperplasia with enlarged keratinocytes containing large eosinophilic intracytoplasmic inclusions that compress their nuclei. What are these inclusions called?",
+   "choices": {
+    "A": "Russell bodies",
+    "B": "Cowdry type A bodies",
+    "C": "Negri bodies",
+    "D": "Henderson-Patterson bodies"
+   },
+   "key": "D",
+   "rationale": "**<u>Henderson-Patterson bodies</u>** are intracytoplasmic viral inclusions in keratinocytes infected by molluscum contagiosum virus.",
+   "perChoice": {
+    "A": "Russell bodies are immunoglobulin accumulations in plasma cells.",
+    "B": "Cowdry type A inclusions are intranuclear and classically associated with herpesviruses.",
+    "C": "Negri bodies occur in neurons in rabies.",
+    "D": "Correct. Large cytoplasmic molluscum bodies are characteristic."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1452",
+   "edition": "MOCK-RECALLS",
+   "item": 1452,
+   "discipline": "Pathology",
+   "topic": "Merkel cell carcinoma perinuclear dot CK20",
+   "stem": "A rapidly enlarging red-purple skin nodule in an older adult contains sheets of small blue cells expressing synaptophysin. Cytokeratin 20 immunostaining has a distinctive perinuclear dot-like pattern. Which diagnosis is most likely?",
+   "choices": {
+    "A": "Cutaneous T-cell lymphoma",
+    "B": "Basal cell carcinoma",
+    "C": "Merkel cell carcinoma",
+    "D": "Desmoplastic melanoma"
+   },
+   "key": "C",
+   "rationale": "**<u>Merkel cell carcinoma</u>** is a cutaneous neuroendocrine carcinoma often showing dot-like CK20 staining.",
+   "perChoice": {
+    "A": "Cutaneous T-cell lymphomas express lymphoid markers.",
+    "B": "Basal cell carcinoma lacks the characteristic neuroendocrine marker pattern.",
+    "C": "Correct. Neuroendocrine markers together with characteristic CK20 support this diagnosis.",
+    "D": "Desmoplastic melanoma is generally a spindle-cell melanocytic tumor."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1453",
+   "edition": "MOCK-RECALLS",
+   "item": 1453,
+   "discipline": "Pathology",
+   "topic": "Dermatofibroma peripheral collagen trapping",
+   "stem": "A small firm dermal papule dimples when compressed laterally. Sections show bland spindle cells with a storiform pattern and entrapment of collagen bundles at the lesion's periphery. Which lesion best fits?",
+   "choices": {
+    "A": "Lymphangioma",
+    "B": "Dermatofibrosarcoma protuberans",
+    "C": "Dermatofibroma",
+    "D": "Intradermal melanocytic nevus"
+   },
+   "key": "C",
+   "rationale": "**<u>Dermatofibroma</u>** is a benign fibrohistiocytic lesion that often shows collagen trapping and clinical dimpling.",
+   "perChoice": {
+    "A": "Lymphangioma consists of dilated lymphatic spaces.",
+    "B": "DFSP is infiltrative and often extends into fat in a honeycomb pattern.",
+    "C": "Correct. The superficial firm papule and peripheral collagen trapping are characteristic.",
+    "D": "Intradermal nevi contain melanocytic nests."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1454",
+   "edition": "MOCK-RECALLS",
+   "item": 1454,
+   "discipline": "Pathology",
+   "topic": "Dermatofibrosarcoma protuberans subcutaneous honeycomb infiltration",
+   "stem": "A slowly enlarging plaque contains a uniform dermal spindle-cell proliferation with diffuse CD34 expression. At its deep margin, tumor cells infiltrate between adipocytes, creating a honeycomb pattern. Which diagnosis best explains the findings?",
+   "choices": {
+    "A": "Dermatofibrosarcoma protuberans",
+    "B": "Dermatofibroma",
+    "C": "Leiomyoma",
+    "D": "Neurofibroma"
+   },
+   "key": "A",
+   "rationale": "**<u>Dermatofibrosarcoma protuberans</u>** is a locally aggressive spindle-cell tumor classically showing CD34 positivity and honeycomb infiltration of subcutaneous fat.",
+   "perChoice": {
+    "A": "Correct. The infiltrative fat pattern with CD34 support DFSP.",
+    "B": "Dermatofibroma usually lacks this extensive honeycomb infiltration.",
+    "C": "Leiomyoma shows smooth muscle differentiation.",
+    "D": "Neurofibroma is a peripheral nerve sheath tumor with different diagnostic features."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1455",
+   "edition": "MOCK-RECALLS",
+   "item": 1455,
+   "discipline": "Biostatistics",
+   "topic": "Interobserver agreement prevalence kappa paradox",
+   "stem": "Two raters assess a rare finding on 1,000 images. They agree on almost all images because both label nearly every image negative; however, their chance-corrected agreement coefficient is modest. Which feature explains this apparent discrepancy?",
+   "choices": {
+    "A": "Use of continuous values instead of categories",
+    "B": "High expected agreement due to category imbalance",
+    "C": "A constant difference in measurement units",
+    "D": "A change from paired to independent sampling"
+   },
+   "key": "B",
+   "rationale": "**<u>Kappa</u>** adjusts observed agreement for expected chance agreement based on marginal category frequencies. Marked category imbalance can yield a modest kappa despite high raw agreement.",
+   "perChoice": {
+    "A": "The observations are categorical rather than continuous.",
+    "B": "Correct. Both raters' predominance of negative labels increases expected chance agreement.",
+    "C": "Unit conversion concerns numerical measurement.",
+    "D": "The ratings are paired on the same images."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1456",
+   "edition": "MOCK-RECALLS",
+   "item": 1456,
+   "discipline": "Behavioral Science",
+   "topic": "Illness behavior symptom perception contextual interpretation",
+   "stem": "Two individuals experience similar transient harmless bodily sensations during an experiment. One interprets the sensation as dangerous and repeatedly seeks reassurance; the other recognizes the sensation as benign and continues normal activity. Which construct best describes their differing responses?",
+   "choices": {
+    "A": "Motor adaptation",
+    "B": "Procedural memory",
+    "C": "Sensory threshold",
+    "D": "Illness behavior"
+   },
+   "key": "D",
+   "rationale": "**<u>Illness behavior</u>** encompasses the ways individuals perceive, interpret, and respond to symptoms.",
+   "perChoice": {
+    "A": "Motor adaptation involves adjustment of movement.",
+    "B": "Procedural memory concerns learned skills.",
+    "C": "Sensory threshold concerns detection, which is not the main difference described.",
+    "D": "Correct. Different interpretations and help-seeking responses illustrate illness behavior."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

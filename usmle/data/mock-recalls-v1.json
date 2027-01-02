@@ -14665,6 +14665,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-617",
+   "edition": "MOCK-RECALLS",
+   "item": 617,
+   "discipline": "Physiology",
+   "topic": "Hypercapnia and central chemoreceptor pathway",
+   "stem": "A healthy animal is exposed to increased inspired carbon dioxide. The gas crosses the blood-brain barrier rapidly and produces a change in cerebrospinal fluid chemistry that increases ventilation. Which signal is detected by central chemoreceptors?",
+   "choices": {
+    "A": "Reduced CSF chloride",
+    "B": "Increased CSF hydrogen ion concentration",
+    "C": "Reduced arterial oxygen content",
+    "D": "Increased circulating bicarbonate alone"
+   },
+   "key": "B",
+   "rationale": "**<u>Central chemoreceptors respond to increased hydrogen ion concentration in brain extracellular fluid and CSF</u>** generated when diffusible CO2 is hydrated.",
+   "perChoice": {
+    "A": "Chloride concentration is not the main signal for CO2-driven ventilation.",
+    "B": "CO2 crosses the barrier and lowers local pH, stimulating ventilation.",
+    "C": "Arterial hypoxemia predominantly stimulates peripheral chemoreceptors.",
+    "D": "Bicarbonate may buffer pH rather than directly generate the stated response."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-618",
+   "edition": "MOCK-RECALLS",
+   "item": 618,
+   "discipline": "Anatomy",
+   "topic": "Ulnar nerve at Guyon canal motor sparing of forearm",
+   "stem": "A cyclist develops compression of the ulnar nerve within the wrist canal superficial to the flexor retinaculum. Which muscle remains innervated because its motor branch leaves the ulnar nerve proximal to the site?",
+   "choices": {
+    "A": "First dorsal interosseous",
+    "B": "Adductor pollicis",
+    "C": "Flexor carpi ulnaris",
+    "D": "Abductor digiti minimi"
+   },
+   "key": "C",
+   "rationale": "**<u>Flexor carpi ulnaris receives its motor supply in the proximal forearm.</u>** A Guyon canal lesion can affect intrinsic hand muscles while sparing the forearm flexors.",
+   "perChoice": {
+    "A": "The dorsal interossei are supplied by the deep ulnar branch in the hand.",
+    "B": "Adductor pollicis is supplied by the deep ulnar branch.",
+    "C": "FCU branches arise proximal to the wrist.",
+    "D": "Abductor digiti minimi receives its ulnar innervation within the hand."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-619",
+   "edition": "MOCK-RECALLS",
+   "item": 619,
+   "discipline": "Biochemistry",
+   "topic": "Branched-chain fatty acid alpha oxidation",
+   "stem": "A cell culture is unable to shorten a methyl-branched fatty acid with a methyl group at its beta carbon. Conventional beta oxidation cannot begin efficiently because of this substitution. Which preliminary pathway is required?",
+   "choices": {
+    "A": "Alpha oxidation",
+    "B": "Omega oxidation",
+    "C": "Ketogenesis",
+    "D": "Gluconeogenesis"
+   },
+   "key": "A",
+   "rationale": "**<u>Peroxisomal alpha oxidation</u>** removes one carbon from fatty acids such as phytanic acid, allowing subsequent beta oxidation of the rearranged substrate.",
+   "perChoice": {
+    "A": "Alpha oxidation bypasses the beta-methyl obstruction by shortening the chain.",
+    "B": "Omega oxidation begins at the terminal carbon in the endoplasmic reticulum.",
+    "C": "Ketogenesis converts acetyl-CoA to ketone bodies.",
+    "D": "Gluconeogenesis produces glucose from noncarbohydrate precursors."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-620",
+   "edition": "MOCK-RECALLS",
+   "item": 620,
+   "discipline": "Microbiology",
+   "topic": "Streptococcal optochin susceptibility",
+   "stem": "An alpha-hemolytic gram-positive coccus isolated on blood agar forms a zone of growth inhibition around an optochin disk. The isolate also dissolves in bile salts. Which organism is most consistent with these findings?",
+   "choices": {
+    "A": "Streptococcus mutans",
+    "B": "Enterococcus faecalis",
+    "C": "Streptococcus sanguinis",
+    "D": "Streptococcus pneumoniae"
+   },
+   "key": "D",
+   "rationale": "**<u>Streptococcus pneumoniae</u>** is classically optochin-sensitive and bile-soluble, distinguishing it from most viridans streptococci.",
+   "perChoice": {
+    "A": "S. mutans is typically optochin-resistant and bile-insoluble.",
+    "B": "Enterococcus is identified by other features such as bile-esculin positivity.",
+    "C": "S. sanguinis is a viridans streptococcus typically resistant to optochin.",
+    "D": "Pneumococcus exhibits the described laboratory reactions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-621",
+   "edition": "MOCK-RECALLS",
+   "item": 621,
+   "discipline": "Immunology",
+   "topic": "Interferon alpha antiviral state",
+   "stem": "An uninfected cell is exposed to a soluble cytokine secreted by neighboring virus-infected cells. The exposed cell subsequently expresses proteins that degrade viral RNA and inhibit viral protein synthesis. Which cytokine induces this antiviral state?",
+   "choices": {
+    "A": "Interleukin-4",
+    "B": "Interferon-alpha",
+    "C": "Interleukin-5",
+    "D": "Interleukin-17"
+   },
+   "key": "B",
+   "rationale": "**<u>Type I interferons such as IFN-alpha</u>** induce antiviral gene expression, including pathways that inhibit viral replication and translation.",
+   "perChoice": {
+    "A": "IL-4 promotes type 2 immune responses.",
+    "B": "IFN-alpha induces cellular antiviral effector proteins.",
+    "C": "IL-5 promotes eosinophil development and activation.",
+    "D": "IL-17 promotes inflammatory recruitment, especially of neutrophils."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-622",
+   "edition": "MOCK-RECALLS",
+   "item": 622,
+   "discipline": "Pathology",
+   "topic": "Acute inflammatory leukocyte margination",
+   "stem": "In an inflamed postcapillary venule, plasma fluid leaves the vascular space. The remaining blood becomes concentrated, flow slows, and leukocytes move from the central stream toward the endothelial surface. Which immediate physical change promotes this distribution?",
+   "choices": {
+    "A": "Increased blood viscosity and stasis",
+    "B": "Decreased endothelial permeability",
+    "C": "Accelerated laminar blood flow",
+    "D": "Reduced erythrocyte concentration"
+   },
+   "key": "A",
+   "rationale": "**<u>Leukocyte margination</u>** is favored by hemoconcentration and slowing of blood flow following increased vascular permeability in acute inflammation.",
+   "perChoice": {
+    "A": "Hemoconcentration increases viscosity and slows flow, allowing leukocytes to move toward the vessel periphery.",
+    "B": "The inflammatory response increases vascular permeability.",
+    "C": "Rapid laminar flow tends to maintain cells in the central stream.",
+    "D": "Fluid loss increases rather than decreases erythrocyte concentration."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-623",
+   "edition": "MOCK-RECALLS",
+   "item": 623,
+   "discipline": "Pharmacology",
+   "topic": "Gastric proton pump activation of a prodrug",
+   "stem": "A weakly basic drug accumulates in the acidic secretory canaliculi of gastric parietal cells, where it is converted into a reactive compound that binds cysteine residues on a membrane enzyme. Which target is inhibited?",
+   "choices": {
+    "A": "Histamine H2 receptor",
+    "B": "Gastrin CCK-B receptor",
+    "C": "H+/K+ ATPase",
+    "D": "Na+/K+ ATPase"
+   },
+   "key": "C",
+   "rationale": "**<u>Proton pump inhibitors</u>** concentrate and activate within acidic parietal cell canaliculi, then inhibit gastric H+/K+ ATPase through covalent binding.",
+   "perChoice": {
+    "A": "H2 antagonists prevent histamine signaling rather than covalently binding the pump.",
+    "B": "Gastrin receptor antagonism is a distinct mechanism.",
+    "C": "The gastric proton pump is the direct target of acid-activated PPIs.",
+    "D": "The ubiquitous sodium-potassium pump is not their specific target."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-624",
+   "edition": "MOCK-RECALLS",
+   "item": 624,
+   "discipline": "Genetics",
+   "topic": "Synonymous variant and splice enhancer",
+   "stem": "A coding sequence variant changes a codon without changing its encoded amino acid. Despite the unchanged codon translation, the mature transcript lacks an entire exon because the variant disrupts an exonic splicing enhancer. Which molecular category describes the initial DNA change?",
+   "choices": {
+    "A": "Frameshift variant",
+    "B": "Nonsense variant",
+    "C": "Missense variant",
+    "D": "Synonymous variant"
+   },
+   "key": "D",
+   "rationale": "**<u>Synonymous variants</u>** preserve the encoded amino acid but can still affect RNA splicing, stability or translation.",
+   "perChoice": {
+    "A": "A frameshift alters the reading frame through insertion or deletion.",
+    "B": "A nonsense variant creates a premature stop codon.",
+    "C": "A missense variant changes the encoded amino acid.",
+    "D": "The initial codon change is synonymous even though its splicing effect is deleterious."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-625",
+   "edition": "MOCK-RECALLS",
+   "item": 625,
+   "discipline": "Neuroscience",
+   "topic": "Inferior cerebellar peduncle input",
+   "stem": "A neural tracing study labels fibers originating in the inferior olivary nucleus and terminating on Purkinje cell dendrites in the opposite cerebellar hemisphere. Through which major connection do these fibers enter the cerebellum?",
+   "choices": {
+    "A": "Superior cerebellar peduncle",
+    "B": "Inferior cerebellar peduncle",
+    "C": "Middle cerebellar peduncle",
+    "D": "Medial longitudinal fasciculus"
+   },
+   "key": "B",
+   "rationale": "**<u>Olivocerebellar climbing fibers</u>** cross the midline and enter the contralateral cerebellum through the inferior cerebellar peduncle.",
+   "perChoice": {
+    "A": "The superior peduncle carries much of cerebellar output and some afferents.",
+    "B": "The inferior peduncle conveys olivocerebellar and other afferent pathways.",
+    "C": "The middle peduncle mainly carries pontocerebellar fibers.",
+    "D": "The medial longitudinal fasciculus coordinates eye and head movements rather than serving as a cerebellar peduncle."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-626",
+   "edition": "MOCK-RECALLS",
+   "item": 626,
+   "discipline": "Biostatistics",
+   "topic": "Indirect standardization and observed expected ratio",
+   "stem": "A hospital has 36 observed deaths during a reporting period. Based on its case mix and reference population-specific death rates, 30 deaths were expected. What is the standardized mortality ratio expressed as a ratio rather than a percentage?",
+   "choices": {
+    "A": "1.20",
+    "B": "0.83",
+    "C": "6.00",
+    "D": "1.50"
+   },
+   "key": "A",
+   "rationale": "**<u>Standardized mortality ratio = observed deaths ÷ expected deaths.</u>** 36/30 = 1.20.",
+   "perChoice": {
+    "A": "Observed deaths are 20% higher than expected.",
+    "B": "This is the inverse of the observed-to-expected ratio.",
+    "C": "Six is the absolute excess number of deaths.",
+    "D": "The given observations do not yield 1.50."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-627",
+   "edition": "MOCK-RECALLS",
+   "item": 627,
+   "discipline": "Physiology",
+   "topic": "Countercurrent exchange in vasa recta",
+   "stem": "An isolated medullary capillary model preserves slow blood flow through hairpin loops. Solutes enter the descending capillary limb and leave the ascending limb. How does this arrangement help maintain the renal medullary gradient?",
+   "choices": {
+    "A": "It generates the gradient by active NaCl transport",
+    "B": "It eliminates all medullary blood flow",
+    "C": "It directs water into the descending limb only",
+    "D": "It limits washout of accumulated medullary solute"
+   },
+   "key": "D",
+   "rationale": "**<u>Countercurrent exchange in the vasa recta</u>** permits medullary perfusion while minimizing loss of the osmotic gradient generated by nephron segments.",
+   "perChoice": {
+    "A": "The thick ascending limb supplies active NaCl transport for countercurrent multiplication.",
+    "B": "Blood flow remains necessary to nourish medullary tissues.",
+    "C": "Water normally exits descending vasa recta and enters ascending vasa recta.",
+    "D": "Passive exchange and slow flow reduce removal of medullary solute."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-628",
+   "edition": "MOCK-RECALLS",
+   "item": 628,
+   "discipline": "Endocrinology",
+   "topic": "Adrenocorticotropic hormone precursor cleavage",
+   "stem": "An anterior pituitary cell synthesizes a large precursor protein that is processed into ACTH and other peptides. Increased transcription of this precursor accompanies sustained corticotroph stimulation. Which precursor is involved?",
+   "choices": {
+    "A": "Proinsulin",
+    "B": "Preproglucagon",
+    "C": "Proopiomelanocortin",
+    "D": "Prothyrotropin-releasing hormone"
+   },
+   "key": "C",
+   "rationale": "**<u>Proopiomelanocortin (POMC)</u>** is cleaved into ACTH and other peptide products in a tissue-dependent manner.",
+   "perChoice": {
+    "A": "Proinsulin is processed to insulin and C-peptide.",
+    "B": "Preproglucagon is processed into glucagon-related peptides.",
+    "C": "POMC is the precursor of ACTH in anterior pituitary corticotrophs.",
+    "D": "TRH precursor produces hypothalamic TRH."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-629",
+   "edition": "MOCK-RECALLS",
+   "item": 629,
+   "discipline": "Microbiology",
+   "topic": "Toxoplasma intracellular replication compartment",
+   "stem": "A protozoan isolated from infected tissue forms rapidly replicating crescent-shaped organisms within a host-cell parasitophorous vacuole. During chronic infection it persists as slow-growing tissue cyst forms. Which organism fits this life cycle?",
+   "choices": {
+    "A": "Toxoplasma gondii",
+    "B": "Giardia duodenalis",
+    "C": "Trichomonas vaginalis",
+    "D": "Entamoeba histolytica"
+   },
+   "key": "A",
+   "rationale": "**<u>Toxoplasma gondii</u>** has rapidly replicating tachyzoites and persistent bradyzoites within tissue cysts.",
+   "perChoice": {
+    "A": "Tachyzoites multiply intracellularly and bradyzoites persist in tissue cysts.",
+    "B": "Giardia primarily colonizes the small intestinal lumen.",
+    "C": "Trichomonas is extracellular and does not form tissue cysts.",
+    "D": "Entamoeba has invasive trophozoites and intestinal cysts, not tachyzoite-bradyzoite stages."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-630",
+   "edition": "MOCK-RECALLS",
+   "item": 630,
+   "discipline": "Hematology",
+   "topic": "Folate-dependent thymidylate formation",
+   "stem": "In marrow erythroid precursor cells, inhibition of a vitamin-dependent one-carbon transfer reaction reduces formation of dTMP. Nuclear maturation lags behind cytoplasmic development. Which activated one-carbon carrier directly supplies the methyl group during dTMP synthesis?",
+   "choices": {
+    "A": "S-adenosylmethionine",
+    "B": "5,10-Methylene tetrahydrofolate",
+    "C": "Biotin",
+    "D": "Tetrahydrobiopterin"
+   },
+   "key": "B",
+   "rationale": "**<u>5,10-Methylene tetrahydrofolate</u>** provides the one-carbon unit for thymidylate synthase to convert dUMP to dTMP.",
+   "perChoice": {
+    "A": "SAM donates methyl groups in many methylation reactions but not this one.",
+    "B": "Methylene THF participates directly in thymidylate synthesis.",
+    "C": "Biotin carries carbon dioxide in carboxylation reactions.",
+    "D": "Tetrahydrobiopterin is involved in aromatic amino acid hydroxylation and nitric oxide synthesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-631",
+   "edition": "MOCK-RECALLS",
+   "item": 631,
+   "discipline": "Anatomy",
+   "topic": "Anterolateral neck thyroid vascular supply",
+   "stem": "In a neck anatomy model, an artery arises from the thyrocervical trunk and ascends toward the posterior surface of the thyroid gland. Which artery is being traced?",
+   "choices": {
+    "A": "Superior thyroid artery",
+    "B": "Superior laryngeal artery",
+    "C": "Ascending pharyngeal artery",
+    "D": "Inferior thyroid artery"
+   },
+   "key": "D",
+   "rationale": "**<u>The inferior thyroid artery</u>** typically arises from the thyrocervical trunk of the subclavian artery.",
+   "perChoice": {
+    "A": "The superior thyroid artery usually originates from the external carotid artery.",
+    "B": "The superior laryngeal artery usually branches from the superior thyroid artery.",
+    "C": "The ascending pharyngeal artery usually originates from the external carotid artery.",
+    "D": "This is the usual source and course of the inferior thyroid artery."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-632",
+   "edition": "MOCK-RECALLS",
+   "item": 632,
+   "discipline": "Behavioral Science",
+   "topic": "Delay discounting and choice",
+   "stem": "In a behavioral experiment, an individual repeatedly chooses a small immediate reward over a substantially larger reward available after a delay. Which decision-making concept describes the reduced subjective value of the delayed reward?",
+   "choices": {
+    "A": "Classical extinction",
+    "B": "Cognitive reframing",
+    "C": "Temporal discounting",
+    "D": "Stimulus discrimination"
+   },
+   "key": "C",
+   "rationale": "**<u>Temporal (delay) discounting</u>** describes how rewards lose subjective value as the delay before their receipt increases.",
+   "perChoice": {
+    "A": "Extinction is reduction of a conditioned response following removal of reinforcement or pairing.",
+    "B": "Reframing involves changing how a situation is interpreted.",
+    "C": "Preference for the immediate smaller reward illustrates discounting of delayed benefit.",
+    "D": "Discrimination involves responding differently to distinct stimuli."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-633",
+   "edition": "MOCK-RECALLS",
+   "item": 633,
+   "discipline": "Pharmacology",
+   "topic": "Inhaled corticosteroid anti-inflammatory transcription",
+   "stem": "Airway epithelial cells are exposed to a glucocorticoid. The drug reduces expression of several inflammatory cytokines through interference with transcription factor activity rather than directly relaxing airway smooth muscle. Which transcription factor is a major target of this anti-inflammatory repression?",
+   "choices": {
+    "A": "NF-kappaB",
+    "B": "SREBP",
+    "C": "HIF-1 alpha",
+    "D": "E2F"
+   },
+   "key": "A",
+   "rationale": "**<u>Activated glucocorticoid receptors suppress inflammatory transcription</u>**, in part by interfering with NF-kappaB and AP-1 signaling.",
+   "perChoice": {
+    "A": "NF-kappaB regulates many proinflammatory genes and is an important glucocorticoid-sensitive pathway.",
+    "B": "SREBP principally regulates lipid and cholesterol metabolism.",
+    "C": "HIF-1 alpha mediates responses to hypoxia.",
+    "D": "E2F participates in cell-cycle regulation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-634",
+   "edition": "MOCK-RECALLS",
+   "item": 634,
+   "discipline": "Biochemistry",
+   "topic": "Glutamate decarboxylase cofactor",
+   "stem": "A neural enzyme removes the carboxyl group of glutamate to produce an inhibitory neurotransmitter. Depletion of a vitamin-derived coenzyme reduces the rate of this reaction. Which coenzyme is required?",
+   "choices": {
+    "A": "Thiamine pyrophosphate",
+    "B": "FAD",
+    "C": "NADPH",
+    "D": "Pyridoxal phosphate"
+   },
+   "key": "D",
+   "rationale": "**<u>Glutamate decarboxylase requires pyridoxal phosphate (vitamin B6)</u>** to synthesize GABA from glutamate.",
+   "perChoice": {
+    "A": "Thiamine pyrophosphate is used in oxidative decarboxylation of alpha-ketoacids and transketolase.",
+    "B": "FAD supports various oxidation-reduction reactions.",
+    "C": "NADPH provides reducing equivalents for biosynthesis and antioxidant defense.",
+    "D": "Pyridoxal phosphate is a cofactor for amino acid decarboxylases, including glutamate decarboxylase."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-635",
+   "edition": "MOCK-RECALLS",
+   "item": 635,
+   "discipline": "Embryology",
+   "topic": "Urogenital sinus and prostate gland",
+   "stem": "A lineage label placed in endoderm of the pelvic urogenital sinus gives rise to epithelial buds that grow into adjacent mesenchyme in a male embryo. Which adult glandular structure is formed?",
+   "choices": {
+    "A": "Seminal vesicle",
+    "B": "Prostate gland",
+    "C": "Epididymis",
+    "D": "Testicular seminiferous tubules"
+   },
+   "key": "B",
+   "rationale": "**<u>Prostatic glandular epithelium</u>** develops from endodermal buds of the prostatic urethra derived from the urogenital sinus.",
+   "perChoice": {
+    "A": "Seminal vesicles bud from the mesonephric duct.",
+    "B": "Prostatic epithelium originates from urogenital sinus endoderm.",
+    "C": "The epididymis derives from the mesonephric duct.",
+    "D": "Seminiferous cords develop within the gonadal ridge."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-636",
+   "edition": "MOCK-RECALLS",
+   "item": 636,
+   "discipline": "Biostatistics",
+   "topic": "Ordinal data rank-based independent comparisons",
+   "stem": "Investigators compare ordinal pain ratings in two independent groups. The distributions are markedly skewed, and they wish to test whether one group tends to have higher ranks than the other. Which test is most appropriate?",
+   "choices": {
+    "A": "McNemar test",
+    "B": "Paired t test",
+    "C": "Mann-Whitney U test",
+    "D": "Pearson correlation"
+   },
+   "key": "C",
+   "rationale": "**<u>Mann-Whitney U</u>** is a rank-based test for comparing two independent groups, suitable for ordinal data under its assumptions.",
+   "perChoice": {
+    "A": "McNemar evaluates paired binary outcomes.",
+    "B": "A paired t test is for paired continuous differences.",
+    "C": "The Mann-Whitney test compares rank distributions between independent groups.",
+    "D": "Pearson correlation measures linear association between quantitative variables."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

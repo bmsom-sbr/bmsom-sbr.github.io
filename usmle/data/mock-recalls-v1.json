@@ -25705,6 +25705,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1077",
+   "edition": "MOCK-RECALLS",
+   "item": 1077,
+   "discipline": "Histology",
+   "topic": "Intestinal crypt Paneth cell granule lysozyme",
+   "stem": "At the base of an ileal crypt, a cell with prominent apical eosinophilic granules secretes antibacterial substances into the intestinal lumen. Which secretory product is characteristic of this cell?",
+   "choices": {
+    "A": "Pepsinogen",
+    "B": "Gastrin",
+    "C": "Lysozyme",
+    "D": "Intrinsic factor"
+   },
+   "key": "C",
+   "rationale": "**<u>Paneth cells</u>** are located near the base of small intestinal crypts and secrete antimicrobial products including lysozyme and alpha-defensins.",
+   "perChoice": {
+    "A": "Pepsinogen is secreted by gastric chief cells.",
+    "B": "Gastrin is produced by G cells.",
+    "C": "Correct. Lysozyme is a characteristic antimicrobial Paneth cell product.",
+    "D": "Intrinsic factor is secreted by parietal cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1078",
+   "edition": "MOCK-RECALLS",
+   "item": 1078,
+   "discipline": "Anatomy",
+   "topic": "Superior rectal artery origin",
+   "stem": "A vessel supplying the superior portion of the rectum is traced proximally as the terminal continuation of a major abdominal arterial trunk. Which trunk gives rise to this vessel?",
+   "choices": {
+    "A": "Inferior mesenteric artery",
+    "B": "Superior mesenteric artery",
+    "C": "Internal pudendal artery",
+    "D": "External iliac artery"
+   },
+   "key": "A",
+   "rationale": "**<u>The superior rectal artery</u>** is the terminal continuation of the inferior mesenteric artery and supplies the proximal rectum.",
+   "perChoice": {
+    "A": "Correct. The IMA continues distally as the superior rectal artery.",
+    "B": "The SMA supplies midgut structures.",
+    "C": "The internal pudendal artery gives rise to inferior rectal branches.",
+    "D": "The external iliac artery primarily supplies the lower limb."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1079",
+   "edition": "MOCK-RECALLS",
+   "item": 1079,
+   "discipline": "Physiology",
+   "topic": "Esophageal upper sphincter striated muscle",
+   "stem": "A manometry study demonstrates a high-pressure zone at the pharyngoesophageal junction that relaxes during swallowing. Which muscle forms the principal component of this sphincter?",
+   "choices": {
+    "A": "Lower esophageal circular smooth muscle",
+    "B": "Longitudinal esophageal smooth muscle",
+    "C": "Diaphragmatic crus",
+    "D": "Cricopharyngeus"
+   },
+   "key": "D",
+   "rationale": "**<u>The upper esophageal sphincter</u>** is formed primarily by the cricopharyngeus, a striated muscle component of the inferior pharyngeal constrictor that relaxes to permit bolus passage.",
+   "perChoice": {
+    "A": "Circular smooth muscle contributes to the distal lower esophageal sphincter region.",
+    "B": "Longitudinal muscle shortens the esophagus during peristalsis.",
+    "C": "The diaphragmatic crus contributes to the antireflux barrier at the gastroesophageal junction.",
+    "D": "Correct. Cricopharyngeus is the principal upper esophageal sphincter muscle."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1080",
+   "edition": "MOCK-RECALLS",
+   "item": 1080,
+   "discipline": "Biochemistry",
+   "topic": "Bile acid conjugation glycine and taurine",
+   "stem": "A hepatic enzyme conjugates newly synthesized primary bile acids before they are secreted into bile. Which amino acid can serve directly as a conjugating molecule?",
+   "choices": {
+    "A": "Leucine",
+    "B": "Glycine",
+    "C": "Glutamate",
+    "D": "Phenylalanine"
+   },
+   "key": "B",
+   "rationale": "**<u>Bile acid conjugation</u>** with glycine or taurine produces conjugated bile salts with improved aqueous behavior at intestinal pH.",
+   "perChoice": {
+    "A": "Leucine is a branched-chain amino acid not normally used for bile acid conjugation.",
+    "B": "Correct. Glycine is one of the two principal conjugating molecules.",
+    "C": "Glutamate serves many metabolic roles but is not a principal bile acid conjugate.",
+    "D": "Phenylalanine is converted to tyrosine, not directly used here."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1081",
+   "edition": "MOCK-RECALLS",
+   "item": 1081,
+   "discipline": "Microbiology",
+   "topic": "Protozoal trophozoite versus cyst form",
+   "stem": "An intestinal protozoan is shed from an asymptomatic carrier as a metabolically relatively inactive, environmentally resistant form that survives until ingestion by another host. Which stage is most consistent with this description?",
+   "choices": {
+    "A": "Schizont",
+    "B": "Trophozoite",
+    "C": "Cyst",
+    "D": "Merozoite"
+   },
+   "key": "C",
+   "rationale": "**<u>Protozoal cysts</u>** are resistant stages for transmission in many intestinal protozoal life cycles, unlike actively feeding or multiplying trophozoites.",
+   "perChoice": {
+    "A": "A schizont is a replicative stage in selected protozoal parasites.",
+    "B": "A trophozoite is the active vegetative form.",
+    "C": "Correct. A cyst usually provides environmental resistance for intestinal fecal-oral transmission.",
+    "D": "Merozoites are invasive daughter cells formed during some protozoal replicative cycles."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1082",
+   "edition": "MOCK-RECALLS",
+   "item": 1082,
+   "discipline": "Immunology",
+   "topic": "M cell antigen transport Peyer patch",
+   "stem": "An intestinal biopsy reveals specialized epithelial cells overlying organized lymphoid follicles. The cells transfer particulate luminal antigen to underlying immune cells without the extensive microvillus brush border typical of adjacent absorptive cells. Which cells are described?",
+   "choices": {
+    "A": "M cells",
+    "B": "Goblet cells",
+    "C": "Paneth cells",
+    "D": "Tuft cells"
+   },
+   "key": "A",
+   "rationale": "**<u>Microfold (M) cells</u>** sample luminal antigens and transport them to immune cells in gut-associated lymphoid tissue, including Peyer patches.",
+   "perChoice": {
+    "A": "Correct. M cells transcytose antigen to underlying immune cells.",
+    "B": "Goblet cells secrete mucus.",
+    "C": "Paneth cells provide antimicrobial secretions.",
+    "D": "Tuft cells have chemosensory and immune-signaling roles."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1083",
+   "edition": "MOCK-RECALLS",
+   "item": 1083,
+   "discipline": "Pathology",
+   "topic": "Colonic diverticulum false wall composition",
+   "stem": "A segment of colon removed for recurrent diverticular inflammation contains mucosa and submucosa protruding through gaps in the muscularis propria. Which structural classification best describes such a lesion?",
+   "choices": {
+    "A": "True diverticulum",
+    "B": "Enteric duplication cyst",
+    "C": "Intraluminal polyp",
+    "D": "False diverticulum"
+   },
+   "key": "D",
+   "rationale": "**<u>Acquired colonic diverticula</u>** are usually pseudodiverticula consisting of mucosa and submucosa herniating through muscle at sites of vascular penetration.",
+   "perChoice": {
+    "A": "A true diverticulum contains all normal bowel wall layers.",
+    "B": "A duplication cyst is a congenital epithelial-lined structure with smooth muscle.",
+    "C": "A polyp projects into the lumen rather than outward through the wall.",
+    "D": "Correct. Not all bowel wall layers are present."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1084",
+   "edition": "MOCK-RECALLS",
+   "item": 1084,
+   "discipline": "Embryology",
+   "topic": "Hindgut cloacal urorectal septum partition",
+   "stem": "During embryonic development, a partition separates the primitive cloaca into an anterior urogenital sinus and a posterior anorectal canal. Which structure forms this partition?",
+   "choices": {
+    "A": "Neural crest",
+    "B": "Urorectal septum",
+    "C": "Septum transversum",
+    "D": "Notochord"
+   },
+   "key": "B",
+   "rationale": "**<u>The urorectal septum</u>** separates the primitive cloaca into the urogenital and anorectal compartments, contributing to perineal development.",
+   "perChoice": {
+    "A": "Neural crest contributes to numerous tissues including enteric ganglia.",
+    "B": "Correct. The septum partitions the cloaca.",
+    "C": "The septum transversum contributes to the diaphragm.",
+    "D": "The notochord is an axial signaling structure."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1085",
+   "edition": "MOCK-RECALLS",
+   "item": 1085,
+   "discipline": "Anatomy",
+   "topic": "Epiploic foramen posterior boundary inferior vena cava",
+   "stem": "A surgeon places a finger through the opening between the greater and lesser peritoneal sacs. Which structure immediately forms the posterior boundary of this opening?",
+   "choices": {
+    "A": "Portal vein",
+    "B": "Caudate lobe",
+    "C": "Inferior vena cava",
+    "D": "First part of duodenum"
+   },
+   "key": "C",
+   "rationale": "**<u>The epiploic foramen</u>** is bounded posteriorly by the inferior vena cava, anteriorly by the hepatoduodenal ligament, superiorly by the caudate lobe, and inferiorly by the first part of the duodenum.",
+   "perChoice": {
+    "A": "The portal vein is within the hepatoduodenal ligament anterior to the foramen.",
+    "B": "The caudate lobe is superior.",
+    "C": "Correct. The IVC forms the posterior boundary.",
+    "D": "The first part of the duodenum forms the inferior boundary."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1086",
+   "edition": "MOCK-RECALLS",
+   "item": 1086,
+   "discipline": "Behavioral Science",
+   "topic": "Measurement reactivity diary behavior",
+   "stem": "A study asks participants to record each sugary drink they consume in a diary. Some reduce intake merely because the daily recording has made them more aware of their own behavior. Which methodological phenomenon most directly describes this change?",
+   "choices": {
+    "A": "Measurement reactivity",
+    "B": "Spectrum bias",
+    "C": "Verification bias",
+    "D": "Ecological fallacy"
+   },
+   "key": "A",
+   "rationale": "**<u>Measurement reactivity</u>** occurs when the act of measuring or monitoring an outcome changes the behavior being measured.",
+   "perChoice": {
+    "A": "Correct. Self-monitoring itself changed consumption.",
+    "B": "Spectrum bias arises when test accuracy varies across patient populations.",
+    "C": "Verification bias concerns differential use of a reference standard.",
+    "D": "Ecological fallacy involves drawing conclusions about individuals from aggregated data."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1087",
+   "edition": "MOCK-RECALLS",
+   "item": 1087,
+   "discipline": "Physiology",
+   "topic": "Fasting gallbladder reservoir epithelial concentration",
+   "stem": "During fasting, bile stored in the gallbladder gradually becomes more concentrated than freshly secreted hepatic bile. Which process primarily accounts for this concentration?",
+   "choices": {
+    "A": "Secretion of large amounts of bilirubin by gallbladder cells",
+    "B": "Absorption of water and electrolytes across gallbladder epithelium",
+    "C": "Synthesis of primary bile acids within gallbladder",
+    "D": "Complete enzymatic digestion of biliary phospholipids"
+   },
+   "key": "B",
+   "rationale": "**<u>Gallbladder concentration</u>** occurs through epithelial absorption of electrolytes and water, leaving bile constituents such as bile salts relatively concentrated.",
+   "perChoice": {
+    "A": "Bilirubin is delivered into bile predominantly by hepatic secretion.",
+    "B": "Correct. Absorption of salt and water concentrates stored bile.",
+    "C": "Primary bile acids are synthesized by hepatocytes.",
+    "D": "Biliary phospholipids are not normally completely digested during fasting storage."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1088",
+   "edition": "MOCK-RECALLS",
+   "item": 1088,
+   "discipline": "Physiology",
+   "topic": "Gastric mucosal prostaglandin mucus bicarbonate secretion",
+   "stem": "A gastric epithelial preparation is treated with a prostaglandin E analog. Investigators observe increased secretion of an anion that contributes to neutralization of acid next to the mucosa. Which anion is secreted?",
+   "choices": {
+    "A": "Phosphate",
+    "B": "Sulfate",
+    "C": "Nitrate",
+    "D": "Bicarbonate"
+   },
+   "key": "D",
+   "rationale": "**<u>Gastric mucosal bicarbonate</u>** trapped within the mucus layer helps maintain a less acidic environment at epithelial surfaces. Prostaglandins promote mucosal protective mechanisms.",
+   "perChoice": {
+    "A": "Phosphate is not the principal mucus-layer buffer secreted in this context.",
+    "B": "Sulfate is not the principal neutralizing anion.",
+    "C": "Nitrate is not the major acid-neutralizing mucosal secretion.",
+    "D": "Correct. Bicarbonate buffers hydrogen ions within the protective mucus layer."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1089",
+   "edition": "MOCK-RECALLS",
+   "item": 1089,
+   "discipline": "Pharmacology",
+   "topic": "Intestinal phosphate binder absorption mechanism",
+   "stem": "A nonabsorbed gastrointestinal compound forms insoluble complexes with dietary phosphate. Which direct effect explains its reduction of phosphate delivery to the circulation?",
+   "choices": {
+    "A": "Reduced phosphate absorption across intestinal epithelium",
+    "B": "Increased proximal tubular phosphate reabsorption",
+    "C": "Increased skeletal phosphate release",
+    "D": "Increased renal production of calcitriol"
+   },
+   "key": "A",
+   "rationale": "**<u>Intestinal phosphate binders</u>** form complexes with phosphate in the gastrointestinal lumen, reducing the fraction available for absorption and increasing fecal elimination.",
+   "perChoice": {
+    "A": "Correct. Insoluble complexes are not readily absorbed.",
+    "B": "Increased renal phosphate retention would oppose reduction in circulating phosphate.",
+    "C": "Bone release would increase phosphate delivery to blood.",
+    "D": "Calcitriol tends to increase intestinal phosphate absorption."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1090",
+   "edition": "MOCK-RECALLS",
+   "item": 1090,
+   "discipline": "Pathology",
+   "topic": "Bile duct CK7 epithelial immunostaining",
+   "stem": "A liver biopsy contains ductular proliferation at the interface between portal tracts and lobular hepatocytes. Which immunohistochemical marker commonly highlights the biliary epithelial cells in these ductules?",
+   "choices": {
+    "A": "Desmin",
+    "B": "Cytokeratin 7",
+    "C": "CD3",
+    "D": "Myeloperoxidase"
+   },
+   "key": "B",
+   "rationale": "**<u>Cytokeratin 7</u>** commonly labels cholangiocytes and ductular epithelial cells, supporting recognition of biliary differentiation in tissue sections.",
+   "perChoice": {
+    "A": "Desmin is associated with muscle and some mesenchymal cells.",
+    "B": "Correct. CK7 highlights many biliary epithelial cells.",
+    "C": "CD3 identifies T lymphocytes.",
+    "D": "Myeloperoxidase labels myeloid lineage cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1091",
+   "edition": "MOCK-RECALLS",
+   "item": 1091,
+   "discipline": "Genetics",
+   "topic": "Untranslated region translation initiation regulatory sequence",
+   "stem": "A variant upstream of the start codon lies within a transcribed region retained in the mature messenger RNA. Ribosome recruitment is impaired, but the amino acid coding sequence is unaltered. Which region is directly affected?",
+   "choices": {
+    "A": "Coding exon only",
+    "B": "Three-prime untranslated region",
+    "C": "Five-prime untranslated region",
+    "D": "Polyadenylated tail only"
+   },
+   "key": "C",
+   "rationale": "**<u>The 5′ untranslated region</u>** lies upstream of the start codon in mature mRNA and can contain regulatory sequences controlling ribosome recruitment and translation initiation.",
+   "perChoice": {
+    "A": "The coding sequence is unchanged.",
+    "B": "The 3′ UTR lies downstream of the stop codon.",
+    "C": "Correct. The 5′ UTR precedes the coding start.",
+    "D": "The poly(A) tail is at the three-prime end."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1092",
+   "edition": "MOCK-RECALLS",
+   "item": 1092,
+   "discipline": "Anatomy",
+   "topic": "Ligament of Treitz duodenojejunal flexure support",
+   "stem": "During an abdominal operation, a fibromuscular structure is identified suspending the region where the duodenum becomes jejunum. Which structure is this?",
+   "choices": {
+    "A": "Median umbilical ligament",
+    "B": "Falciform ligament",
+    "C": "Gastrocolic ligament",
+    "D": "Suspensory muscle of the duodenum"
+   },
+   "key": "D",
+   "rationale": "**<u>The suspensory muscle of the duodenum (ligament of Treitz)</u>** supports the duodenojejunal flexure and serves as an anatomic landmark in gastrointestinal surgery.",
+   "perChoice": {
+    "A": "The median umbilical ligament is the urachal remnant.",
+    "B": "The falciform ligament attaches liver to the anterior abdominal wall.",
+    "C": "The gastrocolic ligament connects stomach and transverse colon.",
+    "D": "Correct. This fibromuscular structure supports the duodenojejunal junction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1093",
+   "edition": "MOCK-RECALLS",
+   "item": 1093,
+   "discipline": "Microbiology",
+   "topic": "Selective media high salt staphylococci",
+   "stem": "A culture medium contains a high concentration of sodium chloride to inhibit many competing bacteria while permitting growth of salt-tolerant organisms. Which characteristic of the medium is being used?",
+   "choices": {
+    "A": "Selective growth",
+    "B": "Obligate anaerobiosis",
+    "C": "Viral cytopathic effect",
+    "D": "Gram decolorization"
+   },
+   "key": "A",
+   "rationale": "**<u>Selective media</u>** contain agents that suppress unwanted organisms while allowing organisms with specific growth properties to proliferate.",
+   "perChoice": {
+    "A": "Correct. Elevated salt selectively favors salt-tolerant bacteria.",
+    "B": "Salt concentration does not make a culture anaerobic.",
+    "C": "Viral cytopathic effect concerns infected host cells.",
+    "D": "Gram decolorization is a staining procedure."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1094",
+   "edition": "MOCK-RECALLS",
+   "item": 1094,
+   "discipline": "Physiology",
+   "topic": "Colonic short chain fatty acid epithelial fuel",
+   "stem": "Normal bacterial fermentation of dietary fiber in the colon produces several short-chain fatty acids. Which product is an especially important energy source for colonocytes?",
+   "choices": {
+    "A": "Palmitate",
+    "B": "Butyrate",
+    "C": "Cholesterol",
+    "D": "Lactose"
+   },
+   "key": "B",
+   "rationale": "**<u>Butyrate</u>** is a short-chain fatty acid produced by colonic bacterial fermentation and serves as a major oxidative fuel for healthy colonocytes.",
+   "perChoice": {
+    "A": "Palmitate is a long-chain fatty acid.",
+    "B": "Correct. Butyrate is a major colonocyte energy substrate.",
+    "C": "Cholesterol is a membrane constituent and steroid precursor, not a principal oxidative fuel.",
+    "D": "Lactose is a carbohydrate, not a short-chain fermentation product."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1095",
+   "edition": "MOCK-RECALLS",
+   "item": 1095,
+   "discipline": "Biochemistry",
+   "topic": "Pancreatic triglyceride digestion colipase anchoring",
+   "stem": "A preparation containing pancreatic lipase and dietary triglycerides shows reduced enzyme attachment to lipid droplets when bile salts coat the droplets. Which accessory protein restores effective lipase binding at the lipid-water interface?",
+   "choices": {
+    "A": "Apolipoprotein A-I",
+    "B": "Carboxypeptidase",
+    "C": "Colipase",
+    "D": "Lipocalin"
+   },
+   "key": "C",
+   "rationale": "**<u>Colipase</u>** anchors pancreatic lipase to bile-salt-coated lipid droplets, facilitating triglyceride hydrolysis.",
+   "perChoice": {
+    "A": "ApoA-I participates in HDL metabolism.",
+    "B": "Carboxypeptidase digests peptides.",
+    "C": "Correct. Colipase helps pancreatic lipase attach to its substrate.",
+    "D": "Lipocalins bind diverse small molecules but do not provide the specific pancreatic lipase anchoring function."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1096",
+   "edition": "MOCK-RECALLS",
+   "item": 1096,
+   "discipline": "Histology",
+   "topic": "Gastric mucosa neck cell mucin location",
+   "stem": "A gastric gland section from the body of the stomach shows mucin-secreting cells interspersed among parietal cells in the neck region, below the surface foveolar epithelium. Which cell type is present?",
+   "choices": {
+    "A": "Chief cells",
+    "B": "G cells",
+    "C": "Enterochromaffin cells",
+    "D": "Mucous neck cells"
+   },
+   "key": "D",
+   "rationale": "**<u>Mucous neck cells</u>** occur in the neck of fundic glands and secrete mucus distinct from that produced by surface foveolar cells.",
+   "perChoice": {
+    "A": "Chief cells mainly occupy deeper gland regions and secrete pepsinogen.",
+    "B": "G cells occur chiefly in the gastric antrum and secrete gastrin.",
+    "C": "Enterochromaffin cells are hormone-secreting enteroendocrine cells.",
+    "D": "Correct. Mucous neck cells occur in the described location."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

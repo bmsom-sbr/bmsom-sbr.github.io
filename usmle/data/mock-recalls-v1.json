@@ -35305,6 +35305,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1477",
+   "edition": "MOCK-RECALLS",
+   "item": 1477,
+   "discipline": "Pathology",
+   "topic": "Eosinophilic esophagitis mucosal eosinophil microabscess",
+   "stem": "A young adult with a history of allergic disease reports intermittent solid-food impaction. Endoscopic biopsy shows numerous intraepithelial eosinophils with superficial eosinophilic microabscesses and basal zone hyperplasia. Which disorder best fits?",
+   "choices": {
+    "A": "Barrett esophagus",
+    "B": "Esophageal candidiasis",
+    "C": "Eosinophilic esophagitis",
+    "D": "Esophageal varices"
+   },
+   "key": "C",
+   "rationale": "**<u>Eosinophilic esophagitis</u>** is an immune-mediated esophageal disease associated with eosinophil-rich epithelial inflammation and dysphagia.",
+   "perChoice": {
+    "A": "Barrett esophagus features intestinal-type metaplasia.",
+    "B": "Candida produces fungal organisms and inflammation.",
+    "C": "Correct. Atopic history, food impaction, and intraepithelial eosinophils support the diagnosis.",
+    "D": "Varices are dilated submucosal veins."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1478",
+   "edition": "MOCK-RECALLS",
+   "item": 1478,
+   "discipline": "Pathology",
+   "topic": "Menetrier disease foveolar hyperplasia protein loss",
+   "stem": "An adult has enlarged rugal folds involving the gastric body and low serum albumin despite intact hepatic synthesis. Biopsy reveals marked elongation and tortuosity of surface mucous cell pits with glandular atrophy. Which diagnosis best explains the findings?",
+   "choices": {
+    "A": "Ménétrier disease",
+    "B": "Zollinger-Ellison syndrome",
+    "C": "Chronic atrophic gastritis without hypertrophy",
+    "D": "Gastric lymphoma"
+   },
+   "key": "A",
+   "rationale": "**<u>Ménétrier disease</u>** features prominent foveolar hyperplasia, enlarged gastric folds, and protein-losing gastropathy.",
+   "perChoice": {
+    "A": "Correct. Foveolar expansion and protein loss are characteristic.",
+    "B": "Gastrinoma-associated hypersecretion promotes parietal cell hyperplasia.",
+    "C": "Atrophic gastritis generally causes gland loss rather than giant folds from foveolar hyperplasia.",
+    "D": "Lymphoma is a neoplastic lymphoid infiltrate."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1479",
+   "edition": "MOCK-RECALLS",
+   "item": 1479,
+   "discipline": "Pathology",
+   "topic": "Gastric antral vascular ectasia mucosal ectatic vessels fibrin thrombi",
+   "stem": "Endoscopy for chronic iron deficiency reveals longitudinal erythematous stripes converging toward the pylorus. Biopsy of the involved antrum shows dilated mucosal capillaries, occasional fibrin thrombi, and fibromuscular proliferation. Which lesion is most likely?",
+   "choices": {
+    "A": "Gastric varices",
+    "B": "Fundic gland polyp",
+    "C": "Gastric intestinal metaplasia",
+    "D": "Gastric antral vascular ectasia"
+   },
+   "key": "D",
+   "rationale": "**<u>Gastric antral vascular ectasia (GAVE)</u>** can produce the watermelon-stomach pattern and chronic gastrointestinal blood loss.",
+   "perChoice": {
+    "A": "Varices are dilated submucosal veins.",
+    "B": "Fundic gland polyps contain dilated oxyntic glands.",
+    "C": "Intestinal metaplasia produces intestinal-type epithelium.",
+    "D": "Correct. Antral vascular ectasia with fibrin thrombi matches this lesion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1480",
+   "edition": "MOCK-RECALLS",
+   "item": 1480,
+   "discipline": "Pathology",
+   "topic": "Fundic gland polyp cystic oxyntic glands",
+   "stem": "An incidental small smooth gastric body polyp is sampled. Histology shows cystically dilated glands lined by flattened parietal, chief, and mucous neck cells with little inflammation and no dysplasia. Which polyp type is best supported?",
+   "choices": {
+    "A": "Hyperplastic polyp",
+    "B": "Fundic gland polyp",
+    "C": "Intestinal-type adenoma",
+    "D": "Inflammatory fibroid polyp"
+   },
+   "key": "B",
+   "rationale": "**<u>Fundic gland polyps</u>** are composed of cystically dilated oxyntic glands and are often nondysplastic.",
+   "perChoice": {
+    "A": "Hyperplastic polyps typically show foveolar hyperplasia and inflamed stroma.",
+    "B": "Correct. Cystic dilation of oxyntic glands is a defining feature.",
+    "C": "Adenomas contain dysplastic epithelium.",
+    "D": "Inflammatory fibroid polyps are stromal lesions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1481",
+   "edition": "MOCK-RECALLS",
+   "item": 1481,
+   "discipline": "Pathology",
+   "topic": "Whipple disease PAS positive lamina propria macrophages",
+   "stem": "A small intestinal biopsy from an adult with malabsorption and longstanding migratory joint symptoms shows villi expanded by numerous foamy macrophages containing diastase-resistant PAS-positive material. Which organism is classically responsible?",
+   "choices": {
+    "A": "Giardia duodenalis",
+    "B": "Tropheryma whipplei",
+    "C": "Helicobacter pylori",
+    "D": "Clostridioides difficile"
+   },
+   "key": "B",
+   "rationale": "**<u>Whipple disease</u>** is caused by Tropheryma whipplei and commonly features PAS-positive macrophages in intestinal lamina propria.",
+   "perChoice": {
+    "A": "Giardia attaches to the luminal surface rather than accumulating in macrophages.",
+    "B": "Correct. The systemic features and macrophage inclusions support Whipple disease.",
+    "C": "H. pylori primarily colonizes gastric mucosa.",
+    "D": "C. difficile causes toxin-mediated colitis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1482",
+   "edition": "MOCK-RECALLS",
+   "item": 1482,
+   "discipline": "Pathology",
+   "topic": "Collagenous colitis thick subepithelial collagen band",
+   "stem": "A patient with chronic watery diarrhea has a grossly unremarkable colonoscopy. Biopsies reveal increased mucosal inflammatory cells and a thick irregular subepithelial collagen band with entrapped capillaries. Which disorder is most likely?",
+   "choices": {
+    "A": "Ischemic colitis",
+    "B": "Ulcerative colitis",
+    "C": "Collagenous colitis",
+    "D": "Pseudomembranous colitis"
+   },
+   "key": "C",
+   "rationale": "**<u>Collagenous colitis</u>** is a form of microscopic colitis distinguished by a thickened subepithelial collagen band.",
+   "perChoice": {
+    "A": "Ischemic colitis may show withering crypts and lamina propria hyalinization.",
+    "B": "Ulcerative colitis often shows crypt injury and chronic architectural distortion.",
+    "C": "Correct. The abnormal collagen band distinguishes collagenous colitis.",
+    "D": "Pseudomembranous colitis produces eruptive fibrinopurulent exudates."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1483",
+   "edition": "MOCK-RECALLS",
+   "item": 1483,
+   "discipline": "Pathology",
+   "topic": "Lymphocytic colitis intraepithelial lymphocytes normal collagen band",
+   "stem": "A colon biopsy from a patient with persistent nonbloody watery diarrhea shows increased surface intraepithelial lymphocytes and lamina propria inflammation. Crypt architecture is largely preserved and the subepithelial collagen band is not thickened. Which histologic diagnosis fits?",
+   "choices": {
+    "A": "Lymphocytic colitis",
+    "B": "Collagenous colitis",
+    "C": "Crohn colitis",
+    "D": "Colonic adenoma"
+   },
+   "key": "A",
+   "rationale": "**<u>Lymphocytic colitis</u>** is microscopic colitis with increased intraepithelial lymphocytes but without the thick collagen band of collagenous colitis.",
+   "perChoice": {
+    "A": "Correct. The combination supports lymphocytic colitis.",
+    "B": "Collagenous colitis requires a thickened subepithelial collagen band.",
+    "C": "Crohn disease may exhibit focal chronic inflammation, granulomas, and architectural changes.",
+    "D": "Adenomas contain epithelial dysplasia."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1484",
+   "edition": "MOCK-RECALLS",
+   "item": 1484,
+   "discipline": "Pathology",
+   "topic": "Juvenile polyp cystic mucus glands inflamed lamina propria",
+   "stem": "A pedunculated colonic polyp removed from a child with painless rectal bleeding contains cystically dilated mucus-filled glands surrounded by abundant inflamed and edematous lamina propria. No epithelial dysplasia is identified. Which diagnosis fits best?",
+   "choices": {
+    "A": "Juvenile polyp",
+    "B": "Tubular adenoma",
+    "C": "Sessile serrated lesion",
+    "D": "Inflammatory fibroid polyp"
+   },
+   "key": "A",
+   "rationale": "**<u>Juvenile polyps</u>** are hamartomatous lesions with cystically dilated glands in inflamed stroma.",
+   "perChoice": {
+    "A": "Correct. Mucus-filled cystically dilated glands are characteristic.",
+    "B": "Tubular adenomas contain dysplastic glands.",
+    "C": "Sessile serrated lesions have distorted serrated crypts.",
+    "D": "Inflammatory fibroid polyps are stromal spindle-cell lesions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1485",
+   "edition": "MOCK-RECALLS",
+   "item": 1485,
+   "discipline": "Pathology",
+   "topic": "Sessile serrated lesion basal crypt distortion horizontal growth",
+   "stem": "A flat proximal colonic polyp has serrated epithelium extending to the bases of distorted crypts. Several crypts grow horizontally along the muscularis mucosae, giving L- or inverted T-shaped profiles. Which diagnosis is best supported?",
+   "choices": {
+    "A": "Juvenile polyp",
+    "B": "Conventional tubular adenoma",
+    "C": "Ordinary hyperplastic polyp",
+    "D": "Sessile serrated lesion"
+   },
+   "key": "D",
+   "rationale": "**<u>Sessile serrated lesions</u>** exhibit abnormal crypt base architecture, including horizontal growth and basal serration.",
+   "perChoice": {
+    "A": "Juvenile polyps show cystic glands in edematous stroma.",
+    "B": "Conventional adenomas show dysplastic epithelium.",
+    "C": "Ordinary hyperplastic polyps typically lack pronounced basal architectural distortion.",
+    "D": "Correct. Basal crypt distortion distinguishes this lesion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1486",
+   "edition": "MOCK-RECALLS",
+   "item": 1486,
+   "discipline": "Pathology",
+   "topic": "Primary biliary cholangitis florid duct lesion granulomatous destruction",
+   "stem": "A woman with chronic cholestatic biochemical findings undergoes liver biopsy. Small interlobular bile ducts show lymphocytic inflammation, epithelial injury, and focal noncaseating granulomatous destruction. Which disease characteristically produces this lesion?",
+   "choices": {
+    "A": "Acute hepatitis A",
+    "B": "Primary sclerosing cholangitis",
+    "C": "Primary biliary cholangitis",
+    "D": "Hereditary hemochromatosis"
+   },
+   "key": "C",
+   "rationale": "**<u>Primary biliary cholangitis</u>** is an autoimmune small-duct cholangiopathy associated with florid duct lesions.",
+   "perChoice": {
+    "A": "Acute hepatitis A primarily injures hepatocytes.",
+    "B": "PSC involves fibroinflammatory injury and strictures of bile ducts.",
+    "C": "Correct. Granulomatous destructive cholangitis of small intrahepatic ducts is characteristic.",
+    "D": "Hemochromatosis is an iron overload disorder."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1487",
+   "edition": "MOCK-RECALLS",
+   "item": 1487,
+   "discipline": "Pathology",
+   "topic": "Primary sclerosing cholangitis concentric periductal fibrosis",
+   "stem": "A liver biopsy from a person with chronic cholestasis shows a bile duct surrounded by concentric layers of fibroconnective tissue, with luminal narrowing. MR cholangiography has demonstrated multifocal intrahepatic and extrahepatic strictures. Which diagnosis is most consistent?",
+   "choices": {
+    "A": "Primary biliary cholangitis",
+    "B": "Primary sclerosing cholangitis",
+    "C": "Dubin-Johnson syndrome",
+    "D": "Autoimmune hepatitis"
+   },
+   "key": "B",
+   "rationale": "**<u>Primary sclerosing cholangitis</u>** involves inflammatory and fibrotic bile duct strictures; concentric periductal fibrosis is a classic histologic finding.",
+   "perChoice": {
+    "A": "PBC targets small intrahepatic ducts with destructive inflammation.",
+    "B": "Correct. Multifocal duct strictures and periductal fibrosis support PSC.",
+    "C": "Dubin-Johnson syndrome is a conjugated bilirubin transport defect.",
+    "D": "Autoimmune hepatitis primarily involves hepatocellular inflammation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1488",
+   "edition": "MOCK-RECALLS",
+   "item": 1488,
+   "discipline": "Pathology",
+   "topic": "Hepatitis B ground glass hepatocytes HBsAg endoplasmic reticulum",
+   "stem": "A liver biopsy from a person with chronic hepatitis B infection shows hepatocytes with homogeneous finely granular pale eosinophilic cytoplasm. Immunostaining of the affected cells reveals abundant viral surface antigen. Which intracellular structure contains the accumulated antigen?",
+   "choices": {
+    "A": "Lysosomal dense bodies",
+    "B": "Mitochondrial matrix",
+    "C": "Nuclear nucleolus",
+    "D": "Endoplasmic reticulum"
+   },
+   "key": "D",
+   "rationale": "**<u>Ground-glass hepatocytes</u>** in chronic hepatitis B reflect accumulation of HBsAg in the endoplasmic reticulum.",
+   "perChoice": {
+    "A": "Lysosomal storage is not the mechanism of these HBsAg-positive cells.",
+    "B": "Mitochondrial matrix accumulation is not the classic finding.",
+    "C": "The nucleolus primarily participates in ribosome biogenesis.",
+    "D": "Correct. Viral surface antigen accumulates in ER-related structures."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1489",
+   "edition": "MOCK-RECALLS",
+   "item": 1489,
+   "discipline": "Pathology",
+   "topic": "Focal nodular hyperplasia ductular reaction central stellate scar",
+   "stem": "An incidental benign liver lesion has a central stellate fibrous scar containing malformed vessels. Histology demonstrates nodules of otherwise bland hepatocytes and prominent ductular reaction at fibrous septa. Which lesion best fits?",
+   "choices": {
+    "A": "Hepatocellular carcinoma",
+    "B": "Hepatocellular adenoma",
+    "C": "Focal nodular hyperplasia",
+    "D": "Intrahepatic cholangiocarcinoma"
+   },
+   "key": "C",
+   "rationale": "**<u>Focal nodular hyperplasia</u>** is a regenerative lesion associated with abnormal vascular supply, often with a central scar and ductular reaction.",
+   "perChoice": {
+    "A": "Hepatocellular carcinoma exhibits malignant hepatocellular proliferation.",
+    "B": "Hepatocellular adenoma generally lacks typical portal tracts and ductular reaction.",
+    "C": "Correct. The scar, abnormal vessels, and ductular reaction are typical.",
+    "D": "Cholangiocarcinoma forms malignant biliary epithelial structures."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1490",
+   "edition": "MOCK-RECALLS",
+   "item": 1490,
+   "discipline": "Pathology",
+   "topic": "Hepatic adenoma lack portal tracts benign hepatocyte plates",
+   "stem": "A well-circumscribed hepatic lesion in a young adult consists of bland hepatocyte plates with isolated arteries. Unlike the adjacent liver, the lesion lacks normal portal tracts and native bile ducts. Which benign neoplasm is most consistent?",
+   "choices": {
+    "A": "Hepatocellular adenoma",
+    "B": "Focal nodular hyperplasia",
+    "C": "Bile duct hamartoma",
+    "D": "Cavernous hemangioma"
+   },
+   "key": "A",
+   "rationale": "**<u>Hepatocellular adenoma</u>** is a benign hepatocellular neoplasm commonly lacking normal portal tract architecture.",
+   "perChoice": {
+    "A": "Correct. Bland hepatocellular plates with absent normal portal tracts support adenoma.",
+    "B": "FNH often shows fibrous septa and ductular reaction.",
+    "C": "Bile duct hamartomas are malformed biliary structures.",
+    "D": "Hemangioma is composed of vascular spaces."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1491",
+   "edition": "MOCK-RECALLS",
+   "item": 1491,
+   "discipline": "Pathology",
+   "topic": "Gallbladder adenomyomatosis Rokitansky Aschoff sinuses",
+   "stem": "A cholecystectomy specimen has localized wall thickening containing cyst-like intramural spaces. Microscopy shows benign mucosal invaginations extending deep into a hypertrophied muscular wall. What are these spaces called?",
+   "choices": {
+    "A": "Aschoff bodies",
+    "B": "Rokitansky-Aschoff sinuses",
+    "C": "Luschka ducts",
+    "D": "Bile canaliculi"
+   },
+   "key": "B",
+   "rationale": "**<u>Rokitansky-Aschoff sinuses</u>** are gallbladder mucosal invaginations into the wall and are prominent in adenomyomatosis.",
+   "perChoice": {
+    "A": "Aschoff bodies are rheumatic inflammatory lesions of the heart.",
+    "B": "Correct. Intramural mucosal outpouchings are characteristic.",
+    "C": "Luschka ducts are accessory biliary ductules near the gallbladder bed.",
+    "D": "Bile canaliculi are interhepatocytic channels."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1492",
+   "edition": "MOCK-RECALLS",
+   "item": 1492,
+   "discipline": "Pathology",
+   "topic": "Gallbladder cholesterolosis lamina propria lipid macrophages",
+   "stem": "A gallbladder specimen shows a yellow-speckled mucosal surface contrasting with red-brown background mucosa. Histology reveals lipid-laden macrophages concentrated in the lamina propria without epithelial dysplasia. Which lesion is present?",
+   "choices": {
+    "A": "Acute gangrenous cholecystitis",
+    "B": "Gallbladder adenocarcinoma",
+    "C": "Porcelain gallbladder",
+    "D": "Cholesterolosis"
+   },
+   "key": "D",
+   "rationale": "**<u>Cholesterolosis</u>** consists of cholesterol ester and triglyceride accumulation in gallbladder mucosal macrophages, producing a strawberry-like surface.",
+   "perChoice": {
+    "A": "Gangrenous cholecystitis involves wall necrosis.",
+    "B": "Carcinoma requires malignant epithelial proliferation.",
+    "C": "Porcelain gallbladder refers to wall calcification.",
+    "D": "Correct. Yellow macrophage deposits account for the gross pattern."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1493",
+   "edition": "MOCK-RECALLS",
+   "item": 1493,
+   "discipline": "Pathology",
+   "topic": "Pancreatic serous cystadenoma glycogen rich cuboidal lining",
+   "stem": "A well-defined pancreatic mass contains numerous tiny fluid-filled cysts separated by thin septa, with a central scar. The cysts are lined by bland cuboidal cells with clear glycogen-rich cytoplasm. Which diagnosis is most likely?",
+   "choices": {
+    "A": "Solid pseudopapillary neoplasm",
+    "B": "Mucinous cystic neoplasm",
+    "C": "Pancreatic pseudocyst",
+    "D": "Serous cystadenoma"
+   },
+   "key": "D",
+   "rationale": "**<u>Pancreatic serous cystadenoma</u>** commonly has a microcystic architecture and glycogen-rich clear cuboidal epithelium.",
+   "perChoice": {
+    "A": "Solid pseudopapillary neoplasms typically show solid and pseudopapillary structures.",
+    "B": "Mucinous cystic neoplasms have mucin-producing epithelium and ovarian-type stroma.",
+    "C": "Pseudocysts lack an epithelial lining.",
+    "D": "Correct. The microcysts and clear epithelial lining are characteristic."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1494",
+   "edition": "MOCK-RECALLS",
+   "item": 1494,
+   "discipline": "Pathology",
+   "topic": "Pancreatic mucinous cystic neoplasm ovarian type stroma",
+   "stem": "A multiloculated cystic lesion of the pancreatic tail in a woman contains mucinous fluid. Histology shows mucin-producing epithelium supported by dense spindle-cell stroma expressing progesterone receptors. No communication with the main duct is evident. Which diagnosis fits?",
+   "choices": {
+    "A": "Intraductal papillary mucinous neoplasm",
+    "B": "Mucinous cystic neoplasm",
+    "C": "Serous cystadenoma",
+    "D": "Pancreatic pseudocyst"
+   },
+   "key": "B",
+   "rationale": "**<u>Pancreatic mucinous cystic neoplasm</u>** is defined by mucinous epithelium and ovarian-type stroma.",
+   "perChoice": {
+    "A": "IPMN arises within and communicates with pancreatic ducts.",
+    "B": "Correct. Ovarian-type stroma strongly supports mucinous cystic neoplasm.",
+    "C": "Serous cystadenoma has clear glycogen-rich cells and serous fluid.",
+    "D": "Pseudocysts lack epithelial lining."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1495",
+   "edition": "MOCK-RECALLS",
+   "item": 1495,
+   "discipline": "Biostatistics",
+   "topic": "Brier score probability prediction binary outcomes calculation",
+   "stem": "A binary-outcome prediction model assigns event probabilities of 0.80 and 0.30 to two independent observations. The first event occurs (outcome 1), and the second does not (outcome 0). What is the mean squared error of these probability predictions, also known as the Brier score?",
+   "choices": {
+    "A": "0.065",
+    "B": "0.13",
+    "C": "0.25",
+    "D": "0.55"
+   },
+   "key": "A",
+   "rationale": "**<u>The Brier score</u>** for binary outcomes is the mean of squared differences between predicted probabilities and observed outcomes: [(0.80 − 1)² + (0.30 − 0)²]/2 = 0.065.",
+   "perChoice": {
+    "A": "Correct. The squared errors are 0.04 and 0.09, and their mean is 0.065.",
+    "B": "0.13 is the sum rather than the mean of squared errors.",
+    "C": "0.25 is not the mean of these squared errors.",
+    "D": "0.55 is the mean predicted probability, not the Brier score."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1496",
+   "edition": "MOCK-RECALLS",
+   "item": 1496,
+   "discipline": "Behavioral Science",
+   "topic": "Self handicapping protective excuse anticipated performance",
+   "stem": "Before a challenging examination, a student who fears performing poorly deliberately avoids adequate preparation and later attributes a low score to insufficient study rather than ability. Which self-protective behavioral pattern is illustrated?",
+   "choices": {
+    "A": "Habituation",
+    "B": "Stimulus generalization",
+    "C": "Self-handicapping",
+    "D": "Cognitive reappraisal"
+   },
+   "key": "C",
+   "rationale": "**<u>Self-handicapping</u>** involves creating or claiming obstacles to performance that can provide an alternative explanation for potential failure.",
+   "perChoice": {
+    "A": "Habituation involves diminished response to repeated stimulation.",
+    "B": "Generalization involves similar responding to related stimuli.",
+    "C": "Correct. Deliberately reducing preparation establishes an excuse that protects perceived ability.",
+    "D": "Reappraisal involves changing interpretation rather than creating performance barriers."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

@@ -8905,6 +8905,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-377",
+   "edition": "MOCK-RECALLS",
+   "item": 377,
+   "discipline": "Pharmacology",
+   "topic": "Bacterial topoisomerase inhibition",
+   "stem": "A bactericidal drug stabilizes complexes in which bacterial topoisomerases have cleaved DNA but cannot reseal the strands. Replication forks stall, and chromosomal fragmentation follows. Which antibiotic class has this mechanism?",
+   "choices": {
+    "A": "Glycopeptides",
+    "B": "Macrolides",
+    "C": "Fluoroquinolones",
+    "D": "Sulfonamides"
+   },
+   "key": "C",
+   "rationale": "**<u>Fluoroquinolones</u>** inhibit bacterial DNA gyrase and topoisomerase IV by stabilizing DNA cleavage complexes, disrupting DNA replication and segregation.",
+   "perChoice": {
+    "A": "Glycopeptides inhibit cell-wall synthesis by binding peptidoglycan precursor termini.",
+    "B": "Macrolides inhibit protein synthesis at the 50S ribosomal subunit.",
+    "C": "Fluoroquinolones trap bacterial topoisomerase-DNA cleavage complexes.",
+    "D": "Sulfonamides inhibit dihydropteroate synthase in bacterial folate synthesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-378",
+   "edition": "MOCK-RECALLS",
+   "item": 378,
+   "discipline": "Anatomy",
+   "topic": "Parotid duct course",
+   "stem": "During repair of a cheek laceration, the surgeon finds the salivary duct crossing the lateral surface of the masseter and turning medially toward its oral opening opposite the maxillary second molar. Which muscle does the duct pierce just before entering the oral vestibule?",
+   "choices": {
+    "A": "Orbicularis oris",
+    "B": "Buccinator",
+    "C": "Medial pterygoid",
+    "D": "Zygomaticus major"
+   },
+   "key": "B",
+   "rationale": "The parotid duct travels across the masseter, turns medially, and pierces the **<u>buccinator</u>** before opening into the vestibule opposite the upper second molar.",
+   "perChoice": {
+    "A": "Orbicularis oris encircles the mouth rather than forming the cheek wall traversed by the duct.",
+    "B": "Buccinator forms the muscular cheek wall and is pierced by the parotid duct.",
+    "C": "Medial pterygoid is a muscle of mastication situated deep to the mandibular ramus.",
+    "D": "Zygomaticus major elevates the corner of the mouth and is not the terminal duct's penetrated muscle."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-379",
+   "edition": "MOCK-RECALLS",
+   "item": 379,
+   "discipline": "Physiology",
+   "topic": "Hypothalamic temperature set point",
+   "stem": "During the early phase of a febrile inflammatory response, a person feels cold and shivers despite an already rising core temperature. Cytokine-mediated synthesis of which substance most directly raises the hypothalamic temperature set point?",
+   "choices": {
+    "A": "Histamine",
+    "B": "Leukotriene C4",
+    "C": "Bradykinin",
+    "D": "Prostaglandin E2"
+   },
+   "key": "D",
+   "rationale": "Inflammatory cytokines promote central **<u>prostaglandin E2</u>** production, shifting hypothalamic thermoregulatory set point upward and triggering heat-conserving responses.",
+   "perChoice": {
+    "A": "Histamine contributes to vascular and allergic responses but is not the principal central fever mediator.",
+    "B": "Leukotriene C4 contributes to bronchoconstriction and increased permeability.",
+    "C": "Bradykinin promotes vasodilation, permeability, and pain.",
+    "D": "PGE2 acts in thermoregulatory pathways to raise the temperature set point during fever."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-380",
+   "edition": "MOCK-RECALLS",
+   "item": 380,
+   "discipline": "Microbiology",
+   "topic": "HIV virion maturation",
+   "stem": "Cells infected with a retrovirus continue releasing particles after exposure to an antiretroviral drug. Electron microscopy reveals immature particles, and viral polyproteins remain uncleaved. Which viral protein is directly inhibited?",
+   "choices": {
+    "A": "Protease",
+    "B": "Integrase",
+    "C": "Reverse transcriptase",
+    "D": "Envelope glycoprotein"
+   },
+   "key": "A",
+   "rationale": "HIV **<u>protease</u>** cleaves Gag and Gag-Pol polyproteins during maturation, allowing released particles to become infectious.",
+   "perChoice": {
+    "A": "Protease inhibition leaves structural and enzymatic polyproteins uncleaved.",
+    "B": "Integrase inserts viral DNA into the host chromosome.",
+    "C": "Reverse transcriptase converts viral RNA into DNA earlier in the replication cycle.",
+    "D": "Envelope glycoproteins mediate receptor binding and membrane fusion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-381",
+   "edition": "MOCK-RECALLS",
+   "item": 381,
+   "discipline": "Biochemistry",
+   "topic": "Glycogen branching enzyme deficiency",
+   "stem": "A liver sample from a child with progressive hepatic dysfunction contains abnormal glycogen with long, poorly branched chains. Which catalytic activity is deficient?",
+   "choices": {
+    "A": "Cleavage of alpha-1,4 bonds at nonreducing ends",
+    "B": "Formation of alpha-1,6 branch linkages",
+    "C": "Hydrolysis of alpha-1,6 branch linkages",
+    "D": "Formation of alpha-1,4 glycogen linkages"
+   },
+   "key": "B",
+   "rationale": "Glycogen branching enzyme introduces **<u>alpha-1,6 linkages</u>** to create branches. Deficiency produces poorly branched polyglucosan-like material in glycogen storage disease type IV.",
+   "perChoice": {
+    "A": "Glycogen phosphorylase cleaves alpha-1,4 linkages during glycogen breakdown.",
+    "B": "The branching enzyme transfers a chain segment to create a new alpha-1,6 linkage.",
+    "C": "The debranching enzyme hydrolyzes alpha-1,6 linkages during degradation.",
+    "D": "Glycogen synthase extends alpha-1,4-linked chains rather than forming branches."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-382",
+   "edition": "MOCK-RECALLS",
+   "item": 382,
+   "discipline": "Genetics",
+   "topic": "Recombination frequency and linkage",
+   "stem": "In a testcross involving two linked loci, 180 of 1,200 offspring have recombinant allele combinations, while the remainder have parental combinations. Assuming negligible multiple crossover effects, approximately how far apart are the loci on a genetic map?",
+   "choices": {
+    "A": "15 centimorgans",
+    "B": "6.7 centimorgans",
+    "C": "30 centimorgans",
+    "D": "85 centimorgans"
+   },
+   "key": "A",
+   "rationale": "Recombination frequency = 180/1200 = 0.15. Under the stated approximation, the map distance is **<u>15 centimorgans</u>**.",
+   "perChoice": {
+    "A": "A 15% recombination frequency corresponds approximately to 15 cM.",
+    "B": "6.7 is the inverse of the recombinant fraction, not a map distance.",
+    "C": "30 cM would correspond to approximately 360 recombinant offspring under the simplified calculation.",
+    "D": "85% is the parental fraction, not the recombinant fraction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-383",
+   "edition": "MOCK-RECALLS",
+   "item": 383,
+   "discipline": "Renal Physiology",
+   "topic": "Medullary urea recycling",
+   "stem": "A renal preparation has normal sodium chloride transport in the ascending limb but loses a substantial portion of its inner medullary osmotic gradient when a particular transporter is inhibited. The transporter normally increases urea permeability in response to vasopressin. Where is it located?",
+   "choices": {
+    "A": "Early distal convoluted tubule",
+    "B": "Glomerular capillary endothelium",
+    "C": "Inner medullary collecting duct",
+    "D": "Cortical thick ascending limb"
+   },
+   "key": "C",
+   "rationale": "Vasopressin increases urea permeability in the **<u>inner medullary collecting duct</u>**, facilitating urea recycling and contributing to inner medullary hypertonicity.",
+   "perChoice": {
+    "A": "The early distal convoluted tubule reabsorbs NaCl and is relatively water-impermeable.",
+    "B": "Glomerular endothelium participates in filtration rather than vasopressin-dependent medullary urea recycling.",
+    "C": "UT-A transporters in the inner medullary collecting duct contribute to urea accumulation in the medulla.",
+    "D": "The thick ascending limb primarily establishes part of the gradient through active NaCl transport."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-384",
+   "edition": "MOCK-RECALLS",
+   "item": 384,
+   "discipline": "Pathology",
+   "topic": "Mallory-Denk bodies",
+   "stem": "A liver biopsy shows ballooned hepatocytes containing irregular eosinophilic cytoplasmic inclusions. Immunostaining demonstrates keratins 8 and 18 along with ubiquitin-associated proteins within the inclusions. Which cellular structure is accumulating abnormally?",
+   "choices": {
+    "A": "Glycogen granules",
+    "B": "Mitochondrial ribosomes",
+    "C": "Neutral triglyceride droplets",
+    "D": "Intermediate filament aggregates"
+   },
+   "key": "D",
+   "rationale": "**<u>Mallory-Denk bodies</u>** are cytoplasmic aggregates containing misfolded keratin intermediate filaments and associated proteins, seen in several forms of hepatocellular injury.",
+   "perChoice": {
+    "A": "Glycogen granules contain polysaccharide rather than keratins.",
+    "B": "Mitochondrial ribosomes are intracellular protein synthesis structures.",
+    "C": "Triglyceride droplets produce fatty change but are not the keratin-positive inclusions described.",
+    "D": "Keratins are intermediate filament proteins and accumulate in these inclusions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-385",
+   "edition": "MOCK-RECALLS",
+   "item": 385,
+   "discipline": "Biostatistics",
+   "topic": "Cluster randomization and correlated outcomes",
+   "stem": "Investigators assign entire outpatient clinics, rather than individual patients, to different workflow interventions. They plan sample size calculations using the correlation of outcomes among patients within each clinic. Why is this correlation relevant?",
+   "choices": {
+    "A": "It reduces the effective independent sample size",
+    "B": "It eliminates the need for random allocation",
+    "C": "It makes each outcome statistically independent",
+    "D": "It guarantees balanced clinic characteristics"
+   },
+   "key": "A",
+   "rationale": "In a cluster-randomized trial, outcomes within clusters may be correlated. Positive intracluster correlation **<u>reduces effective independent information</u>**, so sample size and analysis need to account for clustering.",
+   "perChoice": {
+    "A": "Correlated observations provide less independent information than the same number of independent observations.",
+    "B": "Randomization remains important to minimize systematic differences between groups.",
+    "C": "Patients within a cluster may have related outcomes rather than independent ones.",
+    "D": "Randomization does not guarantee exact balance, particularly with few clusters."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-386",
+   "edition": "MOCK-RECALLS",
+   "item": 386,
+   "discipline": "Immunology",
+   "topic": "Delayed-type hypersensitivity",
+   "stem": "After cutaneous exposure to an antigen previously encountered by a sensitized individual, a firm inflammatory reaction develops over approximately 48 hours. Biopsy reveals antigen-responsive T lymphocytes and recruited macrophages rather than prominent immune complex deposition. Which mechanism accounts for this reaction?",
+   "choices": {
+    "A": "IgE-mediated mast-cell activation",
+    "B": "Antibody-mediated complement lysis",
+    "C": "Immune complex-mediated inflammation",
+    "D": "T-cell-mediated delayed hypersensitivity"
+   },
+   "key": "D",
+   "rationale": "**<u>Type IV hypersensitivity</u>** is mediated by sensitized T cells and recruited inflammatory cells, often developing over 24–72 hours.",
+   "perChoice": {
+    "A": "IgE-mediated reactions are typically rapid and involve mast-cell mediators.",
+    "B": "Type II reactions involve antibodies directed against cell-surface or matrix antigens.",
+    "C": "Type III reactions result from deposition of antigen-antibody complexes.",
+    "D": "Sensitized T cells produce the delayed inflammatory response described."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-387",
+   "edition": "MOCK-RECALLS",
+   "item": 387,
+   "discipline": "Endocrinology",
+   "topic": "Insulin and potassium redistribution",
+   "stem": "In a controlled metabolic experiment, extracellular potassium falls shortly after insulin exposure despite unchanged total body potassium and urine potassium excretion. Which cellular change best explains the finding?",
+   "choices": {
+    "A": "Reduced sodium-potassium pump activity",
+    "B": "Increased sodium-potassium pump activity",
+    "C": "Increased potassium leakage from skeletal muscle",
+    "D": "Reduced intracellular potassium uptake"
+   },
+   "key": "B",
+   "rationale": "Insulin stimulates **<u>Na+/K+ ATPase activity</u>**, promoting potassium movement into cells, especially skeletal muscle. This shifts potassium without immediately reducing total body potassium.",
+   "perChoice": {
+    "A": "Reduced pump activity would diminish cellular potassium uptake.",
+    "B": "Increased Na+/K+ ATPase activity moves potassium into cells.",
+    "C": "Increased potassium leakage would raise extracellular potassium.",
+    "D": "Reduced intracellular uptake would oppose the observed fall."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-388",
+   "edition": "MOCK-RECALLS",
+   "item": 388,
+   "discipline": "Anatomy",
+   "topic": "Testicular lymphatic drainage",
+   "stem": "A malignancy confined to the testicular parenchyma spreads first through lymphatics accompanying the gonadal vessels. Which lymph node group most directly receives this drainage in the typical anatomy?",
+   "choices": {
+    "A": "Superficial inguinal nodes",
+    "B": "External iliac nodes",
+    "C": "Lumbar para-aortic nodes",
+    "D": "Presacral nodes"
+   },
+   "key": "C",
+   "rationale": "The testes descend from the posterior abdominal wall and retain lymphatic drainage to **<u>lumbar para-aortic nodes</u>** along the gonadal vessels.",
+   "perChoice": {
+    "A": "Superficial inguinal nodes primarily receive lymph from scrotal skin rather than the testicular parenchyma.",
+    "B": "External iliac nodes receive drainage from several pelvic and lower abdominal structures.",
+    "C": "Lumbar para-aortic nodes receive testicular lymphatic drainage.",
+    "D": "Presacral nodes drain selected pelvic structures rather than the usual primary testicular pathway."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-389",
+   "edition": "MOCK-RECALLS",
+   "item": 389,
+   "discipline": "Hematology",
+   "topic": "Acute ABO-incompatible hemolysis mechanism",
+   "stem": "In a laboratory compatibility experiment, recipient plasma causes rapid lysis of ABO-incompatible donor erythrocytes. Antibody binding activates the terminal complement pathway. Which antibody class commonly initiates this process in the ABO system?",
+   "choices": {
+    "A": "IgA",
+    "B": "IgD",
+    "C": "IgE",
+    "D": "IgM"
+   },
+   "key": "D",
+   "rationale": "Naturally occurring ABO isohemagglutinins are commonly **<u>IgM</u>**, which efficiently activate classical complement and may cause intravascular hemolysis after incompatible transfusion.",
+   "perChoice": {
+    "A": "IgA plays a prominent role in mucosal defense but is not generally the major ABO complement-activating class.",
+    "B": "IgD chiefly functions as a B-cell receptor.",
+    "C": "IgE mediates immediate allergic reactions through mast-cell and basophil activation.",
+    "D": "Pentameric IgM strongly activates classical complement when bound to target antigens."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-390",
+   "edition": "MOCK-RECALLS",
+   "item": 390,
+   "discipline": "Microbiology",
+   "topic": "Device-associated bacterial biofilm",
+   "stem": "Bacteria recovered from the surface of an indwelling medical device form a multicellular community enclosed in a self-produced matrix. Antibiotic susceptibility increases when the organisms are dispersed into individual growing cells, even though their resistance genes have not changed. Which property best accounts for the difference?",
+   "choices": {
+    "A": "Antigenic drift",
+    "B": "Obligate intracellular growth",
+    "C": "Biofilm-associated tolerance",
+    "D": "Stable target-site mutation"
+   },
+   "key": "C",
+   "rationale": "**<u>Biofilms</u>** promote persistence through extracellular matrix, altered local conditions, and heterogeneous metabolic states, which can increase antimicrobial tolerance without inherited resistance mutations.",
+   "perChoice": {
+    "A": "Antigenic drift changes antigenic sequences rather than explaining reversible community-dependent tolerance.",
+    "B": "Obligate intracellular organisms require host cellular environments; the described bacteria grow in a surface community.",
+    "C": "Biofilm-associated physiological and structural changes can reduce susceptibility in situ.",
+    "D": "A stable target mutation would generally remain present after dispersal rather than explaining the reversible effect."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-391",
+   "edition": "MOCK-RECALLS",
+   "item": 391,
+   "discipline": "Pharmacology",
+   "topic": "Adenosine A1 receptor signaling",
+   "stem": "An experimental drug produces a brief slowing of conduction through the atrioventricular node. It activates a Gi-coupled receptor, reducing cAMP and promoting an outward potassium current. Which receptor subtype mediates this nodal action?",
+   "choices": {
+    "A": "Adenosine A1 receptor",
+    "B": "Beta-1 adrenergic receptor",
+    "C": "Muscarinic M3 receptor",
+    "D": "Histamine H2 receptor"
+   },
+   "key": "A",
+   "rationale": "Adenosine activates **<u>A1 receptors</u>** in nodal tissue, decreasing cAMP and increasing potassium conductance, which transiently suppresses AV nodal conduction.",
+   "perChoice": {
+    "A": "A1 receptors are Gi-coupled and mediate the described nodal effects.",
+    "B": "Beta-1 adrenoceptors signal primarily through Gs, tending to increase cardiac activity.",
+    "C": "M3 receptors primarily signal through Gq rather than the described adenosine pathway.",
+    "D": "H2 receptors generally signal through Gs to increase cAMP."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-392",
+   "edition": "MOCK-RECALLS",
+   "item": 392,
+   "discipline": "Physiology",
+   "topic": "Extracellular potassium and resting potential",
+   "stem": "A neuron has high resting membrane permeability to potassium. In an experiment, extracellular potassium concentration is raised moderately while intracellular potassium concentration remains fixed. Which immediate change occurs in the resting membrane potential?",
+   "choices": {
+    "A": "It becomes more negative",
+    "B": "It becomes less negative",
+    "C": "It remains at the original value",
+    "D": "It becomes equal to the sodium equilibrium potential"
+   },
+   "key": "B",
+   "rationale": "Raising extracellular potassium reduces its outward concentration gradient, making the potassium equilibrium potential less negative. The **<u>resting potential depolarizes</u>** when potassium permeability predominates.",
+   "perChoice": {
+    "A": "An increased extracellular K+ concentration makes EK less negative rather than more negative.",
+    "B": "Reduced K+ gradient shifts the resting membrane potential toward a less negative value.",
+    "C": "The potassium equilibrium potential changes with the concentration ratio.",
+    "D": "The resting potential remains influenced chiefly by potassium under the stated permeability conditions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-393",
+   "edition": "MOCK-RECALLS",
+   "item": 393,
+   "discipline": "Genetics",
+   "topic": "Telomerase mechanism",
+   "stem": "A proliferating cell line maintains chromosome ends despite repeated DNA replication. An enzyme uses an intrinsic RNA sequence to add repetitive DNA to the 3′ chromosome terminus. Which biochemical activity does the enzyme possess?",
+   "choices": {
+    "A": "RNA-dependent RNA polymerase",
+    "B": "DNA-dependent RNA polymerase",
+    "C": "RNA-dependent DNA polymerase",
+    "D": "DNA-dependent DNA ligase"
+   },
+   "key": "C",
+   "rationale": "**<u>Telomerase is an RNA-dependent DNA polymerase</u>** (reverse transcriptase) that extends telomeric DNA using its associated RNA template.",
+   "perChoice": {
+    "A": "RNA-dependent RNA polymerases synthesize RNA from RNA templates.",
+    "B": "DNA-dependent RNA polymerases transcribe DNA into RNA.",
+    "C": "Telomerase synthesizes DNA from its RNA template.",
+    "D": "DNA ligase seals breaks in DNA rather than extending the telomere from an RNA template."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-394",
+   "edition": "MOCK-RECALLS",
+   "item": 394,
+   "discipline": "Pathology",
+   "topic": "Atherosclerotic plaque necrotic core",
+   "stem": "A mature arterial plaque contains elongated needle-shaped empty clefts in a necrotic extracellular core. Tissue processing removed the original material from these spaces. Which substance formed the crystals before processing?",
+   "choices": {
+    "A": "Calcium oxalate",
+    "B": "Monosodium urate",
+    "C": "Cystine",
+    "D": "Cholesterol"
+   },
+   "key": "D",
+   "rationale": "Atherosclerotic plaque cores contain lipid and necrotic debris. **<u>Cholesterol crystals</u>** can dissolve during routine histological processing, leaving characteristic clefts.",
+   "perChoice": {
+    "A": "Calcium oxalate is a common urinary stone constituent and can deposit in other contexts; it is not the classic plaque lipid cleft material.",
+    "B": "Monosodium urate crystals occur in gouty deposits.",
+    "C": "Cystine crystals are characteristic of cystinuria.",
+    "D": "Cholesterol crystallization occurs within lipid-rich necrotic plaques."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-395",
+   "edition": "MOCK-RECALLS",
+   "item": 395,
+   "discipline": "Biostatistics",
+   "topic": "Allocation concealment",
+   "stem": "Before enrolling each participant into a randomized study, the recruiter cannot determine what the upcoming group assignment will be. Once the assignment occurs, neither the participant nor investigator is masked to treatment. Which design feature remains present?",
+   "choices": {
+    "A": "Double blinding",
+    "B": "Allocation concealment",
+    "C": "Outcome assessor blinding",
+    "D": "Intention-to-treat analysis"
+   },
+   "key": "B",
+   "rationale": "**<u>Allocation concealment</u>** prevents advance knowledge of the upcoming random assignment during recruitment, reducing selection bias. It is distinct from blinding following assignment.",
+   "perChoice": {
+    "A": "The study explicitly does not mask both participants and investigators after allocation.",
+    "B": "Preventing the recruiter from predicting the next assignment is allocation concealment.",
+    "C": "Outcome assessor blinding is not established by preventing advance knowledge during allocation.",
+    "D": "Intention-to-treat describes analysis according to assigned groups, not the recruitment safeguards."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-396",
+   "edition": "MOCK-RECALLS",
+   "item": 396,
+   "discipline": "Behavioral Science",
+   "topic": "Perceptual illusion",
+   "stem": "A person entering a dimly lit room briefly mistakes a coat hanging on a rack for a person. With improved lighting, the misperception resolves. Which perceptual phenomenon best describes this experience?",
+   "choices": {
+    "A": "Illusion",
+    "B": "Hallucination",
+    "C": "Delusion",
+    "D": "Depersonalization"
+   },
+   "key": "A",
+   "rationale": "An **<u>illusion</u>** is a misinterpretation of an actual external sensory stimulus, whereas a hallucination occurs without a corresponding external stimulus.",
+   "perChoice": {
+    "A": "The real coat is misperceived as another object.",
+    "B": "A hallucination is perception without a corresponding external stimulus.",
+    "C": "A delusion is a fixed false belief rather than a momentary sensory misperception.",
+    "D": "Depersonalization refers to experiences of detachment from oneself."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

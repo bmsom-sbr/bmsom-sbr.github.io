@@ -18505,6 +18505,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-777",
+   "edition": "MOCK-RECALLS",
+   "item": 777,
+   "discipline": "Hematology",
+   "topic": "Erythrocyte band 3 chloride shift",
+   "stem": "A red blood cell traverses a systemic capillary and takes up carbon dioxide from surrounding tissue. Bicarbonate accumulates inside the cell after hydration of carbon dioxide. Which membrane transport process allows bicarbonate to enter the plasma?",
+   "choices": {
+    "A": "Exchange of bicarbonate for chloride",
+    "B": "Exchange of sodium for hydrogen",
+    "C": "Cotransport of potassium and chloride",
+    "D": "Cotransport of sodium and bicarbonate"
+   },
+   "key": "A",
+   "rationale": "**<u>Band 3 anion exchanger</u>** exchanges intracellular bicarbonate for extracellular chloride during carbon dioxide transport in systemic capillaries.",
+   "perChoice": {
+    "A": "Correct. Bicarbonate exits and chloride enters the erythrocyte.",
+    "B": "Sodium–hydrogen exchange contributes to pH regulation but is not the chloride shift.",
+    "C": "Potassium–chloride cotransport participates in cell volume regulation.",
+    "D": "Sodium–bicarbonate cotransport is important in some epithelia but is not the erythrocyte mechanism."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-778",
+   "edition": "MOCK-RECALLS",
+   "item": 778,
+   "discipline": "Histology",
+   "topic": "Urothelial umbrella cell surface adaptation",
+   "stem": "A section of urinary bladder expands during filling without substantial loss of epithelial barrier integrity. Which specialized feature of its superficial cells accommodates bladder distension while maintaining a low-permeability surface?",
+   "choices": {
+    "A": "Motile apical cilia",
+    "B": "Long stereocilia",
+    "C": "Uroplakin-containing membrane plaques",
+    "D": "Keratinized anucleate squames"
+   },
+   "key": "C",
+   "rationale": "**<u>Urothelial umbrella cells</u>** have specialized uroplakin-containing apical plaques and expandable membrane reserves that support a distensible urinary barrier.",
+   "perChoice": {
+    "A": "Motile cilia move fluid or material over certain epithelial surfaces.",
+    "B": "Stereocilia are long nonmotile microvilli found in sites such as the epididymis.",
+    "C": "Correct. Uroplakin plaques and membrane trafficking support barrier integrity during distension.",
+    "D": "Keratinized squames form a protective surface in epidermis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-779",
+   "edition": "MOCK-RECALLS",
+   "item": 779,
+   "discipline": "Immunology",
+   "topic": "Interferon gamma macrophage activation",
+   "stem": "A T cell recognizes an antigen on a macrophage infected with an intracellular organism. The T cell releases a cytokine that enhances the macrophage's microbicidal activity. Which cytokine mediates this effect?",
+   "choices": {
+    "A": "IL-4",
+    "B": "Interferon gamma",
+    "C": "IL-5",
+    "D": "IL-10"
+   },
+   "key": "B",
+   "rationale": "**<u>Interferon gamma</u>** produced by activated Th1 and NK cells promotes classical macrophage activation and enhanced intracellular pathogen killing.",
+   "perChoice": {
+    "A": "IL-4 is associated with Th2 responses and alternative macrophage activation.",
+    "B": "Correct. Interferon gamma activates macrophage antimicrobial mechanisms.",
+    "C": "IL-5 principally promotes eosinophil development and activation.",
+    "D": "IL-10 suppresses several inflammatory macrophage responses."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-780",
+   "edition": "MOCK-RECALLS",
+   "item": 780,
+   "discipline": "Biochemistry",
+   "topic": "Skeletal muscle tropomyosin positional shift",
+   "stem": "An isolated myofibril is exposed to increasing cytosolic calcium. Calcium binds a regulatory protein, allowing myosin heads to access actin. Which structure moves away from the myosin-binding sites on actin?",
+   "choices": {
+    "A": "Titin",
+    "B": "Alpha-actinin",
+    "C": "Nebulin",
+    "D": "Tropomyosin"
+   },
+   "key": "D",
+   "rationale": "**<u>Tropomyosin</u>** moves away from actin's myosin-binding sites when calcium binds troponin C.",
+   "perChoice": {
+    "A": "Titin helps maintain sarcomere organization and passive elasticity.",
+    "B": "Alpha-actinin anchors actin filaments at Z discs.",
+    "C": "Nebulin participates in thin filament organization and length regulation.",
+    "D": "Correct. Tropomyosin displacement permits cross-bridge formation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-781",
+   "edition": "MOCK-RECALLS",
+   "item": 781,
+   "discipline": "Pathology",
+   "topic": "Myositis ossificans zonal maturation",
+   "stem": "A thigh mass develops several weeks after blunt trauma. Imaging shows mature bone along its periphery and a less mineralized center. Biopsy reveals a zonal pattern of bone formation. Which lesion best explains these findings?",
+   "choices": {
+    "A": "Myositis ossificans",
+    "B": "Conventional osteosarcoma",
+    "C": "Lipoma",
+    "D": "Synovial cyst"
+   },
+   "key": "A",
+   "rationale": "**<u>Myositis ossificans</u>** is a benign reactive heterotopic ossification process that characteristically matures from the periphery inward.",
+   "perChoice": {
+    "A": "Correct. Traumatic heterotopic ossification with peripheral maturation is typical.",
+    "B": "Osteosarcoma shows malignant osteoid production and does not typically have this orderly reactive zonation.",
+    "C": "A lipoma is made of mature adipose tissue.",
+    "D": "A synovial cyst contains fluid and lacks zonal bone formation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-782",
+   "edition": "MOCK-RECALLS",
+   "item": 782,
+   "discipline": "Physiology",
+   "topic": "Bronchial venous admixture and alveolar arterial gradient",
+   "stem": "A healthy volunteer has an arterial oxygen tension slightly lower than the oxygen tension in well-ventilated alveoli. A small portion of deoxygenated blood enters the pulmonary veins without undergoing pulmonary capillary gas exchange. Which circulation contributes to this normal venous admixture?",
+   "choices": {
+    "A": "Hepatic portal circulation",
+    "B": "Bronchial circulation",
+    "C": "Cerebral venous circulation",
+    "D": "Renal arterial circulation"
+   },
+   "key": "B",
+   "rationale": "**<u>Bronchial venous drainage</u>** partly enters pulmonary veins directly, contributing to the normal physiologic arterial-alveolar oxygen difference.",
+   "perChoice": {
+    "A": "Portal venous blood drains through the liver into systemic veins.",
+    "B": "Correct. Some bronchial venous drainage enters the pulmonary veins.",
+    "C": "Cerebral venous blood returns via systemic venous channels.",
+    "D": "Renal arterial blood flows to renal capillaries before entering systemic venous return."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-783",
+   "edition": "MOCK-RECALLS",
+   "item": 783,
+   "discipline": "Microbiology",
+   "topic": "Bacterial bile solubility autolysin",
+   "stem": "A microbiology laboratory adds a bile salt reagent to a suspension of alpha-hemolytic gram-positive cocci. The suspension clears because bacterial autolytic enzymes are activated. Which organism is characterized by this result?",
+   "choices": {
+    "A": "Streptococcus pyogenes",
+    "B": "Enterococcus faecalis",
+    "C": "Streptococcus pneumoniae",
+    "D": "Streptococcus agalactiae"
+   },
+   "key": "C",
+   "rationale": "**<u>Streptococcus pneumoniae</u>** is classically bile soluble because bile salts promote autolysin-mediated lysis.",
+   "perChoice": {
+    "A": "S. pyogenes is beta-hemolytic and is not distinguished by bile solubility.",
+    "B": "Enterococci grow in bile-containing media but this does not signify pneumococcal bile solubility.",
+    "C": "Correct. Bile solubility helps distinguish pneumococci from viridans streptococci.",
+    "D": "S. agalactiae is generally identified by other features, including the CAMP reaction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-784",
+   "edition": "MOCK-RECALLS",
+   "item": 784,
+   "discipline": "Pharmacology",
+   "topic": "Plasminogen activator fibrin degradation",
+   "stem": "An enzyme administered to a fibrin-containing clot converts plasminogen to plasmin. Which substrate is then directly degraded by the generated protease?",
+   "choices": {
+    "A": "Prothrombin",
+    "B": "Tissue factor",
+    "C": "Factor VII",
+    "D": "Cross-linked fibrin"
+   },
+   "key": "D",
+   "rationale": "**<u>Fibrinolysis</u>** depends on plasmin-mediated degradation of the fibrin mesh; degradation of cross-linked fibrin releases D-dimer fragments.",
+   "perChoice": {
+    "A": "Prothrombin is a precursor of thrombin, not the principal clot substrate.",
+    "B": "Tissue factor initiates the extrinsic coagulation pathway.",
+    "C": "Factor VII participates in extrinsic coagulation activation.",
+    "D": "Correct. Plasmin degrades fibrin in the clot."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-785",
+   "edition": "MOCK-RECALLS",
+   "item": 785,
+   "discipline": "Anatomy",
+   "topic": "Medial pterygoid mandibular elevation",
+   "stem": "A patient has difficulty forcefully elevating the mandible following injury to a branch of the mandibular division of the trigeminal nerve. Which muscle acts with the masseter to form a sling around the mandibular angle?",
+   "choices": {
+    "A": "Medial pterygoid",
+    "B": "Lateral pterygoid",
+    "C": "Mylohyoid",
+    "D": "Anterior digastric"
+   },
+   "key": "A",
+   "rationale": "**<u>Medial pterygoid</u>** forms a muscular sling with the masseter around the mandibular angle and assists mandibular elevation.",
+   "perChoice": {
+    "A": "Correct. The medial pterygoid and masseter are powerful elevators.",
+    "B": "The lateral pterygoid helps protrude and depress the mandible.",
+    "C": "Mylohyoid elevates the floor of the mouth and assists swallowing.",
+    "D": "The anterior digastric can assist mandibular depression."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-786",
+   "edition": "MOCK-RECALLS",
+   "item": 786,
+   "discipline": "Hematology",
+   "topic": "Hepcidin regulation of ferroportin",
+   "stem": "A patient with a chronic inflammatory disorder has reduced release of stored iron from macrophages into plasma. Which hormone promotes internalization and degradation of the iron exporter responsible for this process?",
+   "choices": {
+    "A": "Erythropoietin",
+    "B": "Transferrin",
+    "C": "Hepcidin",
+    "D": "Thrombopoietin"
+   },
+   "key": "C",
+   "rationale": "**<u>Hepcidin</u>** reduces iron export by binding ferroportin and inducing its internalization and degradation.",
+   "perChoice": {
+    "A": "Erythropoietin stimulates erythroid progenitor survival and proliferation.",
+    "B": "Transferrin transports iron in the plasma.",
+    "C": "Correct. Increased hepcidin limits intestinal iron absorption and macrophage iron release.",
+    "D": "Thrombopoietin regulates megakaryocyte development."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-787",
+   "edition": "MOCK-RECALLS",
+   "item": 787,
+   "discipline": "Neurophysiology",
+   "topic": "Nociceptive C fiber conduction",
+   "stem": "A noxious thermal stimulus evokes an immediate sharp sensation followed by a delayed, diffuse burning sensation. Which type of peripheral sensory axon primarily carries the delayed component?",
+   "choices": {
+    "A": "A-alpha",
+    "B": "C fiber",
+    "C": "A-beta",
+    "D": "A-delta"
+   },
+   "key": "B",
+   "rationale": "**<u>Unmyelinated C fibers</u>** conduct slow, poorly localized burning pain; thinly myelinated A-delta fibers carry rapid sharp pain.",
+   "perChoice": {
+    "A": "A-alpha fibers include motor axons and large proprioceptive afferents.",
+    "B": "Correct. C fibers conduct slowly because of their small diameter and lack of myelin.",
+    "C": "A-beta fibers transmit mainly low-threshold mechanosensory information.",
+    "D": "A-delta fibers mediate rapid, sharp pain."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-788",
+   "edition": "MOCK-RECALLS",
+   "item": 788,
+   "discipline": "Embryology",
+   "topic": "Ductus venosus fetal bypass",
+   "stem": "A fetal vascular study tracks highly oxygenated blood arriving from the placenta via the umbilical vein. Which shunt permits a portion of this blood to bypass hepatic sinusoids and reach the inferior vena cava?",
+   "choices": {
+    "A": "Foramen ovale",
+    "B": "Ductus arteriosus",
+    "C": "Aortic isthmus",
+    "D": "Ductus venosus"
+   },
+   "key": "D",
+   "rationale": "**<u>Ductus venosus</u>** shunts part of the umbilical venous flow toward the inferior vena cava, bypassing hepatic microcirculation.",
+   "perChoice": {
+    "A": "The foramen ovale connects the fetal atria.",
+    "B": "The ductus arteriosus connects pulmonary arterial circulation with the aorta.",
+    "C": "The aortic isthmus is a region of the aorta, not a venous shunt.",
+    "D": "Correct. The ductus venosus allows partial hepatic bypass."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-789",
+   "edition": "MOCK-RECALLS",
+   "item": 789,
+   "discipline": "Molecular Biology",
+   "topic": "Ribosomal peptidyl transferase catalytic RNA",
+   "stem": "A cell-free translation experiment selectively disrupts the catalytic center responsible for peptide bond formation. Which component of the large ribosomal subunit provides this catalytic activity?",
+   "choices": {
+    "A": "Ribosomal RNA",
+    "B": "Initiator transfer RNA",
+    "C": "Messenger RNA",
+    "D": "Aminoacyl-tRNA synthetase"
+   },
+   "key": "A",
+   "rationale": "**<u>Peptidyl transferase</u>** activity is catalyzed principally by ribosomal RNA in the large subunit, making the ribosome a ribozyme.",
+   "perChoice": {
+    "A": "Correct. Large-subunit rRNA catalyzes peptide bond formation.",
+    "B": "Initiator tRNA carries the initial amino acid but is not the ribosomal catalyst.",
+    "C": "mRNA provides the nucleotide template.",
+    "D": "Aminoacyl-tRNA synthetases attach amino acids to their corresponding tRNAs."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-790",
+   "edition": "MOCK-RECALLS",
+   "item": 790,
+   "discipline": "Pharmacology",
+   "topic": "Benztropine striatal transmitter balance",
+   "stem": "A patient who recently began dopamine receptor blockade develops a medication-induced movement disorder characterized by rigidity and tremor. A centrally acting antimuscarinic agent is used to restore neurotransmitter balance in the striatum. Which neurotransmitter's receptor signaling is directly reduced?",
+   "choices": {
+    "A": "Dopamine",
+    "B": "Glutamate",
+    "C": "Gamma-aminobutyric acid",
+    "D": "Acetylcholine"
+   },
+   "key": "D",
+   "rationale": "**<u>Central antimuscarinic activity</u>** reduces cholinergic signaling and can counter the relative cholinergic excess accompanying drug-induced parkinsonism.",
+   "perChoice": {
+    "A": "Dopamine receptor blockade is the precipitating pharmacologic effect, not the target of the antimuscarinic agent.",
+    "B": "Glutamatergic receptors are not directly antagonized.",
+    "C": "GABAergic receptors are not directly antagonized.",
+    "D": "Correct. Muscarinic acetylcholine receptor signaling is blocked."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-791",
+   "edition": "MOCK-RECALLS",
+   "item": 791,
+   "discipline": "Pathology",
+   "topic": "Palisading granuloma rheumatoid nodule",
+   "stem": "An excised subcutaneous nodule over the elbow of a patient with chronic inflammatory polyarthritis contains a central area of fibrinoid necrosis surrounded by palisading histiocytes. Which lesion does this morphology identify?",
+   "choices": {
+    "A": "Gouty tophus",
+    "B": "Lipoma",
+    "C": "Rheumatoid nodule",
+    "D": "Epidermal inclusion cyst"
+   },
+   "key": "C",
+   "rationale": "**<u>Rheumatoid nodules</u>** classically show central fibrinoid necrosis surrounded by palisading macrophages and chronic inflammatory cells.",
+   "perChoice": {
+    "A": "Gouty tophi contain urate crystals with a foreign-body reaction.",
+    "B": "Lipomas are composed of mature adipocytes.",
+    "C": "Correct. This is the characteristic morphology of a rheumatoid nodule.",
+    "D": "An epidermal inclusion cyst contains keratin within a squamous epithelial lining."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-792",
+   "edition": "MOCK-RECALLS",
+   "item": 792,
+   "discipline": "Cell Biology",
+   "topic": "Lysosomal targeting mannose 6 phosphate recognition",
+   "stem": "A newly synthesized acid hydrolase travels through the Golgi apparatus and is marked for transport to an endosomal compartment. Which molecular tag is recognized by receptors that direct the enzyme toward lysosomes?",
+   "choices": {
+    "A": "KDEL",
+    "B": "Mannose-6-phosphate",
+    "C": "N-terminal myristate",
+    "D": "Glycosylphosphatidylinositol"
+   },
+   "key": "B",
+   "rationale": "**<u>Mannose-6-phosphate</u>** directs many soluble lysosomal hydrolases to endosomes through mannose-6-phosphate receptors.",
+   "perChoice": {
+    "A": "KDEL is an endoplasmic reticulum retrieval signal.",
+    "B": "Correct. Mannose-6-phosphate is the lysosomal sorting tag.",
+    "C": "Myristoylation can target proteins to membranes.",
+    "D": "GPI anchors link proteins to the extracellular face of cell membranes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-793",
+   "edition": "MOCK-RECALLS",
+   "item": 793,
+   "discipline": "Endocrinology",
+   "topic": "Adrenal zona reticularis steroid output",
+   "stem": "An adrenal cortical cell is identified in the innermost cortical zone adjacent to the medulla. Its steroidogenic profile favors production of which hormone?",
+   "choices": {
+    "A": "Dehydroepiandrosterone",
+    "B": "Aldosterone",
+    "C": "Epinephrine",
+    "D": "Cortisol"
+   },
+   "key": "A",
+   "rationale": "**<u>Zona reticularis</u>** primarily produces adrenal androgen precursors such as DHEA.",
+   "perChoice": {
+    "A": "Correct. DHEA is a major androgen precursor produced by the zona reticularis.",
+    "B": "Aldosterone is produced primarily by the zona glomerulosa.",
+    "C": "Epinephrine is produced by adrenal medullary chromaffin cells.",
+    "D": "Cortisol is produced primarily by the zona fasciculata."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-794",
+   "edition": "MOCK-RECALLS",
+   "item": 794,
+   "discipline": "Biochemistry",
+   "topic": "Ferritin intracellular iron storage",
+   "stem": "A cell takes up more iron than it immediately requires for metabolic reactions. Which protein sequesters excess iron in a soluble intracellular storage complex?",
+   "choices": {
+    "A": "Transcobalamin",
+    "B": "Haptoglobin",
+    "C": "Albumin",
+    "D": "Ferritin"
+   },
+   "key": "D",
+   "rationale": "**<u>Ferritin</u>** stores iron in a soluble and relatively bioavailable intracellular form.",
+   "perChoice": {
+    "A": "Transcobalamin transports vitamin B12.",
+    "B": "Haptoglobin binds free hemoglobin in plasma.",
+    "C": "Albumin transports diverse plasma ligands but is not the principal intracellular iron storage complex.",
+    "D": "Correct. Ferritin safely stores iron within cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-795",
+   "edition": "MOCK-RECALLS",
+   "item": 795,
+   "discipline": "Biostatistics",
+   "topic": "Nondifferential binary exposure misclassification",
+   "stem": "In a cohort study with a binary exposure and a binary outcome, occasional exposure recording errors occur independently of the true outcome and are equally likely across outcome groups. What type of measurement bias is illustrated?",
+   "choices": {
+    "A": "Recall-dependent differential misclassification",
+    "B": "Selection bias",
+    "C": "Nondifferential exposure misclassification",
+    "D": "Verification bias"
+   },
+   "key": "C",
+   "rationale": "**<u>Nondifferential exposure misclassification</u>** occurs when exposure classification accuracy does not depend on outcome status.",
+   "perChoice": {
+    "A": "Differential misclassification would vary with outcome status.",
+    "B": "Selection bias concerns systematic differences in participation or retention.",
+    "C": "Correct. Exposure classification error is independent of outcome.",
+    "D": "Verification bias arises when reference-standard testing depends on other test results."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-796",
+   "edition": "MOCK-RECALLS",
+   "item": 796,
+   "discipline": "Behavioral Science",
+   "topic": "Response shift in self reported quality of life",
+   "stem": "A patient rates quality of life as 8 out of 10 both before and after developing a chronic physical limitation. On interview, the patient explains that the meaning of a good quality of life has changed substantially since the diagnosis. Which measurement phenomenon best describes this change in internal standards?",
+   "choices": {
+    "A": "Practice effect",
+    "B": "Response shift",
+    "C": "Recall decay",
+    "D": "Regression to the mean"
+   },
+   "key": "B",
+   "rationale": "**<u>Response shift</u>** refers to a change in internal standards, values, or conceptualization of a patient-reported construct.",
+   "perChoice": {
+    "A": "Practice effects reflect improvement from repeated engagement with a test.",
+    "B": "Correct. The patient's internal standard for interpreting the scale has changed.",
+    "C": "Recall decay refers to loss of remembered information with time.",
+    "D": "Regression to the mean refers to extreme observations tending to be less extreme on repeat measurement."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

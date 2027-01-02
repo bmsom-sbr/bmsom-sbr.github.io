@@ -1495,6 +1495,83 @@
       });
       sb.usm = out;
       if (SB === sb && SUBJ === subj && mounted && S.tab === 'sbr') { hydrateHistory(); all(); }
+      umixMore(sb, subj, byName, n);
+    });
+  }
+  /* Jan 2 (Peaches): "usmle will include all questions from the 3 banks that
+     are applicable". samplex-usmle/links-v1.json lists, per subject concept,
+     the NBMSOM (NB) and Mock Recalls (MR) questions that fit it, by id only.
+     The questions themselves come from the same feed the USMLE hub uses. */
+  var UMX2 = null, FEEDS = {};
+  function umixLinks(done) {
+    if (UMX2) return UMX2.data !== undefined ? done(UMX2.data) : UMX2.wait.push(done);
+    UMX2 = { wait: [done] };
+    var fin = function (d) { UMX2.data = d; UMX2.wait.splice(0).forEach(function (cb) { cb(d); }); };
+    try { fetch('samplex-usmle/links-v1.json?v=' + UMIX_VER, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(fin, function () { fin(null); }); } catch (e) { fin(null); }
+  }
+  var umxId = function (x) { return String(x || '').replace(/^(NBMSOM-|MOCKREC-)/i, ''); };
+  function feedLoad(k) {
+    if (FEEDS[k]) return FEEDS[k];
+    var method = k === 'NB' ? 'getNbmsomPublicBankPage' : 'getMockRecallsPublicBankPage', bank = k === 'NB' ? 'nbmsom-public-complete' : 'mock-recalls-public-complete';
+    var call = window.__bmsomCallServer, map = {};
+    var page = function (off, tries) {
+      return call(method, [off, 400]).then(function (r) {
+        if (!r || r.bank !== bank || !Array.isArray(r.items)) throw Error('feed');
+        r.items.forEach(function (x) { if (x && x.id) { map[umxId(x.id)] = x; if (x.canonicalId) map[umxId(x.canonicalId)] = x; } });
+        return r;
+      }, function (e) { if (tries < 2) return page(off, tries + 1); throw e; });
+    };
+    var p = typeof call !== 'function' ? Promise.resolve(map) : page(0, 0).then(function (r) {
+      var offs = []; for (var o = 400; o < (r.total || 0); o += 400) offs.push(o);
+      var next = function () { var o = offs.shift(); return o === undefined ? null : page(o, 0).then(next); };
+      return Promise.all([next(), next(), next()]).then(function () { return map; });
+    });
+    if (k === 'MR') p = Promise.all([p.catch(function () { return map; }), fetch('/usmle/data/mock-recalls-v1.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })]).then(function (a) {
+      var m = a[0] || {}; ((a[1] && a[1].items) || []).forEach(function (x) { if (x && x.id && !m[x.id]) m[x.id] = x; }); return m;
+    });
+    FEEDS[k] = p.catch(function () { delete FEEDS[k]; return {}; });
+    return FEEDS[k];
+  }
+  function umxRaw(e, x, subj, lesson) {
+    var stem = x.stem, ch = x.choices, key = String(x.key || '').toUpperCase(), cor = e.x;
+    if (cor && typeof cor === 'object') {
+      if (typeof cor.stem === 'string' && cor.stem.trim()) stem = cor.stem;
+      if (cor.choices && typeof cor.choices === 'object') { var c2 = cor.replaceChoices ? Object.assign({}, cor.choices) : Object.assign({}, ch, cor.choices); if (c2[key]) ch = c2; }
+    }
+    if (typeof stem !== 'string' || !stem.trim() || !ch || !ch[key]) return null;
+    var choices = {}; Object.keys(ch).sort().forEach(function (L) { if (/^[A-K]$/.test(L) && typeof ch[L] === 'string' && ch[L].trim()) choices[L] = ch[L]; });
+    if (!choices[key] || Object.keys(choices).length < 2) return null;
+    var why = {}, pc = e.pc && e.pc.k === key && e.pc.pc;
+    Object.keys(choices).forEach(function (L) { var t = x.perChoice && x.perChoice[L] || pc && pc[L] || ''; if (typeof t === 'string' && t.trim()) why[L] = t; });
+    var rat = typeof x.rationale === 'string' && x.rationale.trim() ? x.rationale : (typeof x.explanation === 'string' ? x.explanation : '') || why[key] || '';
+    return { id: (e.b === 'NB' ? 'USNB-' : 'USMR-') + e.i, subject: subj, topic: lesson, stem: stem, choices: choices, correctAnswer: key, correctAnswerText: choices[key],
+      rationale: rat, choiceRationales: why, questionType: 'MULTIPLE_CHOICE', questionBankCategory: 'USMLE', assessmentLabel: e.b === 'NB' ? 'NBMSOM' : 'Mock Recalls',
+      referenceImages: (e.f || []).map(function (f) { return { fileId: f, imageType: 'QUESTION_FIGURE' }; }) };
+  }
+  function umixMore(sb, subj, byName, n0) {
+    umixLinks(function (d) {
+      var g = d && d.subjects && d.subjects[subj]; if (!g || SB !== sb) return;
+      var need = {}; Object.keys(g).forEach(function (L) { Object.keys(g[L]).forEach(function (c) { g[L][c].forEach(function (e) { need[e.b] = 1; }); }); });
+      Promise.all(['NB', 'MR'].map(function (k) { return need[k] ? feedLoad(k) : Promise.resolve({}); })).then(function (maps) {
+        if (SB !== sb || !sb.usm) return;
+        var F = { NB: maps[0], MR: maps[1] }, add = [], n = n0 || 0, have = {};
+        sb.usm.forEach(function (q) { have[q.id] = 1; });
+        Object.keys(g).forEach(function (lesson) { Object.keys(g[lesson]).forEach(function (name) {
+          var c = byName[lesson + '\u0001' + name]; if (!c) return;
+          g[lesson][name].forEach(function (e) {
+            var x = F[e.b] && F[e.b][e.i]; if (!x) return;
+            var raw; try { raw = umxRaw(e, x, subj, lesson); } catch (er) { raw = null; }
+            if (!raw || have[raw.id]) return; have[raw.id] = 1;
+            var q = prep(raw, 3e6 + n++, subj);
+            q.usm = true; q.cl = c; q.dg = q.id; q.ry = -1; q.rs = null; q.rc = '';
+            q.yr = '\uD83E\uDE7A ' + (e.b === 'NB' ? 'NBMSOM' : 'Mock Recalls'); q.ex = (e.b === 'NB' ? 'NBMSOM' : 'Mock Recalls') + ' question on this concept'; q.exRaw = ''; q.sf = 'USMLE'; q.src = 'USMLE';
+            add.push(q);
+          });
+        }); });
+        if (!add.length) return;
+        sb.usm = sb.usm.concat(add);
+        if (SB === sb && SUBJ === subj && mounted && S.tab === 'sbr' && S.umix) { hydrateHistory(); all(); }
+      });
     });
   }
   /* Retry account session adoption after the generated source settles, even
@@ -1705,7 +1782,7 @@
     h += '<div class="sxOlTools"><button type="button" data-sxvm="1" class="s-sbr' + (S.vm ? ' s-on' : '') + '" aria-pressed="' + (S.vm ? 'true' : 'false') + '" aria-label="SBR mode ' + (S.vm ? 'on' : 'off') + '" title="SBR mode: each new round shows a variation of each samplex question' + (vmN ? ' (' + vmN + ' variations)' : '') + '; miss one and the next round brings the next variation or the original, and a question is mastered only when the original and all its variations are right after the last miss">SBR</button>' +
       '<button type="button" data-sxqsh="1" class="' + (S.qsh ? 's-on' : '') + '" aria-pressed="' + (S.qsh ? 'true' : 'false') + '" aria-label="Shuffle ' + (S.qsh ? 'on' : 'off') + '" title="Mix the questions inside each concept into a random order">Shuffle</button>' +
       '<button type="button" data-sxsrs="1" class="' + (S.qsrs ? 's-on' : '') + '" aria-pressed="' + (S.qsrs ? 'true' : 'false') + '" aria-label="SRS order ' + (S.qsrs ? 'on' : 'off') + '" title="Inside each concept: questions you got wrong last time first, then the ones you have missed most, then new ones, then the ones you got right, oldest first">SRS</button>' +
-      (UMIX_SUBJ[SUBJ] && !year3Subject(SUBJ) ? '<button type="button" data-sxumix="1" class="s-umix' + (S.umix ? ' s-on' : '') + '" aria-pressed="' + (S.umix ? 'true' : 'false') + '" aria-label="USMLE ' + (S.umix ? 'on' : 'off') + '" title="Add related questions from your USMLE bank at the end of each concept they fit; with Shuffle on they mix in">USMLE' + (S.umix && SB.usm ? ' · ' + SB.usm.length : '') + '</button>' : '') +
+      (UMIX_SUBJ[SUBJ] && !year3Subject(SUBJ) ? '<button type="button" data-sxumix="1" class="s-umix' + (S.umix ? ' s-on' : '') + '" aria-pressed="' + (S.umix ? 'true' : 'false') + '" aria-label="USMLE ' + (S.umix ? 'on' : 'off') + '" title="Add related questions from the USMLE Question Bank, NBMSOM and Mock Recalls at the end of each concept they fit; with Shuffle on they mix in">USMLE' + (S.umix && SB.usm ? ' · ' + SB.usm.length : '') + '</button>' : '') +
       '<button type="button" data-sxcram="1" class="' + (S.cram ? 's-on' : '') + '" aria-pressed="' + (S.cram ? 'true' : 'false') + '" aria-label="Cram ' + (S.cram ? 'on' : 'off') + '" title="Cram: only the questions asked in the batch 2029 and 2028 samplex">Cram</button>' + '</div>';
     /* Lessons sit under their shifting (the lesson's own shift from the
        subject's lesson list, the 2028 samplex split), shown as headings. */

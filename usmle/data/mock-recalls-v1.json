@@ -30025,6 +30025,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1257",
+   "edition": "MOCK-RECALLS",
+   "item": 1257,
+   "discipline": "Physiology",
+   "topic": "Osteoprotegerin soluble RANKL decoy receptor",
+   "stem": "In a bone culture, osteoblasts release a soluble protein that sequesters a ligand required for differentiation of osteoclast precursors. Osteoclast formation decreases despite normal numbers of precursors. Which protein accounts for this effect?",
+   "choices": {
+    "A": "Osteocalcin",
+    "B": "Osteoprotegerin",
+    "C": "Sclerostin",
+    "D": "Cathepsin K"
+   },
+   "key": "B",
+   "rationale": "**<u>Osteoprotegerin</u>** binds RANKL as a soluble decoy receptor, limiting activation of RANK and differentiation of osteoclast precursors.",
+   "perChoice": {
+    "A": "Osteocalcin is a noncollagenous bone matrix protein.",
+    "B": "Correct. Osteoprotegerin neutralizes RANKL.",
+    "C": "Sclerostin inhibits Wnt signaling and bone formation.",
+    "D": "Cathepsin K participates in osteoclast matrix degradation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1258",
+   "edition": "MOCK-RECALLS",
+   "item": 1258,
+   "discipline": "Histology",
+   "topic": "Osteocyte lacunar canalicular nutrient transport",
+   "stem": "A mineralized bone section shows mature cells enclosed in small cavities. Fine channels extend from these cavities and contain cell processes that communicate with neighboring cells. What are these channels called?",
+   "choices": {
+    "A": "Haversian canals",
+    "B": "Howship lacunae",
+    "C": "Volkmann canals",
+    "D": "Canaliculi"
+   },
+   "key": "D",
+   "rationale": "**<u>Canaliculi</u>** connect osteocyte lacunae through interconnecting cellular processes and enable communication and nutrient exchange within mineralized bone.",
+   "perChoice": {
+    "A": "Haversian canals contain vessels and nerves in osteons.",
+    "B": "Howship lacunae are bone resorption bays.",
+    "C": "Volkmann canals connect vascular channels across osteons.",
+    "D": "Correct. Canaliculi contain osteocyte processes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1259",
+   "edition": "MOCK-RECALLS",
+   "item": 1259,
+   "discipline": "Pathology",
+   "topic": "Osteopetrosis marrow cavity reduction extramedullary hematopoiesis",
+   "stem": "A child has diffusely dense bones on radiographs and enlargement of the liver and spleen. Bone marrow space is markedly reduced as a result of impaired resorption of primary bone. Which process most directly explains the organ enlargement?",
+   "choices": {
+    "A": "Increased deposition of circulating immune complexes",
+    "B": "Malignant infiltration of visceral organs",
+    "C": "Compensatory extramedullary hematopoiesis",
+    "D": "Excessive storage of glycogen in hepatocytes"
+   },
+   "key": "C",
+   "rationale": "**<u>Osteopetrosis</u>** involves defective osteoclastic resorption, which can compromise marrow space and force hematopoiesis to occur in the liver and spleen.",
+   "perChoice": {
+    "A": "Immune complex deposition does not follow directly from loss of marrow space.",
+    "B": "Organ enlargement can occur without malignancy.",
+    "C": "Correct. Extramedullary hematopoiesis compensates for limited bone marrow capacity.",
+    "D": "Glycogen storage does not explain the link to marrow crowding."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1260",
+   "edition": "MOCK-RECALLS",
+   "item": 1260,
+   "discipline": "Anatomy",
+   "topic": "Thumb metacarpophalangeal ulnar collateral ligament pinch stability",
+   "stem": "A fall forcibly abducts the thumb at its metacarpophalangeal joint. On examination, radial deviation of the proximal phalanx produces excessive valgus laxity, and pinching is unstable. Which structure has been damaged?",
+   "choices": {
+    "A": "Ulnar collateral ligament of the thumb",
+    "B": "Transverse carpal ligament",
+    "C": "Palmar radiocarpal ligament",
+    "D": "Radial collateral ligament of the thumb"
+   },
+   "key": "A",
+   "rationale": "**<u>The ulnar collateral ligament</u>** stabilizes the thumb metacarpophalangeal joint against valgus stress and is important for pinch stability.",
+   "perChoice": {
+    "A": "Correct. The injured ligament is located along the ulnar side of the thumb MCP joint.",
+    "B": "The transverse carpal ligament forms the roof of the carpal tunnel.",
+    "C": "Palmar radiocarpal ligaments stabilize the wrist.",
+    "D": "The radial collateral ligament lies on the opposite side."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1261",
+   "edition": "MOCK-RECALLS",
+   "item": 1261,
+   "discipline": "Anatomy",
+   "topic": "Recurrent median motor branch thumb opposition",
+   "stem": "Following a localized injury near the thenar eminence, a patient has difficulty rotating the thumb metacarpal to bring the thumb pad toward the pad of the little finger. Sensation over the digits remains normal. Which nerve branch is most likely affected?",
+   "choices": {
+    "A": "Posterior interosseous nerve",
+    "B": "Superficial branch of radial nerve",
+    "C": "Dorsal cutaneous branch of ulnar nerve",
+    "D": "Recurrent branch of median nerve"
+   },
+   "key": "D",
+   "rationale": "**<u>The recurrent motor branch of the median nerve</u>** innervates opponens pollicis and most thenar musculature; a selective lesion can impair thumb opposition without digital sensory loss.",
+   "perChoice": {
+    "A": "Posterior interosseous nerve supplies posterior forearm extensors.",
+    "B": "The superficial radial branch is predominantly sensory.",
+    "C": "This ulnar branch provides cutaneous sensation.",
+    "D": "Correct. This branch supplies opponens pollicis and other thenar muscles."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1262",
+   "edition": "MOCK-RECALLS",
+   "item": 1262,
+   "discipline": "Histology",
+   "topic": "Fibrocartilage type I collagen tensile load meniscus",
+   "stem": "A section from a knee meniscus contains chondrocytes arranged in rows between thick eosinophilic collagen bundles. The matrix permits resistance to both compression and tensile stress. Which collagen type predominates in the thick bundles?",
+   "choices": {
+    "A": "Type I",
+    "B": "Type IV",
+    "C": "Type III",
+    "D": "Type VII"
+   },
+   "key": "A",
+   "rationale": "**<u>Fibrocartilage</u>** contains prominent type I collagen bundles alongside cartilage-associated matrix components, providing tensile strength.",
+   "perChoice": {
+    "A": "Correct. Type I collagen provides tensile resistance in fibrocartilage.",
+    "B": "Type IV forms network structures in basement membranes.",
+    "C": "Type III is characteristic of reticular fibers.",
+    "D": "Type VII forms anchoring fibrils at epithelial basement membranes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1263",
+   "edition": "MOCK-RECALLS",
+   "item": 1263,
+   "discipline": "Anatomy",
+   "topic": "Anterior cruciate ligament tibial translation constraint",
+   "stem": "During an examination of a flexed knee, the tibia is translated anteriorly relative to the femur much farther than on the opposite side. Which intra-articular structure normally provides the principal restraint to this motion?",
+   "choices": {
+    "A": "Posterior cruciate ligament",
+    "B": "Anterior cruciate ligament",
+    "C": "Transverse ligament of the knee",
+    "D": "Oblique popliteal ligament"
+   },
+   "key": "B",
+   "rationale": "**<u>The anterior cruciate ligament</u>** restrains anterior translation of the tibia relative to the femur and contributes to rotational stability.",
+   "perChoice": {
+    "A": "The PCL principally restrains posterior tibial translation.",
+    "B": "Correct. The ACL resists the tested displacement.",
+    "C": "The transverse ligament links the anterior meniscal horns.",
+    "D": "The oblique popliteal ligament reinforces the posterior capsule."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1264",
+   "edition": "MOCK-RECALLS",
+   "item": 1264,
+   "discipline": "Pathology",
+   "topic": "Osteoid osteoma nidus woven trabeculae osteoblast rimming",
+   "stem": "A young adult has focal night-time thigh pain and imaging shows a small radiolucent cortical nidus surrounded by substantial reactive sclerosis. Which microscopic finding best characterizes the nidus?",
+   "choices": {
+    "A": "Sheets of uniform small round cells",
+    "B": "Malignant cartilage-forming lobules",
+    "C": "Interlacing osteoid and woven bone rimmed by osteoblasts",
+    "D": "Numerous large multinucleated giant cells in diffuse stroma"
+   },
+   "key": "C",
+   "rationale": "**<u>Osteoid osteoma</u>** has a small nidus of osteoid and woven bone, commonly rimmed by osteoblasts in vascular connective tissue, with surrounding reactive sclerosis.",
+   "perChoice": {
+    "A": "Small round cells suggest a different tumor such as Ewing sarcoma.",
+    "B": "Malignant cartilage formation suggests chondrosarcoma.",
+    "C": "Correct. Osteoid and osteoblast-rimmed woven bone characterize the nidus.",
+    "D": "Diffuse giant cells suggest giant cell tumor of bone."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1265",
+   "edition": "MOCK-RECALLS",
+   "item": 1265,
+   "discipline": "Physiology",
+   "topic": "Sclerostin osteocyte inhibition LRP5 LRP6 Wnt",
+   "stem": "In an experimental bone model, osteocyte-derived sclerostin binds Wnt coreceptors on osteoblast-lineage cells. Which immediate effect is expected in these cells?",
+   "choices": {
+    "A": "Reduced canonical Wnt signaling",
+    "B": "Increased RANK receptor activation",
+    "C": "Increased vitamin D receptor transcriptional activity",
+    "D": "Increased calcitonin receptor stimulation"
+   },
+   "key": "A",
+   "rationale": "**<u>Sclerostin</u>** binds LRP5/6 and inhibits canonical Wnt signaling, thereby suppressing osteoblast-mediated bone formation.",
+   "perChoice": {
+    "A": "Correct. Sclerostin decreases Wnt/β-catenin signaling.",
+    "B": "RANK is principally involved in osteoclast differentiation.",
+    "C": "Vitamin D receptor activation is not its direct target.",
+    "D": "Calcitonin receptors act mainly on osteoclasts."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1266",
+   "edition": "MOCK-RECALLS",
+   "item": 1266,
+   "discipline": "Microbiology",
+   "topic": "Staphylococcus aureus protein A immunoglobulin Fc orientation",
+   "stem": "A bacterium expresses a surface protein that binds IgG in an orientation that interferes with efficient Fc receptor recognition by phagocytes. Which virulence factor mediates this effect in Staphylococcus aureus?",
+   "choices": {
+    "A": "Coagulase",
+    "B": "Panton-Valentine leukocidin",
+    "C": "Hyaluronidase",
+    "D": "Protein A"
+   },
+   "key": "D",
+   "rationale": "**<u>Protein A</u>** binds the Fc region of selected IgG subclasses and can impair opsonization and phagocytic recognition.",
+   "perChoice": {
+    "A": "Coagulase promotes fibrin formation.",
+    "B": "Leukocidin can injure leukocytes.",
+    "C": "Hyaluronidase degrades hyaluronic acid.",
+    "D": "Correct. Protein A binds IgG Fc regions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1267",
+   "edition": "MOCK-RECALLS",
+   "item": 1267,
+   "discipline": "Anatomy",
+   "topic": "Gluteus maximus inferior gluteal nerve stair climbing",
+   "stem": "A patient can abduct the hip normally but has difficulty rising from a seated position and climbing stairs because powerful hip extension is impaired. Which nerve supplies the principal muscle responsible for this deficit?",
+   "choices": {
+    "A": "Superior gluteal nerve",
+    "B": "Inferior gluteal nerve",
+    "C": "Obturator nerve",
+    "D": "Femoral nerve"
+   },
+   "key": "B",
+   "rationale": "**<u>The inferior gluteal nerve</u>** supplies gluteus maximus, which is important in powerful hip extension during activities such as rising and stair climbing.",
+   "perChoice": {
+    "A": "Superior gluteal nerve supplies abductors including gluteus medius and minimus.",
+    "B": "Correct. Inferior gluteal nerve supplies gluteus maximus.",
+    "C": "Obturator nerve chiefly serves thigh adductors.",
+    "D": "Femoral nerve supplies anterior thigh muscles."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1268",
+   "edition": "MOCK-RECALLS",
+   "item": 1268,
+   "discipline": "Pharmacology",
+   "topic": "Colchicine tubulin inhibition neutrophil migration",
+   "stem": "An anti-inflammatory compound used for crystal-associated inflammation binds tubulin and disrupts microtubule assembly. Which cellular activity is most directly reduced by this action?",
+   "choices": {
+    "A": "Complement C3 proteolytic cleavage",
+    "B": "Cyclooxygenase conversion of arachidonic acid",
+    "C": "Neutrophil migration and activation",
+    "D": "Xanthine oxidase conversion of hypoxanthine"
+   },
+   "key": "C",
+   "rationale": "**<u>Colchicine</u>** disrupts microtubule dynamics and suppresses neutrophil trafficking and inflammatory activation.",
+   "perChoice": {
+    "A": "Complement proteolysis is not the direct target.",
+    "B": "COX is inhibited by nonsteroidal anti-inflammatory drugs.",
+    "C": "Correct. Microtubule disruption limits several neutrophil functions.",
+    "D": "Xanthine oxidase is inhibited by allopurinol and febuxostat."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1269",
+   "edition": "MOCK-RECALLS",
+   "item": 1269,
+   "discipline": "Pathology",
+   "topic": "Osteochondroma marrow continuity cartilage cap",
+   "stem": "Radiographs demonstrate a metaphyseal bony projection directed away from the adjacent joint. Its cortex and medullary cavity are continuous with those of the underlying bone, and the tip is covered by a cartilage cap. Which lesion best explains these findings?",
+   "choices": {
+    "A": "Osteoid osteoma",
+    "B": "Enchondroma",
+    "C": "Osteochondroma",
+    "D": "Chondroblastoma"
+   },
+   "key": "C",
+   "rationale": "**<u>Osteochondroma</u>** is a cartilage-capped bony exostosis characterized by continuity of its cortex and medullary cavity with the parent bone.",
+   "perChoice": {
+    "A": "Osteoid osteoma is a small osteoid-producing nidus.",
+    "B": "Enchondroma is an intramedullary cartilage lesion.",
+    "C": "Correct. Medullary and cortical continuity plus a cartilage cap are characteristic.",
+    "D": "Chondroblastoma usually arises within the epiphysis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1270",
+   "edition": "MOCK-RECALLS",
+   "item": 1270,
+   "discipline": "Physiology",
+   "topic": "Muscle glycogen phosphorylase AMP regulation",
+   "stem": "When an isolated skeletal muscle begins vigorous contraction, intracellular AMP increases and rapidly stimulates breakdown of glycogen without requiring new enzyme synthesis. Which enzyme is directly activated allosterically by AMP in skeletal muscle?",
+   "choices": {
+    "A": "Glycogen phosphorylase b",
+    "B": "Glycogen synthase",
+    "C": "Glucose-6-phosphatase",
+    "D": "Phosphoglucomutase"
+   },
+   "key": "A",
+   "rationale": "**<u>Muscle glycogen phosphorylase b</u>** is activated allosterically by AMP during energy demand, promoting glycogen breakdown.",
+   "perChoice": {
+    "A": "Correct. AMP signals low energy and activates muscle phosphorylase b.",
+    "B": "Glycogen synthase produces glycogen.",
+    "C": "Skeletal muscle lacks significant glucose-6-phosphatase activity.",
+    "D": "Phosphoglucomutase interconverts glucose-1-phosphate and glucose-6-phosphate."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1271",
+   "edition": "MOCK-RECALLS",
+   "item": 1271,
+   "discipline": "Anatomy",
+   "topic": "Hand lumbrical combined MCP flexion IP extension",
+   "stem": "A rehabilitation exercise asks a patient to simultaneously flex the metacarpophalangeal joints and extend the interphalangeal joints of the fingers. Which muscle group inserts into the extensor expansion and contributes prominently to this action?",
+   "choices": {
+    "A": "Extensor carpi radialis muscles",
+    "B": "Lumbricals",
+    "C": "Flexor digitorum profundus",
+    "D": "Extensor pollicis longus"
+   },
+   "key": "B",
+   "rationale": "**<u>Lumbricals</u>** arise from flexor digitorum profundus tendons and insert into extensor expansions, permitting MCP flexion with IP extension.",
+   "perChoice": {
+    "A": "These muscles act primarily at the wrist.",
+    "B": "Correct. Lumbricals combine MCP flexion and IP extension.",
+    "C": "Flexor digitorum profundus flexes the distal IP joints.",
+    "D": "Extensor pollicis longus extends the thumb."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1272",
+   "edition": "MOCK-RECALLS",
+   "item": 1272,
+   "discipline": "Histology",
+   "topic": "Skeletal muscle satellite cell regeneration basal lamina",
+   "stem": "After a minor skeletal muscle injury, surviving cells between the myofiber sarcolemma and its external basal lamina proliferate and fuse with injured fibers. Which population mediates this repair?",
+   "choices": {
+    "A": "Fibroblasts",
+    "B": "Schwann cells",
+    "C": "Pericytes",
+    "D": "Satellite cells"
+   },
+   "key": "D",
+   "rationale": "**<u>Satellite cells</u>** are resident skeletal muscle progenitors located beneath the basal lamina that contribute to muscle regeneration.",
+   "perChoice": {
+    "A": "Fibroblasts contribute extracellular matrix.",
+    "B": "Schwann cells support peripheral nerves.",
+    "C": "Pericytes are associated with small blood vessels.",
+    "D": "Correct. Satellite cells can proliferate and contribute to regenerated muscle."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1273",
+   "edition": "MOCK-RECALLS",
+   "item": 1273,
+   "discipline": "Anatomy",
+   "topic": "Femoral triangle fascia lata saphenous opening",
+   "stem": "A superficial venous structure passes through a hiatus in the fascia lata to join the femoral vein just inferior to the inguinal ligament. Which vein is this?",
+   "choices": {
+    "A": "Great saphenous vein",
+    "B": "Small saphenous vein",
+    "C": "Deep femoral vein",
+    "D": "Anterior tibial vein"
+   },
+   "key": "A",
+   "rationale": "**<u>The great saphenous vein</u>** enters the deep venous system through the saphenous opening in the fascia lata to join the femoral vein.",
+   "perChoice": {
+    "A": "Correct. This is the great saphenous vein's typical termination.",
+    "B": "The small saphenous vein typically joins the popliteal vein.",
+    "C": "Deep femoral vein is already within the deep compartment.",
+    "D": "Anterior tibial vein drains deep lower-leg structures."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1274",
+   "edition": "MOCK-RECALLS",
+   "item": 1274,
+   "discipline": "Immunology",
+   "topic": "Rheumatoid anti citrullinated peptide antibodies neoepitope",
+   "stem": "An inflammatory arthritis is associated with antibodies recognizing proteins in which certain arginine residues have undergone enzymatic deimination. Which modified amino acid is recognized in these autoantigens?",
+   "choices": {
+    "A": "Hydroxylysine",
+    "B": "Homocysteine",
+    "C": "Gamma-carboxyglutamate",
+    "D": "Citrulline"
+   },
+   "key": "D",
+   "rationale": "**<u>Protein citrullination</u>** converts arginine residues to citrulline through peptidylarginine deiminases; antibodies to citrullinated proteins are associated with rheumatoid arthritis.",
+   "perChoice": {
+    "A": "Hydroxylysine is a collagen-related modification.",
+    "B": "Homocysteine is a sulfur-containing metabolic intermediate.",
+    "C": "Gamma-carboxyglutamate is a vitamin K-dependent modification.",
+    "D": "Correct. Citrulline is generated by arginine deimination."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1275",
+   "edition": "MOCK-RECALLS",
+   "item": 1275,
+   "discipline": "Biostatistics",
+   "topic": "Two factor factorial analysis main and interaction effects",
+   "stem": "A laboratory study randomly assigns samples to one of three nutrient concentrations and one of two incubation temperatures. Investigators measure a continuous outcome and want to test both factors and whether the effect of nutrient concentration differs by temperature. Assuming model requirements are satisfied, which analysis is most appropriate?",
+   "choices": {
+    "A": "Paired t-test",
+    "B": "One-way analysis of variance without an interaction term",
+    "C": "Two-way analysis of variance",
+    "D": "McNemar test"
+   },
+   "key": "C",
+   "rationale": "**<u>Two-way ANOVA</u>** models the main effects of two categorical factors and, when included, their interaction on a continuous outcome.",
+   "perChoice": {
+    "A": "A paired t-test compares paired means.",
+    "B": "A single-factor model without an interaction cannot separately estimate the stated interaction.",
+    "C": "Correct. A factorial model can test both factors and their interaction.",
+    "D": "McNemar tests paired categorical outcomes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1276",
+   "edition": "MOCK-RECALLS",
+   "item": 1276,
+   "discipline": "Behavioral Science",
+   "topic": "Loss aversion asymmetric gain loss valuation",
+   "stem": "In a decision experiment, participants reject a gamble offering equal probabilities of winning or losing the same amount of money. Many report that the anticipated distress of losing exceeds the anticipated pleasure of winning. Which phenomenon best describes this asymmetry?",
+   "choices": {
+    "A": "Availability heuristic",
+    "B": "Loss aversion",
+    "C": "Overconfidence bias",
+    "D": "Sunk cost reasoning"
+   },
+   "key": "B",
+   "rationale": "**<u>Loss aversion</u>** is the tendency for a loss relative to a reference point to carry greater subjective weight than an equivalent gain.",
+   "perChoice": {
+    "A": "Availability estimates likelihood using ease of recall.",
+    "B": "Correct. Equivalent losses feel more consequential than gains.",
+    "C": "Overconfidence is excessive certainty in one's judgment.",
+    "D": "Sunk cost reasoning gives undue weight to unrecoverable past investments."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

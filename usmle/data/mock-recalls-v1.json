@@ -21385,6 +21385,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-897",
+   "edition": "MOCK-RECALLS",
+   "item": 897,
+   "discipline": "Physiology",
+   "topic": "Pulmonary dead space calculation",
+   "stem": "During a steady-state respiratory study, a subject has a tidal volume of 500 mL, arterial carbon dioxide tension of 40 mm Hg, and mean mixed-expired carbon dioxide tension of 28 mm Hg. Using the arterial-based estimate of the dead-space fraction, what is the estimated dead-space volume?",
+   "choices": {
+    "A": "150 mL",
+    "B": "120 mL",
+    "C": "200 mL",
+    "D": "350 mL"
+   },
+   "key": "A",
+   "rationale": "**<u>Dead-space estimate</u>**: VD/VT = (PaCO2 − PECO2)/PaCO2 = 12/40 = 0.30; 0.30 × 500 = 150 mL.",
+   "perChoice": {
+    "A": "Correct. The estimated dead-space volume is 150 mL.",
+    "B": "This does not follow from the stated carbon dioxide tensions.",
+    "C": "This would represent a fraction of 0.40 rather than 0.30.",
+    "D": "350 mL is the estimated effective ventilated volume per breath, not the dead-space volume."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-898",
+   "edition": "MOCK-RECALLS",
+   "item": 898,
+   "discipline": "Pathology",
+   "topic": "Diffuse alveolar damage organizing phase",
+   "stem": "A lung biopsy from a patient recovering from severe acute respiratory distress shows interstitial fibroblast proliferation and hyperplasia of type II pneumocytes. Which phase of diffuse alveolar damage best corresponds to these findings?",
+   "choices": {
+    "A": "Early exudative phase",
+    "B": "Chronic emphysematous change",
+    "C": "Organizing proliferative phase",
+    "D": "Acute bronchitis"
+   },
+   "key": "C",
+   "rationale": "**<u>Organizing diffuse alveolar damage</u>** features repair with type II pneumocyte hyperplasia and proliferation of fibroblasts after the acute exudative injury.",
+   "perChoice": {
+    "A": "The exudative phase features edema and hyaline membranes.",
+    "B": "Emphysema involves permanent airspace enlargement with wall destruction.",
+    "C": "Correct. The reparative proliferation follows the initial exudative phase.",
+    "D": "Acute bronchitis primarily involves bronchial mucosal inflammation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-899",
+   "edition": "MOCK-RECALLS",
+   "item": 899,
+   "discipline": "Biochemistry",
+   "topic": "Citrate shuttle export of acetyl units",
+   "stem": "After a carbohydrate-rich meal, hepatic mitochondrial acetyl-CoA is used for fatty acid synthesis. Acetyl-CoA itself cannot cross the inner mitochondrial membrane. Which molecule carries acetyl units into the cytosol for this process?",
+   "choices": {
+    "A": "Malate",
+    "B": "Citrate",
+    "C": "Pyruvate",
+    "D": "Acetoacetate"
+   },
+   "key": "B",
+   "rationale": "**<u>Citrate shuttle</u>** exports acetyl units from mitochondria. ATP citrate lyase regenerates cytosolic acetyl-CoA from citrate.",
+   "perChoice": {
+    "A": "Malate participates in the shuttle but is not the immediate exported acetyl-unit carrier.",
+    "B": "Correct. Citrate carries acetyl units for cytosolic fatty acid synthesis.",
+    "C": "Pyruvate can enter mitochondria and be converted to acetyl-CoA.",
+    "D": "Acetoacetate is a ketone body rather than the primary cytosolic lipogenic acetyl carrier."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-900",
+   "edition": "MOCK-RECALLS",
+   "item": 900,
+   "discipline": "Microbiology",
+   "topic": "Salmonella Vi capsular antigen",
+   "stem": "A bacterial isolate associated with enteric fever expresses a capsular polysaccharide that can decrease immune recognition and is incorporated into certain vaccines against typhoid. Which antigen is characterized by this property?",
+   "choices": {
+    "A": "H antigen",
+    "B": "O antigen",
+    "C": "K1 antigen",
+    "D": "Vi antigen"
+   },
+   "key": "D",
+   "rationale": "**<u>Vi antigen</u>** is a capsular polysaccharide expressed by Salmonella Typhi and is the basis of certain typhoid vaccines.",
+   "perChoice": {
+    "A": "The H antigen is associated with flagella.",
+    "B": "O antigen is a lipopolysaccharide-associated somatic antigen.",
+    "C": "K1 is a capsule antigen associated with certain E. coli strains.",
+    "D": "Correct. Vi is the capsular antigen used in Vi polysaccharide and conjugate typhoid vaccines."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-901",
+   "edition": "MOCK-RECALLS",
+   "item": 901,
+   "discipline": "Anatomy",
+   "topic": "Costodiaphragmatic recess pleural reflection",
+   "stem": "During quiet respiration, the inferior border of a lung does not completely occupy the pleural cavity's inferolateral extremity. Which potential space lies between the costal and diaphragmatic pleura in this region?",
+   "choices": {
+    "A": "Costodiaphragmatic recess",
+    "B": "Costomediastinal recess",
+    "C": "Transverse pericardial sinus",
+    "D": "Oblique pericardial sinus"
+   },
+   "key": "A",
+   "rationale": "**<u>Costodiaphragmatic recess</u>** is the inferolateral pleural recess into which the lung expands during inspiration.",
+   "perChoice": {
+    "A": "Correct. This recess is formed by the costal and diaphragmatic pleural reflections.",
+    "B": "The costomediastinal recess is formed by anterior costal and mediastinal pleura.",
+    "C": "The transverse sinus is within the pericardial sac.",
+    "D": "The oblique sinus is located posterior to the left atrium within the pericardial sac."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-902",
+   "edition": "MOCK-RECALLS",
+   "item": 902,
+   "discipline": "Physiology",
+   "topic": "Respiratory compensation acute respiratory acidosis",
+   "stem": "A healthy subject has a baseline PaCO2 of 40 mm Hg and plasma bicarbonate of 24 mEq/L. PaCO2 acutely rises to 60 mm Hg before substantial renal adaptation occurs. Approximately what bicarbonate concentration is expected from acute buffering?",
+   "choices": {
+    "A": "20 mEq/L",
+    "B": "26 mEq/L",
+    "C": "32 mEq/L",
+    "D": "36 mEq/L"
+   },
+   "key": "B",
+   "rationale": "**<u>Acute respiratory acidosis</u>** increases bicarbonate by roughly 1 mEq/L per 10-mm Hg rise in PaCO2. A 20-mm Hg rise gives approximately 26 mEq/L.",
+   "perChoice": {
+    "A": "A decrease in bicarbonate is not the expected acute buffer response.",
+    "B": "Correct. Bicarbonate increases by about 2 mEq/L.",
+    "C": "This is closer to the magnitude expected after chronic renal compensation.",
+    "D": "This increase exceeds typical acute buffering."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-903",
+   "edition": "MOCK-RECALLS",
+   "item": 903,
+   "discipline": "Pharmacology",
+   "topic": "Amiloride reduction of renal potassium secretion",
+   "stem": "An isolated cortical collecting duct is exposed to amiloride. Reduced apical sodium entry makes the lumen less negative relative to the interstitium. Which change in net tubular potassium handling is expected?",
+   "choices": {
+    "A": "Increased potassium secretion",
+    "B": "Increased potassium filtration",
+    "C": "Decreased potassium secretion",
+    "D": "Decreased potassium reabsorption in the proximal tubule"
+   },
+   "key": "C",
+   "rationale": "**<u>ENaC blockade by amiloride</u>** reduces the electrogenic gradient that supports potassium secretion through principal cells.",
+   "perChoice": {
+    "A": "The reduced negative luminal voltage diminishes the driving force for potassium secretion.",
+    "B": "The drug acts in the distal nephron rather than directly altering filtered potassium load.",
+    "C": "Correct. Potassium secretion falls as apical sodium entry decreases.",
+    "D": "The principal target is not proximal potassium reabsorption."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-904",
+   "edition": "MOCK-RECALLS",
+   "item": 904,
+   "discipline": "Endocrinology",
+   "topic": "Thyroid hormone resistance beta receptor",
+   "stem": "A patient has persistently elevated free thyroxine and triiodothyronine concentrations with an inappropriately nonsuppressed TSH. Genetic testing shows an inherited mutation that reduces transcriptional responsiveness to thyroid hormone in pituitary cells. Which molecular defect is most consistent?",
+   "choices": {
+    "A": "Loss of thyroid peroxidase",
+    "B": "Activated TSH receptor",
+    "C": "Reduced thyroxine-binding globulin",
+    "D": "Abnormal thyroid hormone receptor beta"
+   },
+   "key": "D",
+   "rationale": "**<u>Thyroid hormone resistance beta</u>** can impair negative feedback and cause high circulating thyroid hormone with nonsuppressed TSH.",
+   "perChoice": {
+    "A": "Thyroid peroxidase deficiency impairs hormone synthesis.",
+    "B": "An activating TSH receptor mutation typically produces thyroid hormone excess with suppressed TSH.",
+    "C": "Reduced binding globulin affects total hormone concentrations more than free hormone levels.",
+    "D": "Correct. Impaired TR beta signaling can reduce pituitary feedback sensitivity."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-905",
+   "edition": "MOCK-RECALLS",
+   "item": 905,
+   "discipline": "Immunology",
+   "topic": "Mannose-binding lectin complement associated proteases",
+   "stem": "A purified serum lectin binds repetitive mannose residues on a microbial surface. Complement is activated without antibody binding because proteases associated with the lectin cleave early complement components. Which components are cleaved to assemble the initial classical-type C3 convertase?",
+   "choices": {
+    "A": "C4 and C2",
+    "B": "C3 and C5",
+    "C": "C6 and C7",
+    "D": "C8 and C9"
+   },
+   "key": "A",
+   "rationale": "**<u>Lectin pathway</u>** activation by mannan-binding lectin-associated serine proteases generates C4b2a by cleavage of C4 and C2.",
+   "perChoice": {
+    "A": "Correct. C4b2a is the lectin pathway C3 convertase.",
+    "B": "C3 and C5 are downstream substrates for their respective convertases.",
+    "C": "C6 and C7 participate in assembly of the terminal membrane attack complex.",
+    "D": "C8 and C9 are terminal complement components."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-906",
+   "edition": "MOCK-RECALLS",
+   "item": 906,
+   "discipline": "Pathology",
+   "topic": "Dubin-Johnson canalicular bilirubin transport",
+   "stem": "A patient has persistent mild conjugated hyperbilirubinemia with otherwise normal liver function. The liver has dark coarse pigment deposits. Which transport protein is defective in the condition associated with this finding?",
+   "choices": {
+    "A": "NTCP",
+    "B": "BSEP",
+    "C": "MRP2",
+    "D": "OATP1B1"
+   },
+   "key": "C",
+   "rationale": "**<u>Dubin-Johnson syndrome</u>** is associated with deficient MRP2-mediated canalicular export of conjugated bilirubin and dark hepatic pigment.",
+   "perChoice": {
+    "A": "NTCP mediates hepatic uptake of bile salts.",
+    "B": "BSEP exports bile salts into canaliculi.",
+    "C": "Correct. MRP2 mediates canalicular export of conjugated bilirubin.",
+    "D": "OATP transporters participate in hepatic uptake; related defects can cause Rotor syndrome."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-907",
+   "edition": "MOCK-RECALLS",
+   "item": 907,
+   "discipline": "Renal Physiology",
+   "topic": "Fractional excretion of sodium formula",
+   "stem": "A paired plasma and urine sample has plasma sodium 140 mEq/L, urine sodium 28 mEq/L, plasma creatinine 2 mg/dL, and urine creatinine 80 mg/dL. What is the fractional excretion of sodium?",
+   "choices": {
+    "A": "0.25%",
+    "B": "0.5%",
+    "C": "2%",
+    "D": "5%"
+   },
+   "key": "B",
+   "rationale": "**<u>Fractional excretion of sodium</u>** = (UNa × PCr)/(PNa × UCr) × 100 = 56/11200 × 100 = 0.5%.",
+   "perChoice": {
+    "A": "This is one half of the calculated value.",
+    "B": "Correct. The fractional excretion is 0.5%.",
+    "C": "This does not match the creatinine-normalized sodium clearance ratio.",
+    "D": "This is ten times the calculated fraction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-908",
+   "edition": "MOCK-RECALLS",
+   "item": 908,
+   "discipline": "Genetics",
+   "topic": "Cystic fibrosis delta F508 trafficking",
+   "stem": "A membrane chloride channel is synthesized but retained in the endoplasmic reticulum because an in-frame deletion causes abnormal protein folding. Much of the protein is subsequently degraded. Which variant class best describes this cellular defect?",
+   "choices": {
+    "A": "Failure of transcription only",
+    "B": "Increased channel conductance",
+    "C": "Enhanced surface stability",
+    "D": "Defective posttranslational trafficking"
+   },
+   "key": "D",
+   "rationale": "**<u>F508del CFTR</u>** commonly causes misfolding and defective processing/trafficking, reducing cell-surface CFTR.",
+   "perChoice": {
+    "A": "The mutant protein is synthesized, so transcription is not the principal defect described.",
+    "B": "Channel abundance on the cell surface is reduced.",
+    "C": "Misfolded CFTR is retained and degraded rather than stabilized.",
+    "D": "Correct. Abnormal processing prevents proper delivery to the plasma membrane."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-909",
+   "edition": "MOCK-RECALLS",
+   "item": 909,
+   "discipline": "Histology",
+   "topic": "Splenic red pulp sinusoidal slits",
+   "stem": "An erythrocyte passes from the splenic cords into a venous sinusoid during open circulation. Which structural requirement allows the spleen to preferentially retain rigid or abnormal erythrocytes?",
+   "choices": {
+    "A": "Deformation through narrow interendothelial slits",
+    "B": "Binding to thymic epithelial cells",
+    "C": "Passage through glomerular fenestrae",
+    "D": "Transport across lymphatic valves"
+   },
+   "key": "A",
+   "rationale": "**<u>Splenic red pulp filtration</u>** requires erythrocytes to deform through narrow slits in sinusoidal endothelium; stiff cells are preferentially retained.",
+   "perChoice": {
+    "A": "Correct. Mechanical deformability is important for transit through splenic sinusoids.",
+    "B": "Thymic epithelium supports T-cell development.",
+    "C": "Glomerular fenestrae are renal filtration structures.",
+    "D": "Lymphatic valves regulate lymphatic flow."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-910",
+   "edition": "MOCK-RECALLS",
+   "item": 910,
+   "discipline": "Pharmacology",
+   "topic": "Desmopressin collecting duct receptor selectivity",
+   "stem": "A synthetic vasopressin analog increases water permeability in renal collecting ducts with relatively little vasoconstrictor activity. Which receptor is preferentially activated?",
+   "choices": {
+    "A": "V1a",
+    "B": "V1b",
+    "C": "Oxytocin",
+    "D": "V2"
+   },
+   "key": "D",
+   "rationale": "**<u>Desmopressin</u>** preferentially activates V2 receptors on collecting duct principal cells, promoting aquaporin-2 membrane insertion.",
+   "perChoice": {
+    "A": "V1a activation mediates vasoconstriction.",
+    "B": "V1b is involved in pituitary ACTH secretion.",
+    "C": "Oxytocin receptors mediate uterine and mammary effects.",
+    "D": "Correct. V2 activation increases collecting duct water permeability."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-911",
+   "edition": "MOCK-RECALLS",
+   "item": 911,
+   "discipline": "Pathology",
+   "topic": "Diabetic renal nodular mesangial sclerosis",
+   "stem": "A renal biopsy from a patient with longstanding diabetes shows spherical, acellular, PAS-positive nodules within the mesangium. Which lesion characterizes this advanced diabetic glomerular change?",
+   "choices": {
+    "A": "Wire-loop lesions",
+    "B": "Subepithelial humps",
+    "C": "Kimmelstiel-Wilson nodules",
+    "D": "Cellular crescents"
+   },
+   "key": "C",
+   "rationale": "**<u>Kimmelstiel-Wilson nodules</u>** represent nodular mesangial sclerosis in diabetic kidney disease.",
+   "perChoice": {
+    "A": "Wire-loop lesions are associated with prominent subendothelial immune deposits in lupus nephritis.",
+    "B": "Subepithelial humps are characteristic of postinfectious glomerulonephritis.",
+    "C": "Correct. Diabetic nodular glomerulosclerosis produces PAS-positive mesangial nodules.",
+    "D": "Crescents are associated with severe glomerular capillary injury."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-912",
+   "edition": "MOCK-RECALLS",
+   "item": 912,
+   "discipline": "Embryology",
+   "topic": "Primitive streak gastrulation germ layers",
+   "stem": "During early embryonic development, epiblast cells ingress through a transient midline structure to form definitive endoderm and intraembryonic mesoderm. Which structure facilitates this process?",
+   "choices": {
+    "A": "Neural groove",
+    "B": "Primitive streak",
+    "C": "Somite",
+    "D": "Otic placode"
+   },
+   "key": "B",
+   "rationale": "**<u>Primitive streak</u>** is the site of cell ingression during gastrulation, which establishes the definitive germ layers.",
+   "perChoice": {
+    "A": "The neural groove develops during neurulation.",
+    "B": "Correct. Epiblast cells migrate through the primitive streak.",
+    "C": "Somites arise later from paraxial mesoderm.",
+    "D": "The otic placode contributes to inner ear development."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-913",
+   "edition": "MOCK-RECALLS",
+   "item": 913,
+   "discipline": "Neurophysiology",
+   "topic": "Presynaptic inhibition axoaxonic synapse",
+   "stem": "A spinal sensory terminal receives an axoaxonic inhibitory input that diminishes transmitter release despite continued action potentials reaching the primary afferent. Which terminal process most directly explains reduced vesicular exocytosis if GABA-B receptors are activated?",
+   "choices": {
+    "A": "Reduced voltage-gated calcium entry",
+    "B": "Increased sodium entry",
+    "C": "Increased vesicle docking by synaptotagmin",
+    "D": "Increased intracellular calcium release"
+   },
+   "key": "A",
+   "rationale": "**<u>Presynaptic inhibition</u>** can involve GABA-B-dependent inhibition of voltage-gated calcium channels, reducing calcium-triggered transmitter release.",
+   "perChoice": {
+    "A": "Correct. Less calcium enters the terminal, diminishing vesicular release.",
+    "B": "Increased sodium entry is not the principal mechanism of GABA-B-mediated inhibition of release.",
+    "C": "Greater vesicle fusion readiness would not account for the reduced release.",
+    "D": "Increased cytosolic calcium would generally facilitate exocytosis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-914",
+   "edition": "MOCK-RECALLS",
+   "item": 914,
+   "discipline": "Biochemistry",
+   "topic": "Urate synthesis xanthine oxidation",
+   "stem": "A metabolic enzyme converts hypoxanthine to xanthine and then xanthine to uric acid. Which enzyme catalyzes these sequential reactions?",
+   "choices": {
+    "A": "Adenosine deaminase",
+    "B": "Guanine deaminase",
+    "C": "Purine nucleoside phosphorylase",
+    "D": "Xanthine oxidoreductase"
+   },
+   "key": "D",
+   "rationale": "**<u>Xanthine oxidoreductase</u>** catalyzes oxidation of hypoxanthine to xanthine and xanthine to urate.",
+   "perChoice": {
+    "A": "Adenosine deaminase converts adenosine to inosine.",
+    "B": "Guanine deaminase converts guanine to xanthine.",
+    "C": "Purine nucleoside phosphorylase cleaves purine nucleosides.",
+    "D": "Correct. Xanthine oxidoreductase produces urate through these two steps."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-915",
+   "edition": "MOCK-RECALLS",
+   "item": 915,
+   "discipline": "Biostatistics",
+   "topic": "Positive predictive value from prevalence and performance",
+   "stem": "A screening test has 90% sensitivity and 95% specificity in a population where disease prevalence is 10%. Among 1,000 screened individuals, what is the approximate probability that a person with a positive result has the disease?",
+   "choices": {
+    "A": "50%",
+    "B": "60%",
+    "C": "67%",
+    "D": "90%"
+   },
+   "key": "C",
+   "rationale": "**<u>Positive predictive value</u>** = TP/(TP + FP). Among 100 diseased persons, 90 test positive; among 900 disease-free persons, 45 test positive. PPV = 90/135 ≈ 67%.",
+   "perChoice": {
+    "A": "This underestimates the proportion of true positives among positive results.",
+    "B": "This does not match the specified prevalence and test performance.",
+    "C": "Correct. Approximately two thirds of positive results are true positives.",
+    "D": "90% is sensitivity, not positive predictive value."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-916",
+   "edition": "MOCK-RECALLS",
+   "item": 916,
+   "discipline": "Behavioral Science",
+   "topic": "Motivational interviewing eliciting change talk",
+   "stem": "A patient expresses uncertainty about adopting a health behavior. A clinician responds by asking, 'What would be different in your life if you decided to make this change?' Which communication strategy is primarily being used?",
+   "choices": {
+    "A": "Confrontation of resistance",
+    "B": "Eliciting change talk",
+    "C": "Providing unsolicited advice",
+    "D": "Closed-ended information gathering"
+   },
+   "key": "B",
+   "rationale": "**<u>Eliciting change talk</u>** is a motivational interviewing strategy that invites the patient to articulate their own reasons for potential behavior change.",
+   "perChoice": {
+    "A": "Confrontation argues against resistance rather than exploring the patient's perspectives.",
+    "B": "Correct. The open question invites personally meaningful reasons for change.",
+    "C": "The clinician is not imposing an unsolicited recommendation.",
+    "D": "The question is open-ended rather than limited to brief factual responses."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

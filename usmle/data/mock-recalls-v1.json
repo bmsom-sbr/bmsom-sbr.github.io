@@ -29545,6 +29545,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1237",
+   "edition": "MOCK-RECALLS",
+   "item": 1237,
+   "discipline": "Physiology",
+   "topic": "Duodenal S cell secretin bicarbonate secretion",
+   "stem": "An isolated duodenal segment is exposed to acidic chyme while pancreatic acinar enzyme release remains at baseline. A circulating peptide subsequently increases bicarbonate-rich fluid secretion from pancreatic ducts. Which enteroendocrine cell releases this peptide?",
+   "choices": {
+    "A": "K cell",
+    "B": "I cell",
+    "C": "G cell",
+    "D": "S cell"
+   },
+   "key": "D",
+   "rationale": "**<u>Secretin</u>** is released by duodenal S cells in response to acid and stimulates pancreatic and biliary bicarbonate secretion.",
+   "perChoice": {
+    "A": "K cells secrete glucose-dependent insulinotropic polypeptide.",
+    "B": "I cells secrete cholecystokinin.",
+    "C": "G cells secrete gastrin.",
+    "D": "Correct. S cells are the principal secretin-producing intestinal cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1238",
+   "edition": "MOCK-RECALLS",
+   "item": 1238,
+   "discipline": "Physiology",
+   "topic": "K cell GIP oral nutrient incretin amplification",
+   "stem": "Investigators selectively eliminate K cells in an intestinal organoid model. Nutrient-stimulated release of one peptide that normally potentiates glucose-dependent insulin secretion is lost. Which peptide is absent?",
+   "choices": {
+    "A": "Glucagon",
+    "B": "Glucose-dependent insulinotropic polypeptide",
+    "C": "Secretin",
+    "D": "Pancreatic polypeptide"
+   },
+   "key": "B",
+   "rationale": "**<u>Glucose-dependent insulinotropic polypeptide (GIP)</u>** is an intestinal incretin released by K cells that potentiates glucose-dependent insulin secretion after nutrient ingestion.",
+   "perChoice": {
+    "A": "Glucagon is predominantly released by pancreatic alpha cells.",
+    "B": "Correct. GIP contributes to the incretin effect.",
+    "C": "Secretin chiefly stimulates bicarbonate secretion.",
+    "D": "Pancreatic polypeptide is secreted by pancreatic PP cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1239",
+   "edition": "MOCK-RECALLS",
+   "item": 1239,
+   "discipline": "Biochemistry",
+   "topic": "Enteropeptidase trypsinogen initial activation brush border",
+   "stem": "In pancreatic juice entering the duodenum, digestive proteases are present as inactive zymogens. Which brush-border enzyme initiates the activation cascade by cleaving the activation peptide of trypsinogen?",
+   "choices": {
+    "A": "Enteropeptidase",
+    "B": "Carboxypeptidase A",
+    "C": "Aminopeptidase N",
+    "D": "Chymotrypsin"
+   },
+   "key": "A",
+   "rationale": "**<u>Enteropeptidase</u>** is a duodenal brush-border enzyme that converts trypsinogen to trypsin. Trypsin then activates additional pancreatic zymogens.",
+   "perChoice": {
+    "A": "Correct. Enteropeptidase initiates trypsinogen activation.",
+    "B": "Carboxypeptidase A is itself secreted as a pancreatic zymogen.",
+    "C": "Aminopeptidases digest peptides from their amino termini.",
+    "D": "Chymotrypsin is activated downstream by trypsin."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1240",
+   "edition": "MOCK-RECALLS",
+   "item": 1240,
+   "discipline": "Histology",
+   "topic": "Space of Disse hepatic sinusoidal exchange microvilli",
+   "stem": "Electron microscopy reveals a narrow space between fenestrated hepatic sinusoidal endothelium and the basolateral surface of hepatocytes. Which structure is being examined?",
+   "choices": {
+    "A": "Bile canaliculus",
+    "B": "Portal tract lymphatic lumen",
+    "C": "Perisinusoidal space of Disse",
+    "D": "Central vein lumen"
+   },
+   "key": "C",
+   "rationale": "**<u>The space of Disse</u>** lies between sinusoidal endothelium and hepatocytes, supporting exchange between plasma and hepatocyte microvilli.",
+   "perChoice": {
+    "A": "Bile canaliculi are channels between adjacent hepatocytes.",
+    "B": "Portal lymphatics are distinct vascular channels in portal regions.",
+    "C": "Correct. Disse is the perisinusoidal exchange space.",
+    "D": "Central veins receive the output of hepatic sinusoids."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1241",
+   "edition": "MOCK-RECALLS",
+   "item": 1241,
+   "discipline": "Biochemistry",
+   "topic": "Bile salt export pump ABCB11 canalicular transporter",
+   "stem": "A hepatocyte transport defect reduces movement of conjugated bile salts from the cytoplasm into the canalicular lumen, while conjugated bilirubin export remains intact. Which membrane transporter normally mediates the principal canalicular bile salt export?",
+   "choices": {
+    "A": "Organic anion transporting polypeptide",
+    "B": "Multidrug resistance-associated protein 2",
+    "C": "Sodium taurocholate cotransporting polypeptide",
+    "D": "Bile salt export pump (ABCB11)"
+   },
+   "key": "D",
+   "rationale": "**<u>ABCB11 (BSEP)</u>** is an ATP-dependent transporter that exports bile salts across the hepatocyte canalicular membrane.",
+   "perChoice": {
+    "A": "OATPs participate in hepatocyte uptake of several organic solutes.",
+    "B": "MRP2 transports conjugated bilirubin and other organic anions into bile.",
+    "C": "NTCP principally mediates sinusoidal uptake of bile salts.",
+    "D": "Correct. BSEP mediates canalicular bile salt export."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1242",
+   "edition": "MOCK-RECALLS",
+   "item": 1242,
+   "discipline": "Anatomy",
+   "topic": "Splenic vein pancreatic posterior relation portal formation",
+   "stem": "A pancreatic body lesion compresses a large vein running along the posterior surface of the pancreas. The affected vein ordinarily joins the superior mesenteric vein to form the portal vein. Which vein is compressed?",
+   "choices": {
+    "A": "Inferior vena cava",
+    "B": "Splenic vein",
+    "C": "Left renal vein",
+    "D": "Left gastric vein"
+   },
+   "key": "B",
+   "rationale": "**<u>The splenic vein</u>** passes posterior to the pancreas and typically joins the superior mesenteric vein behind the pancreatic neck to form the hepatic portal vein.",
+   "perChoice": {
+    "A": "The inferior vena cava returns systemic venous blood.",
+    "B": "Correct. The splenic vein has the described course and confluence.",
+    "C": "The left renal vein drains the kidney into the IVC.",
+    "D": "The left gastric vein drains the lesser gastric curvature into the portal system."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1243",
+   "edition": "MOCK-RECALLS",
+   "item": 1243,
+   "discipline": "Histology",
+   "topic": "Enteric submucosal Meissner plexus mucosal secretion",
+   "stem": "A selective lesion within the intestinal wall impairs neural regulation of mucosal secretion and local blood flow, while the ganglia between the two muscularis externa layers remain intact. Which neural plexus is affected?",
+   "choices": {
+    "A": "Myenteric plexus",
+    "B": "Celiac plexus",
+    "C": "Submucosal plexus",
+    "D": "Superior hypogastric plexus"
+   },
+   "key": "C",
+   "rationale": "**<u>The submucosal (Meissner) plexus</u>** lies in the submucosa and regulates local secretion, absorption and blood flow.",
+   "perChoice": {
+    "A": "The myenteric plexus lies between smooth muscle layers and primarily regulates motility.",
+    "B": "The celiac plexus is an extrinsic autonomic plexus.",
+    "C": "Correct. The lesion affects intramural submucosal neural regulation.",
+    "D": "The superior hypogastric plexus conveys autonomic fibers toward pelvic structures."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1244",
+   "edition": "MOCK-RECALLS",
+   "item": 1244,
+   "discipline": "Histology",
+   "topic": "Brunner glands submucosa duodenal alkaline mucus",
+   "stem": "A small intestinal biopsy has villi and crypts. Beneath the muscularis mucosae are lobulated mucous glands not present in the jejunum. Which function is characteristic of these glands?",
+   "choices": {
+    "A": "Secretion of alkaline mucus",
+    "B": "Release of intrinsic factor",
+    "C": "Production of pancreatic trypsinogen",
+    "D": "Secretion of concentrated bile salts"
+   },
+   "key": "A",
+   "rationale": "**<u>Brunner glands</u>** in the duodenal submucosa secrete alkaline mucus that helps protect the proximal small intestine from gastric acid.",
+   "perChoice": {
+    "A": "Correct. The submucosal glands provide alkaline protective secretion.",
+    "B": "Intrinsic factor is secreted by gastric parietal cells.",
+    "C": "Trypsinogen is produced by pancreatic acinar cells.",
+    "D": "Bile salts are synthesized in the liver."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1245",
+   "edition": "MOCK-RECALLS",
+   "item": 1245,
+   "discipline": "Embryology",
+   "topic": "Ventral mesogastrium falciform ligament liver attachment",
+   "stem": "During development, the expanding liver divides the ventral mesentery in the upper abdomen into two major regions. Which adult structure is derived from the portion connecting the liver to the anterior abdominal wall?",
+   "choices": {
+    "A": "Greater omentum",
+    "B": "Falciform ligament",
+    "C": "Gastrosplenic ligament",
+    "D": "Splenorenal ligament"
+   },
+   "key": "B",
+   "rationale": "**<u>The falciform ligament</u>** derives from the ventral mesentery between the developing liver and anterior abdominal wall.",
+   "perChoice": {
+    "A": "The greater omentum derives from dorsal mesogastrium.",
+    "B": "Correct. This remnant connects the liver with the anterior abdominal wall and diaphragm.",
+    "C": "Gastrosplenic ligament derives from dorsal mesogastrium.",
+    "D": "Splenorenal ligament derives from dorsal mesogastrium."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1246",
+   "edition": "MOCK-RECALLS",
+   "item": 1246,
+   "discipline": "Pathology",
+   "topic": "Celiac crypt hyperplasia enterocyte injury compensation",
+   "stem": "A duodenal mucosal specimen from a patient with gluten-sensitive enteropathy shows flattened villi and increased intraepithelial lymphocytes. Which additional epithelial architectural change commonly accompanies the villous injury?",
+   "choices": {
+    "A": "Submucosal gland atrophy as the defining finding",
+    "B": "Loss of crypt proliferative cells",
+    "C": "Full-thickness granulation tissue replacement",
+    "D": "Crypt hyperplasia"
+   },
+   "key": "D",
+   "rationale": "**<u>Celiac enteropathy</u>** characteristically features variable villous atrophy, intraepithelial lymphocytosis, and crypt hyperplasia.",
+   "perChoice": {
+    "A": "Submucosal gland atrophy is not the characteristic accompanying change.",
+    "B": "Crypt hyperplasia reflects increased rather than absent proliferative activity.",
+    "C": "Transmural granulation tissue is not the usual histologic pattern.",
+    "D": "Correct. Crypt hyperplasia accompanies surface epithelial injury."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1247",
+   "edition": "MOCK-RECALLS",
+   "item": 1247,
+   "discipline": "Pharmacology",
+   "topic": "Bile acid sequestrant hepatic LDL receptor response",
+   "stem": "A nonabsorbed resin binds bile acids within the intestinal lumen and increases their fecal excretion. Hepatic cholesterol is used to replace the lost bile acids. Which compensatory hepatic change contributes to lowering plasma LDL cholesterol?",
+   "choices": {
+    "A": "Increased LDL receptor expression",
+    "B": "Inhibition of biliary cholesterol secretion",
+    "C": "Reduced LDL receptor synthesis",
+    "D": "Inhibition of apolipoprotein B degradation"
+   },
+   "key": "A",
+   "rationale": "**<u>Bile acid sequestrants</u>** reduce enterohepatic bile acid recycling. The resulting cholesterol demand upregulates hepatic LDL receptors, increasing clearance of circulating LDL.",
+   "perChoice": {
+    "A": "Correct. Increased hepatic LDL uptake contributes to lower plasma LDL.",
+    "B": "The main compensatory response involves converting cholesterol into bile acids.",
+    "C": "Reduced LDL receptor synthesis would impair LDL clearance.",
+    "D": "Inhibiting apolipoprotein B degradation can favor lipoprotein secretion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1248",
+   "edition": "MOCK-RECALLS",
+   "item": 1248,
+   "discipline": "Pharmacology",
+   "topic": "Loperamide peripheral mu opioid enteric motility",
+   "stem": "An opioid receptor agonist reduces propulsive intestinal contractions but has little central opioid effect at usual therapeutic exposure because CNS penetration is limited. Which receptor subtype primarily mediates its enteric action?",
+   "choices": {
+    "A": "Muscarinic M3",
+    "B": "Dopamine D2",
+    "C": "Mu opioid",
+    "D": "Serotonin 5-HT3"
+   },
+   "key": "C",
+   "rationale": "**<u>Loperamide</u>** acts predominantly at peripheral μ-opioid receptors in the enteric nervous system, reducing propulsive motility.",
+   "perChoice": {
+    "A": "M3 activation generally promotes gastrointestinal smooth muscle contraction and secretion.",
+    "B": "D2 receptors regulate several neural and gastrointestinal functions but are not its target.",
+    "C": "Correct. Peripheral μ-opioid activation slows intestinal transit.",
+    "D": "5-HT3 receptors mediate selected sensory and emetic pathways."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1249",
+   "edition": "MOCK-RECALLS",
+   "item": 1249,
+   "discipline": "Biochemistry",
+   "topic": "Intestinal lactase disaccharide hydrolysis brush border",
+   "stem": "An intestinal brush-border enzyme is selectively deficient. After exposure to its substrate, osmotic activity in the intestinal lumen rises and the substrate is fermented by colonic bacteria. Which monosaccharide pair would normally be generated by the missing enzyme when its substrate is lactose?",
+   "choices": {
+    "A": "Glucose and fructose",
+    "B": "Glucose and galactose",
+    "C": "Two glucose molecules",
+    "D": "Galactose and fructose"
+   },
+   "key": "B",
+   "rationale": "**<u>Lactase</u>** hydrolyzes lactose into glucose and galactose. Unabsorbed lactose contributes to osmotic diarrhea and bacterial fermentation.",
+   "perChoice": {
+    "A": "Sucrose contains glucose and fructose.",
+    "B": "Correct. Lactose is composed of glucose and galactose.",
+    "C": "Maltose is composed of two glucose units.",
+    "D": "Galactose and fructose are not the products of lactose hydrolysis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1250",
+   "edition": "MOCK-RECALLS",
+   "item": 1250,
+   "discipline": "Physiology",
+   "topic": "Intestinal FXR signaling endocrine FGF19 mediator",
+   "stem": "Reabsorbed bile acids activate the farnesoid X receptor in terminal ileal enterocytes. A secreted endocrine signal reaches hepatocytes and reduces de novo bile acid synthesis. Which ileal signal mediates this feedback pathway?",
+   "choices": {
+    "A": "Fibroblast growth factor 23",
+    "B": "Epidermal growth factor",
+    "C": "Fibroblast growth factor 19",
+    "D": "Vascular endothelial growth factor"
+   },
+   "key": "C",
+   "rationale": "**<u>FGF19</u>** is induced by bile acid activation of intestinal FXR and travels through the portal circulation to suppress hepatic bile acid synthesis.",
+   "perChoice": {
+    "A": "FGF23 mainly regulates renal phosphate handling and vitamin D metabolism.",
+    "B": "EGF supports growth and epithelial repair but is not the feedback hormone described.",
+    "C": "Correct. Ileal FGF19 relays FXR activation to the liver.",
+    "D": "VEGF promotes vascular processes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1251",
+   "edition": "MOCK-RECALLS",
+   "item": 1251,
+   "discipline": "Anatomy",
+   "topic": "Celiac trunk left gastric artery lesser curvature supply",
+   "stem": "A small arterial branch arising directly from the celiac trunk travels toward the gastroesophageal junction and then along the lesser curvature of the stomach. Which artery is this?",
+   "choices": {
+    "A": "Left gastric artery",
+    "B": "Short gastric artery",
+    "C": "Right gastric artery",
+    "D": "Right gastro-omental artery"
+   },
+   "key": "A",
+   "rationale": "**<u>The left gastric artery</u>** arises from the celiac trunk, supplies the distal esophageal region and travels along the lesser curvature toward the right gastric artery.",
+   "perChoice": {
+    "A": "Correct. The left gastric artery follows the described route.",
+    "B": "Short gastric arteries generally arise from the splenic artery and supply the fundus.",
+    "C": "The right gastric artery usually arises from the hepatic arterial system.",
+    "D": "The right gastro-omental artery runs along the greater curvature."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1252",
+   "edition": "MOCK-RECALLS",
+   "item": 1252,
+   "discipline": "Histology",
+   "topic": "Gastric chief cell basal rough ER zymogen apical",
+   "stem": "A gastric fundic gland cell has basophilic basal cytoplasm and eosinophilic apical secretory granules. Its ultrastructure shows extensive rough endoplasmic reticulum. What is the principal digestive precursor released by this cell?",
+   "choices": {
+    "A": "Gastrin",
+    "B": "Mucin",
+    "C": "Intrinsic factor",
+    "D": "Pepsinogen"
+   },
+   "key": "D",
+   "rationale": "**<u>Gastric chief cells</u>** possess extensive rough endoplasmic reticulum and apical granules containing pepsinogen, the inactive precursor of pepsin.",
+   "perChoice": {
+    "A": "Gastrin is released by G cells primarily in the antrum.",
+    "B": "Mucins are produced chiefly by mucous cells.",
+    "C": "Intrinsic factor is secreted by parietal cells.",
+    "D": "Correct. Chief cell granules contain pepsinogen."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1253",
+   "edition": "MOCK-RECALLS",
+   "item": 1253,
+   "discipline": "Pathology",
+   "topic": "Peutz Jeghers hamartomatous polyp arborizing smooth muscle",
+   "stem": "A small intestinal polyp contains distorted but nonneoplastic mucosal glands supported by branching bundles of smooth muscle extending upward from the muscularis mucosae. Which polyp type characteristically demonstrates this architecture?",
+   "choices": {
+    "A": "Peutz-Jeghers hamartomatous polyp",
+    "B": "Conventional tubular adenoma",
+    "C": "Hyperplastic polyp",
+    "D": "Inflammatory pseudopolyp"
+   },
+   "key": "A",
+   "rationale": "**<u>Peutz-Jeghers polyps</u>** are hamartomatous lesions with an arborizing smooth muscle framework supporting mucosal epithelium.",
+   "perChoice": {
+    "A": "Correct. Arborizing smooth muscle is the characteristic architectural clue.",
+    "B": "Tubular adenomas exhibit dysplastic epithelial glands.",
+    "C": "Hyperplastic polyps characteristically have serrated architecture.",
+    "D": "Inflammatory pseudopolyps arise from mucosal injury and regeneration."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1254",
+   "edition": "MOCK-RECALLS",
+   "item": 1254,
+   "discipline": "Microbiology",
+   "topic": "Vibrio cholerae Tcp pilus intestinal colonization",
+   "stem": "A strain of Vibrio cholerae retains a functional cholera toxin gene but becomes markedly less able to colonize the small intestine after loss of a surface appendage. Which virulence factor is most directly involved in this attachment defect?",
+   "choices": {
+    "A": "Cholera toxin A subunit",
+    "B": "Lipopolysaccharide lipid A",
+    "C": "Toxin-coregulated pilus",
+    "D": "Flagellar basal body"
+   },
+   "key": "C",
+   "rationale": "**<u>Toxin-coregulated pilus (TCP)</u>** is a type IV pilus involved in intestinal colonization by toxigenic V. cholerae and also serves as a receptor for CTX phage.",
+   "perChoice": {
+    "A": "The toxin A subunit mediates intracellular signaling disruption after toxin entry.",
+    "B": "Lipid A mediates endotoxic inflammatory effects.",
+    "C": "Correct. TCP facilitates intestinal colonization.",
+    "D": "Flagellar motility assists movement but is distinct from the specific attachment pilus."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1255",
+   "edition": "MOCK-RECALLS",
+   "item": 1255,
+   "discipline": "Biostatistics",
+   "topic": "Parallel diagnostic testing any positive combined sensitivity",
+   "stem": "A clinician uses two conditionally independent diagnostic assays for the same disorder. Under a parallel testing rule, the combined result is considered positive whenever either assay is positive. Relative to each assay alone, which change usually occurs?",
+   "choices": {
+    "A": "Lower sensitivity and higher specificity",
+    "B": "Higher sensitivity and lower specificity",
+    "C": "Both sensitivity and specificity increase",
+    "D": "Both sensitivity and specificity decrease"
+   },
+   "key": "B",
+   "rationale": "**<u>Parallel testing</u>** considers a positive result from either test sufficient, increasing detection of disease while also increasing the probability of a false positive.",
+   "perChoice": {
+    "A": "This is characteristic of a serial testing rule.",
+    "B": "Correct. The parallel rule detects more affected patients but also generates more false positives.",
+    "C": "Greater combined sensitivity generally comes at a cost in specificity.",
+    "D": "Sensitivity generally increases rather than decreases."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1256",
+   "edition": "MOCK-RECALLS",
+   "item": 1256,
+   "discipline": "Behavioral Science",
+   "topic": "Displacement defense mechanism redirected emotion",
+   "stem": "After receiving harsh criticism from a supervisor, a trainee suppresses the impulse to respond directly. Later, without recognizing the connection, the trainee becomes disproportionately angry at a sibling over a trivial matter. Which defense mechanism does this illustrate?",
+   "choices": {
+    "A": "Rationalization",
+    "B": "Reaction formation",
+    "C": "Intellectualization",
+    "D": "Displacement"
+   },
+   "key": "D",
+   "rationale": "**<u>Displacement</u>** redirects an emotional response from its original threatening source toward a safer substitute target.",
+   "perChoice": {
+    "A": "Rationalization offers a superficially acceptable explanation for behavior.",
+    "B": "Reaction formation substitutes behavior opposite to an unacceptable impulse.",
+    "C": "Intellectualization focuses on abstract analysis to avoid emotional experience.",
+    "D": "Correct. Anger is redirected toward a safer person."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

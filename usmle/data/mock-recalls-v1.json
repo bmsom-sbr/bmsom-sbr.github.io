@@ -32286,22 +32286,22 @@
    "id": "mrc-1351",
    "edition": "MOCK-RECALLS",
    "item": 1351,
-   "discipline": "Anatomy",
-   "topic": "Renal end arteries segmental infarct wedge distribution",
-   "stem": "During partial nephrectomy, a single segmental renal artery is temporarily clamped. Perfusion imaging shows a sharply demarcated region of absent flow despite patent adjacent segmental branches. Which property of the renal circulation best explains this finding?",
+   "discipline": "Histology",
+   "topic": "Renal papillary ducts Bellini convergence at area cribrosa",
+   "stem": "In a histologic section through the apex of a renal pyramid, several large epithelial-lined tubes converge and empty directly into a minor calyx through openings in the papillary surface. Which structures are these tubes?",
    "choices": {
-    "A": "Minimal collateral flow between segmental arteries",
-    "B": "Direct anastomoses with the contralateral renal artery",
-    "C": "Shared venous drainage of the medulla",
-    "D": "Retrograde flow from the arcuate arteries"
+    "A": "Papillary collecting ducts",
+    "B": "Thin descending limbs",
+    "C": "Distal convoluted tubules",
+    "D": "Glomerular vascular poles"
    },
    "key": "A",
-   "rationale": "**<u>Segmental renal arteries</u>** are functional end arteries. Intersegmental arterial anastomoses are insufficient to maintain the perfusion of an occluded segment.",
+   "rationale": "**<u>Papillary ducts of Bellini</u>** are the terminal collecting ducts that convey urine through the renal papilla into a minor calyx.",
    "perChoice": {
-    "A": "Correct. Limited collateral arterial supply produces a well-defined ischemic segment.",
-    "B": "The kidneys do not have direct arterial anastomoses of this kind.",
-    "C": "Venous drainage does not restore arterial inflow.",
-    "D": "Arcuate arteries are downstream branches and do not provide adequate retrograde collateral flow."
+    "A": "Correct. Collecting ducts converge into papillary ducts that open on the area cribrosa.",
+    "B": "Thin descending limbs turn within the medulla rather than opening into calyces.",
+    "C": "Distal convoluted tubules lie in the renal cortex and drain toward connecting tubules.",
+    "D": "The vascular poles deliver and drain blood at glomeruli."
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
@@ -32422,6 +32422,486 @@
     "B": "Correct. New learning impairs recall of earlier material.",
     "C": "State-dependent learning concerns matching internal states during learning and retrieval.",
     "D": "Primacy concerns more effective recall of early sequence items."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1357",
+   "edition": "MOCK-RECALLS",
+   "item": 1357,
+   "discipline": "Biochemistry",
+   "topic": "Glycogen debranching enzyme alpha 1 6 hydrolysis",
+   "stem": "A cell-free glycogen digestion system contains active phosphorylase and a transferase that moves three glucose residues from a short branch to a neighboring chain. One glucose remains attached at the branch point. Which catalytic activity releases this remaining residue as free glucose?",
+   "choices": {
+    "A": "Glucose-6-phosphatase",
+    "B": "Alpha-1,4 phosphorylase",
+    "C": "Alpha-1,6-glucosidase",
+    "D": "UDP-glucose pyrophosphorylase"
+   },
+   "key": "C",
+   "rationale": "**<u>Debranching enzyme</u>** has a transferase and an alpha-1,6-glucosidase activity. The latter hydrolyzes the branch-point glucose.",
+   "perChoice": {
+    "A": "Glucose-6-phosphatase hydrolyzes glucose-6-phosphate.",
+    "B": "Phosphorylase cleaves alpha-1,4 bonds to yield glucose-1-phosphate.",
+    "C": "Correct. Hydrolysis of the alpha-1,6 bond releases free glucose.",
+    "D": "UDP-glucose pyrophosphorylase activates glucose for synthesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1358",
+   "edition": "MOCK-RECALLS",
+   "item": 1358,
+   "discipline": "Biochemistry",
+   "topic": "UDP galactose 4 epimerase interconversion sugar nucleotide",
+   "stem": "An investigator incubates a purified nucleotide-sugar enzyme with UDP-galactose. The product has the same molecular mass and differs only in configuration at carbon 4 of the sugar. Which product is formed?",
+   "choices": {
+    "A": "UDP-glucose",
+    "B": "UDP-glucuronate",
+    "C": "GDP-mannose",
+    "D": "UDP-N-acetylglucosamine"
+   },
+   "key": "A",
+   "rationale": "**<u>UDP-galactose 4-epimerase</u>** reversibly converts UDP-galactose to UDP-glucose by altering the configuration of carbon 4.",
+   "perChoice": {
+    "A": "Correct. The two nucleotide sugars differ in configuration at C4.",
+    "B": "Glucuronate results from oxidation of carbon 6.",
+    "C": "GDP-mannose has a different nucleotide and stereochemistry.",
+    "D": "N-acetylglucosamine contains an additional nitrogen-containing substituent."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1359",
+   "edition": "MOCK-RECALLS",
+   "item": 1359,
+   "discipline": "Pharmacology",
+   "topic": "Dantrolene skeletal muscle RyR1 cytosolic calcium reduction",
+   "stem": "In an experiment on skeletal muscle from an animal model of abnormal calcium release, a drug decreases contraction while leaving neuromuscular junction action potentials intact. Measurement shows reduced calcium mobilization from the sarcoplasmic reticulum. Which protein is the principal pharmacologic target?",
+   "choices": {
+    "A": "Myosin light-chain kinase",
+    "B": "Nicotinic acetylcholine receptor",
+    "C": "Sodium-potassium ATPase",
+    "D": "Ryanodine receptor type 1"
+   },
+   "key": "D",
+   "rationale": "**<u>Dantrolene</u>** reduces skeletal muscle calcium release through RyR1 in the sarcoplasmic reticulum.",
+   "perChoice": {
+    "A": "Myosin light-chain kinase regulates smooth muscle contraction.",
+    "B": "Nicotinic receptor blockade disrupts transmission at the motor end plate.",
+    "C": "The sodium-potassium pump maintains ion gradients rather than directly releasing SR calcium.",
+    "D": "Correct. RyR1 is the skeletal muscle calcium release channel inhibited by dantrolene."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1360",
+   "edition": "MOCK-RECALLS",
+   "item": 1360,
+   "discipline": "Immunology",
+   "topic": "IL-2 receptor gamma chain shared receptor cytokine signaling",
+   "stem": "A mutation eliminates an accessory receptor chain used by IL-2, IL-4, IL-7, IL-9, IL-15, and IL-21. Cells retain the individual cytokine-binding receptor components but cannot initiate normal signaling through these complexes. Which molecule is missing?",
+   "choices": {
+    "A": "Common beta chain",
+    "B": "Common gamma chain",
+    "C": "gp130",
+    "D": "CD40 ligand"
+   },
+   "key": "B",
+   "rationale": "**<u>The common gamma chain (CD132)</u>** is shared by several interleukin receptors and participates in JAK3-mediated signaling.",
+   "perChoice": {
+    "A": "The common beta chain is used by IL-3, IL-5, and GM-CSF receptors.",
+    "B": "Correct. CD132 is shared by all of the listed cytokine receptors.",
+    "C": "gp130 participates in signaling by IL-6-family cytokines.",
+    "D": "CD40 ligand is a distinct costimulatory molecule."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1361",
+   "edition": "MOCK-RECALLS",
+   "item": 1361,
+   "discipline": "Histology",
+   "topic": "Osteonal Volkmann canals transverse vascular connections",
+   "stem": "A decalcified cortical bone section shows several concentric lamellar units. A vessel-filled channel runs obliquely across their boundaries and connects the central channels of two neighboring osteons. What is the connecting channel called?",
+   "choices": {
+    "A": "Lacuna",
+    "B": "Volkmann canal",
+    "C": "Canaliculus",
+    "D": "Medullary trabecula"
+   },
+   "key": "B",
+   "rationale": "**<u>Volkmann canals</u>** connect osteonal central canals with one another and with periosteal or medullary vascular supply.",
+   "perChoice": {
+    "A": "Lacunae contain osteocytes.",
+    "B": "Correct. Perforating canals run transverse or oblique to osteon axes.",
+    "C": "Canaliculi convey osteocyte processes and small solutes.",
+    "D": "Trabeculae are structural plates or rods of cancellous bone."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1362",
+   "edition": "MOCK-RECALLS",
+   "item": 1362,
+   "discipline": "Physiology",
+   "topic": "Smooth muscle latch state low energy prolonged tension",
+   "stem": "An isolated vascular smooth muscle strip maintains prolonged tonic force even though myosin light-chain phosphorylation and ATP consumption decline substantially after initial activation. Which change contributes to continued tension under these conditions?",
+   "choices": {
+    "A": "Continuous replacement of actin filaments",
+    "B": "Sustained opening of skeletal muscle nicotinic receptors",
+    "C": "Slow detachment of attached dephosphorylated crossbridges",
+    "D": "Rapid cycling of phosphorylated myosin crossbridges"
+   },
+   "key": "C",
+   "rationale": "**<u>The smooth muscle latch state</u>** permits sustained force with low ATP use because some attached crossbridges detach slowly after dephosphorylation.",
+   "perChoice": {
+    "A": "Actin replacement is not required for short-term force maintenance.",
+    "B": "Skeletal muscle nicotinic transmission is not responsible for this vascular response.",
+    "C": "Correct. Slow detachment maintains tension with reduced cycling.",
+    "D": "Rapid cycling would consume more ATP."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1363",
+   "edition": "MOCK-RECALLS",
+   "item": 1363,
+   "discipline": "Biochemistry",
+   "topic": "Collagen procollagen propeptide extracellular cleavage",
+   "stem": "Cultured fibroblasts synthesize triple-helical collagen precursors and secrete them normally. In the extracellular medium, bulky terminal propeptides remain attached, preventing optimal fibril assembly. Which class of enzymes is deficient?",
+   "choices": {
+    "A": "Procollagen peptidases",
+    "B": "Prolyl hydroxylases",
+    "C": "Lysyl oxidase",
+    "D": "Protein disulfide isomerase"
+   },
+   "key": "A",
+   "rationale": "**<u>Procollagen peptidases</u>** remove N- and C-terminal propeptides extracellularly to permit fibril assembly.",
+   "perChoice": {
+    "A": "Correct. Failure of extracellular propeptide removal impairs fibrillogenesis.",
+    "B": "Hydroxylases modify residues inside the endoplasmic reticulum.",
+    "C": "Lysyl oxidase forms extracellular covalent crosslinks.",
+    "D": "Disulfide isomerase assists protein folding."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1364",
+   "edition": "MOCK-RECALLS",
+   "item": 1364,
+   "discipline": "Anatomy",
+   "topic": "Extensor hood central slip proximal interphalangeal extension",
+   "stem": "A patient sustains a laceration over the dorsal proximal interphalangeal joint of a finger. The central slip of the extensor expansion is divided, but both lateral bands remain intact. Which movement is most directly weakened?",
+   "choices": {
+    "A": "Extension at proximal interphalangeal joint",
+    "B": "Flexion at distal interphalangeal joint",
+    "C": "Abduction at metacarpophalangeal joint",
+    "D": "Flexion at metacarpophalangeal joint"
+   },
+   "key": "A",
+   "rationale": "**<u>The central slip</u>** inserts on the base of the middle phalanx and contributes to PIP extension.",
+   "perChoice": {
+    "A": "Correct. Disruption of the central slip impairs extension at the PIP joint.",
+    "B": "DIP flexion is mediated chiefly by flexor digitorum profundus.",
+    "C": "Finger abduction is mediated by dorsal interossei.",
+    "D": "MCP flexion involves intrinsic and extrinsic flexors."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1365",
+   "edition": "MOCK-RECALLS",
+   "item": 1365,
+   "discipline": "Microbiology",
+   "topic": "Lipoteichoic acid glycolipid anchoring bacterial membrane",
+   "stem": "Biochemical fractionation of a Gram-positive coccus identifies an anionic phosphate-rich polymer that extends outward from the cytoplasmic membrane through the cell wall. The polymer remains membrane-associated after peptidoglycan is removed because of its glycolipid anchor. Which cell-envelope component was isolated?",
+   "choices": {
+    "A": "Braun lipoprotein",
+    "B": "Wall teichoic acid",
+    "C": "Lipid A",
+    "D": "Lipoteichoic acid"
+   },
+   "key": "D",
+   "rationale": "**<u>Lipoteichoic acid</u>** is anchored to the cytoplasmic membrane by a lipid moiety; wall teichoic acid instead attaches to peptidoglycan.",
+   "perChoice": {
+    "A": "Braun lipoprotein links peptidoglycan to the Gram-negative outer membrane.",
+    "B": "Wall teichoic acid is covalently linked to peptidoglycan.",
+    "C": "Lipid A anchors lipopolysaccharide in Gram-negative outer membranes.",
+    "D": "Correct. The membrane glycolipid anchor distinguishes lipoteichoic acid."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1366",
+   "edition": "MOCK-RECALLS",
+   "item": 1366,
+   "discipline": "Pharmacology",
+   "topic": "Polymyxin lipid A interaction divalent cation displacement",
+   "stem": "A cationic cyclic peptide antibiotic displaces magnesium and calcium that stabilize the outer membrane of a Gram-negative bacterium. The membrane becomes permeable and intracellular solutes escape. Which molecular component is the principal initial binding target?",
+   "choices": {
+    "A": "Ergosterol in plasma membranes",
+    "B": "Diaminopimelate in peptidoglycan",
+    "C": "Lipid A of lipopolysaccharide",
+    "D": "23S rRNA in ribosomes"
+   },
+   "key": "C",
+   "rationale": "**<u>Polymyxins</u>** interact with lipid A of lipopolysaccharide, disrupting the Gram-negative outer membrane and subsequently compromising membrane integrity.",
+   "perChoice": {
+    "A": "Ergosterol is a fungal membrane sterol.",
+    "B": "Diaminopimelate is a component of bacterial peptidoglycan but is not the principal polymyxin binding target.",
+    "C": "Correct. Polymyxins bind the lipid A region of Gram-negative lipopolysaccharide, displacing stabilizing divalent cations and disrupting membranes.",
+    "D": "23S rRNA is a target of several other antibiotic classes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1367",
+   "edition": "MOCK-RECALLS",
+   "item": 1367,
+   "discipline": "Biochemistry",
+   "topic": "Carnitine acylcarnitine translocase inner mitochondrial exchange",
+   "stem": "Mitochondria form long-chain acylcarnitines at the outer membrane but fail to accumulate them in the matrix. Carnitine palmitoyltransferases I and II have normal activities in disrupted mitochondrial extracts. Which component is most likely defective?",
+   "choices": {
+    "A": "Mitochondrial citrate carrier",
+    "B": "Carnitine-acylcarnitine translocase",
+    "C": "ADP-ATP translocase",
+    "D": "Malate-aspartate shuttle aminotransferase"
+   },
+   "key": "B",
+   "rationale": "**<u>Carnitine-acylcarnitine translocase</u>** exchanges acylcarnitine entering the matrix for free carnitine exiting across the inner mitochondrial membrane.",
+   "perChoice": {
+    "A": "The citrate carrier transports citrate for cytosolic metabolism.",
+    "B": "Correct. Loss of the transporter blocks acylcarnitine passage despite intact transferases.",
+    "C": "ADP-ATP translocase exchanges adenine nucleotides.",
+    "D": "Aminotransferases transfer amino groups during the reducing-equivalent shuttle."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1368",
+   "edition": "MOCK-RECALLS",
+   "item": 1368,
+   "discipline": "Histology",
+   "topic": "Articular cartilage absence perichondrium synovial diffusion",
+   "stem": "Two specimens of hyaline cartilage are compared. One from a freely movable joint lacks the surrounding connective tissue layer seen in the tracheal specimen. Which source supplies nutrients to the superficial chondrocytes in the joint specimen?",
+   "choices": {
+    "A": "Marrow venous sinusoids",
+    "B": "Capillary loops within cartilage lacunae",
+    "C": "Perichondrial arterioles",
+    "D": "Synovial fluid"
+   },
+   "key": "D",
+   "rationale": "**<u>Articular cartilage</u>** lacks a perichondrium and is avascular; diffusion from synovial fluid supplies nutrients to its superficial layers.",
+   "perChoice": {
+    "A": "Deep cartilage can receive contributions from subchondral tissues, but superficial cells primarily rely on synovial fluid.",
+    "B": "Normal cartilage contains no capillary loops.",
+    "C": "Articular cartilage lacks a perichondrial layer.",
+    "D": "Correct. Synovial fluid supplies nutrients by diffusion into articular cartilage."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1369",
+   "edition": "MOCK-RECALLS",
+   "item": 1369,
+   "discipline": "Immunology",
+   "topic": "Tapasin MHC I peptide loading complex",
+   "stem": "A cell expresses normal amounts of TAP transporter and beta-2 microglobulin, but nascent MHC class I molecules fail to associate efficiently with the endoplasmic reticulum peptide-loading machinery. Which chaperone normally links MHC class I to TAP?",
+   "choices": {
+    "A": "HLA-DM",
+    "B": "Invariant chain",
+    "C": "Tapasin",
+    "D": "CD1d"
+   },
+   "key": "C",
+   "rationale": "**<u>Tapasin</u>** bridges nascent MHC class I molecules to TAP in the peptide-loading complex, facilitating loading of suitable peptides.",
+   "perChoice": {
+    "A": "HLA-DM promotes peptide exchange on MHC class II.",
+    "B": "Invariant chain guides MHC class II trafficking.",
+    "C": "Correct. Tapasin facilitates association of class I molecules with TAP and peptide loading.",
+    "D": "CD1d presents lipid antigens."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1370",
+   "edition": "MOCK-RECALLS",
+   "item": 1370,
+   "discipline": "Biochemistry",
+   "topic": "Proteoglycan glycosaminoglycan sulfation PAPS donor",
+   "stem": "A chondrocyte culture forms glycosaminoglycan chains of normal length, but their negative charge is markedly reduced because sulfate incorporation is impaired. Which activated donor ordinarily transfers sulfate to these chains?",
+   "choices": {
+    "A": "3'-Phosphoadenosine-5'-phosphosulfate",
+    "B": "S-adenosylmethionine",
+    "C": "UDP-glucuronic acid",
+    "D": "CDP-diacylglycerol"
+   },
+   "key": "A",
+   "rationale": "**<u>PAPS</u>** is the activated sulfate donor used by sulfotransferases, including those that modify glycosaminoglycans.",
+   "perChoice": {
+    "A": "Correct. PAPS provides sulfate for sulfotransferase reactions.",
+    "B": "S-adenosylmethionine donates methyl groups.",
+    "C": "UDP-glucuronic acid is a sugar donor and glucuronidation substrate.",
+    "D": "CDP-diacylglycerol is used for phospholipid synthesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1371",
+   "edition": "MOCK-RECALLS",
+   "item": 1371,
+   "discipline": "Pathology",
+   "topic": "Chondroblastoma epiphyseal chicken wire calcification",
+   "stem": "A 16-year-old has localized pain around the knee. Imaging demonstrates a small, well-demarcated lucent lesion in the distal femoral epiphysis. Histology reveals round to polygonal cells, scattered giant cells, and delicate calcification surrounding individual cells. Which diagnosis is most likely?",
+   "choices": {
+    "A": "Osteoid osteoma",
+    "B": "Chondroblastoma",
+    "C": "Enchondroma",
+    "D": "Ewing sarcoma"
+   },
+   "key": "B",
+   "rationale": "**<u>Chondroblastoma</u>** is a typically epiphyseal tumor in adolescents and young adults, with characteristic chicken-wire pericellular calcification.",
+   "perChoice": {
+    "A": "Osteoid osteoma usually features a small osteoid-producing nidus.",
+    "B": "Correct. Epiphyseal location and pericellular calcification support chondroblastoma.",
+    "C": "Enchondroma is composed of mature hyaline cartilage lobules.",
+    "D": "Ewing sarcoma is a malignant small round cell tumor, usually lacking this calcification pattern."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1372",
+   "edition": "MOCK-RECALLS",
+   "item": 1372,
+   "discipline": "Pharmacology",
+   "topic": "Pyridostigmine quaternary ammonium limited CNS penetration",
+   "stem": "Two reversible cholinesterase inhibitors have similar peripheral enzyme inhibition. One contains a permanently charged quaternary ammonium group and produces much less central cholinergic activity at comparable peripheral effect. Which property explains this difference?",
+   "choices": {
+    "A": "Enhanced transport into cerebrospinal fluid",
+    "B": "Rapid enzymatic destruction of central acetylcholine receptors",
+    "C": "Selective binding to nicotinic receptors",
+    "D": "Limited passive diffusion across the blood-brain barrier"
+   },
+   "key": "D",
+   "rationale": "**<u>Quaternary ammonium compounds</u>** such as pyridostigmine are charged at physiologic pH and poorly penetrate the blood-brain barrier.",
+   "perChoice": {
+    "A": "Enhanced transport would increase rather than limit central action.",
+    "B": "Cholinesterase inhibitors do not destroy receptors.",
+    "C": "They inhibit acetylcholinesterase rather than directly bind nicotinic receptors as their principal effect.",
+    "D": "Correct. Persistent charge limits passive membrane diffusion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1373",
+   "edition": "MOCK-RECALLS",
+   "item": 1373,
+   "discipline": "Anatomy",
+   "topic": "Subtalar joint inversion eversion talocalcaneal articulation",
+   "stem": "A patient with hindfoot stiffness has preserved dorsiflexion and plantarflexion at the ankle mortise but difficulty adapting the sole to sloped ground. Selective restriction of the articulation between the talus and calcaneus is identified. Which motion is principally impaired?",
+   "choices": {
+    "A": "Ankle dorsiflexion and plantarflexion",
+    "B": "Knee flexion and extension",
+    "C": "Great toe flexion and extension",
+    "D": "Hindfoot inversion and eversion"
+   },
+   "key": "D",
+   "rationale": "**<u>The subtalar joint</u>** contributes importantly to hindfoot inversion and eversion, together with other tarsal articulations.",
+   "perChoice": {
+    "A": "Sagittal ankle flexion occurs mainly at the talocrural joint.",
+    "B": "Knee movements occur at the tibiofemoral joint.",
+    "C": "Great toe movements occur at its own joints.",
+    "D": "Correct. Talocalcaneal motion contributes to adapting the hindfoot to uneven ground."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1374",
+   "edition": "MOCK-RECALLS",
+   "item": 1374,
+   "discipline": "Physiology",
+   "topic": "Motor unit recruitment size principle small motor neurons threshold",
+   "stem": "A volunteer gradually increases the force of an isometric hand contraction. Electrophysiologic recordings show that units with smaller twitch force are generally recruited before units generating larger twitch force. Which neuronal property explains this order?",
+   "choices": {
+    "A": "Larger axonal diameter of the earliest motor neurons",
+    "B": "Higher input resistance of smaller motor neurons",
+    "C": "Lower membrane resistance of the smallest motor neurons",
+    "D": "Exclusive activation of fast fatigable fibers at low force"
+   },
+   "key": "B",
+   "rationale": "**<u>The size principle</u>** reflects the higher input resistance of smaller motor neurons, which reach threshold at lower synaptic current.",
+   "perChoice": {
+    "A": "Large-diameter motor axons are typically recruited at higher force.",
+    "B": "Correct. A given excitatory current produces a larger voltage change in a small high-resistance neuron.",
+    "C": "Lower resistance would reduce voltage change for a given current.",
+    "D": "Low-force contraction generally recruits smaller fatigue-resistant units first."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1375",
+   "edition": "MOCK-RECALLS",
+   "item": 1375,
+   "discipline": "Biostatistics",
+   "topic": "Intraclass correlation repeat continuous measurement reliability",
+   "stem": "Three observers each measure the same set of 60 ultrasound images using a continuous thickness scale. The investigators want a reliability coefficient quantifying the extent to which variability reflects differences among images rather than differences among measurements. Which statistic is most appropriate?",
+   "choices": {
+    "A": "Intraclass correlation coefficient",
+    "B": "Cohen kappa for nominal categories",
+    "C": "Odds ratio",
+    "D": "Positive predictive value"
+   },
+   "key": "A",
+   "rationale": "**<u>Intraclass correlation coefficient</u>** assesses agreement or consistency among continuous repeated measurements, depending on the selected model.",
+   "perChoice": {
+    "A": "Correct. An appropriate ICC model estimates reliability of repeated continuous measures.",
+    "B": "Kappa is used for categorical agreement.",
+    "C": "Odds ratios quantify associations between binary outcomes and exposures.",
+    "D": "Positive predictive value is a diagnostic test measure."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1376",
+   "edition": "MOCK-RECALLS",
+   "item": 1376,
+   "discipline": "Behavioral Science",
+   "topic": "Prospective memory remembering intended future action",
+   "stem": "A participant can accurately describe all events of the previous day and can repeat a telephone number immediately. However, she repeatedly forgets to carry out an intended action when a previously specified event occurs. Which memory function is particularly involved in this difficulty?",
+   "choices": {
+    "A": "Procedural memory",
+    "B": "Semantic memory",
+    "C": "Prospective memory",
+    "D": "Immediate auditory span"
+   },
+   "key": "C",
+   "rationale": "**<u>Prospective memory</u>** involves remembering to execute an intended action in the future, either at a specified time or in response to a cue.",
+   "perChoice": {
+    "A": "Procedural memory supports learned skills and habits.",
+    "B": "Semantic memory stores general facts and concepts.",
+    "C": "Correct. Carrying out a future intention at an event-based cue depends on prospective memory.",
+    "D": "Immediate auditory span involves temporary retention of presented information."
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"

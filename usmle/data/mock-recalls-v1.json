@@ -31945,6 +31945,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1337",
+   "edition": "MOCK-RECALLS",
+   "item": 1337,
+   "discipline": "Physiology",
+   "topic": "Renal glucose transport maximum saturation excretion calculation",
+   "stem": "An experimental kidney filters glucose at 440 mg/min. The measured maximum tubular glucose reabsorption is 360 mg/min, and tubular glucose secretion is negligible. Assuming the transporter is fully saturated, what rate of urinary glucose excretion is expected?",
+   "choices": {
+    "A": "80 mg/min",
+    "B": "360 mg/min",
+    "C": "440 mg/min",
+    "D": "800 mg/min"
+   },
+   "key": "A",
+   "rationale": "**<u>Renal excretion rate</u>** equals filtered load minus reabsorption plus secretion. At saturation, 440 − 360 = 80 mg/min.",
+   "perChoice": {
+    "A": "Correct. Excretion is the unabsorbed filtered load.",
+    "B": "This is the reabsorbed amount.",
+    "C": "This would be the excretion rate if no glucose were reabsorbed.",
+    "D": "Adding filtered load and reabsorption is incorrect."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1338",
+   "edition": "MOCK-RECALLS",
+   "item": 1338,
+   "discipline": "Physiology",
+   "topic": "Peritubular capillary oncotic force proximal reabsorption",
+   "stem": "In a kidney preparation, glomerular filtration removes a larger fraction of incoming plasma water without filtering appreciable protein. Efferent arteriolar blood subsequently enters peritubular capillaries. Which change favors greater proximal tubular fluid reabsorption?",
+   "choices": {
+    "A": "Reduced plasma oncotic pressure in peritubular capillaries",
+    "B": "Increased peritubular capillary hydrostatic pressure",
+    "C": "Increased plasma oncotic pressure in peritubular capillaries",
+    "D": "Increased interstitial oncotic pressure opposing uptake"
+   },
+   "key": "C",
+   "rationale": "**<u>Increased filtration fraction</u>** concentrates proteins in efferent blood, increasing peritubular capillary oncotic pressure and favoring fluid uptake from the interstitium.",
+   "perChoice": {
+    "A": "Reduced capillary oncotic pressure would reduce absorptive force.",
+    "B": "Higher capillary hydrostatic pressure opposes uptake.",
+    "C": "Correct. Higher capillary oncotic pressure favors reabsorption.",
+    "D": "Higher interstitial oncotic pressure opposes movement into capillaries."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1339",
+   "edition": "MOCK-RECALLS",
+   "item": 1339,
+   "discipline": "Pathology",
+   "topic": "Membranoproliferative glomerulonephritis double contour capillary loops",
+   "stem": "A kidney biopsy shows mesangial proliferation, expansion of mesangial matrix, and duplication of capillary wall basement membrane contours on silver staining. Which histopathologic pattern is most consistent with these findings?",
+   "choices": {
+    "A": "Minimal change disease",
+    "B": "Membranoproliferative glomerulonephritis",
+    "C": "Membranous nephropathy",
+    "D": "Acute interstitial nephritis"
+   },
+   "key": "B",
+   "rationale": "**<u>The membranoproliferative pattern</u>** features mesangial and endocapillary proliferation with glomerular basement membrane remodeling, which can produce double contours.",
+   "perChoice": {
+    "A": "Minimal change disease typically has relatively normal light microscopy.",
+    "B": "Correct. Duplicated capillary wall contours are a classic MPGN feature.",
+    "C": "Membranous nephropathy characteristically features subepithelial deposits and spikes.",
+    "D": "Interstitial nephritis predominantly affects tubules and interstitium."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1340",
+   "edition": "MOCK-RECALLS",
+   "item": 1340,
+   "discipline": "Pathology",
+   "topic": "IgA nephropathy mesangial dominant immune deposits",
+   "stem": "A glomerular biopsy from an adult with recurrent hematuria shows mesangial hypercellularity. Immunofluorescence demonstrates dominant deposits of one immunoglobulin class in mesangial areas, along with C3. Which immunoglobulin is most likely?",
+   "choices": {
+    "A": "IgD",
+    "B": "IgE",
+    "C": "IgG",
+    "D": "IgA"
+   },
+   "key": "D",
+   "rationale": "**<u>IgA nephropathy</u>** is defined by dominant or codominant mesangial IgA deposition, typically with other immune reactants such as C3.",
+   "perChoice": {
+    "A": "IgD is not the characteristic dominant deposit.",
+    "B": "IgE is not a typical dominant mesangial immunoglobulin.",
+    "C": "IgG may be present but does not define the described entity.",
+    "D": "Correct. Dominant mesangial IgA is the identifying immunofluorescence finding."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1341",
+   "edition": "MOCK-RECALLS",
+   "item": 1341,
+   "discipline": "Histology",
+   "topic": "Thick ascending limb mitochondria apical NKCC2 water impermeable",
+   "stem": "A nephron segment has cuboidal cells with prominent basolateral infoldings and mitochondria but lacks a proximal-tubule brush border. It actively reabsorbs salt while remaining relatively impermeable to water. Which nephron segment is it?",
+   "choices": {
+    "A": "Thin descending limb",
+    "B": "Thick ascending limb of Henle",
+    "C": "Proximal convoluted tubule",
+    "D": "Inner medullary collecting duct under vasopressin"
+   },
+   "key": "B",
+   "rationale": "**<u>The thick ascending limb</u>** reabsorbs NaCl using NKCC2 and related transporters while exhibiting low water permeability, creating dilute tubular fluid.",
+   "perChoice": {
+    "A": "The thin descending limb is relatively water permeable.",
+    "B": "Correct. Active salt transport and low water permeability define the segment.",
+    "C": "The proximal tubule has a prominent brush border and high water permeability.",
+    "D": "Vasopressin increases collecting duct water permeability."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1342",
+   "edition": "MOCK-RECALLS",
+   "item": 1342,
+   "discipline": "Physiology",
+   "topic": "Proximal tubule angiotensin II NHE3 sodium bicarbonate transport",
+   "stem": "In a perfused proximal tubule, stimulation of angiotensin II type 1 receptors increases luminal sodium uptake and raises hydrogen ion secretion. Which apical transport protein mediates much of this response?",
+   "choices": {
+    "A": "ENaC",
+    "B": "Na+-K+-2Cl− cotransporter",
+    "C": "Na+-Cl− cotransporter",
+    "D": "Na+/H+ exchanger 3"
+   },
+   "key": "D",
+   "rationale": "**<u>NHE3</u>** exchanges luminal sodium for intracellular hydrogen ions in the proximal tubule and is stimulated by angiotensin II, promoting sodium and bicarbonate reabsorption.",
+   "perChoice": {
+    "A": "ENaC is important in the late distal nephron.",
+    "B": "NKCC2 is present in the thick ascending limb.",
+    "C": "NCC is characteristic of the distal convoluted tubule.",
+    "D": "Correct. NHE3 mediates proximal Na+/H+ exchange."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1343",
+   "edition": "MOCK-RECALLS",
+   "item": 1343,
+   "discipline": "Physiology",
+   "topic": "Distal convoluted tubule TRPV5 calcium entry",
+   "stem": "An isolated distal tubular epithelial cell increases transcellular calcium reabsorption after exposure to parathyroid hormone. Which apical channel allows calcium to enter the cell from tubular fluid?",
+   "choices": {
+    "A": "TRPV5",
+    "B": "Aquaporin 2",
+    "C": "ROMK",
+    "D": "CFTR"
+   },
+   "key": "A",
+   "rationale": "**<u>TRPV5</u>** facilitates apical calcium entry in distal nephron calcium-reabsorbing cells, and its activity is regulated by PTH and other factors.",
+   "perChoice": {
+    "A": "Correct. TRPV5 is an epithelial calcium entry channel.",
+    "B": "Aquaporin 2 conducts water.",
+    "C": "ROMK conducts potassium.",
+    "D": "CFTR primarily conducts chloride and bicarbonate."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1344",
+   "edition": "MOCK-RECALLS",
+   "item": 1344,
+   "discipline": "Physiology",
+   "topic": "Urine anion gap negative ammonium chloride excretion",
+   "stem": "During metabolic acidosis, a patient's spot urine contains sodium 25 mmol/L, potassium 15 mmol/L, and chloride 60 mmol/L. Which urine anion gap value is calculated from these measurements?",
+   "choices": {
+    "A": "−60 mmol/L",
+    "B": "−40 mmol/L",
+    "C": "−20 mmol/L",
+    "D": "0 mmol/L"
+   },
+   "key": "C",
+   "rationale": "**<u>Urine anion gap</u>** = urine Na+ + K+ − Cl−. Here 25 + 15 − 60 = −20 mmol/L; in appropriate contexts, a negative gap can indicate substantial ammonium chloride excretion.",
+   "perChoice": {
+    "A": "This uses chloride alone.",
+    "B": "This is the negative of sodium plus potassium.",
+    "C": "Correct. The calculated gap is −20 mmol/L.",
+    "D": "The cation and chloride concentrations are not equal."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1345",
+   "edition": "MOCK-RECALLS",
+   "item": 1345,
+   "discipline": "Biochemistry",
+   "topic": "Ammonium trapping collecting duct urine pH NH3 NH4",
+   "stem": "Ammonia enters acidic collecting duct fluid and combines with secreted hydrogen ions. The resulting nitrogen-containing species has reduced membrane permeability and is retained in the lumen for excretion. Which species is formed?",
+   "choices": {
+    "A": "NH3",
+    "B": "NO3−",
+    "C": "NH4+",
+    "D": "N2"
+   },
+   "key": "C",
+   "rationale": "**<u>Ammonium trapping</u>** occurs when diffusible NH3 becomes protonated to NH4+ in acidic tubular fluid, facilitating renal acid excretion.",
+   "perChoice": {
+    "A": "NH3 is the unprotonated species.",
+    "B": "Nitrate is not formed by ammonia protonation.",
+    "C": "Correct. Protonation yields ammonium.",
+    "D": "Molecular nitrogen is not formed in this reaction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1346",
+   "edition": "MOCK-RECALLS",
+   "item": 1346,
+   "discipline": "Pharmacology",
+   "topic": "Eplerenone mineralocorticoid receptor inhibition aldosterone",
+   "stem": "A compound decreases aldosterone-dependent transcription in collecting duct principal cells without directly blocking their epithelial sodium channels. Which molecular target is inhibited?",
+   "choices": {
+    "A": "Mineralocorticoid receptor",
+    "B": "Vasopressin V2 receptor",
+    "C": "Angiotensin II type 1 receptor",
+    "D": "Na+-Cl− cotransporter"
+   },
+   "key": "A",
+   "rationale": "**<u>Eplerenone</u>** and related mineralocorticoid receptor antagonists inhibit aldosterone-dependent transcription in target cells, reducing aldosterone-mediated sodium retention.",
+   "perChoice": {
+    "A": "Correct. Mineralocorticoid receptor antagonism blocks aldosterone signaling.",
+    "B": "V2 receptor signaling regulates collecting duct water permeability.",
+    "C": "AT1 receptors mediate angiotensin II responses.",
+    "D": "NCC is a transporter in the distal convoluted tubule."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1347",
+   "edition": "MOCK-RECALLS",
+   "item": 1347,
+   "discipline": "Pathology",
+   "topic": "Acute tubular injury loss brush border epithelial shedding",
+   "stem": "A renal biopsy after a prolonged hypotensive episode demonstrates tubular epithelial simplification, loss of proximal brush borders and granular casts within tubular lumina. Which mechanism best explains the cast formation?",
+   "choices": {
+    "A": "Precipitation of immunoglobulin solely in glomerular capillaries",
+    "B": "Shedding and degradation of injured tubular epithelial material",
+    "C": "Deposition of urate crystals exclusively in collecting ducts",
+    "D": "Hyperplasia of distal nephron principal cells"
+   },
+   "key": "B",
+   "rationale": "**<u>Acute tubular injury</u>** can cause epithelial detachment and cellular debris, which combine with tubular proteins to produce granular casts.",
+   "perChoice": {
+    "A": "Glomerular immune deposits do not directly generate these casts.",
+    "B": "Correct. Injured tubular cells and proteins generate granular casts.",
+    "C": "Urate crystal nephropathy has different deposits.",
+    "D": "Principal cell hyperplasia is not the principal cause."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1348",
+   "edition": "MOCK-RECALLS",
+   "item": 1348,
+   "discipline": "Histology",
+   "topic": "Uromodulin thick ascending limb urinary cast matrix",
+   "stem": "A urine sediment specimen contains transparent cylindrical casts composed predominantly of a glycoprotein produced by cells of the thick ascending limb. Which protein forms the major matrix of these casts?",
+   "choices": {
+    "A": "Albumin",
+    "B": "Nephrin",
+    "C": "Podocin",
+    "D": "Uromodulin"
+   },
+   "key": "D",
+   "rationale": "**<u>Uromodulin</u>** (Tamm-Horsfall protein) is secreted primarily by thick ascending limb cells and forms the protein matrix of most urinary casts.",
+   "perChoice": {
+    "A": "Albumin may be found in urine but is not the characteristic cast matrix.",
+    "B": "Nephrin is a slit diaphragm protein.",
+    "C": "Podocin is associated with podocyte slit diaphragms.",
+    "D": "Correct. Uromodulin polymerizes to form cast matrices."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1349",
+   "edition": "MOCK-RECALLS",
+   "item": 1349,
+   "discipline": "Pathology",
+   "topic": "Calcium oxalate nephrolithiasis envelope crystals",
+   "stem": "Polarized microscopy of urinary sediment reveals colorless envelope-shaped crystals with diagonal lines crossing the center. These crystals are most commonly composed of which substance?",
+   "choices": {
+    "A": "Cystine",
+    "B": "Magnesium ammonium phosphate",
+    "C": "Uric acid",
+    "D": "Calcium oxalate dihydrate"
+   },
+   "key": "D",
+   "rationale": "**<u>Calcium oxalate dihydrate</u>** crystals often have a characteristic envelope-like morphology in urine.",
+   "perChoice": {
+    "A": "Cystine crystals are classically hexagonal.",
+    "B": "Struvite crystals often have a coffin-lid shape.",
+    "C": "Uric acid can form rhomboid or rosette crystals.",
+    "D": "Correct. Dihydrate crystals are commonly bipyramidal in appearance."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1350",
+   "edition": "MOCK-RECALLS",
+   "item": 1350,
+   "discipline": "Pathology",
+   "topic": "Uric acid urinary stone solubility pH low",
+   "stem": "Two urine samples contain identical total concentrations of urate-related solutes. One has a pH of 5.0 while the other has a pH of 6.8. Which process is favored in the more acidic sample?",
+   "choices": {
+    "A": "Conversion of uric acid to hypoxanthine",
+    "B": "Dissolution of all preexisting uric acid crystals",
+    "C": "Precipitation of poorly soluble undissociated uric acid",
+    "D": "Conversion of uric acid to calcium oxalate"
+   },
+   "key": "C",
+   "rationale": "**<u>Uric acid solubility</u>** is pH dependent; acidic urine favors protonated, relatively poorly soluble uric acid, increasing crystallization risk.",
+   "perChoice": {
+    "A": "Purine metabolism does not reverse through this reaction in urine.",
+    "B": "Raising pH is more favorable for uric acid dissolution.",
+    "C": "Correct. Lower pH favors the poorly soluble protonated form.",
+    "D": "Uric acid and calcium oxalate are distinct compounds."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1351",
+   "edition": "MOCK-RECALLS",
+   "item": 1351,
+   "discipline": "Anatomy",
+   "topic": "Renal end arteries segmental infarct wedge distribution",
+   "stem": "During partial nephrectomy, a single segmental renal artery is temporarily clamped. Perfusion imaging shows a sharply demarcated region of absent flow despite patent adjacent segmental branches. Which property of the renal circulation best explains this finding?",
+   "choices": {
+    "A": "Minimal collateral flow between segmental arteries",
+    "B": "Direct anastomoses with the contralateral renal artery",
+    "C": "Shared venous drainage of the medulla",
+    "D": "Retrograde flow from the arcuate arteries"
+   },
+   "key": "A",
+   "rationale": "**<u>Segmental renal arteries</u>** are functional end arteries. Intersegmental arterial anastomoses are insufficient to maintain the perfusion of an occluded segment.",
+   "perChoice": {
+    "A": "Correct. Limited collateral arterial supply produces a well-defined ischemic segment.",
+    "B": "The kidneys do not have direct arterial anastomoses of this kind.",
+    "C": "Venous drainage does not restore arterial inflow.",
+    "D": "Arcuate arteries are downstream branches and do not provide adequate retrograde collateral flow."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1352",
+   "edition": "MOCK-RECALLS",
+   "item": 1352,
+   "discipline": "Embryology",
+   "topic": "Ureteric bud failure reciprocal induction kidney agenesis",
+   "stem": "An embryonic model has a metanephric mesenchyme that fails to receive inductive signals because the ureteric bud never grows toward it. Which developmental abnormality is most directly expected on the affected side?",
+   "choices": {
+    "A": "Duplicated renal collecting system",
+    "B": "Persistent urachus",
+    "C": "Renal agenesis",
+    "D": "Horseshoe kidney"
+   },
+   "key": "C",
+   "rationale": "**<u>Reciprocal induction</u>** between the ureteric bud and metanephric mesenchyme is required for normal permanent kidney development. Failure of ureteric bud formation or contact can cause renal agenesis.",
+   "perChoice": {
+    "A": "Duplication usually involves early splitting or additional ureteric budding.",
+    "B": "Persistent urachus involves an allantoic remnant.",
+    "C": "Correct. Failure of inductive interaction can prevent kidney development.",
+    "D": "Horseshoe kidney involves fusion of renal tissue."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1353",
+   "edition": "MOCK-RECALLS",
+   "item": 1353,
+   "discipline": "Pathology",
+   "topic": "Renal oncocytoma mitochondrial eosinophilic cytoplasm",
+   "stem": "A circumscribed renal epithelial neoplasm contains uniform polygonal cells with intensely granular eosinophilic cytoplasm. Electron microscopy shows an extraordinary number of organelles that account for the oncocytic appearance. Which organelle predominates?",
+   "choices": {
+    "A": "Peroxisomes",
+    "B": "Mitochondria",
+    "C": "Lysosomes",
+    "D": "Smooth endoplasmic reticulum"
+   },
+   "key": "B",
+   "rationale": "**<u>Renal oncocytoma</u>** contains oncocytic cells with abundant mitochondria that impart granular eosinophilic cytoplasm.",
+   "perChoice": {
+    "A": "Peroxisomes do not account for the characteristic granularity.",
+    "B": "Correct. Mitochondrial accumulation produces the oncocytic appearance.",
+    "C": "Lysosomal accumulation is not the defining ultrastructural feature.",
+    "D": "Smooth ER abundance characterizes selected steroid-producing cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1354",
+   "edition": "MOCK-RECALLS",
+   "item": 1354,
+   "discipline": "Physiology",
+   "topic": "Filtered sodium load GFR plasma concentration calculation",
+   "stem": "A research subject has a GFR of 100 mL/min and a plasma sodium concentration of 140 mmol/L. Assuming freely filtered sodium, what is the filtered sodium load?",
+   "choices": {
+    "A": "1.4 mmol/min",
+    "B": "1,400 mmol/min",
+    "C": "140 mmol/min",
+    "D": "14 mmol/min"
+   },
+   "key": "D",
+   "rationale": "**<u>Filtered load</u>** = GFR × plasma concentration. 0.100 L/min × 140 mmol/L = 14 mmol/min.",
+   "perChoice": {
+    "A": "This is a tenfold underestimate.",
+    "B": "This greatly overestimates the filtered load.",
+    "C": "This neglects the conversion of milliliters to liters.",
+    "D": "Correct. Multiplying consistent units gives 14 mmol/min."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1355",
+   "edition": "MOCK-RECALLS",
+   "item": 1355,
+   "discipline": "Biostatistics",
+   "topic": "Continuous measurement limits agreement Bland Altman dispersion",
+   "stem": "Two methods of measuring a laboratory analyte have similar mean values. For each sample, investigators calculate the difference between methods and want to describe typical bounds of individual differences assuming an approximately normal distribution. Which expression represents conventional limits of agreement?",
+   "choices": {
+    "A": "Mean difference ± 1.96 standard deviations of the differences",
+    "B": "Mean of observations ± one interquartile range",
+    "C": "Mean of differences ± 1.96 standard errors of the mean",
+    "D": "Correlation coefficient ± 1.96 standard deviations"
+   },
+   "key": "A",
+   "rationale": "**<u>Bland-Altman limits of agreement</u>** are commonly estimated as the mean difference ± 1.96 SD of differences when assumptions are met.",
+   "perChoice": {
+    "A": "Correct. Limits describe dispersion of individual paired differences.",
+    "B": "The IQR of observations is not based on paired differences.",
+    "C": "This approximates a confidence interval for the mean difference, not individual limits.",
+    "D": "Correlation is not a direct measure of agreement."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1356",
+   "edition": "MOCK-RECALLS",
+   "item": 1356,
+   "discipline": "Behavioral Science",
+   "topic": "Retroactive interference new learning impairs previous recall",
+   "stem": "A learner memorizes a set of usernames for an experiment and later learns a second set of similar usernames. At testing, the recently learned set disrupts recall of the original set. Which memory process explains this difficulty?",
+   "choices": {
+    "A": "Proactive interference",
+    "B": "Retroactive interference",
+    "C": "State-dependent learning",
+    "D": "Primacy effect"
+   },
+   "key": "B",
+   "rationale": "**<u>Retroactive interference</u>** occurs when newly acquired information disrupts retention or retrieval of previously learned information.",
+   "perChoice": {
+    "A": "Proactive interference occurs when earlier learning disrupts later learning.",
+    "B": "Correct. New learning impairs recall of earlier material.",
+    "C": "State-dependent learning concerns matching internal states during learning and retrieval.",
+    "D": "Primacy concerns more effective recall of early sequence items."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

@@ -14185,6 +14185,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-597",
+   "edition": "MOCK-RECALLS",
+   "item": 597,
+   "discipline": "Physiology",
+   "topic": "Cardiac output and vascular resistance calculation",
+   "stem": "In a circulation model, mean arterial pressure is 100 mm Hg, right atrial pressure is 4 mm Hg and cardiac output is 6 L/min. What is the systemic vascular resistance in mm Hg·min/L?",
+   "choices": {
+    "A": "12",
+    "B": "14",
+    "C": "16",
+    "D": "18"
+   },
+   "key": "C",
+   "rationale": "**<u>Systemic vascular resistance = (MAP − right atrial pressure)/cardiac output</u>**. The pressure gradient is 96 mm Hg, divided by 6 L/min gives 16.",
+   "perChoice": {
+    "A": "This does not use the measured pressure gradient and flow.",
+    "B": "A resistance of 14 would correspond to a pressure gradient of 84 at this flow.",
+    "C": "96/6 = 16 mm Hg·min/L.",
+    "D": "A resistance of 18 would require a higher pressure gradient."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-598",
+   "edition": "MOCK-RECALLS",
+   "item": 598,
+   "discipline": "Anatomy",
+   "topic": "Pronation and supination at radioulnar joints",
+   "stem": "A subject flexes the elbow to 90 degrees and attempts to turn the palm upward against resistance. Which muscle provides particularly powerful supination when the elbow is flexed?",
+   "choices": {
+    "A": "Biceps brachii",
+    "B": "Brachialis",
+    "C": "Pronator teres",
+    "D": "Brachioradialis"
+   },
+   "key": "A",
+   "rationale": "**<u>Biceps brachii is a powerful forearm supinator</u>**, especially when the elbow is flexed, because its tendon inserts on the radial tuberosity.",
+   "perChoice": {
+    "A": "Biceps produces supination as well as elbow flexion.",
+    "B": "Brachialis inserts on the ulna and primarily flexes the elbow.",
+    "C": "Pronator teres pronates the forearm.",
+    "D": "Brachioradialis tends to return the forearm toward its neutral position."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-599",
+   "edition": "MOCK-RECALLS",
+   "item": 599,
+   "discipline": "Biochemistry",
+   "topic": "Ketone body redox ratio",
+   "stem": "A hepatocyte preparation is exposed to conditions that increase the mitochondrial NADH/NAD+ ratio while ketone production remains active. Which ketone body becomes favored relative to acetoacetate?",
+   "choices": {
+    "A": "Acetone",
+    "B": "Acetyl-CoA",
+    "C": "Malonyl-CoA",
+    "D": "Beta-hydroxybutyrate"
+   },
+   "key": "D",
+   "rationale": "**<u>Beta-hydroxybutyrate dehydrogenase</u>** uses NADH to reduce acetoacetate to beta-hydroxybutyrate, so increased NADH favors this product.",
+   "perChoice": {
+    "A": "Acetone forms largely by decarboxylation of acetoacetate.",
+    "B": "Acetyl-CoA is a precursor for ketogenesis, not a circulating ketone body.",
+    "C": "Malonyl-CoA participates in fatty acid synthesis.",
+    "D": "A higher NADH/NAD+ ratio favors reduction of acetoacetate to beta-hydroxybutyrate."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-600",
+   "edition": "MOCK-RECALLS",
+   "item": 600,
+   "discipline": "Microbiology",
+   "topic": "Bacterial twitching motility",
+   "stem": "Under microscopy, a bacterial population moves intermittently over a moist solid surface without visible flagellar rotation. Individual organisms extend, attach and retract thin surface filaments. Which structure mediates this movement?",
+   "choices": {
+    "A": "Capsular polysaccharide",
+    "B": "Type IV pili",
+    "C": "Lipoteichoic acid",
+    "D": "Outer membrane porins"
+   },
+   "key": "B",
+   "rationale": "**<u>Type IV pili</u>** extend, attach to surfaces and retract to generate twitching motility.",
+   "perChoice": {
+    "A": "Capsules contribute to protection and adhesion but not this retractile motility.",
+    "B": "Type IV pilus retraction pulls the bacterium along a surface.",
+    "C": "Lipoteichoic acid is a gram-positive cell-envelope component.",
+    "D": "Porins allow diffusion of molecules across outer membranes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-601",
+   "edition": "MOCK-RECALLS",
+   "item": 601,
+   "discipline": "Immunology",
+   "topic": "Mast cell IgE sensitization",
+   "stem": "A purified mast cell preparation is incubated with IgE specific for an allergen. The cells retain IgE at their surface despite washing and degranulate when exposed to a multivalent allergen. Which receptor anchors the IgE?",
+   "choices": {
+    "A": "Fc gamma receptor III",
+    "B": "Complement receptor 1",
+    "C": "Fc epsilon receptor I",
+    "D": "Toll-like receptor 2"
+   },
+   "key": "C",
+   "rationale": "**<u>Fc epsilon RI</u>** is the high-affinity IgE receptor expressed by mast cells and basophils. Allergen-mediated cross-linking activates degranulation.",
+   "perChoice": {
+    "A": "Fc gamma receptor III binds IgG rather than IgE.",
+    "B": "Complement receptor 1 binds complement fragments.",
+    "C": "Fc epsilon RI retains IgE and initiates activation upon cross-linking.",
+    "D": "TLR2 recognizes certain microbial components."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-602",
+   "edition": "MOCK-RECALLS",
+   "item": 602,
+   "discipline": "Pathology",
+   "topic": "Nuclear pseudoinclusions in papillary thyroid carcinoma",
+   "stem": "A thyroid neoplasm contains papillary structures with fibrovascular cores. Its nuclei display longitudinal grooves and clear chromatin. Another characteristic finding is round cytoplasmic invaginations into the nuclei. Which term describes these invaginations?",
+   "choices": {
+    "A": "Psammoma bodies",
+    "B": "Auer rods",
+    "C": "Mallory-Denk bodies",
+    "D": "Intranuclear pseudoinclusions"
+   },
+   "key": "D",
+   "rationale": "**<u>Intranuclear cytoplasmic pseudoinclusions</u>** are characteristic nuclear changes in papillary thyroid carcinoma and arise from cytoplasmic invaginations.",
+   "perChoice": {
+    "A": "Psammoma bodies are laminated calcifications, not cytoplasmic invaginations.",
+    "B": "Auer rods are cytoplasmic aggregates in myeloid blasts.",
+    "C": "Mallory-Denk bodies consist of cytoskeletal aggregates in hepatocytes.",
+    "D": "These are cytoplasmic invaginations appearing as nuclear inclusions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-603",
+   "edition": "MOCK-RECALLS",
+   "item": 603,
+   "discipline": "Pharmacology",
+   "topic": "Renal clearance and protein binding",
+   "stem": "A drug is cleared only by glomerular filtration. In a subject with a GFR of 120 mL/min, 75% of the circulating drug is bound to plasma proteins. Assuming no secretion, reabsorption or metabolism, what is its renal clearance based on total plasma concentration?",
+   "choices": {
+    "A": "30 mL/min",
+    "B": "60 mL/min",
+    "C": "90 mL/min",
+    "D": "120 mL/min"
+   },
+   "key": "A",
+   "rationale": "**<u>Filtration clearance = unbound fraction × GFR</u>** when filtration is the only elimination mechanism. The free fraction is 0.25, giving 30 mL/min.",
+   "perChoice": {
+    "A": "Only the unbound quarter of circulating drug is filtered.",
+    "B": "This would correspond to a 50% unbound fraction.",
+    "C": "This calculation incorrectly uses the bound fraction.",
+    "D": "This would require the drug to be completely unbound."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-604",
+   "edition": "MOCK-RECALLS",
+   "item": 604,
+   "discipline": "Genetics",
+   "topic": "Dominant-negative protein subunit interference",
+   "stem": "A gene encodes a protein that functions as a homotetramer. A heterozygous variant produces subunits that assemble normally but render any tetramer containing them inactive. Which mechanism explains the severe reduction in functional protein?",
+   "choices": {
+    "A": "Haploinsufficiency",
+    "B": "Dominant-negative interference",
+    "C": "Loss of heterozygosity",
+    "D": "Uniparental disomy"
+   },
+   "key": "B",
+   "rationale": "**<u>A dominant-negative variant</u>** produces an abnormal protein that interferes with the function of its normal counterpart, often within multimeric complexes.",
+   "perChoice": {
+    "A": "Haploinsufficiency results from insufficient quantity of functional product without necessarily interfering with normal subunits.",
+    "B": "Mutant subunits directly impair complexes containing wild-type subunits.",
+    "C": "Loss of heterozygosity involves loss of a remaining allele.",
+    "D": "Uniparental disomy involves inheritance of homologues from one parent."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-605",
+   "edition": "MOCK-RECALLS",
+   "item": 605,
+   "discipline": "Neuroscience",
+   "topic": "Olfactory pathway primary cortical connection",
+   "stem": "A neural tracing experiment follows axons from the olfactory bulb along the lateral olfactory tract. Unlike most other sensory pathways, they reach a primary cortical region without first synapsing in a thalamic relay. Which region receives this input?",
+   "choices": {
+    "A": "Primary auditory cortex",
+    "B": "Primary somatosensory cortex",
+    "C": "Primary visual cortex",
+    "D": "Piriform cortex"
+   },
+   "key": "D",
+   "rationale": "**<u>The piriform cortex</u>** is a primary olfactory cortical region receiving direct input from olfactory bulb projection neurons.",
+   "perChoice": {
+    "A": "Auditory input relays through the medial geniculate body.",
+    "B": "Somatosensory cortical input ordinarily receives thalamic relay output.",
+    "C": "Primary visual cortex receives input from the lateral geniculate body.",
+    "D": "The lateral olfactory tract projects to piriform and other olfactory regions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-606",
+   "edition": "MOCK-RECALLS",
+   "item": 606,
+   "discipline": "Biostatistics",
+   "topic": "Number needed to screen calculation",
+   "stem": "In a screening study, 8,000 eligible individuals must undergo the test to detect 40 previously unidentified cases of a condition. What is the number of people screened per newly detected case?",
+   "choices": {
+    "A": "200",
+    "B": "160",
+    "C": "20",
+    "D": "320"
+   },
+   "key": "A",
+   "rationale": "**<u>Number needed to screen for one detection</u>** in the observed program = total screened ÷ cases detected = 8,000/40 = 200.",
+   "perChoice": {
+    "A": "One new diagnosis was identified per 200 individuals screened.",
+    "B": "Dividing the data does not yield 160.",
+    "C": "Twenty screens per case would imply 400 new cases.",
+    "D": "Three hundred twenty screens per case would yield 25 new cases."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-607",
+   "edition": "MOCK-RECALLS",
+   "item": 607,
+   "discipline": "Physiology",
+   "topic": "Ileal brake and distal nutrient sensing",
+   "stem": "A perfused intestinal preparation delivers nutrients directly to the distal ileum. A peptide released by ileal L cells reduces gastric emptying and proximal intestinal transit. Which peptide is most closely associated with this inhibitory feedback?",
+   "choices": {
+    "A": "Gastrin",
+    "B": "Peptide YY",
+    "C": "Motilin",
+    "D": "Histamine"
+   },
+   "key": "B",
+   "rationale": "**<u>Peptide YY</u>** is released by distal intestinal L cells in response to nutrients and contributes to the ileal brake.",
+   "perChoice": {
+    "A": "Gastrin promotes gastric acid secretion and motility.",
+    "B": "PYY reduces gastric emptying and intestinal transit following distal nutrient exposure.",
+    "C": "Motilin promotes fasting migrating motor complexes.",
+    "D": "Histamine stimulates gastric acid secretion through H2 receptors."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-608",
+   "edition": "MOCK-RECALLS",
+   "item": 608,
+   "discipline": "Endocrinology",
+   "topic": "Calcitonin receptor signaling in osteoclasts",
+   "stem": "An isolated population of mature osteoclasts is exposed to a peptide made by thyroid parafollicular cells. Within minutes its resorptive membrane becomes less active and calcium release from bone falls. Which circulating peptide is responsible?",
+   "choices": {
+    "A": "Osteocalcin",
+    "B": "Parathyroid hormone",
+    "C": "Fibroblast growth factor 23",
+    "D": "Calcitonin"
+   },
+   "key": "D",
+   "rationale": "**<u>Calcitonin</u>** is secreted by thyroid C cells and directly inhibits osteoclast-mediated bone resorption.",
+   "perChoice": {
+    "A": "Osteocalcin is a protein produced by osteoblasts.",
+    "B": "PTH indirectly promotes osteoclast activity through osteoblast-lineage signaling.",
+    "C": "FGF23 regulates phosphate handling and vitamin D metabolism.",
+    "D": "Calcitonin acts on osteoclast receptors to reduce their resorptive activity."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-609",
+   "edition": "MOCK-RECALLS",
+   "item": 609,
+   "discipline": "Microbiology",
+   "topic": "Viral genome integration by retroviral integrase",
+   "stem": "An infected cell produces a double-stranded DNA copy of a retroviral RNA genome. A selective drug prevents stable incorporation of this DNA into host chromosomes but does not prevent DNA synthesis. Which viral enzyme is directly inhibited?",
+   "choices": {
+    "A": "Integrase",
+    "B": "Protease",
+    "C": "Reverse transcriptase",
+    "D": "Neuraminidase"
+   },
+   "key": "A",
+   "rationale": "**<u>Retroviral integrase</u>** catalyzes insertion of reverse-transcribed viral DNA into the host genome.",
+   "perChoice": {
+    "A": "Blocking integrase prevents stable proviral integration.",
+    "B": "Viral protease cleaves polyproteins during maturation.",
+    "C": "Reverse transcriptase synthesizes the DNA intermediate, which is preserved here.",
+    "D": "Neuraminidase participates in influenza viral release."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-610",
+   "edition": "MOCK-RECALLS",
+   "item": 610,
+   "discipline": "Hematology",
+   "topic": "Reticulocyte residual RNA",
+   "stem": "A supravital stain of peripheral blood reveals erythrocytes containing a fine blue reticular network. These cells lack nuclei and are recently released from the bone marrow. What substance accounts for the stained network?",
+   "choices": {
+    "A": "Nuclear DNA fragments",
+    "B": "Iron-loaded ferritin aggregates",
+    "C": "Residual ribosomal RNA",
+    "D": "Denatured hemoglobin"
+   },
+   "key": "C",
+   "rationale": "**<u>Reticulocytes retain ribosomal RNA</u>** after nuclear extrusion; supravital staining precipitates this RNA into a reticular pattern.",
+   "perChoice": {
+    "A": "Nuclear DNA remnants appear as Howell-Jolly bodies.",
+    "B": "Iron granules form Pappenheimer bodies.",
+    "C": "Residual RNA produces the characteristic reticulocyte network.",
+    "D": "Denatured hemoglobin forms Heinz bodies."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-611",
+   "edition": "MOCK-RECALLS",
+   "item": 611,
+   "discipline": "Anatomy",
+   "topic": "Posterior abdominal wall quadratus lumborum",
+   "stem": "During forced inspiration, contraction of a posterior abdominal wall muscle fixes the twelfth rib and provides a stable attachment for the diaphragm. Which muscle performs this action?",
+   "choices": {
+    "A": "Psoas major",
+    "B": "Quadratus lumborum",
+    "C": "Iliacus",
+    "D": "Transversus thoracis"
+   },
+   "key": "B",
+   "rationale": "**<u>Quadratus lumborum</u>** stabilizes the twelfth rib during respiration and contributes to lateral flexion of the trunk.",
+   "perChoice": {
+    "A": "Psoas major primarily flexes the hip and contributes to trunk stabilization.",
+    "B": "Quadratus lumborum attaches to the twelfth rib and iliac crest.",
+    "C": "Iliacus flexes the hip.",
+    "D": "Transversus thoracis is located on the internal anterior thoracic wall."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-612",
+   "edition": "MOCK-RECALLS",
+   "item": 612,
+   "discipline": "Behavioral Science",
+   "topic": "Regression under psychological stress",
+   "stem": "During a stressful overnight hospitalization, a normally independent school-aged child temporarily resumes behavior that was common during early childhood. No loss of previously acquired neurologic skills is detected. Which defense mechanism best describes the behavior?",
+   "choices": {
+    "A": "Sublimation",
+    "B": "Isolation of affect",
+    "C": "Regression",
+    "D": "Identification"
+   },
+   "key": "C",
+   "rationale": "**<u>Regression</u>** is a return to patterns of behavior associated with earlier developmental stages during stress.",
+   "perChoice": {
+    "A": "Sublimation redirects impulses into socially acceptable activities.",
+    "B": "Isolation of affect separates an idea from its associated emotion.",
+    "C": "The reappearance of earlier developmental behavior illustrates regression.",
+    "D": "Identification involves adopting attributes of another person."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-613",
+   "edition": "MOCK-RECALLS",
+   "item": 613,
+   "discipline": "Pharmacology",
+   "topic": "Loop diuretic luminal access",
+   "stem": "A renal preparation receives a highly protein-bound diuretic that inhibits the Na-K-2Cl cotransporter on the apical surface of thick ascending limb cells. Because little circulating free drug is filtered, which initial process is important for reaching the target site?",
+   "choices": {
+    "A": "Proximal tubular organic anion secretion",
+    "B": "Distal tubular organic cation secretion",
+    "C": "Passive diffusion from collecting duct cells",
+    "D": "Glomerular filtration of protein-bound drug"
+   },
+   "key": "A",
+   "rationale": "**<u>Loop diuretics reach their luminal target largely through proximal tubular organic anion secretion.</u>** Protein binding limits glomerular filtration of the drug.",
+   "perChoice": {
+    "A": "Proximal secretion supplies drug to the tubular lumen upstream of NKCC2.",
+    "B": "Organic cation secretion is not the principal delivery route for typical loop diuretics.",
+    "C": "The target is in the thick ascending limb, upstream of the collecting duct.",
+    "D": "Albumin-bound drug is poorly filtered by a normal glomerulus."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-614",
+   "edition": "MOCK-RECALLS",
+   "item": 614,
+   "discipline": "Biochemistry",
+   "topic": "Cholesterol ester synthesis for intracellular storage",
+   "stem": "A cultured cell accumulates excess free cholesterol in its endoplasmic reticulum. The cell transfers a fatty acyl group from acyl-CoA to cholesterol for storage in lipid droplets. Which enzyme catalyzes this reaction?",
+   "choices": {
+    "A": "Lecithin-cholesterol acyltransferase",
+    "B": "HMG-CoA reductase",
+    "C": "Cholesteryl ester transfer protein",
+    "D": "Acyl-CoA cholesterol acyltransferase"
+   },
+   "key": "D",
+   "rationale": "**<u>Acyl-CoA cholesterol acyltransferase (SOAT/ACAT)</u>** esterifies intracellular cholesterol using fatty acyl-CoA.",
+   "perChoice": {
+    "A": "LCAT esterifies cholesterol in circulating lipoproteins using phosphatidylcholine.",
+    "B": "HMG-CoA reductase catalyzes an early cholesterol synthesis step.",
+    "C": "CETP transfers cholesteryl esters between lipoproteins.",
+    "D": "ACAT/SOAT forms intracellular cholesteryl esters for storage."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-615",
+   "edition": "MOCK-RECALLS",
+   "item": 615,
+   "discipline": "Embryology",
+   "topic": "Allantoic connection and median umbilical ligament",
+   "stem": "A developmental study follows obliteration of the fetal channel extending from the bladder toward the umbilicus. Which adult structure is the fibrous remnant of this channel?",
+   "choices": {
+    "A": "Medial umbilical ligament",
+    "B": "Median umbilical ligament",
+    "C": "Ligamentum teres hepatis",
+    "D": "Ligamentum venosum"
+   },
+   "key": "B",
+   "rationale": "**<u>The urachus</u>** is derived from the allantoic channel and normally becomes the median umbilical ligament.",
+   "perChoice": {
+    "A": "The paired medial umbilical ligaments are obliterated umbilical arteries distally.",
+    "B": "The median umbilical ligament connects the bladder apex to the umbilicus.",
+    "C": "Ligamentum teres derives from the left umbilical vein.",
+    "D": "Ligamentum venosum is the remnant of the ductus venosus."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-616",
+   "edition": "MOCK-RECALLS",
+   "item": 616,
+   "discipline": "Biostatistics",
+   "topic": "Informative versus noninformative censoring",
+   "stem": "In a longitudinal study, some participants stop attending visits because they develop severe symptoms that are also associated with the outcome under investigation. Their subsequent event times cannot be observed. Which methodological concern is greatest?",
+   "choices": {
+    "A": "Random measurement error",
+    "B": "Outcome-independent censoring",
+    "C": "Informative censoring",
+    "D": "Complete outcome ascertainment"
+   },
+   "key": "C",
+   "rationale": "**<u>Informative censoring</u>** occurs when loss of observation is related to the probability of the event, potentially biasing survival estimates.",
+   "perChoice": {
+    "A": "The absence of follow-up is systematically related to disease severity, not random measurement noise.",
+    "B": "Outcome-independent censoring assumes loss to follow-up is unrelated to the event risk after relevant conditioning.",
+    "C": "Symptom-related dropout can violate noninformative censoring assumptions.",
+    "D": "Outcome ascertainment is incomplete for those lost to follow-up."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

@@ -10345,6 +10345,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-437",
+   "edition": "MOCK-RECALLS",
+   "item": 437,
+   "discipline": "Physiology",
+   "topic": "Ventricular electrical axis in lead I",
+   "stem": "During a teaching laboratory, a simulated ventricular depolarization vector points directly toward the positive electrode of lead I. The vector is then rotated exactly 90 degrees in the frontal plane. How does the net QRS deflection in lead I change?",
+   "choices": {
+    "A": "It becomes approximately zero",
+    "B": "It becomes twice as positive",
+    "C": "It becomes maximally negative",
+    "D": "It remains maximally positive"
+   },
+   "key": "A",
+   "rationale": "**<u>ECG deflection is the projection of the electrical vector onto the lead axis.</u>** A perpendicular vector has zero net projection.",
+   "perChoice": {
+    "A": "At 90 degrees, the vector is perpendicular to lead I.",
+    "B": "The projection cannot exceed the original parallel vector magnitude.",
+    "C": "A maximally negative deflection requires an antiparallel vector.",
+    "D": "The original maximum positive deflection is lost after rotation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-438",
+   "edition": "MOCK-RECALLS",
+   "item": 438,
+   "discipline": "Biochemistry",
+   "topic": "Heme synthesis and mitochondrial transport",
+   "stem": "Cultured erythroid precursors are treated with a compound that inhibits ferrochelatase. Which molecule is expected to accumulate directly upstream of the blocked reaction?",
+   "choices": {
+    "A": "Porphobilinogen",
+    "B": "Protoporphyrin IX",
+    "C": "Hydroxymethylbilane",
+    "D": "Uroporphyrinogen III"
+   },
+   "key": "B",
+   "rationale": "**<u>Ferrochelatase</u>** inserts ferrous iron into protoporphyrin IX to form heme.",
+   "perChoice": {
+    "A": "This is an earlier intermediate formed from aminolevulinate.",
+    "B": "Protoporphyrin IX is the immediate substrate for iron insertion.",
+    "C": "This linear tetrapyrrole precedes ring closure.",
+    "D": "This cyclic intermediate precedes coproporphyrinogen."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-439",
+   "edition": "MOCK-RECALLS",
+   "item": 439,
+   "discipline": "Microbiology",
+   "topic": "Bacterial spore resistance",
+   "stem": "Two aliquots of a bacterial culture are exposed to drying. Most vegetative cells die, but a dormant population germinates after nutrients are restored. Which component contributes to dehydration and thermal resistance of that dormant population?",
+   "choices": {
+    "A": "Lipoteichoic acid",
+    "B": "Outer membrane porins",
+    "C": "Calcium dipicolinate",
+    "D": "Flagellar basal bodies"
+   },
+   "key": "C",
+   "rationale": "**<u>Calcium dipicolinate</u>** accumulates in endospores and contributes to low core water content and heat resistance.",
+   "perChoice": {
+    "A": "Lipoteichoic acid belongs to gram-positive cell envelopes.",
+    "B": "Porins permit diffusion across the outer membrane.",
+    "C": "Calcium dipicolinate is characteristic of resistant bacterial endospores.",
+    "D": "Flagellar basal bodies anchor motility structures."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-440",
+   "edition": "MOCK-RECALLS",
+   "item": 440,
+   "discipline": "Anatomy",
+   "topic": "Radial nerve within spiral groove",
+   "stem": "A patient sustains a fracture through the midshaft of the humerus. Examination shows loss of active wrist extension and diminished sensation over the dorsal first web space. Which structure is most likely injured?",
+   "choices": {
+    "A": "Median nerve",
+    "B": "Ulnar nerve",
+    "C": "Musculocutaneous nerve",
+    "D": "Radial nerve"
+   },
+   "key": "D",
+   "rationale": "**<u>The radial nerve</u>** courses along the humeral shaft in the radial groove, supplying wrist extensors and dorsal hand sensation.",
+   "perChoice": {
+    "A": "Median nerve dysfunction affects thenar and forearm flexor function.",
+    "B": "Ulnar nerve dysfunction affects intrinsic hand muscles and ulnar digits.",
+    "C": "Musculocutaneous nerve injury causes elbow flexion weakness and lateral forearm sensory loss.",
+    "D": "Radial neuropathy at the shaft explains both findings."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-441",
+   "edition": "MOCK-RECALLS",
+   "item": 441,
+   "discipline": "Immunology",
+   "topic": "Alternative complement pathway amplification",
+   "stem": "A serum sample is depleted of factor B while classical-pathway initiating components remain intact. Which enzyme complex cannot form through the alternative pathway?",
+   "choices": {
+    "A": "C4b2a",
+    "B": "C3bBb",
+    "C": "C4b2a3b",
+    "D": "C5b-9"
+   },
+   "key": "B",
+   "rationale": "**<u>C3bBb</u>** is the alternative pathway C3 convertase; factor D cleaves bound factor B to generate Bb.",
+   "perChoice": {
+    "A": "This C3 convertase belongs to classical and lectin pathways.",
+    "B": "This complex contains the Bb fragment of factor B.",
+    "C": "This is a classical/lectin C5 convertase.",
+    "D": "Classical activation can still initiate the terminal membrane attack complex."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-442",
+   "edition": "MOCK-RECALLS",
+   "item": 442,
+   "discipline": "Pharmacology",
+   "topic": "NMDA receptor open-channel blockade",
+   "stem": "A research compound preferentially blocks open NMDA receptor channels in cortical neurons. Which ion flux is directly diminished as a result of this action?",
+   "choices": {
+    "A": "Chloride influx",
+    "B": "Potassium influx",
+    "C": "Bicarbonate efflux",
+    "D": "Calcium influx"
+   },
+   "key": "D",
+   "rationale": "**<u>NMDA receptors</u>** are glutamate-gated cation channels with substantial calcium permeability.",
+   "perChoice": {
+    "A": "Chloride is conducted by inhibitory receptors such as GABA-A.",
+    "B": "Potassium tends to flow outward through these channels at typical resting voltages.",
+    "C": "Bicarbonate efflux is associated with some anion channels, not NMDA channels.",
+    "D": "Blocking the open channel diminishes calcium entry and excitatory signaling."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-443",
+   "edition": "MOCK-RECALLS",
+   "item": 443,
+   "discipline": "Pathology",
+   "topic": "Hyaline arteriolosclerosis",
+   "stem": "A renal biopsy demonstrates homogeneous eosinophilic material within the walls of small arterioles, with narrowing of their lumens. The patient has long-standing diabetes. Which process best explains this finding?",
+   "choices": {
+    "A": "Plasma protein leakage with matrix deposition",
+    "B": "Immune complex deposition with neutrophil influx",
+    "C": "Cholesterol crystal accumulation with giant cells",
+    "D": "Smooth muscle proliferation with concentric layering"
+   },
+   "key": "A",
+   "rationale": "**<u>Hyaline arteriolosclerosis</u>** reflects endothelial injury, plasma protein leakage and increased extracellular matrix.",
+   "perChoice": {
+    "A": "This mechanism produces the homogeneous hyaline wall thickening.",
+    "B": "Immune complexes can cause inflammatory vascular lesions.",
+    "C": "Cholesterol emboli primarily occlude small vessels with cleft-shaped deposits.",
+    "D": "Concentric smooth muscle layering characterizes hyperplastic arteriolosclerosis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-444",
+   "edition": "MOCK-RECALLS",
+   "item": 444,
+   "discipline": "Genetics",
+   "topic": "Autosomal dominant incomplete penetrance",
+   "stem": "A heterozygous adult carries a pathogenic autosomal dominant allele confirmed by sequencing. The adult has no clinical manifestations, whereas several offspring carrying the allele have the disorder. Which concept explains the adult's phenotype?",
+   "choices": {
+    "A": "Anticipation",
+    "B": "Variable expressivity",
+    "C": "Incomplete penetrance",
+    "D": "Genetic heterogeneity"
+   },
+   "key": "C",
+   "rationale": "**<u>Incomplete penetrance</u>** occurs when some individuals with a disease-associated genotype show no detectable phenotype.",
+   "perChoice": {
+    "A": "Anticipation refers to earlier onset or increasing severity across generations.",
+    "B": "Variable expressivity describes differences in manifestations among affected carriers.",
+    "C": "An unaffected individual with a disease-associated variant illustrates incomplete penetrance.",
+    "D": "Genetic heterogeneity describes different genetic causes of a similar phenotype."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-445",
+   "edition": "MOCK-RECALLS",
+   "item": 445,
+   "discipline": "Physiology",
+   "topic": "Gastric parietal cell alkaline tide",
+   "stem": "After an experimental meal, gastric acid secretion increases. Blood sampled from a vein draining the stomach shows a transient rise in pH. Which transporter directly moves bicarbonate from parietal cells into that blood?",
+   "choices": {
+    "A": "Apical H+/K+ ATPase",
+    "B": "Apical potassium channel",
+    "C": "Basolateral Na+/K+ ATPase",
+    "D": "Basolateral Cl-/HCO3- exchanger"
+   },
+   "key": "D",
+   "rationale": "**<u>The basolateral chloride-bicarbonate exchanger</u>** exports bicarbonate generated during gastric acid secretion, causing the alkaline tide.",
+   "perChoice": {
+    "A": "This pumps hydrogen into the gastric lumen.",
+    "B": "Potassium channels recycle potassium at the luminal membrane.",
+    "C": "This maintains sodium and potassium gradients without directly transporting bicarbonate.",
+    "D": "The exchanger imports chloride and exports bicarbonate into blood."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-446",
+   "edition": "MOCK-RECALLS",
+   "item": 446,
+   "discipline": "Biostatistics",
+   "topic": "Population attributable fraction",
+   "stem": "In a population with a common occupational exposure, the overall disease incidence is 80 per 10,000 person-years. Incidence among unexposed people is 50 per 10,000 person-years. Assuming a causal relationship and no confounding, what fraction of the population incidence is attributable to the exposure?",
+   "choices": {
+    "A": "37.5%",
+    "B": "62.5%",
+    "C": "60.0%",
+    "D": "30.0%"
+   },
+   "key": "A",
+   "rationale": "**<u>Population attributable fraction</u>** = (population incidence − unexposed incidence)/population incidence = 30/80 = 37.5%.",
+   "perChoice": {
+    "A": "Thirty divided by eighty is 0.375.",
+    "B": "Fifty divided by eighty is the fraction expected without exposure.",
+    "C": "Thirty divided by fifty is the relative excess over background.",
+    "D": "Thirty is the absolute excess per 10,000 person-years, not the percentage."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-447",
+   "edition": "MOCK-RECALLS",
+   "item": 447,
+   "discipline": "Microbiology",
+   "topic": "Viral replication in cytoplasmic factories",
+   "stem": "A DNA virus completes transcription and genome replication in cytoplasmic inclusions rather than in the nucleus. Which viral feature permits transcription of early genes immediately after entry?",
+   "choices": {
+    "A": "A host RNA polymerase binding site",
+    "B": "A virion-associated RNA polymerase",
+    "C": "A ribosomal RNA precursor sequence",
+    "D": "A reverse transcriptase primer"
+   },
+   "key": "B",
+   "rationale": "**<u>Poxviruses package DNA-dependent RNA polymerase</u>** because they replicate in the cytoplasm away from nuclear transcription machinery.",
+   "perChoice": {
+    "A": "A nuclear host RNA polymerase is inaccessible in the cytoplasm.",
+    "B": "A packaged transcription enzyme permits early viral mRNA synthesis.",
+    "C": "Host ribosomes translate mRNA but cannot transcribe DNA.",
+    "D": "Reverse transcriptase synthesizes DNA from RNA."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-448",
+   "edition": "MOCK-RECALLS",
+   "item": 448,
+   "discipline": "Anatomy",
+   "topic": "Hippocampal fimbria and fornix",
+   "stem": "A focal surgical lesion interrupts the paired white matter bundles arching beneath the corpus callosum and terminating in the mammillary bodies. Which structure supplies the major fibers of these bundles?",
+   "choices": {
+    "A": "Caudate nucleus",
+    "B": "Primary visual cortex",
+    "C": "Hippocampal formation",
+    "D": "Cerebellar vermis"
+   },
+   "key": "C",
+   "rationale": "**<u>The fornix carries hippocampal efferents</u>** to mammillary bodies and other limbic targets.",
+   "perChoice": {
+    "A": "Caudate output travels primarily to pallidal and nigral structures.",
+    "B": "Primary visual cortex projects to visual association regions and other visual targets.",
+    "C": "The hippocampal formation is the major origin of the fornix.",
+    "D": "The vermis projects through cerebellar deep nuclei."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-449",
+   "edition": "MOCK-RECALLS",
+   "item": 449,
+   "discipline": "Endocrinology",
+   "topic": "Osteoblast FGF23 secretion",
+   "stem": "A patient with a phosphate-wasting bone disorder has an elevated circulating concentration of a peptide secreted predominantly by osteocytes. Which renal response is expected?",
+   "choices": {
+    "A": "Increased proximal phosphate reabsorption",
+    "B": "Increased calcitriol production",
+    "C": "Decreased proximal phosphate reabsorption",
+    "D": "Decreased filtered phosphate load only"
+   },
+   "key": "C",
+   "rationale": "**<u>FGF23</u>** decreases proximal tubular sodium-phosphate cotransporter expression and suppresses calcitriol synthesis.",
+   "perChoice": {
+    "A": "FGF23 reduces rather than increases tubular phosphate recovery.",
+    "B": "FGF23 suppresses 1-alpha hydroxylase activity.",
+    "C": "Reduced phosphate reabsorption increases urinary phosphate excretion.",
+    "D": "Its principal renal action is tubular transport regulation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-450",
+   "edition": "MOCK-RECALLS",
+   "item": 450,
+   "discipline": "Pharmacology",
+   "topic": "Local anesthetic ionization in infected tissue",
+   "stem": "A weak-base local anesthetic is administered into two experimental tissue samples. One has normal extracellular pH and the other has markedly reduced pH. Why is neuronal penetration lower in the acidic sample?",
+   "choices": {
+    "A": "Increased protein-free drug fraction",
+    "B": "Increased extracellular protonated fraction",
+    "C": "Increased lipid solubility of the drug",
+    "D": "Increased uncharged extracellular fraction"
+   },
+   "key": "B",
+   "rationale": "**<u>Acidic pH favors protonation of weak bases</u>**, reducing the fraction available for diffusion across lipid membranes.",
+   "perChoice": {
+    "A": "Protein binding is not the principal pH-dependent mechanism here.",
+    "B": "More drug is charged outside the nerve, limiting membrane penetration.",
+    "C": "Ionized weak bases have lower lipid solubility.",
+    "D": "A diminished, not increased, uncharged fraction accounts for the effect."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-451",
+   "edition": "MOCK-RECALLS",
+   "item": 451,
+   "discipline": "Hematology",
+   "topic": "Heparin-dependent antithrombin activity",
+   "stem": "Plasma from a patient with reduced antithrombin activity is incubated with unfractionated heparin. The anticoagulant effect is smaller than expected. Which normal function of antithrombin accounts for this observation?",
+   "choices": {
+    "A": "Inactivation of thrombin and factor Xa",
+    "B": "Cleavage of fibrinogen into fibrin",
+    "C": "Activation of factors V and VIII",
+    "D": "Conversion of plasminogen to plasmin"
+   },
+   "key": "A",
+   "rationale": "**<u>Antithrombin</u>** inhibits activated clotting proteases, especially thrombin and factor Xa; heparin accelerates this activity.",
+   "perChoice": {
+    "A": "Heparin enhances antithrombin-mediated inactivation of these proteases.",
+    "B": "Thrombin cleaves fibrinogen.",
+    "C": "Thrombin activates factors V and VIII.",
+    "D": "Tissue plasminogen activator promotes plasmin generation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-452",
+   "edition": "MOCK-RECALLS",
+   "item": 452,
+   "discipline": "Biochemistry",
+   "topic": "Glutathione reductase and oxidative defense",
+   "stem": "Red cells are exposed to a controlled pulse of hydrogen peroxide. A researcher blocks glutathione reductase. Which intracellular molecule is normally consumed during regeneration of reduced glutathione?",
+   "choices": {
+    "A": "FADH2",
+    "B": "NADH",
+    "C": "ATP",
+    "D": "NADPH"
+   },
+   "key": "D",
+   "rationale": "**<u>Glutathione reductase uses NADPH</u>** to reduce oxidized glutathione, maintaining protection against peroxide.",
+   "perChoice": {
+    "A": "FAD is an enzyme prosthetic group rather than the consumed reducing substrate.",
+    "B": "NADH is not the principal electron donor for this reaction.",
+    "C": "ATP is required for glutathione synthesis but not for this reduction.",
+    "D": "NADPH supplies reducing equivalents to regenerate GSH."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-453",
+   "edition": "MOCK-RECALLS",
+   "item": 453,
+   "discipline": "Neuroscience",
+   "topic": "Direct basal ganglia pathway",
+   "stem": "Selective activation of striatal neurons projecting directly to the internal globus pallidus is induced in an animal model. Which immediate downstream effect is expected?",
+   "choices": {
+    "A": "Reduced inhibition of thalamic neurons",
+    "B": "Increased inhibition of thalamic neurons",
+    "C": "Reduced excitation of motor cortex by thalamus",
+    "D": "Increased subthalamic excitatory output"
+   },
+   "key": "A",
+   "rationale": "**<u>The direct pathway disinhibits the thalamus</u>** by suppressing the inhibitory output from internal globus pallidus.",
+   "perChoice": {
+    "A": "Striatal GABAergic output reduces pallidal inhibition of the thalamus.",
+    "B": "Pallidal output decreases when direct-pathway neurons are activated.",
+    "C": "Disinhibited thalamic neurons can increase cortical excitation.",
+    "D": "Subthalamic activation is more characteristic of the indirect and hyperdirect pathways."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-454",
+   "edition": "MOCK-RECALLS",
+   "item": 454,
+   "discipline": "Behavioral Science",
+   "topic": "Operant punishment versus extinction",
+   "stem": "A child loses video-game privileges each time a household rule is violated. Over several weeks, the frequency of the rule violation decreases. Which learning mechanism is illustrated?",
+   "choices": {
+    "A": "Positive reinforcement",
+    "B": "Negative reinforcement",
+    "C": "Positive punishment",
+    "D": "Negative punishment"
+   },
+   "key": "D",
+   "rationale": "**<u>Negative punishment</u>** means removing a desirable stimulus to decrease a behavior.",
+   "perChoice": {
+    "A": "Positive reinforcement adds a rewarding stimulus to increase behavior.",
+    "B": "Negative reinforcement removes an aversive stimulus to increase behavior.",
+    "C": "Positive punishment adds an aversive stimulus to decrease behavior.",
+    "D": "Removal of a privilege decreases the target behavior."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-455",
+   "edition": "MOCK-RECALLS",
+   "item": 455,
+   "discipline": "Embryology",
+   "topic": "Pharyngeal arch cartilage in middle ear",
+   "stem": "An embryonic mutation impairs differentiation of cartilage derived from the second pharyngeal arch. Which middle-ear ossicle is most directly affected by the defect?",
+   "choices": {
+    "A": "Malleus",
+    "B": "Incus",
+    "C": "Stapes",
+    "D": "None of the ossicles"
+   },
+   "key": "C",
+   "rationale": "**<u>Second pharyngeal arch cartilage</u>** contributes to the stapes; malleus and incus arise predominantly from first-arch cartilage.",
+   "perChoice": {
+    "A": "The malleus is derived mainly from first-arch cartilage.",
+    "B": "The incus is derived mainly from first-arch cartilage.",
+    "C": "The stapes is principally associated with the second arch.",
+    "D": "The second pharyngeal arch contributes to a middle-ear ossicle."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-456",
+   "edition": "MOCK-RECALLS",
+   "item": 456,
+   "discipline": "Microbiology",
+   "topic": "Coxiella burnetii intracellular survival",
+   "stem": "A microbiology laboratory studies an obligate intracellular bacterium that replicates efficiently inside acidic phagolysosome-like compartments of monocytes. Which organism is adapted to this intracellular environment?",
+   "choices": {
+    "A": "Rickettsia rickettsii",
+    "B": "Coxiella burnetii",
+    "C": "Chlamydia trachomatis",
+    "D": "Ehrlichia chaffeensis"
+   },
+   "key": "B",
+   "rationale": "**<u>Coxiella burnetii</u>** replicates in acidified, lysosome-like vacuoles, unlike many intracellular organisms that avoid lysosomal killing.",
+   "perChoice": {
+    "A": "Rickettsia escapes the phagosome and replicates in cytoplasm.",
+    "B": "Coxiella is adapted to acidic phagolysosome-like compartments.",
+    "C": "Chlamydia develops within modified inclusions that avoid conventional lysosomal fusion.",
+    "D": "Ehrlichia replicates in membrane-bound inclusions and modifies vesicle maturation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

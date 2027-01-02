@@ -4237,8 +4237,10 @@
      under each concept: every question of a concept that is due. */
   function dueConcepts() {
     var keep = S.mode, C = {}; S.mode = '';
-    D.forEach(function (q) {
-      if (!q.cl || !pass(q)) return;
+    /* the same questions the concept's dates come from: samplex, generated,
+       variations and, with USMLE on, USMLE questions */
+    syncQs().forEach(function (q) {
+      if (!q.cl || (q.usm && !S.umix) || (q.gen && S.gen === false) || !pass(q)) return;
       var E = C[q.cl.id] || (C[q.cl.id] = { ids: [] }), rx = visibleRecorded(q), lrx = latestRecorded(q), lat = lrx && Number(lrx.at || 0);
       E.ids.push(q.id); if (rx && !rx.ok) E.bad = (E.bad || 0) + 1;
       if (lat > 0) { if (!E.last || lat > E.last) E.last = lat; (E.days || (E.days = {}))[new Date(lat).toDateString()] = 1; }
@@ -4271,7 +4273,14 @@
     closeRound();
     var now = Date.now();
     if (m !== 'unfinished') { Object.keys(ids).forEach(function (id) { reopenQuestion(id, now); }); S.vch = {}; }
+    var here = view[idx], hk = here && here.cl ? here.cl.k : null;
     S.mode = m; S.modeIds = ids; delete S.pos[posKey()]; view = []; viewKey = null; asking = false; touch(); shownAt = Date.now(); all();
+    /* Jan 2 (Peaches): "when i press it it goes to the first lesson". Dues
+       starts at the first due concept from where you are, not at lesson 1. */
+    if (m === 'dues' && hk != null && S.tab === 'sbr') {
+      var at = -1; for (var i = 0; i < view.length; i++) if (view[i].cl && view[i].cl.k >= hk) { at = i; break; }
+      if (at > 0) { idx = at; S.pos[posKey()] = view[at].id; touch(); soft(); }
+    }
     $('#sxCard').scrollIntoView({ block: 'start' });
   }
   function exitMode() { S.mode = ''; S.modeIds = null; touch(); all(); }

@@ -17065,6 +17065,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-717",
+   "edition": "MOCK-RECALLS",
+   "item": 717,
+   "discipline": "Physiology",
+   "topic": "Ventricular myocardial wall stress",
+   "stem": "Two spherical ventricular chambers have identical intracavitary pressure and wall thickness, but one chamber has a larger internal radius. Compared with the smaller chamber, what is the wall stress in the larger chamber?",
+   "choices": {
+    "A": "Lower wall stress",
+    "B": "Higher wall stress",
+    "C": "Identical wall stress",
+    "D": "Zero wall stress"
+   },
+   "key": "B",
+   "rationale": "**<u>Laplace relationship</u>**: wall stress rises as radius increases when pressure and wall thickness are fixed.",
+   "perChoice": {
+    "A": "A smaller radius, not a larger radius, reduces stress at fixed pressure and thickness.",
+    "B": "Correct. Stress is proportional to pressure times radius divided by wall thickness.",
+    "C": "Equal pressure alone does not imply equal stress because the radii differ.",
+    "D": "Positive pressure produces nonzero wall stress."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-718",
+   "edition": "MOCK-RECALLS",
+   "item": 718,
+   "discipline": "Anatomy",
+   "topic": "Obturator artery origin variant",
+   "stem": "During pelvic surgery, a vessel traversing the superior pubic ramus links the obturator arterial circulation with the inferior epigastric circulation. The inferior epigastric artery ordinarily arises from which vessel?",
+   "choices": {
+    "A": "Internal iliac artery",
+    "B": "Femoral artery",
+    "C": "External iliac artery",
+    "D": "Superior gluteal artery"
+   },
+   "key": "C",
+   "rationale": "**<u>Inferior epigastric artery</u>** normally branches from the external iliac artery just superior to the inguinal ligament.",
+   "perChoice": {
+    "A": "The obturator artery usually arises from the internal iliac system, not the inferior epigastric artery.",
+    "B": "The femoral artery is the continuation of the external iliac distal to the inguinal ligament.",
+    "C": "Correct. The inferior epigastric artery arises from the external iliac artery.",
+    "D": "The superior gluteal artery arises from the posterior division of the internal iliac artery."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-719",
+   "edition": "MOCK-RECALLS",
+   "item": 719,
+   "discipline": "Biochemistry",
+   "topic": "Heme degradation biliverdin formation",
+   "stem": "Macrophages ingest senescent erythrocytes and degrade heme. During cleavage of the porphyrin ring, ferrous iron and carbon monoxide are released. Which colored intermediate is generated directly?",
+   "choices": {
+    "A": "Biliverdin",
+    "B": "Urobilinogen",
+    "C": "Conjugated bilirubin",
+    "D": "Stercobilin"
+   },
+   "key": "A",
+   "rationale": "**<u>Heme oxygenase</u>** cleaves heme to form biliverdin, carbon monoxide and ferrous iron. Biliverdin reductase subsequently produces bilirubin.",
+   "perChoice": {
+    "A": "Biliverdin is the green immediate product of heme oxygenase.",
+    "B": "Urobilinogen is formed later by intestinal bacteria.",
+    "C": "Bilirubin conjugation occurs mainly in hepatocytes.",
+    "D": "Stercobilin is an intestinal pigment formed downstream."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-720",
+   "edition": "MOCK-RECALLS",
+   "item": 720,
+   "discipline": "Microbiology",
+   "topic": "Bacterial phase variation",
+   "stem": "A bacterial isolate alternates between expression of two antigenically different flagellins because a reversible DNA segment inversion changes the orientation of a promoter. Which process is illustrated?",
+   "choices": {
+    "A": "Transduction",
+    "B": "Conjugation",
+    "C": "Transformation",
+    "D": "Phase variation"
+   },
+   "key": "D",
+   "rationale": "**<u>Phase variation</u>** produces reversible switching of bacterial surface structures, facilitating adaptation and immune evasion.",
+   "perChoice": {
+    "A": "Transduction transfers DNA via bacteriophages.",
+    "B": "Conjugation transfers DNA through bacterial cell contact.",
+    "C": "Transformation involves uptake of extracellular DNA.",
+    "D": "Correct. DNA inversion can switch surface antigen expression between states."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-721",
+   "edition": "MOCK-RECALLS",
+   "item": 721,
+   "discipline": "Immunology",
+   "topic": "B-cell complement coreceptor threshold",
+   "stem": "A B lymphocyte encounters an antigen coated with complement breakdown product C3d. Its response to low antigen concentrations becomes stronger due to simultaneous engagement of the B-cell coreceptor complex. Which protein binds C3d?",
+   "choices": {
+    "A": "CD40",
+    "B": "CD21",
+    "C": "CD3",
+    "D": "CD16"
+   },
+   "key": "B",
+   "rationale": "**<u>CD21 (complement receptor 2)</u>** binds C3d and forms part of the B-cell coreceptor complex with CD19 and CD81.",
+   "perChoice": {
+    "A": "CD40 binds CD40 ligand on helper T cells.",
+    "B": "CD21 couples complement-tagged antigen recognition to amplification of B-cell signaling.",
+    "C": "CD3 is associated with T-cell receptor signaling.",
+    "D": "CD16 is an Fc gamma receptor."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-722",
+   "edition": "MOCK-RECALLS",
+   "item": 722,
+   "discipline": "Pathology",
+   "topic": "Pancreatic pseudocyst wall morphology",
+   "stem": "Several weeks after an episode of acute pancreatitis, imaging demonstrates a fluid-filled peripancreatic collection with a mature wall. The sampled wall consists of fibrosis and granulation tissue without epithelial lining. Which diagnosis is supported?",
+   "choices": {
+    "A": "Serous cystadenoma",
+    "B": "Mucinous cystic neoplasm",
+    "C": "Pancreatic pseudocyst",
+    "D": "Retention cyst"
+   },
+   "key": "C",
+   "rationale": "**<u>A pancreatic pseudocyst</u>** is an encapsulated fluid collection with a fibrous or granulation tissue wall rather than an epithelial lining.",
+   "perChoice": {
+    "A": "Serous cystadenomas have epithelial lining composed of glycogen-rich cells.",
+    "B": "Mucinous cystic neoplasms have mucin-producing epithelium.",
+    "C": "The absence of an epithelial lining is characteristic of a pseudocyst.",
+    "D": "Retention cysts represent epithelial-lined dilated ducts."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-723",
+   "edition": "MOCK-RECALLS",
+   "item": 723,
+   "discipline": "Pharmacology",
+   "topic": "Noncompetitive enzyme inhibition kinetics",
+   "stem": "An experimental compound binds an enzyme at an allosteric site and inhibits catalytic activity equally well whether substrate is bound or not. Which kinetic change is expected for pure noncompetitive inhibition?",
+   "choices": {
+    "A": "Decreased Vmax; unchanged Km",
+    "B": "Unchanged Vmax; increased Km",
+    "C": "Increased Vmax; unchanged Km",
+    "D": "Unchanged Vmax; decreased Km"
+   },
+   "key": "A",
+   "rationale": "**<u>Pure noncompetitive inhibition</u>** reduces the functional enzyme activity available for catalysis without changing substrate affinity.",
+   "perChoice": {
+    "A": "Correct. Maximum velocity falls, while Km is unchanged.",
+    "B": "This is the usual pattern in competitive inhibition.",
+    "C": "Inhibition does not increase the maximal rate.",
+    "D": "This pattern does not describe pure noncompetitive inhibition."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-724",
+   "edition": "MOCK-RECALLS",
+   "item": 724,
+   "discipline": "Genetics",
+   "topic": "Uniparental heterodisomy",
+   "stem": "A child's microsatellite testing reveals that both copies of one chromosome are different homologs inherited from the mother, with no paternal contribution for that chromosome. Which genetic finding is present?",
+   "choices": {
+    "A": "Mosaic trisomy",
+    "B": "Maternal isodisomy",
+    "C": "Balanced translocation",
+    "D": "Maternal heterodisomy"
+   },
+   "key": "D",
+   "rationale": "**<u>Uniparental heterodisomy</u>** means inheriting two different homologs of a chromosome from one parent.",
+   "perChoice": {
+    "A": "Mosaic trisomy entails three copies in a subset of cells.",
+    "B": "Isodisomy entails two copies of the same parental homolog.",
+    "C": "A balanced translocation exchanges or rearranges segments.",
+    "D": "Correct. Both distinct homologs came from the mother."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-725",
+   "edition": "MOCK-RECALLS",
+   "item": 725,
+   "discipline": "Neuroscience",
+   "topic": "Pupillary light reflex afferent pretectal relay",
+   "stem": "Light directed into one eye causes both pupils to constrict. Axons carrying the visual afferent signal send collaterals to a midbrain relay that projects bilaterally to parasympathetic oculomotor nuclei. Which relay is involved?",
+   "choices": {
+    "A": "Pretectal nucleus",
+    "B": "Red nucleus",
+    "C": "Substantia nigra",
+    "D": "Inferior olive"
+   },
+   "key": "A",
+   "rationale": "**<u>The pretectal region</u>** relays retinal light information bilaterally to Edinger-Westphal nuclei, enabling direct and consensual pupillary constriction.",
+   "perChoice": {
+    "A": "Pretectal projections coordinate the bilateral light reflex.",
+    "B": "The red nucleus participates in motor control.",
+    "C": "The substantia nigra participates in basal ganglia circuitry.",
+    "D": "The inferior olive sends climbing fibers to cerebellum."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-726",
+   "edition": "MOCK-RECALLS",
+   "item": 726,
+   "discipline": "Biostatistics",
+   "topic": "Negative predictive value calculation",
+   "stem": "A screening program tests 500 individuals. Among 400 people with a negative test, 380 are confirmed free of the condition. What is the negative predictive value?",
+   "choices": {
+    "A": "76%",
+    "B": "80%",
+    "C": "95%",
+    "D": "99%"
+   },
+   "key": "C",
+   "rationale": "**<u>Negative predictive value = true negatives ÷ all negative tests.</u>** 380/400 = 95%.",
+   "perChoice": {
+    "A": "This uses the total sample rather than negative results.",
+    "B": "This is the proportion of participants whose tests are negative.",
+    "C": "95% of negative results in this sample are true negatives.",
+    "D": "This overstates the observed predictive value."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-727",
+   "edition": "MOCK-RECALLS",
+   "item": 727,
+   "discipline": "Physiology",
+   "topic": "Muscle spindle parallel arrangement",
+   "stem": "Stretching a relaxed skeletal muscle rapidly increases firing from its group Ia sensory afferents. Which structural relationship permits this receptor to detect elongation of the muscle?",
+   "choices": {
+    "A": "In series with the tendon",
+    "B": "In parallel with extrafusal fibers",
+    "C": "Within the motor end plate",
+    "D": "Between adjacent motor axons"
+   },
+   "key": "B",
+   "rationale": "**<u>Muscle spindles</u>** lie in parallel with extrafusal fibers and detect changes in muscle length.",
+   "perChoice": {
+    "A": "Golgi tendon organs are arranged in series and monitor tension.",
+    "B": "Correct. The intrafusal fibers lengthen as the muscle is stretched.",
+    "C": "Motor end plates mediate neuromuscular transmission.",
+    "D": "The location is not a feature of stretch receptors."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-728",
+   "edition": "MOCK-RECALLS",
+   "item": 728,
+   "discipline": "Endocrinology",
+   "topic": "Glucocorticoid effect on leukocyte distribution",
+   "stem": "A glucocorticoid is administered in a controlled endocrine study. Several hours later, the circulating neutrophil count rises without a corresponding increase in immature neutrophils. Which mechanism contributes to the early increase?",
+   "choices": {
+    "A": "Reduced marrow production",
+    "B": "Direct neutrophil antigen receptor activation",
+    "C": "Increased eosinophil release",
+    "D": "Neutrophil demargination"
+   },
+   "key": "D",
+   "rationale": "**<u>Glucocorticoids cause neutrophil demargination</u>** and alter trafficking, increasing circulating mature neutrophils without necessarily indicating increased marrow production.",
+   "perChoice": {
+    "A": "Reduced production would not explain increased counts.",
+    "B": "Glucocorticoids regulate gene expression and leukocyte trafficking rather than activating antigen-specific receptors.",
+    "C": "Circulating eosinophils commonly decrease with glucocorticoids.",
+    "D": "Movement of marginated neutrophils into circulating blood contributes to neutrophilia."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-729",
+   "edition": "MOCK-RECALLS",
+   "item": 729,
+   "discipline": "Microbiology",
+   "topic": "Hepatitis delta genome dependence",
+   "stem": "A patient has a chronic infection by a circular single-stranded RNA agent that cannot form infectious viral particles unless another hepatic virus supplies an envelope protein. Which protein is required for assembly?",
+   "choices": {
+    "A": "Hepatitis B surface antigen",
+    "B": "Hepatitis B core antigen",
+    "C": "Hepatitis C NS5A",
+    "D": "Hepatitis A capsid protein"
+   },
+   "key": "A",
+   "rationale": "**<u>Hepatitis D virus requires hepatitis B surface antigen (HBsAg)</u>** to acquire an envelope and produce infectious particles.",
+   "perChoice": {
+    "A": "HBsAg provides the envelope for HDV.",
+    "B": "HBcAg forms HBV nucleocapsid structures, not the required HDV envelope.",
+    "C": "HCV NS5A participates in HCV replication and assembly.",
+    "D": "HAV capsid proteins do not support HDV assembly."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-730",
+   "edition": "MOCK-RECALLS",
+   "item": 730,
+   "discipline": "Pathology",
+   "topic": "Cholesterol clefts in an atheromatous plaque",
+   "stem": "A histology section of a mature arterial plaque reveals a necrotic core containing elongated, angular empty spaces. The material occupying those spaces was removed by routine tissue processing. What did the spaces originally contain?",
+   "choices": {
+    "A": "Calcium phosphate crystals",
+    "B": "Fibrin strands",
+    "C": "Cholesterol crystals",
+    "D": "Collagen bundles"
+   },
+   "key": "C",
+   "rationale": "**<u>Cholesterol clefts</u>** arise when cholesterol crystals dissolve during routine paraffin processing of atherosclerotic plaque.",
+   "perChoice": {
+    "A": "Calcification typically appears basophilic in routine sections when retained.",
+    "B": "Fibrin forms eosinophilic strands or deposits.",
+    "C": "Correct. Dissolved cholesterol leaves geometric needle-shaped clefts.",
+    "D": "Collagen forms eosinophilic fibers rather than these empty clefts."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-731",
+   "edition": "MOCK-RECALLS",
+   "item": 731,
+   "discipline": "Anatomy",
+   "topic": "Medial longitudinal arch dynamic support",
+   "stem": "A dancer has weakness of a deep posterior leg muscle that passes behind the medial malleolus and attaches primarily to the navicular. The medial longitudinal arch becomes less well supported during stance. Which muscle is involved?",
+   "choices": {
+    "A": "Flexor hallucis longus",
+    "B": "Tibialis posterior",
+    "C": "Fibularis longus",
+    "D": "Flexor digitorum longus"
+   },
+   "key": "B",
+   "rationale": "**<u>Tibialis posterior</u>** inserts prominently on the navicular and is a major dynamic supporter of the medial longitudinal arch.",
+   "perChoice": {
+    "A": "Flexor hallucis longus mainly flexes the great toe.",
+    "B": "Tibialis posterior supports the medial arch and inverts the foot.",
+    "C": "Fibularis longus passes behind the lateral malleolus and contributes to arch support.",
+    "D": "Flexor digitorum longus supplies the lateral four toes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-732",
+   "edition": "MOCK-RECALLS",
+   "item": 732,
+   "discipline": "Behavioral Science",
+   "topic": "Eliciting understanding in shared decision-making",
+   "stem": "A patient is choosing between two reasonable treatment options with different burdens and expected outcomes. The clinician first explains both in plain language and asks which outcomes matter most to the patient before offering guidance. Which principle is illustrated?",
+   "choices": {
+    "A": "Therapeutic privilege",
+    "B": "Paternalistic decision-making",
+    "C": "Default allocation",
+    "D": "Shared decision-making"
+   },
+   "key": "D",
+   "rationale": "**<u>Shared decision-making</u>** integrates evidence with the individual's values and preferences while facilitating an informed decision.",
+   "perChoice": {
+    "A": "Therapeutic privilege refers to exceptional withholding of information rather than collaborative discussion.",
+    "B": "Paternalism prioritizes the clinician's decision over patient participation.",
+    "C": "Default allocation assigns an option unless changed rather than explicitly exploring values.",
+    "D": "The clinician and patient deliberate together using evidence and personal priorities."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-733",
+   "edition": "MOCK-RECALLS",
+   "item": 733,
+   "discipline": "Pharmacology",
+   "topic": "Thiazide effect on distal calcium reabsorption",
+   "stem": "A distal convoluted tubule model is exposed to an inhibitor of the luminal Na-Cl cotransporter. Reduced intracellular sodium increases the driving force for basolateral sodium-calcium exchange. Which tubular effect follows?",
+   "choices": {
+    "A": "Increased calcium reabsorption",
+    "B": "Decreased calcium reabsorption",
+    "C": "Increased phosphate secretion",
+    "D": "Decreased magnesium filtration"
+   },
+   "key": "A",
+   "rationale": "**<u>Thiazides enhance distal calcium reabsorption</u>** in part through reduced intracellular sodium, facilitating basolateral Na+/Ca2+ exchange.",
+   "perChoice": {
+    "A": "Increased calcium extrusion into blood supports transcellular reabsorption.",
+    "B": "Thiazides generally reduce urinary calcium excretion.",
+    "C": "Phosphate handling is mainly regulated in the proximal tubule.",
+    "D": "This mechanism does not directly reduce glomerular filtration of magnesium."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-734",
+   "edition": "MOCK-RECALLS",
+   "item": 734,
+   "discipline": "Biochemistry",
+   "topic": "Ribonucleotide reductase ribose modification",
+   "stem": "A proliferating cell converts ribonucleoside diphosphates into deoxyribonucleoside diphosphates for DNA synthesis. Which structural change is catalyzed during this reaction?",
+   "choices": {
+    "A": "Removal of the 3-prime hydroxyl group",
+    "B": "Addition of a phosphate to the 5-prime carbon",
+    "C": "Replacement of the 2-prime hydroxyl group with hydrogen",
+    "D": "Removal of the nitrogenous base"
+   },
+   "key": "C",
+   "rationale": "**<u>Ribonucleotide reductase</u>** reduces the ribose 2-prime hydroxyl to hydrogen to generate deoxyribonucleotides.",
+   "perChoice": {
+    "A": "The 3-prime hydroxyl is retained for DNA chain extension.",
+    "B": "Phosphorylation reactions are distinct from reduction of the sugar.",
+    "C": "Conversion of ribose to deoxyribose involves loss of the 2-prime hydroxyl.",
+    "D": "The base remains attached throughout the reaction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-735",
+   "edition": "MOCK-RECALLS",
+   "item": 735,
+   "discipline": "Embryology",
+   "topic": "Pharyngeal pouch origin of superior parathyroid",
+   "stem": "An embryonic tracing study labels the dorsal wing of the fourth pharyngeal pouch. The marked cells migrate a shorter distance than cells from the third pouch and remain near the posterior upper thyroid surface. Which gland develops?",
+   "choices": {
+    "A": "Inferior parathyroid",
+    "B": "Superior parathyroid",
+    "C": "Thymus",
+    "D": "Anterior pituitary"
+   },
+   "key": "B",
+   "rationale": "**<u>Superior parathyroid glands</u>** derive from the dorsal fourth pharyngeal pouch, whereas inferior glands descend with third-pouch thymic tissue.",
+   "perChoice": {
+    "A": "Inferior parathyroids derive from the third pouch.",
+    "B": "The superior glands originate from the fourth pouch.",
+    "C": "The thymus develops from the ventral third pouch.",
+    "D": "The anterior pituitary develops from oral ectoderm."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-736",
+   "edition": "MOCK-RECALLS",
+   "item": 736,
+   "discipline": "Biostatistics",
+   "topic": "Stratified analysis for effect modification",
+   "stem": "An investigator finds that a treatment's relative risk for an outcome is 0.40 in one age stratum and 1.10 in another. The stratum-specific estimates are precise. Which analytic feature is most strongly suggested by the difference?",
+   "choices": {
+    "A": "Selection bias",
+    "B": "Lead-time bias",
+    "C": "Loss to follow-up",
+    "D": "Effect modification"
+   },
+   "key": "D",
+   "rationale": "**<u>Effect modification</u>** occurs when the magnitude or direction of an exposure–outcome association differs across levels of a third variable.",
+   "perChoice": {
+    "A": "Selection bias arises from systematic differences in inclusion or retention.",
+    "B": "Lead-time bias results when earlier detection lengthens measured survival without altering death time.",
+    "C": "Loss to follow-up is a potential source of attrition bias.",
+    "D": "Correct. The relative effect differs across age strata."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

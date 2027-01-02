@@ -27625,6 +27625,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1157",
+   "edition": "MOCK-RECALLS",
+   "item": 1157,
+   "discipline": "Biochemistry",
+   "topic": "Hemoglobin electrophoresis sample migration charge",
+   "stem": "A laboratory separates hemoglobin variants in an electric field at alkaline pH. Two variants have nearly identical molecular mass but migrate differently. Which molecular property most directly explains their differing electrophoretic mobility?",
+   "choices": {
+    "A": "Net electrical charge",
+    "B": "Peptide chain molecular mass",
+    "C": "Heme prosthetic group count",
+    "D": "Quaternary subunit stoichiometry"
+   },
+   "key": "A",
+   "rationale": "**<u>Hemoglobin electrophoresis</u>** exploits differences in net charge under specified buffer conditions, which can distinguish variants of similar molecular mass.",
+   "perChoice": {
+    "A": "Correct. Charge differences alter migration in an applied electrical field.",
+    "B": "The stem specifies nearly identical mass.",
+    "C": "Typical adult hemoglobin variants retain heme groups; heme count is not the distinguishing property here.",
+    "D": "The hemoglobin variants can have the same subunit stoichiometry yet migrate differently."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1158",
+   "edition": "MOCK-RECALLS",
+   "item": 1158,
+   "discipline": "Biochemistry",
+   "topic": "Porphyrin precursor ALA dehydratase condensation",
+   "stem": "In a heme synthesis assay, two molecules of delta-aminolevulinic acid condense to form a pyrrole precursor. Which product is generated?",
+   "choices": {
+    "A": "Uroporphyrin III",
+    "B": "Protoporphyrin IX",
+    "C": "Porphobilinogen",
+    "D": "Biliverdin"
+   },
+   "key": "C",
+   "rationale": "**<u>ALA dehydratase</u>** catalyzes condensation of two delta-aminolevulinic acid molecules into porphobilinogen, an early intermediate in heme synthesis.",
+   "perChoice": {
+    "A": "Uroporphyrinogen III is formed at a later stage from multiple pyrrole units.",
+    "B": "Protoporphyrin IX is produced near the end of heme synthesis.",
+    "C": "Correct. Porphobilinogen is the immediate condensation product.",
+    "D": "Biliverdin is formed during heme degradation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1159",
+   "edition": "MOCK-RECALLS",
+   "item": 1159,
+   "discipline": "Pathology",
+   "topic": "Bone marrow reticulin fibrosis dry aspiration",
+   "stem": "A patient with massive splenomegaly has a bone marrow aspirate that yields almost no material. A core biopsy reveals extensive stromal fibrosis and atypical megakaryocytic proliferation. Which histochemical stain can evaluate the increased reticulin network?",
+   "choices": {
+    "A": "Prussian blue",
+    "B": "Silver reticulin stain",
+    "C": "Alcian blue",
+    "D": "Oil red O"
+   },
+   "key": "B",
+   "rationale": "**<u>Reticulin staining</u>** uses silver impregnation to demonstrate the supporting reticular fiber network, allowing assessment of marrow fibrosis.",
+   "perChoice": {
+    "A": "Prussian blue evaluates ferric iron stores.",
+    "B": "Correct. Silver reticulin stains highlight the marrow fiber network.",
+    "C": "Alcian blue highlights acidic mucins.",
+    "D": "Oil red O highlights neutral lipids in appropriate tissue preparations."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1160",
+   "edition": "MOCK-RECALLS",
+   "item": 1160,
+   "discipline": "Physiology",
+   "topic": "Hemoglobin cooperative binding first oxygen affinity",
+   "stem": "Oxygen binds one subunit of a tetrameric hemoglobin molecule. Binding of subsequent oxygen molecules becomes easier. Which property most directly describes this change?",
+   "choices": {
+    "A": "Competitive substrate inhibition",
+    "B": "Irreversible ligand sequestration",
+    "C": "Negative allosteric coupling",
+    "D": "Positive cooperativity"
+   },
+   "key": "D",
+   "rationale": "**<u>Positive cooperativity</u>** describes increased affinity at remaining ligand-binding sites after ligand binding at one site, contributing to the sigmoidal oxygen-binding curve of hemoglobin.",
+   "perChoice": {
+    "A": "Competitive inhibition reduces substrate access to a binding site.",
+    "B": "Oxygen binding is reversible.",
+    "C": "Negative cooperativity decreases affinity at subsequent sites.",
+    "D": "Correct. Oxygen binding shifts hemoglobin toward higher-affinity states."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1161",
+   "edition": "MOCK-RECALLS",
+   "item": 1161,
+   "discipline": "Pathology",
+   "topic": "Direct antiglobulin complement IgG red cell detection",
+   "stem": "A laboratory adds antihuman globulin reagent to washed erythrocytes from a patient with suspected immune hemolysis. Visible agglutination occurs. Which finding is directly demonstrated by this test?",
+   "choices": {
+    "A": "Erythrocyte-bound IgG or complement",
+    "B": "Unbound circulating alloantibodies",
+    "C": "Erythrocyte membrane spectrin deficiency",
+    "D": "Erythrocyte enzyme oxidant sensitivity"
+   },
+   "key": "A",
+   "rationale": "**<u>Direct antiglobulin testing</u>** detects immunoglobulin and/or complement already bound to red cells in vivo.",
+   "perChoice": {
+    "A": "Correct. Antihuman globulin links coated erythrocytes.",
+    "B": "Indirect antiglobulin testing assesses serum antibodies capable of binding red cells.",
+    "C": "Membrane disorders require other testing.",
+    "D": "Oxidant vulnerability can suggest G6PD deficiency, not a positive direct antiglobulin result."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1162",
+   "edition": "MOCK-RECALLS",
+   "item": 1162,
+   "discipline": "Genetics",
+   "topic": "Oncogene activation gene amplification dosage",
+   "stem": "A tumor cell contains many tandem copies of a growth-promoting gene with increased production of its encoded protein, without mutation of the coding sequence. Which mechanism is responsible for the increase?",
+   "choices": {
+    "A": "Loss of heterozygosity",
+    "B": "Balanced reciprocal translocation without expression change",
+    "C": "Gene amplification",
+    "D": "Complete heterochromatin silencing"
+   },
+   "key": "C",
+   "rationale": "**<u>Gene amplification</u>** increases the number of gene copies and can increase expression of proto-oncogenes, contributing to malignant growth.",
+   "perChoice": {
+    "A": "Loss of heterozygosity refers to loss of one parental allele, often involving tumor suppressors.",
+    "B": "A balanced rearrangement does not necessarily change expression or copy number.",
+    "C": "Correct. Multiple additional copies increase gene dosage.",
+    "D": "Silencing would reduce expression."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1163",
+   "edition": "MOCK-RECALLS",
+   "item": 1163,
+   "discipline": "Pharmacology",
+   "topic": "Erythropoietin receptor JAK2 signaling",
+   "stem": "An erythropoiesis-stimulating agent binds a receptor on marrow erythroid progenitors, promoting survival and proliferation. This receptor lacks intrinsic kinase activity. Which associated kinase transmits its principal early signal?",
+   "choices": {
+    "A": "Protein kinase A",
+    "B": "Janus kinase 2",
+    "C": "Cyclin-dependent kinase 4",
+    "D": "Myosin light-chain kinase"
+   },
+   "key": "B",
+   "rationale": "**<u>The erythropoietin receptor</u>** is a cytokine receptor that signals through associated JAK2 and downstream STAT proteins to support erythroid survival and proliferation.",
+   "perChoice": {
+    "A": "Protein kinase A mediates many cAMP pathways.",
+    "B": "Correct. JAK2 is the principal associated kinase.",
+    "C": "CDK4 regulates cell-cycle progression but is not the immediate receptor-associated kinase.",
+    "D": "Myosin light-chain kinase regulates smooth muscle contraction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1164",
+   "edition": "MOCK-RECALLS",
+   "item": 1164,
+   "discipline": "Histology",
+   "topic": "Megakaryocyte endomitosis polyploid nucleus",
+   "stem": "A large marrow cell has abundant cytoplasm and a multilobulated nucleus with increased DNA content. It generates small anucleate blood elements by cytoplasmic fragmentation. Which process produces this cell's polyploid nucleus?",
+   "choices": {
+    "A": "Repeated complete cytokinesis",
+    "B": "Meiotic reduction division",
+    "C": "Nuclear fusion between unrelated cells",
+    "D": "Endomitosis"
+   },
+   "key": "D",
+   "rationale": "**<u>Megakaryocyte endomitosis</u>** involves DNA replication with incomplete cell division, producing a large polyploid nucleus and supporting platelet formation.",
+   "perChoice": {
+    "A": "Complete cytokinesis would generate distinct daughter cells.",
+    "B": "Meiosis reduces chromosome number.",
+    "C": "Nuclear fusion is not the normal megakaryocyte developmental mechanism.",
+    "D": "Correct. Endomitosis increases DNA content without complete division."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1165",
+   "edition": "MOCK-RECALLS",
+   "item": 1165,
+   "discipline": "Pathology",
+   "topic": "Pure red cell aplasia lineage selectivity",
+   "stem": "A patient develops severe normocytic anemia with an absolute reticulocyte count near zero. Leukocyte and platelet counts are normal. Bone marrow examination shows markedly reduced erythroid precursors with preserved granulocytic and megakaryocytic maturation. Which diagnosis best explains these findings?",
+   "choices": {
+    "A": "Pure red cell aplasia",
+    "B": "Aplastic anemia",
+    "C": "Myelophthisic anemia",
+    "D": "Megaloblastic anemia"
+   },
+   "key": "A",
+   "rationale": "**<u>Pure red cell aplasia</u>** selectively suppresses erythroid precursors, causing anemia and profound reticulocytopenia while other lineages remain intact.",
+   "perChoice": {
+    "A": "Correct. The marrow defect selectively affects erythropoiesis.",
+    "B": "Aplastic anemia typically affects multiple marrow lineages.",
+    "C": "Marrow replacement usually disrupts several lineages with a leukoerythroblastic blood picture.",
+    "D": "Megaloblastic anemia generally has ineffective but hyperplastic erythropoiesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1166",
+   "edition": "MOCK-RECALLS",
+   "item": 1166,
+   "discipline": "Biostatistics",
+   "topic": "Missing completely at random independent missingness",
+   "stem": "During a multicenter survey, one batch of paper questionnaires is accidentally destroyed by a plumbing leak. The damage is unrelated to the responses, participant characteristics, or clinic assignment. Which missing-data mechanism most closely describes the lost records?",
+   "choices": {
+    "A": "Missing not at random due to unobserved responses",
+    "B": "Missing at random conditional on measured severity",
+    "C": "Missing completely at random",
+    "D": "Outcome-dependent selective attrition"
+   },
+   "key": "C",
+   "rationale": "**<u>Missing completely at random</u>** is the mechanism in which missingness is independent of both observed and unobserved data values.",
+   "perChoice": {
+    "A": "Missing not at random depends on unobserved information.",
+    "B": "Conditional missing at random permits dependence on observed information, which is not described here.",
+    "C": "Correct. The accidental destruction is unrelated to data characteristics.",
+    "D": "Selective attrition tied to the outcome would violate the stated independence."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1167",
+   "edition": "MOCK-RECALLS",
+   "item": 1167,
+   "discipline": "Biochemistry",
+   "topic": "Red cell pyruvate kinase ATP membrane pump maintenance",
+   "stem": "A deficiency in an erythrocyte glycolytic enzyme lowers ATP production. Red cells become less deformable and are removed prematurely from circulation. Which ATP-dependent process is impaired by the energy deficit?",
+   "choices": {
+    "A": "Mitochondrial oxidative phosphorylation",
+    "B": "Membrane ion pump function",
+    "C": "Nuclear DNA synthesis",
+    "D": "Ribosomal protein synthesis"
+   },
+   "key": "B",
+   "rationale": "**<u>Erythrocyte ATP</u>** supports ion pumps, membrane integrity and deformability. Mature erythrocytes depend on glycolysis because they lack mitochondria.",
+   "perChoice": {
+    "A": "Mature erythrocytes lack mitochondria.",
+    "B": "Correct. ATP-dependent ion gradients help maintain cell integrity.",
+    "C": "Mature red cells lack nuclei.",
+    "D": "Mature red cells lack functional ribosomes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1168",
+   "edition": "MOCK-RECALLS",
+   "item": 1168,
+   "discipline": "Pharmacology",
+   "topic": "Anthracycline extravasation topoisomerase protection",
+   "stem": "A cytotoxic drug used in a lymphoma regimen accidentally leaks from an intravenous catheter into surrounding tissue. The agent intercalates DNA and inhibits topoisomerase II. Which drug can specifically reduce tissue injury from extravasation of this class?",
+   "choices": {
+    "A": "Mesna",
+    "B": "Glucarpidase",
+    "C": "Amifostine",
+    "D": "Dexrazoxane"
+   },
+   "key": "D",
+   "rationale": "**<u>Dexrazoxane</u>** is used to reduce tissue damage after anthracycline extravasation and has separate use in reducing anthracycline-associated cardiotoxicity.",
+   "perChoice": {
+    "A": "Mesna reduces urothelial injury from certain oxazaphosphorine metabolites.",
+    "B": "Glucarpidase enzymatically degrades methotrexate in selected toxicity settings.",
+    "C": "Amifostine protects selected normal tissues during certain cancer treatments.",
+    "D": "Correct. Dexrazoxane is used for anthracycline extravasation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1169",
+   "edition": "MOCK-RECALLS",
+   "item": 1169,
+   "discipline": "Histology",
+   "topic": "Lymph node medullary cords plasma cell distribution",
+   "stem": "A lymph node section shows branching cellular cords separated by endothelial-lined sinuses in its central region. Numerous cells within these cords have eccentric nuclei and basophilic cytoplasm. Which immune function is prominently associated with these cells?",
+   "choices": {
+    "A": "Antibody secretion",
+    "B": "Antigen presentation to naive T cells",
+    "C": "Selection of B cells for higher affinity",
+    "D": "Cytotoxic killing of infected cells"
+   },
+   "key": "A",
+   "rationale": "**<u>Plasma cells</u>** have eccentric nuclei and abundant rough endoplasmic reticulum and secrete immunoglobulin; many occupy lymph node medullary cords.",
+   "perChoice": {
+    "A": "Correct. The morphology and location indicate plasma cells.",
+    "B": "Dendritic cells are specialized for activating naive T cells.",
+    "C": "Affinity-based B-cell selection occurs predominantly within germinal centers.",
+    "D": "Cytotoxic T cells and NK cells mediate killing."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1170",
+   "edition": "MOCK-RECALLS",
+   "item": 1170,
+   "discipline": "Pathology",
+   "topic": "Bence Jones protein urine light chain secretion",
+   "stem": "A patient with a monoclonal plasma-cell disorder has substantial urinary protein measured by an assay that detects total protein, while an albumin-selective test is only weakly positive. Which protein explains this discordance?",
+   "choices": {
+    "A": "Fibrinogen",
+    "B": "Hemoglobin A",
+    "C": "Free immunoglobulin light chains",
+    "D": "Transferrin"
+   },
+   "key": "C",
+   "rationale": "**<u>Monoclonal free light chains</u>** can be filtered and appear in urine; an albumin-focused assay may underdetect them despite substantial total protein.",
+   "perChoice": {
+    "A": "Fibrinogen is a large plasma coagulation protein not expected to be the dominant filtered monoclonal product.",
+    "B": "Hemoglobin A may appear in hemoglobinuria but is not the characteristic plasma-cell product.",
+    "C": "Correct. Free light chains can produce Bence Jones proteinuria.",
+    "D": "Transferrin is an iron-transport protein rather than a monoclonal immunoglobulin component."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1171",
+   "edition": "MOCK-RECALLS",
+   "item": 1171,
+   "discipline": "Immunology",
+   "topic": "Platelet Fc receptor immune thrombosis",
+   "stem": "Platelets exposed to immune complexes become activated after antibody Fc regions engage a surface receptor. Which platelet receptor can mediate this immune-complex-dependent activation?",
+   "choices": {
+    "A": "CD4",
+    "B": "Fc gamma receptor IIA",
+    "C": "CD19",
+    "D": "T-cell receptor"
+   },
+   "key": "B",
+   "rationale": "**<u>Platelet FcγRIIA</u>** can recognize IgG-containing immune complexes and transmit activating signals; this mechanism is relevant to certain immune-mediated platelet disorders.",
+   "perChoice": {
+    "A": "CD4 is a T-cell coreceptor.",
+    "B": "Correct. FcγRIIA is an activating IgG Fc receptor on human platelets.",
+    "C": "CD19 is associated with B lineage cells.",
+    "D": "T-cell receptors mediate antigen recognition by T lymphocytes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1172",
+   "edition": "MOCK-RECALLS",
+   "item": 1172,
+   "discipline": "Pathology",
+   "topic": "Red cell osmotic fragility surface area to volume",
+   "stem": "Erythrocytes with a reduced membrane surface area relative to their volume are placed into progressively hypotonic solutions. Compared with normal biconcave erythrocytes, which response is expected?",
+   "choices": {
+    "A": "Hemolysis only at lower saline concentrations",
+    "B": "An unchanged onset of hemolysis",
+    "C": "An increased capacity for hypotonic swelling",
+    "D": "Hemolysis at higher saline concentrations"
+   },
+   "key": "D",
+   "rationale": "**<u>Increased osmotic fragility</u>** occurs when reduced surface area relative to volume limits swelling before membrane rupture.",
+   "perChoice": {
+    "A": "This would indicate reduced osmotic fragility.",
+    "B": "Reduced membrane reserve shifts the onset of lysis.",
+    "C": "Reduced surface area limits swelling capacity.",
+    "D": "Correct. Hemolysis occurs at relatively higher saline concentrations."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1173",
+   "edition": "MOCK-RECALLS",
+   "item": 1173,
+   "discipline": "Genetics",
+   "topic": "Tumor aneuploidy mitotic spindle checkpoint fidelity",
+   "stem": "A tumor develops progressive chromosomal instability with daughter cells frequently receiving unequal numbers of whole chromosomes. Which cellular control mechanism normally ensures correct chromosome attachment before separation?",
+   "choices": {
+    "A": "Spindle assembly checkpoint",
+    "B": "Mismatch repair pathway only",
+    "C": "Nucleolar rRNA processing",
+    "D": "Mitochondrial beta-oxidation"
+   },
+   "key": "A",
+   "rationale": "**<u>The spindle assembly checkpoint</u>** delays anaphase until chromosomes are properly attached to spindle microtubules, reducing chromosome missegregation.",
+   "perChoice": {
+    "A": "Correct. This checkpoint helps ensure correct kinetochore attachment before anaphase.",
+    "B": "Mismatch repair corrects certain DNA replication errors, not spindle attachment.",
+    "C": "rRNA processing supports ribosome assembly.",
+    "D": "Beta-oxidation is a metabolic pathway."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1174",
+   "edition": "MOCK-RECALLS",
+   "item": 1174,
+   "discipline": "Hematology",
+   "topic": "Reticulocyte production index maturation correction",
+   "stem": "A patient has anemia and an elevated raw reticulocyte percentage. The physician wants to assess marrow response relative to the reduced red cell mass and prolonged circulation of prematurely released reticulocytes. Which measure incorporates both corrections?",
+   "choices": {
+    "A": "Mean corpuscular hemoglobin concentration",
+    "B": "Red cell distribution width",
+    "C": "Reticulocyte production index",
+    "D": "Platelet distribution width"
+   },
+   "key": "C",
+   "rationale": "**<u>Reticulocyte production index</u>** adjusts the reticulocyte percentage for anemia and reticulocyte maturation time, improving assessment of marrow response.",
+   "perChoice": {
+    "A": "MCHC estimates hemoglobin concentration within red cells.",
+    "B": "RDW measures variation in erythrocyte size.",
+    "C": "Correct. RPI accounts for reduced hematocrit and prolonged reticulocyte maturation.",
+    "D": "Platelet distribution width measures variability in platelet size."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1175",
+   "edition": "MOCK-RECALLS",
+   "item": 1175,
+   "discipline": "Microbiology",
+   "topic": "Babesia erythrocyte tetrad morphology",
+   "stem": "A febrile patient has intraerythrocytic protozoal forms on a peripheral smear. Four daughter organisms form a characteristic cross-shaped arrangement within an erythrocyte. Which organism is most consistent with this finding?",
+   "choices": {
+    "A": "Leishmania donovani",
+    "B": "Babesia species",
+    "C": "Giardia duodenalis",
+    "D": "Trypanosoma brucei"
+   },
+   "key": "B",
+   "rationale": "**<u>Babesia</u>** may form intraerythrocytic tetrads with a Maltese cross appearance, a characteristic clue that distinguishes it from many other blood parasites.",
+   "perChoice": {
+    "A": "Leishmania amastigotes are typically found within macrophages.",
+    "B": "Correct. Babesia can form characteristic erythrocyte tetrads.",
+    "C": "Giardia attaches to the intestinal mucosa.",
+    "D": "Trypanosoma brucei is extracellular in blood and has flagellated forms."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1176",
+   "edition": "MOCK-RECALLS",
+   "item": 1176,
+   "discipline": "Pathology",
+   "topic": "Lymphoma extranodal mucosal lymphoepithelial lesion",
+   "stem": "A gastric biopsy reveals a small B-cell lymphoid neoplasm infiltrating and disrupting native glandular epithelium. Which descriptive lesion provides a morphologic clue supporting a mucosa-associated lymphoid tissue lymphoma?",
+   "choices": {
+    "A": "Hassall corpuscle",
+    "B": "Russell body alone",
+    "C": "Verocay body",
+    "D": "Lymphoepithelial lesion"
+   },
+   "key": "D",
+   "rationale": "**<u>Lymphoepithelial lesions</u>** are infiltrates of neoplastic lymphoid cells that invade and damage epithelial structures, a characteristic feature of many MALT lymphomas.",
+   "perChoice": {
+    "A": "Hassall corpuscles are structures of the thymic medulla.",
+    "B": "Russell bodies are intracellular immunoglobulin accumulations and are not the defining gland-infiltrating lesion.",
+    "C": "Verocay bodies occur in schwannomas.",
+    "D": "Correct. Destructive epithelial infiltration by lymphoid cells is a lymphoepithelial lesion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

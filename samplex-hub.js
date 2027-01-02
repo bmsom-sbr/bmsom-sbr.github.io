@@ -214,6 +214,7 @@
     '#sxHub .sxGStar{border:1px solid var(--line);background:var(--p2);border-radius:4px;padding:2px 8px;font-size:13px;color:var(--mute)}#sxHub .sxGStar.s-on{background:#fff8e4;border-color:#e2c37a;color:#b07c00}body.darkMode #sxHub .sxGStar.s-on{background:#3a2f12;border-color:#6d5a24;color:#f0cd6a}',
     '#sxHub .sxGPicks{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0 26px}',
     '#sxHub .sxGPick{min-width:44px;min-height:38px;border-radius:3px;font:900 15px Arial,Helvetica,sans-serif;background:var(--lbg);border:1px solid var(--lbd);color:var(--lfg)}#sxHub .sxGPick:hover:not(:disabled){border-color:var(--blue);background:var(--soft)}#sxHub .sxGPick:disabled{cursor:default}',
+    '#sxHub .sxGPick{padding:0 10px;text-align:left}#sxHub .sxGPickT{font-weight:600}#sxHub .sxGPicks{flex-wrap:wrap}#sxHub .sxGStar.sxFlag{width:auto;padding:0 8px;font-size:12px;margin-left:6px}' +
     '#sxHub .sxGPick.s-ok{background:var(--okl);border-color:var(--okb);color:var(--okt)}#sxHub .sxGPick.s-bad{background:var(--badl);border-color:var(--badb);color:var(--badt)}#sxHub .sxGPick.s-dim{opacity:.5}#sxHub .sxGPick.s-sel{background:var(--blue);border-color:var(--blue);color:#fff}#sxHub .sxGCheck{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;font-size:13px;font-weight:700;color:var(--mute)}#sxHub .sxGCheck .sxNb:disabled{opacity:.45}',
     '#sxHub .sxGVerdict{margin:8px 0 0 26px;font-weight:700;font-size:14px;color:var(--ink)}',
     '#sxHub .sxGOne .sxGP{display:flex;gap:8px;align-items:baseline;margin:6px 0 0}#sxHub .sxGOne .sxGP>b{flex:none;color:var(--mute)}#sxHub .sxGOne .sxGP.s-key>b{color:var(--okln)}#sxHub .sxGOne .sxGP>div>*:first-child{margin-top:0}#sxHub .sxGOne .sxGLead>*:last-child{margin-bottom:0}#sxHub .sxGWhy{margin:6px 0 0 26px}#sxHub .sxGWhy summary,#sxHub .sxGWhy .sxGWhyH{cursor:default;font-weight:700;font-size:13.5px;color:var(--blue)}#sxHub .sxGWhy .sxWhy{margin:6px 0 0}#sxHub .sxGRow.s-ok .sxWhy{border-left-color:var(--okln);background:var(--okrb);color:var(--okrt)}#sxHub .sxGWhy .sxWhy.s-keyWhy{border-left-color:var(--okln);background:var(--okrb);color:var(--okrt)}#sxHub .sxGWhy .sxWhy.s-pickWhy{border-left-color:var(--badln);background:var(--badrb);color:var(--badrt)}#sxHub .sxGWhy .sxWhy>strong{display:block;margin-bottom:3px}',
@@ -1776,7 +1777,7 @@
     if (!isFinite(scale) || scale < .1) scale = 1;
     var naturalTop = rect.top - cur * scale, naturalBottom = rect.bottom - cur * scale;
     var active = question.top < edge && question.bottom > visibleTop && edge > visibleTop;
-    var dy = active ? Math.round(Math.max(question.top - naturalTop, edge - naturalBottom) / scale) : 0;
+    var dy = active && !document.querySelector('#sxCard .sxGroup') ? Math.round(Math.max(question.top - naturalTop, edge - naturalBottom) / scale) : 0;
     if (dy !== cur) {
       if (dy) nav.style.setProperty('--bm-nav-y', dy + 'px');
       else nav.style.removeProperty('--bm-nav-y');
@@ -4523,13 +4524,25 @@
     var vals = (q.letters || []).map(function (l) { return sxmNorm(q.raw.choices[l]).toLowerCase().replace(/[.\s]+$/, ''); });
     return vals.length >= 3 && vals.indexOf('both') >= 0 && (vals.indexOf('none') >= 0 || vals.indexOf('neither') >= 0);
   }
+  /* Jan 1 (Peaches: two sets looked merged into one 8-item set): items with
+     the same source and the same answer list join only when they come from
+     pages next to each other and are worded alike (all questions, or all
+     statements to match), so a set asked again in another year, or a second
+     set that reuses the same drugs, stays a set of its own. */
+  function sxgPages(q) { var m = String(q && q.raw && (q.raw.sourcePage || q.raw.sourcePageReference) || '').match(/\d+/g); return m ? [+m[0], +m[m.length - 1]] : null; }
+  function sxgAsks(q) { return /\?\s*(?:<\/?[a-z][^>]*>|\*\*)*\s*$/i.test(String(q && q.raw && q.raw.stem || '').trim()); }
+  function sxgNear(p, q) {
+    if (sxgAsks(p) !== sxgAsks(q)) return false;
+    var a = sxgPages(p), b = sxgPages(q); if (!a || !b) return true;
+    return Math.max(a[0], b[0]) - Math.min(a[1], b[1]) <= 1;
+  }
   function sxgActive() {
     if (asking || ['stats', 'trend'].indexOf(S.tab) >= 0 || !view.length) return null;
     var key = sxgBank(view[idx]);
     if (!key) return null;
     var a = idx, b = idx;
-    while (a > 0 && b - a + 1 < SXG_MAX && sxgBank(view[a - 1]) === key) a--;
-    while (b < view.length - 1 && b - a + 1 < SXG_MAX && sxgBank(view[b + 1]) === key) b++;
+    while (a > 0 && b - a + 1 < SXG_MAX && sxgBank(view[a - 1]) === key && sxgNear(view[a - 1], view[a])) a--;
+    while (b < view.length - 1 && b - a + 1 < SXG_MAX && sxgBank(view[b + 1]) === key && sxgNear(view[b], view[b + 1])) b++;
     var rows = sxgOrder(view.slice(a, b + 1));
     if (rows.some(function (v, k) { return v !== view[a + k]; })) {
       var cur = view[idx];
@@ -4539,7 +4552,7 @@
     if (b > a) return { a: a, b: b, rows: rows, ls: rows[0].letters, parts: sxgParts(rows) };
     /* A lone item (Repeats only, SBR mode, shuffle, or a filter that splits the
        set) keeps the same layout: the instruction comes from its set mates. */
-    var mates = sxgMates(key), at = mates.indexOf(view[idx]);
+    var mates = sxgMates(key).filter(function (m) { return m === view[idx] || sxgNear(m, view[idx]); }), at = mates.indexOf(view[idx]);
     if (mates.length < 2 || at < 0) return null;
     var from = Math.max(0, Math.min(at - 7, mates.length - SXG_MAX)), part = sxgParts(mates.slice(from, from + SXG_MAX));
     if (!part.prompt) { var own = sxgParts([view[idx]]); if (own.prompt && own.items[0] && sxBare(own.items[0]) !== sxBare(own.prompt)) return { a: a, b: b, rows: rows, ls: rows[0].letters, solo: true, parts: own }; }
@@ -4721,10 +4734,11 @@
       var n = g.a + i + 1, x = S.ans[v.id], r = v.raw, star = !!S.star[v.id], cur = g.a + i === idx;
       var row = '<li class="sxGRow' + (x ? (x.ok ? ' s-ok' : ' s-bad') : '') + (cur ? ' s-cur' : '') + '" id="sxgRow' + i + '" tabindex="-1">' +
         '<div class="sxGHead"><span class="sxN">' + n + '.</span><span class="sxGItem">' + questionFace(g.parts.items[i], !!x) + '</span>' +
-        '<button type="button" class="sxGStar' + (star ? ' s-on' : '') + '" data-sxg-star="' + i + '" aria-pressed="' + star + '" aria-label="Star item ' + n + '">' + (star ? '★' : '☆') + '</button></div>' +
+        '<button type="button" class="sxGStar' + (star ? ' s-on' : '') + '" data-sxg-star="' + i + '" aria-pressed="' + star + '" aria-label="Star item ' + n + '">' + (star ? '★' : '☆') + '</button>' +
+        '<button type="button" class="sxGStar sxFlag' + (flagOn(v.id) ? ' s-on' : '') + '" data-sxg-flag="' + i + '" aria-pressed="' + flagOn(v.id) + '" title="COTE: mark this item for fixing" aria-label="COTE item ' + n + '">' + (flagOn(v.id) ? '\u2691 COTE \u2713' : '\u2691 COTE') + '</button></div>' +
         '<div class="sxGPicks" role="group" aria-label="Answer item ' + n + '">' + g.ls.map(function (l) {
           var cl = x ? (l === v.key ? ' s-ok' : (l === x.p ? ' s-bad' : ' s-dim')) : (sxgDraft[v.id] === l ? ' s-sel' : '');
-          return '<button type="button" class="sxGPick' + cl + '" data-sxg-pick="' + i + '" data-l="' + l + '"' + (x ? ' disabled' : ' aria-pressed="' + (sxgDraft[v.id] === l) + '"') + ' title="' + esc(plain(r.choices[l])) + '">' + l + '</button>';
+          return '<button type="button" class="sxGPick' + cl + '" data-sxg-pick="' + i + '" data-l="' + l + '"' + (x ? ' disabled' : ' aria-pressed="' + (sxgDraft[v.id] === l) + '"') + ' title="' + esc(plain(r.choices[l])) + '">' + l + (plain(r.choices[l]).length <= 40 ? '<span class="sxGPickT">. ' + esc(plain(r.choices[l])) + '</span>' : '') + '</button>';
         }).join('') + '</div>';
       if (x) {
         row += '<p class="sxGVerdict">' + (x.ok ? '✔ Correct · ' + esc(v.key) + '. ' + esc(plain(r.choices[v.key])) : '✘ You picked ' + esc(x.p) + '. Answer: ' + esc(v.key) + '. ' + esc(plain(r.choices[v.key]))) + '</p>';
@@ -6084,6 +6098,7 @@ function comparisonBoxes(parts, neutralFace) {
     if(t.dataset.sxpr){sxprAnswer(t.dataset.sxpr,t.dataset.l);return;}
     if(t.dataset.sxgCheck){sxgCheck();return;}
     if(t.dataset.sxgPick!=null){keepPlace(function(){sxgAnswer(+t.dataset.sxgPick,t.dataset.l);});return;}
+    if(t.dataset.sxgFlag!=null){var gf=sxgActive(),fq=gf&&gf.rows[+t.dataset.sxgFlag];if(fq){flagSet(fq,!flagOn(fq.id));soft();var fb=$('[data-sxg-flag="'+(+t.dataset.sxgFlag)+'"]');if(fb)fb.focus();}return;}
     if(t.dataset.sxgStar!=null){var gs=sxgActive(),gq=gs&&gs.rows[+t.dataset.sxgStar];if(gq){toggleStar(gq);soft();var sb=$('[data-sxg-star="'+(+t.dataset.sxgStar)+'"]');if(sb)sb.focus();}return;}
     if (t.classList.contains('sxX')) { sxElimToggle(t.dataset.x); return; }
     if (t.classList.contains('sxOpt') && t.classList.contains('s-x')) { sxElimToggle(t.dataset.l); return; }

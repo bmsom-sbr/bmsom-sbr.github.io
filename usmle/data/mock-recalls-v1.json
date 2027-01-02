@@ -26185,6 +26185,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1097",
+   "edition": "MOCK-RECALLS",
+   "item": 1097,
+   "discipline": "Neuroanatomy",
+   "topic": "Anterior limb internal capsule thalamofrontal fibers",
+   "stem": "A small lesion between the head of the caudate nucleus and lentiform nucleus interrupts white matter pathways connecting the thalamus and frontal cortex. Which portion of the internal capsule occupies this region?",
+   "choices": {
+    "A": "Retrolenticular part",
+    "B": "Anterior limb",
+    "C": "Posterior limb",
+    "D": "Sublenticular part"
+   },
+   "key": "B",
+   "rationale": "**<u>The anterior limb of the internal capsule</u>** lies between the head of the caudate nucleus medially and lentiform nucleus laterally and carries frontopontine and anterior thalamic radiation fibers.",
+   "perChoice": {
+    "A": "The retrolenticular part lies posterior to the lentiform nucleus and contains optic radiation fibers.",
+    "B": "Correct. This is the position of the anterior limb.",
+    "C": "The posterior limb lies between the thalamus and lentiform nucleus.",
+    "D": "The sublenticular part lies inferior to the lentiform nucleus and carries auditory radiation among other fibers."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1098",
+   "edition": "MOCK-RECALLS",
+   "item": 1098,
+   "discipline": "Histology",
+   "topic": "Peripheral nerve endoneurial collagen",
+   "stem": "Microscopy of a peripheral nerve shows individual myelinated axons surrounded by fine connective tissue within a fascicle. Which supporting layer directly surrounds each individual nerve fiber?",
+   "choices": {
+    "A": "Epineurium",
+    "B": "Perineurium",
+    "C": "Dura mater",
+    "D": "Endoneurium"
+   },
+   "key": "D",
+   "rationale": "**<u>Endoneurium</u>** is the delicate connective tissue surrounding individual peripheral nerve fibers, whereas perineurium surrounds fascicles and epineurium binds the nerve as a whole.",
+   "perChoice": {
+    "A": "Epineurium surrounds and supports the larger nerve.",
+    "B": "Perineurium encloses a fascicle.",
+    "C": "Dura mater covers central nervous system structures.",
+    "D": "Correct. Endoneurium invests individual nerve fibers."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1099",
+   "edition": "MOCK-RECALLS",
+   "item": 1099,
+   "discipline": "Physiology",
+   "topic": "Muscle action eccentric contraction tension lengthening",
+   "stem": "While slowly lowering a weight with a flexed elbow, the biceps remains electrically active but increases in length under load. Which type of contraction is occurring?",
+   "choices": {
+    "A": "Eccentric",
+    "B": "Concentric",
+    "C": "Isometric",
+    "D": "Passive relaxation"
+   },
+   "key": "A",
+   "rationale": "**<u>Eccentric contraction</u>** occurs when an activated muscle lengthens while generating force against a greater external load.",
+   "perChoice": {
+    "A": "Correct. The active biceps lengthens during controlled lowering.",
+    "B": "Concentric contraction shortens an activated muscle.",
+    "C": "Isometric contraction maintains approximately constant length.",
+    "D": "Passive relaxation does not require sustained active tension."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1100",
+   "edition": "MOCK-RECALLS",
+   "item": 1100,
+   "discipline": "Anatomy",
+   "topic": "Serratus posterior superior attachment upper ribs",
+   "stem": "In a posterior thoracic dissection, a thin muscle lies deep to the rhomboids and extends from the lower cervical and upper thoracic spinous processes to the upper ribs. Which muscle is identified?",
+   "choices": {
+    "A": "Serratus anterior",
+    "B": "Serratus posterior inferior",
+    "C": "Serratus posterior superior",
+    "D": "External oblique"
+   },
+   "key": "C",
+   "rationale": "**<u>Serratus posterior superior</u>** runs from the lower cervical and upper thoracic region to ribs 2–5, deep to the rhomboids.",
+   "perChoice": {
+    "A": "Serratus anterior extends from lateral ribs to the anterior scapular surface.",
+    "B": "Serratus posterior inferior attaches lower thoracic and upper lumbar spinous processes to lower ribs.",
+    "C": "Correct. The described upper rib attachments identify serratus posterior superior.",
+    "D": "External oblique forms the anterolateral abdominal wall."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1101",
+   "edition": "MOCK-RECALLS",
+   "item": 1101,
+   "discipline": "Pathology",
+   "topic": "Schwannoma Antoni B hypocellular loose tissue",
+   "stem": "A well-circumscribed peripheral nerve sheath tumor displays alternating densely cellular spindle-cell areas and hypocellular areas with loose, myxoid matrix. Which histologic designation applies to the hypocellular regions?",
+   "choices": {
+    "A": "Verocay bodies",
+    "B": "Flexner-Wintersteiner rosettes",
+    "C": "Antoni A areas",
+    "D": "Antoni B areas"
+   },
+   "key": "D",
+   "rationale": "**<u>Antoni B areas</u>** of schwannomas are relatively hypocellular with loose, often myxoid stroma, contrasting with hypercellular Antoni A regions.",
+   "perChoice": {
+    "A": "Verocay bodies are palisading nuclear structures found in Antoni A regions.",
+    "B": "Flexner-Wintersteiner rosettes are associated with retinoblastoma.",
+    "C": "Antoni A regions are compact and hypercellular.",
+    "D": "Correct. Antoni B designates loose hypocellular regions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1102",
+   "edition": "MOCK-RECALLS",
+   "item": 1102,
+   "discipline": "Neurophysiology",
+   "topic": "Golgi tendon organ tension afferent Ib",
+   "stem": "A sensory receptor placed in series with skeletal muscle fibers becomes more active as tension transmitted to the tendon increases during contraction. Which class of afferent fiber conveys this information?",
+   "choices": {
+    "A": "Group Ib",
+    "B": "Group Ia only",
+    "C": "Group II only",
+    "D": "Postganglionic autonomic fibers"
+   },
+   "key": "A",
+   "rationale": "**<u>Golgi tendon organs</u>** lie in series with muscle fibers and signal tension through group Ib sensory afferents.",
+   "perChoice": {
+    "A": "Correct. Group Ib afferents transmit tendon organ activity.",
+    "B": "Group Ia afferents predominantly innervate primary muscle spindle endings.",
+    "C": "Group II afferents innervate secondary spindle endings among other receptors.",
+    "D": "Postganglionic autonomic fibers are efferent."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1103",
+   "edition": "MOCK-RECALLS",
+   "item": 1103,
+   "discipline": "Pharmacology",
+   "topic": "Levetiracetam synaptic vesicle protein binding",
+   "stem": "An antiseizure medication is found to bind a protein located on synaptic vesicles and modulate neurotransmitter release rather than directly blocking voltage-gated sodium channels. Which target is characteristic of levetiracetam?",
+   "choices": {
+    "A": "Voltage-gated calcium channel alpha-1 subunit",
+    "B": "Synaptic vesicle protein 2A",
+    "C": "GABA transaminase",
+    "D": "NMDA receptor pore"
+   },
+   "key": "B",
+   "rationale": "**<u>Levetiracetam</u>** binds synaptic vesicle protein 2A (SV2A), modulating neurotransmitter release and reducing seizure activity.",
+   "perChoice": {
+    "A": "Several seizure medications affect calcium channels, but this is not levetiracetam's characteristic target.",
+    "B": "Correct. SV2A is the established molecular binding target.",
+    "C": "Vigabatrin inhibits GABA transaminase.",
+    "D": "NMDA receptor pore blockade describes a different pharmacologic mechanism."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1104",
+   "edition": "MOCK-RECALLS",
+   "item": 1104,
+   "discipline": "Anatomy",
+   "topic": "Dorsal scapular nerve levator scapulae rhomboid motor",
+   "stem": "After a lesion affecting a branch of the C5 ventral ramus, a patient has reduced scapular retraction due to weakness of both rhomboid muscles. Which nerve has most likely been injured?",
+   "choices": {
+    "A": "Long thoracic nerve",
+    "B": "Thoracodorsal nerve",
+    "C": "Dorsal scapular nerve",
+    "D": "Suprascapular nerve"
+   },
+   "key": "C",
+   "rationale": "**<u>The dorsal scapular nerve</u>** usually arises from C5 and supplies rhomboid major, rhomboid minor and often levator scapulae.",
+   "perChoice": {
+    "A": "Long thoracic nerve supplies serratus anterior.",
+    "B": "Thoracodorsal nerve supplies latissimus dorsi.",
+    "C": "Correct. The dorsal scapular nerve innervates the rhomboids.",
+    "D": "Suprascapular nerve supplies supraspinatus and infraspinatus."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1105",
+   "edition": "MOCK-RECALLS",
+   "item": 1105,
+   "discipline": "Biochemistry",
+   "topic": "Creatine kinase phosphocreatine ATP buffering",
+   "stem": "During the first seconds of intense muscle contraction, intracellular ATP remains relatively stable despite rapid ATP utilization. Which molecule directly donates a phosphate to ADP through creatine kinase?",
+   "choices": {
+    "A": "Glycogen",
+    "B": "Glucose-6-phosphate",
+    "C": "Inorganic phosphate alone",
+    "D": "Phosphocreatine"
+   },
+   "key": "D",
+   "rationale": "**<u>Phosphocreatine</u>** provides a rapidly available high-energy phosphate reserve; creatine kinase transfers its phosphoryl group to ADP to regenerate ATP.",
+   "perChoice": {
+    "A": "Glycogen requires metabolic processing before ATP generation.",
+    "B": "Glucose-6-phosphate participates in glycolysis but is not creatine kinase's substrate for regeneration.",
+    "C": "Free phosphate alone cannot drive this transfer through creatine kinase.",
+    "D": "Correct. Phosphocreatine replenishes ATP rapidly."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1106",
+   "edition": "MOCK-RECALLS",
+   "item": 1106,
+   "discipline": "Histology",
+   "topic": "Cutaneous Pacinian corpuscle lamellated morphology",
+   "stem": "A deep dermal biopsy shows a large ovoid sensory structure consisting of concentric connective tissue lamellae surrounding a central axon. Which receptor is represented?",
+   "choices": {
+    "A": "Pacinian corpuscle",
+    "B": "Merkel cell-neurite complex",
+    "C": "Free nerve ending",
+    "D": "Ruffini ending"
+   },
+   "key": "A",
+   "rationale": "**<u>Pacinian corpuscles</u>** are encapsulated rapidly adapting mechanoreceptors with concentric onion-like lamellae, specialized for high-frequency vibration and deep pressure.",
+   "perChoice": {
+    "A": "Correct. The concentric lamellar capsule is characteristic.",
+    "B": "Merkel complexes are associated with basal epidermal cells and sustained touch.",
+    "C": "Free nerve endings lack such a capsule.",
+    "D": "Ruffini endings are elongated receptors associated with skin stretch."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1107",
+   "edition": "MOCK-RECALLS",
+   "item": 1107,
+   "discipline": "Genetics",
+   "topic": "Dystrophin-associated glycoprotein mechanical linkage",
+   "stem": "A muscle disorder disrupts a cytoskeletal protein linking intracellular actin filaments to a transmembrane glycoprotein complex and extracellular matrix. Which protein provides this intracellular link?",
+   "choices": {
+    "A": "Nebulin",
+    "B": "Titin",
+    "C": "Dystrophin",
+    "D": "Desmin"
+   },
+   "key": "C",
+   "rationale": "**<u>Dystrophin</u>** connects the actin cytoskeleton to the dystrophin-associated glycoprotein complex, stabilizing the sarcolemma during contraction.",
+   "perChoice": {
+    "A": "Nebulin regulates thin filament length and organization.",
+    "B": "Titin provides sarcomeric elasticity and alignment.",
+    "C": "Correct. Dystrophin provides the costameric membrane linkage.",
+    "D": "Desmin is an intermediate filament supporting myofibrillar alignment."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1108",
+   "edition": "MOCK-RECALLS",
+   "item": 1108,
+   "discipline": "Pathology",
+   "topic": "Skin acanthosis spinous layer thickening",
+   "stem": "A punch biopsy of a chronic skin lesion shows an increased thickness of the stratum spinosum without an increase in the cornified layer. Which histologic term specifically describes this change?",
+   "choices": {
+    "A": "Hyperkeratosis",
+    "B": "Acanthosis",
+    "C": "Parakeratosis",
+    "D": "Spongiosis"
+   },
+   "key": "B",
+   "rationale": "**<u>Acanthosis</u>** is thickening of the epidermal stratum spinosum due to increased number or size of epidermal keratinocytes.",
+   "perChoice": {
+    "A": "Hyperkeratosis denotes thickening of the stratum corneum.",
+    "B": "Correct. Acanthosis refers to thickening of the spinous layer.",
+    "C": "Parakeratosis denotes retained nuclei within the cornified layer.",
+    "D": "Spongiosis refers to intercellular epidermal edema."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1109",
+   "edition": "MOCK-RECALLS",
+   "item": 1109,
+   "discipline": "Immunology",
+   "topic": "Langerhans cell migration to draining lymph node",
+   "stem": "After uptake of a cutaneous antigen, an epidermal antigen-presenting cell matures and migrates through afferent lymphatics. Which site is its main destination for initiating a naive T-cell response?",
+   "choices": {
+    "A": "Splenic red pulp",
+    "B": "Thymic cortex",
+    "C": "Bone marrow erythroid island",
+    "D": "Draining lymph node T-cell zone"
+   },
+   "key": "D",
+   "rationale": "**<u>Cutaneous dendritic cells</u>** can migrate via afferent lymphatics to draining lymph nodes, where mature antigen-presenting cells stimulate naive T cells in the paracortex.",
+   "perChoice": {
+    "A": "Splenic red pulp filters blood and removes aged erythrocytes.",
+    "B": "The thymic cortex is involved in T-cell development.",
+    "C": "Erythroid islands support red cell maturation.",
+    "D": "Correct. Draining node T-cell zones support priming."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1110",
+   "edition": "MOCK-RECALLS",
+   "item": 1110,
+   "discipline": "Neuroanatomy",
+   "topic": "Cerebral aqueduct midbrain ventricular connection",
+   "stem": "An obstructive lesion within the midbrain prevents cerebrospinal fluid from traveling between the third and fourth ventricles. Which structure is occluded?",
+   "choices": {
+    "A": "Cerebral aqueduct",
+    "B": "Interventricular foramen",
+    "C": "Median aperture",
+    "D": "Lateral aperture"
+   },
+   "key": "A",
+   "rationale": "**<u>The cerebral aqueduct</u>** traverses the midbrain and connects the third ventricle to the fourth ventricle.",
+   "perChoice": {
+    "A": "Correct. Aqueductal obstruction causes upstream ventricular enlargement.",
+    "B": "The interventricular foramina connect the lateral ventricles to the third ventricle.",
+    "C": "The median aperture permits CSF exit from the fourth ventricle.",
+    "D": "The lateral apertures also permit fourth-ventricle outflow."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1111",
+   "edition": "MOCK-RECALLS",
+   "item": 1111,
+   "discipline": "Physiology",
+   "topic": "Receptor adaptation muscle spindle static response",
+   "stem": "A muscle is stretched to a new fixed length and held there. One sensory receptor initially responds strongly to the change and continues a lower, sustained firing rate while the stretch is maintained. Which property is conveyed by this sustained spindle signal?",
+   "choices": {
+    "A": "Tendon collagen content",
+    "B": "Joint blood flow",
+    "C": "Static muscle length",
+    "D": "Maximum motor unit number"
+   },
+   "key": "C",
+   "rationale": "**<u>Muscle spindle afferents</u>** signal muscle length, with a sustained static component during maintained stretch and a dynamic component during changing length.",
+   "perChoice": {
+    "A": "Collagen content is not directly encoded by spindle discharge.",
+    "B": "Spindles do not measure joint perfusion.",
+    "C": "Correct. Maintained firing reflects the new muscle length.",
+    "D": "Motor unit number is not the specific sensory variable measured."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1112",
+   "edition": "MOCK-RECALLS",
+   "item": 1112,
+   "discipline": "Anatomy",
+   "topic": "Triangular interval radial nerve profunda brachii",
+   "stem": "A trainee traces a nerve accompanying the profunda brachii artery through an opening inferior to teres major before entering the posterior arm. Which nerve follows this course?",
+   "choices": {
+    "A": "Axillary nerve",
+    "B": "Radial nerve",
+    "C": "Median nerve",
+    "D": "Ulnar nerve"
+   },
+   "key": "B",
+   "rationale": "**<u>The radial nerve</u>** passes with the profunda brachii artery through the triangular interval, then courses along the posterior humerus.",
+   "perChoice": {
+    "A": "The axillary nerve passes through the quadrangular space.",
+    "B": "Correct. Radial nerve and profunda brachii pass through the triangular interval.",
+    "C": "The median nerve travels in the anterior compartment of the arm.",
+    "D": "The ulnar nerve passes medially and behind the medial epicondyle distally."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1113",
+   "edition": "MOCK-RECALLS",
+   "item": 1113,
+   "discipline": "Pathology",
+   "topic": "Osteomalacia osteoid mineralization defect",
+   "stem": "A bone biopsy from an adult with chronic vitamin D deficiency reveals abnormally wide seams of unmineralized organic material surrounding trabeculae. Which pathologic process explains this finding?",
+   "choices": {
+    "A": "Osteopetrosis",
+    "B": "Osteoporosis with preserved mineralization",
+    "C": "Malignant osteoid production",
+    "D": "Defective mineralization of osteoid"
+   },
+   "key": "D",
+   "rationale": "**<u>Osteomalacia</u>** reflects inadequate mineralization of newly formed osteoid in adults, resulting in accumulation of unmineralized matrix.",
+   "perChoice": {
+    "A": "Osteopetrosis involves defective bone resorption.",
+    "B": "Osteoporosis reduces bone mass but the retained matrix is normally mineralized.",
+    "C": "Malignant osteoid production characterizes osteosarcoma.",
+    "D": "Correct. Unmineralized osteoid accumulates when mineralization is impaired."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1114",
+   "edition": "MOCK-RECALLS",
+   "item": 1114,
+   "discipline": "Microbiology",
+   "topic": "Dermatophyte keratin nutrient utilization",
+   "stem": "A superficial fungal infection is restricted mainly to the stratum corneum, hair, and nails. The organism can degrade a structural protein abundant in these sites. Which protein is the major substrate?",
+   "choices": {
+    "A": "Keratin",
+    "B": "Actin",
+    "C": "Fibrin",
+    "D": "Elastin"
+   },
+   "key": "A",
+   "rationale": "**<u>Dermatophytes</u>** produce keratin-degrading enzymes that permit colonization of keratinized epidermis, hair and nails.",
+   "perChoice": {
+    "A": "Correct. Keratin is the structural protein enriched in the affected tissues.",
+    "B": "Actin is a cytoskeletal protein but not the major extracellular keratinized substrate.",
+    "C": "Fibrin is a coagulation protein.",
+    "D": "Elastin is abundant in connective tissues rather than these keratinized structures."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1115",
+   "edition": "MOCK-RECALLS",
+   "item": 1115,
+   "discipline": "Neurophysiology",
+   "topic": "Retinal bipolar cell ON pathway mGluR6",
+   "stem": "In darkness, photoreceptors release glutamate onto ON bipolar cells, activating mGluR6 and closing a cation conductance. Light reduces glutamate release. Which response occurs in ON bipolar cells?",
+   "choices": {
+    "A": "Further hyperpolarization",
+    "B": "Permanent sodium channel inactivation",
+    "C": "Depolarization",
+    "D": "Loss of retinal pigment"
+   },
+   "key": "C",
+   "rationale": "**<u>ON bipolar cells</u>** have a sign-inverting synapse: light reduces photoreceptor glutamate release, relieving mGluR6-mediated channel closure and allowing depolarization.",
+   "perChoice": {
+    "A": "Reduced glutamate reverses the dark hyperpolarizing influence.",
+    "B": "Permanent sodium channel inactivation is not the synaptic mechanism.",
+    "C": "Correct. The ON bipolar cell depolarizes in response to light.",
+    "D": "Retinal pigment loss is not required for normal phototransduction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1116",
+   "edition": "MOCK-RECALLS",
+   "item": 1116,
+   "discipline": "Behavioral Science",
+   "topic": "Catastrophizing interpretation pain expectation",
+   "stem": "A patient interprets a mild, transient muscular ache as proof that irreversible damage has occurred and expects the discomfort to become unbearable. Which cognitive pattern is most directly illustrated?",
+   "choices": {
+    "A": "Reaction formation",
+    "B": "Catastrophizing",
+    "C": "Sublimation",
+    "D": "Dissociation"
+   },
+   "key": "B",
+   "rationale": "**<u>Catastrophizing</u>** involves exaggerating the threat or expected consequences of an event, such as interpreting mild pain as evidence of severe and unavoidable injury.",
+   "perChoice": {
+    "A": "Reaction formation involves expressing an attitude opposite to an unacceptable impulse.",
+    "B": "Correct. The patient magnifies the severity and consequences of discomfort.",
+    "C": "Sublimation channels impulses into constructive activity.",
+    "D": "Dissociation involves disruption of integration of awareness, memory or identity."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

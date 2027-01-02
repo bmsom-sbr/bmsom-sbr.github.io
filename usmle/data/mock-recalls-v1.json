@@ -36265,6 +36265,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1517",
+   "edition": "MOCK-RECALLS",
+   "item": 1517,
+   "discipline": "Anatomy",
+   "topic": "Nucleus tractus solitarius visceral afferent baroreceptor integration",
+   "stem": "In a medullary preparation, stimulation of afferent fibers from carotid sinus baroreceptors activates a dorsomedial neuronal nucleus. Which nucleus receives this visceral sensory input?",
+   "choices": {
+    "A": "Hypoglossal nucleus",
+    "B": "Nucleus ambiguus",
+    "C": "Nucleus tractus solitarius",
+    "D": "Inferior olivary nucleus"
+   },
+   "key": "C",
+   "rationale": "**<u>Nucleus tractus solitarius</u>** receives visceral afferent information carried by cranial nerves VII, IX and X, including arterial baroreceptor signals.",
+   "perChoice": {
+    "A": "Hypoglossal nucleus innervates tongue muscles.",
+    "B": "Nucleus ambiguus provides branchial motor and cardiac vagal output.",
+    "C": "Correct. Carotid sinus afferents travel via CN IX to NTS.",
+    "D": "Inferior olive contributes climbing fibers to the cerebellum."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1518",
+   "edition": "MOCK-RECALLS",
+   "item": 1518,
+   "discipline": "Anatomy",
+   "topic": "Area postrema circumventricular chemoreceptor trigger region",
+   "stem": "A circulating emetogenic substance triggers vomiting even though its penetration across ordinary blood-brain barrier capillaries is limited. Which medullary circumventricular structure is directly positioned to detect such bloodborne substances?",
+   "choices": {
+    "A": "Area postrema",
+    "B": "Inferior olive",
+    "C": "Gracile nucleus",
+    "D": "Pyramidal decussation"
+   },
+   "key": "A",
+   "rationale": "**<u>Area postrema</u>** is a circumventricular structure near the floor of the fourth ventricle with fenestrated capillaries and a role in chemoreceptor-mediated emesis.",
+   "perChoice": {
+    "A": "Correct. Area postrema senses circulating emetic signals.",
+    "B": "Inferior olive participates in cerebellar motor learning.",
+    "C": "Gracile nucleus relays somatic sensory signals.",
+    "D": "Pyramidal decussation contains crossing corticospinal axons."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1519",
+   "edition": "MOCK-RECALLS",
+   "item": 1519,
+   "discipline": "Anatomy",
+   "topic": "Dorsal motor nucleus vagus parasympathetic gut output",
+   "stem": "A small dorsal medullary lesion selectively damages preganglionic parasympathetic neurons projecting through the vagus to much of the thoracoabdominal viscera. Which nucleus contains these neurons?",
+   "choices": {
+    "A": "Medial vestibular nucleus",
+    "B": "Spinal trigeminal nucleus",
+    "C": "Hypoglossal nucleus",
+    "D": "Dorsal motor nucleus of the vagus"
+   },
+   "key": "D",
+   "rationale": "**<u>The dorsal motor nucleus of the vagus</u>** supplies vagal preganglionic parasympathetic neurons, particularly to gastrointestinal organs.",
+   "perChoice": {
+    "A": "Medial vestibular nucleus contributes to vestibular reflexes.",
+    "B": "Spinal trigeminal nucleus relays facial pain and temperature.",
+    "C": "Hypoglossal nucleus innervates the tongue.",
+    "D": "Correct. It is a major vagal parasympathetic motor nucleus."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1520",
+   "edition": "MOCK-RECALLS",
+   "item": 1520,
+   "discipline": "Anatomy",
+   "topic": "Paramedian pontine reticular formation horizontal saccadic gaze",
+   "stem": "A focal pontine lesion prevents a patient from initiating rapid conjugate eye movements toward the side of the lesion. Vertical saccades remain intact. Which premotor structure normally generates the impaired horizontal saccadic command?",
+   "choices": {
+    "A": "Rostral interstitial nucleus of the medial longitudinal fasciculus",
+    "B": "Paramedian pontine reticular formation",
+    "C": "Superior salivatory nucleus",
+    "D": "Edinger-Westphal nucleus"
+   },
+   "key": "B",
+   "rationale": "**<u>The paramedian pontine reticular formation (PPRF)</u>** contains burst neurons important for ipsilateral horizontal saccades.",
+   "perChoice": {
+    "A": "The rostral interstitial MLF contributes to vertical and torsional saccades.",
+    "B": "Correct. The PPRF provides horizontal saccadic commands to the abducens nuclear complex.",
+    "C": "Superior salivatory nucleus mediates lacrimal and salivary parasympathetic output.",
+    "D": "Edinger-Westphal preganglionic neurons mediate pupillary constriction and accommodation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1521",
+   "edition": "MOCK-RECALLS",
+   "item": 1521,
+   "discipline": "Anatomy",
+   "topic": "Locus coeruleus noradrenergic diffuse projection arousal",
+   "stem": "A pigmented cell group adjacent to the fourth ventricle in the rostral pons sends widespread ascending projections to the cortex and limbic structures. Selective stimulation increases cortical arousal through release of norepinephrine. Which nucleus is this?",
+   "choices": {
+    "A": "Dorsal raphe nucleus",
+    "B": "Locus coeruleus",
+    "C": "Substantia nigra pars compacta",
+    "D": "Nucleus basalis of Meynert"
+   },
+   "key": "B",
+   "rationale": "**<u>Locus coeruleus</u>** is a major noradrenergic brainstem nucleus with widespread projections involved in arousal and attention.",
+   "perChoice": {
+    "A": "Dorsal raphe neurons are chiefly serotonergic.",
+    "B": "Correct. Locus coeruleus neurons synthesize and release norepinephrine.",
+    "C": "Substantia nigra pars compacta is dopaminergic.",
+    "D": "Nucleus basalis is largely cholinergic."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1522",
+   "edition": "MOCK-RECALLS",
+   "item": 1522,
+   "discipline": "Anatomy",
+   "topic": "Accessory cuneate nucleus upper limb cuneocerebellar proprioception",
+   "stem": "A tract-tracing study follows proprioceptive afferents from the upper limb to a dorsal medullary nucleus whose efferents enter the ipsilateral cerebellum through the inferior cerebellar peduncle. Which nucleus gives rise to this pathway?",
+   "choices": {
+    "A": "Ventral posterior medial thalamus",
+    "B": "Gracile nucleus",
+    "C": "Accessory cuneate nucleus",
+    "D": "Red nucleus"
+   },
+   "key": "C",
+   "rationale": "**<u>Accessory cuneate nucleus</u>** gives rise to the cuneocerebellar pathway conveying unconscious proprioceptive information from the upper limb.",
+   "perChoice": {
+    "A": "VPM relays facial somatic sensation.",
+    "B": "Gracile nucleus relays lower-body conscious dorsal-column sensation.",
+    "C": "Correct. Accessory cuneate relays upper-limb proprioception to the ipsilateral cerebellum.",
+    "D": "Red nucleus participates in motor pathways."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1523",
+   "edition": "MOCK-RECALLS",
+   "item": 1523,
+   "discipline": "Anatomy",
+   "topic": "Otic ganglion glossopharyngeal parotid secretomotor pathway",
+   "stem": "A local lesion interrupts postganglionic parasympathetic fibers traveling with the auriculotemporal nerve toward the parotid gland. Which ganglion contains the postganglionic neuronal cell bodies?",
+   "choices": {
+    "A": "Otic ganglion",
+    "B": "Submandibular ganglion",
+    "C": "Ciliary ganglion",
+    "D": "Pterygopalatine ganglion"
+   },
+   "key": "A",
+   "rationale": "**<u>Otic ganglion</u>** receives preganglionic parasympathetic fibers ultimately derived from the glossopharyngeal nerve and supplies the parotid via auriculotemporal fibers.",
+   "perChoice": {
+    "A": "Correct. The otic ganglion is the parotid parasympathetic relay.",
+    "B": "Submandibular ganglion supplies submandibular and sublingual glands.",
+    "C": "Ciliary ganglion supplies intrinsic ocular muscles.",
+    "D": "Pterygopalatine ganglion supplies lacrimal and nasal/palatal glands."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1524",
+   "edition": "MOCK-RECALLS",
+   "item": 1524,
+   "discipline": "Anatomy",
+   "topic": "Submandibular ganglion chorda tympani salivary parasympathetic relay",
+   "stem": "After a lingual nerve injury proximal to a parasympathetic ganglion, stimulated secretion by the submandibular and sublingual glands is reduced. Which ganglion normally contains the relevant postganglionic neuronal cell bodies?",
+   "choices": {
+    "A": "Submandibular ganglion",
+    "B": "Trigeminal ganglion",
+    "C": "Otic ganglion",
+    "D": "Superior cervical ganglion"
+   },
+   "key": "A",
+   "rationale": "**<u>Submandibular ganglion</u>** receives chorda tympani preganglionic fibers traveling with the lingual nerve and supplies submandibular and sublingual secretomotor innervation.",
+   "perChoice": {
+    "A": "Correct. It is the parasympathetic relay to these glands.",
+    "B": "Trigeminal ganglion contains sensory neuronal cell bodies.",
+    "C": "Otic ganglion supplies the parotid.",
+    "D": "Superior cervical ganglion is sympathetic."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1525",
+   "edition": "MOCK-RECALLS",
+   "item": 1525,
+   "discipline": "Anatomy",
+   "topic": "Ciliary ganglion short ciliary nerves postganglionic constrictor",
+   "stem": "A lesion damages the orbital parasympathetic ganglion lateral to the optic nerve. Postganglionic axons can no longer reach the sphincter pupillae and ciliary muscle through their usual nerves. Which nerves carry the impaired parasympathetic axons?",
+   "choices": {
+    "A": "Lacrimal nerve",
+    "B": "Long ciliary nerves",
+    "C": "Supraorbital nerve",
+    "D": "Short ciliary nerves"
+   },
+   "key": "D",
+   "rationale": "**<u>Short ciliary nerves</u>** conduct postganglionic parasympathetic fibers from the ciliary ganglion to the sphincter pupillae and ciliary muscle.",
+   "perChoice": {
+    "A": "Lacrimal nerve provides sensation and conveys lacrimal secretomotor fibers from another pathway.",
+    "B": "Long ciliary nerves principally carry sensory and sympathetic fibers.",
+    "C": "Supraorbital nerve supplies forehead sensation.",
+    "D": "Correct. Parasympathetic axons travel in the short ciliary nerves."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1526",
+   "edition": "MOCK-RECALLS",
+   "item": 1526,
+   "discipline": "Anatomy",
+   "topic": "Suprachiasmatic nucleus retinohypothalamic circadian synchronization",
+   "stem": "In an animal model, interruption of a direct retinal projection prevents normal synchronization of activity rhythms to a light-dark cycle while preserving visual image recognition. Which hypothalamic nucleus normally receives the relevant photic entrainment input?",
+   "choices": {
+    "A": "Ventromedial nucleus",
+    "B": "Arcuate nucleus",
+    "C": "Suprachiasmatic nucleus",
+    "D": "Mammillary nucleus"
+   },
+   "key": "C",
+   "rationale": "**<u>The suprachiasmatic nucleus</u>** receives retinal light information through the retinohypothalamic tract and synchronizes circadian rhythms.",
+   "perChoice": {
+    "A": "Ventromedial nucleus participates in energy homeostasis.",
+    "B": "Arcuate nucleus participates in endocrine and metabolic regulation.",
+    "C": "Correct. It is the principal circadian pacemaker.",
+    "D": "Mammillary nuclei participate in memory circuits."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1527",
+   "edition": "MOCK-RECALLS",
+   "item": 1527,
+   "discipline": "Anatomy",
+   "topic": "Inferior colliculus auditory midbrain brachium medial geniculate",
+   "stem": "An auditory tract tracer reaches a midbrain nucleus and then ascends through its brachium to the medial geniculate body. Which midbrain structure is the major relay described?",
+   "choices": {
+    "A": "Superior colliculus",
+    "B": "Inferior colliculus",
+    "C": "Substantia nigra",
+    "D": "Periaqueductal gray"
+   },
+   "key": "B",
+   "rationale": "**<u>The inferior colliculus</u>** is a major auditory midbrain relay projecting to the medial geniculate nucleus via its brachium.",
+   "perChoice": {
+    "A": "Superior colliculus contributes to orienting and visual motor responses.",
+    "B": "Correct. The inferior colliculus is involved in ascending auditory processing.",
+    "C": "Substantia nigra participates in basal ganglia circuits.",
+    "D": "Periaqueductal gray participates in pain and defensive behavioral modulation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1528",
+   "edition": "MOCK-RECALLS",
+   "item": 1528,
+   "discipline": "Anatomy",
+   "topic": "Medial superior olive interaural timing difference",
+   "stem": "A brainstem auditory neuron receives binaural input and responds maximally when low-frequency sounds reach the two ears nearly simultaneously, with firing changing as the interaural arrival time varies. Which nucleus is particularly specialized for this computation?",
+   "choices": {
+    "A": "Nucleus of the solitary tract",
+    "B": "Dorsal cochlear nucleus",
+    "C": "Medial geniculate body",
+    "D": "Medial superior olive"
+   },
+   "key": "D",
+   "rationale": "**<u>The medial superior olive</u>** contributes to localization of low-frequency sounds through interaural timing differences.",
+   "perChoice": {
+    "A": "NTS processes visceral afferent and gustatory signals.",
+    "B": "Dorsal cochlear nucleus processes other auditory features.",
+    "C": "Medial geniculate body is an auditory thalamic relay.",
+    "D": "Correct. Binaural timing-sensitive processing is a major MSO function."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1529",
+   "edition": "MOCK-RECALLS",
+   "item": 1529,
+   "discipline": "Anatomy",
+   "topic": "Lateral superior olive interaural level difference",
+   "stem": "For a high-frequency sound arriving predominantly from one side, head shadow causes different sound intensities at the two ears. Which brainstem nucleus is strongly involved in computing this interaural level difference?",
+   "choices": {
+    "A": "Inferior olivary nucleus",
+    "B": "Gracile nucleus",
+    "C": "Lateral superior olive",
+    "D": "Subthalamic nucleus"
+   },
+   "key": "C",
+   "rationale": "**<u>The lateral superior olive</u>** participates in binaural level-difference processing, especially useful for high-frequency sound localization.",
+   "perChoice": {
+    "A": "Inferior olive provides cerebellar climbing fibers.",
+    "B": "Gracile nucleus relays dorsal-column sensation.",
+    "C": "Correct. It integrates ipsilateral excitation and contralateral inhibitory information.",
+    "D": "Subthalamic nucleus is part of basal ganglia motor circuitry."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1530",
+   "edition": "MOCK-RECALLS",
+   "item": 1530,
+   "discipline": "Anatomy",
+   "topic": "Nucleus basalis of Meynert cholinergic corticopetal projection",
+   "stem": "A neuronal tracer injected into widespread neocortical regions retrogradely labels a population of magnocellular neurons in the substantia innominata. These neurons synthesize acetylcholine and modulate cortical activity. Which basal forebrain nucleus is identified?",
+   "choices": {
+    "A": "Nucleus basalis of Meynert",
+    "B": "Subthalamic nucleus",
+    "C": "Dorsal raphe nucleus",
+    "D": "Lateral geniculate nucleus"
+   },
+   "key": "A",
+   "rationale": "**<u>Nucleus basalis of Meynert</u>** is an important basal forebrain source of cholinergic innervation to neocortex.",
+   "perChoice": {
+    "A": "Correct. Its large cholinergic neurons project diffusely to cortex.",
+    "B": "Subthalamic nucleus is glutamatergic and participates in motor regulation.",
+    "C": "Dorsal raphe primarily supplies serotonin.",
+    "D": "Lateral geniculate nucleus relays visual signals."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1531",
+   "edition": "MOCK-RECALLS",
+   "item": 1531,
+   "discipline": "Anatomy",
+   "topic": "Anterior thalamic nucleus mammillothalamic memory circuit",
+   "stem": "A tract-tracing study shows interruption of fibers traveling from the mammillary bodies to a thalamic nucleus whose projections reach the cingulate gyrus. Which nucleus is the recipient in this limbic circuit?",
+   "choices": {
+    "A": "Ventral lateral nucleus",
+    "B": "Anterior thalamic nucleus",
+    "C": "Lateral geniculate nucleus",
+    "D": "Ventral posterior lateral nucleus"
+   },
+   "key": "B",
+   "rationale": "**<u>Anterior thalamic nuclei</u>** receive mammillothalamic input and project to cingulate cortex as part of limbic memory circuitry.",
+   "perChoice": {
+    "A": "Ventral lateral nucleus participates in motor relay.",
+    "B": "Correct. The mammillothalamic tract terminates chiefly in anterior thalamic nuclei.",
+    "C": "Lateral geniculate nucleus relays visual signals.",
+    "D": "VPL relays somatic sensory input from the body."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1532",
+   "edition": "MOCK-RECALLS",
+   "item": 1532,
+   "discipline": "Anatomy",
+   "topic": "Uncinate fasciculus anterior temporal orbitofrontal association pathway",
+   "stem": "Diffusion tractography demonstrates a hook-shaped white matter association bundle connecting anterior temporal regions, including temporal pole areas, with the orbital and ventral frontal cortex. Which bundle is being reconstructed?",
+   "choices": {
+    "A": "Corticospinal tract",
+    "B": "Corpus callosum",
+    "C": "Medial lemniscus",
+    "D": "Uncinate fasciculus"
+   },
+   "key": "D",
+   "rationale": "**<u>The uncinate fasciculus</u>** is a curved association tract linking anterior temporal and orbitofrontal/ventral frontal regions.",
+   "perChoice": {
+    "A": "Corticospinal tract is a descending motor pathway.",
+    "B": "Corpus callosum connects the cerebral hemispheres.",
+    "C": "Medial lemniscus is an ascending somatic sensory tract.",
+    "D": "Correct. The hook-shaped course and connected regions identify the uncinate fasciculus."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1533",
+   "edition": "MOCK-RECALLS",
+   "item": 1533,
+   "discipline": "Anatomy",
+   "topic": "Habenula epithalamic input aversive reward signaling",
+   "stem": "An experimental tract traces limbic forebrain signals to a small epithalamic complex near the pineal region. This complex sends descending projections through the fasciculus retroflexus and influences monoaminergic brainstem circuits. Which structure is identified?",
+   "choices": {
+    "A": "Pulvinar",
+    "B": "Subthalamic nucleus",
+    "C": "Mammillary bodies",
+    "D": "Habenular nuclei"
+   },
+   "key": "D",
+   "rationale": "**<u>Habenular nuclei</u>** participate in limbic modulation of midbrain monoamine systems and send projections via the fasciculus retroflexus.",
+   "perChoice": {
+    "A": "Pulvinar is a posterior thalamic association nucleus.",
+    "B": "The subthalamic nucleus is part of basal ganglia circuitry.",
+    "C": "Mammillary bodies project through the mammillothalamic pathway.",
+    "D": "Correct. The habenula is an epithalamic structure with these connections."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1534",
+   "edition": "MOCK-RECALLS",
+   "item": 1534,
+   "discipline": "Anatomy",
+   "topic": "Superior colliculus orienting response visual motor map",
+   "stem": "Stimulation of a superficial-to-deep layered structure in the dorsal midbrain elicits coordinated orienting movements of the eyes and head toward a location in the contralateral visual field. Which structure is being stimulated?",
+   "choices": {
+    "A": "Inferior colliculus",
+    "B": "Superior colliculus",
+    "C": "Dorsal raphe nucleus",
+    "D": "Red nucleus"
+   },
+   "key": "B",
+   "rationale": "**<u>The superior colliculus</u>** is involved in sensorimotor orienting, especially saccadic eye and related head movements.",
+   "perChoice": {
+    "A": "Inferior colliculus is primarily auditory.",
+    "B": "Correct. The superior colliculus maps sensory space to orienting commands.",
+    "C": "Dorsal raphe provides serotonergic projections.",
+    "D": "Red nucleus participates in motor coordination."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1535",
+   "edition": "MOCK-RECALLS",
+   "item": 1535,
+   "discipline": "Biostatistics",
+   "topic": "Repeated measures ANOVA within subject comparison timepoints",
+   "stem": "Twenty participants undergo identical measurements at baseline, one week, and four weeks. The outcome is approximately normally distributed and the assumptions for a standard parametric repeated-measures model are satisfied. Which method directly tests whether mean outcome differs across the three related time points?",
+   "choices": {
+    "A": "Repeated-measures ANOVA",
+    "B": "One-way independent-groups ANOVA",
+    "C": "Chi-square test of independence",
+    "D": "Mann-Whitney U test"
+   },
+   "key": "A",
+   "rationale": "**<u>Repeated-measures ANOVA</u>** accounts for within-person correlation when testing mean differences across repeated conditions or time points.",
+   "perChoice": {
+    "A": "Correct. Each participant contributes measurements at all three times.",
+    "B": "Independent-groups ANOVA assumes separate observations in different groups.",
+    "C": "Chi-square examines categorical counts.",
+    "D": "Mann-Whitney compares two independent groups."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1536",
+   "edition": "MOCK-RECALLS",
+   "item": 1536,
+   "discipline": "Behavioral Science",
+   "topic": "Dichotic listening selective attention cocktail party effect",
+   "stem": "A participant shadows words presented to one ear while ignoring unrelated speech in the other ear. She reports little content from the ignored stream but notices when her own name is spoken there. Which phenomenon is illustrated?",
+   "choices": {
+    "A": "Response extinction",
+    "B": "Retroactive interference",
+    "C": "Cocktail party effect",
+    "D": "Semantic amnesia"
+   },
+   "key": "C",
+   "rationale": "**<u>The cocktail party effect</u>** describes selective attention to a speech stream while salient unattended information, such as one's name, may still capture attention.",
+   "perChoice": {
+    "A": "Extinction involves reduced learned responding.",
+    "B": "Retroactive interference involves new information disrupting older memory.",
+    "C": "Correct. Personally salient information can be detected amid competing streams.",
+    "D": "Semantic amnesia concerns loss of conceptual knowledge."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

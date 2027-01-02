@@ -22825,6 +22825,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-957",
+   "edition": "MOCK-RECALLS",
+   "item": 957,
+   "discipline": "Histology",
+   "topic": "Tendon parallel collagen arrangement",
+   "stem": "A longitudinal section of tissue removed from a damaged Achilles tendon shows elongated fibroblast nuclei oriented in the same direction as thick eosinophilic fibers. Which type of connective tissue predominates in the specimen?",
+   "choices": {
+    "A": "Dense irregular connective tissue",
+    "B": "Dense regular connective tissue",
+    "C": "Reticular connective tissue",
+    "D": "Loose areolar connective tissue"
+   },
+   "key": "B",
+   "rationale": "**<u>Dense regular connective tissue</u>** contains parallel bundles of collagen that resist tensile loads along the long axis of tendons.",
+   "perChoice": {
+    "A": "Dense irregular tissue resists force from multiple directions.",
+    "B": "Correct. Parallel collagen bundles characterize tendon.",
+    "C": "Reticular tissue forms a branching support network in organs such as lymph nodes.",
+    "D": "Loose areolar tissue contains more ground substance and loosely arranged fibers."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-958",
+   "edition": "MOCK-RECALLS",
+   "item": 958,
+   "discipline": "Anatomy",
+   "topic": "Pectinate line visceral sensory innervation",
+   "stem": "A surgeon places a small suture in the mucosa of the anal canal well above the pectinate line. Compared with an equally placed suture below that line, which sensory response is expected?",
+   "choices": {
+    "A": "More precise localization",
+    "B": "Greater sensitivity to light touch",
+    "C": "Greater sensitivity to cutting pain",
+    "D": "Less sharply localized pain"
+   },
+   "key": "D",
+   "rationale": "**<u>Visceral afferents</u>** supply mucosa above the pectinate line, which is relatively insensitive to sharp cutting pain compared with somatic innervation below it.",
+   "perChoice": {
+    "A": "Precise localization is characteristic of somatic sensation below the line.",
+    "B": "Fine touch is mediated by somatic afferents below the line.",
+    "C": "The distal anal canal has greater sensitivity to cutting.",
+    "D": "Correct. Visceral sensation is less precisely localized."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-959",
+   "edition": "MOCK-RECALLS",
+   "item": 959,
+   "discipline": "Biochemistry",
+   "topic": "Carboxylation of glutamate residues in clotting factors",
+   "stem": "A recombinant coagulation factor made without a particular posttranslational modification has normal concentration but binds poorly to activated platelet membranes. Which modification is needed to facilitate calcium-dependent binding?",
+   "choices": {
+    "A": "Gamma-carboxylation of glutamate",
+    "B": "Hydroxylation of proline",
+    "C": "Acetylation of histone lysine",
+    "D": "Methylation of arginine"
+   },
+   "key": "A",
+   "rationale": "**<u>Gamma-carboxylation</u>** of glutamate residues creates calcium-binding sites in vitamin K-dependent coagulation proteins, permitting association with negatively charged phospholipid surfaces.",
+   "perChoice": {
+    "A": "Correct. Vitamin K-dependent carboxylation creates the calcium-binding residues.",
+    "B": "Proline hydroxylation stabilizes collagen.",
+    "C": "Histone acetylation regulates chromatin accessibility.",
+    "D": "Arginine methylation is involved in regulation of protein interactions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-960",
+   "edition": "MOCK-RECALLS",
+   "item": 960,
+   "discipline": "Physiology",
+   "topic": "Pulmonary capillary transit during exercise",
+   "stem": "During moderate exercise, cardiac output rises substantially in a healthy adult. Which pulmonary vascular change helps preserve adequate gas exchange despite an increased flow through the pulmonary circulation?",
+   "choices": {
+    "A": "Constriction of previously perfused capillaries",
+    "B": "Decrease in pulmonary vascular cross-sectional area",
+    "C": "Recruitment of previously underperfused capillaries",
+    "D": "Closure of apical pulmonary vessels"
+   },
+   "key": "C",
+   "rationale": "**<u>Capillary recruitment and distension</u>** increase the effective vascular cross-sectional area and diffusing surface during exercise, limiting the increase in pulmonary vascular resistance.",
+   "perChoice": {
+    "A": "Constriction would increase resistance and limit perfusion.",
+    "B": "Reduced cross-sectional area would accelerate transit and impede flow.",
+    "C": "Correct. Recruiting underperfused vessels distributes the increased flow.",
+    "D": "Closing apical vessels reduces available exchange area."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-961",
+   "edition": "MOCK-RECALLS",
+   "item": 961,
+   "discipline": "Microbiology",
+   "topic": "Bacterial transpeptidation substrate",
+   "stem": "A bacterial culture is growing actively when a compound irreversibly inhibits the enzymes responsible for linking adjacent peptidoglycan strands. Which structural feature would directly be deficient in newly synthesized cell walls?",
+   "choices": {
+    "A": "N-acetylglucosamine residues",
+    "B": "Phospholipid bilayer leaflets",
+    "C": "N-acetylmuramic acid residues",
+    "D": "Peptide cross-links"
+   },
+   "key": "D",
+   "rationale": "**<u>Transpeptidases</u>** catalyze peptide cross-linking between peptidoglycan chains, which gives the wall tensile strength.",
+   "perChoice": {
+    "A": "N-acetylglucosamine forms the glycan backbone itself.",
+    "B": "Membrane phospholipids are not produced by transpeptidation.",
+    "C": "N-acetylmuramic acid also contributes to the backbone.",
+    "D": "Correct. Transpeptidation produces peptide bridges between strands."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-962",
+   "edition": "MOCK-RECALLS",
+   "item": 962,
+   "discipline": "Pathology",
+   "topic": "Infarct red border neutrophil recruitment",
+   "stem": "A patient dies three days after an acute coronary occlusion. Histology of the injured myocardium reveals loss of nuclei and intense inflammatory infiltration. Which cells predominate in the early acute inflammatory component of this lesion?",
+   "choices": {
+    "A": "Neutrophils",
+    "B": "Plasma cells",
+    "C": "Eosinophils",
+    "D": "Fibroblasts"
+   },
+   "key": "A",
+   "rationale": "**<u>Acute myocardial infarction</u>** initially provokes neutrophilic inflammation around coagulative necrosis, especially during the first several days; macrophage clearance and granulation tissue follow.",
+   "perChoice": {
+    "A": "Correct. Neutrophils dominate early acute inflammatory infiltration.",
+    "B": "Plasma cells are characteristic of some chronic immune responses.",
+    "C": "Eosinophils are associated with allergy, parasites and certain drug responses.",
+    "D": "Fibroblasts become prominent during later repair."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-963",
+   "edition": "MOCK-RECALLS",
+   "item": 963,
+   "discipline": "Immunology",
+   "topic": "IgM monomer surface receptor",
+   "stem": "An immature B lymphocyte expresses antigen-specific immunoglobulin on its surface before undergoing class switching. Which arrangement allows this immunoglobulin to function as an antigen receptor on the cell surface?",
+   "choices": {
+    "A": "Secreted pentamer with J chain",
+    "B": "Membrane-bound monomer with signaling accessory proteins",
+    "C": "Free heavy chains without light chains",
+    "D": "Soluble dimer with secretory component"
+   },
+   "key": "B",
+   "rationale": "**<u>Membrane IgM</u>** is monomeric and associates with Ig-alpha/Ig-beta to transmit intracellular signals; secreted IgM is typically pentameric.",
+   "perChoice": {
+    "A": "Pentameric IgM is secreted into the extracellular space.",
+    "B": "Correct. Monomeric membrane IgM and Ig-alpha/Ig-beta form the B-cell receptor.",
+    "C": "A functional complete IgM receptor contains heavy and light chains.",
+    "D": "Secretory component is associated with transport of mucosal immunoglobulins."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-964",
+   "edition": "MOCK-RECALLS",
+   "item": 964,
+   "discipline": "Anatomy",
+   "topic": "Abductor hallucis medial plantar nerve",
+   "stem": "A laceration of the medial plantar nerve at the sole of the foot damages supply to several intrinsic muscles. Which movement of the great toe is likely weakened by denervation of abductor hallucis?",
+   "choices": {
+    "A": "Extension",
+    "B": "Adduction",
+    "C": "Abduction",
+    "D": "Flexion of the distal interphalangeal joint"
+   },
+   "key": "C",
+   "rationale": "**<u>Abductor hallucis</u>** moves the great toe medially away from the second digit and assists flexion at its metatarsophalangeal joint.",
+   "perChoice": {
+    "A": "Extensor hallucis muscles extend the toe.",
+    "B": "Adductor hallucis pulls the great toe toward the second digit.",
+    "C": "Correct. The named muscle abducts the great toe.",
+    "D": "Flexor hallucis longus flexes the interphalangeal joint."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-965",
+   "edition": "MOCK-RECALLS",
+   "item": 965,
+   "discipline": "Embryology",
+   "topic": "Dorsal pancreatic bud derivatives",
+   "stem": "An imaging study incidentally identifies congenital absence of the body and tail of the pancreas, with the uncinate process preserved. Failure of development of which embryologic structure best accounts for this pattern?",
+   "choices": {
+    "A": "Ventral pancreatic bud",
+    "B": "Hepatic diverticulum",
+    "C": "Dorsal mesentery",
+    "D": "Dorsal pancreatic bud"
+   },
+   "key": "D",
+   "rationale": "**<u>The dorsal pancreatic bud</u>** gives rise to the body, tail and much of the head; the ventral bud forms the uncinate process and inferior head.",
+   "perChoice": {
+    "A": "The ventral bud contributes the uncinate process and inferior head.",
+    "B": "The hepatic diverticulum produces hepatic and biliary structures.",
+    "C": "The dorsal mesentery suspends portions of the digestive tract.",
+    "D": "Correct. Loss of the dorsal bud explains absent body and tail."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-966",
+   "edition": "MOCK-RECALLS",
+   "item": 966,
+   "discipline": "Pharmacology",
+   "topic": "Pharmacokinetics oral first-pass bioavailability",
+   "stem": "An orally administered medication undergoes extensive presystemic hepatic metabolism. Another formulation delivers the medication directly into systemic venous blood. Which pharmacokinetic variable most directly explains the higher fraction of unchanged drug reaching circulation?",
+   "choices": {
+    "A": "Bioavailability",
+    "B": "Elimination half-life",
+    "C": "Volume of distribution",
+    "D": "Renal clearance"
+   },
+   "key": "A",
+   "rationale": "**<u>Bioavailability</u>** is the proportion of an administered dose reaching systemic circulation unchanged. Intravenous administration bypasses absorption and first-pass metabolism.",
+   "perChoice": {
+    "A": "Correct. The fraction reaching systemic circulation is bioavailability.",
+    "B": "Half-life depends on distribution and clearance.",
+    "C": "Volume of distribution relates the amount of drug in the body to its concentration.",
+    "D": "Renal clearance describes removal by the kidneys after systemic exposure."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-967",
+   "edition": "MOCK-RECALLS",
+   "item": 967,
+   "discipline": "Physiology",
+   "topic": "Urine concentration medullary urea recycling",
+   "stem": "During water deprivation, vasopressin increases water reabsorption from collecting ducts. Increased permeability to which solute in the inner medullary collecting duct additionally helps sustain the corticomedullary osmotic gradient?",
+   "choices": {
+    "A": "Albumin",
+    "B": "Glucose",
+    "C": "Urea",
+    "D": "Creatinine"
+   },
+   "key": "C",
+   "rationale": "**<u>Urea recycling</u>** from the inner medullary collecting duct contributes substantially to medullary hypertonicity and is promoted by vasopressin.",
+   "perChoice": {
+    "A": "Albumin is normally retained by the filtration barrier.",
+    "B": "Glucose is generally reabsorbed upstream in the proximal tubule.",
+    "C": "Correct. Urea reabsorption builds medullary interstitial osmolality.",
+    "D": "Creatinine is used principally as a filtration marker and does not sustain this gradient."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-968",
+   "edition": "MOCK-RECALLS",
+   "item": 968,
+   "discipline": "Biochemistry",
+   "topic": "Acetyl-CoA carboxylase phosphorylation fasting",
+   "stem": "During fasting, hepatic AMP-activated protein kinase is activated and phosphorylates acetyl-CoA carboxylase. Which direct consequence favors oxidation of fatty acids?",
+   "choices": {
+    "A": "Decreased malonyl-CoA production",
+    "B": "Increased fatty acid synthesis",
+    "C": "Increased acetyl-CoA carboxylase activity",
+    "D": "Increased inhibition of carnitine palmitoyltransferase I"
+   },
+   "key": "A",
+   "rationale": "**<u>Acetyl-CoA carboxylase inhibition</u>** lowers malonyl-CoA, relieving its inhibition of carnitine palmitoyltransferase I and favoring mitochondrial fatty acid entry.",
+   "perChoice": {
+    "A": "Correct. Phosphorylation decreases carboxylase activity and malonyl-CoA formation.",
+    "B": "Fatty acid synthesis is suppressed when malonyl-CoA falls.",
+    "C": "AMPK phosphorylation inhibits rather than activates this enzyme.",
+    "D": "Lower malonyl-CoA relieves CPT I inhibition."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-969",
+   "edition": "MOCK-RECALLS",
+   "item": 969,
+   "discipline": "Histology",
+   "topic": "Tracheal ciliated pseudostratified epithelium",
+   "stem": "A tracheal mucosal specimen contains several apparent layers of nuclei, but microscopy shows that every epithelial cell contacts the basal lamina. Which classification describes this epithelium?",
+   "choices": {
+    "A": "Stratified cuboidal",
+    "B": "Pseudostratified columnar",
+    "C": "Transitional",
+    "D": "Simple squamous"
+   },
+   "key": "B",
+   "rationale": "**<u>Pseudostratified columnar epithelium</u>** has nuclei at different levels despite all cells contacting the basement membrane; in airways it commonly includes ciliated cells and goblet cells.",
+   "perChoice": {
+    "A": "Stratified cuboidal epithelium has true multiple cell layers.",
+    "B": "Correct. The variable nuclear positions create the appearance of stratification.",
+    "C": "Transitional epithelium is specialized for urinary tract distension.",
+    "D": "Simple squamous cells are thin and flattened."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-970",
+   "edition": "MOCK-RECALLS",
+   "item": 970,
+   "discipline": "Genetics",
+   "topic": "Germline mosaicism recurrence",
+   "stem": "Two siblings have the same pathogenic variant causing an autosomal dominant disorder. Neither clinically unaffected parent has the variant detectable in peripheral blood, and parentage is confirmed. Which mechanism could explain recurrence in both children without detectable parental blood variants?",
+   "choices": {
+    "A": "Codominance",
+    "B": "Linkage disequilibrium",
+    "C": "Variable expressivity",
+    "D": "Germline mosaicism"
+   },
+   "key": "D",
+   "rationale": "**<u>Germline mosaicism</u>** can produce a pathogenic variant in a subset of parental gametes despite its absence in sampled somatic tissue, permitting recurrence in siblings.",
+   "perChoice": {
+    "A": "Codominance describes expression of both alleles.",
+    "B": "Linkage disequilibrium denotes nonrandom association of alleles.",
+    "C": "Variable expressivity changes features among people with a genotype; it does not account for its absence from parental blood.",
+    "D": "Correct. A subset of gametes may carry the variant."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-971",
+   "edition": "MOCK-RECALLS",
+   "item": 971,
+   "discipline": "Physiology",
+   "topic": "Isovolumetric relaxation ventricle",
+   "stem": "A simultaneous recording of left ventricular pressure and volume shows a rapid fall in pressure immediately after the aortic valve closes, with ventricular volume unchanged. Which event ends this interval?",
+   "choices": {
+    "A": "Aortic valve opening",
+    "B": "Mitral valve closure",
+    "C": "Mitral valve opening",
+    "D": "Pulmonary valve closure"
+   },
+   "key": "C",
+   "rationale": "**<u>Isovolumetric relaxation</u>** occurs when both left-sided valves are closed; ventricular pressure falls until it drops below left atrial pressure, opening the mitral valve.",
+   "perChoice": {
+    "A": "Aortic opening initiates ventricular ejection.",
+    "B": "Mitral closure initiates isovolumetric contraction.",
+    "C": "Correct. Mitral opening permits ventricular filling and terminates the constant-volume interval.",
+    "D": "Right-sided pulmonary valve closure is not the direct endpoint of left ventricular filling."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-972",
+   "edition": "MOCK-RECALLS",
+   "item": 972,
+   "discipline": "Microbiology",
+   "topic": "Bacterial chemotaxis reversal of swimming direction",
+   "stem": "In a bacterial suspension, organisms transiently increase their straight swimming intervals when they detect an increasing concentration of a nutrient. Which structural component directly mediates movement through the liquid?",
+   "choices": {
+    "A": "Flagella",
+    "B": "Fimbriae",
+    "C": "Conjugative pili",
+    "D": "Capsule"
+   },
+   "key": "A",
+   "rationale": "**<u>Flagella</u>** generate bacterial swimming motility through rotation; chemotactic signaling alters the frequency of changes in movement direction.",
+   "perChoice": {
+    "A": "Correct. Flagellar rotation produces propulsion.",
+    "B": "Fimbriae chiefly facilitate adherence.",
+    "C": "Conjugative pili participate in DNA transfer.",
+    "D": "Capsules protect from environmental or immune threats."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-973",
+   "edition": "MOCK-RECALLS",
+   "item": 973,
+   "discipline": "Neuroanatomy",
+   "topic": "Renshaw cell recurrent inhibition",
+   "stem": "An alpha motor neuron discharges and sends an axon collateral to an inhibitory interneuron in the ventral horn. The interneuron then decreases firing of nearby motor neurons. Which cell mediates this feedback?",
+   "choices": {
+    "A": "Purkinje cell",
+    "B": "Renshaw cell",
+    "C": "Schwann cell",
+    "D": "Granule cell"
+   },
+   "key": "B",
+   "rationale": "**<u>Renshaw cells</u>** are spinal inhibitory interneurons activated by alpha motor neuron collaterals that provide recurrent inhibition, mainly through glycine.",
+   "perChoice": {
+    "A": "Purkinje cells mediate inhibitory output from the cerebellar cortex.",
+    "B": "Correct. Renshaw cells provide recurrent motor neuron inhibition.",
+    "C": "Schwann cells myelinate peripheral axons.",
+    "D": "Granule cells participate in local circuits, notably in the cerebellum."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-974",
+   "edition": "MOCK-RECALLS",
+   "item": 974,
+   "discipline": "Pathology",
+   "topic": "Hemosiderin staining old hemorrhage",
+   "stem": "A brown granular pigment accumulates in macrophages several weeks after a localized soft tissue hemorrhage. Which stain is most useful for establishing that this pigment contains ferric iron?",
+   "choices": {
+    "A": "Congo red",
+    "B": "Periodic acid-Schiff",
+    "C": "Oil red O",
+    "D": "Prussian blue"
+   },
+   "key": "D",
+   "rationale": "**<u>Prussian blue</u>** detects ferric iron in hemosiderin, a storage pigment derived in this setting from degradation of extravasated erythrocytes.",
+   "perChoice": {
+    "A": "Congo red is used for amyloid.",
+    "B": "PAS highlights selected carbohydrates and glycoproteins.",
+    "C": "Oil red O stains neutral lipids in suitable preparations.",
+    "D": "Correct. Prussian blue demonstrates ferric iron."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-975",
+   "edition": "MOCK-RECALLS",
+   "item": 975,
+   "discipline": "Behavioral Science",
+   "topic": "Negative predictive value low prevalence",
+   "stem": "A screening test with constant sensitivity and specificity is introduced into a second population where the condition is substantially less common. Which measure generally increases in the second population?",
+   "choices": {
+    "A": "Positive predictive value",
+    "B": "Disease prevalence",
+    "C": "Negative predictive value",
+    "D": "False-positive rate"
+   },
+   "key": "C",
+   "rationale": "**<u>Negative predictive value</u>** increases as disease prevalence decreases, assuming unchanged test sensitivity and specificity.",
+   "perChoice": {
+    "A": "Positive predictive value generally decreases with lower prevalence.",
+    "B": "The second population has lower prevalence by definition.",
+    "C": "Correct. A negative test is more likely to represent absence of disease.",
+    "D": "The false-positive rate equals 1 minus specificity and is unchanged."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-976",
+   "edition": "MOCK-RECALLS",
+   "item": 976,
+   "discipline": "Biochemistry",
+   "topic": "Glucokinase kinetic adaptation",
+   "stem": "A pancreatic beta cell must increase glucose phosphorylation as blood glucose rises after a meal. Which property of glucokinase differs from that of most other hexokinases and supports this glucose-sensing function?",
+   "choices": {
+    "A": "Low maximal velocity at high glucose",
+    "B": "Higher glucose concentration required for substantial activity",
+    "C": "Strong inhibition by glucose-6-phosphate",
+    "D": "Requirement for a mitochondrial electron acceptor"
+   },
+   "key": "B",
+   "rationale": "**<u>Glucokinase</u>** has a higher glucose concentration requirement for substantial activity and is not inhibited by glucose-6-phosphate, allowing phosphorylation to increase across physiologic glucose concentrations.",
+   "perChoice": {
+    "A": "Its activity can rise considerably as glucose increases.",
+    "B": "Correct. Its relatively high glucose S0.5 supports glucose sensing.",
+    "C": "Glucokinase is not strongly inhibited by glucose-6-phosphate.",
+    "D": "Glucokinase transfers phosphate from ATP; it does not require an electron acceptor."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

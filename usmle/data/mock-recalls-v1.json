@@ -12265,6 +12265,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-517",
+   "edition": "MOCK-RECALLS",
+   "item": 517,
+   "discipline": "Physiology",
+   "topic": "Atrial stretch and autonomic chronotropy",
+   "stem": "In an intact animal preparation, right atrial volume is abruptly increased without altering arterial pressure. A reflex increase in sinoatrial node firing follows. Which sensory input initiates the reflex?",
+   "choices": {
+    "A": "Carotid chemoreceptor activation",
+    "B": "Atrial low-pressure stretch receptors",
+    "C": "Aortic high-pressure baroreceptors",
+    "D": "Ventricular ischemic afferents"
+   },
+   "key": "B",
+   "rationale": "**<u>The Bainbridge reflex</u>** originates from atrial stretch receptors responding to increased venous return and can increase heart rate.",
+   "perChoice": {
+    "A": "Carotid body chemoreceptors respond to hypoxemia, hypercapnia and acidosis.",
+    "B": "Atrial low-pressure receptors detect distension associated with venous filling.",
+    "C": "Aortic baroreceptors respond mainly to arterial pressure changes.",
+    "D": "Ischemic cardiac afferents do not mediate this volume-related reflex."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-518",
+   "edition": "MOCK-RECALLS",
+   "item": 518,
+   "discipline": "Anatomy",
+   "topic": "Popliteus and initiation of knee flexion",
+   "stem": "A subject stands with the knees fully extended and then begins to flex one weight-bearing knee. Which muscle initiates unlocking of the knee by rotating the femur laterally on the fixed tibia?",
+   "choices": {
+    "A": "Biceps femoris",
+    "B": "Gastrocnemius",
+    "C": "Semimembranosus",
+    "D": "Popliteus"
+   },
+   "key": "D",
+   "rationale": "**<u>The popliteus unlocks the extended knee</u>** by laterally rotating the femur on the fixed tibia during closed-chain movement.",
+   "perChoice": {
+    "A": "Biceps femoris flexes the knee and laterally rotates the flexed leg.",
+    "B": "Gastrocnemius crosses the knee but primarily plantarflexes the ankle.",
+    "C": "Semimembranosus contributes to flexion and medial rotation of the leg.",
+    "D": "Popliteus initiates unlocking by reversing terminal extension rotation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-519",
+   "edition": "MOCK-RECALLS",
+   "item": 519,
+   "discipline": "Biochemistry",
+   "topic": "Glycogen phosphorylase phosphorolysis",
+   "stem": "A purified enzyme releases glucose residues from the nonreducing ends of glycogen using inorganic phosphate instead of water. Which compound is released directly by this reaction?",
+   "choices": {
+    "A": "Glucose-1-phosphate",
+    "B": "Glucose-6-phosphate",
+    "C": "Free glucose",
+    "D": "Fructose-6-phosphate"
+   },
+   "key": "A",
+   "rationale": "**<u>Glycogen phosphorylase</u>** cleaves alpha-1,4 bonds by phosphorolysis to release glucose-1-phosphate.",
+   "perChoice": {
+    "A": "Glucose-1-phosphate is the immediate product.",
+    "B": "Phosphoglucomutase subsequently converts glucose-1-phosphate to glucose-6-phosphate.",
+    "C": "Free glucose is released at branch points by the debranching enzyme.",
+    "D": "Fructose-6-phosphate is formed downstream in glycolysis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-520",
+   "edition": "MOCK-RECALLS",
+   "item": 520,
+   "discipline": "Microbiology",
+   "topic": "Bacterial siderophore function",
+   "stem": "An extracellular bacterial strain grows poorly in serum unless it can synthesize a small secreted molecule with exceptionally high affinity for ferric ions. Which function does this molecule serve?",
+   "choices": {
+    "A": "Neutralization of secretory antibodies",
+    "B": "Protection from osmotic lysis",
+    "C": "Acquisition of sequestered iron",
+    "D": "Resistance to complement pores"
+   },
+   "key": "C",
+   "rationale": "**<u>Siderophores</u>** capture iron from an iron-restricted environment and deliver it to bacteria through specific uptake systems.",
+   "perChoice": {
+    "A": "IgA proteases can inactivate secretory antibodies.",
+    "B": "The bacterial cell wall helps prevent osmotic lysis.",
+    "C": "Siderophores bind iron and allow its uptake despite host sequestration.",
+    "D": "Capsules and other surface features can reduce complement-mediated killing."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-521",
+   "edition": "MOCK-RECALLS",
+   "item": 521,
+   "discipline": "Immunology",
+   "topic": "Eosinophil granule proteins",
+   "stem": "During an experimental response to a large helminth, abundant eosinophils attach to the parasite surface and release granule contents. Which granule protein directly contributes to parasite membrane injury?",
+   "choices": {
+    "A": "Defensin",
+    "B": "Major basic protein",
+    "C": "Myeloperoxidase",
+    "D": "Perforin"
+   },
+   "key": "B",
+   "rationale": "**<u>Major basic protein</u>** is a cationic eosinophil granule constituent that contributes to injury of helminths and surrounding tissues.",
+   "perChoice": {
+    "A": "Defensins are antimicrobial peptides particularly associated with neutrophils and epithelial cells.",
+    "B": "Major basic protein is a characteristic eosinophil granule protein.",
+    "C": "Myeloperoxidase is prominent in neutrophil azurophilic granules.",
+    "D": "Perforin is released principally by cytotoxic T cells and natural killer cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-522",
+   "edition": "MOCK-RECALLS",
+   "item": 522,
+   "discipline": "Pathology",
+   "topic": "Councilman bodies and apoptotic morphology",
+   "stem": "A liver tissue culture is exposed to a stimulus that causes individual hepatocytes to shrink, develop intensely eosinophilic cytoplasm and fragment into membrane-bound bodies. Adjacent cells remain viable and the inflammatory response is minimal. Which nuclear finding accompanies this form of injury?",
+   "choices": {
+    "A": "Diffuse chromatin clearing",
+    "B": "Nuclear swelling without condensation",
+    "C": "Formation of multinucleated syncytia",
+    "D": "Chromatin condensation and fragmentation"
+   },
+   "key": "D",
+   "rationale": "**<u>Apoptosis</u>** involves cell shrinkage, nuclear chromatin condensation and fragmentation, and packaging into membrane-bound bodies.",
+   "perChoice": {
+    "A": "Clearing of chromatin is not the characteristic apoptotic nuclear change.",
+    "B": "Swelling is more consistent with oncosis and necrotic injury.",
+    "C": "Syncytia reflect fusion of cells, not apoptotic fragmentation.",
+    "D": "Pyknosis and karyorrhexis are typical nuclear changes during apoptosis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-523",
+   "edition": "MOCK-RECALLS",
+   "item": 523,
+   "discipline": "Pharmacology",
+   "topic": "Epinephrine reversal after alpha blockade",
+   "stem": "In a vascular pharmacology preparation, a nonselective alpha receptor antagonist changes the net response to epinephrine from increased peripheral resistance to decreased resistance. Which adrenergic receptor mediates the residual vasodilator effect?",
+   "choices": {
+    "A": "Beta-2 receptor",
+    "B": "Beta-1 receptor",
+    "C": "Alpha-1 receptor",
+    "D": "Alpha-2 receptor"
+   },
+   "key": "A",
+   "rationale": "**<u>Epinephrine reversal</u>** results from unopposed beta-2-mediated vascular smooth muscle relaxation after alpha blockade.",
+   "perChoice": {
+    "A": "Beta-2 activation promotes vasodilation in responsive vascular beds.",
+    "B": "Beta-1 activity mainly increases cardiac rate and contractility.",
+    "C": "Alpha-1 receptors are blocked and normally mediate constriction.",
+    "D": "Postsynaptic vascular alpha-2 receptors can contribute to constriction and are also blocked."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-524",
+   "edition": "MOCK-RECALLS",
+   "item": 524,
+   "discipline": "Genetics",
+   "topic": "Genetic linkage phase",
+   "stem": "Two polymorphic loci on the same chromosome have alleles A/a and B/b. A heterozygous individual carries A and B on one homolog and a and b on the other. Which pair of gametes represents the recombinant products after a crossover between these loci?",
+   "choices": {
+    "A": "AB and ab",
+    "B": "AA and bb",
+    "C": "Ab and aB",
+    "D": "Aa and Bb"
+   },
+   "key": "C",
+   "rationale": "**<u>Recombination between linked loci</u>** generates new allele combinations, here Ab and aB, distinct from the parental haplotypes AB and ab.",
+   "perChoice": {
+    "A": "AB and ab are parental haplotypes.",
+    "B": "A haploid gamete carries one allele at each locus, not AA or bb.",
+    "C": "Crossing over exchanges segments and produces Ab and aB.",
+    "D": "Aa and Bb each describe two alleles of one locus rather than a two-locus haplotype."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-525",
+   "edition": "MOCK-RECALLS",
+   "item": 525,
+   "discipline": "Neuroscience",
+   "topic": "Dorsal root ganglion neuron morphology",
+   "stem": "A histology sample from a spinal ganglion contains large neurons with one process that divides into a peripheral branch and a central branch without a synapse at the cell body. How are these neurons classified?",
+   "choices": {
+    "A": "Multipolar",
+    "B": "Bipolar",
+    "C": "Anaxonic",
+    "D": "Pseudounipolar"
+   },
+   "key": "D",
+   "rationale": "**<u>Primary sensory neurons in dorsal root ganglia are pseudounipolar</u>**, with a single process bifurcating into peripheral and central branches.",
+   "perChoice": {
+    "A": "Multipolar neurons have multiple processes extending from the soma.",
+    "B": "Bipolar neurons have two distinct processes emerging from the soma.",
+    "C": "Anaxonic neurons lack a morphologically obvious axon.",
+    "D": "Pseudounipolar morphology matches the described bifurcating process."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-526",
+   "edition": "MOCK-RECALLS",
+   "item": 526,
+   "discipline": "Biostatistics",
+   "topic": "Cohen effect size for standardized means",
+   "stem": "Two independent laboratory groups have mean scores of 62 and 70, respectively. Their pooled standard deviation is 16. What is the absolute standardized mean difference?",
+   "choices": {
+    "A": "0.50",
+    "B": "2.00",
+    "C": "0.125",
+    "D": "8.00"
+   },
+   "key": "A",
+   "rationale": "**<u>Standardized mean difference</u>** is the difference between group means divided by their pooled standard deviation: 8/16=0.50.",
+   "perChoice": {
+    "A": "Dividing the mean difference by the pooled standard deviation gives 0.50.",
+    "B": "This is the reciprocal of the standardized difference.",
+    "C": "This value does not follow from the stated mean difference and standard deviation.",
+    "D": "Eight is the raw mean difference."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-527",
+   "edition": "MOCK-RECALLS",
+   "item": 527,
+   "discipline": "Physiology",
+   "topic": "Gastrointestinal migrating motor complex",
+   "stem": "A fasting subject undergoes prolonged small intestinal manometry. Waves of strong coordinated contractions recur periodically and disappear after a meal. Which peptide is associated with initiation of the fasting motor pattern?",
+   "choices": {
+    "A": "Secretin",
+    "B": "Motilin",
+    "C": "Gastrin",
+    "D": "Cholecystokinin"
+   },
+   "key": "B",
+   "rationale": "**<u>Motilin</u>** is associated with phase III of the migrating motor complex, which clears residual luminal contents during fasting.",
+   "perChoice": {
+    "A": "Secretin is released in response to duodenal acid.",
+    "B": "Motilin is associated with periodic interdigestive contractions.",
+    "C": "Gastrin promotes gastric acid secretion and motility during feeding.",
+    "D": "Cholecystokinin responds to nutrient entry and stimulates pancreatic secretion and gallbladder contraction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-528",
+   "edition": "MOCK-RECALLS",
+   "item": 528,
+   "discipline": "Endocrinology",
+   "topic": "Adrenal androgen peripheral conversion",
+   "stem": "A laboratory incubates an androgen-responsive cell line with testosterone and a drug that inhibits 5-alpha reductase. Despite unchanged extracellular testosterone concentration, signaling by the more potent intracellular androgen decreases. Which compound declines?",
+   "choices": {
+    "A": "Androstenedione",
+    "B": "Dehydroepiandrosterone",
+    "C": "Dihydrotestosterone",
+    "D": "Estradiol"
+   },
+   "key": "C",
+   "rationale": "**<u>5-alpha reductase converts testosterone to dihydrotestosterone (DHT)</u>**, a more potent androgen receptor ligand in many target tissues.",
+   "perChoice": {
+    "A": "Androstenedione is an androgen precursor rather than the 5-alpha reduced product.",
+    "B": "DHEA is an adrenal androgen precursor.",
+    "C": "DHT formation depends on 5-alpha reductase.",
+    "D": "Estradiol is produced through aromatase."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-529",
+   "edition": "MOCK-RECALLS",
+   "item": 529,
+   "discipline": "Microbiology",
+   "topic": "Bacterial endotoxin versus flagellin recognition",
+   "stem": "A synthetic peptide that mimics the conserved structural subunit of a bacterial flagellum is administered to intestinal epithelial cells. Which surface Toll-like receptor recognizes this ligand?",
+   "choices": {
+    "A": "TLR5",
+    "B": "TLR3",
+    "C": "TLR7",
+    "D": "TLR9"
+   },
+   "key": "A",
+   "rationale": "**<u>TLR5 recognizes bacterial flagellin</u>**, promoting innate inflammatory signaling at epithelial barriers.",
+   "perChoice": {
+    "A": "TLR5 detects the protein subunit of bacterial flagella.",
+    "B": "TLR3 recognizes double-stranded RNA.",
+    "C": "TLR7 recognizes single-stranded RNA in endosomes.",
+    "D": "TLR9 recognizes unmethylated CpG-rich DNA."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-530",
+   "edition": "MOCK-RECALLS",
+   "item": 530,
+   "discipline": "Hematology",
+   "topic": "Spleen pitting of erythrocyte inclusions",
+   "stem": "A patient with reduced splenic function has mature erythrocytes containing small, round, intensely basophilic inclusions composed of residual nuclear DNA. Which structure normally removes these inclusions from the circulation?",
+   "choices": {
+    "A": "Hepatic sinusoidal endothelium",
+    "B": "Bone marrow erythroid islands",
+    "C": "Splenic red pulp macrophages",
+    "D": "Renal glomerular capillaries"
+   },
+   "key": "C",
+   "rationale": "**<u>Splenic red pulp macrophages remove Howell-Jolly bodies</u>** by pitting erythrocyte inclusions as cells traverse the splenic cords and sinusoids.",
+   "perChoice": {
+    "A": "Liver sinusoidal cells participate in clearance but are not the principal site of erythrocyte pitting.",
+    "B": "Erythroid islands support erythropoiesis in marrow.",
+    "C": "Splenic red pulp macrophages remove nuclear remnants from circulating erythrocytes.",
+    "D": "Glomeruli filter plasma, not nuclear remnants inside erythrocytes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-531",
+   "edition": "MOCK-RECALLS",
+   "item": 531,
+   "discipline": "Anatomy",
+   "topic": "Femoral triangle apex",
+   "stem": "A catheterization teaching model highlights the femoral artery where it passes from the femoral triangle into the adductor canal. Which two muscles form the boundaries that converge at the apex of the femoral triangle?",
+   "choices": {
+    "A": "Rectus femoris and gracilis",
+    "B": "Iliopsoas and pectineus",
+    "C": "Vastus medialis and gracilis",
+    "D": "Sartorius and adductor longus"
+   },
+   "key": "D",
+   "rationale": "**<u>The femoral triangle apex</u>** is formed by convergence of sartorius and adductor longus, leading to the adductor canal.",
+   "perChoice": {
+    "A": "Rectus femoris and gracilis are not the lateral and medial boundaries of the triangle.",
+    "B": "Iliopsoas and pectineus contribute to its floor.",
+    "C": "Vastus medialis contributes to the adductor canal boundary.",
+    "D": "Sartorius and adductor longus converge at the triangle apex."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-532",
+   "edition": "MOCK-RECALLS",
+   "item": 532,
+   "discipline": "Behavioral Science",
+   "topic": "Primary versus secondary gain",
+   "stem": "A patient with an established functional neurologic symptom reports that the symptom relieves internal psychological tension, without describing any external reward or avoidance of obligations. Which concept best characterizes reduction in internal distress?",
+   "choices": {
+    "A": "Secondary gain",
+    "B": "Primary gain",
+    "C": "Positive punishment",
+    "D": "Extinction"
+   },
+   "key": "B",
+   "rationale": "**<u>Primary gain</u>** refers to reduction of internal psychological distress associated with a symptom; secondary gain refers to external benefits.",
+   "perChoice": {
+    "A": "Secondary gain includes external advantages such as attention or relief from obligations.",
+    "B": "Primary gain is the proposed internal relief of psychological conflict.",
+    "C": "Positive punishment adds a stimulus to decrease behavior.",
+    "D": "Extinction refers to weakening of a learned response when reinforcement is discontinued."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-533",
+   "edition": "MOCK-RECALLS",
+   "item": 533,
+   "discipline": "Pharmacology",
+   "topic": "Central alpha-2 agonist neural signaling",
+   "stem": "An experimental drug activates presynaptic alpha-2 adrenergic receptors on sympathetic nerve terminals. Which immediate cellular event reduces neurotransmitter release?",
+   "choices": {
+    "A": "Increased influx of sodium",
+    "B": "Increased synthesis of cyclic AMP",
+    "C": "Increased influx of calcium",
+    "D": "Decreased voltage-gated calcium entry"
+   },
+   "key": "D",
+   "rationale": "**<u>Presynaptic alpha-2 receptors couple to Gi/o</u>**, reducing calcium channel activity and suppressing norepinephrine release.",
+   "perChoice": {
+    "A": "Sodium channel opening promotes depolarization.",
+    "B": "Gi signaling inhibits adenylyl cyclase rather than increasing cyclic AMP.",
+    "C": "Calcium influx facilitates synaptic vesicle fusion.",
+    "D": "Reduced presynaptic calcium entry decreases transmitter exocytosis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-534",
+   "edition": "MOCK-RECALLS",
+   "item": 534,
+   "discipline": "Biochemistry",
+   "topic": "Synthesis of activated sulfate",
+   "stem": "A laboratory inhibits formation of 3'-phosphoadenosine-5'-phosphosulfate (PAPS) in hepatocytes. Which conjugation reaction is directly impaired?",
+   "choices": {
+    "A": "Sulfation of phenolic hydroxyl groups",
+    "B": "Glucuronidation of bilirubin",
+    "C": "Acetylation of aromatic amines",
+    "D": "Methylation of catechol groups"
+   },
+   "key": "A",
+   "rationale": "**<u>PAPS is the activated sulfate donor</u>** used by sulfotransferases in conjugation reactions.",
+   "perChoice": {
+    "A": "Sulfotransferases transfer sulfate from PAPS to suitable substrates.",
+    "B": "Glucuronidation uses UDP-glucuronic acid.",
+    "C": "Acetyltransferases use acetyl-CoA.",
+    "D": "Methyltransferases commonly use S-adenosylmethionine."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-535",
+   "edition": "MOCK-RECALLS",
+   "item": 535,
+   "discipline": "Embryology",
+   "topic": "Development of posterior tongue epithelium",
+   "stem": "An embryology model selectively disrupts development of the hypopharyngeal eminence derived mainly from the third pharyngeal arch. Which part of the adult tongue is most directly affected?",
+   "choices": {
+    "A": "Anterior two-thirds epithelium",
+    "B": "Intrinsic tongue musculature",
+    "C": "Posterior one-third epithelium",
+    "D": "Lingual frenulum surface"
+   },
+   "key": "C",
+   "rationale": "**<u>The posterior one-third of the tongue develops mainly from third-arch tissue</u>**, corresponding to glossopharyngeal sensory innervation.",
+   "perChoice": {
+    "A": "The anterior two-thirds develops mainly from first-arch swellings.",
+    "B": "Most tongue muscles derive from migrating occipital somites.",
+    "C": "The third-arch hypopharyngeal eminence contributes to posterior tongue mucosa.",
+    "D": "The frenulum is a mucosal fold of the anterior oral region."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-536",
+   "edition": "MOCK-RECALLS",
+   "item": 536,
+   "discipline": "Biostatistics",
+   "topic": "Sensitivity analysis for missing outcomes",
+   "stem": "A trial reports a treatment benefit among participants whose outcomes were measured. The investigators repeat the analysis assuming all missing outcomes in the treatment group were unfavorable and all missing outcomes in the control group were favorable. What is the purpose of this additional analysis?",
+   "choices": {
+    "A": "Increase the study sample size",
+    "B": "Assess robustness to missing data assumptions",
+    "C": "Remove the need for randomization",
+    "D": "Determine the optimal treatment dose"
+   },
+   "key": "B",
+   "rationale": "**<u>Sensitivity analysis</u>** examines whether conclusions change under alternative plausible or extreme assumptions about unobserved data.",
+   "perChoice": {
+    "A": "Changing assumptions does not recruit additional participants.",
+    "B": "Alternative allocations of missing outcomes test robustness of the finding.",
+    "C": "Sensitivity analysis does not replace randomization.",
+    "D": "The analysis evaluates missing data rather than selecting a dose."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

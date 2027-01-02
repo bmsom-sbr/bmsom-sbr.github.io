@@ -2524,7 +2524,7 @@
      parts. Each part says what it tells you and how it leads to the answer,
      under a small clues → answer diagram. A hand-written breakdown in
      /usmle/breakdown.json replaces the automatic one for that question. */
-  var BD_VER = '463', BD = null, BD_ASKED = false;
+  var BD_VER = '464', BD = null, BD_ASKED = false;
   function bdLoad() {
     if (BD || BD_ASKED) return; BD_ASKED = true;
     try {
@@ -2813,7 +2813,7 @@
     }).map(prep);
   }
   // Keep the prior complete-bank local progress namespace; no login is required.
-  var NBPC={},NBPC_V='244';
+  var NBPC={},NBPC_V='245';
   // Existing NBMSOM source display only: explicit labelled explanations may
   // be moved under the named choices. Never infer an unlabelled distractor.
   function nbSourceChoiceBlocks(value,opts,why,authored) {

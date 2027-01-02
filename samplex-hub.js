@@ -1937,7 +1937,8 @@
     return '<div class="sxCr" role="group" aria-label="Concept finished"><div class="sxCrHd">' + (bad ? '✔ Concept finished: ' + ok + ' of ' + n + ' right now' : vLeft ? '✔ All ' + n + ' right. ' + vLeft + ' variation' + (vLeft === 1 ? '' : 's') + ' still to master: start a new round' : '🏆 Concept mastered: all ' + n + ' right') + '</div>' + past +
       '<div class="sxCrGo">' + (bad ? '<button type="button" class="sxBtn s-main" data-crmis="' + esc(cid) + '">❌ Mistakes only (' + bad + ')</button>' : '') +
       (hasV && (bad || vLeft) ? '<button type="button" class="sxBtn s-vmx" data-crmv="' + esc(cid) + '" title="Your mistakes again plus the next variation of every other question">' + (bad ? '❌ + 🔁 Variations' : '🔁 Next variations') + '</button>' : '') +
-      '<button type="button" class="sxBtn" data-crnew="' + esc(cid) + '">🔁 New round</button></div></div>';
+      '<button type="button" class="sxBtn" data-crnew="' + esc(cid) + '">🔁 New round</button>' +
+      (function () { var dc = dueConcepts(), dn = dc.reduce(function (a, x) { return a + x.ids.length; }, 0); return dn ? '<button type="button" class="sxBtn s-due" data-crdue="1" title="Every question in the concepts that are due now">📆 Dues (' + dn + ')</button>' : ''; })() + '</div></div>';
   }
   /* mode: false = new round, true = mistakes only (the same version you got
      wrong), 'mv' = mistakes plus the next variation of every other question. */
@@ -4232,15 +4233,29 @@
     var days = h.l ? Math.pow(2, Math.min(5, Math.max(1, h.n - h.w))) : 1;
     return Date.now() >= (h.at || 0) + days * 86400000;
   }
-  function dueCount() { var n = 0, one = {}; D.forEach(function (q) { var k = dgOf(q); if (one[k]) return; one[k] = 1; if (isDue(grpH(q))) n++; }); return n; }
+  /* Jan 2 (Peaches): Dues follows the per-concept spaced repetition shown
+     under each concept: every question of a concept that is due. */
+  function dueConcepts() {
+    var keep = S.mode, C = {}; S.mode = '';
+    D.forEach(function (q) {
+      if (!q.cl || !pass(q)) return;
+      var E = C[q.cl.id] || (C[q.cl.id] = { ids: [] }), rx = visibleRecorded(q), lrx = latestRecorded(q), lat = lrx && Number(lrx.at || 0);
+      E.ids.push(q.id); if (rx && !rx.ok) E.bad = (E.bad || 0) + 1;
+      if (lat > 0) { if (!E.last || lat > E.last) E.last = lat; (E.days || (E.days = {}))[new Date(lat).toDateString()] = 1; }
+    });
+    S.mode = keep;
+    return Object.keys(C).map(function (k) { return C[k]; }).filter(srsDue);
+  }
+  function dueCount() { return dueConcepts().reduce(function (n, c) { return n + c.ids.length; }, 0); }
   function modeIds(m) {
+    var due = {}; if (m === 'dues') dueConcepts().forEach(function (c) { c.ids.forEach(function (id) { due[id] = 1; }); });
     var ids = {}, n = 0, keep = S.mode; S.mode = '';
     D.forEach(function (q) {
       if (!pass(q)) return;
       var h = grpH(q);
       var hit = m === 'mistakes' ? !!(grpLatest(q)&&!grpLatest(q).ok)
         : m === 'unfinished' ? !visibleRecorded(q)
-        : isDue(h);
+        : !!due[q.id];
       if (hit) { ids[q.id] = 1; n++; }
     });
     S.mode = keep;
@@ -6176,6 +6191,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (t.dataset.sxqsh) { S.qsh = S.qsh ? 0 : (Date.now() % 100000) + 1; if (S.qsh) S.qsrs = 0; touch(); all(); return; }
     if (t.dataset.sxcram) { S.cram = S.cram ? 0 : 1; touch(); all(); return; }
     if (t.dataset.sxsrs) { S.qsrs = S.qsrs ? 0 : 1; if (S.qsrs) S.qsh = 0; touch(); all(); return; }
+    if (t.dataset.crdue) { startMode('dues'); return; }
     if (t.dataset.crmv) { crStart(t.dataset.crmv, 'mv'); return; }
     if (t.dataset.crnew || t.dataset.crmis) { crStart(t.dataset.crnew || t.dataset.crmis, !!t.dataset.crmis); return; }
     if (t.dataset.clgo) { idx = S.tab === 'sbr' ? sbNextIn(+t.dataset.clgo) : +t.dataset.clgo; asking = false; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); return; }

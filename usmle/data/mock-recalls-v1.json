@@ -16585,6 +16585,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-697",
+   "edition": "MOCK-RECALLS",
+   "item": 697,
+   "discipline": "Physiology",
+   "topic": "Bainbridge versus arterial baroreceptor effect",
+   "stem": "In a healthy circulation model, mean arterial pressure rises acutely while atrial filling is held unchanged. Which neural response to carotid sinus stretch helps oppose the pressure increase?",
+   "choices": {
+    "A": "Increased sympathetic discharge",
+    "B": "Increased vagal efferent activity",
+    "C": "Decreased carotid afferent activity",
+    "D": "Decreased nucleus tractus solitarius activity"
+   },
+   "key": "B",
+   "rationale": "**<u>The arterial baroreceptor reflex increases vagal activity and reduces sympathetic activity</u>** when arterial pressure rises.",
+   "perChoice": {
+    "A": "Sympathetic discharge is normally inhibited.",
+    "B": "Increased vagal input slows the heart and helps lower pressure.",
+    "C": "Carotid sinus stretch increases afferent firing.",
+    "D": "Baroreceptor afferents activate the nucleus tractus solitarius."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-698",
+   "edition": "MOCK-RECALLS",
+   "item": 698,
+   "discipline": "Anatomy",
+   "topic": "Posterior cricoarytenoid vocal fold abduction",
+   "stem": "During laryngoscopy, a healthy subject takes a deep inspiration. Which intrinsic laryngeal muscle contracts to widen the opening between the vocal folds?",
+   "choices": {
+    "A": "Lateral cricoarytenoid",
+    "B": "Thyroarytenoid",
+    "C": "Posterior cricoarytenoid",
+    "D": "Transverse arytenoid"
+   },
+   "key": "C",
+   "rationale": "**<u>The posterior cricoarytenoid</u>** is the sole abductor of the vocal folds, widening the rima glottidis during inspiration.",
+   "perChoice": {
+    "A": "Lateral cricoarytenoid adducts the vocal folds.",
+    "B": "Thyroarytenoid shortens and helps relax the vocal folds.",
+    "C": "Posterior cricoarytenoid abducts the vocal folds.",
+    "D": "Transverse arytenoid adducts the arytenoid cartilages."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-699",
+   "edition": "MOCK-RECALLS",
+   "item": 699,
+   "discipline": "Biochemistry",
+   "topic": "S-adenosylmethionine formation",
+   "stem": "A hepatocyte culture converts methionine to a high-energy methyl donor using ATP. Blocking this reaction decreases methylation of phospholipids and other substrates. Which enzyme catalyzes formation of the methyl donor?",
+   "choices": {
+    "A": "Methionine adenosyltransferase",
+    "B": "Methionine synthase",
+    "C": "Cystathionine beta-synthase",
+    "D": "Methionine aminopeptidase"
+   },
+   "key": "A",
+   "rationale": "**<u>Methionine adenosyltransferase</u>** synthesizes S-adenosylmethionine (SAM) from methionine and ATP.",
+   "perChoice": {
+    "A": "This enzyme forms the activated methyl donor SAM.",
+    "B": "Methionine synthase remethylates homocysteine to methionine.",
+    "C": "Cystathionine beta-synthase directs homocysteine into transsulfuration.",
+    "D": "Methionine aminopeptidase removes initiating methionine from proteins."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-700",
+   "edition": "MOCK-RECALLS",
+   "item": 700,
+   "discipline": "Microbiology",
+   "topic": "Bacterial pigment staphyloxanthin antioxidant activity",
+   "stem": "A mutant of a catalase-positive gram-positive coccus loses its golden pigment and becomes more susceptible to oxidative killing by neutrophils. Which pigment normally contributes to protection against oxidative stress?",
+   "choices": {
+    "A": "Violacein",
+    "B": "Pyocyanin",
+    "C": "Prodigiosin",
+    "D": "Staphyloxanthin"
+   },
+   "key": "D",
+   "rationale": "**<u>Staphyloxanthin</u>** is the golden carotenoid pigment of Staphylococcus aureus and contributes to resistance against oxidative stress.",
+   "perChoice": {
+    "A": "Violacein is a purple bacterial pigment.",
+    "B": "Pyocyanin is the blue-green phenazine associated with Pseudomonas.",
+    "C": "Prodigiosin is a red pigment associated with Serratia.",
+    "D": "Staphyloxanthin has antioxidant properties and contributes to golden colony color."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-701",
+   "edition": "MOCK-RECALLS",
+   "item": 701,
+   "discipline": "Immunology",
+   "topic": "Cytotoxic T cell granzyme entry",
+   "stem": "Antigen-specific cytotoxic lymphocytes release secretory granules toward a target cell. A mutation prevents efficient delivery of granzyme B across the target-cell membrane. Which co-released protein normally assists granzyme delivery?",
+   "choices": {
+    "A": "Perforin",
+    "B": "CD40 ligand",
+    "C": "Interleukin-4",
+    "D": "Transforming growth factor beta"
+   },
+   "key": "A",
+   "rationale": "**<u>Perforin</u>** promotes granzyme delivery into target cells, enabling granzyme-mediated apoptotic pathways.",
+   "perChoice": {
+    "A": "Perforin forms pores and facilitates granzyme access to the target-cell cytosol.",
+    "B": "CD40 ligand promotes activation of antigen-presenting cells.",
+    "C": "IL-4 supports type 2 immunity.",
+    "D": "TGF-beta regulates immune and tissue responses rather than granzyme entry."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-702",
+   "edition": "MOCK-RECALLS",
+   "item": 702,
+   "discipline": "Pathology",
+   "topic": "Desquamation after superficial thermal injury",
+   "stem": "A superficial blister separates epidermal keratinocytes from underlying tissue at the basement membrane zone. Histologic staining identifies anchoring structures that normally connect basal epithelial cells to the basement membrane. Which junction provides this attachment?",
+   "choices": {
+    "A": "Gap junction",
+    "B": "Hemidesmosome",
+    "C": "Tight junction",
+    "D": "Adherens junction"
+   },
+   "key": "B",
+   "rationale": "**<u>Hemidesmosomes</u>** anchor basal epithelial cells to the basement membrane through integrins and associated intermediate filament-binding proteins.",
+   "perChoice": {
+    "A": "Gap junctions permit small-molecule exchange between adjacent cells.",
+    "B": "Hemidesmosomes attach epithelial keratin filaments to the extracellular basement membrane.",
+    "C": "Tight junctions seal paracellular spaces between adjacent epithelial cells.",
+    "D": "Adherens junctions link actin cytoskeletons between cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-703",
+   "edition": "MOCK-RECALLS",
+   "item": 703,
+   "discipline": "Pharmacology",
+   "topic": "Nondepolarizing neuromuscular blockade",
+   "stem": "A skeletal neuromuscular preparation is exposed to an anesthetic adjunct that competes with acetylcholine at the motor endplate. Muscle relaxation develops without preceding depolarization of the postsynaptic membrane. Which drug acts through this mechanism?",
+   "choices": {
+    "A": "Succinylcholine",
+    "B": "Neostigmine",
+    "C": "Dantrolene",
+    "D": "Rocuronium"
+   },
+   "key": "D",
+   "rationale": "**<u>Rocuronium</u>** is a nondepolarizing neuromuscular blocker that competitively antagonizes nicotinic acetylcholine receptors at skeletal muscle endplates.",
+   "perChoice": {
+    "A": "Succinylcholine produces depolarizing blockade.",
+    "B": "Neostigmine inhibits acetylcholinesterase and increases synaptic acetylcholine.",
+    "C": "Dantrolene reduces calcium release from skeletal muscle sarcoplasmic reticulum.",
+    "D": "Rocuronium competitively blocks neuromuscular nicotinic receptors."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-704",
+   "edition": "MOCK-RECALLS",
+   "item": 704,
+   "discipline": "Genetics",
+   "topic": "Chromosomal nondisjunction in meiosis II",
+   "stem": "A meiosis model produces four gametes: two with a normal haploid chromosome number, one lacking a particular chromosome, and one containing two copies of that chromosome. At which stage did the segregation error most likely occur?",
+   "choices": {
+    "A": "Mitotic prophase",
+    "B": "Meiotic anaphase I",
+    "C": "Meiotic anaphase II",
+    "D": "Interphase DNA replication only"
+   },
+   "key": "C",
+   "rationale": "**<u>Meiosis II nondisjunction</u>** produces two normal gametes and two aneuploid gametes when sister chromatids fail to separate in one secondary meiotic cell.",
+   "perChoice": {
+    "A": "Mitotic prophase does not produce the four meiotic gametes described.",
+    "B": "Meiosis I nondisjunction results in four abnormal gametes for the chromosome concerned.",
+    "C": "Meiosis II can produce the 2:1:1 normal, nullisomic and disomic pattern.",
+    "D": "Replication alone does not explain the characteristic segregation distribution."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-705",
+   "edition": "MOCK-RECALLS",
+   "item": 705,
+   "discipline": "Neuroscience",
+   "topic": "Reflex reciprocal inhibition of antagonist muscles",
+   "stem": "Stretch of an agonist muscle activates its muscle spindles and produces reflex contraction. Motor neurons innervating the antagonist muscle are simultaneously inhibited through spinal interneurons. Which afferent fiber normally initiates this reciprocal inhibition?",
+   "choices": {
+    "A": "Group Ia muscle spindle afferent",
+    "B": "Group Ib Golgi tendon afferent",
+    "C": "C-fiber pain afferent",
+    "D": "Postganglionic sympathetic fiber"
+   },
+   "key": "A",
+   "rationale": "**<u>Group Ia muscle spindle afferents</u>** excite homonymous alpha motor neurons and activate inhibitory interneurons to relax antagonist muscles.",
+   "perChoice": {
+    "A": "Ia fibers initiate the stretch reflex and reciprocal inhibition.",
+    "B": "Ib fibers respond primarily to tendon tension and mediate other reflex pathways.",
+    "C": "C fibers carry slow nociceptive and other sensory signals.",
+    "D": "Postganglionic sympathetic fibers are autonomic efferents, not stretch afferents."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-706",
+   "edition": "MOCK-RECALLS",
+   "item": 706,
+   "discipline": "Biostatistics",
+   "topic": "Intention-to-treat estimand under crossover",
+   "stem": "In a randomized trial, some assigned to treatment permanently switch to control and some controls receive treatment. Investigators classify all participants according to the treatment actually received for a secondary analysis. Which analysis is being performed?",
+   "choices": {
+    "A": "Intention-to-treat analysis",
+    "B": "As-treated analysis",
+    "C": "Allocation concealment",
+    "D": "Sensitivity analysis for missing values"
+   },
+   "key": "B",
+   "rationale": "**<u>As-treated analysis</u>** compares participants according to treatment actually received, rather than maintaining original randomization groups.",
+   "perChoice": {
+    "A": "Intention-to-treat retains original assignment regardless of treatment received.",
+    "B": "Grouping by actual treatment is as-treated analysis and may introduce confounding.",
+    "C": "Allocation concealment concerns the enrollment process before assignment.",
+    "D": "Changing group classification is not primarily a missing-data procedure."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-707",
+   "edition": "MOCK-RECALLS",
+   "item": 707,
+   "discipline": "Physiology",
+   "topic": "Pulmonary shunt response to oxygen",
+   "stem": "An experimental lung preparation contains a region with preserved pulmonary blood flow but completely absent ventilation. Increasing inspired oxygen in the remaining lung improves arterial oxygenation less than expected because blood from the unventilated region mixes with oxygenated blood. Which phenomenon accounts for the persistent deficit?",
+   "choices": {
+    "A": "Anatomic dead space",
+    "B": "Increased ventilation-perfusion ratio",
+    "C": "Uniform alveolar hypoventilation",
+    "D": "Right-to-left intrapulmonary shunt"
+   },
+   "key": "D",
+   "rationale": "**<u>Shunt physiology</u>** occurs when perfused alveoli receive no ventilation, so their blood cannot be directly oxygenated even with increased inspired oxygen elsewhere.",
+   "perChoice": {
+    "A": "Dead space refers to ventilation without perfusion.",
+    "B": "High V/Q means relatively high ventilation compared with blood flow.",
+    "C": "Global hypoventilation is generally more responsive to supplemental oxygen.",
+    "D": "Blood crossing an unventilated region acts as an intrapulmonary right-to-left shunt."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-708",
+   "edition": "MOCK-RECALLS",
+   "item": 708,
+   "discipline": "Endocrinology",
+   "topic": "Resistin versus adiponectin metabolism",
+   "stem": "An adipose-derived circulating protein improves hepatic and skeletal muscle insulin sensitivity in an experimental model and stimulates fatty acid oxidation through AMP-activated protein kinase. Which hormone is responsible?",
+   "choices": {
+    "A": "Leptin",
+    "B": "Resistin",
+    "C": "Adiponectin",
+    "D": "Ghrelin"
+   },
+   "key": "C",
+   "rationale": "**<u>Adiponectin</u>** promotes insulin sensitivity and fatty acid oxidation, including signaling through AMPK.",
+   "perChoice": {
+    "A": "Leptin is primarily an energy-store signal regulating appetite and energy balance.",
+    "B": "Resistin is associated with inflammatory signaling and insulin resistance in many settings.",
+    "C": "Adiponectin has insulin-sensitizing and metabolic effects.",
+    "D": "Ghrelin is predominantly gastric and promotes appetite."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-709",
+   "edition": "MOCK-RECALLS",
+   "item": 709,
+   "discipline": "Microbiology",
+   "topic": "Tularemia intracellular bacterial growth",
+   "stem": "A wildlife worker develops a localized skin ulcer with regional lymphadenopathy after tick exposure. The small gram-negative coccobacillus isolated in a reference laboratory requires cysteine-enriched media. Which organism is consistent with this laboratory finding?",
+   "choices": {
+    "A": "Francisella tularensis",
+    "B": "Pasteurella multocida",
+    "C": "Bordetella pertussis",
+    "D": "Haemophilus influenzae"
+   },
+   "key": "A",
+   "rationale": "**<u>Francisella tularensis</u>** is a fastidious gram-negative coccobacillus associated with tularemia and growth on cysteine-enriched media.",
+   "perChoice": {
+    "A": "F. tularensis is associated with tick or animal exposure and ulceroglandular disease.",
+    "B": "Pasteurella is commonly associated with animal bites and grows on routine enriched media.",
+    "C": "Bordetella pertussis is primarily a respiratory pathogen.",
+    "D": "H. influenzae requires hemin and NAD and is primarily associated with respiratory and invasive infections."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-710",
+   "edition": "MOCK-RECALLS",
+   "item": 710,
+   "discipline": "Hematology",
+   "topic": "Lymphocyte absolute count calculation",
+   "stem": "A complete blood count shows a total leukocyte count of 4,000 cells/µL and a differential containing 25% lymphocytes. What is the absolute lymphocyte count?",
+   "choices": {
+    "A": "250 cells/µL",
+    "B": "1,000 cells/µL",
+    "C": "1,600 cells/µL",
+    "D": "3,000 cells/µL"
+   },
+   "key": "B",
+   "rationale": "**<u>Absolute count = total leukocyte count × differential fraction.</u>** 4,000 × 0.25 = 1,000 cells/µL.",
+   "perChoice": {
+    "A": "This would correspond to 6.25% lymphocytes.",
+    "B": "One-quarter of 4,000 is 1,000.",
+    "C": "This would correspond to 40%.",
+    "D": "This is three-quarters of the total count."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-711",
+   "edition": "MOCK-RECALLS",
+   "item": 711,
+   "discipline": "Anatomy",
+   "topic": "Sigmoid colon arterial supply",
+   "stem": "An anatomical tracing study injects contrast into the inferior mesenteric artery. A series of branches travels through the sigmoid mesocolon and supplies a mobile segment of large intestine just proximal to the rectum. Which arterial branches are being traced?",
+   "choices": {
+    "A": "Right colic arteries",
+    "B": "Middle colic arteries",
+    "C": "Ileocolic branches",
+    "D": "Sigmoid arteries"
+   },
+   "key": "D",
+   "rationale": "**<u>Sigmoid arteries</u>** arise from the inferior mesenteric artery and course in the sigmoid mesocolon.",
+   "perChoice": {
+    "A": "Right colic arteries arise from the superior mesenteric circulation.",
+    "B": "Middle colic arteries generally arise from the superior mesenteric artery.",
+    "C": "Ileocolic branches supply the terminal ileum and cecal region.",
+    "D": "Sigmoid arteries supply the sigmoid colon."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-712",
+   "edition": "MOCK-RECALLS",
+   "item": 712,
+   "discipline": "Behavioral Science",
+   "topic": "Cognitive distortions all-or-nothing thinking",
+   "stem": "A student interprets receiving a score of 94% rather than 100% as evidence that the entire examination was a complete failure. Which cognitive pattern is most directly illustrated?",
+   "choices": {
+    "A": "Overgeneralized worry about the future",
+    "B": "Selective recall of unrelated events",
+    "C": "All-or-nothing thinking",
+    "D": "Classical stimulus generalization"
+   },
+   "key": "C",
+   "rationale": "**<u>All-or-nothing thinking</u>** evaluates performance in extreme binary categories, leaving no room for intermediate achievement.",
+   "perChoice": {
+    "A": "The scenario focuses on extreme appraisal of a specific result rather than future worry.",
+    "B": "No unrelated remembered event is needed for the judgment.",
+    "C": "The student treats anything short of perfection as total failure.",
+    "D": "Classical generalization involves conditioned responses to similar stimuli."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-713",
+   "edition": "MOCK-RECALLS",
+   "item": 713,
+   "discipline": "Pharmacology",
+   "topic": "Bisphosphonate inhibition of protein prenylation",
+   "stem": "An osteoclast internalizes a nitrogen-containing bisphosphonate released from a mineralized bone surface. The drug interferes with the mevalonate pathway, reducing prenylation of small GTPases required for cellular function. Which enzyme is directly inhibited?",
+   "choices": {
+    "A": "Farnesyl pyrophosphate synthase",
+    "B": "HMG-CoA reductase",
+    "C": "Squalene epoxidase",
+    "D": "Acetyl-CoA carboxylase"
+   },
+   "key": "A",
+   "rationale": "**<u>Nitrogen-containing bisphosphonates inhibit farnesyl pyrophosphate synthase</u>**, impairing protein prenylation and osteoclast activity.",
+   "perChoice": {
+    "A": "This enzyme produces isoprenoid intermediates needed for prenylation.",
+    "B": "HMG-CoA reductase is the primary statin target.",
+    "C": "Squalene epoxidase acts later in sterol synthesis.",
+    "D": "Acetyl-CoA carboxylase generates malonyl-CoA for fatty acid synthesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-714",
+   "edition": "MOCK-RECALLS",
+   "item": 714,
+   "discipline": "Biochemistry",
+   "topic": "Purine catabolism guanine deamination",
+   "stem": "A purified metabolic enzyme removes an amino group from guanine without adding a ribose phosphate. Which purine breakdown intermediate results from this deamination?",
+   "choices": {
+    "A": "Hypoxanthine",
+    "B": "Uric acid",
+    "C": "Inosine",
+    "D": "Xanthine"
+   },
+   "key": "D",
+   "rationale": "**<u>Guanine deaminase converts guanine to xanthine</u>**, which xanthine oxidoreductase further oxidizes toward uric acid.",
+   "perChoice": {
+    "A": "Hypoxanthine is produced in other purine degradation reactions, particularly inosine breakdown.",
+    "B": "Uric acid is a downstream oxidation product.",
+    "C": "Inosine is a nucleoside rather than deaminated free guanine.",
+    "D": "Xanthine is the direct product of guanine deamination."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-715",
+   "edition": "MOCK-RECALLS",
+   "item": 715,
+   "discipline": "Embryology",
+   "topic": "Palatal shelf elevation and fusion",
+   "stem": "In an embryonic model, the paired lateral palatine shelves fail to fuse after elevation above the tongue. The primary palate anterior to the incisive foramen develops normally. Which structure is most directly affected?",
+   "choices": {
+    "A": "Upper lip philtrum only",
+    "B": "Secondary palate",
+    "C": "Mandibular symphysis",
+    "D": "Nasal septum cartilage only"
+   },
+   "key": "B",
+   "rationale": "**<u>The secondary palate</u>** forms largely from fusion of lateral palatine shelves posterior to the incisive foramen.",
+   "perChoice": {
+    "A": "The philtrum derives from fused medial nasal prominences.",
+    "B": "The lateral palatine shelves form the secondary palate.",
+    "C": "The mandibular symphysis is not formed by palatal shelf fusion.",
+    "D": "The nasal septum joins the palate but is not the principal affected structure when shelves fail to fuse."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-716",
+   "edition": "MOCK-RECALLS",
+   "item": 716,
+   "discipline": "Biostatistics",
+   "topic": "Trial stopping rule and repeated testing",
+   "stem": "A trial investigator repeatedly examines accumulated results and applies the same unadjusted significance threshold at each analysis, stopping as soon as any result reaches significance. In the absence of a true treatment effect, which error becomes more likely?",
+   "choices": {
+    "A": "False-negative error only",
+    "B": "Sampling variance of individual observations",
+    "C": "Type I error",
+    "D": "Regression toward the population mean"
+   },
+   "key": "C",
+   "rationale": "**<u>Repeated unadjusted significance testing inflates type I error</u>** because chance rejection of the null can occur at any of multiple analyses.",
+   "perChoice": {
+    "A": "The main concern is increased false-positive probability, not solely false-negative error.",
+    "B": "The testing rule does not change the underlying observation variance.",
+    "C": "Without an appropriate sequential design, repeated looks increase the overall chance of false rejection.",
+    "D": "Regression to the mean is a distinct phenomenon."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

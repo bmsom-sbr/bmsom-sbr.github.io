@@ -34825,6 +34825,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1457",
+   "edition": "MOCK-RECALLS",
+   "item": 1457,
+   "discipline": "Physiology",
+   "topic": "Contact activation factor XII prolonged aPTT without bleeding",
+   "stem": "A healthy adult undergoing laboratory investigation has a markedly prolonged activated partial thromboplastin time, with normal prothrombin time and no history of abnormal bleeding. An isolated deficiency of a contact pathway factor is identified. Which factor fits this combination?",
+   "choices": {
+    "A": "Factor IX",
+    "B": "Factor VIII",
+    "C": "Factor XII",
+    "D": "Factor XI"
+   },
+   "key": "C",
+   "rationale": "**<u>Factor XII deficiency</u>** prolongs contact-activated clotting assays but generally does not cause clinically significant bleeding.",
+   "perChoice": {
+    "A": "Factor IX deficiency can cause hemophilia B.",
+    "B": "Factor VIII deficiency can cause hemophilia A.",
+    "C": "Correct. Factor XII is important for in vitro contact activation but is not required for normal hemostasis in the same way as VIII or IX.",
+    "D": "Factor XI deficiency can cause variable bleeding."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1458",
+   "edition": "MOCK-RECALLS",
+   "item": 1458,
+   "discipline": "Physiology",
+   "topic": "Protein S cofactor activated protein C Va VIIIa inactivation",
+   "stem": "In an endothelial anticoagulation assay, activated protein C is present but efficiently inactivates factors Va and VIIIa only after a vitamin K-dependent plasma cofactor is added. Which protein is the cofactor?",
+   "choices": {
+    "A": "Protein S",
+    "B": "Factor V",
+    "C": "Factor XIII",
+    "D": "Antithrombin"
+   },
+   "key": "A",
+   "rationale": "**<u>Protein S</u>** is a cofactor for activated protein C in the regulation of factors Va and VIIIa.",
+   "perChoice": {
+    "A": "Correct. Free protein S enhances the anticoagulant activity of activated protein C.",
+    "B": "Factor V supports prothrombinase activity in its activated form.",
+    "C": "Factor XIII crosslinks fibrin.",
+    "D": "Antithrombin inhibits thrombin and other activated coagulation proteases."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1459",
+   "edition": "MOCK-RECALLS",
+   "item": 1459,
+   "discipline": "Physiology",
+   "topic": "Alpha2 antiplasmin inhibition free plasmin fibrinolysis",
+   "stem": "A plasma clot-lysis experiment produces active plasmin normally. However, the clot and circulating fibrinogen are degraded excessively because a plasma inhibitor of free plasmin is absent. Which protein normally limits this protease?",
+   "choices": {
+    "A": "Von Willebrand factor",
+    "B": "Protein C",
+    "C": "Thrombomodulin",
+    "D": "Alpha-2-antiplasmin"
+   },
+   "key": "D",
+   "rationale": "**<u>Alpha-2-antiplasmin</u>** rapidly neutralizes free plasmin and helps restrict fibrinolysis.",
+   "perChoice": {
+    "A": "vWF supports platelet adhesion and factor VIII stability.",
+    "B": "Protein C inactivates activated coagulation cofactors.",
+    "C": "Thrombomodulin modifies thrombin activity to support protein C activation.",
+    "D": "Correct. It is a major direct plasma inhibitor of plasmin."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1460",
+   "edition": "MOCK-RECALLS",
+   "item": 1460,
+   "discipline": "Physiology",
+   "topic": "PAI1 inhibitor tissue plasminogen activator",
+   "stem": "An endothelial cell releases a serpin that suppresses conversion of plasminogen to plasmin by binding active tissue plasminogen activator. Which inhibitor has this function?",
+   "choices": {
+    "A": "Alpha-2-antiplasmin",
+    "B": "Plasminogen activator inhibitor 1",
+    "C": "C1 esterase inhibitor",
+    "D": "Tissue factor pathway inhibitor"
+   },
+   "key": "B",
+   "rationale": "**<u>PAI-1</u>** inhibits tissue-type and urokinase-type plasminogen activators, thereby decreasing plasmin generation.",
+   "perChoice": {
+    "A": "Alpha-2-antiplasmin directly inhibits plasmin after its formation.",
+    "B": "Correct. PAI-1 directly inhibits plasminogen activators.",
+    "C": "C1 inhibitor regulates complement and contact system proteases.",
+    "D": "TFPI inhibits the tissue factor-factor VIIa pathway in conjunction with factor Xa."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1461",
+   "edition": "MOCK-RECALLS",
+   "item": 1461,
+   "discipline": "Physiology",
+   "topic": "Platelet clot retraction integrin actomyosin tension",
+   "stem": "A formed blood clot initially contains a loose fibrin mesh. Over several hours it decreases in size as platelets pull on fibrin strands and serum is expressed. Which platelet process generates the force?",
+   "choices": {
+    "A": "Sodium-potassium ATPase-mediated osmotic swelling",
+    "B": "Actomyosin contraction coupled to fibrin-binding integrins",
+    "C": "Release of nucleated erythrocytes",
+    "D": "Synthesis of new plasma fibrinogen"
+   },
+   "key": "B",
+   "rationale": "**<u>Clot retraction</u>** depends on platelet actomyosin contraction transmitted to fibrin through integrin αIIbβ3.",
+   "perChoice": {
+    "A": "Osmotic swelling would not explain force-dependent retraction.",
+    "B": "Correct. Platelet actomyosin supplies tension on the fibrin network.",
+    "C": "Erythrocytes do not generate platelet contractile tension.",
+    "D": "Fibrinogen is synthesized predominantly in the liver."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1462",
+   "edition": "MOCK-RECALLS",
+   "item": 1462,
+   "discipline": "Pharmacology",
+   "topic": "Vorapaxar PAR1 thrombin platelet signaling antagonist",
+   "stem": "In an isolated platelet assay, a drug blocks platelet activation triggered by a receptor-selective thrombin agonist peptide while leaving thrombin-mediated fibrin formation directly intact. Which receptor is antagonized by vorapaxar?",
+   "choices": {
+    "A": "Thromboxane prostanoid receptor",
+    "B": "P2Y12 receptor",
+    "C": "Protease-activated receptor 1",
+    "D": "Integrin alpha-IIb beta-3"
+   },
+   "key": "C",
+   "rationale": "**<u>Vorapaxar</u>** antagonizes PAR-1, a platelet receptor activated by thrombin-mediated proteolytic cleavage.",
+   "perChoice": {
+    "A": "The thromboxane receptor responds to thromboxane A2.",
+    "B": "P2Y12 is an ADP receptor.",
+    "C": "Correct. PAR-1 blockade inhibits thrombin-associated platelet activation.",
+    "D": "Alpha-IIb beta-3 binds fibrinogen and supports aggregation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1463",
+   "edition": "MOCK-RECALLS",
+   "item": 1463,
+   "discipline": "Pharmacology",
+   "topic": "Cangrelor reversible intravenous P2Y12 antagonist",
+   "stem": "A platelet inhibitor added directly to a plasma sample suppresses ADP-dependent aggregation without requiring hepatic conversion into an active metabolite. After removing the drug, platelet responsiveness rapidly returns. Which agent has these properties?",
+   "choices": {
+    "A": "Cangrelor",
+    "B": "Clopidogrel",
+    "C": "Prasugrel",
+    "D": "Aspirin"
+   },
+   "key": "A",
+   "rationale": "**<u>Cangrelor</u>** is a direct, reversible, short-acting intravenous P2Y12 receptor antagonist.",
+   "perChoice": {
+    "A": "Correct. Cangrelor acts directly and reversibly at P2Y12.",
+    "B": "Clopidogrel is a prodrug that produces irreversible P2Y12 inhibition.",
+    "C": "Prasugrel also requires activation and irreversibly inhibits P2Y12.",
+    "D": "Aspirin irreversibly inhibits platelet cyclooxygenase."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1464",
+   "edition": "MOCK-RECALLS",
+   "item": 1464,
+   "discipline": "Biochemistry",
+   "topic": "BCL11A repression fetal gamma globin adult erythropoiesis",
+   "stem": "In an erythroid differentiation model, selective disruption of a transcriptional repressor increases gamma-globin expression in adult cells while leaving the alpha-globin loci intact. Which repressor normally contributes to developmental silencing of fetal hemoglobin?",
+   "choices": {
+    "A": "BCL11A",
+    "B": "GATA3",
+    "C": "MYOD1",
+    "D": "PAX6"
+   },
+   "key": "A",
+   "rationale": "**<u>BCL11A</u>** helps repress gamma-globin gene expression during the developmental switch from fetal to adult hemoglobin.",
+   "perChoice": {
+    "A": "Correct. Reduced erythroid BCL11A activity increases HbF expression.",
+    "B": "GATA3 contributes to lymphocyte and other lineage programs.",
+    "C": "MYOD1 regulates skeletal muscle differentiation.",
+    "D": "PAX6 contributes to ocular and neural development."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1465",
+   "edition": "MOCK-RECALLS",
+   "item": 1465,
+   "discipline": "Physiology",
+   "topic": "Glycated hemoglobin shortened erythrocyte survival analytical bias",
+   "stem": "Two patients have similar measured mean plasma glucose over a prolonged period. One has chronic hemolysis with shortened erythrocyte survival and lower measured HbA1c. Which mechanism most directly explains the difference?",
+   "choices": {
+    "A": "Loss of circulating plasma albumin",
+    "B": "Increased renal clearance of intracellular hemoglobin",
+    "C": "Inhibition of intestinal glucose absorption",
+    "D": "Reduced time for hemoglobin glycation"
+   },
+   "key": "D",
+   "rationale": "**<u>HbA1c</u>** reflects nonenzymatic hemoglobin glycation over red cell lifespan. Shorter survival can decrease HbA1c relative to average glycemia.",
+   "perChoice": {
+    "A": "Albumin concentration does not determine hemoglobin glycation directly.",
+    "B": "Intact intracellular hemoglobin is not filtered by the kidney.",
+    "C": "Intestinal absorption is not different in the given comparison.",
+    "D": "Correct. Younger circulating erythrocytes have had less time for glycation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1466",
+   "edition": "MOCK-RECALLS",
+   "item": 1466,
+   "discipline": "Pathology",
+   "topic": "Hereditary elliptocytosis spectrin self association horizontal membrane skeleton",
+   "stem": "A person with mild chronic hemolysis has numerous elongated erythrocytes. Membrane analysis identifies impaired self-association of spectrin dimers into tetramers, weakening lateral cytoskeletal connections. Which disorder is most consistent?",
+   "choices": {
+    "A": "Hereditary methemoglobinemia",
+    "B": "Paroxysmal nocturnal hemoglobinuria",
+    "C": "Hereditary elliptocytosis",
+    "D": "Beta-thalassemia major"
+   },
+   "key": "C",
+   "rationale": "**<u>Hereditary elliptocytosis</u>** commonly results from defective horizontal interactions within the red cell membrane skeleton, such as impaired spectrin self-association.",
+   "perChoice": {
+    "A": "Methemoglobinemia alters heme iron oxidation state.",
+    "B": "PNH involves loss of GPI-anchored complement regulators.",
+    "C": "Correct. Destabilized lateral spectrin connections favor elliptical red cells.",
+    "D": "Beta-thalassemia affects beta-globin synthesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1467",
+   "edition": "MOCK-RECALLS",
+   "item": 1467,
+   "discipline": "Pathology",
+   "topic": "Pappenheimer bodies iron granules red cell Prussian blue",
+   "stem": "A stained peripheral blood smear shows occasional small irregular basophilic granules near the periphery of erythrocytes. An iron stain confirms that they contain nonheme iron. What are these inclusions called?",
+   "choices": {
+    "A": "Howell-Jolly bodies",
+    "B": "Pappenheimer bodies",
+    "C": "Heinz bodies",
+    "D": "Cabot rings"
+   },
+   "key": "B",
+   "rationale": "**<u>Pappenheimer bodies</u>** are iron-containing erythrocyte inclusions that stain with Prussian blue.",
+   "perChoice": {
+    "A": "Howell-Jolly bodies are nuclear DNA remnants.",
+    "B": "Correct. Iron positivity identifies siderotic granules.",
+    "C": "Heinz bodies are denatured hemoglobin precipitates.",
+    "D": "Cabot rings are threadlike ring or figure-eight inclusions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1468",
+   "edition": "MOCK-RECALLS",
+   "item": 1468,
+   "discipline": "Pathology",
+   "topic": "Acanthocyte irregular spicule red cell membrane lipid abnormality",
+   "stem": "A blood smear from a patient with advanced liver disease contains erythrocytes with a small number of irregularly spaced projections of unequal length. The cells are distinguished from echinocytes, which have regularly spaced projections. Which term describes the irregularly spiculated red cells?",
+   "choices": {
+    "A": "Schistocytes",
+    "B": "Spherocytes",
+    "C": "Target cells",
+    "D": "Acanthocytes"
+   },
+   "key": "D",
+   "rationale": "**<u>Acanthocytes</u>** have irregular projections related to membrane lipid or structural abnormalities and may develop in severe liver disease.",
+   "perChoice": {
+    "A": "Schistocytes are fragmented red cells.",
+    "B": "Spherocytes are round dense cells without central pallor.",
+    "C": "Target cells have a central stained area within surrounding pallor.",
+    "D": "Correct. Irregularly spaced spur-like projections characterize acanthocytes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1469",
+   "edition": "MOCK-RECALLS",
+   "item": 1469,
+   "discipline": "Immunology",
+   "topic": "Bombay phenotype FUT1 H antigen absence",
+   "stem": "A patient's erythrocytes fail to react with anti-A, anti-B, and anti-H reagents. Genetic analysis identifies a defect in an erythroid fucosyltransferase that normally generates the precursor upon which A and B glycosyltransferases act. Which precursor is absent?",
+   "choices": {
+    "A": "Kell antigen",
+    "B": "RhD antigen",
+    "C": "H antigen",
+    "D": "Duffy antigen"
+   },
+   "key": "C",
+   "rationale": "**<u>The Bombay phenotype</u>** results from absent H antigen on erythrocytes due to loss of functional FUT1-dependent precursor synthesis.",
+   "perChoice": {
+    "A": "Kell is a different blood group system.",
+    "B": "RhD is a distinct erythrocyte membrane protein antigen.",
+    "C": "Correct. H antigen provides the substrate for A and B antigen formation.",
+    "D": "Duffy is a blood group glycoprotein unrelated to ABO precursor formation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1470",
+   "edition": "MOCK-RECALLS",
+   "item": 1470,
+   "discipline": "Immunology",
+   "topic": "Platelet transfusion refractoriness anti HLA class I",
+   "stem": "A patient receiving repeated platelet transfusions has consistently poor early platelet count increments. Testing detects alloantibodies against antigens expressed on a wide range of donor platelets and nucleated cells. Which antigen system is a common immune cause of such refractoriness?",
+   "choices": {
+    "A": "HLA class I",
+    "B": "HLA class II only",
+    "C": "RhD",
+    "D": "Major basic protein"
+   },
+   "key": "A",
+   "rationale": "**<u>Anti-HLA class I antibodies</u>** are an important cause of immune platelet transfusion refractoriness because platelets express class I HLA.",
+   "perChoice": {
+    "A": "Correct. HLA class I alloimmunization can cause rapid clearance of donor platelets.",
+    "B": "Platelets do not normally display HLA class II as the principal alloimmune target.",
+    "C": "RhD is a red cell antigen rather than the principal platelet HLA target.",
+    "D": "Major basic protein is an eosinophil granule constituent."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1471",
+   "edition": "MOCK-RECALLS",
+   "item": 1471,
+   "discipline": "Pathology",
+   "topic": "Transfusion related acute lung injury neutrophil endothelial permeability",
+   "stem": "Shortly after a blood product transfusion, a patient develops acute hypoxemia and bilateral pulmonary opacities without clinical evidence of circulatory overload. In an experimental model of this complication, activated neutrophils damage pulmonary capillary endothelium. What is the principal mechanism of edema?",
+   "choices": {
+    "A": "Isolated elevation of left atrial pressure",
+    "B": "Increased pulmonary vascular permeability",
+    "C": "Decreased alveolar surfactant production from chronic fibrosis",
+    "D": "Obstruction of a major bronchus"
+   },
+   "key": "B",
+   "rationale": "**<u>Transfusion-related acute lung injury (TRALI)</u>** involves acute permeability edema, often associated with neutrophil activation and endothelial injury.",
+   "perChoice": {
+    "A": "Hydrostatic pressure elevation is characteristic of circulatory overload.",
+    "B": "Correct. Barrier disruption permits protein-rich fluid to enter lung tissue.",
+    "C": "Chronic surfactant loss does not explain the acute vascular mechanism.",
+    "D": "Bronchial obstruction causes regional ventilation loss."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1472",
+   "edition": "MOCK-RECALLS",
+   "item": 1472,
+   "discipline": "Immunology",
+   "topic": "Transfusion associated graft versus host irradiation donor lymphocyte proliferation",
+   "stem": "A cellular blood component is irradiated before transfusion in a susceptible recipient. The irradiation is intended to prevent a rare complication in which transferred viable immune cells attack recipient tissues. Which population must be prevented from proliferating?",
+   "choices": {
+    "A": "Recipient megakaryocytes",
+    "B": "Recipient neutrophils",
+    "C": "Donor erythrocytes",
+    "D": "Donor T lymphocytes"
+   },
+   "key": "D",
+   "rationale": "**<u>Irradiation of cellular blood components</u>** prevents transfusion-associated graft-versus-host disease by inactivating proliferative donor lymphocytes.",
+   "perChoice": {
+    "A": "Recipient megakaryocytes are not the responsible donor population.",
+    "B": "Recipient neutrophils are not transferred by the component.",
+    "C": "Mature erythrocytes cannot proliferate.",
+    "D": "Correct. Viable donor T cells can engraft and attack host tissues."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1473",
+   "edition": "MOCK-RECALLS",
+   "item": 1473,
+   "discipline": "Pathology",
+   "topic": "Acute megakaryoblastic leukemia platelet lineage CD41 CD61",
+   "stem": "A bone marrow sample with extensive reticulin fibrosis contains cytoplasmic bleb-bearing blasts. Immunohistochemical studies demonstrate expression of glycoprotein IIb in the abnormal cells. Which lineage does this marker support?",
+   "choices": {
+    "A": "Granulocytic",
+    "B": "Erythroid",
+    "C": "Mature T lymphoid",
+    "D": "Megakaryocytic"
+   },
+   "key": "D",
+   "rationale": "**<u>CD41 (glycoprotein IIb)</u>** and CD61 are commonly used to support megakaryocytic differentiation.",
+   "perChoice": {
+    "A": "Granulocytic lineage can be supported by myeloperoxidase.",
+    "B": "Erythroid cells express glycophorin A and other erythroid markers.",
+    "C": "Mature T cells express CD3 and other T-lineage markers.",
+    "D": "Correct. GPIIb is expressed by megakaryocytes and platelets."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1474",
+   "edition": "MOCK-RECALLS",
+   "item": 1474,
+   "discipline": "Pathology",
+   "topic": "Hairy cell leukemia annexin A1 and BRAF V600E",
+   "stem": "A patient with splenomegaly has pancytopenia and a difficult marrow aspiration. Circulating lymphoid cells have fine cytoplasmic projections. Immunophenotyping identifies a mature B-cell population expressing annexin A1. Which molecular alteration commonly occurs in classic disease?",
+   "choices": {
+    "A": "BCR-ABL1 fusion",
+    "B": "BRAF V600E",
+    "C": "PML-RARA fusion",
+    "D": "JAK2 exon 12 mutation"
+   },
+   "key": "B",
+   "rationale": "**<u>Classic hairy cell leukemia</u>** commonly harbors BRAF V600E and expresses annexin A1.",
+   "perChoice": {
+    "A": "BCR-ABL1 is typical of CML and some ALL cases.",
+    "B": "Correct. BRAF V600E is a characteristic alteration in classic hairy cell leukemia.",
+    "C": "PML-RARA is characteristic of acute promyelocytic leukemia.",
+    "D": "JAK2 exon 12 mutations can occur in polycythemia vera."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1475",
+   "edition": "MOCK-RECALLS",
+   "item": 1475,
+   "discipline": "Biostatistics",
+   "topic": "Limit of detection versus quantitation low concentration assay",
+   "stem": "An analytically validated blood assay reliably distinguishes a trace analyte signal from blank samples at 0.2 units/L. At that concentration, numerical results have poor precision; accurate and precise quantitation is achieved only at 0.8 units/L. Which parameter corresponds to 0.2 units/L?",
+   "choices": {
+    "A": "Limit of detection",
+    "B": "Limit of quantitation",
+    "C": "Upper reference limit",
+    "D": "Analytical specificity"
+   },
+   "key": "A",
+   "rationale": "**<u>Limit of detection</u>** is the lowest amount distinguishable from absence under specified conditions; the limit of quantitation requires acceptable quantitative performance.",
+   "perChoice": {
+    "A": "Correct. The lower concentration can be detected but not reliably quantified.",
+    "B": "The limit of quantitation is 0.8 units/L in this example.",
+    "C": "A reference limit concerns the distribution in a reference population.",
+    "D": "Specificity concerns discrimination from interfering substances or conditions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1476",
+   "edition": "MOCK-RECALLS",
+   "item": 1476,
+   "discipline": "Behavioral Science",
+   "topic": "Implementation intention if then cue linked action plan",
+   "stem": "A student decides to review flashcards regularly. Instead of merely setting a general goal, she plans: whenever she finishes breakfast, she will review ten flashcards before opening social media. Which behavioral strategy is illustrated?",
+   "choices": {
+    "A": "Response generalization",
+    "B": "Extinction",
+    "C": "Implementation intention",
+    "D": "Classical sensitization"
+   },
+   "key": "C",
+   "rationale": "**<u>Implementation intentions</u>** link a specific situational cue to a planned response in an if-then format.",
+   "perChoice": {
+    "A": "Generalization involves responding similarly to related stimuli.",
+    "B": "Extinction involves declining behavior after reinforcement ceases.",
+    "C": "Correct. The breakfast cue is paired with a defined action.",
+    "D": "Sensitization is increased responsiveness after stimulation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

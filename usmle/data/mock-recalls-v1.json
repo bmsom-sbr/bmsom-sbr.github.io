@@ -22345,6 +22345,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-937",
+   "edition": "MOCK-RECALLS",
+   "item": 937,
+   "discipline": "Pathology",
+   "topic": "Hepatic acinar zone 3 acetaminophen injury",
+   "stem": "Histologic examination of a liver after toxic injury shows necrosis centered on the terminal hepatic venules, with relative preservation near portal tracts. Which acinar zone is most affected?",
+   "choices": {
+    "A": "Zone 3",
+    "B": "Zone 1",
+    "C": "Periportal limiting plate",
+    "D": "Bile duct epithelium"
+   },
+   "key": "A",
+   "rationale": "**<u>Acinar zone 3</u>** is centrilobular, has the lowest oxygen tension, and is particularly susceptible to ischemic and certain CYP-mediated toxic injuries.",
+   "perChoice": {
+    "A": "Correct. Zone 3 lies near terminal hepatic venules.",
+    "B": "Zone 1 is periportal and receives blood first.",
+    "C": "The periportal limiting plate borders portal tracts, rather than terminal hepatic venules.",
+    "D": "Bile duct epithelium is not the centrilobular hepatocyte compartment."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-938",
+   "edition": "MOCK-RECALLS",
+   "item": 938,
+   "discipline": "Physiology",
+   "topic": "Intestinal sodium-dependent fructose independent absorption",
+   "stem": "In a brush-border vesicle preparation from small intestine, glucose uptake declines when the inward sodium gradient is eliminated, while fructose uptake is preserved. Which apical transporter explains the sodium-independent uptake?",
+   "choices": {
+    "A": "SGLT1",
+    "B": "SGLT2",
+    "C": "GLUT5",
+    "D": "Na+/H+ exchanger"
+   },
+   "key": "C",
+   "rationale": "**<u>GLUT5</u>** mediates facilitated diffusion of fructose across the intestinal apical membrane, independent of sodium cotransport.",
+   "perChoice": {
+    "A": "SGLT1 uses the sodium gradient to transport glucose and galactose.",
+    "B": "SGLT2 is prominent in proximal renal glucose reabsorption.",
+    "C": "Correct. GLUT5 mediates intestinal fructose absorption.",
+    "D": "Na+/H+ exchange participates in sodium and acid-base transport, not direct fructose uptake."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-939",
+   "edition": "MOCK-RECALLS",
+   "item": 939,
+   "discipline": "Anatomy",
+   "topic": "Cystic artery hepatocystic triangle",
+   "stem": "A surgeon identifies the artery supplying the gallbladder within the triangle bounded by the cystic duct, common hepatic duct, and inferior surface of the liver. From which artery does the cystic artery most commonly originate?",
+   "choices": {
+    "A": "Left hepatic artery",
+    "B": "Right hepatic artery",
+    "C": "Gastroduodenal artery",
+    "D": "Splenic artery"
+   },
+   "key": "B",
+   "rationale": "**<u>Cystic artery</u>** most commonly branches from the right hepatic artery and traverses the hepatocystic triangle, although variants occur.",
+   "perChoice": {
+    "A": "A left hepatic origin is less common.",
+    "B": "Correct. The right hepatic artery is the usual origin.",
+    "C": "Gastroduodenal branches predominantly supply duodenal and pancreatic regions.",
+    "D": "The splenic artery primarily supplies the spleen and branches to the stomach and pancreas."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-940",
+   "edition": "MOCK-RECALLS",
+   "item": 940,
+   "discipline": "Microbiology",
+   "topic": "Helicobacter pylori flagellar motility gastric mucus",
+   "stem": "A gastric pathogen colonizes the mucus layer overlying the gastric epithelium. An experimental mutation eliminates bacterial flagella but preserves urease activity. Which function is most directly reduced by the mutation?",
+   "choices": {
+    "A": "Neutralization of acid by urea hydrolysis",
+    "B": "Secretion of host gastrin",
+    "C": "Production of host mucus",
+    "D": "Movement through the gastric mucus layer"
+   },
+   "key": "D",
+   "rationale": "**<u>H. pylori flagella</u>** facilitate bacterial movement through the gastric mucus layer, aiding colonization of the epithelial surface.",
+   "perChoice": {
+    "A": "Urease activity remains present and can generate ammonia from urea.",
+    "B": "Gastrin is secreted by host G cells.",
+    "C": "Mucus is produced by host epithelial cells.",
+    "D": "Correct. Loss of flagella impairs bacterial motility through mucus."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-941",
+   "edition": "MOCK-RECALLS",
+   "item": 941,
+   "discipline": "Histology",
+   "topic": "Kupffer cell hepatic sinusoidal clearance",
+   "stem": "During liver perfusion, labeled particulate material is removed from blood by resident cells associated with the sinusoidal lining. Which hepatic cell type is principally responsible for phagocytosis of this material?",
+   "choices": {
+    "A": "Kupffer cell",
+    "B": "Hepatic stellate cell",
+    "C": "Cholangiocyte",
+    "D": "Hepatocyte"
+   },
+   "key": "A",
+   "rationale": "**<u>Kupffer cells</u>** are resident hepatic macrophages associated with liver sinusoids and contribute to clearance of circulating particles and cellular debris.",
+   "perChoice": {
+    "A": "Correct. Kupffer cells perform phagocytic and innate immune functions.",
+    "B": "Stellate cells store vitamin A and contribute to fibrosis when activated.",
+    "C": "Cholangiocytes line bile ducts.",
+    "D": "Hepatocytes perform metabolic, synthetic, and biliary functions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-942",
+   "edition": "MOCK-RECALLS",
+   "item": 942,
+   "discipline": "Pharmacology",
+   "topic": "Octreotide receptor-mediated suppression of secretion",
+   "stem": "A synthetic peptide analog inhibits release of several gastrointestinal hormones through activation of inhibitory G protein-coupled receptors. Which endogenous hormone's action does octreotide mimic?",
+   "choices": {
+    "A": "Gastrin",
+    "B": "Somatostatin",
+    "C": "Secretin",
+    "D": "Motilin"
+   },
+   "key": "B",
+   "rationale": "**<u>Octreotide</u>** is a somatostatin analog that activates somatostatin receptors, reducing selected endocrine and gastrointestinal secretions.",
+   "perChoice": {
+    "A": "Gastrin primarily stimulates gastric acid secretion.",
+    "B": "Correct. Octreotide mimics somatostatin signaling.",
+    "C": "Secretin stimulates bicarbonate-rich secretion.",
+    "D": "Motilin participates in migrating motor complexes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-943",
+   "edition": "MOCK-RECALLS",
+   "item": 943,
+   "discipline": "Biochemistry",
+   "topic": "CETP lipoprotein neutral lipid exchange",
+   "stem": "A plasma protein transfers cholesteryl esters from HDL to apoB-containing lipoproteins in exchange for triglycerides. Which protein carries out this exchange?",
+   "choices": {
+    "A": "Lipoprotein lipase",
+    "B": "Hepatic lipase",
+    "C": "Cholesteryl ester transfer protein",
+    "D": "Microsomal triglyceride transfer protein"
+   },
+   "key": "C",
+   "rationale": "**<u>CETP</u>** facilitates exchange of cholesteryl esters and triglycerides between HDL and other circulating lipoproteins.",
+   "perChoice": {
+    "A": "Lipoprotein lipase hydrolyzes triglycerides in circulating lipoproteins.",
+    "B": "Hepatic lipase hydrolyzes lipids and participates in remodeling lipoproteins.",
+    "C": "Correct. CETP transfers neutral lipids between circulating lipoproteins.",
+    "D": "Microsomal triglyceride transfer protein supports assembly of apoB-containing particles inside cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-944",
+   "edition": "MOCK-RECALLS",
+   "item": 944,
+   "discipline": "Pathology",
+   "topic": "Langerhans cell Birbeck granules",
+   "stem": "A skin lesion contains cells with grooved nuclei that express CD1a and langerin. Electron microscopy reveals rod-shaped organelles with a terminal dilation resembling a tennis racket. Which structure is characteristic of these cells?",
+   "choices": {
+    "A": "Weibel-Palade bodies",
+    "B": "Auer rods",
+    "C": "Hassall corpuscles",
+    "D": "Birbeck granules"
+   },
+   "key": "D",
+   "rationale": "**<u>Birbeck granules</u>** are characteristic rod- or racket-shaped organelles associated with langerin-expressing Langerhans cells.",
+   "perChoice": {
+    "A": "Weibel-Palade bodies are endothelial storage organelles.",
+    "B": "Auer rods are abnormal myeloid granule aggregates.",
+    "C": "Hassall corpuscles are thymic epithelial structures.",
+    "D": "Correct. Birbeck granules are associated with Langerhans cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-945",
+   "edition": "MOCK-RECALLS",
+   "item": 945,
+   "discipline": "Renal Physiology",
+   "topic": "Glomerular ultrafiltration coefficient change",
+   "stem": "In an isolated glomerulus, contraction of mesangial cells reduces the capillary surface area available for filtration. Net filtration pressure remains stable. Which parameter decreases directly?",
+   "choices": {
+    "A": "Glomerular ultrafiltration coefficient",
+    "B": "Plasma oncotic pressure",
+    "C": "Bowman's space hydrostatic pressure",
+    "D": "Glomerular capillary hydrostatic pressure"
+   },
+   "key": "A",
+   "rationale": "**<u>Ultrafiltration coefficient (Kf)</u>** is determined by filtration surface area and hydraulic conductivity. Reduced surface area lowers Kf and can reduce GFR.",
+   "perChoice": {
+    "A": "Correct. Surface area directly contributes to the ultrafiltration coefficient.",
+    "B": "Plasma oncotic pressure depends mainly on plasma protein concentration.",
+    "C": "Bowman's space pressure is not assumed to change.",
+    "D": "Capillary pressure is part of net filtration pressure, which is held stable in the experiment."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-946",
+   "edition": "MOCK-RECALLS",
+   "item": 946,
+   "discipline": "Neurophysiology",
+   "topic": "Muscle spindle gamma motor neuron adjustment",
+   "stem": "During voluntary muscle contraction, gamma motor neurons fire along with alpha motor neurons. Which effect allows muscle spindles to remain sensitive to changes in muscle length despite shortening of the extrafusal fibers?",
+   "choices": {
+    "A": "Relaxation of intrafusal fiber poles",
+    "B": "Inhibition of all group Ia afferents",
+    "C": "Contraction of intrafusal fiber poles",
+    "D": "Reduced tension in the spindle central region"
+   },
+   "key": "C",
+   "rationale": "**<u>Alpha-gamma coactivation</u>** maintains spindle sensitivity by contracting intrafusal fiber poles as extrafusal muscle fibers shorten.",
+   "perChoice": {
+    "A": "Relaxation of the poles would allow the spindle to become slack.",
+    "B": "Silencing Ia fibers would prevent spindle feedback.",
+    "C": "Correct. Gamma motor activity keeps the sensory region appropriately stretched.",
+    "D": "Decreased central tension would reduce sensitivity to stretch."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-947",
+   "edition": "MOCK-RECALLS",
+   "item": 947,
+   "discipline": "Immunology",
+   "topic": "Fc receptor mast cell histamine storage",
+   "stem": "A mast cell granule contains preformed vasoactive amines and proteoglycans. Within seconds after antigen cross-linking of surface IgE, which preformed mediator causes rapid dilation and increased permeability of nearby vessels?",
+   "choices": {
+    "A": "Leukotriene D4",
+    "B": "Histamine",
+    "C": "Prostaglandin D2",
+    "D": "Interleukin-5"
+   },
+   "key": "B",
+   "rationale": "**<u>Histamine</u>** is preformed in mast cell granules and is rapidly released during degranulation.",
+   "perChoice": {
+    "A": "LTD4 is newly synthesized from arachidonic acid following activation.",
+    "B": "Correct. Histamine is a stored mediator of early vascular changes.",
+    "C": "PGD2 is generated through cyclooxygenase pathways after activation.",
+    "D": "IL-5 is a cytokine associated with eosinophil responses."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-948",
+   "edition": "MOCK-RECALLS",
+   "item": 948,
+   "discipline": "Pathology",
+   "topic": "Minimal change disease electron microscopic finding",
+   "stem": "A child develops selective albuminuria and edema. Glomeruli appear unremarkable by routine light microscopy and lack significant immune deposition on immunofluorescence. Which electron microscopic alteration is expected?",
+   "choices": {
+    "A": "Subepithelial electron-dense deposits",
+    "B": "Mesangial immune complexes",
+    "C": "Split glomerular basement membrane",
+    "D": "Diffuse podocyte foot process effacement"
+   },
+   "key": "D",
+   "rationale": "**<u>Minimal change disease</u>** typically shows diffuse podocyte foot process effacement with near-normal light microscopy and little or no immune deposition.",
+   "perChoice": {
+    "A": "Subepithelial deposits occur in diseases such as membranous nephropathy.",
+    "B": "Mesangial immune deposits characterize other glomerular disorders, such as IgA nephropathy.",
+    "C": "Basement membrane splitting may occur in specific hereditary nephropathies.",
+    "D": "Correct. Foot process effacement is the characteristic ultrastructural finding."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-949",
+   "edition": "MOCK-RECALLS",
+   "item": 949,
+   "discipline": "Embryology",
+   "topic": "Stomach rotation dorsal mesogastrium lesser sac",
+   "stem": "During stomach rotation, the dorsal mesogastrium is displaced, creating a space posterior to the stomach. Which peritoneal compartment develops in this region?",
+   "choices": {
+    "A": "Lesser sac",
+    "B": "Right paracolic gutter",
+    "C": "Rectouterine pouch",
+    "D": "Hepatorenal recess"
+   },
+   "key": "A",
+   "rationale": "**<u>Lesser sac (omental bursa)</u>** develops behind the stomach in association with rotation of the stomach and displacement of the dorsal mesogastrium.",
+   "perChoice": {
+    "A": "Correct. The lesser sac is posterior to the stomach.",
+    "B": "The right paracolic gutter lies lateral to the ascending colon.",
+    "C": "The rectouterine pouch is a pelvic recess.",
+    "D": "The hepatorenal recess lies between liver and right kidney."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-950",
+   "edition": "MOCK-RECALLS",
+   "item": 950,
+   "discipline": "Pharmacology",
+   "topic": "Ursodeoxycholic acid bile composition",
+   "stem": "A hydrophilic bile acid is administered to alter the bile acid pool. Its pharmacologic effect includes reducing cholesterol saturation of bile, which can favor dissolution of selected cholesterol stones. Which agent is described?",
+   "choices": {
+    "A": "Cholestyramine",
+    "B": "Ezetimibe",
+    "C": "Fenofibrate",
+    "D": "Ursodeoxycholic acid"
+   },
+   "key": "D",
+   "rationale": "**<u>Ursodeoxycholic acid</u>** is a hydrophilic bile acid that can reduce biliary cholesterol saturation and dissolve selected cholesterol stones.",
+   "perChoice": {
+    "A": "Cholestyramine binds intestinal bile acids.",
+    "B": "Ezetimibe inhibits intestinal sterol uptake.",
+    "C": "Fenofibrate activates PPAR alpha and can influence biliary cholesterol handling but is not this bile acid.",
+    "D": "Correct. Ursodeoxycholic acid alters the bile acid pool and cholesterol saturation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-951",
+   "edition": "MOCK-RECALLS",
+   "item": 951,
+   "discipline": "Biochemistry",
+   "topic": "Abetalipoproteinemia microsomal triglyceride transfer protein",
+   "stem": "An inherited disorder causes severe reduction of circulating chylomicrons, VLDL, and LDL because apoB-containing lipoproteins cannot be properly lipidated in the endoplasmic reticulum. Which protein is deficient?",
+   "choices": {
+    "A": "Cholesteryl ester transfer protein",
+    "B": "Lipoprotein lipase",
+    "C": "Microsomal triglyceride transfer protein",
+    "D": "Lecithin-cholesterol acyltransferase"
+   },
+   "key": "C",
+   "rationale": "**<u>Microsomal triglyceride transfer protein</u>** is required for lipidation of apoB during assembly of chylomicrons and VLDL; deficiency causes abetalipoproteinemia.",
+   "perChoice": {
+    "A": "CETP remodels circulating lipoproteins.",
+    "B": "Lipoprotein lipase hydrolyzes circulating triglycerides.",
+    "C": "Correct. MTP is required for intracellular apoB lipidation.",
+    "D": "LCAT esterifies cholesterol in plasma lipoproteins."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-952",
+   "edition": "MOCK-RECALLS",
+   "item": 952,
+   "discipline": "Microbiology",
+   "topic": "Rotavirus segmented RNA genome",
+   "stem": "An enteric virus has a nonenveloped multilayered capsid and a genome composed of multiple double-stranded RNA segments. Which virus has these characteristics?",
+   "choices": {
+    "A": "Norovirus",
+    "B": "Rotavirus",
+    "C": "Adenovirus",
+    "D": "Enterovirus"
+   },
+   "key": "B",
+   "rationale": "**<u>Rotavirus</u>** is a nonenveloped virus with a segmented double-stranded RNA genome.",
+   "perChoice": {
+    "A": "Norovirus has a positive-sense single-stranded RNA genome.",
+    "B": "Correct. Rotavirus has a segmented dsRNA genome and multilayered capsid.",
+    "C": "Adenovirus has a double-stranded DNA genome.",
+    "D": "Enteroviruses have positive-sense single-stranded RNA genomes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-953",
+   "edition": "MOCK-RECALLS",
+   "item": 953,
+   "discipline": "Histology",
+   "topic": "Bile canaliculi tight junction compartment",
+   "stem": "A tracer is secreted by hepatocytes into a narrow channel formed between adjacent hepatocyte apical membranes. Tight junctions separate the channel from the sinusoidal blood-facing compartment. Which structure is being traced?",
+   "choices": {
+    "A": "Bile canaliculus",
+    "B": "Space of Disse",
+    "C": "Central vein",
+    "D": "Portal venule"
+   },
+   "key": "A",
+   "rationale": "**<u>Bile canaliculi</u>** are formed between adjacent hepatocytes and sealed by tight junctions to separate bile from blood.",
+   "perChoice": {
+    "A": "Correct. Bile enters canaliculi directly from hepatocytes.",
+    "B": "The space of Disse is a perisinusoidal exchange compartment.",
+    "C": "The central vein receives sinusoidal blood.",
+    "D": "Portal venules deliver blood to sinusoids."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-954",
+   "edition": "MOCK-RECALLS",
+   "item": 954,
+   "discipline": "Biochemistry",
+   "topic": "Heme iron oxygen valence",
+   "stem": "Oxygen can bind reversibly to the heme group of normal adult hemoglobin. Which oxidation state of iron is required for reversible oxygen binding to that heme?",
+   "choices": {
+    "A": "Ferric iron Fe3+",
+    "B": "Metallic iron Fe0",
+    "C": "Ferryl iron Fe4+",
+    "D": "Ferrous iron Fe2+"
+   },
+   "key": "D",
+   "rationale": "**<u>Ferrous heme iron (Fe2+)</u>** supports reversible oxygen binding; oxidation to ferric iron forms methemoglobin, which cannot bind oxygen at that heme.",
+   "perChoice": {
+    "A": "Ferric heme does not bind oxygen reversibly in normal hemoglobin.",
+    "B": "Metallic iron is not the physiological heme iron state.",
+    "C": "Ferryl species can occur during oxidative reactions but are not the normal oxygen-binding state.",
+    "D": "Correct. Ferrous iron is required for normal reversible binding."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-955",
+   "edition": "MOCK-RECALLS",
+   "item": 955,
+   "discipline": "Biostatistics",
+   "topic": "Standard deviation and constant addition",
+   "stem": "A technician realizes that all 50 recorded values from an assay were exactly 3 units below their true values because of a constant offset. After adding 3 units to each recorded value, which summary remains unchanged?",
+   "choices": {
+    "A": "Arithmetic mean",
+    "B": "Median",
+    "C": "Standard deviation",
+    "D": "First quartile"
+   },
+   "key": "C",
+   "rationale": "**<u>Standard deviation</u>** measures deviations from the mean and does not change when an identical constant is added to every value.",
+   "perChoice": {
+    "A": "The mean increases by 3 units.",
+    "B": "The median increases by 3 units.",
+    "C": "Correct. The spread around the new mean is unchanged.",
+    "D": "The first quartile increases by 3 units."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-956",
+   "edition": "MOCK-RECALLS",
+   "item": 956,
+   "discipline": "Behavioral Science",
+   "topic": "Operant discriminative stimulus",
+   "stem": "A laboratory trainee learns that pressing a button produces a reward only when a blue light is illuminated. Later, the trainee presses the button primarily when the light is on. Which role does the blue light serve?",
+   "choices": {
+    "A": "Unconditioned stimulus",
+    "B": "Discriminative stimulus",
+    "C": "Punisher",
+    "D": "Negative reinforcer"
+   },
+   "key": "B",
+   "rationale": "**<u>Discriminative stimulus</u>** signals that a particular behavior is likely to be reinforced in its presence.",
+   "perChoice": {
+    "A": "An unconditioned stimulus automatically elicits a reflexive response.",
+    "B": "Correct. The light signals availability of reinforcement for the button press.",
+    "C": "A punisher reduces the future occurrence of a behavior.",
+    "D": "A negative reinforcer increases behavior through removal of an aversive stimulus."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-02"
   }
  ]
 }

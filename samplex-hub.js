@@ -1705,7 +1705,8 @@
     h += '<div class="sxOlTools"><button type="button" data-sxvm="1" class="s-sbr' + (S.vm ? ' s-on' : '') + '" aria-pressed="' + (S.vm ? 'true' : 'false') + '" aria-label="SBR mode ' + (S.vm ? 'on' : 'off') + '" title="SBR mode: each new round shows a variation of each samplex question' + (vmN ? ' (' + vmN + ' variations)' : '') + '; miss one and the next round brings the next variation or the original, and a question is mastered only when the original and all its variations are right after the last miss">SBR</button>' +
       '<button type="button" data-sxqsh="1" class="' + (S.qsh ? 's-on' : '') + '" aria-pressed="' + (S.qsh ? 'true' : 'false') + '" aria-label="Shuffle ' + (S.qsh ? 'on' : 'off') + '" title="Mix the questions inside each concept into a random order">Shuffle</button>' +
       '<button type="button" data-sxsrs="1" class="' + (S.qsrs ? 's-on' : '') + '" aria-pressed="' + (S.qsrs ? 'true' : 'false') + '" aria-label="SRS order ' + (S.qsrs ? 'on' : 'off') + '" title="Inside each concept: questions you got wrong last time first, then the ones you have missed most, then new ones, then the ones you got right, oldest first">SRS</button>' +
-      (UMIX_SUBJ[SUBJ] && !year3Subject(SUBJ) ? '<button type="button" data-sxumix="1" class="s-umix' + (S.umix ? ' s-on' : '') + '" aria-pressed="' + (S.umix ? 'true' : 'false') + '" aria-label="USMLE mix ' + (S.umix ? 'on' : 'off') + '" title="Add related questions from your USMLE bank at the end of each concept they fit; with Shuffle on they mix in">USMLE mix' + (S.umix && SB.usm ? ' · ' + SB.usm.length : '') + '</button>' : '') + '</div>';
+      (UMIX_SUBJ[SUBJ] && !year3Subject(SUBJ) ? '<button type="button" data-sxumix="1" class="s-umix' + (S.umix ? ' s-on' : '') + '" aria-pressed="' + (S.umix ? 'true' : 'false') + '" aria-label="USMLE ' + (S.umix ? 'on' : 'off') + '" title="Add related questions from your USMLE bank at the end of each concept they fit; with Shuffle on they mix in">USMLE' + (S.umix && SB.usm ? ' · ' + SB.usm.length : '') + '</button>' : '') +
+      '<button type="button" data-sxcram="1" class="' + (S.cram ? 's-on' : '') + '" aria-pressed="' + (S.cram ? 'true' : 'false') + '" aria-label="Cram ' + (S.cram ? 'on' : 'off') + '" title="Cram: only the questions asked in the batch 2029 and 2028 samplex">Cram</button>' + '</div>';
     /* Lessons sit under their shifting (the lesson's own shift from the
        subject's lesson list, the 2028 samplex split), shown as headings. */
     var y3o = !!year3Subject(SUBJ);
@@ -3706,6 +3707,9 @@
         });
       }
     }
+    /* Jan 2 (Peaches): Cram keeps only questions asked in the batch 2029 or
+       2028 samplex (the 29 and 28 marks); a variation counts by its original. */
+    if (S.tab === 'sbr' && S.cram) view = view.filter(function (q) { var b = q.vof && SB.vbase && SB.vbase[q.id] || q, y = sxBatchYrs(b); return !!(y[2029] || y[2028]); });
     if (S.shuffle && S.tab === 'sbr') {
       view.sort(function (a, b) { return seeded(S.shuffle + a.cl.k * 7.13) - seeded(S.shuffle + b.cl.k * 7.13) || a.cl.k - b.cl.k || (a.usm ? 2 : a.gen ? 1 : 0) - (b.usm ? 2 : b.gen ? 1 : 0) || sbRep(b) - sbRep(a) || b.ry - a.ry || a.o - b.o; });
     } else if (S.shuffle) {
@@ -3792,7 +3796,7 @@
     for (var k = a; k <= b; k++) if (!visibleRecorded(view[k])) return k;
     return b;
   }
-  function posKeyOf(st) { return st.tab + JSON.stringify(st.f) + '|' + st.qx + '|' + st.shuffle + '|' + (st.mode || '') + (st.vm ? '|vm' : '') + (st.qsh ? '|q' + st.qsh : '') + (st.qsrs ? '|srs' : ''); }
+  function posKeyOf(st) { return st.tab + JSON.stringify(st.f) + '|' + st.qx + '|' + st.shuffle + '|' + (st.mode || '') + (st.vm ? '|vm' : '') + (st.qsh ? '|q' + st.qsh : '') + (st.qsrs ? '|srs' : '') + (st.cram ? '|cram' : ''); }
   function posKey() { return posKeyOf(S); }
 
   /* ---------- rendering ---------- */
@@ -6093,6 +6097,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (t.dataset.sxvv) { var pv = t.dataset.sxvv.split('|'), pvo = null; for (var pz = 0; pz < D.length; pz++) if (D[pz].id === pv[0]) { pvo = D[pz]; break; } if (pvo) vsSet(pvo, pv[1]); else VS()[pv[0]] = pv[1]; var at = idx; all(); if (view[at] && SB.vbase && SB.vbase[view[at].id] && SB.vbase[view[at].id].id === pv[0]) idx = at; else for (var vi = 0; vi < view.length; vi++) if (view[vi].id === pv[1]) { idx = vi; break; } soft(); return; }
     if (t.dataset.sxumix) { S.umix = S.umix ? 0 : 1; touch(); all(); return; }
     if (t.dataset.sxqsh) { S.qsh = S.qsh ? 0 : (Date.now() % 100000) + 1; if (S.qsh) S.qsrs = 0; touch(); all(); return; }
+    if (t.dataset.sxcram) { S.cram = S.cram ? 0 : 1; touch(); all(); return; }
     if (t.dataset.sxsrs) { S.qsrs = S.qsrs ? 0 : 1; if (S.qsrs) S.qsh = 0; touch(); all(); return; }
     if (t.dataset.crmv) { crStart(t.dataset.crmv, 'mv'); return; }
     if (t.dataset.crnew || t.dataset.crmis) { crStart(t.dataset.crnew || t.dataset.crmis, !!t.dataset.crmis); return; }
